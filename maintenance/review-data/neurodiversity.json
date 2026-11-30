@@ -232,6 +232,7 @@
       "cDOIoDav",
       "caftiPyM",
       "cxHFh2z9",
+      "dQ3KCyvv",
       "dYUCr0mk",
       "diG8grw5",
       "e2DCd7aN",
@@ -329,14 +330,16 @@
         "cardId": "dQ3KCyvv",
         "title": "My Autism Passport — ASD Helping Hands",
         "topic": "apps",
-        "status": "verified_awaiting_publication",
+        "status": "added",
         "sourceCardUrl": "https://trello.com/c/dQ3KCyvv",
         "checkedOn": "2026-11-30",
         "sourceUrls": [
           "https://www.asdhelpinghands.org.uk/supporting-you/my-autism-passport/",
           "https://play.google.com/store/apps/details?id=uk.org.asdhelpinghands.myautismpassport"
         ],
-        "evidence": "The Apps card links to ASD Helping Hands. The provider describes the free app and its passport, communication and preparation tools, and lists iOS as coming soon. The developer’s Google Play listing provides the current Android route. No app privacy or clinical effectiveness claims were independently verified."
+        "evidence": "The Apps card links to ASD Helping Hands. The provider describes the free app and its passport, communication and preparation tools, and lists iOS as coming soon. The developer’s Google Play listing provides the current Android route. No app privacy or clinical effectiveness claims were independently verified.",
+        "publishedOn": "2026-11-30",
+        "publishedCommit": "2c2d192b55f0e9f8cdd1a4f5df94097e4ff9d59a"
       }
     ],
     "archivedCards": [],
@@ -6948,6 +6951,40 @@
       "lastOutcome": "published_snapshot_baseline",
       "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
       "attempts": []
+    },
+    "dQ3KCyvv": {
+      "title": "My Autism Passport — ASD Helping Hands",
+      "topics": [
+        "apps"
+      ],
+      "sourceCards": [
+        {
+          "cardId": "dQ3KCyvv",
+          "topic": "apps"
+        }
+      ],
+      "sourceUrls": [
+        "https://www.asdhelpinghands.org.uk/supporting-you/my-autism-passport/",
+        "https://play.google.com/store/apps/details?id=uk.org.asdhelpinghands.myautismpassport"
+      ],
+      "lastSuccessfulCheck": "2026-11-30",
+      "nextEligibleCheck": "2026-12-21",
+      "dueOn": "2026-12-28",
+      "lastAttempt": "2026-11-30",
+      "lastOutcome": "source_confirmed",
+      "evidence": "The Apps card links to ASD Helping Hands. The provider describes the free app and its passport, communication and preparation tools, and lists iOS as coming soon. The developer’s Google Play listing provides the current Android route. No app privacy or clinical effectiveness claims were independently verified.",
+      "attempts": [
+        {
+          "day": "2026-11-30",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://trello.com/c/dQ3KCyvv",
+            "https://www.asdhelpinghands.org.uk/supporting-you/my-autism-passport/",
+            "https://play.google.com/store/apps/details?id=uk.org.asdhelpinghands.myautismpassport"
+          ],
+          "evidence": "The Apps card links to ASD Helping Hands. The provider describes the free app and its passport, communication and preparation tools, and lists iOS as coming soon. The developer’s Google Play listing provides the current Android route. No app privacy or clinical effectiveness claims were independently verified."
+        }
+      ]
     }
   }
 }
