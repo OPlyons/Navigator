@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-11-24",
+  "updatedOn": "2026-11-30",
   "entries": {
     "acas": {
       "name": "Acas employment advice",
@@ -1106,15 +1106,16 @@
       "name": "Camden Adult Social Care",
       "area": "camden",
       "fingerprint": "346ae2dbdbd726813beff1af568b914211a4be8aad94f9e453dccbc1868c0049",
-      "lastAttempt": "2026-11-24",
-      "lastRegularAttempt": "2026-11-24",
-      "lastSourceRead": "2026-11-24",
+      "lastAttempt": "2026-11-30",
+      "lastRegularAttempt": "2026-11-30",
+      "lastSourceRead": "2026-11-30",
       "lastOutcome": "changes_found",
-      "lastSummary": "Camden’s indexed council contact page confirms the service and distinguishes the online form from the limited circumstances for phoning. The full page returned an error, so the access correction remains a proposal and fees, individual eligibility and response times were not established.",
+      "lastSummary": "Camden Council’s main adult social care page gives a regular online request route and a phone option for form difficulties or urgent support. The source does not guarantee an assessment outcome or state what an individual may pay.",
       "checkedFields": [
         "name",
         "description",
         "access",
+        "url",
         "phone"
       ],
       "consecutiveFailures": 0,
@@ -1870,14 +1871,15 @@
       "name": "Sangat Advice Centre — community activities",
       "area": "harrow",
       "fingerprint": "4135728b92386355f1b99518f2e7666de01b2340aa59e8dfc890206a314723d7",
-      "lastAttempt": "2026-11-24",
-      "lastRegularAttempt": "2026-11-24",
-      "lastSourceRead": "2026-11-24",
+      "lastAttempt": "2026-11-30",
+      "lastRegularAttempt": "2026-11-30",
+      "lastSourceRead": "2026-11-30",
       "lastOutcome": "changes_found",
-      "lastSummary": "Sangam Foundation’s current activities page confirms yoga, bridge, senior clubs and knitting at the Sangam Centre, with different schedules, booking arrangements and fees. It publishes a phone contact. The old Sangat activities address is no longer the current route.",
+      "lastSummary": "Sangam Foundation’s activities page describes its clubs at the Sangam Centre in Burnt Oak and explains how to register. Fees and arrangements differ. Current places and accessibility were not confirmed. The separate legal-advice listing is still unconfirmed.",
       "checkedFields": [
         "name",
         "description",
+        "who",
         "access",
         "check",
         "phone",
@@ -1890,31 +1892,30 @@
     "surrey-liaise-womens-centre": {
       "name": "Liaise Women’s Centre — Woking",
       "area": "surrey",
-      "fingerprint": "2d2d7fe944d9a7687007d7f05bf97217817c44c11f8019594d7bde978b8810be",
-      "lastAttempt": "2026-11-24",
-      "lastRegularAttempt": "2026-11-24",
+      "fingerprint": "66f260f2d980f487949f65ce41154ef8145dff862c7edbccd6b1f94a8aaea6d1",
+      "lastAttempt": "2026-11-30",
+      "lastRegularAttempt": "2026-11-30",
       "lastSourceRead": "2026-11-24",
-      "lastOutcome": "no_change_found",
-      "lastSummary": "Surrey County Council’s indexed organisation profile still describes Liaise as a women-led centre for women who live or work in Woking, particularly those facing disadvantage or isolation, with opportunities to develop skills. The direct profile redirected repeatedly, and current sessions, costs, accessibility and joining arrangements were not published in the material read.",
+      "lastOutcome": "unable_to_verify",
+      "lastSummary": "Surrey’s indexed council entry describes the women-led programme and its Woking audience. The direct profile redirected repeatedly, and the Maybury Centre contact page does not provide Liaise’s current activities or joining route.",
       "checkedFields": [
         "name",
         "description",
-        "who",
-        "url"
+        "who"
       ],
-      "consecutiveFailures": 0,
+      "consecutiveFailures": 1,
       "retryCount": 0,
-      "nextRetry": null
+      "nextRetry": "2026-12-01"
     },
     "westminster-community-fitness": {
       "name": "Everyone Active — Westminster community fitness",
       "area": "westminster",
       "fingerprint": "2e368313a7ac5859b0e979b7eb607394401d28a0bb2f68e773ebe86bc6f843db",
-      "lastAttempt": "2026-11-24",
-      "lastRegularAttempt": "2026-11-24",
-      "lastSourceRead": "2026-11-24",
+      "lastAttempt": "2026-11-30",
+      "lastRegularAttempt": "2026-11-30",
+      "lastSourceRead": "2026-11-30",
       "lastOutcome": "changes_found",
-      "lastSummary": "Westminster City Council now publishes the Neighbourhood Sports Club programme as the current free or low-cost community activity route for people who live, work or study in the borough. The page includes a current November 2026 programme and says most sessions do not require advance booking.",
+      "lastSummary": "ActiveWestminster’s council timetable identifies Everyone Active sessions within the wider Neighbourhood Sports Club programme, including keep fit at community venues. Booking, age groups, cost and places should be checked for the chosen session.",
       "checkedFields": [
         "name",
         "description",
@@ -1930,20 +1931,18 @@
     "brent-our-parks-library-yoga": {
       "name": "Our Parks — Willesden Library yoga",
       "area": "brent",
-      "fingerprint": "c5e777c61dcee2d8435ef356f86f6a20e080b47e93e5723ead48a7552732398b",
-      "lastAttempt": "2026-11-24",
-      "lastRegularAttempt": "2026-11-24",
+      "fingerprint": "3b7c2b03731fba0a96baa43dbab520cbe0728aa6e77a0a04935c592edf64f2b8",
+      "lastAttempt": "2026-11-30",
+      "lastRegularAttempt": "2026-11-30",
       "lastSourceRead": null,
       "lastOutcome": "unable_to_verify",
-      "lastSummary": "Official indexed results show an Our Parks Willesden Library yoga listing with sessions dated in November 2026, but the saved resource page returned 404 and a stable readable programme page could not be established. No conclusion was drawn about closure, fees or current access.",
+      "lastSummary": "An NHS GP practice still describes free adult library yoga and points to the Brent event page. The saved Our Parks route and the linked council event page could not be confirmed as current booking routes. No closure is established.",
       "checkedFields": [
-        "name",
-        "description",
-        "url"
+        "name"
       ],
-      "consecutiveFailures": 1,
+      "consecutiveFailures": 2,
       "retryCount": 0,
-      "nextRetry": "2026-11-25"
+      "nextRetry": "2026-12-01"
     },
     "milton-keynes-moon-stars-yoga": {
       "name": "Moon and Stars Yoga — Stony Stratford",
@@ -1969,21 +1968,18 @@
     "harrow-discovered-5b9ab492f902": {
       "name": "Sangam Advice Centre — legal advice",
       "area": "harrow",
-      "fingerprint": "766911980da0fcd2996cd66b10a56ce1e046c21f27c8544a3af8e8b08ddad63d",
-      "lastAttempt": "2026-11-24",
-      "lastRegularAttempt": "2026-11-24",
+      "fingerprint": "b9cff95cb5c643e08bc81ae2c8d86413009f02f888eb1c5ff17f88c9c3ed2b07",
+      "lastAttempt": "2026-11-30",
+      "lastRegularAttempt": "2026-11-30",
       "lastSourceRead": null,
       "lastOutcome": "unable_to_verify",
-      "lastSummary": "Sangam Foundation’s current site confirms the organisation and contact route, but does not establish that the directory’s named legal-advice offer is operating. Its current project page describes pro-bono legal advice as something to offer when a project is fully launched, while the saved NHS profile returns 404. No closure was inferred.",
+      "lastSummary": "Sangam Foundation’s projects page describes a future legal-advice component of Project Maitri. The earlier NHS entry was found in the index but its full page was unavailable. Neither establishes whether the previously advertised advice is operating today.",
       "checkedFields": [
-        "name",
-        "description",
-        "access",
-        "url"
+        "name"
       ],
-      "consecutiveFailures": 1,
+      "consecutiveFailures": 2,
       "retryCount": 0,
-      "nextRetry": "2026-11-25"
+      "nextRetry": "2026-12-01"
     }
   },
   "days": {
@@ -2121,6 +2117,17 @@
         "brent-our-parks-library-yoga",
         "milton-keynes-moon-stars-yoga",
         "harrow-discovered-5b9ab492f902"
+      ],
+      "retry": []
+    },
+    "2026-11-30": {
+      "regular": [
+        "camden-adult-social-care",
+        "harrow-sangat-activities",
+        "westminster-community-fitness",
+        "brent-our-parks-library-yoga",
+        "harrow-discovered-5b9ab492f902",
+        "surrey-liaise-womens-centre"
       ],
       "retry": []
     }
@@ -2646,15 +2653,15 @@
       "field": "name",
       "currentValue": "Sangat Advice Centre — community activities",
       "proposedValue": "Sangam Foundation — community activities",
-      "reason": "The current provider identifies itself as Sangam Foundation.",
+      "reason": "The activities page identifies the provider as Sangam Foundation.",
       "sourceUrl": "https://sangamfoundation.org.uk/activites/",
       "evidence": "The current activities page is branded Sangam Foundation and presents activities at the Sangam Centre.",
       "priority": "normal",
       "key": "f871181856ac1edc798dbc27856ae1c182bed3351b1b3fee9ccda79b34fd8d2c",
       "status": "open",
       "firstSeen": "2026-11-24",
-      "lastSeen": "2026-11-24",
-      "occurrences": 1
+      "lastSeen": "2026-11-30",
+      "occurrences": 2
     },
     {
       "kind": "change",
@@ -2718,15 +2725,15 @@
       "field": "phone",
       "currentValue": "",
       "proposedValue": "020 8952 7062",
-      "reason": "The provider publishes this centre telephone number on the activities page.",
+      "reason": "This is the centre’s published registration contact.",
       "sourceUrl": "https://sangamfoundation.org.uk/activites/",
       "evidence": "The activities page provides 020 8952 7062 as the contact telephone number.",
       "priority": "normal",
       "key": "7be595c3e9b64c756739b06090dc4d708a635126da60c7fe5184ef1e8e2565ed",
       "status": "open",
       "firstSeen": "2026-11-24",
-      "lastSeen": "2026-11-24",
-      "occurrences": 1
+      "lastSeen": "2026-11-30",
+      "occurrences": 2
     },
     {
       "kind": "change",
@@ -2736,15 +2743,15 @@
       "field": "url",
       "currentValue": "https://www.sangat.org.uk/Activities.html",
       "proposedValue": "https://sangamfoundation.org.uk/activites/",
-      "reason": "The old Sangat address is not the current provider route; the Sangam Foundation activities page is readable and current.",
+      "reason": "This site has the provider’s current activities and joining information.",
       "sourceUrl": "https://sangamfoundation.org.uk/activites/",
       "evidence": "The current provider page directly presents the named activities and joining details.",
       "priority": "normal",
       "key": "5a09614d7bd8b032e7c3a5e64e7d976b2cf93beb81db74d107dbb5bf753b10ce",
       "status": "open",
       "firstSeen": "2026-11-24",
-      "lastSeen": "2026-11-24",
-      "occurrences": 1
+      "lastSeen": "2026-11-30",
+      "occurrences": 2
     },
     {
       "kind": "change",
@@ -2844,29 +2851,29 @@
       "field": "url",
       "currentValue": "https://www.everyoneactive.com/centre/westminster-community-outreach/",
       "proposedValue": "https://active.westminster.gov.uk/neighbourhood-sports-club-programme/",
-      "reason": "The old Everyone Active outreach route was unavailable; the council page is the current readable programme route.",
+      "reason": "The council’s timetable provides a readable, current route to these activities.",
       "sourceUrl": "https://active.westminster.gov.uk/neighbourhood-sports-club-programme/",
       "evidence": "The council page presents a current dated programme and links or contact information for its sessions.",
       "priority": "normal",
       "key": "154b442208d460b23738fab0562b0211143f88fdf06d4cae9500d78f13c3bca7",
       "status": "open",
       "firstSeen": "2026-11-24",
-      "lastSeen": "2026-11-24",
-      "occurrences": 1
+      "lastSeen": "2026-11-30",
+      "occurrences": 2
     },
     {
       "kind": "verification",
       "resourceId": "brent-our-parks-library-yoga",
       "name": "Our Parks — Willesden Library yoga",
       "area": "brent",
-      "reason": "The named offer appears in current official indexed material, but the saved direct route is 404 and no stable readable page confirmed current joining, cost or access information.",
+      "reason": "Current sessions, booking and price could not be confirmed from a current provider or booking page. The accessible practice material may describe an earlier offer.",
       "sourceUrl": "https://ourparks.org.uk/borough/willesden-library",
       "priority": "normal",
       "key": "e2fcc22f5218926573d465d5baf69f537a71854520f6edeb1ca3034b54fb0825",
       "status": "open",
       "firstSeen": "2026-11-24",
-      "lastSeen": "2026-11-24",
-      "occurrences": 1
+      "lastSeen": "2026-11-30",
+      "occurrences": 2
     },
     {
       "kind": "change",
@@ -2881,10 +2888,11 @@
       "evidence": "The current page publishes the venue as The Cross and Stable Church, Milton Keynes MK14 7RZ.",
       "priority": "normal",
       "key": "bb1df49012d70884015bc3776d98c655b4b0f3f0bdd4b403d3ae6a4168ba4009",
-      "status": "open",
+      "status": "superseded",
       "firstSeen": "2026-11-24",
       "lastSeen": "2026-11-24",
-      "occurrences": 1
+      "occurrences": 1,
+      "closedOn": "2026-11-30"
     },
     {
       "kind": "change",
@@ -2899,10 +2907,11 @@
       "evidence": "The provider describes candle-lit Vinyasa with mindful movement, stretching, breathwork and relaxation and says beginners are welcome.",
       "priority": "normal",
       "key": "098338716933bf5602f7f52d712cab8e5fb560af8cac7726ba0d9bf738b87fac",
-      "status": "open",
+      "status": "superseded",
       "firstSeen": "2026-11-24",
       "lastSeen": "2026-11-24",
-      "occurrences": 1
+      "occurrences": 1,
+      "closedOn": "2026-11-30"
     },
     {
       "kind": "change",
@@ -2917,10 +2926,11 @@
       "evidence": "The page advertises the Monday 7pm class and provides the current route for selecting the session option.",
       "priority": "normal",
       "key": "98da190a64bf1fde50cada79349c904011e17f3f870c87e1af72c7fd9141ba27",
-      "status": "open",
+      "status": "superseded",
       "firstSeen": "2026-11-24",
       "lastSeen": "2026-11-24",
-      "occurrences": 1
+      "occurrences": 1,
+      "closedOn": "2026-11-30"
     },
     {
       "kind": "change",
@@ -2935,10 +2945,11 @@
       "evidence": "The provider lists £10 for one class or £30 for four consecutive classes and describes aromatherapy and candlelight.",
       "priority": "normal",
       "key": "e46c304f6139076ca42244adff25a859e30a4631b05c84f7a772d771c690844f",
-      "status": "open",
+      "status": "superseded",
       "firstSeen": "2026-11-24",
       "lastSeen": "2026-11-24",
-      "occurrences": 1
+      "occurrences": 1,
+      "closedOn": "2026-11-30"
     },
     {
       "kind": "change",
@@ -2953,23 +2964,200 @@
       "evidence": "The current page contains the active class description, schedule, venue and prices.",
       "priority": "normal",
       "key": "33477a12cd44222b82911ff34bc64c7532a2d0028216ab5ee6b76aac9d5225fe",
-      "status": "open",
+      "status": "superseded",
       "firstSeen": "2026-11-24",
       "lastSeen": "2026-11-24",
-      "occurrences": 1
+      "occurrences": 1,
+      "closedOn": "2026-11-30"
     },
     {
       "kind": "verification",
       "resourceId": "harrow-discovered-5b9ab492f902",
       "name": "Sangam Advice Centre — legal advice",
       "area": "harrow",
-      "reason": "Current primary pages do not confirm that the named legal-advice service, eligibility and free access arrangements are operating; the saved NHS profile is unavailable and the provider refers to future launch.",
+      "reason": "The current legal-advice offer, eligibility, fees and access route remain unconfirmed. Do not infer closure from the conflicting sources.",
       "sourceUrl": "https://www.nhs.uk/services/service-directory/sangam-centre/N10498810",
       "priority": "normal",
       "key": "813d4747d08397d2879a5b6549e8c56a70bef95452672133185e0f4c3236874b",
       "status": "open",
       "firstSeen": "2026-11-24",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
+      "occurrences": 2
+    },
+    {
+      "kind": "change",
+      "resourceId": "camden-adult-social-care",
+      "name": "Camden Adult Social Care",
+      "area": "camden",
+      "field": "access",
+      "currentValue": "Use the online contact form or call and say “Adult Social Care”.",
+      "proposedValue": "Use the online form linked on Camden Council’s page to ask for help for yourself or someone else. If you have difficulty using the form, need urgent support or are concerned about someone’s immediate safety, call and say “Adult Social Care”.",
+      "reason": "The council distinguishes routine online requests from phone support for specific circumstances.",
+      "evidence": "Camden links an online form for yourself or someone else and gives its phone number for difficulty completing the form, urgent support or immediate safety concerns.",
+      "sourceUrl": "https://www.camden.gov.uk/how-adult-social-care-can-support-you",
+      "priority": "normal",
+      "key": "6e5c9dffbbe24ac619584e49542f47dbd9710947f860bc48ec92910e6a102d8d",
+      "status": "open",
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "occurrences": 1
+    },
+    {
+      "kind": "change",
+      "resourceId": "camden-adult-social-care",
+      "name": "Camden Adult Social Care",
+      "area": "camden",
+      "field": "url",
+      "currentValue": "https://camdencarechoices.camden.gov.uk/adult-social-care-services/contact-adult-social-care/",
+      "proposedValue": "https://www.camden.gov.uk/how-adult-social-care-can-support-you",
+      "reason": "The council’s readable page provides the form and phone guidance in one place.",
+      "evidence": "Camden links an online form for yourself or someone else and gives its phone number for difficulty completing the form, urgent support or immediate safety concerns.",
+      "sourceUrl": "https://www.camden.gov.uk/how-adult-social-care-can-support-you",
+      "priority": "normal",
+      "key": "7bb65a74db0f82daad2431fa90018956127b450f70f0e423a080224f182df02f",
+      "status": "open",
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "occurrences": 1
+    },
+    {
+      "kind": "change",
+      "resourceId": "harrow-sangat-activities",
+      "name": "Sangat Advice Centre — community activities",
+      "area": "harrow",
+      "field": "description",
+      "currentValue": "Community activities including yoga alongside an advice service.",
+      "proposedValue": "Community activities at the Sangam Centre in Burnt Oak, including gentle yoga, bridge, knitting and clubs for older adults.",
+      "reason": "The provider names these activities; this listing does not advertise the separate legal-advice offer.",
+      "evidence": "Sangam Foundation lists yoga, bridge, knitting and some clubs for older adults. It distinguishes activities for everyone from senior clubs and gives a phone and email route to register. Arrangements and published fees vary by activity.",
+      "sourceUrl": "https://sangamfoundation.org.uk/activites/",
+      "priority": "normal",
+      "key": "f0132c9de155bec0c0a2af5b944d6b40b49729b6aea835cd4a78ec2eb93b7ecd",
+      "status": "open",
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "occurrences": 1
+    },
+    {
+      "kind": "change",
+      "resourceId": "harrow-sangat-activities",
+      "name": "Sangat Advice Centre — community activities",
+      "area": "harrow",
+      "field": "who",
+      "currentValue": "People in Harrow’s Asian communities; ask about adult group availability.",
+      "proposedValue": "People looking for local community activities. Some clubs are for older adults or have separate joining arrangements.",
+      "reason": "The provider explicitly lists clubs for everyone and separate clubs for senior citizens.",
+      "evidence": "Sangam Foundation lists yoga, bridge, knitting and some clubs for older adults. It distinguishes activities for everyone from senior clubs and gives a phone and email route to register. Arrangements and published fees vary by activity.",
+      "sourceUrl": "https://sangamfoundation.org.uk/activites/",
+      "priority": "normal",
+      "key": "4a00ce180a7da5b4c76689251e6dfa853f1e887da32c11b40605551f4ab98ec0",
+      "status": "open",
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "occurrences": 1
+    },
+    {
+      "kind": "change",
+      "resourceId": "harrow-sangat-activities",
+      "name": "Sangat Advice Centre — community activities",
+      "area": "harrow",
+      "field": "access",
+      "currentValue": "Contact Sangat through its website to ask what is currently running.",
+      "proposedValue": "See the activities page, or contact Sangam by phone or email to ask about a club and sign up.",
+      "reason": "The current programme gives direct enquiries and registration routes.",
+      "evidence": "Sangam Foundation lists yoga, bridge, knitting and some clubs for older adults. It distinguishes activities for everyone from senior clubs and gives a phone and email route to register. Arrangements and published fees vary by activity.",
+      "sourceUrl": "https://sangamfoundation.org.uk/activites/",
+      "priority": "normal",
+      "key": "5c3ffd2083c8fd96adf6419b0dfdb011182e565c710cffa9ba1c15a76a7a2a59",
+      "status": "open",
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "occurrences": 1
+    },
+    {
+      "kind": "change",
+      "resourceId": "harrow-sangat-activities",
+      "name": "Sangat Advice Centre — community activities",
+      "area": "harrow",
+      "field": "check",
+      "currentValue": "Confirm current activities, costs, membership and booking before attending.",
+      "proposedValue": "Some activities need booking and others are drop-in. Check the timetable, costs and any membership or access arrangements before attending.",
+      "reason": "The page gives different schedules and membership or fee arrangements.",
+      "evidence": "Sangam Foundation lists yoga, bridge, knitting and some clubs for older adults. It distinguishes activities for everyone from senior clubs and gives a phone and email route to register. Arrangements and published fees vary by activity.",
+      "sourceUrl": "https://sangamfoundation.org.uk/activites/",
+      "priority": "normal",
+      "key": "0b700ef7ed4018ec1bc9b39909efbf48dd737b60e87677ceed423a508eb10f95",
+      "status": "open",
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "occurrences": 1
+    },
+    {
+      "kind": "change",
+      "resourceId": "westminster-community-fitness",
+      "name": "Everyone Active — Westminster community fitness",
+      "area": "westminster",
+      "field": "who",
+      "currentValue": "Adults looking for exercise near home in Westminster.",
+      "proposedValue": "People who live, work or study in Westminster. Age and audience criteria differ by session.",
+      "reason": "The current programme gives this general scope and lists session-specific groups.",
+      "evidence": "The council’s programme page lists Everyone Active by name in current timetable rows. The programme is for people living, working or studying in Westminster, offers free or low-cost sessions and gives session-specific age and audience information.",
+      "sourceUrl": "https://active.westminster.gov.uk/neighbourhood-sports-club-programme/",
+      "priority": "normal",
+      "key": "3a4e749747d633a4499454989644961965a5888a1fa9bdebde48e15a8f0a0baa",
+      "status": "open",
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "occurrences": 1
+    },
+    {
+      "kind": "change",
+      "resourceId": "westminster-community-fitness",
+      "name": "Everyone Active — Westminster community fitness",
+      "area": "westminster",
+      "field": "access",
+      "currentValue": "Use the community timetable to choose a class and ask the provider how to book.",
+      "proposedValue": "Find an Everyone Active session in the ActiveWestminster timetable. Check whether booking is needed for that session.",
+      "reason": "The council gives provider and target-group information in a single current programme table.",
+      "evidence": "The council’s programme page lists Everyone Active by name in current timetable rows. The programme is for people living, working or studying in Westminster, offers free or low-cost sessions and gives session-specific age and audience information.",
+      "sourceUrl": "https://active.westminster.gov.uk/neighbourhood-sports-club-programme/",
+      "priority": "normal",
+      "key": "7ff0ad59c3a767ceec861b59504f9ccd1cb45292d8ae18f7d526df5ff5a145cb",
+      "status": "open",
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "occurrences": 1
+    },
+    {
+      "kind": "change",
+      "resourceId": "westminster-community-fitness",
+      "name": "Everyone Active — Westminster community fitness",
+      "area": "westminster",
+      "field": "check",
+      "currentValue": "Check the current venue, age or eligibility rules, fees and concessions for the class you choose.",
+      "proposedValue": "The programme includes free or low-cost sessions. Check the timetable, venue, age or audience criteria, any fee and booking details for the activity you choose.",
+      "reason": "The overall programme is free or low-cost, but practical details depend on the chosen session.",
+      "evidence": "The council’s programme page lists Everyone Active by name in current timetable rows. The programme is for people living, working or studying in Westminster, offers free or low-cost sessions and gives session-specific age and audience information.",
+      "sourceUrl": "https://active.westminster.gov.uk/neighbourhood-sports-club-programme/",
+      "priority": "normal",
+      "key": "91edc29621bd78bb88eb296b81cb350e7d59b17d59610c34e4aca224da1b1fce",
+      "status": "open",
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "occurrences": 1
+    },
+    {
+      "kind": "verification",
+      "resourceId": "surrey-liaise-womens-centre",
+      "name": "Liaise Women’s Centre — Woking",
+      "area": "surrey",
+      "reason": "No readable current service page confirmed Liaise sessions, joining arrangements, costs or availability.",
+      "sourceUrl": "https://communitymarketplace.surreycc.gov.uk/organisation-profile/829",
+      "priority": "normal",
+      "key": "e5e49d3eac70d681dae9dc74f5335784dba654de715d6818f47a5d7b3028d47d",
+      "status": "open",
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
       "occurrences": 1
     }
   ]

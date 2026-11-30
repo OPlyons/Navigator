@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-11-24",
+  "updatedOn": "2026-11-30",
   "sourceSnapshot": {
     "url": "https://trello.com/b/qVjC7adv",
     "publisher": "Centre for ADHD & Autism Support (CAAS)",
@@ -10,8 +10,8 @@
     "publishedOutboundLinksReviewed": 375
   },
   "board": {
-    "lastComparedOn": "2026-11-24",
-    "status": "published_snapshot_baseline",
+    "lastComparedOn": "2026-11-30",
+    "status": "active_cards_compared",
     "activePublishedCardIds": [
       "0IRkC4Om",
       "0KRUNySZ",
@@ -324,9 +324,67 @@
       "yYGiR3Zf",
       "ynV2ApqQ"
     ],
-    "newlyAddedCards": [],
+    "newlyAddedCards": [
+      {
+        "cardId": "dQ3KCyvv",
+        "title": "My Autism Passport — ASD Helping Hands",
+        "topic": "apps",
+        "status": "verified_awaiting_publication",
+        "sourceCardUrl": "https://trello.com/c/dQ3KCyvv",
+        "checkedOn": "2026-11-30",
+        "sourceUrls": [
+          "https://www.asdhelpinghands.org.uk/supporting-you/my-autism-passport/",
+          "https://play.google.com/store/apps/details?id=uk.org.asdhelpinghands.myautismpassport"
+        ],
+        "evidence": "The Apps card links to ASD Helping Hands. The provider describes the free app and its passport, communication and preparation tools, and lists iOS as coming soon. The developer’s Google Play listing provides the current Android route. No app privacy or clinical effectiveness claims were independently verified."
+      }
+    ],
     "archivedCards": [],
-    "evidence": "Initial board baseline inherited from the collection snapshot published and checked on this date."
+    "evidence": "Initial board baseline inherited from the collection snapshot published and checked on this date.",
+    "boardLastActivity": "2026-11-26T11:37:37.486Z",
+    "activeCardCount": 338,
+    "ignoredNavigationCardIds": [
+      "22JDChRf",
+      "2gr3pZM6",
+      "4MaEpyj4",
+      "9adp7JAs",
+      "L3WROWGU",
+      "NHkaYHvb",
+      "O9zIxkAo",
+      "PKsvZHn5",
+      "QM1YKgUZ",
+      "X9fU39c2",
+      "bHprL4bS",
+      "bIO4b9O7",
+      "bPG0NLlz",
+      "dE0lD1Xa",
+      "e15wV2P3",
+      "ej7Nz0MW",
+      "g9UjwzmS",
+      "omTXR283",
+      "pkUuzARB",
+      "rB18omRg",
+      "tY9MSxOK",
+      "uic6X6l8",
+      "wY3Zd58x",
+      "wim5ktR5",
+      "wrr5DchB",
+      "y7aZp4U0",
+      "yRiF68Ii"
+    ],
+    "comparisons": [
+      {
+        "day": "2026-11-30",
+        "activeCards": 338,
+        "publishedCards": 310,
+        "unseenCards": 28,
+        "ignoredNavigationCards": 27,
+        "newResourceCards": [
+          "dQ3KCyvv"
+        ],
+        "missingPublishedCards": []
+      }
+    ]
   },
   "resources": {
     "0IRkC4Om": {

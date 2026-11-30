@@ -1,9 +1,9 @@
 # Directory review queue
 
-Updated: 2026-11-24. 958 of 958 listings attempted in the last 28 days.
-957 listings had provider or official source content read in that period.
-Last recorded run: 2026-11-24.
-1 listings are overdue for a source check. Routine capacity: 1344 per 28 days.
+Updated: 2026-11-30. 962 of 962 listings attempted in the last 28 days.
+960 listings had provider or official source content read in that period.
+Last recorded run: 2026-11-30.
+2 listings are overdue for a source check. Routine capacity: 1344 per 28 days.
 
 Automated source checks do not confirm availability. Evidence-backed factual updates and actual source-check dates are published through the normal quality checks; ambiguous findings stay here.
 
@@ -17,6 +17,24 @@ Field: **access**
 - Evidence summary: The council directs requests to the online form and gives the contact number for form difficulties, urgent needs or immediate safety concerns.
 - Source: <https://camdencarechoices.camden.gov.uk/adult-social-care-services/contact-adult-social-care/>
 - First found: 2026-11-09; last seen: 2026-11-24.
+
+### Camden Adult Social Care — camden
+Field: **access**
+- Current: Use the online contact form or call and say “Adult Social Care”.
+- Suggested: Use the online form linked on Camden Council’s page to ask for help for yourself or someone else. If you have difficulty using the form, need urgent support or are concerned about someone’s immediate safety, call and say “Adult Social Care”.
+- Why: The council distinguishes routine online requests from phone support for specific circumstances.
+- Evidence summary: Camden links an online form for yourself or someone else and gives its phone number for difficulty completing the form, urgent support or immediate safety concerns.
+- Source: <https://www.camden.gov.uk/how-adult-social-care-can-support-you>
+- First found: 2026-11-30; last seen: 2026-11-30.
+
+### Camden Adult Social Care — camden
+Field: **url**
+- Current: https://camdencarechoices.camden.gov.uk/adult-social-care-services/contact-adult-social-care/
+- Suggested: https://www.camden.gov.uk/how-adult-social-care-can-support-you
+- Why: The council’s readable page provides the form and phone guidance in one place.
+- Evidence summary: Camden links an online form for yourself or someone else and gives its phone number for difficulty completing the form, urgent support or immediate safety concerns.
+- Source: <https://www.camden.gov.uk/how-adult-social-care-can-support-you>
+- First found: 2026-11-30; last seen: 2026-11-30.
 
 ### Everyone Active — Westminster community fitness — westminster
 Field: **name**
@@ -67,64 +85,46 @@ Field: **check**
 Field: **url**
 - Current: https://www.everyoneactive.com/centre/westminster-community-outreach/
 - Suggested: https://active.westminster.gov.uk/neighbourhood-sports-club-programme/
-- Why: The old Everyone Active outreach route was unavailable; the council page is the current readable programme route.
+- Why: The council’s timetable provides a readable, current route to these activities.
 - Evidence summary: The council page presents a current dated programme and links or contact information for its sessions.
 - Source: <https://active.westminster.gov.uk/neighbourhood-sports-club-programme/>
-- First found: 2026-11-24; last seen: 2026-11-24.
+- First found: 2026-11-24; last seen: 2026-11-30.
 
-### Moon and Stars Yoga — Stony Stratford — milton-keynes
-Field: **name**
-- Current: Moon and Stars Yoga — Stony Stratford
-- Suggested: Moon and Stars Yoga — Milton Keynes
-- Why: The current class is advertised at The Cross and Stable Church in Milton Keynes rather than on the old Stony Stratford route.
-- Evidence summary: The current page publishes the venue as The Cross and Stable Church, Milton Keynes MK14 7RZ.
-- Source: <https://www.moonandstarsyoga.co.uk/experiences/yoga-classes/>
-- First found: 2026-11-24; last seen: 2026-11-24.
+### Everyone Active — Westminster community fitness — westminster
+Field: **who**
+- Current: Adults looking for exercise near home in Westminster.
+- Suggested: People who live, work or study in Westminster. Age and audience criteria differ by session.
+- Why: The current programme gives this general scope and lists session-specific groups.
+- Evidence summary: The council’s programme page lists Everyone Active by name in current timetable rows. The programme is for people living, working or studying in Westminster, offers free or low-cost sessions and gives session-specific age and audience information.
+- Source: <https://active.westminster.gov.uk/neighbourhood-sports-club-programme/>
+- First found: 2026-11-30; last seen: 2026-11-30.
 
-### Moon and Stars Yoga — Stony Stratford — milton-keynes
-Field: **description**
-- Current: Group Vinyasa and restorative yoga, including beginner-friendly sessions in Stony Stratford.
-- Suggested: Beginner-friendly candle-lit Vinyasa yoga with mindful movement, stretching, breathwork and relaxation.
-- Why: The current provider page describes this specific class format and no longer presents the saved Stony Stratford description.
-- Evidence summary: The provider describes candle-lit Vinyasa with mindful movement, stretching, breathwork and relaxation and says beginners are welcome.
-- Source: <https://www.moonandstarsyoga.co.uk/experiences/yoga-classes/>
-- First found: 2026-11-24; last seen: 2026-11-24.
-
-### Moon and Stars Yoga — Stony Stratford — milton-keynes
+### Everyone Active — Westminster community fitness — westminster
 Field: **access**
-- Current: Use the yoga lessons page or contact the teacher to book and confirm the current venue.
-- Suggested: Use the current yoga classes page to book a Monday evening session.
-- Why: The provider now supplies a current class page with the Monday schedule and booking route.
-- Evidence summary: The page advertises the Monday 7pm class and provides the current route for selecting the session option.
-- Source: <https://www.moonandstarsyoga.co.uk/experiences/yoga-classes/>
-- First found: 2026-11-24; last seen: 2026-11-24.
+- Current: Use the community timetable to choose a class and ask the provider how to book.
+- Suggested: Find an Everyone Active session in the ActiveWestminster timetable. Check whether booking is needed for that session.
+- Why: The council gives provider and target-group information in a single current programme table.
+- Evidence summary: The council’s programme page lists Everyone Active by name in current timetable rows. The programme is for people living, working or studying in Westminster, offers free or low-cost sessions and gives session-specific age and audience information.
+- Source: <https://active.westminster.gov.uk/neighbourhood-sports-club-programme/>
+- First found: 2026-11-30; last seen: 2026-11-30.
 
-### Moon and Stars Yoga — Stony Stratford — milton-keynes
+### Everyone Active — Westminster community fitness — westminster
 Field: **check**
-- Current: Paid classes. Confirm price, timetable and suitability before booking; sessions may use scented oils and candles.
-- Suggested: £10 pay as you go or £30 for four consecutive lessons. Sessions use aromatherapy and candlelight; confirm the current timetable, suitability and access before booking.
-- Why: The current provider page publishes the two price options and sensory features.
-- Evidence summary: The provider lists £10 for one class or £30 for four consecutive classes and describes aromatherapy and candlelight.
-- Source: <https://www.moonandstarsyoga.co.uk/experiences/yoga-classes/>
-- First found: 2026-11-24; last seen: 2026-11-24.
-
-### Moon and Stars Yoga — Stony Stratford — milton-keynes
-Field: **url**
-- Current: https://www.moonandstarsyoga.co.uk/yoga-lessons/
-- Suggested: https://www.moonandstarsyoga.co.uk/experiences/yoga-classes/
-- Why: The old lessons URL returned 404; this is the current readable provider class page.
-- Evidence summary: The current page contains the active class description, schedule, venue and prices.
-- Source: <https://www.moonandstarsyoga.co.uk/experiences/yoga-classes/>
-- First found: 2026-11-24; last seen: 2026-11-24.
+- Current: Check the current venue, age or eligibility rules, fees and concessions for the class you choose.
+- Suggested: The programme includes free or low-cost sessions. Check the timetable, venue, age or audience criteria, any fee and booking details for the activity you choose.
+- Why: The overall programme is free or low-cost, but practical details depend on the chosen session.
+- Evidence summary: The council’s programme page lists Everyone Active by name in current timetable rows. The programme is for people living, working or studying in Westminster, offers free or low-cost sessions and gives session-specific age and audience information.
+- Source: <https://active.westminster.gov.uk/neighbourhood-sports-club-programme/>
+- First found: 2026-11-30; last seen: 2026-11-30.
 
 ### Sangat Advice Centre — community activities — harrow
 Field: **name**
 - Current: Sangat Advice Centre — community activities
 - Suggested: Sangam Foundation — community activities
-- Why: The current provider identifies itself as Sangam Foundation.
+- Why: The activities page identifies the provider as Sangam Foundation.
 - Evidence summary: The current activities page is branded Sangam Foundation and presents activities at the Sangam Centre.
 - Source: <https://sangamfoundation.org.uk/activites/>
-- First found: 2026-11-24; last seen: 2026-11-24.
+- First found: 2026-11-24; last seen: 2026-11-30.
 
 ### Sangat Advice Centre — community activities — harrow
 Field: **description**
@@ -157,23 +157,59 @@ Field: **check**
 Field: **phone**
 - Current: 
 - Suggested: 020 8952 7062
-- Why: The provider publishes this centre telephone number on the activities page.
+- Why: This is the centre’s published registration contact.
 - Evidence summary: The activities page provides 020 8952 7062 as the contact telephone number.
 - Source: <https://sangamfoundation.org.uk/activites/>
-- First found: 2026-11-24; last seen: 2026-11-24.
+- First found: 2026-11-24; last seen: 2026-11-30.
 
 ### Sangat Advice Centre — community activities — harrow
 Field: **url**
 - Current: https://www.sangat.org.uk/Activities.html
 - Suggested: https://sangamfoundation.org.uk/activites/
-- Why: The old Sangat address is not the current provider route; the Sangam Foundation activities page is readable and current.
+- Why: This site has the provider’s current activities and joining information.
 - Evidence summary: The current provider page directly presents the named activities and joining details.
 - Source: <https://sangamfoundation.org.uk/activites/>
-- First found: 2026-11-24; last seen: 2026-11-24.
+- First found: 2026-11-24; last seen: 2026-11-30.
+
+### Sangat Advice Centre — community activities — harrow
+Field: **description**
+- Current: Community activities including yoga alongside an advice service.
+- Suggested: Community activities at the Sangam Centre in Burnt Oak, including gentle yoga, bridge, knitting and clubs for older adults.
+- Why: The provider names these activities; this listing does not advertise the separate legal-advice offer.
+- Evidence summary: Sangam Foundation lists yoga, bridge, knitting and some clubs for older adults. It distinguishes activities for everyone from senior clubs and gives a phone and email route to register. Arrangements and published fees vary by activity.
+- Source: <https://sangamfoundation.org.uk/activites/>
+- First found: 2026-11-30; last seen: 2026-11-30.
+
+### Sangat Advice Centre — community activities — harrow
+Field: **who**
+- Current: People in Harrow’s Asian communities; ask about adult group availability.
+- Suggested: People looking for local community activities. Some clubs are for older adults or have separate joining arrangements.
+- Why: The provider explicitly lists clubs for everyone and separate clubs for senior citizens.
+- Evidence summary: Sangam Foundation lists yoga, bridge, knitting and some clubs for older adults. It distinguishes activities for everyone from senior clubs and gives a phone and email route to register. Arrangements and published fees vary by activity.
+- Source: <https://sangamfoundation.org.uk/activites/>
+- First found: 2026-11-30; last seen: 2026-11-30.
+
+### Sangat Advice Centre — community activities — harrow
+Field: **access**
+- Current: Contact Sangat through its website to ask what is currently running.
+- Suggested: See the activities page, or contact Sangam by phone or email to ask about a club and sign up.
+- Why: The current programme gives direct enquiries and registration routes.
+- Evidence summary: Sangam Foundation lists yoga, bridge, knitting and some clubs for older adults. It distinguishes activities for everyone from senior clubs and gives a phone and email route to register. Arrangements and published fees vary by activity.
+- Source: <https://sangamfoundation.org.uk/activites/>
+- First found: 2026-11-30; last seen: 2026-11-30.
+
+### Sangat Advice Centre — community activities — harrow
+Field: **check**
+- Current: Confirm current activities, costs, membership and booking before attending.
+- Suggested: Some activities need booking and others are drop-in. Check the timetable, costs and any membership or access arrangements before attending.
+- Why: The page gives different schedules and membership or fee arrangements.
+- Evidence summary: Sangam Foundation lists yoga, bridge, knitting and some clubs for older adults. It distinguishes activities for everyone from senior clubs and gives a phone and email route to register. Arrangements and published fees vary by activity.
+- Source: <https://sangamfoundation.org.uk/activites/>
+- First found: 2026-11-30; last seen: 2026-11-30.
 
 
 ## Could not verify
 
-- **Our Parks — Willesden Library yoga** (brent): The named offer appears in current official indexed material, but the saved direct route is 404 and no stable readable page confirmed current joining, cost or access information. [Source](<https://ourparks.org.uk/borough/willesden-library>). Last attempt: 2026-11-24.
-- **Sangam Advice Centre — legal advice** (harrow): Current primary pages do not confirm that the named legal-advice service, eligibility and free access arrangements are operating; the saved NHS profile is unavailable and the provider refers to future launch. [Source](<https://www.nhs.uk/services/service-directory/sangam-centre/N10498810>). Last attempt: 2026-11-24.
-- **Liaise Women’s Centre — Woking** (surrey): Latest published attempt could not confirm this named programme. [Source](<https://communitymarketplace.surreycc.gov.uk/organisation-profile/829>). Last attempt: 2026-11-24.
+- **Our Parks — Willesden Library yoga** (brent): Current sessions, booking and price could not be confirmed from a current provider or booking page. The accessible practice material may describe an earlier offer. [Source](<https://ourparks.org.uk/borough/willesden-library>). Last attempt: 2026-11-30.
+- **Sangam Advice Centre — legal advice** (harrow): The current legal-advice offer, eligibility, fees and access route remain unconfirmed. Do not infer closure from the conflicting sources. [Source](<https://www.nhs.uk/services/service-directory/sangam-centre/N10498810>). Last attempt: 2026-11-30.
+- **Liaise Women’s Centre — Woking** (surrey): No readable current service page confirmed Liaise sessions, joining arrangements, costs or availability. [Source](<https://communitymarketplace.surreycc.gov.uk/organisation-profile/829>). Last attempt: 2026-11-30.
