@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "kind": "source_reviews",
+  "sourceDay": "2026-11-30",
+  "applied": [
+    {
+      "id": "camden-adult-social-care",
+      "checkedOn": "2026-11-30",
+      "fields": [
+        "access",
+        "url"
+      ],
+      "beforeFingerprint": "346ae2dbdbd726813beff1af568b914211a4be8aad94f9e453dccbc1868c0049",
+      "afterFingerprint": "671079c1b151a57ed6180947837a0960b475a0d9ea211c5d6cf2cde58972e8ad"
+    },
+    {
+      "id": "harrow-sangat-activities",
+      "checkedOn": "2026-11-30",
+      "fields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "beforeFingerprint": "4135728b92386355f1b99518f2e7666de01b2340aa59e8dfc890206a314723d7",
+      "afterFingerprint": "c369e13e75600e6537cb95f49bbf861bbf27fa0df3e033e82b88bbb075d4642e"
+    },
+    {
+      "id": "westminster-community-fitness",
+      "checkedOn": "2026-11-30",
+      "fields": [
+        "who",
+        "access",
+        "check",
+        "url"
+      ],
+      "beforeFingerprint": "2e368313a7ac5859b0e979b7eb607394401d28a0bb2f68e773ebe86bc6f843db",
+      "afterFingerprint": "04fd79628a5b1071317a7df06589246517cc54a37b6adea57cca608179f40e15"
+    }
+  ],
+  "skipped": [
+    {
+      "id": "brent-our-parks-library-yoga",
+      "reason": "No reliable source check; date unchanged"
+    },
+    {
+      "id": "harrow-discovered-5b9ab492f902",
+      "reason": "No reliable source check; date unchanged"
+    },
+    {
+      "id": "surrey-liaise-womens-centre",
+      "reason": "No reliable source check; date unchanged"
+    }
+  ]
+}

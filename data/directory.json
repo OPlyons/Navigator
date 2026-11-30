@@ -5231,14 +5231,14 @@
     {
       "id": "harrow-sangat-activities",
       "directoryId": "harrow",
-      "name": "Sangat Advice Centre — community activities",
+      "name": "Sangam Foundation — community activities",
       "category": "Culture, identity and belonging",
-      "description": "Community activities including yoga alongside an advice service.",
-      "who": "People in Harrow’s Asian communities; ask about adult group availability.",
-      "access": "Contact Sangat through its website to ask what is currently running.",
-      "check": "Confirm current activities, costs, membership and booking before attending.",
-      "url": "https://www.sangat.org.uk/Activities.html",
-      "phone": "",
+      "description": "Community activities at the Sangam Centre in Burnt Oak, including gentle yoga, bridge, knitting and clubs for older adults.",
+      "who": "People looking for local community activities. Some clubs are for older adults or have separate joining arrangements.",
+      "access": "See the activities page, or contact Sangam by phone or email to ask about a club and sign up.",
+      "check": "Some activities need booking and others are drop-in. Check the timetable, costs and any membership or access arrangements before attending.",
+      "url": "https://sangamfoundation.org.uk/activites/",
+      "phone": "020 8952 7062",
       "picture": "community",
       "tags": [
         "Asian community",
@@ -5246,15 +5246,32 @@
         "social",
         "culture"
       ],
-      "lastChecked": "2026-10-25",
-      "nextReview": "2026-11-22",
+      "lastChecked": "2026-11-30",
+      "nextReview": "2026-12-28",
       "sourceUrl": "https://www.sangat.org.uk/Activities.html",
       "sourceOwner": "Sangat Advice Centre",
-      "verificationStatus": "Provider website checked",
+      "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [
         "culture-faith"
       ],
-      "lastUnconfirmedOn": "2026-11-26"
+      "lastUnconfirmedOn": "2026-11-26",
+      "sourceCheck": {
+        "date": "2026-11-30",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "phone",
+          "url"
+        ],
+        "notes": "Sangam Foundation’s activities page describes its clubs at the Sangam Centre in Burnt Oak and explains how to register. Fees and arrangements differ. Current places and accessibility were not confirmed. The separate legal-advice listing is still unconfirmed.",
+        "evidenceUrls": [
+          "https://sangamfoundation.org.uk/activites/"
+        ]
+      }
     },
     {
       "id": "harrow-kenton-swaminarayan-temple",
@@ -8714,10 +8731,10 @@
       "name": "Everyone Active — Westminster community fitness",
       "category": "Sport and movement",
       "description": "Fitness classes in community venues and local outdoor spaces.",
-      "who": "Adults looking for exercise near home in Westminster.",
-      "access": "Use the community timetable to choose a class and ask the provider how to book.",
-      "check": "Check the current venue, age or eligibility rules, fees and concessions for the class you choose.",
-      "url": "https://www.everyoneactive.com/centre/westminster-community-outreach/",
+      "who": "People who live, work or study in Westminster. Age and audience criteria differ by session.",
+      "access": "Find an Everyone Active session in the ActiveWestminster timetable. Check whether booking is needed for that session.",
+      "check": "The programme includes free or low-cost sessions. Check the timetable, venue, age or audience criteria, any fee and booking details for the activity you choose.",
+      "url": "https://active.westminster.gov.uk/neighbourhood-sports-club-programme/",
       "phone": "",
       "picture": "community",
       "tags": [
@@ -8726,24 +8743,26 @@
         "outdoors",
         "local venues"
       ],
-      "lastChecked": "2026-11-26",
-      "nextReview": "2026-12-24",
+      "lastChecked": "2026-11-30",
+      "nextReview": "2026-12-28",
       "sourceUrl": "https://www.everyoneactive.com/centre/westminster-community-outreach/",
       "sourceOwner": "Everyone Active",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-26",
+        "date": "2026-11-30",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
+          "who",
           "access",
+          "check",
           "url"
         ],
-        "notes": "Readable provider page confirms community classes at local indoor/outdoor venues, an enquiry route and timetable controls. Individual sessions, eligibility, cost and places were not confirmed.",
+        "notes": "ActiveWestminster’s council timetable identifies Everyone Active sessions within the wider Neighbourhood Sports Club programme, including keep fit at community venues. Booking, age groups, cost and places should be checked for the chosen session.",
         "evidenceUrls": [
-          "https://www.everyoneactive.com/centre/westminster-community-outreach/"
+          "https://active.westminster.gov.uk/neighbourhood-sports-club-programme/"
         ]
       }
     },
@@ -11011,9 +11030,9 @@
       "category": "Physical health and care",
       "description": "Ask about support with everyday living, care needs and staying independent at home.",
       "who": "Adults in Camden who may need care or support, and unpaid carers.",
-      "access": "Use the online contact form or call and say “Adult Social Care”.",
+      "access": "Use the online form linked on Camden Council’s page to ask for help for yourself or someone else. If you have difficulty using the form, need urgent support or are concerned about someone’s immediate safety, call and say “Adult Social Care”.",
       "check": "Ask about an assessment, eligibility and whether a financial assessment or charges apply.",
-      "url": "https://camdencarechoices.camden.gov.uk/adult-social-care-services/contact-adult-social-care/",
+      "url": "https://www.camden.gov.uk/how-adult-social-care-can-support-you",
       "phone": "020 7974 4444",
       "picture": "hospital",
       "tags": [
@@ -11022,8 +11041,8 @@
         "carers",
         "independence"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-11-30",
+      "nextReview": "2026-12-28",
       "sourceUrl": "https://camdencarechoices.camden.gov.uk/adult-social-care-services/contact-adult-social-care/",
       "sourceOwner": "Camden Council",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -11031,15 +11050,18 @@
         "carers"
       ],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "access",
+          "url",
+          "phone"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "Camden Council’s main adult social care page gives a regular online request route and a phone option for form difficulties or urgent support. The source does not guarantee an assessment outcome or state what an individual may pay.",
         "evidenceUrls": [
-          "https://camdencarechoices.camden.gov.uk/adult-social-care-services/contact-adult-social-care/"
+          "https://www.camden.gov.uk/how-adult-social-care-can-support-you"
         ]
       }
     },
@@ -39895,6 +39917,794 @@
         "notes": "Availability depends on advocate capacity. The page does not state waiting times or guarantee that every health or social-care issue will be accepted.",
         "evidenceUrls": [
           "https://www.advocacyproject.org.uk/service/kensington-chelsea-advocacy/"
+        ]
+      }
+    },
+    {
+      "id": "camden-discovered-dcd22999580d",
+      "directoryId": "camden",
+      "name": "North West London Law Centres — Camden",
+      "category": "Legal advice and rights",
+      "description": "Free and independent legal advice and representation covering employment, housing, welfare benefits, asylum and immigration law.",
+      "who": "People living, working or studying in Camden who need help in one of the law centre's advice areas.",
+      "access": "Use the online contact form on the provider website to ask for help.",
+      "check": "Contact the law centre first to confirm that it can take your issue and whether funding or other eligibility criteria apply.",
+      "coverage": "People living, working or studying in Camden and Brent; this listing records the Camden service.",
+      "url": "https://nwllc.org.uk/",
+      "sourceUrl": "https://nwllc.org.uk/",
+      "sourceOwner": "North West London Law Centres",
+      "phone": "",
+      "picture": "book",
+      "tags": [
+        "North West London Law Centres — Camden",
+        "Legal advice and rights"
+      ],
+      "audiences": [],
+      "lastChecked": "2026-11-30",
+      "nextReview": "2026-12-28",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-11-30",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "url",
+          "coverage"
+        ],
+        "notes": "The sources do not establish current capacity, waiting times, accessibility or the eligibility rules for each type of case. Contact the service before relying on help being available.",
+        "evidenceUrls": [
+          "https://nwllc.org.uk/"
+        ]
+      }
+    },
+    {
+      "id": "camden-discovered-f3078f55863d",
+      "directoryId": "camden",
+      "name": "Islington and Camden Young Carers service",
+      "category": "Carers and family",
+      "description": "Individual, group and whole-family support for young carers, including advice, peer support and help reducing the impact of caring responsibilities.",
+      "who": "Young people under 18 who live in Camden and have caring responsibilities.",
+      "access": "Call the service or email icyc@childrenssociety.org.uk to ask for information or support.",
+      "check": "Contact the service to confirm its current assessment process, availability and the support it can offer.",
+      "coverage": "Young carers under 18 living in Camden or Islington; this listing records the Camden route.",
+      "url": "https://www.childrenssociety.org.uk/information/young-people/well-being/services/islington-camden-young-carers",
+      "sourceUrl": "https://www.childrenssociety.org.uk/information/young-people/well-being/services/islington-camden-young-carers",
+      "sourceOwner": "The Children's Society",
+      "phone": "020 7841 4445",
+      "picture": "community",
+      "tags": [
+        "Islington and Camden Young Carers service",
+        "Carers and family"
+      ],
+      "audiences": [],
+      "lastChecked": "2026-11-30",
+      "nextReview": "2026-12-28",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-11-30",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "url",
+          "phone",
+          "coverage"
+        ],
+        "notes": "Costs, current capacity, waiting times and detailed referral or consent arrangements were not stated. The listing does not extend the under-18 provider criteria to young adult carers. Unrelated crisis-contact details on the source page are excluded and would require separate human checking before any publication.",
+        "evidenceUrls": [
+          "https://www.childrenssociety.org.uk/information/young-people/well-being/services/islington-camden-young-carers"
+        ]
+      }
+    },
+    {
+      "id": "hillingdon-discovered-2f4538f94752",
+      "directoryId": "hillingdon",
+      "name": "Hillingdon Domestic Abuse Advocacy Service",
+      "category": "Safety and abuse support",
+      "description": "Independent and confidential domestic-abuse advocacy, including telephone advice, risk assessment, safety planning and coordinated support.",
+      "who": "Hillingdon residents aged 16 or over affected by domestic abuse. The service also offers safety planning for clients’ children.",
+      "access": "Call 07874 620954 or email hdaas@hillingdon.gov.uk to ask for confidential help and advice.",
+      "check": "Use a safe device and contact method if possible. Ask the service to confirm its current response arrangements and the support available for your situation.",
+      "coverage": "Victims of domestic abuse living in Hillingdon",
+      "url": "https://pre.hillingdon.gov.uk/domestic-abuse/hillingdon-domestic-abuse-advocacy-service",
+      "sourceUrl": "https://pre.hillingdon.gov.uk/domestic-abuse/hillingdon-domestic-abuse-advocacy-service",
+      "sourceOwner": "Hillingdon Council",
+      "phone": "07874 620954",
+      "picture": "help",
+      "tags": [
+        "Hillingdon Domestic Abuse Advocacy Service",
+        "Safety and abuse support"
+      ],
+      "audiences": [],
+      "lastChecked": "2026-11-30",
+      "nextReview": "2026-12-28",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-11-30",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "url",
+          "phone",
+          "coverage"
+        ],
+        "notes": "Current capacity and waiting times are not established. Contact details follow the council service page; no immediate response or cost claim is made.",
+        "evidenceUrls": [
+          "https://pre.hillingdon.gov.uk/domestic-abuse/hillingdon-domestic-abuse-advocacy-service"
+        ]
+      }
+    },
+    {
+      "id": "islington-discovered-be60ce79b382",
+      "directoryId": "islington",
+      "name": "Arts on Estates — Islington creative activities",
+      "category": "Arts and creativity",
+      "description": "Creative activities including art, singing, crafts, knitting, pottery and printmaking through community centres, hubs and partner venues.",
+      "who": "Islington council estate residents who find mainstream arts difficult to access because of financial, health or social barriers.",
+      "access": "Email partnerships@islington.gov.uk to join the Community Partnerships mailing list and ask about upcoming activities.",
+      "check": "The programme is mostly free and activities change with demand. Confirm the current activity, venue, eligibility, accessibility and any charge before attending.",
+      "coverage": "Islington council estates, through local community centres, hubs and partner venues.",
+      "url": "https://www.islington.gov.uk/libraries-arts-and-heritage/arts/cultural-things-to-do/arts-on-estates",
+      "sourceUrl": "https://www.islington.gov.uk/libraries-arts-and-heritage/arts/cultural-things-to-do/arts-on-estates",
+      "sourceOwner": "Islington Council",
+      "phone": "",
+      "picture": "book",
+      "tags": [
+        "Arts on Estates — Islington creative activities",
+        "Arts and creativity"
+      ],
+      "audiences": [],
+      "lastChecked": "2026-11-30",
+      "nextReview": "2026-12-28",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-11-30",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "url",
+          "coverage"
+        ],
+        "notes": "The page does not publish a current timetable, individual venues, age rules for every activity, accessibility details or which activities carry a charge.",
+        "evidenceUrls": [
+          "https://www.islington.gov.uk/libraries-arts-and-heritage/arts/cultural-things-to-do/arts-on-estates"
+        ]
+      }
+    },
+    {
+      "id": "islington-discovered-d844ce350c8e",
+      "directoryId": "islington",
+      "name": "Islington Chinese Association — culture and community",
+      "category": "Culture, identity and belonging",
+      "description": "Chinese cultural, recreational and social activities that help people connect, share traditions and build community.",
+      "who": "People of all races and age groups who want to connect with the community or learn about Chinese culture.",
+      "access": "Use the provider’s contact or membership link to ask about joining an activity.",
+      "check": "Ask about the current activity timetable, membership arrangements, availability, accessibility and any charges before visiting.",
+      "coverage": "Based in Islington; the NHS profile lists the London Borough of Islington and neighbouring boroughs.",
+      "url": "https://islingtonchinese.com/",
+      "sourceUrl": "https://islingtonchinese.com/",
+      "sourceOwner": "Islington Chinese Association",
+      "phone": "",
+      "picture": "community",
+      "tags": [
+        "Islington Chinese Association — culture and community",
+        "Culture, identity and belonging"
+      ],
+      "audiences": [],
+      "lastChecked": "2026-11-30",
+      "nextReview": "2026-12-28",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-11-30",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "url",
+          "coverage"
+        ],
+        "notes": "The pages do not establish the current timetable, availability or membership and activity charges. Individual activities may have different access requirements.",
+        "evidenceUrls": [
+          "https://islingtonchinese.com/",
+          "https://www.nhs.uk/services/service-directory/islington-chinese-association/N10499798"
+        ]
+      }
+    },
+    {
+      "id": "hammersmith-fulham-discovered-0b6f06d732c7",
+      "directoryId": "hammersmith-fulham",
+      "name": "Society of Fulham Artists and Potters",
+      "category": "Arts and creativity",
+      "description": "A local art society offering exhibitions, tutor-led workshops, plein-air days, talks, social events and connections with other artists.",
+      "who": "People over 18 who live or work in Hammersmith and Fulham or nearby. The main site also mentions people studying locally; ask the society if this is your only local connection.",
+      "access": "Complete the provider's online joining form or email members@sofap.co.uk to ask about membership.",
+      "check": "Annual membership is listed as £45. Members are expected to help at events they take part in; confirm the current fee, workshop charges, dates and accessibility before joining.",
+      "coverage": "Hammersmith and Fulham and neighbouring boroughs.",
+      "url": "https://www.sofap.co.uk/",
+      "sourceUrl": "https://www.sofap.co.uk/",
+      "sourceOwner": "Society of Fulham Artists and Potters",
+      "phone": "",
+      "picture": "book",
+      "tags": [
+        "Society of Fulham Artists and Potters",
+        "Arts and creativity"
+      ],
+      "audiences": [],
+      "lastChecked": "2026-11-30",
+      "nextReview": "2026-12-28",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-11-30",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "url",
+          "coverage"
+        ],
+        "notes": "The pages do not establish accessibility, capacity or the cost and schedule of each workshop or event. Membership is not free and includes a volunteering expectation.",
+        "evidenceUrls": [
+          "https://www.sofap.co.uk/",
+          "https://www.sofap.co.uk/join-us/joining-form/"
+        ]
+      }
+    },
+    {
+      "id": "hammersmith-fulham-discovered-e7c566b56832",
+      "directoryId": "hammersmith-fulham",
+      "name": "HF Mencap — My Life Day Opportunities",
+      "category": "Disability and neurodiversity",
+      "description": "Tailored day support and activity-centre sessions for adults with learning disabilities, autism or complex needs, including social, creative, fitness and independence activities.",
+      "who": "Adults aged 18 or over with learning disabilities, autism or complex support needs.",
+      "access": "Contact HF Mencap to arrange a visit and support assessment. A package can be funded by a local authority or arranged using a Direct Payment.",
+      "check": "Centre activities are free to My Life clients; some external activities have a small charge. Confirm funding, assessment, schedule, transport, current availability and any activity costs.",
+      "coverage": "Activity hubs in Hammersmith and Fulham; the provider says it supports clients across Central and West London boroughs.",
+      "url": "https://hfmencap.org/what-we-do/my-life-day-opportunities/",
+      "sourceUrl": "https://hfmencap.org/what-we-do/my-life-day-opportunities/",
+      "sourceOwner": "Hammersmith & Fulham Mencap",
+      "phone": "020 8748 5168",
+      "picture": "access",
+      "tags": [
+        "HF Mencap — My Life Day Opportunities",
+        "Disability and neurodiversity"
+      ],
+      "audiences": [],
+      "lastChecked": "2026-11-30",
+      "nextReview": "2026-12-28",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-11-30",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "url",
+          "phone",
+          "coverage"
+        ],
+        "notes": "A support assessment and funding arrangement are required. The pages do not establish current capacity, waiting times, individual accessibility needs or the exact cost of external activities.",
+        "evidenceUrls": [
+          "https://hfmencap.org/what-we-do/my-life-day-opportunities/"
+        ]
+      }
+    },
+    {
+      "id": "hounslow-discovered-7f5575ee35e0",
+      "directoryId": "hounslow",
+      "name": "Art Social Wellbeing Club — Hounslow",
+      "category": "Arts and creativity",
+      "description": "A relaxed weekly art and wellbeing club with painting, drawing, sewing, embroidery, crafts, refreshments and time to meet other people.",
+      "who": "Local residents, particularly older people, adults with disabilities or additional needs, and anyone who wants creative activity, wellbeing and social connection.",
+      "access": "Drop in on Tuesdays from 10.30am to 12.30pm at Brabazon Community Centre, 106 Brabazon Road, Hounslow TW5 9LT. Use the organiser’s website for enquiries.",
+      "check": "The sessions are listed as free and open to everyone. Confirm that the session is running, and ask about accessibility or other support before travelling.",
+      "coverage": "Brabazon Community Centre in Hounslow; aimed at local residents.",
+      "url": "https://ccwl.org.uk/our-projects",
+      "sourceUrl": "https://ccwl.org.uk/our-projects",
+      "sourceOwner": "C-Change West London",
+      "phone": "",
+      "picture": "book",
+      "tags": [
+        "Art Social Wellbeing Club — Hounslow",
+        "Arts and creativity"
+      ],
+      "audiences": [],
+      "lastChecked": "2026-11-30",
+      "nextReview": "2026-12-28",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-11-30",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "url",
+          "coverage"
+        ],
+        "notes": "Capacity, detailed accessibility, holiday closures and individual support availability are not published. Session arrangements may change at short notice.",
+        "evidenceUrls": [
+          "https://ccwl.org.uk/our-projects",
+          "https://ehcvs.org.uk/free-community-activities-in-heston-cranford-c-change-west-london/"
+        ]
+      }
+    },
+    {
+      "id": "hounslow-discovered-3da4f25a459c",
+      "directoryId": "hounslow",
+      "name": "Hounslow Community Provisions",
+      "category": "Disability and neurodiversity",
+      "description": "Council support connecting disabled and autistic residents with community activities, independent travel, employment opportunities and help to overcome barriers.",
+      "who": "Eligible Hounslow residents with disabilities, particularly adults with learning disabilities or autism. Age and needs criteria vary by service.",
+      "access": "Email Community.Provisions@hounslow.gov.uk to explain what support you are looking for and ask which service may be suitable.",
+      "check": "Services are free to eligible residents. Ask the team to confirm eligibility, assessment, current availability, accessibility and the support offered.",
+      "coverage": "London Borough of Hounslow.",
+      "url": "https://www.hounslow.gov.uk/communityprovisions",
+      "sourceUrl": "https://www.hounslow.gov.uk/communityprovisions",
+      "sourceOwner": "London Borough of Hounslow",
+      "phone": "",
+      "picture": "access",
+      "tags": [
+        "Hounslow Community Provisions",
+        "Disability and neurodiversity"
+      ],
+      "audiences": [],
+      "lastChecked": "2026-11-30",
+      "nextReview": "2026-12-28",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-11-30",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "url",
+          "coverage"
+        ],
+        "notes": "Eligibility and age rules differ between services. The page does not publish assessment times, capacity, waiting times or the exact activities currently available.",
+        "evidenceUrls": [
+          "https://www.hounslow.gov.uk/communityprovisions"
+        ]
+      }
+    },
+    {
+      "id": "richmond-upon-thames-discovered-ee99c061e864",
+      "directoryId": "richmond-upon-thames",
+      "name": "Richmond Faith and Belief Forum",
+      "category": "Faith and belief communities",
+      "description": "A forum where people from different faith and belief groups meet, share information, build understanding and discuss issues affecting local communities.",
+      "who": "Local people and representatives from faith and belief groups in Richmond upon Thames and neighbouring boroughs.",
+      "access": "Email communityconversations@richmond.gov.uk to ask about joining the forum and the next meeting.",
+      "check": "The forum usually meets three or four times a year at places of worship or York House. Confirm the next date, venue, accessibility and participation arrangements.",
+      "coverage": "Richmond upon Thames and neighbouring boroughs.",
+      "url": "https://www.richmond.gov.uk/council/how_we_work/partnerships/inter_faith_forum",
+      "sourceUrl": "https://www.richmond.gov.uk/council/how_we_work/partnerships/inter_faith_forum",
+      "sourceOwner": "London Borough of Richmond upon Thames",
+      "phone": "",
+      "picture": "people",
+      "tags": [
+        "Richmond Faith and Belief Forum",
+        "Faith and belief communities"
+      ],
+      "audiences": [],
+      "lastChecked": "2026-11-30",
+      "nextReview": "2026-12-28",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-11-30",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "url",
+          "coverage"
+        ],
+        "notes": "The page does not publish the next meeting date, detailed membership process, costs, accessibility for each venue or whether every meeting is open to individual residents.",
+        "evidenceUrls": [
+          "https://www.richmond.gov.uk/council/how_we_work/partnerships/inter_faith_forum"
+        ]
+      }
+    },
+    {
+      "id": "richmond-upon-thames-discovered-5fead120d255",
+      "directoryId": "richmond-upon-thames",
+      "name": "Richmond Volunteer Service — find a volunteer role",
+      "category": "Learning, work and volunteering",
+      "description": "Help to search and apply for volunteer roles with charities and not-for-profit organisations, with individual support if you are unsure which opportunity suits you.",
+      "who": "People looking for volunteering opportunities in Richmond upon Thames.",
+      "access": "Search and apply for roles through the provider website, register online for updates or email volunteer@communityconnectionsrichmond.org.uk for help.",
+      "check": "Check each role's requirements, time commitment, expenses, accessibility, safeguarding checks and current availability before applying.",
+      "coverage": "London Borough of Richmond upon Thames.",
+      "url": "https://richmondcvs.org.uk/richmond-volunteer-service/",
+      "sourceUrl": "https://richmondcvs.org.uk/richmond-volunteer-service/",
+      "sourceOwner": "Richmond CVS",
+      "phone": "",
+      "picture": "book",
+      "tags": [
+        "Richmond Volunteer Service — find a volunteer role",
+        "Learning, work and volunteering"
+      ],
+      "audiences": [],
+      "lastChecked": "2026-11-30",
+      "nextReview": "2026-12-28",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-11-30",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "url",
+          "coverage"
+        ],
+        "notes": "Role requirements, accessibility, expenses, training and safeguarding checks vary. The pages do not promise a suitable role or immediate placement.",
+        "evidenceUrls": [
+          "https://richmondcvs.org.uk/richmond-volunteer-service/"
+        ]
+      }
+    },
+    {
+      "id": "wider-support-discovered-5743e9a7ef18",
+      "directoryId": "wider-support",
+      "name": "Coram Voice — find a children's advocacy service",
+      "category": "Voice and advocacy",
+      "description": "A searchable directory of independent advocacy services that can help children and young people have their views heard in decisions about their lives.",
+      "who": "Children and young people in England who have a social worker and want help from an independent advocate.",
+      "access": "Search by local authority, town or postcode to find the advocacy service covering your area. A social worker, foster carer or independent reviewing officer can also help identify the correct service.",
+      "check": "Each local service sets its own referral process and eligibility. Check the result for your area before making contact.",
+      "coverage": "All local authority areas in England.",
+      "url": "https://coramvoice.org.uk/get-help/advocacy/",
+      "sourceUrl": "https://coramvoice.org.uk/get-help/advocacy/",
+      "sourceOwner": "Coram Voice",
+      "phone": "",
+      "picture": "talk",
+      "tags": [
+        "Coram Voice — find a children's advocacy service",
+        "Voice and advocacy"
+      ],
+      "audiences": [],
+      "lastChecked": "2026-11-30",
+      "nextReview": "2026-12-28",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-11-30",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "url",
+          "coverage"
+        ],
+        "notes": "The finder does not establish the detailed eligibility, waiting time, accessibility or referral process for each local provider. Users must check the individual result.",
+        "evidenceUrls": [
+          "https://coramvoice.org.uk/get-help/advocacy/"
+        ]
+      },
+      "national": true
+    },
+    {
+      "id": "wider-support-discovered-319ab9dc910e",
+      "directoryId": "wider-support",
+      "name": "GOV.UK — find local community support",
+      "category": "Local service directories",
+      "description": "A postcode search that directs you to your local council, which may list community organisations offering local help and support.",
+      "who": "People in England or Wales looking for community groups or support organisations near them.",
+      "access": "Enter a postcode on the GOV.UK page to find the responsible local council and follow its community-support information.",
+      "check": "Council directories and the services they list vary by area. Check the council page for current eligibility, contact details and availability.",
+      "coverage": "England and Wales.",
+      "url": "https://www.gov.uk/find-a-community-support-group-or-organisation",
+      "sourceUrl": "https://www.gov.uk/find-a-community-support-group-or-organisation",
+      "sourceOwner": "GOV.UK",
+      "phone": "",
+      "picture": "community",
+      "tags": [
+        "GOV.UK — find local community support",
+        "Local service directories"
+      ],
+      "audiences": [],
+      "lastChecked": "2026-11-30",
+      "nextReview": "2026-12-28",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-11-30",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "url",
+          "coverage"
+        ],
+        "notes": "This is a route to council information rather than a complete directory. The range, quality and update frequency of local listings differ between councils.",
+        "evidenceUrls": [
+          "https://www.gov.uk/find-a-community-support-group-or-organisation"
+        ]
+      }
+    },
+    {
+      "id": "brent-discovered-e0cab033ff28",
+      "directoryId": "brent",
+      "name": "Crisis Skylight Brent",
+      "category": "Housing and homelessness",
+      "description": "Practical support to help people experiencing homelessness find and settle into a home, look for work and support their health and wellbeing.",
+      "who": "People over 16 experiencing homelessness or immediately at risk in Brent, especially those who find it hard to use other services.",
+      "access": "Self-refer in person at the drop-in at 1–2 Bank Buildings, High Street, Harlesden, NW10 4LT, Monday to Friday from 10am to 1pm. The team will assess your needs and explain what support it can offer.",
+      "check": "Crisis is not an emergency service. Contact the local council first if you are homeless or at risk. Confirm the drop-in is available before travelling because attendance depends on staff availability.",
+      "coverage": "Brent. The centre is based in Harlesden; ask the provider about access if you live outside Brent.",
+      "url": "https://www.crisis.org.uk/get-help/brent/",
+      "sourceUrl": "https://www.crisis.org.uk/get-help/brent/",
+      "sourceOwner": "Crisis",
+      "phone": "",
+      "picture": "home",
+      "tags": [
+        "Crisis Skylight Brent",
+        "Housing and homelessness"
+      ],
+      "audiences": [],
+      "lastChecked": "2026-11-30",
+      "nextReview": "2026-12-28",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-11-30",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "url",
+          "coverage"
+        ],
+        "notes": "The provider prioritises people facing barriers and assesses support individually. Capacity, waiting time and the exact help offered are not guaranteed; drop-in availability can vary.",
+        "evidenceUrls": [
+          "https://www.crisis.org.uk/get-help/brent/",
+          "https://www.brent.gov.uk/neighbourhoods-and-communities/community-directory/crisis-skylight-brent"
+        ]
+      }
+    },
+    {
+      "id": "brent-discovered-d56492fdf6e3",
+      "directoryId": "brent",
+      "name": "POhWER — independent advocacy in Brent",
+      "category": "Voice and advocacy",
+      "description": "Independent advocacy covering mental health, mental capacity, Care Act decisions and complaints about NHS-funded care.",
+      "who": "People in Brent who may qualify for one of POhWER's commissioned advocacy services. Eligibility and who can refer depend on the type of advocacy needed.",
+      "access": "Contact POhWER to ask which Brent advocacy service applies and who can submit a referral. The relevant forms are on the provider page.",
+      "check": "Advocacy services have different legal criteria and referral rules. Confirm eligibility and the correct provider with POhWER before completing a referral.",
+      "coverage": "London Borough of Brent.",
+      "url": "https://www.pohwer.net/brent",
+      "sourceUrl": "https://www.pohwer.net/brent",
+      "sourceOwner": "POhWER",
+      "phone": "",
+      "picture": "talk",
+      "tags": [
+        "POhWER — independent advocacy in Brent",
+        "Voice and advocacy"
+      ],
+      "audiences": [],
+      "lastChecked": "2026-11-30",
+      "nextReview": "2026-12-28",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-11-30",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "url",
+          "coverage"
+        ],
+        "notes": "Detailed eligibility and referral rules differ between advocacy types. Brent Council also retains an older directory page for VoiceAbility community advocacy, so people should confirm which provider covers their particular need.",
+        "evidenceUrls": [
+          "https://www.pohwer.net/brent"
+        ]
+      }
+    },
+    {
+      "id": "westminster-discovered-3e16e59e10e0",
+      "directoryId": "westminster",
+      "name": "Cranstoun — Westminster male domestic abuse service",
+      "category": "Safety and abuse support",
+      "description": "Confidential support for male residents affected by domestic abuse, including help with safety planning and practical and emotional support.",
+      "who": "Male Westminster residents aged 16 or over, with or without children, who are affected by domestic abuse.",
+      "access": "Use the contact details in the Westminster section of Cranstoun’s page to ask for support directly.",
+      "check": "The service is available on weekdays and support is personalised. Contact Cranstoun to confirm current availability, the safest way to communicate and whether the service fits your circumstances.",
+      "coverage": "Male residents aged 16 or over in the City of Westminster.",
+      "url": "https://cranstoun.org/help-and-advice/domestic-abuse/male-victims-service/",
+      "sourceUrl": "https://cranstoun.org/help-and-advice/domestic-abuse/male-victims-service/",
+      "sourceOwner": "Cranstoun",
+      "phone": "",
+      "picture": "help",
+      "tags": [
+        "Cranstoun — Westminster male domestic abuse service",
+        "Safety and abuse support"
+      ],
+      "audiences": [],
+      "lastChecked": "2026-11-30",
+      "nextReview": "2026-12-28",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-11-30",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "url",
+          "coverage"
+        ],
+        "notes": "The sources do not establish current waiting time, capacity or accessibility at every community meeting venue. People should use a safe device and contact method where possible.",
+        "evidenceUrls": [
+          "https://cranstoun.org/help-and-advice/domestic-abuse/male-victims-service/",
+          "https://www.westminster.gov.uk/housing/tenants/support-services/domestic-abuse"
+        ]
+      }
+    },
+    {
+      "id": "westminster-discovered-aeed0b64b674",
+      "directoryId": "westminster",
+      "name": "The Advocacy Project — Westminster community advocacy",
+      "category": "Voice and advocacy",
+      "description": "Free, confidential and independent community advocacy to help residents understand their rights and have their views heard in health and social-care decisions.",
+      "who": "People living in Westminster who need support to access or speak up about health and social-care services.",
+      "access": "The person seeking advocacy, or a friend or family member, can complete the public service request form on the provider's page. Professionals use the separate professional referral route.",
+      "check": "Support depends on advocate capacity. Submit a request so the service can confirm whether the issue fits its local community-advocacy offer.",
+      "coverage": "Residents of the City of Westminster.",
+      "url": "https://www.advocacyproject.org.uk/service/westminster-advocacy/",
+      "sourceUrl": "https://www.advocacyproject.org.uk/service/westminster-advocacy/",
+      "sourceOwner": "The Advocacy Project",
+      "phone": "",
+      "picture": "talk",
+      "tags": [
+        "The Advocacy Project — Westminster community advocacy",
+        "Voice and advocacy"
+      ],
+      "audiences": [],
+      "lastChecked": "2026-11-30",
+      "nextReview": "2026-12-28",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-11-30",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "url",
+          "coverage"
+        ],
+        "notes": "Availability depends on advocate capacity. The page does not state waiting times or guarantee that every health or social-care issue will be accepted.",
+        "evidenceUrls": [
+          "https://www.advocacyproject.org.uk/service/westminster-advocacy/"
+        ]
+      }
+    },
+    {
+      "id": "camden-discovered-6d6526552529",
+      "directoryId": "camden",
+      "name": "Find Food Support in Camden",
+      "category": "Food and essentials",
+      "description": "A Camden Council postcode finder for local food banks and other community food support, including free, pay-what-you-can and recipe-club options.",
+      "who": "Camden residents who are struggling to access enough food for themselves or their family.",
+      "access": "Enter a postcode or use the nearby search, then open a listing to see whether it is a drop-in service or needs an appointment, voucher or referral.",
+      "check": "Opening times, eligibility, costs and joining arrangements vary. Check the individual provider before travelling.",
+      "coverage": "Food-support organisations serving residents across the London Borough of Camden.",
+      "url": "https://findfood.camden.gov.uk/",
+      "sourceUrl": "https://findfood.camden.gov.uk/",
+      "sourceOwner": "Camden Council",
+      "phone": "",
+      "picture": "help",
+      "tags": [
+        "Find Food Support in Camden",
+        "Food and essentials"
+      ],
+      "audiences": [],
+      "lastChecked": "2026-11-30",
+      "nextReview": "2026-12-28",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-11-30",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "url",
+          "coverage"
+        ],
+        "notes": "The finder does not guarantee that every listed service has food available. Opening times, dietary options, delivery, vouchers and eligibility vary by organisation.",
+        "evidenceUrls": [
+          "https://findfood.camden.gov.uk/",
+          "https://findfood.camden.gov.uk/about"
+        ]
+      }
+    },
+    {
+      "id": "camden-discovered-55ea4316993a",
+      "directoryId": "camden",
+      "name": "Camden Safety Net",
+      "category": "Safety and abuse support",
+      "description": "Independent, confidential and non-judgemental domestic-abuse support, including emotional help, advocacy, risk assessment, safety planning and links to housing, legal and other services.",
+      "who": "People of all genders aged 16 or over who are affected by domestic abuse in Camden.",
+      "access": "Contact the duty service by phone or email, or complete the self-referral form linked from Camden Council's page. Professionals use the separate professional referral route.",
+      "check": "The specialist team assesses each request and may refer or signpost people whose case it cannot accept for ongoing support. Use a safe device and contact method where possible.",
+      "coverage": "People aged 16 or over affected by domestic abuse in the London Borough of Camden.",
+      "url": "https://www.camden.gov.uk/camden-safety-net",
+      "sourceUrl": "https://www.camden.gov.uk/camden-safety-net",
+      "sourceOwner": "Camden Council",
+      "phone": "",
+      "picture": "help",
+      "tags": [
+        "Camden Safety Net",
+        "Safety and abuse support"
+      ],
+      "audiences": [],
+      "lastChecked": "2026-11-30",
+      "nextReview": "2026-12-28",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-11-30",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "url",
+          "coverage"
+        ],
+        "notes": "The page does not establish current capacity or waiting times, and ongoing casework depends on assessment. The service operates during published weekday hours rather than continuously.",
+        "evidenceUrls": [
+          "https://www.camden.gov.uk/camden-safety-net"
         ]
       }
     }

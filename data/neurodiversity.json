@@ -5,7 +5,7 @@
     "checkedOn": "2026-11-24",
     "publisher": "Centre for ADHD & Autism Support (CAAS)",
     "boardLastUpdated": "2026-11-03",
-    "resourceCards": 310,
+    "resourceCards": 311,
     "outboundLinksReviewed": 375
   },
   "groups": [
@@ -5198,6 +5198,27 @@
         {
           "card": "oRWD5PFv",
           "topic": "sexual-health"
+        }
+      ]
+    },
+    {
+      "title": "My Autism Passport — ASD Helping Hands",
+      "description": "A free Android app for autistic people to record how they communicate, what affects their senses and which adjustments help. It also offers communication cards and prompts for preparing for a visit or activity.",
+      "links": [
+        {
+          "label": "Read about the app and its privacy information",
+          "url": "https://www.asdhelpinghands.org.uk/supporting-you/my-autism-passport/"
+        },
+        {
+          "label": "My Autism Passport on Google Play",
+          "url": "https://play.google.com/store/apps/details?id=uk.org.asdhelpinghands.myautismpassport"
+        }
+      ],
+      "note": "The provider lists the Apple version as coming soon. Review the app’s privacy information before entering or sharing personal details.",
+      "sources": [
+        {
+          "card": "dQ3KCyvv",
+          "topic": "apps"
         }
       ]
     }
