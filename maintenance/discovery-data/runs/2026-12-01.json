@@ -1,0 +1,236 @@
+{
+  "schemaVersion": 1,
+  "day": "2026-12-01",
+  "results": [
+    {
+      "key": "[\"hillingdon\",\"Alcohol and drug support\"]",
+      "outcome": "completed",
+      "queries": [
+        "Hillingdon drug alcohol support peer family official council provider current",
+        "site:hillingdon.gov.uk alcohol drug support Hillingdon residents service",
+        "Hillingdon recovery groups addiction support current provider"
+      ],
+      "summary": "A bounded search checked current council, NHS and provider results. SORTED and the provider pages describe young people's and family support within the existing ARCH service, while other recovery-community results were already represented by ARCH or Build on Belief. No sufficiently distinct missing service was proposed.",
+      "candidates": []
+    },
+    {
+      "key": "[\"hillingdon\",\"Carers and family\"]",
+      "outcome": "completed",
+      "queries": [
+        "Hillingdon carers family support service official council provider current",
+        "site:hillingdon.gov.uk carers support Hillingdon adult young carers",
+        "Hillingdon family support community carers local charity current"
+      ],
+      "summary": "The search confirmed that Carers Trust Hillingdon and the existing mental-health carers project cover unpaid carers. Hillingdon Council's separate Family Help Service was missing and has a clear public access route for families with children.",
+      "candidates": [
+        {
+          "resource": {
+            "name": "Hillingdon Family Help Service",
+            "directoryId": "hillingdon",
+            "category": "Carers and family",
+            "description": "Early one-to-one help for families, including parenting and relationship support, emotional wellbeing help, practical information and links to community services.",
+            "who": "Families in Hillingdon with children aged 0 to 18 who would benefit from early help with difficulties at home or in family life.",
+            "access": "Contact Hillingdon's Stronger Families Hub using the public email address or telephone number on the council page. Consent is required from the person with parental responsibility.",
+            "check": "The service will assess the family's circumstances before allocating support. Ask the hub about current capacity, waiting time and whether the family's needs fit the early-help offer.",
+            "url": "https://pre.hillingdon.gov.uk/support-famililes/early-help",
+            "sourceUrl": "https://pre.hillingdon.gov.uk/support-famililes/early-help",
+            "sourceOwner": "Hillingdon Council",
+            "coverage": "Families with children aged 0 to 18 in the London Borough of Hillingdon."
+          },
+          "checkedFields": [
+            "name",
+            "description",
+            "who",
+            "access",
+            "check",
+            "url",
+            "coverage"
+          ],
+          "sources": [
+            {
+              "url": "https://pre.hillingdon.gov.uk/support-famililes/early-help",
+              "ownerType": "council",
+              "retrieval": "page",
+              "note": "The council page describes the 0-to-18 family-help offer, one-to-one support, public contact route, parental-responsibility consent and the assessment process."
+            }
+          ],
+          "evidence": "Hillingdon Council states that its Family Help Service provides early support for families with children aged 0 to 18, including parenting, relationships, wellbeing, advice and community referrals, accessed through the Stronger Families Hub.",
+          "limitations": "The page does not publish current capacity, waiting times, detailed eligibility thresholds or accessibility arrangements. Support follows an assessment and is not guaranteed."
+        }
+      ]
+    },
+    {
+      "key": "[\"hillingdon\",\"Culture, identity and belonging\"]",
+      "outcome": "completed",
+      "queries": [
+        "Hillingdon cultural community groups belonging migrants ethnic communities official network",
+        "Hillingdon identity community social groups local voluntary sector current",
+        "site:discoverhillingdon.org.uk community groups culture Hillingdon"
+      ],
+      "summary": "A limited search checked council, voluntary-sector and provider results. Broad directories and representative forums were not treated as individual public support services. Age UK Hillingdon, Harrow and Brent's current Carib Club page substantiated one accessible recurring cultural and social group in Hayes.",
+      "candidates": [
+        {
+          "resource": {
+            "name": "Carib Club — Hillingdon",
+            "directoryId": "hillingdon",
+            "category": "Culture, identity and belonging",
+            "description": "A free monthly social group celebrating Caribbean culture and different cultural values through music, refreshments, conversation, nostalgia and reflection.",
+            "who": "People aged 65 or over who would enjoy a culturally focused social group in Hayes.",
+            "access": "The provider publishes a monthly time and Hayes venue. Use the community-team contact details on the page to confirm the next session before attending.",
+            "check": "The published page says the group is free. Confirm the next date, venue access and any support needs with the provider before travelling.",
+            "url": "https://www.ageuk.org.uk/hillingdonharrowandbrent/activities-and-events/hillingdon-clubs/",
+            "sourceUrl": "https://www.ageuk.org.uk/hillingdonharrowandbrent/activities-and-events/hillingdon-clubs/",
+            "sourceOwner": "Age UK Hillingdon, Harrow and Brent",
+            "coverage": "A face-to-face group at Townfield Community Centre in Hayes, within the London Borough of Hillingdon."
+          },
+          "checkedFields": [
+            "name",
+            "description",
+            "who",
+            "access",
+            "check",
+            "url",
+            "coverage"
+          ],
+          "sources": [
+            {
+              "url": "https://www.ageuk.org.uk/hillingdonharrowandbrent/activities-and-events/hillingdon-clubs/",
+              "ownerType": "provider",
+              "retrieval": "page",
+              "note": "The provider page lists the Carib Club for people aged 65+, its cultural and social activities, free cost, recurring schedule, Hayes venue and contact route."
+            }
+          ],
+          "evidence": "The current provider page describes a free monthly Carib Club for people aged 65 or over at Townfield Community Centre in Hayes, with music, social activities and reflection around culture and diversity.",
+          "limitations": "The page does not describe physical accessibility, transport, capacity or whether advance booking is required. Dates and venue arrangements can change."
+        }
+      ]
+    },
+    {
+      "key": "[\"milton-keynes\",\"Money and benefits\"]",
+      "outcome": "completed",
+      "queries": [
+        "Milton Keynes money benefits debt advice official council local charity current",
+        "site:milton-keynes.gov.uk benefits debt money support residents",
+        "Milton Keynes welfare benefits advice local service current"
+      ],
+      "summary": "The search checked council and local advice-provider pages. Citizens Advice was already listed. MK Money Lifeline was a distinct missing specialist service with provider evidence and council confirmation of its free independent debt-advice role.",
+      "candidates": [
+        {
+          "resource": {
+            "name": "MK Money Lifeline",
+            "directoryId": "milton-keynes",
+            "category": "Money and benefits",
+            "description": "Free, confidential and impartial debt advice, including help dealing with creditors, reviewing household budgets and working towards manageable longer-term finances.",
+            "who": "People in Milton Keynes who need help with debt or managing serious financial difficulties.",
+            "access": "Use the telephone number on the provider's website to arrange support, or check the current Milton Keynes drop-in information before visiting.",
+            "check": "Advice is mainly provided face to face and appointments may be needed. Contact the service to confirm the most suitable location, current opening hours and what information to bring.",
+            "url": "https://www.mkmoneylifeline.org.uk/",
+            "sourceUrl": "https://www.mkmoneylifeline.org.uk/",
+            "sourceOwner": "MK Money Lifeline",
+            "coverage": "Debt-advice support for people in Milton Keynes."
+          },
+          "checkedFields": [
+            "name",
+            "description",
+            "who",
+            "access",
+            "check",
+            "url",
+            "coverage"
+          ],
+          "sources": [
+            {
+              "url": "https://www.mkmoneylifeline.org.uk/",
+              "ownerType": "provider",
+              "retrieval": "page",
+              "note": "The provider states that the service is free, confidential and impartial for people in Milton Keynes, describes debt and budgeting help, and publishes appointment and drop-in information."
+            },
+            {
+              "url": "https://www.milton-keynes.gov.uk/council-tax/struggling-to-pay",
+              "ownerType": "council",
+              "retrieval": "page",
+              "note": "Milton Keynes City Council lists MK Money Lifeline among free independent debt-advice organisations available to residents."
+            }
+          ],
+          "evidence": "The provider describes free, confidential debt advice for people in Milton Keynes, including help with creditors and household budgets; the council independently lists the service as a local free debt-advice option.",
+          "limitations": "The sources do not establish waiting times, appointment capacity, accessibility at every venue or whether every debt issue can be taken on."
+        }
+      ]
+    },
+    {
+      "key": "[\"milton-keynes\",\"Urgent help\"]",
+      "outcome": "completed",
+      "queries": [
+        "Milton Keynes urgent mental health crisis support official NHS current service",
+        "site:cnwl.nhs.uk Milton Keynes urgent mental health crisis service",
+        "site:milton-keynes.gov.uk urgent help mental health Milton Keynes"
+      ],
+      "summary": "Official NHS and council sources confirmed a Milton Keynes-specific 24/7 mental-health crisis access route that is distinct from the existing evening Crisis Café. The proposal uses the NHS page rather than reproducing crisis contact details in the discovery record.",
+      "candidates": [
+        {
+          "resource": {
+            "name": "Milton Keynes 24/7 mental health crisis support",
+            "directoryId": "milton-keynes",
+            "category": "Urgent help",
+            "description": "A 24-hour NHS mental-health crisis service offering emotional support, urgent advice, triage and direction to the most appropriate local help.",
+            "who": "Children and adults of all ages in Milton Keynes who need urgent mental-health support, including people not previously known to services and carers or family members concerned about someone.",
+            "access": "Use the Milton Keynes crisis contact route published on CNWL's emergency-help page. People can contact the service for themselves or about a family member or friend.",
+            "check": "The service assesses urgency and directs callers to appropriate help. Use the current NHS page for the correct contact route and follow emergency advice if someone's life is at immediate risk.",
+            "url": "https://www.cnwl.nhs.uk/patients-and-carers/help-mental-physical-health-crisis",
+            "sourceUrl": "https://www.cnwl.nhs.uk/patients-and-carers/help-mental-physical-health-crisis",
+            "sourceOwner": "Central and North West London NHS Foundation Trust",
+            "coverage": "People of all ages in Milton Keynes, including people not previously known to mental-health services and concerned carers or family members."
+          },
+          "checkedFields": [
+            "name",
+            "description",
+            "who",
+            "access",
+            "check",
+            "url",
+            "coverage"
+          ],
+          "sources": [
+            {
+              "url": "https://www.cnwl.nhs.uk/patients-and-carers/help-mental-physical-health-crisis",
+              "ownerType": "nhs",
+              "retrieval": "page",
+              "note": "CNWL publishes the Milton Keynes-specific 24/7 crisis route and states that the service is open to all ages, people not previously known to services, and concerned carers or family members."
+            },
+            {
+              "url": "https://www.cnwl.nhs.uk/services/mental-health-services/adult-and-older-adult/single-point-access",
+              "ownerType": "nhs",
+              "retrieval": "page",
+              "note": "The NHS service page confirms Milton Keynes coverage, self or family enquiries, crisis triage and 24/7 operation."
+            }
+          ],
+          "evidence": "CNWL's current pages confirm a 24/7 mental-health crisis route for Milton Keynes, open across age groups and to people not previously known to services, with urgent advice and triage into appropriate care.",
+          "limitations": "The source pages use different contact routes for London and Milton Keynes, so users must follow the Milton Keynes details on the current emergency-help page. The service assesses urgency and does not guarantee a particular intervention."
+        }
+      ]
+    },
+    {
+      "key": "[\"milton-keynes\",\"Carers and family\"]",
+      "outcome": "completed",
+      "queries": [
+        "Milton Keynes carers family support official council provider current",
+        "site:milton-keynes.gov.uk carers support adult young carers",
+        "Milton Keynes family carers support local charity current"
+      ],
+      "summary": "The bounded search found the current Milton Keynes Carers Support Network and its specialist partners. Citizens Advice and Mind BLMK are already represented in this category, and the network routes found overlap substantially with those listings. No additional candidate was forced into the batch.",
+      "candidates": []
+    }
+  ],
+  "newCandidateIds": [
+    "discovery-ae180f9f493cfd7b8a39",
+    "discovery-2cc488c2d465c79d4174",
+    "discovery-d76bc25eda68edef2e91"
+  ],
+  "skippedCandidates": [
+    {
+      "key": "[\"hillingdon\",\"Culture, identity and belonging\"]",
+      "name": "Carib Club — Hillingdon",
+      "reason": "Existing listing or previously considered candidate"
+    }
+  ]
+}

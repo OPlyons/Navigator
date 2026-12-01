@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-11-27",
+  "updatedOn": "2026-12-01",
   "cells": {
     "[\"brent\",\"Legal advice and rights\"]": {
       "directoryId": "brent",
@@ -361,6 +361,42 @@
       "category": "Safety and abuse support",
       "lastAttempt": "2026-11-27",
       "outcome": "completed"
+    },
+    "[\"hillingdon\",\"Alcohol and drug support\"]": {
+      "directoryId": "hillingdon",
+      "category": "Alcohol and drug support",
+      "lastAttempt": "2026-12-01",
+      "outcome": "completed"
+    },
+    "[\"hillingdon\",\"Carers and family\"]": {
+      "directoryId": "hillingdon",
+      "category": "Carers and family",
+      "lastAttempt": "2026-12-01",
+      "outcome": "completed"
+    },
+    "[\"hillingdon\",\"Culture, identity and belonging\"]": {
+      "directoryId": "hillingdon",
+      "category": "Culture, identity and belonging",
+      "lastAttempt": "2026-12-01",
+      "outcome": "completed"
+    },
+    "[\"milton-keynes\",\"Money and benefits\"]": {
+      "directoryId": "milton-keynes",
+      "category": "Money and benefits",
+      "lastAttempt": "2026-12-01",
+      "outcome": "completed"
+    },
+    "[\"milton-keynes\",\"Urgent help\"]": {
+      "directoryId": "milton-keynes",
+      "category": "Urgent help",
+      "lastAttempt": "2026-12-01",
+      "outcome": "completed"
+    },
+    "[\"milton-keynes\",\"Carers and family\"]": {
+      "directoryId": "milton-keynes",
+      "category": "Carers and family",
+      "lastAttempt": "2026-12-01",
+      "outcome": "completed"
     }
   },
   "days": {
@@ -519,6 +555,21 @@
         "discovery-aa4a7b0a5a4275a33def",
         "discovery-195afe8c35d24f790da1",
         "discovery-a3597b11de98b3f23694"
+      ]
+    },
+    "2026-12-01": {
+      "cells": [
+        "[\"hillingdon\",\"Alcohol and drug support\"]",
+        "[\"hillingdon\",\"Carers and family\"]",
+        "[\"hillingdon\",\"Culture, identity and belonging\"]",
+        "[\"milton-keynes\",\"Money and benefits\"]",
+        "[\"milton-keynes\",\"Urgent help\"]",
+        "[\"milton-keynes\",\"Carers and family\"]"
+      ],
+      "candidateIds": [
+        "discovery-ae180f9f493cfd7b8a39",
+        "discovery-2cc488c2d465c79d4174",
+        "discovery-d76bc25eda68edef2e91"
       ]
     }
   },
@@ -3079,6 +3130,132 @@
       "publishedResourceId": "camden-discovered-55ea4316993a",
       "publishedCommit": "2c2d192b55f0e9f8cdd1a4f5df94097e4ff9d59a",
       "publishedOn": "2026-11-30"
+    },
+    {
+      "id": "discovery-ae180f9f493cfd7b8a39",
+      "status": "proposed",
+      "firstSeen": "2026-12-01",
+      "sourceCheckedOn": "2026-12-01",
+      "resource": {
+        "name": "Hillingdon Family Help Service",
+        "directoryId": "hillingdon",
+        "category": "Carers and family",
+        "description": "Early one-to-one help for families, including parenting and relationship support, emotional wellbeing help, practical information and links to community services.",
+        "who": "Families in Hillingdon with children aged 0 to 18 who would benefit from early help with difficulties at home or in family life.",
+        "access": "Contact Hillingdon's Stronger Families Hub using the public email address or telephone number on the council page. Consent is required from the person with parental responsibility.",
+        "check": "The service will assess the family's circumstances before allocating support. Ask the hub about current capacity, waiting time and whether the family's needs fit the early-help offer.",
+        "url": "https://pre.hillingdon.gov.uk/support-famililes/early-help",
+        "sourceUrl": "https://pre.hillingdon.gov.uk/support-famililes/early-help",
+        "sourceOwner": "Hillingdon Council",
+        "coverage": "Families with children aged 0 to 18 in the London Borough of Hillingdon."
+      },
+      "sources": [
+        {
+          "url": "https://pre.hillingdon.gov.uk/support-famililes/early-help",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "The council page describes the 0-to-18 family-help offer, one-to-one support, public contact route, parental-responsibility consent and the assessment process."
+        }
+      ],
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "coverage"
+      ],
+      "evidence": "Hillingdon Council states that its Family Help Service provides early support for families with children aged 0 to 18, including parenting, relationships, wellbeing, advice and community referrals, accessed through the Stronger Families Hub.",
+      "limitations": "The page does not publish current capacity, waiting times, detailed eligibility thresholds or accessibility arrangements. Support follows an assessment and is not guaranteed."
+    },
+    {
+      "id": "discovery-2cc488c2d465c79d4174",
+      "status": "proposed",
+      "firstSeen": "2026-12-01",
+      "sourceCheckedOn": "2026-12-01",
+      "resource": {
+        "name": "MK Money Lifeline",
+        "directoryId": "milton-keynes",
+        "category": "Money and benefits",
+        "description": "Free, confidential and impartial debt advice, including help dealing with creditors, reviewing household budgets and working towards manageable longer-term finances.",
+        "who": "People in Milton Keynes who need help with debt or managing serious financial difficulties.",
+        "access": "Use the telephone number on the provider's website to arrange support, or check the current Milton Keynes drop-in information before visiting.",
+        "check": "Advice is mainly provided face to face and appointments may be needed. Contact the service to confirm the most suitable location, current opening hours and what information to bring.",
+        "url": "https://www.mkmoneylifeline.org.uk/",
+        "sourceUrl": "https://www.mkmoneylifeline.org.uk/",
+        "sourceOwner": "MK Money Lifeline",
+        "coverage": "Debt-advice support for people in Milton Keynes."
+      },
+      "sources": [
+        {
+          "url": "https://www.mkmoneylifeline.org.uk/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The provider states that the service is free, confidential and impartial for people in Milton Keynes, describes debt and budgeting help, and publishes appointment and drop-in information."
+        },
+        {
+          "url": "https://www.milton-keynes.gov.uk/council-tax/struggling-to-pay",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "Milton Keynes City Council lists MK Money Lifeline among free independent debt-advice organisations available to residents."
+        }
+      ],
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "coverage"
+      ],
+      "evidence": "The provider describes free, confidential debt advice for people in Milton Keynes, including help with creditors and household budgets; the council independently lists the service as a local free debt-advice option.",
+      "limitations": "The sources do not establish waiting times, appointment capacity, accessibility at every venue or whether every debt issue can be taken on."
+    },
+    {
+      "id": "discovery-d76bc25eda68edef2e91",
+      "status": "proposed",
+      "firstSeen": "2026-12-01",
+      "sourceCheckedOn": "2026-12-01",
+      "resource": {
+        "name": "Milton Keynes 24/7 mental health crisis support",
+        "directoryId": "milton-keynes",
+        "category": "Urgent help",
+        "description": "A 24-hour NHS mental-health crisis service offering emotional support, urgent advice, triage and direction to the most appropriate local help.",
+        "who": "Children and adults of all ages in Milton Keynes who need urgent mental-health support, including people not previously known to services and carers or family members concerned about someone.",
+        "access": "Use the Milton Keynes crisis contact route published on CNWL's emergency-help page. People can contact the service for themselves or about a family member or friend.",
+        "check": "The service assesses urgency and directs callers to appropriate help. Use the current NHS page for the correct contact route and follow emergency advice if someone's life is at immediate risk.",
+        "url": "https://www.cnwl.nhs.uk/patients-and-carers/help-mental-physical-health-crisis",
+        "sourceUrl": "https://www.cnwl.nhs.uk/patients-and-carers/help-mental-physical-health-crisis",
+        "sourceOwner": "Central and North West London NHS Foundation Trust",
+        "coverage": "People of all ages in Milton Keynes, including people not previously known to mental-health services and concerned carers or family members."
+      },
+      "sources": [
+        {
+          "url": "https://www.cnwl.nhs.uk/patients-and-carers/help-mental-physical-health-crisis",
+          "ownerType": "nhs",
+          "retrieval": "page",
+          "note": "CNWL publishes the Milton Keynes-specific 24/7 crisis route and states that the service is open to all ages, people not previously known to services, and concerned carers or family members."
+        },
+        {
+          "url": "https://www.cnwl.nhs.uk/services/mental-health-services/adult-and-older-adult/single-point-access",
+          "ownerType": "nhs",
+          "retrieval": "page",
+          "note": "The NHS service page confirms Milton Keynes coverage, self or family enquiries, crisis triage and 24/7 operation."
+        }
+      ],
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "coverage"
+      ],
+      "evidence": "CNWL's current pages confirm a 24/7 mental-health crisis route for Milton Keynes, open across age groups and to people not previously known to services, with urgent advice and triage into appropriate care.",
+      "limitations": "The source pages use different contact routes for London and Milton Keynes, so users must follow the Milton Keynes details on the current emergency-help page. The service assesses urgency and does not guarantee a particular intervention."
     }
   ]
 }
