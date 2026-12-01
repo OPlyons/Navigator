@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-11-30",
+  "updatedOn": "2026-12-01",
   "sourceSnapshot": {
     "url": "https://trello.com/b/qVjC7adv",
     "publisher": "Centre for ADHD & Autism Support (CAAS)",
@@ -10,7 +10,7 @@
     "publishedOutboundLinksReviewed": 375
   },
   "board": {
-    "lastComparedOn": "2026-11-30",
+    "lastComparedOn": "2026-12-01",
     "status": "active_cards_compared",
     "activePublishedCardIds": [
       "0IRkC4Om",
@@ -343,7 +343,7 @@
       }
     ],
     "archivedCards": [],
-    "evidence": "Initial board baseline inherited from the collection snapshot published and checked on this date.",
+    "evidence": "Compared public active card IDs with every published source card on 2026-12-01. All 311 published cards remain active; 27 known navigation cards were excluded. No new resource cards or missing published cards were found. No provider source-check dates were changed.",
     "boardLastActivity": "2026-11-26T11:37:37.486Z",
     "activeCardCount": 338,
     "ignoredNavigationCardIds": [
@@ -385,6 +385,15 @@
         "newResourceCards": [
           "dQ3KCyvv"
         ],
+        "missingPublishedCards": []
+      },
+      {
+        "day": "2026-12-01",
+        "activeCards": 338,
+        "publishedCards": 311,
+        "unseenCards": 27,
+        "ignoredNavigationCards": 27,
+        "newResourceCards": [],
         "missingPublishedCards": []
       }
     ]

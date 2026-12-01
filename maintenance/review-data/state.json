@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-11-30",
+  "updatedOn": "2026-12-01",
   "entries": {
     "acas": {
       "name": "Acas employment advice",
@@ -1105,18 +1105,19 @@
     "camden-adult-social-care": {
       "name": "Camden Adult Social Care",
       "area": "camden",
-      "fingerprint": "346ae2dbdbd726813beff1af568b914211a4be8aad94f9e453dccbc1868c0049",
-      "lastAttempt": "2026-11-30",
-      "lastRegularAttempt": "2026-11-30",
-      "lastSourceRead": "2026-11-30",
-      "lastOutcome": "changes_found",
-      "lastSummary": "Camden Council’s main adult social care page gives a regular online request route and a phone option for form difficulties or urgent support. The source does not guarantee an assessment outcome or state what an individual may pay.",
+      "fingerprint": "671079c1b151a57ed6180947837a0960b475a0d9ea211c5d6cf2cde58972e8ad",
+      "lastAttempt": "2026-12-01",
+      "lastRegularAttempt": "2026-12-01",
+      "lastSourceRead": "2026-12-01",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "Camden Council's readable adult social care page confirms support with everyday life, independence and unpaid caring. It links an online request for oneself or someone else, and confirms the published phone route for form difficulties or urgent safety concerns. Charges, assessment outcomes, response times and current capacity were not established. The older Camden Care Choices source URL could not be fetched.",
       "checkedFields": [
         "name",
         "description",
+        "who",
         "access",
-        "url",
-        "phone"
+        "phone",
+        "url"
       ],
       "consecutiveFailures": 0,
       "retryCount": 0,
@@ -1868,14 +1869,14 @@
       "nextRetry": null
     },
     "harrow-sangat-activities": {
-      "name": "Sangat Advice Centre — community activities",
+      "name": "Sangam Foundation — community activities",
       "area": "harrow",
-      "fingerprint": "4135728b92386355f1b99518f2e7666de01b2340aa59e8dfc890206a314723d7",
-      "lastAttempt": "2026-11-30",
-      "lastRegularAttempt": "2026-11-30",
-      "lastSourceRead": "2026-11-30",
-      "lastOutcome": "changes_found",
-      "lastSummary": "Sangam Foundation’s activities page describes its clubs at the Sangam Centre in Burnt Oak and explains how to register. Fees and arrangements differ. Current places and accessibility were not confirmed. The separate legal-advice listing is still unconfirmed.",
+      "fingerprint": "c369e13e75600e6537cb95f49bbf861bbf27fa0df3e033e82b88bbb075d4642e",
+      "lastAttempt": "2026-12-01",
+      "lastRegularAttempt": "2026-12-01",
+      "lastSourceRead": "2026-12-01",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "Sangam Foundation's activities page confirms community clubs in Burnt Oak, including gentle yoga, bridge, knitting and older-adult activities. It publishes phone and email joining routes, bookable and drop-in arrangements, and different fees or memberships for individual clubs. Some programme text describes future starts. Current places, accessibility and whether every advertised club is running were not confirmed. No borough residence rule is stated. The old Sangat source URL was inaccessible.",
       "checkedFields": [
         "name",
         "description",
@@ -1910,12 +1911,12 @@
     "westminster-community-fitness": {
       "name": "Everyone Active — Westminster community fitness",
       "area": "westminster",
-      "fingerprint": "2e368313a7ac5859b0e979b7eb607394401d28a0bb2f68e773ebe86bc6f843db",
-      "lastAttempt": "2026-11-30",
-      "lastRegularAttempt": "2026-11-30",
-      "lastSourceRead": "2026-11-30",
-      "lastOutcome": "changes_found",
-      "lastSummary": "ActiveWestminster’s council timetable identifies Everyone Active sessions within the wider Neighbourhood Sports Club programme, including keep fit at community venues. Booking, age groups, cost and places should be checked for the chosen session.",
+      "fingerprint": "04fd79628a5b1071317a7df06589246517cc54a37b6adea57cca608179f40e15",
+      "lastAttempt": "2026-12-01",
+      "lastRegularAttempt": "2026-12-01",
+      "lastSourceRead": "2026-12-01",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "ActiveWestminster confirms the Neighbourhood Sports Club programme with Everyone Active, for people who live, work or study in Westminster, with free or low-cost activities and session-specific audiences and booking arrangements. Its table, labelled November 2026, includes Everyone Active community keep-fit sessions. December sessions, current places and individual session charges were not confirmed. The old Everyone Active page returned a forbidden response.",
       "checkedFields": [
         "name",
         "description",
@@ -1932,17 +1933,17 @@
       "name": "Our Parks — Willesden Library yoga",
       "area": "brent",
       "fingerprint": "3b7c2b03731fba0a96baa43dbab520cbe0728aa6e77a0a04935c592edf64f2b8",
-      "lastAttempt": "2026-11-30",
+      "lastAttempt": "2026-12-01",
       "lastRegularAttempt": "2026-11-30",
       "lastSourceRead": null,
       "lastOutcome": "unable_to_verify",
-      "lastSummary": "An NHS GP practice still describes free adult library yoga and points to the Brent event page. The saved Our Parks route and the linked council event page could not be confirmed as current booking routes. No closure is established.",
+      "lastSummary": "The saved Willesden Library page returned 404 and the Our Parks homepage was inaccessible. Search found indexed provider class listings for Willesden Library yoga on 23 November 2026, plus older council timetables. These establish a previously advertised offer but do not confirm a current December timetable, booking route, costs or access. The existing unconfirmed wording remains appropriate; no closure is established.",
       "checkedFields": [
         "name"
       ],
-      "consecutiveFailures": 2,
-      "retryCount": 0,
-      "nextRetry": "2026-12-01"
+      "consecutiveFailures": 3,
+      "retryCount": 1,
+      "nextRetry": "2026-12-04"
     },
     "milton-keynes-moon-stars-yoga": {
       "name": "Moon and Stars Yoga — Stony Stratford",
@@ -2130,6 +2131,16 @@
         "surrey-liaise-womens-centre"
       ],
       "retry": []
+    },
+    "2026-12-01": {
+      "regular": [
+        "camden-adult-social-care",
+        "harrow-sangat-activities",
+        "westminster-community-fitness"
+      ],
+      "retry": [
+        "brent-our-parks-library-yoga"
+      ]
     }
   },
   "queue": [
@@ -2881,14 +2892,14 @@
       "resourceId": "brent-our-parks-library-yoga",
       "name": "Our Parks — Willesden Library yoga",
       "area": "brent",
-      "reason": "Current sessions, booking and price could not be confirmed from a current provider or booking page. The accessible practice material may describe an earlier offer.",
+      "reason": "The current provider pages could not be read. Indexed provider classes are dated 23 November 2026 and older council timetables do not confirm the current offer or booking route.",
       "sourceUrl": "https://ourparks.org.uk/borough/willesden-library",
       "priority": "normal",
       "key": "e2fcc22f5218926573d465d5baf69f537a71854520f6edeb1ca3034b54fb0825",
       "status": "open",
       "firstSeen": "2026-11-24",
-      "lastSeen": "2026-11-30",
-      "occurrences": 2
+      "lastSeen": "2026-12-01",
+      "occurrences": 3
     },
     {
       "kind": "change",

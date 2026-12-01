@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "day": "2026-12-01",
+  "catalogueCount": 981,
+  "results": [
+    {
+      "id": "camden-adult-social-care",
+      "status": "no_change_found",
+      "summary": "Camden Council's readable adult social care page confirms support with everyday life, independence and unpaid caring. It links an online request for oneself or someone else, and confirms the published phone route for form difficulties or urgent safety concerns. Charges, assessment outcomes, response times and current capacity were not established. The older Camden Care Choices source URL could not be fetched.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://camdencarechoices.camden.gov.uk/adult-social-care-services/contact-adult-social-care/",
+          "ownerType": "council",
+          "retrieval": "failed",
+          "note": "The old source URL returned a fetch error; this does not establish a service closure."
+        },
+        {
+          "url": "https://www.camden.gov.uk/how-adult-social-care-can-support-you",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "The council describes adult care support, unpaid carers, the online request route and the published telephone contact."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "671079c1b151a57ed6180947837a0960b475a0d9ea211c5d6cf2cde58972e8ad"
+    },
+    {
+      "id": "harrow-sangat-activities",
+      "status": "no_change_found",
+      "summary": "Sangam Foundation's activities page confirms community clubs in Burnt Oak, including gentle yoga, bridge, knitting and older-adult activities. It publishes phone and email joining routes, bookable and drop-in arrangements, and different fees or memberships for individual clubs. Some programme text describes future starts. Current places, accessibility and whether every advertised club is running were not confirmed. No borough residence rule is stated. The old Sangat source URL was inaccessible.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.sangat.org.uk/Activities.html",
+          "ownerType": "provider",
+          "retrieval": "failed",
+          "note": "The legacy source address was inaccessible. No closure or organisational relationship is inferred."
+        },
+        {
+          "url": "https://sangamfoundation.org.uk/activites/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The current listing's provider describes its named activities, Burnt Oak venue, varying membership or activity charges and direct sign-up contact."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "c369e13e75600e6537cb95f49bbf861bbf27fa0df3e033e82b88bbb075d4642e"
+    },
+    {
+      "id": "westminster-community-fitness",
+      "status": "no_change_found",
+      "summary": "ActiveWestminster confirms the Neighbourhood Sports Club programme with Everyone Active, for people who live, work or study in Westminster, with free or low-cost activities and session-specific audiences and booking arrangements. Its table, labelled November 2026, includes Everyone Active community keep-fit sessions. December sessions, current places and individual session charges were not confirmed. The old Everyone Active page returned a forbidden response.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.everyoneactive.com/centre/westminster-community-outreach/",
+          "ownerType": "provider",
+          "retrieval": "failed",
+          "note": "The legacy provider page returned HTTP 403; no closure is inferred."
+        },
+        {
+          "url": "https://active.westminster.gov.uk/neighbourhood-sports-club-programme/",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "The council programme page names Everyone Active, states the broad eligibility and free or low-cost offer, and presents a November 2026 session table with provider and audience filters."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "04fd79628a5b1071317a7df06589246517cc54a37b6adea57cca608179f40e15"
+    },
+    {
+      "id": "brent-our-parks-library-yoga",
+      "status": "unable_to_verify",
+      "summary": "The saved Willesden Library page returned 404 and the Our Parks homepage was inaccessible. Search found indexed provider class listings for Willesden Library yoga on 23 November 2026, plus older council timetables. These establish a previously advertised offer but do not confirm a current December timetable, booking route, costs or access. The existing unconfirmed wording remains appropriate; no closure is established.",
+      "checkedFields": [
+        "name"
+      ],
+      "sources": [
+        {
+          "url": "https://ourparks.org.uk/borough/willesden-library",
+          "ownerType": "provider",
+          "retrieval": "failed",
+          "note": "The saved programme URL returned HTTP 404."
+        },
+        {
+          "url": "https://www.ourparks.org.uk/",
+          "ownerType": "provider",
+          "retrieval": "failed",
+          "note": "The homepage was inaccessible through the research tool; the current maintenance notice could not be read."
+        },
+        {
+          "url": "https://ourparks.org.uk/classes?field_geofield_distance%5Borigin%5D=SW9+6SN&page=4",
+          "ownerType": "provider",
+          "retrieval": "official_indexed",
+          "note": "Search showed Willesden Library yoga classes dated 23 November 2026. Indexed past dates cannot establish current availability or booking arrangements."
+        }
+      ],
+      "findings": [],
+      "failureReason": "The current provider pages could not be read. Indexed provider classes are dated 23 November 2026 and older council timetables do not confirm the current offer or booking route.",
+      "kind": "retry",
+      "fingerprint": "3b7c2b03731fba0a96baa43dbab520cbe0728aa6e77a0a04935c592edf64f2b8"
+    }
+  ]
+}
