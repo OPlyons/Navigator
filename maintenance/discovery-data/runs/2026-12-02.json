@@ -1,0 +1,237 @@
+{
+  "schemaVersion": 1,
+  "day": "2026-12-02",
+  "results": [
+    {
+      "key": "[\"surrey\",\"Alcohol and drug support\"]",
+      "outcome": "completed",
+      "queries": [
+        "Surrey young people drug alcohol support official council provider current",
+        "site:surreycc.gov.uk alcohol drug support Surrey residents service",
+        "Surrey addiction recovery groups family support current provider"
+      ],
+      "summary": "A bounded search checked current provider, NHS and council results. The existing adult services remain represented, while Catch22's countywide substance-use service for young people and their families was distinct and had a clear public referral route.",
+      "candidates": [
+        {
+          "resource": {
+            "name": "Surrey Young People's Substance Use Service",
+            "directoryId": "surrey",
+            "category": "Alcohol and drug support",
+            "description": "Free and confidential one-to-one support for young people affected by their own or someone else's drug or alcohol use, with help also available to parents and families.",
+            "who": "Young people aged 11 to 25 who live in Surrey, and parents or family members seeking support around a young person's substance use.",
+            "access": "Young people, parents and professionals can use the referral routes on the Catch22 service page. The service also accepts self-referrals.",
+            "check": "The service will consider whether the referral fits its substance-use offer. Ask about current waiting times, appointment locations and any accessibility needs.",
+            "url": "https://www.catch-22.org.uk/find-services/surrey-young-peoples-substance-use/",
+            "sourceUrl": "https://www.catch-22.org.uk/find-services/surrey-young-peoples-substance-use/",
+            "sourceOwner": "Catch22",
+            "coverage": "Young people aged 11 to 25 across Surrey, with support for parents and families."
+          },
+          "checkedFields": [
+            "name",
+            "description",
+            "who",
+            "access",
+            "check",
+            "url",
+            "coverage"
+          ],
+          "sources": [
+            {
+              "url": "https://www.catch-22.org.uk/find-services/surrey-young-peoples-substance-use/",
+              "ownerType": "provider",
+              "retrieval": "page",
+              "note": "The provider describes a free, confidential countywide service for ages 11 to 25, one-to-one and family support, and self, parent and professional referral routes."
+            },
+            {
+              "url": "https://www.nhs.uk/services/service-directory/surrey-young-peoples-substance-misuse-service/N10982297",
+              "ownerType": "nhs",
+              "retrieval": "page",
+              "note": "The NHS service directory confirms the provider, Surrey coverage, age range and substance-use support for young people."
+            }
+          ],
+          "evidence": "Catch22's current service page describes free and confidential substance-use support for Surrey residents aged 11 to 25, including one-to-one help, family support and public referral routes; the NHS directory confirms the service and coverage.",
+          "limitations": "The sources do not establish current waiting times, appointment locations for every part of Surrey or detailed accessibility arrangements. Acceptance follows the service's assessment."
+        }
+      ]
+    },
+    {
+      "key": "[\"surrey\",\"Food and essentials\"]",
+      "outcome": "completed",
+      "queries": [
+        "Surrey food support community pantry official council voluntary current districts",
+        "site:surreycc.gov.uk food banks community fridges Surrey residents",
+        "Surrey community fridge pantry local support provider current"
+      ],
+      "summary": "The search checked current council, official-network and provider pages. Existing foodbanks cover Epsom and Woking; Mid Surrey Community Fridges was a distinct, openly accessible food-sharing service with current locations across Dorking, Leatherhead and Mole Valley villages.",
+      "candidates": [
+        {
+          "resource": {
+            "name": "Mid Surrey Community Fridges",
+            "directoryId": "surrey",
+            "category": "Food and essentials",
+            "description": "Community fridges sharing surplus food through regular sessions in several Mid Surrey locations, helping residents access food while reducing waste.",
+            "who": "Anyone who can reach one of the current community-fridge sessions in Dorking, Leatherhead or the listed Mole Valley villages.",
+            "access": "Check the provider's current locations and opening times, then attend a listed session. The provider says everyone can use the fridges.",
+            "check": "Food and quantities vary because the service redistributes surplus supplies. A voluntary contribution is suggested; confirm the current session before travelling.",
+            "url": "https://www.mscfridges.org/",
+            "sourceUrl": "https://www.mscfridges.org/",
+            "sourceOwner": "Mid Surrey Community Fridges",
+            "coverage": "Face-to-face community-fridge sessions in Dorking, Leatherhead and villages in the Mole Valley area of Surrey."
+          },
+          "checkedFields": [
+            "name",
+            "description",
+            "who",
+            "access",
+            "check",
+            "url",
+            "coverage"
+          ],
+          "sources": [
+            {
+              "url": "https://www.mscfridges.org/",
+              "ownerType": "provider",
+              "retrieval": "page",
+              "note": "The provider says everyone can use the fridges and publishes current locations, sessions and the suggested voluntary contribution."
+            },
+            {
+              "url": "https://www.surreyep.org.uk/surreys-zero-waste-map-accessible-version/",
+              "ownerType": "official_network",
+              "retrieval": "page",
+              "note": "Surrey Environment Partnership's accessible zero-waste directory independently lists Mid Surrey Community Fridges and its local food-sharing role."
+            }
+          ],
+          "evidence": "The provider publishes recurring community-fridge sessions in Dorking, Leatherhead and Mole Valley villages and states that everyone can use them; Surrey Environment Partnership also identifies the scheme as a local food-sharing resource.",
+          "limitations": "Surplus food and quantities are not guaranteed. Session details can change, and the sources do not describe accessibility at every venue. The provider currently suggests a voluntary contribution rather than requiring a fixed charge."
+        }
+      ]
+    },
+    {
+      "key": "[\"surrey\",\"Housing and homelessness\"]",
+      "outcome": "completed",
+      "queries": [
+        "Surrey homelessness housing advice official district council current service",
+        "Surrey supported housing homeless charity current referral",
+        "site:surreycc.gov.uk homelessness housing support Surrey adults"
+      ],
+      "summary": "A limited search reviewed district and provider services rather than treating Surrey as one housing authority. The Hope Hub had current provider evidence for crisis and homelessness support specifically in Surrey Heath and the surrounding area, distinct from the existing countywide supported-housing and Woking listings.",
+      "candidates": [
+        {
+          "resource": {
+            "name": "The Hope Hub — Surrey Heath homelessness support",
+            "directoryId": "surrey",
+            "category": "Housing and homelessness",
+            "description": "Crisis, drop-in and outreach support intended to prevent and end homelessness, including practical help and routes into accommodation and other services.",
+            "who": "People who are homeless, at risk of homelessness, sofa surfing or recently housed in Surrey Heath Borough and the surrounding area.",
+            "access": "Use The Hope Hub's public contact route or visit during the current drop-in hours shown on its crisis-support page. Emergency-accommodation referrals are handled through Surrey Heath Borough Council.",
+            "check": "Contact the service before travelling to confirm opening times, the help available and whether your location is within its working area. Accommodation is not guaranteed.",
+            "url": "https://thehopehub.org.uk/crisis-support/",
+            "sourceUrl": "https://thehopehub.org.uk/crisis-support/",
+            "sourceOwner": "The Hope Hub",
+            "coverage": "Surrey Heath Borough and the surrounding area; the service is not presented as countywide Surrey provision."
+          },
+          "checkedFields": [
+            "name",
+            "description",
+            "who",
+            "access",
+            "check",
+            "url",
+            "coverage"
+          ],
+          "sources": [
+            {
+              "url": "https://thehopehub.org.uk/crisis-support/",
+              "ownerType": "provider",
+              "retrieval": "page",
+              "note": "The provider describes its crisis drop-in, outreach, homelessness-prevention work, intended users, local coverage and accommodation-referral route through Surrey Heath Borough Council."
+            }
+          ],
+          "evidence": "The Hope Hub's current page describes crisis and outreach support for people who are homeless, at risk, sofa surfing or recently housed in Surrey Heath and nearby areas, with a public drop-in and contact route.",
+          "limitations": "The provider does not present this as a countywide Surrey service. Current capacity, eligibility for individual accommodation options and accessibility are not fully established, and accommodation cannot be promised."
+        }
+      ]
+    },
+    {
+      "key": "[\"ealing\",\"Safety and abuse support\"]",
+      "outcome": "completed",
+      "queries": [
+        "Ealing domestic abuse sexual violence support official council provider current",
+        "site:ealing.gov.uk domestic abuse support Ealing residents service",
+        "Ealing safety abuse support charity victims current access"
+      ],
+      "summary": "Current council and NHS pages confirmed Advance's borough domestic-abuse support for adults living in Ealing. It is distinct from the existing specialist Southall Black Sisters listing because the public eligibility is not limited by sex, ethnicity, sexuality, immigration status or health condition.",
+      "candidates": [
+        {
+          "resource": {
+            "name": "Advance — Ealing domestic abuse support",
+            "directoryId": "ealing",
+            "category": "Safety and abuse support",
+            "description": "Confidential domestic-abuse support, including information about options and legal rights and help involving police, housing services or court where appropriate.",
+            "who": "People aged 18 or over who live in the London Borough of Ealing and are experiencing domestic abuse, regardless of sex, ethnicity, sexuality, immigration status or health condition.",
+            "access": "Use the Ealing Council page for the current Advance referral and contact routes. A person can seek advice about their own situation through the published service route.",
+            "check": "Use a safe device if needed and check the council page for the current contact method. The service will discuss options and individual circumstances; a particular legal, housing or police outcome is not guaranteed.",
+            "url": "https://www.ealing.gov.uk/info/201085/domestic_violence_and_abuse/723/domestic_abuse_what_help_can_i_access?dismissAnnouncementId=323",
+            "sourceUrl": "https://www.ealing.gov.uk/info/201085/domestic_violence_and_abuse/723/domestic_abuse_what_help_can_i_access?dismissAnnouncementId=323",
+            "sourceOwner": "Ealing Council",
+            "coverage": "Adults aged 18 or over living in the London Borough of Ealing."
+          },
+          "checkedFields": [
+            "name",
+            "description",
+            "who",
+            "access",
+            "check",
+            "url",
+            "coverage"
+          ],
+          "sources": [
+            {
+              "url": "https://www.ealing.gov.uk/info/201085/domestic_violence_and_abuse/723/domestic_abuse_what_help_can_i_access?dismissAnnouncementId=323",
+              "ownerType": "council",
+              "retrieval": "page",
+              "note": "Ealing Council identifies Advance as its support route for adult residents, states the inclusive eligibility and describes help with rights, police, housing and court."
+            },
+            {
+              "url": "https://www.cnwl.nhs.uk/patients-and-carers/safety-safeguarding-adults-and-children/domestic-abuse-support-services",
+              "ownerType": "nhs",
+              "retrieval": "page",
+              "note": "CNWL's safeguarding page independently lists Advance for Ealing and directs people to the borough domestic-abuse support service."
+            }
+          ],
+          "evidence": "Ealing Council's current page describes Advance support for any adult Ealing resident experiencing domestic abuse, with advice on rights and practical help involving police, housing and court; CNWL also lists the Ealing service.",
+          "limitations": "The sources do not establish waiting times, every accessibility adjustment or the outcome of individual legal, police or housing matters. Contact details should be checked on the current official page rather than copied into this proposal."
+        }
+      ]
+    },
+    {
+      "key": "[\"ealing\",\"Alcohol and drug support\"]",
+      "outcome": "completed",
+      "queries": [
+        "Ealing drug alcohol family young people support official council provider current",
+        "site:ealing.gov.uk alcohol drug support Ealing residents",
+        "Ealing recovery groups addiction support current provider"
+      ],
+      "summary": "A bounded search checked current council, public-health and provider results. Ealing RISE and Build on Belief already cover the principal adult, family and recovery routes in the catalogue. A young-person route appeared in official results, but the daily four-candidate limit had been reached, so no additional proposal was saved and it can be reassessed in a later rotation.",
+      "candidates": []
+    },
+    {
+      "key": "[\"ealing\",\"Culture, identity and belonging\"]",
+      "outcome": "completed",
+      "queries": [
+        "Ealing cultural community groups belonging migrants ethnic communities official network",
+        "Ealing identity community social groups local voluntary sector current",
+        "site:ealing.gov.uk community groups culture Ealing"
+      ],
+      "summary": "The limited search reviewed current council, voluntary-sector and provider results. It found broad directories, representative organisations and time-specific events, but no clearly substantiated, non-duplicate recurring activity with a sufficiently clear public joining route. No candidate was forced into the batch.",
+      "candidates": []
+    }
+  ],
+  "newCandidateIds": [
+    "discovery-561125bb4fe645d01708",
+    "discovery-d0434601fd03c8f208ba",
+    "discovery-e78a7990a21c2a0f4a3c",
+    "discovery-a820805a7e15b2ba257e"
+  ],
+  "skippedCandidates": []
+}
