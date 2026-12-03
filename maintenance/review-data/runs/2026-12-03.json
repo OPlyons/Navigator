@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "day": "2026-12-03",
+  "catalogueCount": 981,
+  "results": [
+    {
+      "id": "harrow-discovered-5b9ab492f902",
+      "status": "unable_to_verify",
+      "summary": "Sangam Foundation's homepage and projects page were readable. The projects page names pro bono legal advice within Project Maitri but still describes it as an offer to come when fully launched. Indexed Barnet Council entries describe an advice centre, and an indexed charity report describes earlier consultations. These sources do not establish the current legal advice offer, scope, eligibility, booking process or charges. The provider's general enquiry route remains available; no closure is established.",
+      "checkedFields": [
+        "name",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://sangamfoundation.org.uk/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable Sangam Foundation homepage identifies the provider and its general contact route, but does not confirm a current legal advice service."
+        },
+        {
+          "url": "https://sangamfoundation.org.uk/projects/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Project Maitri names pro bono legal advice from RPK Solicitors using future-launch wording; no current legal appointment process or service-specific eligibility is published."
+        },
+        {
+          "url": "https://www.barnet.gov.uk/directories/directme/sangam-centre",
+          "ownerType": "council",
+          "retrieval": "official_indexed",
+          "note": "Indexed council text describes Sangam Advice Centre and legal advice but links an older website. The listing does not resolve the provider's future-launch wording or establish current service arrangements."
+        }
+      ],
+      "findings": [],
+      "failureReason": "Provider wording describes legal advice as a future offer, while indexed council and historical report material describes provision. Current operation, scope, eligibility, charges and appointments cannot be confirmed within this bounded check.",
+      "kind": "retry",
+      "fingerprint": "b9cff95cb5c643e08bc81ae2c8d86413009f02f888eb1c5ff17f88c9c3ed2b07"
+    }
+  ]
+}

@@ -1,10 +1,10 @@
 {
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-03",
   "total": 981,
   "attempted": 981,
   "attemptedInLast28Days": 981,
   "sourceReadInLast28Days": 979,
-  "lastRecordedRun": "2026-12-01",
+  "lastRecordedRun": "2026-12-03",
   "monthlySourceChecksOverdue": [
     {
       "id": "brent-our-parks-library-yoga",
@@ -42,14 +42,14 @@
       "resourceId": "harrow-discovered-5b9ab492f902",
       "name": "Sangam Advice Centre — legal advice",
       "area": "harrow",
-      "reason": "The current legal-advice offer, eligibility, fees and access route remain unconfirmed. Do not infer closure from the conflicting sources.",
+      "reason": "Provider wording describes legal advice as a future offer, while indexed council and historical report material describes provision. Current operation, scope, eligibility, charges and appointments cannot be confirmed within this bounded check.",
       "sourceUrl": "https://www.nhs.uk/services/service-directory/sangam-centre/N10498810",
       "priority": "normal",
       "key": "813d4747d08397d2879a5b6549e8c56a70bef95452672133185e0f4c3236874b",
       "status": "open",
       "firstSeen": "2026-11-24",
-      "lastSeen": "2026-11-30",
-      "occurrences": 2
+      "lastSeen": "2026-12-03",
+      "occurrences": 3
     },
     {
       "kind": "verification",
@@ -85,101 +85,6 @@
       "lastSeen": "2026-11-24",
       "occurrences": 3,
       "closedOn": "2026-11-30"
-    },
-    {
-      "kind": "change",
-      "resourceId": "cnwl-recovery-college",
-      "name": "CNWL Recovery and Wellbeing College",
-      "area": "wider-support",
-      "field": "url",
-      "currentValue": "https://www.cnwl.nhs.uk/services/recovery-and-wellbeing-college/how-enrol-recovery-and-wellbeing-college",
-      "proposedValue": "https://www.cnwl.nhs.uk/services/recovery-and-wellbeing-college/how-to-become-a-student",
-      "reason": "The directory sends learners to the former enrolment URL, while the current NHS page contains the enrolment route.",
-      "sourceUrl": "https://www.cnwl.nhs.uk/services/recovery-and-wellbeing-college/how-to-become-a-student",
-      "evidence": "The NHS student page links to the college enrolment form and lists non-digital ways to enrol.",
-      "priority": "normal",
-      "key": "534ec95acff1f61b94c2c870924f02a56c381ffce80b5e1eff567607dac93cd6",
-      "status": "applied",
-      "firstSeen": "2026-11-21",
-      "lastSeen": "2026-11-21",
-      "occurrences": 1,
-      "closedOn": "2026-11-24"
-    },
-    {
-      "kind": "change",
-      "resourceId": "ealing-adult-learning",
-      "name": "Learn Ealing",
-      "area": "ealing",
-      "field": "phone",
-      "currentValue": "",
-      "proposedValue": "020 8825 5577",
-      "reason": "The empty phone field omits the council’s published Learn Ealing enquiry number.",
-      "sourceUrl": "https://www.ealing.gov.uk/info/201108/learning_and_schools/2814/adult_learning",
-      "evidence": "The council gives this number in the contact section of its adult learning page.",
-      "priority": "normal",
-      "key": "ab38be70e399a4f5035f02ff8de39958fcf86cf7d9599d41225ceadfe1bb7ff9",
-      "status": "applied",
-      "firstSeen": "2026-11-21",
-      "lastSeen": "2026-11-21",
-      "occurrences": 1,
-      "closedOn": "2026-11-24"
-    },
-    {
-      "kind": "change",
-      "resourceId": "ealing-adult-learning",
-      "name": "Learn Ealing",
-      "area": "ealing",
-      "field": "access",
-      "currentValue": "Browse the course listings and enrol using the details for your chosen course.",
-      "proposedValue": "Use the council’s Learn Ealing link to register online, then attend an information and advice session. You can call Learn Ealing if you need help getting started.",
-      "reason": "The council gives two enrolment steps, not just a course search.",
-      "sourceUrl": "https://www.ealing.gov.uk/info/201108/learning_and_schools/2814/adult_learning",
-      "evidence": "The enrolment section directs learners to register online and attend an IAG session. A contact number is provided below it.",
-      "priority": "normal",
-      "key": "368a5455c299074209a0dabe53c861fade4d6db191323df1e49a6f3d722ce7fe",
-      "status": "applied",
-      "firstSeen": "2026-11-21",
-      "lastSeen": "2026-11-21",
-      "occurrences": 1,
-      "closedOn": "2026-11-24"
-    },
-    {
-      "kind": "change",
-      "resourceId": "ealing-adult-social-care",
-      "name": "Ealing Adult Social Care",
-      "area": "ealing",
-      "field": "url",
-      "currentValue": "https://www.ealing.gov.uk/info/201073/health_and_adult_social_care",
-      "proposedValue": "https://www.ealing.gov.uk/info/201082/what_to_expect_from_adult_social_care/2526/contacting_adult_social_care",
-      "reason": "The listed index requires extra navigation to reach the contact routes.",
-      "sourceUrl": "https://www.ealing.gov.uk/info/201082/what_to_expect_from_adult_social_care/2526/contacting_adult_social_care",
-      "evidence": "The council contact page links directly to the self-referral form and gives the same telephone number.",
-      "priority": "normal",
-      "key": "548a74e0a2d0a9a7c2e0b2f929a40c0ee64372ad6a53a67cb89fe43fc656e3b6",
-      "status": "applied",
-      "firstSeen": "2026-11-21",
-      "lastSeen": "2026-11-21",
-      "occurrences": 1,
-      "closedOn": "2026-11-24"
-    },
-    {
-      "kind": "change",
-      "resourceId": "ealing-adult-social-care",
-      "name": "Ealing Adult Social Care",
-      "area": "ealing",
-      "field": "access",
-      "currentValue": "Call the adult social care contact centre or use the council website.",
-      "proposedValue": "Call the council or use its self-referral form. If you are contacting the council for someone else, make sure they know first; there is a separate form for representatives.",
-      "reason": "The council distinguishes asking for yourself from contacting it for somebody else.",
-      "sourceUrl": "https://www.ealing.gov.uk/info/201082/what_to_expect_from_adult_social_care/2526/contacting_adult_social_care",
-      "evidence": "The council lists the two forms and asks representatives to make the person aware before making contact.",
-      "priority": "normal",
-      "key": "c18fd96c092a62b5e2e2f039ac4983e5dbe7f11e60a556af0dcb96a51df9342e",
-      "status": "applied",
-      "firstSeen": "2026-11-21",
-      "lastSeen": "2026-11-21",
-      "occurrences": 1,
-      "closedOn": "2026-11-24"
     },
     {
       "kind": "change",
@@ -680,11 +585,6 @@
   ],
   "runsInLast7Days": [
     {
-      "day": "2026-11-24",
-      "regular": 7,
-      "retries": 0
-    },
-    {
       "day": "2026-11-30",
       "regular": 6,
       "retries": 0
@@ -692,6 +592,11 @@
     {
       "day": "2026-12-01",
       "regular": 3,
+      "retries": 1
+    },
+    {
+      "day": "2026-12-03",
+      "regular": 0,
       "retries": 1
     }
   ]
