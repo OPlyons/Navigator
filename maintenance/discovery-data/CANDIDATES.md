@@ -1,7 +1,7 @@
 # New resource suggestions
 
-Last saved search: 2026-12-02. 72 of 300 area/category combinations attempted.
-7 resources await publication. Search coverage is limited, not exhaustive.
+Last saved search: 2026-12-03. 78 of 300 area/category combinations attempted.
+11 resources await publication. Search coverage is limited, not exhaustive.
 
 Candidates are public-source research only. They have not been added to the public directory. Eligible additions publish automatically after the normal quality checks; uncertain cases remain flagged. Existing listing reviews have their own progress and limits.
 
@@ -100,4 +100,59 @@ Category: Safety and abuse support
 - Limitations: The sources do not establish waiting times, every accessibility adjustment or the outcome of individual legal, police or housing matters. Contact details should be checked on the current official page rather than copied into this proposal.
 - Source: <https://www.ealing.gov.uk/info/201085/domestic_violence_and_abuse/723/domestic_abuse_what_help_can_i_access?dismissAnnouncementId=323> — Ealing Council identifies Advance as its support route for adult residents, states the inclusive eligibility and describes help with rights, police, housing and court.
 - Source: <https://www.cnwl.nhs.uk/patients-and-carers/safety-safeguarding-adults-and-children/domestic-abuse-support-services> — CNWL's safeguarding page independently lists Advance for Ealing and directs people to the borough domestic-abuse support service.
+
+## Simply Connect Barnet — barnet
+Candidate: discovery-ba1a1831e6bbd805c825. Source checked: 2026-12-03.
+Category: Local service directories
+- What it offers: An online directory for finding Barnet community services, support, activities, social groups and volunteering opportunities.
+- Who: Barnet residents, relatives, carers and professionals looking for local voluntary and community support or activities.
+- Access: Browse the website or use its search tools to find local services. Listings can be shared, bookmarked or printed.
+- Costs/checks: Directory entries are supplied by participating organisations. Check eligibility, cost, accessibility and current availability with the individual service before relying on a listing.
+- Coverage: Community services and activities serving residents of the London Borough of Barnet.
+- Website: <https://barnet.simplyconnect.uk/about-us>
+- Evidence: The current provider page describes a public search directory for local Barnet services and activities, including advice, social connection, specialist support and volunteering, with tools to share, bookmark and print listings.
+- Limitations: The directory does not itself deliver the listed services or guarantee that every entry is current. Costs, eligibility, accessibility and availability vary between organisations.
+- Source: <https://barnet.simplyconnect.uk/about-us> — The current directory page explains that people can browse and search Barnet community services, support, social activities and volunteering, and identifies its partnership with CommUNITY Barnet.
+
+## Barnet Community Food Gardens — barnet
+Candidate: discovery-cce011345cb28132444a. Source checked: 2026-12-03.
+Category: Nature and outdoors
+- What it offers: A network of community food-growing projects where people can spend time outdoors, meet others, volunteer, learn growing skills and support local biodiversity.
+- Who: People interested in joining or volunteering with a community garden in Barnet, including people without previous gardening experience.
+- Access: Use the current Barnet Community Food Gardens map linked from Your Health Barnet to find a nearby project, then follow the project's contact or community-group route before attending.
+- Costs/checks: Projects have different sessions, facilities and ways to join. Confirm the current timetable, venue access, any age conditions and whether tools or booking are needed.
+- Coverage: Community garden projects in East Barnet, New Barnet, Friern Barnet, West Hendon, Golders Green and Mill Hill East.
+- Website: <https://www.yourhealthbarnet.org/barnet-food-gardens-summer-edition>
+- Evidence: Your Health Barnet's current page lists seven community food-growing locations across the borough and describes opportunities to volunteer, meet people, learn skills and support wellbeing and biodiversity; the council's project information confirms an open drop-in model.
+- Limitations: The sources do not establish a single timetable, cost policy or accessibility standard for every garden. Individual projects may change their sessions or joining arrangements.
+- Source: <https://www.yourhealthbarnet.org/barnet-food-gardens-summer-edition> — The current Barnet health-partnership page describes volunteering, wellbeing, skills and biodiversity benefits, lists seven garden locations and links to the project map and community group.
+- Source: <https://www.barnet.gov.uk/community/get-involved-your-community/connecting-communities/barnet-community-food-growing-project> — Barnet Council's indexed project page states that people can join drop-in gardening sessions without an ongoing commitment.
+
+## Volunteer Centre Islington — islington
+Candidate: discovery-5dcc812a77f96879710c. Source checked: 2026-12-03.
+Category: Learning, work and volunteering
+- What it offers: Help to search and apply for local volunteering roles, with advice and one-to-one support for people who would like help finding a suitable opportunity.
+- Who: People who want to volunteer in Islington, including those hoping to meet people, learn skills, build confidence or contribute to their community.
+- Access: Search roles and create a volunteer profile on the centre's website. Contact the Volunteer Centre team using the public details on the page if you would like help finding a suitable role.
+- Costs/checks: Each volunteering role has its own age, availability, skills, safeguarding and access requirements. Check the individual opportunity before applying.
+- Coverage: Volunteering opportunities and support for people interested in volunteering across the London Borough of Islington.
+- Website: <https://vai.org.uk/volunteering/>
+- Evidence: Volunteer Centre Islington's current page offers a searchable local role platform and advisor support, while Islington Council identifies Voluntary Action Islington as the borough route for finding and registering for volunteering opportunities.
+- Limitations: The centre cannot guarantee that a particular role will be available or suitable. Conditions, expenses, accessibility and safeguarding checks vary by host organisation.
+- Source: <https://vai.org.uk/volunteering/> — The provider describes local role search, online applications, advisor support and its accredited borough-wide Volunteer Centre service.
+- Source: <https://www.islington.gov.uk/advice/voluntary-and-community-sector/get-involved> — Islington Council directs residents to Voluntary Action Islington for borough opportunities and publishes registration and contact routes.
+
+## Islington Law Centre — islington
+Candidate: discovery-bd649ba3c35ed207ce9c. Source checked: 2026-12-03.
+Category: Legal advice and rights
+- What it offers: Specialist legal advice and assistance covering debt, education, housing, immigration and welfare benefits, with additional evening advice sessions.
+- Who: People who live or work in Islington and need independent legal advice; individual services and legal-aid work may have further eligibility conditions.
+- Access: Use the contact page or main enquiry route on the Law Centre website to ask for advice or an appointment. Check the separate evening-clinic information if daytime contact is difficult.
+- Costs/checks: The Law Centre will decide whether it can advise or represent someone and whether funding or legal-aid rules apply. Contact it promptly because legal problems can have time limits.
+- Coverage: Independent legal advice serving people in the London Borough of Islington, with some projects having wider or more specific eligibility.
+- Website: <https://www.islingtonlaw.org.uk/>
+- Evidence: The Law Centre's current site offers specialist legal help and a public appointment route, while Islington Council confirms borough funding for free independent advice covering benefits, debt, housing, education, family law, employment and immigration.
+- Limitations: Not every enquiry will qualify for ongoing casework, representation or legal aid. Capacity, waiting times and accessibility arrangements are not fully established by the sources.
+- Source: <https://www.islingtonlaw.org.uk/> — The current provider page lists specialist debt, education, housing, immigration and welfare-benefits services, an evening clinic and direct contact for appointments.
+- Source: <https://www.islington.gov.uk/advice/free-independent-advice> — Islington Council confirms that it funds the independent Law Centre to provide free advice and legal services to people who live and work in the borough across several legal areas.
 

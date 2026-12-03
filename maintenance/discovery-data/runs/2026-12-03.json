@@ -1,0 +1,237 @@
+{
+  "schemaVersion": 1,
+  "day": "2026-12-03",
+  "results": [
+    {
+      "key": "[\"barnet\",\"Local service directories\"]",
+      "outcome": "completed",
+      "queries": [
+        "Barnet local community service directory official council voluntary current",
+        "site:barnet.gov.uk community directory local support services Barnet",
+        "Barnet voluntary community directory services residents current"
+      ],
+      "summary": "A bounded search checked council, voluntary-sector and provider directories. Simply Connect Barnet was missing from the catalogue and provides a current public search route for local community services, activities, advice and volunteering.",
+      "candidates": [
+        {
+          "resource": {
+            "name": "Simply Connect Barnet",
+            "directoryId": "barnet",
+            "category": "Local service directories",
+            "description": "An online directory for finding Barnet community services, support, activities, social groups and volunteering opportunities.",
+            "who": "Barnet residents, relatives, carers and professionals looking for local voluntary and community support or activities.",
+            "access": "Browse the website or use its search tools to find local services. Listings can be shared, bookmarked or printed.",
+            "check": "Directory entries are supplied by participating organisations. Check eligibility, cost, accessibility and current availability with the individual service before relying on a listing.",
+            "url": "https://barnet.simplyconnect.uk/about-us",
+            "sourceUrl": "https://barnet.simplyconnect.uk/about-us",
+            "sourceOwner": "Simply Connect Barnet",
+            "coverage": "Community services and activities serving residents of the London Borough of Barnet."
+          },
+          "checkedFields": [
+            "name",
+            "description",
+            "who",
+            "access",
+            "check",
+            "url",
+            "coverage"
+          ],
+          "sources": [
+            {
+              "url": "https://barnet.simplyconnect.uk/about-us",
+              "ownerType": "provider",
+              "retrieval": "page",
+              "note": "The current directory page explains that people can browse and search Barnet community services, support, social activities and volunteering, and identifies its partnership with CommUNITY Barnet."
+            }
+          ],
+          "evidence": "The current provider page describes a public search directory for local Barnet services and activities, including advice, social connection, specialist support and volunteering, with tools to share, bookmark and print listings.",
+          "limitations": "The directory does not itself deliver the listed services or guarantee that every entry is current. Costs, eligibility, accessibility and availability vary between organisations."
+        }
+      ]
+    },
+    {
+      "key": "[\"barnet\",\"Nature and outdoors\"]",
+      "outcome": "completed",
+      "queries": [
+        "Barnet nature outdoor community groups volunteering official current",
+        "site:barnet.gov.uk parks walks volunteering nature Barnet residents",
+        "Barnet green spaces community gardening accessible activities current provider"
+      ],
+      "summary": "The search reviewed current council, health-partnership and community-provider pages. Barnet's community food-garden network offered a clear outdoor volunteering and social route across several borough locations and was not already represented in the catalogue.",
+      "candidates": [
+        {
+          "resource": {
+            "name": "Barnet Community Food Gardens",
+            "directoryId": "barnet",
+            "category": "Nature and outdoors",
+            "description": "A network of community food-growing projects where people can spend time outdoors, meet others, volunteer, learn growing skills and support local biodiversity.",
+            "who": "People interested in joining or volunteering with a community garden in Barnet, including people without previous gardening experience.",
+            "access": "Use the current Barnet Community Food Gardens map linked from Your Health Barnet to find a nearby project, then follow the project's contact or community-group route before attending.",
+            "check": "Projects have different sessions, facilities and ways to join. Confirm the current timetable, venue access, any age conditions and whether tools or booking are needed.",
+            "url": "https://www.yourhealthbarnet.org/barnet-food-gardens-summer-edition",
+            "sourceUrl": "https://www.yourhealthbarnet.org/barnet-food-gardens-summer-edition",
+            "sourceOwner": "Your Health Barnet",
+            "coverage": "Community garden projects in East Barnet, New Barnet, Friern Barnet, West Hendon, Golders Green and Mill Hill East."
+          },
+          "checkedFields": [
+            "name",
+            "description",
+            "who",
+            "access",
+            "check",
+            "url",
+            "coverage"
+          ],
+          "sources": [
+            {
+              "url": "https://www.yourhealthbarnet.org/barnet-food-gardens-summer-edition",
+              "ownerType": "official_network",
+              "retrieval": "page",
+              "note": "The current Barnet health-partnership page describes volunteering, wellbeing, skills and biodiversity benefits, lists seven garden locations and links to the project map and community group."
+            },
+            {
+              "url": "https://www.barnet.gov.uk/community/get-involved-your-community/connecting-communities/barnet-community-food-growing-project",
+              "ownerType": "council",
+              "retrieval": "official_indexed",
+              "note": "Barnet Council's indexed project page states that people can join drop-in gardening sessions without an ongoing commitment."
+            }
+          ],
+          "evidence": "Your Health Barnet's current page lists seven community food-growing locations across the borough and describes opportunities to volunteer, meet people, learn skills and support wellbeing and biodiversity; the council's project information confirms an open drop-in model.",
+          "limitations": "The sources do not establish a single timetable, cost policy or accessibility standard for every garden. Individual projects may change their sessions or joining arrangements."
+        }
+      ]
+    },
+    {
+      "key": "[\"barnet\",\"Physical health and care\"]",
+      "outcome": "completed",
+      "queries": [
+        "Barnet physical health care community support official NHS council current",
+        "site:nhs.uk Barnet community health support service residents",
+        "site:barnet.gov.uk physical health care support adults Barnet"
+      ],
+      "summary": "A limited search checked NHS, council and community-care results. Several clinical or social-care services required assessment or professional referral, and the promising NHS out-of-hospital page was marked for healthcare professionals and did not provide a sufficiently clear public access route. No candidate was forced into the batch.",
+      "candidates": []
+    },
+    {
+      "key": "[\"islington\",\"Faith and belief communities\"]",
+      "outcome": "completed",
+      "queries": [
+        "Islington faith community groups interfaith support official current",
+        "site:islington.gov.uk faith communities groups Islington residents",
+        "Islington faith wellbeing social support local provider current"
+      ],
+      "summary": "The bounded search reviewed council, interfaith-network and provider results. Islington Faiths Forum has a current group-level mission and council recognition, but the pages found did not establish a clear recurring public activity or individual joining route. No uncertain listing was proposed.",
+      "candidates": []
+    },
+    {
+      "key": "[\"islington\",\"Learning, work and volunteering\"]",
+      "outcome": "completed",
+      "queries": [
+        "Islington learning work volunteering support official council provider current",
+        "site:islington.gov.uk adult learning employment volunteering Islington",
+        "Islington community volunteering opportunities support current provider"
+      ],
+      "summary": "Current council and provider pages confirmed Volunteer Centre Islington as the borough's accredited route for searching local roles and receiving individual help to find a suitable opportunity. It was missing from the current Islington catalogue.",
+      "candidates": [
+        {
+          "resource": {
+            "name": "Volunteer Centre Islington",
+            "directoryId": "islington",
+            "category": "Learning, work and volunteering",
+            "description": "Help to search and apply for local volunteering roles, with advice and one-to-one support for people who would like help finding a suitable opportunity.",
+            "who": "People who want to volunteer in Islington, including those hoping to meet people, learn skills, build confidence or contribute to their community.",
+            "access": "Search roles and create a volunteer profile on the centre's website. Contact the Volunteer Centre team using the public details on the page if you would like help finding a suitable role.",
+            "check": "Each volunteering role has its own age, availability, skills, safeguarding and access requirements. Check the individual opportunity before applying.",
+            "url": "https://vai.org.uk/volunteering/",
+            "sourceUrl": "https://vai.org.uk/volunteering/",
+            "sourceOwner": "Voluntary Action Islington",
+            "coverage": "Volunteering opportunities and support for people interested in volunteering across the London Borough of Islington."
+          },
+          "checkedFields": [
+            "name",
+            "description",
+            "who",
+            "access",
+            "check",
+            "url",
+            "coverage"
+          ],
+          "sources": [
+            {
+              "url": "https://vai.org.uk/volunteering/",
+              "ownerType": "provider",
+              "retrieval": "page",
+              "note": "The provider describes local role search, online applications, advisor support and its accredited borough-wide Volunteer Centre service."
+            },
+            {
+              "url": "https://www.islington.gov.uk/advice/voluntary-and-community-sector/get-involved",
+              "ownerType": "council",
+              "retrieval": "page",
+              "note": "Islington Council directs residents to Voluntary Action Islington for borough opportunities and publishes registration and contact routes."
+            }
+          ],
+          "evidence": "Volunteer Centre Islington's current page offers a searchable local role platform and advisor support, while Islington Council identifies Voluntary Action Islington as the borough route for finding and registering for volunteering opportunities.",
+          "limitations": "The centre cannot guarantee that a particular role will be available or suitable. Conditions, expenses, accessibility and safeguarding checks vary by host organisation."
+        }
+      ]
+    },
+    {
+      "key": "[\"islington\",\"Legal advice and rights\"]",
+      "outcome": "completed",
+      "queries": [
+        "Islington legal advice rights official council local charity current",
+        "site:islington.gov.uk legal advice housing immigration benefits Islington",
+        "Islington law centre free legal advice current provider"
+      ],
+      "summary": "The search checked current council, provider and legal-network results. Islington Law Centre was distinct from the existing benefits-focused Islington People's Rights listing and had current evidence for specialist legal help, direct contact and borough funding.",
+      "candidates": [
+        {
+          "resource": {
+            "name": "Islington Law Centre",
+            "directoryId": "islington",
+            "category": "Legal advice and rights",
+            "description": "Specialist legal advice and assistance covering debt, education, housing, immigration and welfare benefits, with additional evening advice sessions.",
+            "who": "People who live or work in Islington and need independent legal advice; individual services and legal-aid work may have further eligibility conditions.",
+            "access": "Use the contact page or main enquiry route on the Law Centre website to ask for advice or an appointment. Check the separate evening-clinic information if daytime contact is difficult.",
+            "check": "The Law Centre will decide whether it can advise or represent someone and whether funding or legal-aid rules apply. Contact it promptly because legal problems can have time limits.",
+            "url": "https://www.islingtonlaw.org.uk/",
+            "sourceUrl": "https://www.islingtonlaw.org.uk/",
+            "sourceOwner": "Islington Law Centre",
+            "coverage": "Independent legal advice serving people in the London Borough of Islington, with some projects having wider or more specific eligibility."
+          },
+          "checkedFields": [
+            "name",
+            "description",
+            "who",
+            "access",
+            "check",
+            "url",
+            "coverage"
+          ],
+          "sources": [
+            {
+              "url": "https://www.islingtonlaw.org.uk/",
+              "ownerType": "provider",
+              "retrieval": "page",
+              "note": "The current provider page lists specialist debt, education, housing, immigration and welfare-benefits services, an evening clinic and direct contact for appointments."
+            },
+            {
+              "url": "https://www.islington.gov.uk/advice/free-independent-advice",
+              "ownerType": "council",
+              "retrieval": "page",
+              "note": "Islington Council confirms that it funds the independent Law Centre to provide free advice and legal services to people who live and work in the borough across several legal areas."
+            }
+          ],
+          "evidence": "The Law Centre's current site offers specialist legal help and a public appointment route, while Islington Council confirms borough funding for free independent advice covering benefits, debt, housing, education, family law, employment and immigration.",
+          "limitations": "Not every enquiry will qualify for ongoing casework, representation or legal aid. Capacity, waiting times and accessibility arrangements are not fully established by the sources."
+        }
+      ]
+    }
+  ],
+  "newCandidateIds": [
+    "discovery-ba1a1831e6bbd805c825",
+    "discovery-cce011345cb28132444a",
+    "discovery-5dcc812a77f96879710c",
+    "discovery-bd649ba3c35ed207ce9c"
+  ],
+  "skippedCandidates": []
+}
