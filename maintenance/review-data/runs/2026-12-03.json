@@ -35,6 +35,40 @@
       "failureReason": "Provider wording describes legal advice as a future offer, while indexed council and historical report material describes provision. Current operation, scope, eligibility, charges and appointments cannot be confirmed within this bounded check.",
       "kind": "retry",
       "fingerprint": "b9cff95cb5c643e08bc81ae2c8d86413009f02f888eb1c5ff17f88c9c3ed2b07"
+    },
+    {
+      "id": "surrey-liaise-womens-centre",
+      "status": "unable_to_verify",
+      "summary": "Indexed Surrey County Council content still names Liaise Women's Centre and describes a women-led organisation for women who live or work in Woking, particularly disadvantaged communities, offering connection and opportunities to develop skills. The direct council profile could not be read. Search also found a Woking Council page for the Maybury venue, but the direct page was inaccessible and its indexed description did not confirm Liaise sessions. Current operation, joining route, timetable, charges and accessibility remain unconfirmed. No closure of Liaise is established.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who"
+      ],
+      "sources": [
+        {
+          "url": "https://communitymarketplace.surreycc.gov.uk/organisation-profile/829",
+          "ownerType": "council",
+          "retrieval": "failed",
+          "note": "The direct saved council profile was inaccessible through the research tool."
+        },
+        {
+          "url": "https://communitymarketplace.surreycc.gov.uk/organisation-profile/829",
+          "ownerType": "council",
+          "retrieval": "official_indexed",
+          "note": "Indexed council text names Liaise, describes its social connection and skills purpose and women living or working in Woking as its audience, but links an older Maybury programme route without a current timetable or joining process."
+        },
+        {
+          "url": "https://www.woking.gov.uk/safety-community-care/support-community/community-centres/maybury-centre",
+          "ownerType": "council",
+          "retrieval": "failed",
+          "note": "The current council venue page could not be opened. Its search excerpt describes the Maybury Centre and venue enquiries, not a confirmed Liaise programme."
+        }
+      ],
+      "findings": [],
+      "failureReason": "Only indexed information describes the named programme. Direct council pages were inaccessible, and no readable current Liaise timetable or joining route was established within the bounded attempt.",
+      "kind": "retry",
+      "fingerprint": "66f260f2d980f487949f65ce41154ef8145dff862c7edbccd6b1f94a8aaea6d1"
     }
   ]
 }
