@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "day": "2026-12-04",
+  "catalogueCount": 981,
+  "results": [
+    {
+      "id": "brent-our-parks-library-yoga",
+      "status": "unable_to_verify",
+      "summary": "This bounded retry did not establish readable current provider evidence for Willesden Library yoga. The Our Parks homepage was inaccessible through the research tool. Current sessions, timetable, joining arrangements, eligibility and charges remain unconfirmed. No factual correction or closure is established; retain the existing unconfirmed wording and previous successful source-check date.",
+      "checkedFields": [],
+      "sources": [
+        {
+          "url": "https://www.ourparks.org.uk/",
+          "ownerType": "provider",
+          "retrieval": "failed",
+          "note": "The provider homepage could not be accessed through the research tool during this retry; no current programme or access details were read from it."
+        }
+      ],
+      "findings": [],
+      "failureReason": "No readable current provider programme or access evidence was established within this bounded retry. The provider homepage was inaccessible; current sessions, timetable, joining route and charges remain unconfirmed.",
+      "kind": "retry",
+      "fingerprint": "3b7c2b03731fba0a96baa43dbab520cbe0728aa6e77a0a04935c592edf64f2b8"
+    }
+  ]
+}

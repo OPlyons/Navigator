@@ -1,10 +1,10 @@
 {
-  "asOf": "2026-12-03",
+  "asOf": "2026-12-04",
   "total": 981,
   "attempted": 981,
   "attemptedInLast28Days": 981,
   "sourceReadInLast28Days": 979,
-  "lastRecordedRun": "2026-12-03",
+  "lastRecordedRun": "2026-12-04",
   "monthlySourceChecksOverdue": [
     {
       "id": "brent-our-parks-library-yoga",
@@ -28,14 +28,14 @@
       "resourceId": "brent-our-parks-library-yoga",
       "name": "Our Parks — Willesden Library yoga",
       "area": "brent",
-      "reason": "The current provider pages could not be read. Indexed provider classes are dated 23 November 2026 and older council timetables do not confirm the current offer or booking route.",
+      "reason": "No readable current provider programme or access evidence was established within this bounded retry. The provider homepage was inaccessible; current sessions, timetable, joining route and charges remain unconfirmed.",
       "sourceUrl": "https://ourparks.org.uk/borough/willesden-library",
       "priority": "normal",
       "key": "e2fcc22f5218926573d465d5baf69f537a71854520f6edeb1ca3034b54fb0825",
       "status": "open",
       "firstSeen": "2026-11-24",
-      "lastSeen": "2026-12-01",
-      "occurrences": 3
+      "lastSeen": "2026-12-04",
+      "occurrences": 4
     },
     {
       "kind": "verification",
@@ -598,6 +598,11 @@
       "day": "2026-12-03",
       "regular": 0,
       "retries": 2
+    },
+    {
+      "day": "2026-12-04",
+      "regular": 0,
+      "retries": 1
     }
   ]
 }

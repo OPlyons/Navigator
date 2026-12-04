@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-12-03",
+  "updatedOn": "2026-12-04",
   "entries": {
     "acas": {
       "name": "Acas employment advice",
@@ -1933,17 +1933,15 @@
       "name": "Our Parks — Willesden Library yoga",
       "area": "brent",
       "fingerprint": "3b7c2b03731fba0a96baa43dbab520cbe0728aa6e77a0a04935c592edf64f2b8",
-      "lastAttempt": "2026-12-01",
+      "lastAttempt": "2026-12-04",
       "lastRegularAttempt": "2026-11-30",
       "lastSourceRead": null,
       "lastOutcome": "unable_to_verify",
-      "lastSummary": "The saved Willesden Library page returned 404 and the Our Parks homepage was inaccessible. Search found indexed provider class listings for Willesden Library yoga on 23 November 2026, plus older council timetables. These establish a previously advertised offer but do not confirm a current December timetable, booking route, costs or access. The existing unconfirmed wording remains appropriate; no closure is established.",
-      "checkedFields": [
-        "name"
-      ],
-      "consecutiveFailures": 3,
-      "retryCount": 1,
-      "nextRetry": "2026-12-04"
+      "lastSummary": "This bounded retry did not establish readable current provider evidence for Willesden Library yoga. The Our Parks homepage was inaccessible through the research tool. Current sessions, timetable, joining arrangements, eligibility and charges remain unconfirmed. No factual correction or closure is established; retain the existing unconfirmed wording and previous successful source-check date.",
+      "checkedFields": [],
+      "consecutiveFailures": 4,
+      "retryCount": 2,
+      "nextRetry": "2026-12-11"
     },
     "milton-keynes-moon-stars-yoga": {
       "name": "Moon and Stars Yoga — Stony Stratford",
@@ -2148,6 +2146,12 @@
       "retry": [
         "harrow-discovered-5b9ab492f902",
         "surrey-liaise-womens-centre"
+      ]
+    },
+    "2026-12-04": {
+      "regular": [],
+      "retry": [
+        "brent-our-parks-library-yoga"
       ]
     }
   },
@@ -2900,14 +2904,14 @@
       "resourceId": "brent-our-parks-library-yoga",
       "name": "Our Parks — Willesden Library yoga",
       "area": "brent",
-      "reason": "The current provider pages could not be read. Indexed provider classes are dated 23 November 2026 and older council timetables do not confirm the current offer or booking route.",
+      "reason": "No readable current provider programme or access evidence was established within this bounded retry. The provider homepage was inaccessible; current sessions, timetable, joining route and charges remain unconfirmed.",
       "sourceUrl": "https://ourparks.org.uk/borough/willesden-library",
       "priority": "normal",
       "key": "e2fcc22f5218926573d465d5baf69f537a71854520f6edeb1ca3034b54fb0825",
       "status": "open",
       "firstSeen": "2026-11-24",
-      "lastSeen": "2026-12-01",
-      "occurrences": 3
+      "lastSeen": "2026-12-04",
+      "occurrences": 4
     },
     {
       "kind": "change",
