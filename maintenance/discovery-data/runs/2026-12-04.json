@@ -1,0 +1,237 @@
+{
+  "schemaVersion": 1,
+  "day": "2026-12-04",
+  "results": [
+    {
+      "key": "[\"hammersmith-fulham\",\"Faith and belief communities\"]",
+      "outcome": "completed",
+      "queries": [
+        "Hammersmith Fulham faith community groups interfaith official current",
+        "site:lbhf.gov.uk faith communities groups Hammersmith Fulham",
+        "Hammersmith Fulham faith wellbeing social support local provider current"
+      ],
+      "summary": "A bounded search reviewed current council, faith-community and provider results. West London Islamic Cultural Centre had current provider evidence for worship, learning and age-specific community activities from a clearly identified Fulham base and was not present in the catalogue or discovery history.",
+      "candidates": [
+        {
+          "resource": {
+            "name": "West London Islamic Cultural Centre",
+            "directoryId": "hammersmith-fulham",
+            "category": "Faith and belief communities",
+            "description": "A Fulham mosque and Islamic community centre offering daily prayers, Quranic and Arabic classes, activities for young people and older adults, lessons and community events.",
+            "who": "People seeking Muslim worship, learning or community activities in Hammersmith and Fulham and nearby areas; some community activities also engage people who are not Muslim.",
+            "access": "Check the centre's website for current services and events, or contact the centre before visiting its Parsons Green address.",
+            "check": "Timetables, age conditions, booking arrangements and any costs vary by activity. Confirm these and any access needs with the centre before attending.",
+            "url": "https://wlicc.org/about",
+            "sourceUrl": "https://wlicc.org/about",
+            "sourceOwner": "West London Islamic Cultural Centre",
+            "coverage": "Based in Fulham and serving Hammersmith, Fulham and several nearby west and south-west London communities."
+          },
+          "checkedFields": [
+            "name",
+            "description",
+            "who",
+            "access",
+            "check",
+            "url",
+            "coverage"
+          ],
+          "sources": [
+            {
+              "url": "https://wlicc.org/about",
+              "ownerType": "provider",
+              "retrieval": "page",
+              "note": "The current provider page identifies the Fulham location, the areas served and a range of worship, learning, youth, older-adult and community activities, with public contact details."
+            }
+          ],
+          "evidence": "The centre's current page establishes a Fulham-based mosque and community hub with daily worship, classes and activities for different ages, and gives a public contact route and explicit local coverage.",
+          "limitations": "The website does not establish a current timetable, accessibility arrangements or costs for every class and activity. Its events page did not show a complete current programme when checked."
+        }
+      ]
+    },
+    {
+      "key": "[\"hammersmith-fulham\",\"Housing and homelessness\"]",
+      "outcome": "completed",
+      "queries": [
+        "Hammersmith Fulham homelessness housing advice official council charity current",
+        "site:lbhf.gov.uk homelessness housing support Hammersmith Fulham residents",
+        "Hammersmith Fulham supported housing rough sleeping local provider current"
+      ],
+      "summary": "The limited search checked council, homelessness-directory and provider results. The strongest specialist result, Hammersmith and Fulham Law Centre's housing service, is already in the catalogue, while other results did not provide a distinct, sufficiently evidenced community resource missing from the directory. No candidate was forced into the batch.",
+      "candidates": []
+    },
+    {
+      "key": "[\"hammersmith-fulham\",\"Learning, work and volunteering\"]",
+      "outcome": "completed",
+      "queries": [
+        "Hammersmith Fulham adult learning employment volunteering official current",
+        "site:lbhf.gov.uk adult learning jobs volunteering residents",
+        "Hammersmith Fulham volunteer centre training work support provider current"
+      ],
+      "summary": "Current provider and NHS pages confirmed Hammersmith and Fulham Volunteer Centre as a borough service offering information, guidance and individual help to find volunteering opportunities. It was absent from the full catalogue and saved candidate history.",
+      "candidates": [
+        {
+          "resource": {
+            "name": "Hammersmith and Fulham Volunteer Centre",
+            "directoryId": "hammersmith-fulham",
+            "category": "Learning, work and volunteering",
+            "description": "Information, advice and guidance to help people find volunteering opportunities that match their skills, interests and goals.",
+            "who": "People interested in volunteering in Hammersmith and Fulham, including those who would like individual help to identify suitable opportunities.",
+            "access": "Contact the centre to request a phone interview or advice. It also offers face-to-face services by appointment at local Jobcentres and weekly term-time sessions at the Macbeth Centre.",
+            "check": "The office does not currently offer walk-in appointments. Check each role's location, time commitment, expenses, safeguarding requirements and accessibility before applying.",
+            "url": "https://hfvc.org.uk/",
+            "sourceUrl": "https://hfvc.org.uk/",
+            "sourceOwner": "Hammersmith and Fulham Volunteer Centre",
+            "coverage": "Volunteering support and opportunities within the London Borough of Hammersmith and Fulham."
+          },
+          "checkedFields": [
+            "name",
+            "description",
+            "who",
+            "access",
+            "check",
+            "url",
+            "coverage"
+          ],
+          "sources": [
+            {
+              "url": "https://hfvc.org.uk/",
+              "ownerType": "provider",
+              "retrieval": "page",
+              "note": "The current provider page describes borough volunteering guidance, phone interviews, appointment routes and current limits on walk-in access."
+            },
+            {
+              "url": "https://www.westlondon.nhs.uk/our-services/adult/mental-health-services/Employment-Support-Services-Individual-Placement-and-Support/employment-support-services-your-community",
+              "ownerType": "nhs",
+              "retrieval": "page",
+              "note": "West London NHS Trust lists the centre as the Hammersmith and Fulham volunteer service and confirms that it supports and develops volunteering opportunities in the borough."
+            }
+          ],
+          "evidence": "The centre's current page offers individual information, advice and matching support, and West London NHS Trust independently identifies it as the borough volunteer centre.",
+          "limitations": "The sources do not guarantee that a suitable vacancy will be available. Requirements, expenses, accessibility and safeguarding checks depend on the individual role."
+        }
+      ]
+    },
+    {
+      "key": "[\"hounslow\",\"Faith and belief communities\"]",
+      "outcome": "completed",
+      "queries": [
+        "Hounslow faith community groups interfaith official council current",
+        "site:hounslow.gov.uk faith communities groups residents",
+        "Hounslow faith wellbeing social support local provider current"
+      ],
+      "summary": "The bounded search reviewed current council, interfaith-network and provider results. Hounslow Friends of Faith had a current public page, explicit borough focus and independent recognition as a local interfaith group, and was not already recorded in the catalogue or candidate history.",
+      "candidates": [
+        {
+          "resource": {
+            "name": "Hounslow Friends of Faith",
+            "directoryId": "hounslow",
+            "category": "Faith and belief communities",
+            "description": "A volunteer-led interfaith group that brings people together across religions, beliefs and non-religious backgrounds to build understanding, friendship and community connections.",
+            "who": "People in Hounslow from different faiths and beliefs, including people with no religious affiliation, who are interested in interfaith connection and community cohesion.",
+            "access": "Use the group's website to view its current programme, membership information or public contact route before attending an activity.",
+            "check": "Activities, venues and booking arrangements vary. Confirm the current details and any accessibility needs with the group before attending.",
+            "url": "https://www.hounslowfriendsoffaith.org/",
+            "sourceUrl": "https://www.hounslowfriendsoffaith.org/",
+            "sourceOwner": "Hounslow Friends of Faith",
+            "coverage": "Focused on people and faith communities in the London Borough of Hounslow, with some links to surrounding boroughs."
+          },
+          "checkedFields": [
+            "name",
+            "description",
+            "who",
+            "access",
+            "check",
+            "url",
+            "coverage"
+          ],
+          "sources": [
+            {
+              "url": "https://www.hounslowfriendsoffaith.org/",
+              "ownerType": "provider",
+              "retrieval": "page",
+              "note": "The current provider page describes the borough focus, inclusive interfaith aims, current programme links, membership route and public contact option."
+            },
+            {
+              "url": "https://www.interfaith.org.uk/involved/groups/local-inter-faith/members",
+              "ownerType": "official_network",
+              "retrieval": "page",
+              "note": "The Inter Faith Network's current member directory recognises Hounslow Friends of Faith as a local interfaith group and links to its website."
+            }
+          ],
+          "evidence": "The group's current page explicitly welcomes connection among people of different religions, beliefs and no religion in Hounslow, while the national interfaith network independently lists it as the borough's local group.",
+          "limitations": "The sources do not establish a single recurring timetable, cost policy or accessibility standard for every activity. People should check the current programme before attending."
+        }
+      ]
+    },
+    {
+      "key": "[\"hounslow\",\"Learning, work and volunteering\"]",
+      "outcome": "completed",
+      "queries": [
+        "Hounslow adult learning employment volunteering official current",
+        "site:hounslow.gov.uk adult learning work volunteering residents",
+        "Hounslow volunteer centre employment training support provider current"
+      ],
+      "summary": "Current provider and council pages confirmed Hounslow Adult and Community Education as a borough-wide adult-learning service with online and community venues, current course search and clear enrolment routes. It was missing from the full catalogue and saved discovery history.",
+      "candidates": [
+        {
+          "resource": {
+            "name": "Hounslow Adult and Community Education",
+            "directoryId": "hounslow",
+            "category": "Learning, work and volunteering",
+            "description": "Adult and community courses for building work skills, confidence, health and wellbeing, family-learning skills or a personal interest, delivered online and at venues across Hounslow.",
+            "who": "Adults looking for community learning, essential or vocational skills, confidence building or routes towards work and further study. Individual courses may have entry conditions.",
+            "access": "Browse current courses online, complete the enrolment form, call the service or visit the Meadowbank centre to ask about enrolment.",
+            "check": "Course dates, entry requirements, venue access, fees and concessions vary. Check the current course information and ask about financial support before enrolling.",
+            "url": "https://www.hace.ac.uk/",
+            "sourceUrl": "https://www.hace.ac.uk/",
+            "sourceOwner": "Hounslow Adult and Community Education",
+            "coverage": "Online learning and adult and community learning venues across the London Borough of Hounslow."
+          },
+          "checkedFields": [
+            "name",
+            "description",
+            "who",
+            "access",
+            "check",
+            "url",
+            "coverage"
+          ],
+          "sources": [
+            {
+              "url": "https://www.hace.ac.uk/",
+              "ownerType": "provider",
+              "retrieval": "page",
+              "note": "The current provider page describes the learning aims, borough venues, online programme, enrolment form, phone and in-person routes, and current fees and concessions information."
+            },
+            {
+              "url": "https://www.hounslow.gov.uk/adulteducation",
+              "ownerType": "council",
+              "retrieval": "page",
+              "note": "Hounslow Council confirms the HACE and Learn Hounslow service names and links to current course search, the 2026/27 prospectus, fees and enrolment."
+            }
+          ],
+          "evidence": "The provider and council pages establish a current borough adult-learning service with searchable courses, community and online delivery, and phone, form and in-person enrolment routes.",
+          "limitations": "The sources do not establish that every course is open to every adult or free. Eligibility, fees, concessions, accessibility and availability must be checked for the chosen course."
+        }
+      ]
+    },
+    {
+      "key": "[\"hounslow\",\"Legal advice and rights\"]",
+      "outcome": "completed",
+      "queries": [
+        "Hounslow legal advice rights official council local charity current",
+        "site:hounslow.gov.uk legal advice housing immigration benefits residents",
+        "Hounslow law centre free legal advice current provider"
+      ],
+      "summary": "The limited search checked council, provider and legal-network results. Citizens Advice Hounslow is already represented in the catalogue, while references to a Hounslow Law Centre did not lead to a sufficiently clear current provider service and access route. No uncertain or duplicate candidate was proposed.",
+      "candidates": []
+    }
+  ],
+  "newCandidateIds": [
+    "discovery-ce9f952e6927d820579d",
+    "discovery-b2fdd721fd440857c084",
+    "discovery-2a71f8f32fafd6a7d3a9",
+    "discovery-0ff23547f55dbdeb2f57"
+  ],
+  "skippedCandidates": []
+}

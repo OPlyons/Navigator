@@ -1,7 +1,7 @@
 # New resource suggestions
 
-Last saved search: 2026-12-03. 78 of 300 area/category combinations attempted.
-11 resources await publication. Search coverage is limited, not exhaustive.
+Last saved search: 2026-12-04. 84 of 300 area/category combinations attempted.
+15 resources await publication. Search coverage is limited, not exhaustive.
 
 Candidates are public-source research only. They have not been added to the public directory. Eligible additions publish automatically after the normal quality checks; uncertain cases remain flagged. Existing listing reviews have their own progress and limits.
 
@@ -155,4 +155,59 @@ Category: Legal advice and rights
 - Limitations: Not every enquiry will qualify for ongoing casework, representation or legal aid. Capacity, waiting times and accessibility arrangements are not fully established by the sources.
 - Source: <https://www.islingtonlaw.org.uk/> — The current provider page lists specialist debt, education, housing, immigration and welfare-benefits services, an evening clinic and direct contact for appointments.
 - Source: <https://www.islington.gov.uk/advice/free-independent-advice> — Islington Council confirms that it funds the independent Law Centre to provide free advice and legal services to people who live and work in the borough across several legal areas.
+
+## West London Islamic Cultural Centre — hammersmith-fulham
+Candidate: discovery-ce9f952e6927d820579d. Source checked: 2026-12-04.
+Category: Faith and belief communities
+- What it offers: A Fulham mosque and Islamic community centre offering daily prayers, Quranic and Arabic classes, activities for young people and older adults, lessons and community events.
+- Who: People seeking Muslim worship, learning or community activities in Hammersmith and Fulham and nearby areas; some community activities also engage people who are not Muslim.
+- Access: Check the centre's website for current services and events, or contact the centre before visiting its Parsons Green address.
+- Costs/checks: Timetables, age conditions, booking arrangements and any costs vary by activity. Confirm these and any access needs with the centre before attending.
+- Coverage: Based in Fulham and serving Hammersmith, Fulham and several nearby west and south-west London communities.
+- Website: <https://wlicc.org/about>
+- Evidence: The centre's current page establishes a Fulham-based mosque and community hub with daily worship, classes and activities for different ages, and gives a public contact route and explicit local coverage.
+- Limitations: The website does not establish a current timetable, accessibility arrangements or costs for every class and activity. Its events page did not show a complete current programme when checked.
+- Source: <https://wlicc.org/about> — The current provider page identifies the Fulham location, the areas served and a range of worship, learning, youth, older-adult and community activities, with public contact details.
+
+## Hammersmith and Fulham Volunteer Centre — hammersmith-fulham
+Candidate: discovery-b2fdd721fd440857c084. Source checked: 2026-12-04.
+Category: Learning, work and volunteering
+- What it offers: Information, advice and guidance to help people find volunteering opportunities that match their skills, interests and goals.
+- Who: People interested in volunteering in Hammersmith and Fulham, including those who would like individual help to identify suitable opportunities.
+- Access: Contact the centre to request a phone interview or advice. It also offers face-to-face services by appointment at local Jobcentres and weekly term-time sessions at the Macbeth Centre.
+- Costs/checks: The office does not currently offer walk-in appointments. Check each role's location, time commitment, expenses, safeguarding requirements and accessibility before applying.
+- Coverage: Volunteering support and opportunities within the London Borough of Hammersmith and Fulham.
+- Website: <https://hfvc.org.uk/>
+- Evidence: The centre's current page offers individual information, advice and matching support, and West London NHS Trust independently identifies it as the borough volunteer centre.
+- Limitations: The sources do not guarantee that a suitable vacancy will be available. Requirements, expenses, accessibility and safeguarding checks depend on the individual role.
+- Source: <https://hfvc.org.uk/> — The current provider page describes borough volunteering guidance, phone interviews, appointment routes and current limits on walk-in access.
+- Source: <https://www.westlondon.nhs.uk/our-services/adult/mental-health-services/Employment-Support-Services-Individual-Placement-and-Support/employment-support-services-your-community> — West London NHS Trust lists the centre as the Hammersmith and Fulham volunteer service and confirms that it supports and develops volunteering opportunities in the borough.
+
+## Hounslow Friends of Faith — hounslow
+Candidate: discovery-2a71f8f32fafd6a7d3a9. Source checked: 2026-12-04.
+Category: Faith and belief communities
+- What it offers: A volunteer-led interfaith group that brings people together across religions, beliefs and non-religious backgrounds to build understanding, friendship and community connections.
+- Who: People in Hounslow from different faiths and beliefs, including people with no religious affiliation, who are interested in interfaith connection and community cohesion.
+- Access: Use the group's website to view its current programme, membership information or public contact route before attending an activity.
+- Costs/checks: Activities, venues and booking arrangements vary. Confirm the current details and any accessibility needs with the group before attending.
+- Coverage: Focused on people and faith communities in the London Borough of Hounslow, with some links to surrounding boroughs.
+- Website: <https://www.hounslowfriendsoffaith.org/>
+- Evidence: The group's current page explicitly welcomes connection among people of different religions, beliefs and no religion in Hounslow, while the national interfaith network independently lists it as the borough's local group.
+- Limitations: The sources do not establish a single recurring timetable, cost policy or accessibility standard for every activity. People should check the current programme before attending.
+- Source: <https://www.hounslowfriendsoffaith.org/> — The current provider page describes the borough focus, inclusive interfaith aims, current programme links, membership route and public contact option.
+- Source: <https://www.interfaith.org.uk/involved/groups/local-inter-faith/members> — The Inter Faith Network's current member directory recognises Hounslow Friends of Faith as a local interfaith group and links to its website.
+
+## Hounslow Adult and Community Education — hounslow
+Candidate: discovery-0ff23547f55dbdeb2f57. Source checked: 2026-12-04.
+Category: Learning, work and volunteering
+- What it offers: Adult and community courses for building work skills, confidence, health and wellbeing, family-learning skills or a personal interest, delivered online and at venues across Hounslow.
+- Who: Adults looking for community learning, essential or vocational skills, confidence building or routes towards work and further study. Individual courses may have entry conditions.
+- Access: Browse current courses online, complete the enrolment form, call the service or visit the Meadowbank centre to ask about enrolment.
+- Costs/checks: Course dates, entry requirements, venue access, fees and concessions vary. Check the current course information and ask about financial support before enrolling.
+- Coverage: Online learning and adult and community learning venues across the London Borough of Hounslow.
+- Website: <https://www.hace.ac.uk/>
+- Evidence: The provider and council pages establish a current borough adult-learning service with searchable courses, community and online delivery, and phone, form and in-person enrolment routes.
+- Limitations: The sources do not establish that every course is open to every adult or free. Eligibility, fees, concessions, accessibility and availability must be checked for the chosen course.
+- Source: <https://www.hace.ac.uk/> — The current provider page describes the learning aims, borough venues, online programme, enrolment form, phone and in-person routes, and current fees and concessions information.
+- Source: <https://www.hounslow.gov.uk/adulteducation> — Hounslow Council confirms the HACE and Learn Hounslow service names and links to current course search, the 2026/27 prospectus, fees and enrolment.
 
