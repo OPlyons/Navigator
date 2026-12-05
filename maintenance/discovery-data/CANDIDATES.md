@@ -1,7 +1,7 @@
 # New resource suggestions
 
-Last saved search: 2026-12-04. 84 of 300 area/category combinations attempted.
-15 resources await publication. Search coverage is limited, not exhaustive.
+Last saved search: 2026-12-05. 90 of 300 area/category combinations attempted.
+19 resources await publication. Search coverage is limited, not exhaustive.
 
 Candidates are public-source research only. They have not been added to the public directory. Eligible additions publish automatically after the normal quality checks; uncertain cases remain flagged. Existing listing reviews have their own progress and limits.
 
@@ -210,4 +210,57 @@ Category: Learning, work and volunteering
 - Limitations: The sources do not establish that every course is open to every adult or free. Eligibility, fees, concessions, accessibility and availability must be checked for the chosen course.
 - Source: <https://www.hace.ac.uk/> — The current provider page describes the learning aims, borough venues, online programme, enrolment form, phone and in-person routes, and current fees and concessions information.
 - Source: <https://www.hounslow.gov.uk/adulteducation> — Hounslow Council confirms the HACE and Learn Hounslow service names and links to current course search, the 2026/27 prospectus, fees and enrolment.
+
+## Richmond Legal Advice Service — richmond-upon-thames
+Candidate: discovery-7e45629a8bd9eb6aae4a. Source checked: 2026-12-05.
+Category: Legal advice and rights
+- What it offers: Free initial legal advice and assistance from qualified volunteer lawyers at a local evening drop-in clinic.
+- Who: People who live in the London Borough of Richmond upon Thames. Visitors must bring proof of their Richmond address.
+- Access: Check the current clinic dates on the service website, then attend the drop-in clinic at Holy Trinity Church in Richmond. No appointment is needed.
+- Costs/checks: The clinic cannot guarantee that everyone will be seen, and the areas of law covered depend on the volunteer lawyers available. Check the current date and arrive before the published start time.
+- Coverage: Residents of the London Borough of Richmond upon Thames only.
+- Website: <https://www.rlas.org.uk/>
+- Evidence: The provider's current page establishes a continuing borough-resident legal advice clinic, a public drop-in access route and clear practical conditions for attending.
+- Limitations: The page does not promise representation or advice in every area of law, and not everyone attending can be guaranteed a consultation. People should check the current clinic dates before travelling.
+- Source: <https://www.rlas.org.uk/> — The current provider page describes free advice from qualified volunteer lawyers, Richmond residence and proof-of-address requirements, the drop-in route, current clinic dates and capacity limits.
+
+## Richmond Cost of Living Directory — richmond-upon-thames
+Candidate: discovery-ce05b390c261a945f0ef. Source checked: 2026-12-05.
+Category: Local service directories
+- What it offers: A council directory of local in-person and virtual community spaces, food support, health and wellbeing help, and advice services.
+- Who: People in Richmond upon Thames looking for local community spaces or practical support. The council says the listed support is for anyone in need, although individual services may have their own conditions.
+- Access: Open the council page and follow the link to browse the directory, then use the contact or joining route shown for the chosen service.
+- Costs/checks: Some listed activities and meals are free while others may charge a small fee. Confirm current opening, eligibility, cost and accessibility with the individual service before attending.
+- Coverage: Local spaces and services in the London Borough of Richmond upon Thames.
+- Website: <https://www.richmond.gov.uk/services/cost_of_living_hub/col_spaces_and_services>
+- Evidence: The council page establishes a current borough directory with a public browsing route and explains the types of local support included and the need to check individual entries.
+- Limitations: The council states that directory information is general and not guaranteed. Individual listings may have changing hours, fees, eligibility or accessibility arrangements.
+- Source: <https://www.richmond.gov.uk/services/cost_of_living_hub/col_spaces_and_services> — The current council page describes the directory's local community spaces, food, health and wellbeing and advice coverage, says support is for anyone in need, explains that some offers have a small fee, and links to the directory.
+
+## Grow Wild Conservation Volunteering — richmond-upon-thames
+Candidate: discovery-8993530ecab44ecd7d4e. Source checked: 2026-12-05.
+Category: Nature and outdoors
+- What it offers: Weekly outdoor conservation sessions in Ham and Twickenham where people can connect with nature, care for habitats and wildlife, and learn practical skills.
+- Who: People who would like to take part in outdoor conservation. The provider welcomes people regardless of previous experience or ability and asks anyone needing adjustments to get in touch.
+- Access: Check the current session details on the provider website, then drop in to the Monday Ham session or Wednesday Meadway Orchard session. People can also contact the provider, and referrals are accepted.
+- Costs/checks: Sessions are outdoors and the activity may vary. Check the current meeting point, weather arrangements and any accessibility needs before attending. Equipment is provided.
+- Coverage: Weekly sessions in Ham and Meadway Orchard in Twickenham, within the London Borough of Richmond upon Thames.
+- Website: <https://www.lgoal.org/get-involved-2/grow-wild-in-richmond-parks/>
+- Evidence: The provider and council pages establish a current weekly conservation programme in two Richmond locations, its inclusive participation offer and public drop-in or contact access routes.
+- Limitations: The sources do not establish that every task or site is suitable for every access need. Participants should discuss adjustments and check current outdoor conditions before attending.
+- Source: <https://www.lgoal.org/get-involved-2/grow-wild-in-richmond-parks/> — The current provider page gives the two weekly locations and times, nature and conservation purpose, inclusive welcome, equipment provision, drop-in and contact routes, and referral option.
+- Source: <https://www.richmond.gov.uk/services/parks_and_open_spaces/volunteering_in_parks> — The council's current parks volunteering page independently confirms that the provider runs two weekly Grow Wild sessions in Ham and Twickenham focused on outdoor activity, habitats, skills and wellbeing.
+
+## Autism Care Navigator Service — brent
+Candidate: discovery-571f825d798a239e855b. Source checked: 2026-12-05.
+Category: Disability and neurodiversity
+- What it offers: A care navigation service providing information about local health and social care services and support to access them, including making a referral where appropriate.
+- Who: Adults who live in Brent and have an autism diagnosis or are waiting for an autism assessment.
+- Access: Use the public phone, email or website route shown on the Brent Council service page to contact the care navigator.
+- Costs/checks: Ask the service what help it can provide, whether a referral is suitable and what current response times or appointment arrangements apply.
+- Coverage: Adults living in the London Borough of Brent who have an autism diagnosis or are waiting for an autism assessment.
+- Website: <https://www.brent.gov.uk/children-young-people-and-families/send-local-offer/send-local-offer-directory/autism-care-navigator>
+- Evidence: Brent Council's current service page establishes a borough-specific adult autism navigation service, its eligibility, the support offered and public ways to contact it.
+- Limitations: The council page does not state costs, response times, accessibility arrangements or a guarantee that the navigator can secure access to another service. People should confirm these points directly.
+- Source: <https://www.brent.gov.uk/children-young-people-and-families/send-local-offer/send-local-offer-directory/autism-care-navigator> — The current council page, updated in September 2026, states the Brent adult eligibility, describes information and access support including referrals, and provides public contact routes.
 

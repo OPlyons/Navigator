@@ -1,0 +1,225 @@
+{
+  "schemaVersion": 1,
+  "day": "2026-12-05",
+  "results": [
+    {
+      "key": "[\"richmond-upon-thames\",\"Legal advice and rights\"]",
+      "outcome": "completed",
+      "queries": [
+        "Richmond upon Thames legal advice rights council local charity current",
+        "site:richmond.gov.uk legal advice housing immigration benefits residents",
+        "Richmond law centre free legal advice provider current"
+      ],
+      "summary": "A bounded search of provider, council and legal-network results found one current borough-specific service with a readable provider page and a clear drop-in route. Richmond Legal Advice Service was not present in the catalogue or saved candidate history.",
+      "candidates": [
+        {
+          "resource": {
+            "name": "Richmond Legal Advice Service",
+            "directoryId": "richmond-upon-thames",
+            "category": "Legal advice and rights",
+            "description": "Free initial legal advice and assistance from qualified volunteer lawyers at a local evening drop-in clinic.",
+            "who": "People who live in the London Borough of Richmond upon Thames. Visitors must bring proof of their Richmond address.",
+            "access": "Check the current clinic dates on the service website, then attend the drop-in clinic at Holy Trinity Church in Richmond. No appointment is needed.",
+            "check": "The clinic cannot guarantee that everyone will be seen, and the areas of law covered depend on the volunteer lawyers available. Check the current date and arrive before the published start time.",
+            "url": "https://www.rlas.org.uk/",
+            "sourceUrl": "https://www.rlas.org.uk/",
+            "sourceOwner": "Richmond Legal Advice Service",
+            "coverage": "Residents of the London Borough of Richmond upon Thames only."
+          },
+          "checkedFields": [
+            "name",
+            "description",
+            "who",
+            "access",
+            "check",
+            "url",
+            "coverage"
+          ],
+          "sources": [
+            {
+              "url": "https://www.rlas.org.uk/",
+              "ownerType": "provider",
+              "retrieval": "page",
+              "note": "The current provider page describes free advice from qualified volunteer lawyers, Richmond residence and proof-of-address requirements, the drop-in route, current clinic dates and capacity limits."
+            }
+          ],
+          "evidence": "The provider's current page establishes a continuing borough-resident legal advice clinic, a public drop-in access route and clear practical conditions for attending.",
+          "limitations": "The page does not promise representation or advice in every area of law, and not everyone attending can be guaranteed a consultation. People should check the current clinic dates before travelling."
+        }
+      ]
+    },
+    {
+      "key": "[\"richmond-upon-thames\",\"Local service directories\"]",
+      "outcome": "completed",
+      "queries": [
+        "Richmond upon Thames community service directory official council voluntary current",
+        "site:richmond.gov.uk community directory local support activities Richmond",
+        "Richmond CVS community directory services residents current"
+      ],
+      "summary": "A bounded search of council and local voluntary-sector results found one current council directory bringing together community spaces and practical support. It was not present in the catalogue or saved candidate history.",
+      "candidates": [
+        {
+          "resource": {
+            "name": "Richmond Cost of Living Directory",
+            "directoryId": "richmond-upon-thames",
+            "category": "Local service directories",
+            "description": "A council directory of local in-person and virtual community spaces, food support, health and wellbeing help, and advice services.",
+            "who": "People in Richmond upon Thames looking for local community spaces or practical support. The council says the listed support is for anyone in need, although individual services may have their own conditions.",
+            "access": "Open the council page and follow the link to browse the directory, then use the contact or joining route shown for the chosen service.",
+            "check": "Some listed activities and meals are free while others may charge a small fee. Confirm current opening, eligibility, cost and accessibility with the individual service before attending.",
+            "url": "https://www.richmond.gov.uk/services/cost_of_living_hub/col_spaces_and_services",
+            "sourceUrl": "https://www.richmond.gov.uk/services/cost_of_living_hub/col_spaces_and_services",
+            "sourceOwner": "London Borough of Richmond upon Thames",
+            "coverage": "Local spaces and services in the London Borough of Richmond upon Thames."
+          },
+          "checkedFields": [
+            "name",
+            "description",
+            "who",
+            "access",
+            "check",
+            "url",
+            "coverage"
+          ],
+          "sources": [
+            {
+              "url": "https://www.richmond.gov.uk/services/cost_of_living_hub/col_spaces_and_services",
+              "ownerType": "council",
+              "retrieval": "page",
+              "note": "The current council page describes the directory's local community spaces, food, health and wellbeing and advice coverage, says support is for anyone in need, explains that some offers have a small fee, and links to the directory."
+            }
+          ],
+          "evidence": "The council page establishes a current borough directory with a public browsing route and explains the types of local support included and the need to check individual entries.",
+          "limitations": "The council states that directory information is general and not guaranteed. Individual listings may have changing hours, fees, eligibility or accessibility arrangements."
+        }
+      ]
+    },
+    {
+      "key": "[\"richmond-upon-thames\",\"Nature and outdoors\"]",
+      "outcome": "completed",
+      "queries": [
+        "Richmond upon Thames nature outdoors community groups volunteering council current",
+        "site:richmond.gov.uk parks walks conservation volunteering residents",
+        "Richmond community gardening outdoor activities current provider"
+      ],
+      "summary": "A bounded search found one evidenced conservation-volunteering programme not present in the catalogue or candidate history. Richmond Health Walks also appeared but is already listed under Sport and movement, so it was not proposed again.",
+      "candidates": [
+        {
+          "resource": {
+            "name": "Grow Wild Conservation Volunteering",
+            "directoryId": "richmond-upon-thames",
+            "category": "Nature and outdoors",
+            "description": "Weekly outdoor conservation sessions in Ham and Twickenham where people can connect with nature, care for habitats and wildlife, and learn practical skills.",
+            "who": "People who would like to take part in outdoor conservation. The provider welcomes people regardless of previous experience or ability and asks anyone needing adjustments to get in touch.",
+            "access": "Check the current session details on the provider website, then drop in to the Monday Ham session or Wednesday Meadway Orchard session. People can also contact the provider, and referrals are accepted.",
+            "check": "Sessions are outdoors and the activity may vary. Check the current meeting point, weather arrangements and any accessibility needs before attending. Equipment is provided.",
+            "url": "https://www.lgoal.org/get-involved-2/grow-wild-in-richmond-parks/",
+            "sourceUrl": "https://www.lgoal.org/get-involved-2/grow-wild-in-richmond-parks/",
+            "sourceOwner": "Let’s Go Outside and Learn",
+            "coverage": "Weekly sessions in Ham and Meadway Orchard in Twickenham, within the London Borough of Richmond upon Thames."
+          },
+          "checkedFields": [
+            "name",
+            "description",
+            "who",
+            "access",
+            "check",
+            "url",
+            "coverage"
+          ],
+          "sources": [
+            {
+              "url": "https://www.lgoal.org/get-involved-2/grow-wild-in-richmond-parks/",
+              "ownerType": "provider",
+              "retrieval": "page",
+              "note": "The current provider page gives the two weekly locations and times, nature and conservation purpose, inclusive welcome, equipment provision, drop-in and contact routes, and referral option."
+            },
+            {
+              "url": "https://www.richmond.gov.uk/services/parks_and_open_spaces/volunteering_in_parks",
+              "ownerType": "council",
+              "retrieval": "page",
+              "note": "The council's current parks volunteering page independently confirms that the provider runs two weekly Grow Wild sessions in Ham and Twickenham focused on outdoor activity, habitats, skills and wellbeing."
+            }
+          ],
+          "evidence": "The provider and council pages establish a current weekly conservation programme in two Richmond locations, its inclusive participation offer and public drop-in or contact access routes.",
+          "limitations": "The sources do not establish that every task or site is suitable for every access need. Participants should discuss adjustments and check current outdoor conditions before attending."
+        }
+      ]
+    },
+    {
+      "key": "[\"brent\",\"Arts and creativity\"]",
+      "outcome": "completed",
+      "queries": [
+        "Brent community arts creativity groups accessible official current",
+        "site:brent.gov.uk arts activities community residents",
+        "Brent creative workshops local charity current provider"
+      ],
+      "summary": "The bounded search reviewed local arts and provider results. Wembley Creative Community Hub showed current-looking activities but its own page also said the programme was open only until summer 2026, so its present availability could not be established and it was not proposed. The two existing Brent arts listings were preserved.",
+      "candidates": []
+    },
+    {
+      "key": "[\"brent\",\"Disability and neurodiversity\"]",
+      "outcome": "completed",
+      "queries": [
+        "Brent disability neurodiversity community support groups official current",
+        "site:brent.gov.uk disability autism support groups residents",
+        "Brent disabled people neurodivergent peer social activities provider current"
+      ],
+      "summary": "A bounded search of council and provider results found one current borough autism navigation service with a council page updated in September 2026. It was not present in the catalogue or saved candidate history. Other results overlapped with existing Brent disability or activity listings.",
+      "candidates": [
+        {
+          "resource": {
+            "name": "Autism Care Navigator Service",
+            "directoryId": "brent",
+            "category": "Disability and neurodiversity",
+            "description": "A care navigation service providing information about local health and social care services and support to access them, including making a referral where appropriate.",
+            "who": "Adults who live in Brent and have an autism diagnosis or are waiting for an autism assessment.",
+            "access": "Use the public phone, email or website route shown on the Brent Council service page to contact the care navigator.",
+            "check": "Ask the service what help it can provide, whether a referral is suitable and what current response times or appointment arrangements apply.",
+            "url": "https://www.brent.gov.uk/children-young-people-and-families/send-local-offer/send-local-offer-directory/autism-care-navigator",
+            "sourceUrl": "https://www.brent.gov.uk/children-young-people-and-families/send-local-offer/send-local-offer-directory/autism-care-navigator",
+            "sourceOwner": "London Borough of Brent",
+            "coverage": "Adults living in the London Borough of Brent who have an autism diagnosis or are waiting for an autism assessment."
+          },
+          "checkedFields": [
+            "name",
+            "description",
+            "who",
+            "access",
+            "check",
+            "url",
+            "coverage"
+          ],
+          "sources": [
+            {
+              "url": "https://www.brent.gov.uk/children-young-people-and-families/send-local-offer/send-local-offer-directory/autism-care-navigator",
+              "ownerType": "council",
+              "retrieval": "page",
+              "note": "The current council page, updated in September 2026, states the Brent adult eligibility, describes information and access support including referrals, and provides public contact routes."
+            }
+          ],
+          "evidence": "Brent Council's current service page establishes a borough-specific adult autism navigation service, its eligibility, the support offered and public ways to contact it.",
+          "limitations": "The council page does not state costs, response times, accessibility arrangements or a guarantee that the navigator can secure access to another service. People should confirm these points directly."
+        }
+      ]
+    },
+    {
+      "key": "[\"brent\",\"Local service directories\"]",
+      "outcome": "completed",
+      "queries": [
+        "Brent community service directory official council voluntary current",
+        "site:brent.gov.uk community directory support activities residents",
+        "Brent CVS community directory services current"
+      ],
+      "summary": "The bounded search reviewed current council and voluntary-sector directory results. The main Brent community directory is already listed in Navigator, and no separate adequately evidenced directory was found within this limited search, so no duplicate was proposed.",
+      "candidates": []
+    }
+  ],
+  "newCandidateIds": [
+    "discovery-7e45629a8bd9eb6aae4a",
+    "discovery-ce05b390c261a945f0ef",
+    "discovery-8993530ecab44ecd7d4e",
+    "discovery-571f825d798a239e855b"
+  ],
+  "skippedCandidates": []
+}
