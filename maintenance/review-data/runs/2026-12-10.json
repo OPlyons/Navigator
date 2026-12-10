@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "day": "2026-12-10",
+  "catalogueCount": 981,
+  "results": [
+    {
+      "id": "harrow-discovered-5b9ab492f902",
+      "status": "unable_to_verify",
+      "summary": "Read Sangam Foundation's homepage and projects page. The projects page names pro bono legal advice within Project Maitri but still describes it as an offer to come when fully launched. Indexed Barnet Council content describes an advice centre using an older website address; it does not resolve the provider's future-offer wording. Current legal-service availability, scope, eligibility, access arrangements, costs and borough coverage remain unconfirmed. The provider website and general enquiry route are available; no closure is established.",
+      "checkedFields": [
+        "name",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://sangamfoundation.org.uk/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Provider homepage read on 10 December 2026. It describes Sangam Foundation and lists a general enquiry route, but does not establish the named legal advice service."
+        },
+        {
+          "url": "https://sangamfoundation.org.uk/projects/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The Project Maitri section names pro bono legal advice from RPK Solicitors among services to be offered when fully launched. It does not establish current legal-service availability, eligibility, booking arrangements, costs or coverage."
+        },
+        {
+          "url": "https://www.barnet.gov.uk/directories/directme/sangam-centre",
+          "ownerType": "council",
+          "retrieval": "official_indexed",
+          "note": "Indexed official council content names Sangam Advice Centre and describes legal advice, but uses the older sangamcentre website address and gives no demonstrated current service-review date. Search content only; it does not resolve the provider-page uncertainty."
+        }
+      ],
+      "findings": [],
+      "failureReason": "Readable provider content describes legal advice as a future part of Project Maitri. Indexed council information describes an advice centre but does not resolve the current offer, eligibility, access, charges or coverage.",
+      "kind": "retry",
+      "fingerprint": "b9cff95cb5c643e08bc81ae2c8d86413009f02f888eb1c5ff17f88c9c3ed2b07"
+    }
+  ]
+}

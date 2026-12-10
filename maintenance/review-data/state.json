@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-12-04",
+  "updatedOn": "2026-12-10",
   "entries": {
     "acas": {
       "name": "Acas employment advice",
@@ -1968,18 +1968,18 @@
       "name": "Sangam Advice Centre — legal advice",
       "area": "harrow",
       "fingerprint": "b9cff95cb5c643e08bc81ae2c8d86413009f02f888eb1c5ff17f88c9c3ed2b07",
-      "lastAttempt": "2026-12-03",
+      "lastAttempt": "2026-12-10",
       "lastRegularAttempt": "2026-11-30",
       "lastSourceRead": null,
       "lastOutcome": "unable_to_verify",
-      "lastSummary": "Sangam Foundation's homepage and projects page were readable. The projects page names pro bono legal advice within Project Maitri but still describes it as an offer to come when fully launched. Indexed Barnet Council entries describe an advice centre, and an indexed charity report describes earlier consultations. These sources do not establish the current legal advice offer, scope, eligibility, booking process or charges. The provider's general enquiry route remains available; no closure is established.",
+      "lastSummary": "Read Sangam Foundation's homepage and projects page. The projects page names pro bono legal advice within Project Maitri but still describes it as an offer to come when fully launched. Indexed Barnet Council content describes an advice centre using an older website address; it does not resolve the provider's future-offer wording. Current legal-service availability, scope, eligibility, access arrangements, costs and borough coverage remain unconfirmed. The provider website and general enquiry route are available; no closure is established.",
       "checkedFields": [
         "name",
         "url"
       ],
-      "consecutiveFailures": 3,
-      "retryCount": 1,
-      "nextRetry": "2026-12-06"
+      "consecutiveFailures": 4,
+      "retryCount": 2,
+      "nextRetry": "2026-12-17"
     }
   },
   "days": {
@@ -2152,6 +2152,12 @@
       "regular": [],
       "retry": [
         "brent-our-parks-library-yoga"
+      ]
+    },
+    "2026-12-10": {
+      "regular": [],
+      "retry": [
+        "harrow-discovered-5b9ab492f902"
       ]
     }
   },
@@ -3013,14 +3019,14 @@
       "resourceId": "harrow-discovered-5b9ab492f902",
       "name": "Sangam Advice Centre — legal advice",
       "area": "harrow",
-      "reason": "Provider wording describes legal advice as a future offer, while indexed council and historical report material describes provision. Current operation, scope, eligibility, charges and appointments cannot be confirmed within this bounded check.",
+      "reason": "Readable provider content describes legal advice as a future part of Project Maitri. Indexed council information describes an advice centre but does not resolve the current offer, eligibility, access, charges or coverage.",
       "sourceUrl": "https://www.nhs.uk/services/service-directory/sangam-centre/N10498810",
       "priority": "normal",
       "key": "813d4747d08397d2879a5b6549e8c56a70bef95452672133185e0f4c3236874b",
       "status": "open",
       "firstSeen": "2026-11-24",
-      "lastSeen": "2026-12-03",
-      "occurrences": 3
+      "lastSeen": "2026-12-10",
+      "occurrences": 4
     },
     {
       "kind": "change",
