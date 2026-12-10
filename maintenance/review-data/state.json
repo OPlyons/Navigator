@@ -1894,19 +1894,20 @@
       "name": "Liaise Women’s Centre — Woking",
       "area": "surrey",
       "fingerprint": "66f260f2d980f487949f65ce41154ef8145dff862c7edbccd6b1f94a8aaea6d1",
-      "lastAttempt": "2026-12-03",
+      "lastAttempt": "2026-12-10",
       "lastRegularAttempt": "2026-11-30",
-      "lastSourceRead": "2026-11-24",
-      "lastOutcome": "unable_to_verify",
-      "lastSummary": "Indexed Surrey County Council content still names Liaise Women's Centre and describes a women-led organisation for women who live or work in Woking, particularly disadvantaged communities, offering connection and opportunities to develop skills. The direct council profile could not be read. Search also found a Woking Council page for the Maybury venue, but the direct page was inaccessible and its indexed description did not confirm Liaise sessions. Current operation, joining route, timetable, charges and accessibility remain unconfirmed. No closure of Liaise is established.",
+      "lastSourceRead": "2026-12-10",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "Surrey County Council's readable organisation profile confirms Liaise Women's Centre at the Maybury Centre in Woking and describes its women-led work supporting women who live or work in Woking, particularly disadvantaged communities, with connection and opportunities to develop skills. This was a limited council-profile check. The linked Liaise programme page and Maybury Centre homepage could not be retrieved. Current sessions, joining arrangements, costs and accessibility were not confirmed; no closure is established.",
       "checkedFields": [
         "name",
         "description",
-        "who"
+        "who",
+        "url"
       ],
-      "consecutiveFailures": 2,
-      "retryCount": 1,
-      "nextRetry": "2026-12-06"
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
     },
     "westminster-community-fitness": {
       "name": "Everyone Active — Westminster community fitness",
@@ -2157,7 +2158,8 @@
     "2026-12-10": {
       "regular": [],
       "retry": [
-        "harrow-discovered-5b9ab492f902"
+        "harrow-discovered-5b9ab492f902",
+        "surrey-liaise-womens-centre"
       ]
     }
   },
@@ -3208,10 +3210,11 @@
       "sourceUrl": "https://communitymarketplace.surreycc.gov.uk/organisation-profile/829",
       "priority": "normal",
       "key": "e5e49d3eac70d681dae9dc74f5335784dba654de715d6818f47a5d7b3028d47d",
-      "status": "open",
+      "status": "source_access_restored",
       "firstSeen": "2026-11-30",
       "lastSeen": "2026-12-03",
-      "occurrences": 2
+      "occurrences": 2,
+      "closedOn": "2026-12-10"
     }
   ]
 }

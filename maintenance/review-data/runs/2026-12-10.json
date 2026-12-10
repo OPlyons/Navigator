@@ -35,6 +35,40 @@
       "failureReason": "Readable provider content describes legal advice as a future part of Project Maitri. Indexed council information describes an advice centre but does not resolve the current offer, eligibility, access, charges or coverage.",
       "kind": "retry",
       "fingerprint": "b9cff95cb5c643e08bc81ae2c8d86413009f02f888eb1c5ff17f88c9c3ed2b07"
+    },
+    {
+      "id": "surrey-liaise-womens-centre",
+      "status": "no_change_found",
+      "summary": "Surrey County Council's readable organisation profile confirms Liaise Women's Centre at the Maybury Centre in Woking and describes its women-led work supporting women who live or work in Woking, particularly disadvantaged communities, with connection and opportunities to develop skills. This was a limited council-profile check. The linked Liaise programme page and Maybury Centre homepage could not be retrieved. Current sessions, joining arrangements, costs and accessibility were not confirmed; no closure is established.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://communitymarketplace.surreycc.gov.uk/organisation-profile/829",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "Readable council organisation profile names Liaise Women's Centre, locates it at the Maybury Centre in Woking and describes its women-led purpose and audience. The page has no visible current programme timetable or confirmed joining/cost information."
+        },
+        {
+          "url": "https://www.mayburycentre.co.uk/liaise",
+          "ownerType": "provider",
+          "retrieval": "failed",
+          "note": "The direct programme destination linked by the council profile could not be retrieved. No service closure or changed offer can be inferred."
+        },
+        {
+          "url": "https://www.mayburycentre.co.uk/",
+          "ownerType": "provider",
+          "retrieval": "failed",
+          "note": "The provider homepage could not be retrieved. Current sessions, joining arrangements, costs and accessibility remain unconfirmed."
+        }
+      ],
+      "findings": [],
+      "kind": "retry",
+      "fingerprint": "66f260f2d980f487949f65ce41154ef8145dff862c7edbccd6b1f94a8aaea6d1"
     }
   ]
 }

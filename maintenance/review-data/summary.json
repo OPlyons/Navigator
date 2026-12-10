@@ -50,7 +50,9 @@
       "firstSeen": "2026-11-24",
       "lastSeen": "2026-12-10",
       "occurrences": 4
-    },
+    }
+  ],
+  "recentResolved": [
     {
       "kind": "verification",
       "resourceId": "surrey-liaise-womens-centre",
@@ -60,13 +62,13 @@
       "sourceUrl": "https://communitymarketplace.surreycc.gov.uk/organisation-profile/829",
       "priority": "normal",
       "key": "e5e49d3eac70d681dae9dc74f5335784dba654de715d6818f47a5d7b3028d47d",
-      "status": "open",
+      "status": "source_access_restored",
       "firstSeen": "2026-11-30",
       "lastSeen": "2026-12-03",
-      "occurrences": 2
+      "occurrences": 2,
+      "closedOn": "2026-12-10"
     }
   ],
-  "recentResolved": [],
   "runsInLast7Days": [
     {
       "day": "2026-12-03",
@@ -81,7 +83,7 @@
     {
       "day": "2026-12-10",
       "regular": 0,
-      "retries": 1
+      "retries": 2
     }
   ]
 }
