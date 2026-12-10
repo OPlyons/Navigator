@@ -1,7 +1,7 @@
 # New resource suggestions
 
-Last saved search: 2026-12-05. 90 of 300 area/category combinations attempted.
-19 resources await publication. Search coverage is limited, not exhaustive.
+Last saved search: 2026-12-10. 96 of 300 area/category combinations attempted.
+23 resources await publication. Search coverage is limited, not exhaustive.
 
 Candidates are public-source research only. They have not been added to the public directory. Eligible additions publish automatically after the normal quality checks; uncertain cases remain flagged. Existing listing reviews have their own progress and limits.
 
@@ -263,4 +263,59 @@ Category: Disability and neurodiversity
 - Evidence: Brent Council's current service page establishes a borough-specific adult autism navigation service, its eligibility, the support offered and public ways to contact it.
 - Limitations: The council page does not state costs, response times, accessibility arrangements or a guarantee that the navigator can secure access to another service. People should confirm these points directly.
 - Source: <https://www.brent.gov.uk/children-young-people-and-families/send-local-offer/send-local-offer-directory/autism-care-navigator> — The current council page, updated in September 2026, states the Brent adult eligibility, describes information and access support including referrals, and provides public contact routes.
+
+## RSPB volunteering and local groups — wider-support
+Candidate: discovery-b6d54da5d445b3436fd5. Source checked: 2026-12-10.
+Category: Nature and outdoors
+- What it offers: UK-wide nature volunteering opportunities and local groups offering activities such as conservation work, wildlife surveys, guided walks, talks, outreach and community events.
+- Who: People interested in helping nature, meeting others or learning skills. The RSPB says people do not need to be expert birdwatchers or RSPB members, although individual roles may have their own requirements.
+- Access: Use the RSPB website to search current volunteering opportunities near you or find a local group. Contact the organisation if you need help identifying a suitable role.
+- Costs/checks: Roles and local-group activities vary. Check the current location, time commitment, travel, physical activity, accessibility, expenses and any safeguarding requirements before applying or attending.
+- Coverage: Volunteering opportunities, nature reserves and more than 120 local groups across the UK.
+- Website: <https://www.rspb.org.uk/helping-nature/volunteering>
+- Evidence: The RSPB's current page establishes a national nature-volunteering service with searchable local opportunities and groups, a broad range of outdoor and community activities, and an open public joining route.
+- Limitations: Availability is not guaranteed in every place. Individual roles and groups may set different time, travel, physical, access, age or safeguarding conditions, which should be checked before joining.
+- Source: <https://www.rspb.org.uk/helping-nature/volunteering> — The current provider page describes UK-wide volunteering, local groups, nature activities, public opportunity and group finders, and states that people do not need expertise or membership.
+
+## Karma Nirvana — honour-based abuse support — wider-support
+Candidate: discovery-bf7204a340ad423d6b89. Source checked: 2026-12-10.
+Category: Safety and abuse support
+- What it offers: National specialist information and confidential support for people affected by honour-based abuse or forced marriage, including guidance for someone worried about another person.
+- Who: People in the UK who are experiencing or at risk of honour-based abuse or forced marriage, people worried about someone else, and safeguarding professionals looking for specialist guidance.
+- Access: Use the Get help section on the Karma Nirvana website to choose the route that fits your situation, including its national support service and web contact options.
+- Costs/checks: Check the current opening arrangements and use the website's online-safety information if a device or account may be monitored. The organisation also explains what to expect before making contact.
+- Coverage: National specialist support across the UK for honour-based abuse and forced marriage.
+- Website: <https://karmanirvana.org.uk/>
+- Evidence: The provider's current page establishes a national specialist service and several public help routes, while GOV.UK independently identifies Karma Nirvana for honour-based abuse and forced marriage support.
+- Limitations: The sources do not establish response times or guarantee ongoing advocacy, counselling or legal representation for every person. People should use the route appropriate to their circumstances and check current availability.
+- Source: <https://karmanirvana.org.uk/> — The current provider page describes its UK-wide honour-based abuse service, confidential support, routes for victims, concerned people and professionals, web contact options, online-safety guidance and current 2026 activity.
+- Source: <https://www.gov.uk/government/publications/domestic-abuse-get-help-for-specific-needs-or-situations/domestic-abuse-specialist-sources-of-support> — Current GOV.UK specialist-support guidance identifies Karma Nirvana as the national specialist organisation for honour-based abuse, forced marriage and domestic abuse and links to its web contact route.
+
+## London's Community Kitchen — Harrow surplus food market — harrow
+Candidate: discovery-8f5c62acee922d36d1ec. Source checked: 2026-12-10.
+Category: Food and essentials
+- What it offers: A weekly Harrow collection where London's Community Kitchen redistributes good-quality surplus food that would otherwise go to waste.
+- Who: People in Harrow who need extra help with food. The council presents the service as local community food support and does not state a referral requirement for this collection.
+- Access: Visit The Kind Café beside Harrow Leisure Centre, The Bridge, Christchurch Avenue, Harrow HA3 5BD, on Fridays from 3pm to 6pm. Check the council or provider page before travelling.
+- Costs/checks: The collection depends on available surplus food, so particular items and quantities cannot be guaranteed. Confirm the current session time, venue access and any changes before attending.
+- Coverage: A weekly surplus-food collection at The Kind Café in Harrow, for people needing local food support.
+- Website: <https://londonscommunitykitchen.com/>
+- Evidence: The council page establishes a current free weekly Harrow collection and precise access route, while the provider page confirms the organisation's active surplus-food redistribution and community-kitchen work.
+- Limitations: The sources do not guarantee what food will be available, how much each person may collect, or accessibility arrangements at every session. These details should be checked before attending.
+- Source: <https://www.harrow.gov.uk/health-leisure/healthy-eating/1> — Harrow Council's current food-support page lists the free Friday surplus-food collection, its time and exact Harrow venue, and links to the provider.
+- Source: <https://londonscommunitykitchen.com/> — The current provider page describes surplus-food rescue and redistribution, community kitchens and free cafés, with current 2026 programme information and public involvement routes.
+
+## Harrow African-Caribbean Association — harrow
+Candidate: discovery-a0bc1e11afc685346c44. Source checked: 2026-12-10.
+Category: Culture, identity and belonging
+- What it offers: A voluntary community organisation bringing African-Caribbean people in Harrow together through cultural and leisure activities, an older people's Friday Club, youth dance and mentoring, heritage work and community events.
+- Who: African-Caribbean people who live in Harrow. Individual activities have different audiences, including retired and older members, children and young people, and a mentoring project primarily for Black boys aged 11 to 16; some events welcome the wider community.
+- Access: Use the association's website and public contact route to ask about current clubs, cultural events, mentoring or membership before attending.
+- Costs/checks: Timetables, membership, costs, age conditions, availability and accessibility vary by activity. Confirm the current arrangements directly with the association.
+- Coverage: African-Caribbean residents and communities in the London Borough of Harrow, with some activities open to the wider local community.
+- Website: <https://hacas.org/>
+- Evidence: The provider page describes active cultural, social and intergenerational programmes with a Harrow focus and public contact route, and the council independently confirms continuing heritage and community activity in 2026.
+- Limitations: The sources do not publish a complete current timetable, membership process, costs or accessibility information for every activity. People should confirm these before attending.
+- Source: <https://hacas.org/> — The current provider page establishes the Harrow African-Caribbean focus, Friday Club, dance school, mentoring and cultural activities, current 2026 heritage work and a public contact route.
+- Source: <https://www.harrow.gov.uk/council/harrows-heroes> — Harrow Council's 2026 community awards page independently recognises the association's African-Caribbean heritage, cultural events, oral history, Windrush work and long-standing community service.
 
