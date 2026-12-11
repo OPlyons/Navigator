@@ -1,7 +1,7 @@
 # New resource suggestions
 
-Last saved search: 2026-12-10. 96 of 300 area/category combinations attempted.
-23 resources await publication. Search coverage is limited, not exhaustive.
+Last saved search: 2026-12-11. 102 of 300 area/category combinations attempted.
+27 resources await publication. Search coverage is limited, not exhaustive.
 
 Candidates are public-source research only. They have not been added to the public directory. Eligible additions publish automatically after the normal quality checks; uncertain cases remain flagged. Existing listing reviews have their own progress and limits.
 
@@ -318,4 +318,58 @@ Category: Culture, identity and belonging
 - Limitations: The sources do not publish a complete current timetable, membership process, costs or accessibility information for every activity. People should confirm these before attending.
 - Source: <https://hacas.org/> — The current provider page establishes the Harrow African-Caribbean focus, Friday Club, dance school, mentoring and cultural activities, current 2026 heritage work and a public contact route.
 - Source: <https://www.harrow.gov.uk/council/harrows-heroes> — Harrow Council's 2026 community awards page independently recognises the association's African-Caribbean heritage, cultural events, oral history, Windrush work and long-standing community service.
+
+## Antidote — LGBTQ+ drug and alcohol support — kensington-chelsea
+Candidate: discovery-b90e9a09de3c931e70d0. Source checked: 2026-12-11.
+Category: Alcohol and drug support
+- What it offers: Free, non-judgemental drug, alcohol and chemsex support for LGBTQ+ people, including one-to-one key working, groups, relapse-prevention support, sober social activities, referrals and weekly drop-ins.
+- Who: LGBTQ+ people who are worried about their own drug, alcohol or chemsex use, are thinking about reducing or stopping, or want safer-use advice. The provider also offers guidance where someone is worried about another person.
+- Access: Attend one of Antidote's weekly drop-ins without an appointment, or email the team with your name, the London borough where you live, brief information about your substance use and the support you would like. Check the provider page for current arrangements.
+- Costs/checks: Drop-in venues, times and step-free access differ. Confirm the current session, accessibility and which support route fits before travelling or sharing sensitive information.
+- Coverage: A London LGBTQ+ specialist service listed by Kensington and Chelsea Council as a local drug and alcohol support option; the provider asks people to state their London borough when making contact.
+- Website: <https://londonfriend.org.uk/antidote/>
+- Evidence: London Friend's current page establishes the specialist programme and public access routes, while the borough council independently lists it for local residents and confirms the range of support and drop-in arrangements.
+- Limitations: The sources do not establish response times, guarantee a place in group work or counselling, or state that every activity is available in Kensington and Chelsea itself. People should check the current venue, access and eligibility arrangements.
+- Source: <https://londonfriend.org.uk/antidote/> — The current provider page describes free LGBTQ+ drug, alcohol and chemsex support, the activity range, drop-in and email access routes, and the request for a person's London borough when contacting the service.
+- Source: <https://www.rbkc.gov.uk/antidote-lgbt-drug-and-alcohol-support-service> — Kensington and Chelsea Council's current service page lists Antidote as a borough support option and confirms its free advice, group and key-working offer, current drop-ins, accessibility notes and contact route.
+
+## Full of Life — family and parent-carer support — kensington-chelsea
+Candidate: discovery-983951c24ccedce24ba0. Source checked: 2026-12-11.
+Category: Carers and family
+- What it offers: A local charity providing information and support to Kensington and Chelsea families from the birth of their child into adulthood, including family support, education advice, carers advocacy, a parent-carer forum and day services for young people.
+- Who: Families living in the Royal Borough of Kensington and Chelsea, including parents and carers of disabled children and young people who need information, practical support, advocacy or connection with other parent carers. Individual services have different age ranges.
+- Access: Use the Full of Life website to choose the relevant service or contact its information service to ask what support fits your family. People outside Kensington and Chelsea can ask for signposting to a local parent-support group.
+- Costs/checks: Age ranges, referral routes, availability, costs and accessibility vary across the charity's services. Confirm the current arrangements and whether a service fits your family's needs before attending.
+- Coverage: Families living in the Royal Borough of Kensington and Chelsea, with signposting available for people who live outside the borough.
+- Website: <https://www.fulloflifekc.com/what-we-do/>
+- Evidence: The provider's current page establishes the borough coverage, family and parent-carer audience, the range of support and a public route to service information and contact.
+- Limitations: The overview does not publish complete eligibility, referral, cost, accessibility or capacity information for every service. Families should confirm the current details for the particular programme they need.
+- Source: <https://www.fulloflifekc.com/what-we-do/> — The current provider page states that the charity supports families living in Kensington and Chelsea from a child's birth into adulthood and lists family support, education advice, carers advocacy, a parent-carer forum and day services.
+
+## Outside Edge — creative addiction recovery — westminster
+Candidate: discovery-26395b8d2579adca7ac7. Source checked: 2026-12-11.
+Category: Alcohol and drug support
+- What it offers: Free drama, creative-writing and theatre activities that support people affected by addiction to build confidence, wellbeing, social connection and recovery through a creative community.
+- Who: People affected by addiction who would like to try drama, writing or other creative recovery activities. No acting or writing experience is stated as required on the public pages.
+- Access: Use the Outside Edge website to view current activities and choose the registration or referral route. Westminster Council also publishes the provider's public contact route for residents seeking peer support.
+- Costs/checks: Activities, venues, timetables, suitability and accessibility can change. Check the current schedule and ask the provider about any access needs before attending.
+- Coverage: A London creative-recovery service listed by Westminster Council among its peer-support options for residents affected by alcohol or drug use; activity venues and schedules vary.
+- Website: <https://outsideedge.org/>
+- Evidence: The provider page establishes the free creative recovery offer and joining routes, while the council independently lists Outside Edge within Westminster's alcohol and drug peer-support provision.
+- Limitations: The pages do not establish that every activity takes place inside Westminster, guarantee a place, or publish complete age, access and timetable details. People should check the current session and venue before joining.
+- Source: <https://outsideedge.org/> — The current provider page describes free drama and creative-writing workshops for people affected by addiction, current 2026 activity, and public registration and referral routes.
+- Source: <https://www.westminster.gov.uk/health-and-social-care/your-health/alcohol-and-drugs-support-services> — Westminster Council's page, updated in September 2026, lists Outside Edge as a peer-support service using theatre and creative activities to support addiction recovery and gives a public contact route.
+
+## Lilestone Street Community Hub — westminster
+Candidate: discovery-9f9f3afcf419ccb6a554. Source checked: 2026-12-11.
+Category: Culture, identity and belonging
+- What it offers: A welcoming community hub in Westminster's Church Street ward offering a café, free creative sessions, social groups, cultural events, family activities, skills support and health and wellbeing sessions shaped with local residents.
+- Who: Local Westminster residents of different ages who want to meet others, join creative or cultural activity, use community support or spend time in a welcoming shared space. Individual sessions may have their own audience.
+- Access: Drop in at 4 Lilestone Street, London NW8 8SU during the published opening hours, or check the current programme and contact the hub before attending a particular activity.
+- Costs/checks: The programme changes and individual activities may have different times, booking, age, cost or accessibility arrangements. Check the latest programme and access details before travelling.
+- Coverage: A community hub in the Church Street ward for local Westminster residents, with regular drop-in opening hours and a changing programme of community activity.
+- Website: <https://www.westminster.gov.uk/leisure-libraries-and-community/community-hubs/lilestone-street-community-hub>
+- Evidence: Westminster Council's current page establishes an open community venue with a clear address, hours and drop-in route, plus regular creative, cultural and social activities intended to connect local residents.
+- Limitations: The current page does not state that every activity is free or publish complete booking, age and accessibility details for each session. People should check the latest programme before attending.
+- Source: <https://www.westminster.gov.uk/leisure-libraries-and-community/community-hubs/lilestone-street-community-hub> — The current council page describes the Church Street location, regular public opening hours, drop-in access, community café, free creative sessions, social groups, cultural events, family activity and current contact route.
 

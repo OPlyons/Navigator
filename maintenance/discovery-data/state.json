@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-12-10",
+  "updatedOn": "2026-12-11",
   "cells": {
     "[\"brent\",\"Legal advice and rights\"]": {
       "directoryId": "brent",
@@ -577,6 +577,42 @@
       "category": "Learning, work and volunteering",
       "lastAttempt": "2026-12-10",
       "outcome": "completed"
+    },
+    "[\"kensington-chelsea\",\"Alcohol and drug support\"]": {
+      "directoryId": "kensington-chelsea",
+      "category": "Alcohol and drug support",
+      "lastAttempt": "2026-12-11",
+      "outcome": "completed"
+    },
+    "[\"kensington-chelsea\",\"Carers and family\"]": {
+      "directoryId": "kensington-chelsea",
+      "category": "Carers and family",
+      "lastAttempt": "2026-12-11",
+      "outcome": "completed"
+    },
+    "[\"kensington-chelsea\",\"Money and benefits\"]": {
+      "directoryId": "kensington-chelsea",
+      "category": "Money and benefits",
+      "lastAttempt": "2026-12-11",
+      "outcome": "completed"
+    },
+    "[\"westminster\",\"Alcohol and drug support\"]": {
+      "directoryId": "westminster",
+      "category": "Alcohol and drug support",
+      "lastAttempt": "2026-12-11",
+      "outcome": "completed"
+    },
+    "[\"westminster\",\"Carers and family\"]": {
+      "directoryId": "westminster",
+      "category": "Carers and family",
+      "lastAttempt": "2026-12-11",
+      "outcome": "completed"
+    },
+    "[\"westminster\",\"Culture, identity and belonging\"]": {
+      "directoryId": "westminster",
+      "category": "Culture, identity and belonging",
+      "lastAttempt": "2026-12-11",
+      "outcome": "completed"
     }
   },
   "days": {
@@ -830,6 +866,22 @@
         "discovery-bf7204a340ad423d6b89",
         "discovery-8f5c62acee922d36d1ec",
         "discovery-a0bc1e11afc685346c44"
+      ]
+    },
+    "2026-12-11": {
+      "cells": [
+        "[\"kensington-chelsea\",\"Alcohol and drug support\"]",
+        "[\"kensington-chelsea\",\"Carers and family\"]",
+        "[\"kensington-chelsea\",\"Money and benefits\"]",
+        "[\"westminster\",\"Alcohol and drug support\"]",
+        "[\"westminster\",\"Carers and family\"]",
+        "[\"westminster\",\"Culture, identity and belonging\"]"
+      ],
+      "candidateIds": [
+        "discovery-b90e9a09de3c931e70d0",
+        "discovery-983951c24ccedce24ba0",
+        "discovery-26395b8d2579adca7ac7",
+        "discovery-9f9f3afcf419ccb6a554"
       ]
     }
   },
@@ -4356,6 +4408,170 @@
       ],
       "evidence": "The provider page describes active cultural, social and intergenerational programmes with a Harrow focus and public contact route, and the council independently confirms continuing heritage and community activity in 2026.",
       "limitations": "The sources do not publish a complete current timetable, membership process, costs or accessibility information for every activity. People should confirm these before attending."
+    },
+    {
+      "id": "discovery-b90e9a09de3c931e70d0",
+      "status": "proposed",
+      "firstSeen": "2026-12-11",
+      "sourceCheckedOn": "2026-12-11",
+      "resource": {
+        "name": "Antidote — LGBTQ+ drug and alcohol support",
+        "directoryId": "kensington-chelsea",
+        "category": "Alcohol and drug support",
+        "description": "Free, non-judgemental drug, alcohol and chemsex support for LGBTQ+ people, including one-to-one key working, groups, relapse-prevention support, sober social activities, referrals and weekly drop-ins.",
+        "who": "LGBTQ+ people who are worried about their own drug, alcohol or chemsex use, are thinking about reducing or stopping, or want safer-use advice. The provider also offers guidance where someone is worried about another person.",
+        "access": "Attend one of Antidote's weekly drop-ins without an appointment, or email the team with your name, the London borough where you live, brief information about your substance use and the support you would like. Check the provider page for current arrangements.",
+        "check": "Drop-in venues, times and step-free access differ. Confirm the current session, accessibility and which support route fits before travelling or sharing sensitive information.",
+        "url": "https://londonfriend.org.uk/antidote/",
+        "sourceUrl": "https://londonfriend.org.uk/antidote/",
+        "sourceOwner": "London Friend",
+        "coverage": "A London LGBTQ+ specialist service listed by Kensington and Chelsea Council as a local drug and alcohol support option; the provider asks people to state their London borough when making contact."
+      },
+      "sources": [
+        {
+          "url": "https://londonfriend.org.uk/antidote/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The current provider page describes free LGBTQ+ drug, alcohol and chemsex support, the activity range, drop-in and email access routes, and the request for a person's London borough when contacting the service."
+        },
+        {
+          "url": "https://www.rbkc.gov.uk/antidote-lgbt-drug-and-alcohol-support-service",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "Kensington and Chelsea Council's current service page lists Antidote as a borough support option and confirms its free advice, group and key-working offer, current drop-ins, accessibility notes and contact route."
+        }
+      ],
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "coverage"
+      ],
+      "evidence": "London Friend's current page establishes the specialist programme and public access routes, while the borough council independently lists it for local residents and confirms the range of support and drop-in arrangements.",
+      "limitations": "The sources do not establish response times, guarantee a place in group work or counselling, or state that every activity is available in Kensington and Chelsea itself. People should check the current venue, access and eligibility arrangements."
+    },
+    {
+      "id": "discovery-983951c24ccedce24ba0",
+      "status": "proposed",
+      "firstSeen": "2026-12-11",
+      "sourceCheckedOn": "2026-12-11",
+      "resource": {
+        "name": "Full of Life — family and parent-carer support",
+        "directoryId": "kensington-chelsea",
+        "category": "Carers and family",
+        "description": "A local charity providing information and support to Kensington and Chelsea families from the birth of their child into adulthood, including family support, education advice, carers advocacy, a parent-carer forum and day services for young people.",
+        "who": "Families living in the Royal Borough of Kensington and Chelsea, including parents and carers of disabled children and young people who need information, practical support, advocacy or connection with other parent carers. Individual services have different age ranges.",
+        "access": "Use the Full of Life website to choose the relevant service or contact its information service to ask what support fits your family. People outside Kensington and Chelsea can ask for signposting to a local parent-support group.",
+        "check": "Age ranges, referral routes, availability, costs and accessibility vary across the charity's services. Confirm the current arrangements and whether a service fits your family's needs before attending.",
+        "url": "https://www.fulloflifekc.com/what-we-do/",
+        "sourceUrl": "https://www.fulloflifekc.com/what-we-do/",
+        "sourceOwner": "Full of Life",
+        "coverage": "Families living in the Royal Borough of Kensington and Chelsea, with signposting available for people who live outside the borough."
+      },
+      "sources": [
+        {
+          "url": "https://www.fulloflifekc.com/what-we-do/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The current provider page states that the charity supports families living in Kensington and Chelsea from a child's birth into adulthood and lists family support, education advice, carers advocacy, a parent-carer forum and day services."
+        }
+      ],
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "coverage"
+      ],
+      "evidence": "The provider's current page establishes the borough coverage, family and parent-carer audience, the range of support and a public route to service information and contact.",
+      "limitations": "The overview does not publish complete eligibility, referral, cost, accessibility or capacity information for every service. Families should confirm the current details for the particular programme they need."
+    },
+    {
+      "id": "discovery-26395b8d2579adca7ac7",
+      "status": "proposed",
+      "firstSeen": "2026-12-11",
+      "sourceCheckedOn": "2026-12-11",
+      "resource": {
+        "name": "Outside Edge — creative addiction recovery",
+        "directoryId": "westminster",
+        "category": "Alcohol and drug support",
+        "description": "Free drama, creative-writing and theatre activities that support people affected by addiction to build confidence, wellbeing, social connection and recovery through a creative community.",
+        "who": "People affected by addiction who would like to try drama, writing or other creative recovery activities. No acting or writing experience is stated as required on the public pages.",
+        "access": "Use the Outside Edge website to view current activities and choose the registration or referral route. Westminster Council also publishes the provider's public contact route for residents seeking peer support.",
+        "check": "Activities, venues, timetables, suitability and accessibility can change. Check the current schedule and ask the provider about any access needs before attending.",
+        "url": "https://outsideedge.org/",
+        "sourceUrl": "https://outsideedge.org/",
+        "sourceOwner": "Outside Edge Theatre Company",
+        "coverage": "A London creative-recovery service listed by Westminster Council among its peer-support options for residents affected by alcohol or drug use; activity venues and schedules vary."
+      },
+      "sources": [
+        {
+          "url": "https://outsideedge.org/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The current provider page describes free drama and creative-writing workshops for people affected by addiction, current 2026 activity, and public registration and referral routes."
+        },
+        {
+          "url": "https://www.westminster.gov.uk/health-and-social-care/your-health/alcohol-and-drugs-support-services",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "Westminster Council's page, updated in September 2026, lists Outside Edge as a peer-support service using theatre and creative activities to support addiction recovery and gives a public contact route."
+        }
+      ],
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "coverage"
+      ],
+      "evidence": "The provider page establishes the free creative recovery offer and joining routes, while the council independently lists Outside Edge within Westminster's alcohol and drug peer-support provision.",
+      "limitations": "The pages do not establish that every activity takes place inside Westminster, guarantee a place, or publish complete age, access and timetable details. People should check the current session and venue before joining."
+    },
+    {
+      "id": "discovery-9f9f3afcf419ccb6a554",
+      "status": "proposed",
+      "firstSeen": "2026-12-11",
+      "sourceCheckedOn": "2026-12-11",
+      "resource": {
+        "name": "Lilestone Street Community Hub",
+        "directoryId": "westminster",
+        "category": "Culture, identity and belonging",
+        "description": "A welcoming community hub in Westminster's Church Street ward offering a café, free creative sessions, social groups, cultural events, family activities, skills support and health and wellbeing sessions shaped with local residents.",
+        "who": "Local Westminster residents of different ages who want to meet others, join creative or cultural activity, use community support or spend time in a welcoming shared space. Individual sessions may have their own audience.",
+        "access": "Drop in at 4 Lilestone Street, London NW8 8SU during the published opening hours, or check the current programme and contact the hub before attending a particular activity.",
+        "check": "The programme changes and individual activities may have different times, booking, age, cost or accessibility arrangements. Check the latest programme and access details before travelling.",
+        "url": "https://www.westminster.gov.uk/leisure-libraries-and-community/community-hubs/lilestone-street-community-hub",
+        "sourceUrl": "https://www.westminster.gov.uk/leisure-libraries-and-community/community-hubs/lilestone-street-community-hub",
+        "sourceOwner": "Westminster City Council",
+        "coverage": "A community hub in the Church Street ward for local Westminster residents, with regular drop-in opening hours and a changing programme of community activity."
+      },
+      "sources": [
+        {
+          "url": "https://www.westminster.gov.uk/leisure-libraries-and-community/community-hubs/lilestone-street-community-hub",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "The current council page describes the Church Street location, regular public opening hours, drop-in access, community café, free creative sessions, social groups, cultural events, family activity and current contact route."
+        }
+      ],
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "coverage"
+      ],
+      "evidence": "Westminster Council's current page establishes an open community venue with a clear address, hours and drop-in route, plus regular creative, cultural and social activities intended to connect local residents.",
+      "limitations": "The current page does not state that every activity is free or publish complete booking, age and accessibility details for each session. People should check the latest programme before attending."
     }
   ]
 }
