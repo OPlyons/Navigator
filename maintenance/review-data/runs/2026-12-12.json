@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "day": "2026-12-12",
+  "catalogueCount": 980,
+  "results": [
+    {
+      "id": "brent-our-parks-library-yoga",
+      "status": "unable_to_verify",
+      "summary": "The indexed Our Parks timetable mentions Willesden Library and yoga, but the current class could not be confirmed.",
+      "checkedFields": [
+        "name"
+      ],
+      "sources": [
+        {
+          "url": "https://www.ourparks.org.uk/timetable",
+          "ownerType": "provider",
+          "retrieval": "failed",
+          "note": "The provider timetable could not be read."
+        },
+        {
+          "url": "https://ourparks.org.uk/classes?field_class_type_tid=All&og_group_ref_target_id=77043&page=14",
+          "ownerType": "provider",
+          "retrieval": "official_indexed",
+          "note": "Last month’s search extract places a December date near the venue and class name among multiple listings. The full page was inaccessible, so it was not possible to match a current session to the venue or check booking and price."
+        }
+      ],
+      "findings": [],
+      "failureReason": "No readable current timetable confirming yoga at Willesden Library. Recheck the venue, date, booking and cost before describing sessions as running.",
+      "kind": "regular",
+      "fingerprint": "c5a5b8dcbf98b2ee0914301e49ad50c71717841230096d418ec25ebf19adbf95"
+    },
+    {
+      "id": "harrow-discovered-5b9ab492f902",
+      "status": "unable_to_verify",
+      "summary": "Sangam’s general enquiry details match. Its projects page describes plans for legal advice but does not confirm that appointments are available.",
+      "checkedFields": [
+        "name",
+        "phone",
+        "url",
+        "access"
+      ],
+      "sources": [
+        {
+          "url": "https://sangamfoundation.org.uk/contact/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Confirmed the general phone and email route for enquiries. The page does not specify how to book legal advice."
+        },
+        {
+          "url": "https://sangamfoundation.org.uk/projects/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Project Maitri describes pro bono legal advice as planned for full launch. It does not confirm that the advice service has started."
+        },
+        {
+          "url": "https://www.barnet.gov.uk/directories/directme/sangam-centre",
+          "ownerType": "council",
+          "retrieval": "official_indexed",
+          "note": "A council extract indexed last month describes free advice with different contact details. It cannot establish present provision, terms or booking arrangements."
+        }
+      ],
+      "findings": [],
+      "failureReason": "The general enquiry route is confirmed, but the current legal advice offer, eligibility, geographic coverage, cost and booking arrangements remain uncertain.",
+      "kind": "regular",
+      "fingerprint": "445d72549c96f85614d6a2b14670c881560d21ec01fff5bdcadadb3d52d14bae"
+    },
+    {
+      "id": "surrey-liaise-womens-centre",
+      "status": "unable_to_verify",
+      "summary": "Indexed Surrey council information matches the centre’s purpose and Woking audience. No readable current programme was available.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who"
+      ],
+      "sources": [
+        {
+          "url": "https://communitymarketplace.surreycc.gov.uk/organisation-profile/829",
+          "ownerType": "council",
+          "retrieval": "official_indexed",
+          "note": "Direct access failed. Last month’s indexed council profile describes work to reduce isolation and develop skills for women living or working in Woking. It does not confirm current sessions."
+        },
+        {
+          "url": "https://www.mayburycentre.co.uk/liaise",
+          "ownerType": "provider",
+          "retrieval": "failed",
+          "note": "The linked programme page could not be read. This does not establish closure."
+        }
+      ],
+      "findings": [],
+      "failureReason": "Current activities, how to join, costs and access arrangements could not be confirmed from the council profile or the linked programme.",
+      "kind": "regular",
+      "fingerprint": "66f260f2d980f487949f65ce41154ef8145dff862c7edbccd6b1f94a8aaea6d1"
+    }
+  ]
+}
