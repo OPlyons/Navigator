@@ -27,6 +27,15 @@ function publishedCheck(resource){
 }
 function latestDate(...dates){return dates.filter(Boolean).sort().at(-1)||'';}
 
+// Keep older checks first. When a bulk review gives many entries the same
+// date, prioritise essential services before falling back to alphabetical IDs.
+const priorityCategories = ['Urgent help','Safety and abuse support','Housing and homelessness','Food and essentials','Money and benefits'];
+function reviewPriority(resource,day){
+ const index=priorityCategories.indexOf(resource.category);
+ if(index!==-1)return index;
+ return priorityCategories.length + (resource.serviceNotice?.through>=day ? 0 : 1);
+}
+
 export function prepare(resources,state,day=localDay()){
  validateState(state);if(!validDay(day))fail('Use a valid YYYY-MM-DD review date');
  const ids=new Set(resources.map(r=>r.id));if(ids.size!==resources.length)fail('Duplicate resource IDs');
@@ -41,7 +50,7 @@ export function prepare(resources,state,day=localDay()){
   if(r.lastUnconfirmedOn>r.lastChecked&&(!e?.lastAttempt||e.lastAttempt<r.lastUnconfirmedOn))return true;
   return lastCycle(r)<=cutoff || (!!e&&e.fingerprint!==fingerprint(r)&&!(publishedCheck(r)>e.lastAttempt));
  });
- due.sort((a,b)=>Number(pendingChange(b))-Number(pendingChange(a))||sourceDay(a).localeCompare(sourceDay(b))||lastCycle(a).localeCompare(lastCycle(b))||a.id.localeCompare(b.id));
+ due.sort((a,b)=>Number(pendingChange(b))-Number(pendingChange(a))||sourceDay(a).localeCompare(sourceDay(b))||lastCycle(a).localeCompare(lastCycle(b))||reviewPriority(a,day)-reviewPriority(b,day)||a.id.localeCompare(b.id));
  const regular=due.slice(0,Math.max(0,Math.min(settings.regularPerBatch,settings.regularPerDay-today.regular.length)));
  const chosen=new Set(regular.map(r=>r.id));
  const retry=resources.filter(r=>{const e=state.entries[r.id];return !done.has(r.id)&&!chosen.has(r.id)&&e?.nextRetry&&e.nextRetry<=day&&e.lastRegularAttempt>cutoff;}).sort((a,b)=>state.entries[a.id].nextRetry.localeCompare(state.entries[b.id].nextRetry)||a.id.localeCompare(b.id)).slice(0,Math.max(0,Math.min(settings.retriesPerBatch,settings.retriesPerDay-today.retry.length)));

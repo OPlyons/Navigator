@@ -2,13 +2,14 @@ import PDFDocument from 'pdfkit';
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import {createHash} from 'node:crypto';
-import {unresolvedSourceNotice} from '../navigator/shared.mjs';
+import {serviceNotice, unresolvedSourceNotice} from '../navigator/shared.mjs';
 
 const date = value => new Intl.DateTimeFormat('en-GB', {day:'numeric',month:'long',year:'numeric',timeZone:'UTC'}).format(new Date(value+'T12:00:00Z'));
-export function printableListing(resource) {
+export function printableListing(resource, day) {
   const warning = unresolvedSourceNotice(resource);
   return {
     warning,
+    notice: serviceNotice(resource,day),
     url: warning ? resource.unconfirmedContact?.url || '' : resource.url,
     linkLabel: warning ? resource.unconfirmedContact?.label || '' : 'Service website',
     checked: 'Last source check: '+date(resource.lastChecked)+'. '+(resource.verificationStatus || 'Check current details with the provider')+'.',
@@ -47,9 +48,10 @@ export async function buildDirectoryPdfs({root,out,directory,compiledOn = new Da
     doc.addPage();
     let category='';
     for(const r of resources){
-      const print=printableListing(r);
+      const print=printableListing(r,compiledOn);
       const rows=[
         [r.name,15,'#392c46','Heading'],
+        ...(print.notice?[[print.notice,12,'#74420e']]:[]),
         ...(print.warning?[[print.warning,12,'#74420e']]:[]),
         [r.description,12],['Who it is for: '+r.who,12],['How to access: '+r.access,12],['Before you go: '+r.check,12],
         ...(r.coverage?[['Area covered: '+r.coverage,12]]:[]),

@@ -1,5 +1,13 @@
 /* Provider-neutral request contract. No conversation, identities or queries are stored. */
 export const RELEASE = 'community-navigator-v18-2026-10-25';
+// Temporary information supplements the usual access details, including in print.
+const londonDate = new Intl.DateTimeFormat('en-CA', {timeZone:'Europe/London',year:'numeric',month:'2-digit',day:'2-digit'});
+export function serviceNotice(resource, day) {
+ const notice = resource.serviceNotice;
+ if (!notice?.text) return '';
+ const today = day || londonDate.format(new Date());
+ return notice.checkedOn <= today && today <= notice.through ? notice.text : '';
+}
 export function unresolvedSourceNotice(resource) {
  const attempt = resource.lastUnconfirmedOn;
  if (!attempt || attempt <= resource.lastChecked) return '';

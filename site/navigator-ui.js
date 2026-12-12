@@ -39,6 +39,8 @@
   if(hit.audienceHits.length)reasons.push(hit.audienceHits.map(id=>core.AUDIENCES[id]).join(', '));
   if(reasons.length)article.append(make('p','Matches your search for '+[...new Set(reasons)].join(', ')+'.','navigator-match'));
   const pending=core.unresolvedSourceNotice(r);
+  const notice=core.serviceNotice(r);
+  if(notice)article.append(make('p',notice,'source-unconfirmed'));
   if(pending)article.append(make('p',pending,'source-unconfirmed'));
   else{const next=make('p',undefined,'navigator-next');next.append(make('strong','Next step: '),document.createTextNode(r.nextStep||r.access||'Contact the service to check how to join.'));article.append(next);}
   const links=make('div',undefined,'navigator-contact');

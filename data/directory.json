@@ -3856,6 +3856,12 @@
         "evidenceUrls": [
           "https://www.harrow.gov.uk/adult-social-care/conversation-cafe"
         ]
+      },
+      "serviceNotice": {
+        "text": "The café closes from 19 December 2026. Sessions are due to restart at St Peters on Tuesday 5 January 2027.",
+        "through": "2027-01-05",
+        "checkedOn": "2026-12-12",
+        "source": "https://www.harrow.gov.uk/adult-social-care/conversation-cafe"
       }
     },
     {
@@ -4226,6 +4232,12 @@
         "evidenceUrls": [
           "https://harrowlawcentre.org.uk/"
         ]
+      },
+      "serviceNotice": {
+        "text": "The centre closes between Christmas and New Year. Check opening dates before travelling or seeking advice.",
+        "through": "2027-01-04",
+        "checkedOn": "2026-12-12",
+        "source": "https://harrowlawcentre.org.uk/"
       }
     },
     {
@@ -4266,6 +4278,12 @@
         "evidenceUrls": [
           "https://www.harrow.gov.uk/libraries"
         ]
+      },
+      "serviceNotice": {
+        "text": "Roxeth Library closed for refurbishment on 23 November 2026. Harrow aims to reopen it in spring 2027. Check with the council before travelling.",
+        "through": "2027-05-31",
+        "checkedOn": "2026-12-12",
+        "source": "https://www.harrow.gov.uk/libraries"
       }
     },
     {
@@ -5246,28 +5264,25 @@
         "social",
         "culture"
       ],
-      "lastChecked": "2026-11-30",
-      "nextReview": "2026-12-28",
-      "sourceUrl": "https://www.sangat.org.uk/Activities.html",
-      "sourceOwner": "Sangat Advice Centre",
-      "verificationStatus": "Automated source check; current availability not confirmed",
+      "lastChecked": "2026-12-12",
+      "nextReview": "2027-01-09",
+      "sourceUrl": "https://sangamfoundation.org.uk/activites/",
+      "sourceOwner": "Sangam Foundation",
+      "verificationStatus": "Automated source check. Confirm availability with the provider",
       "audiences": [
         "culture-faith"
       ],
       "lastUnconfirmedOn": "2026-11-26",
       "sourceCheck": {
-        "date": "2026-11-30",
+        "date": "2026-12-12",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
-          "who",
           "access",
-          "check",
-          "phone",
           "url"
         ],
-        "notes": "Sangam Foundation’s activities page describes its clubs at the Sangam Centre in Burnt Oak and explains how to register. Fees and arrangements differ. Current places and accessibility were not confirmed. The separate legal-advice listing is still unconfirmed.",
+        "notes": "The activities and registration information belong to Sangam Foundation in Burnt Oak. This check does not cover legal advice.",
         "evidenceUrls": [
           "https://sangamfoundation.org.uk/activites/"
         ]
@@ -6091,10 +6106,10 @@
       "directoryId": "kensington-chelsea",
       "name": "Chelsea Sports Centre",
       "category": "Sport and movement",
-      "description": "Gym and group exercise at Chelsea Sports Centre. The swimming pool is temporarily closed for refurbishment.",
+      "description": "Gym and group exercise at Chelsea Sports Centre.",
       "who": "Adults looking for exercise near Chelsea Manor Street.",
       "access": "Contact the centre or use its Better timetable to choose and book an activity.",
-      "check": "There is a charge to take part. The provider aims to reopen the pool in mid-December 2026. Check its update before travelling to swim and ask about concessions.",
+      "check": "There is a charge to take part. Check whether the pool has reopened after refurbishment before travelling to swim. Ask about concessions.",
       "url": "https://www.better.org.uk/leisure-centre/london/kensington-and-chelsea/chelsea-sports-centre/facilities",
       "phone": "",
       "picture": "community",
@@ -6126,6 +6141,12 @@
           "https://www.better.org.uk/leisure-centre/london/kensington-and-chelsea/chelsea-sports-centre",
           "https://www.better.org.uk/leisure-centre/london/kensington-and-chelsea/chelsea-sports-centre/news/swimming-pool-refurbishment-2026-06-24-13-33-00-0100"
         ]
+      },
+      "serviceNotice": {
+        "text": "The pool was expected to reopen in mid-December 2026. Check the centre’s latest swimming timetable before travelling.",
+        "through": "2026-12-31",
+        "checkedOn": "2026-12-12",
+        "source": "https://www.better.org.uk/leisure-centre/london/kensington-and-chelsea/chelsea-sports-centre/facilities"
       }
     },
     {
@@ -8812,9 +8833,9 @@
       "category": "Sport and movement",
       "description": "Gentle yoga using a chair for support.",
       "who": "Adults easing into exercise, including older people and people with mobility difficulties.",
-      "access": "Book online or contact the enrolment team for help joining.",
-      "check": "Free; booking is required. Check the current term and discuss any movement or access needs.",
-      "url": "https://grandjunction.org.uk/events/chair-yoga/",
+      "access": "Contact Grand Junction to ask when you can join and how to book.",
+      "check": "The linked page shows an earlier term. Ask Grand Junction about the next dates, cost and access before travelling.",
+      "url": "https://grandjunction.org.uk/whats-on/chair-yoga/",
       "phone": "07907 855467",
       "picture": "community",
       "tags": [
@@ -8824,24 +8845,27 @@
         "mobility",
         "Paddington"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
-      "sourceUrl": "https://grandjunction.org.uk/events/chair-yoga/",
+      "lastChecked": "2026-12-12",
+      "nextReview": "2027-01-09",
+      "sourceUrl": "https://grandjunction.org.uk/whats-on/chair-yoga/",
       "sourceOwner": "Grand Junction",
-      "verificationStatus": "Automated source check; current availability not confirmed",
+      "verificationStatus": "Automated source check. Confirm availability with the provider",
       "audiences": [
         "older"
       ],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-12",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "access",
+          "check",
+          "url"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "The provider page describes the activity but only shows older dates. A new term has not been confirmed.",
         "evidenceUrls": [
-          "https://grandjunction.org.uk/events/chair-yoga/"
+          "https://grandjunction.org.uk/whats-on/chair-yoga/"
         ]
       }
     },
@@ -8852,9 +8876,9 @@
       "category": "Arts and creativity",
       "description": "Explore drawing, painting and collage in an adult art group.",
       "who": "Adults interested in trying creative activities.",
-      "access": "Contact Grand Junction for help enrolling through Westminster Adult Education Service.",
-      "check": "The advertised course ended on 17 November 2026. Contact Grand Junction to ask about the next term, eligibility, fees and documents needed to enrol.",
-      "url": "https://grandjunction.org.uk/events/community-art-class/",
+      "access": "Contact Grand Junction to ask when you can join and how to book.",
+      "check": "The linked page shows an earlier term. Ask Grand Junction about the next dates, cost and access before travelling. Ask what you need to enrol through Westminster Adult Education Service.",
+      "url": "https://grandjunction.org.uk/whats-on/community-art-class/",
       "phone": "07541 477677",
       "picture": "community",
       "tags": [
@@ -8864,14 +8888,14 @@
         "wellbeing",
         "Paddington"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
-      "sourceUrl": "https://grandjunction.org.uk/events/community-art-class/",
+      "lastChecked": "2026-12-12",
+      "nextReview": "2027-01-09",
+      "sourceUrl": "https://grandjunction.org.uk/whats-on/community-art-class/",
       "sourceOwner": "Grand Junction",
-      "verificationStatus": "Automated source check; current availability not confirmed",
+      "verificationStatus": "Automated source check. Confirm availability with the provider",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-12",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -8880,9 +8904,9 @@
           "check",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "The provider page describes the activity but only shows older dates. A new term has not been confirmed.",
         "evidenceUrls": [
-          "https://grandjunction.org.uk/events/community-art-class/"
+          "https://grandjunction.org.uk/whats-on/community-art-class/"
         ]
       }
     },
@@ -8893,9 +8917,9 @@
       "category": "Arts and creativity",
       "description": "A welcoming local choir where no singing experience is needed.",
       "who": "Adults who want to sing and meet people.",
-      "access": "Book through the choir page or contact the enrolment team.",
-      "check": "Free. Book before attending and confirm the date of your next session with Grand Junction.",
-      "url": "https://grandjunction.org.uk/events/community-choir/",
+      "access": "Contact Grand Junction to ask when you can join and how to book.",
+      "check": "The linked page shows an earlier term. Ask Grand Junction about the next dates, cost and access before travelling.",
+      "url": "https://grandjunction.org.uk/whats-on/community-choir/",
       "phone": "07541 477677",
       "picture": "community",
       "tags": [
@@ -8905,14 +8929,14 @@
         "Paddington",
         "beginners"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
-      "sourceUrl": "https://grandjunction.org.uk/events/community-choir/",
+      "lastChecked": "2026-12-12",
+      "nextReview": "2027-01-09",
+      "sourceUrl": "https://grandjunction.org.uk/whats-on/community-choir/",
       "sourceOwner": "Grand Junction",
-      "verificationStatus": "Automated source check; current availability not confirmed",
+      "verificationStatus": "Automated source check. Confirm availability with the provider",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-12",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -8921,9 +8945,9 @@
           "check",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "The provider page describes the activity but only shows older dates. A new term has not been confirmed.",
         "evidenceUrls": [
-          "https://grandjunction.org.uk/events/community-choir/"
+          "https://grandjunction.org.uk/whats-on/community-choir/"
         ]
       }
     },
@@ -8934,9 +8958,9 @@
       "category": "Arts and creativity",
       "description": "A friendly textiles group for sharing knitting, sewing and craft skills.",
       "who": "Adults of all experience levels, including beginners.",
-      "access": "Contact Grand Junction for help enrolling through Westminster Adult Education Service.",
-      "check": "The advertised course ended on 17 November 2026. Contact Grand Junction to ask about the next term, eligibility, fees and documents needed to enrol.",
-      "url": "https://grandjunction.org.uk/events/community-knit-stitch-freestyle/",
+      "access": "Contact Grand Junction to ask when you can join and how to book.",
+      "check": "The linked page shows an earlier term. Ask Grand Junction about the next dates, cost and access before travelling. Ask what you need to enrol through Westminster Adult Education Service.",
+      "url": "https://grandjunction.org.uk/whats-on/community-knit-stitch-freestyle/",
       "phone": "07541 477677",
       "picture": "community",
       "tags": [
@@ -8946,14 +8970,14 @@
         "beginners",
         "Paddington"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
-      "sourceUrl": "https://grandjunction.org.uk/events/community-knit-stitch-freestyle/",
+      "lastChecked": "2026-12-12",
+      "nextReview": "2027-01-09",
+      "sourceUrl": "https://grandjunction.org.uk/whats-on/community-knit-stitch-freestyle/",
       "sourceOwner": "Grand Junction",
-      "verificationStatus": "Automated source check; current availability not confirmed",
+      "verificationStatus": "Automated source check. Confirm availability with the provider",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-12",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -8962,9 +8986,9 @@
           "check",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "The provider page describes the activity but only shows older dates. A new term has not been confirmed.",
         "evidenceUrls": [
-          "https://grandjunction.org.uk/events/community-knit-stitch-freestyle/"
+          "https://grandjunction.org.uk/whats-on/community-knit-stitch-freestyle/"
         ]
       }
     },
@@ -9250,6 +9274,12 @@
         "evidenceUrls": [
           "https://active.westminster.gov.uk/leisure-centres/"
         ]
+      },
+      "serviceNotice": {
+        "text": "The centre closes at 2pm on 24 December 2026 and is closed on 25 and 26 December and 1 January 2027. Check the holiday timetable for other dates.",
+        "through": "2027-01-04",
+        "checkedOn": "2026-12-12",
+        "source": "https://www.everyoneactive.com/centre/little-venice-sports-centre/"
       }
     },
     {
@@ -9372,6 +9402,12 @@
         "evidenceUrls": [
           "https://active.westminster.gov.uk/leisure-centres/"
         ]
+      },
+      "serviceNotice": {
+        "text": "The centre closes at 2pm on 24 December 2026 and is closed on 25 and 26 December and 1 January 2027. Check the holiday timetable for other dates.",
+        "through": "2027-01-04",
+        "checkedOn": "2026-12-12",
+        "source": "https://www.everyoneactive.com/centre/moberly-sports-centre/"
       }
     },
     {
@@ -9933,6 +9969,12 @@
         "evidenceUrls": [
           "https://www.everyoneactive.com/centre/porchester-centre/"
         ]
+      },
+      "serviceNotice": {
+        "text": "The centre closes at 2pm on 24 December 2026 and is closed on 25 and 26 December and 1 January 2027. Check the holiday timetable for other dates.",
+        "through": "2027-01-04",
+        "checkedOn": "2026-12-12",
+        "source": "https://www.everyoneactive.com/centre/porchester-centre/"
       }
     },
     {
@@ -9970,6 +10012,12 @@
         "evidenceUrls": [
           "https://www.everyoneactive.com/centre/queen-mother-sports-centre/"
         ]
+      },
+      "serviceNotice": {
+        "text": "The centre closes at 2pm on 24 December 2026 and is closed on 25 and 26 December and 1 January 2027. Check the holiday timetable for other dates.",
+        "through": "2027-01-04",
+        "checkedOn": "2026-12-12",
+        "source": "https://www.everyoneactive.com/centre/queen-mother-sports-centre/"
       }
     },
     {
@@ -10021,8 +10069,8 @@
       "category": "Sport and movement",
       "description": "Coached courses for starting running, returning after a break or building distance.",
       "who": "Adults; the course page explains the starting level for each group.",
-      "access": "Email the beginner team through the page about the next suitable course.",
-      "check": "Sign-up is currently closed. The club plans to open booking in December for a beginners’ course in January 2027. Couch to 5k and the 10k improvers course are planned for spring. Couch to 5k is free. The other two courses require club membership.",
+      "access": "Choose a course on the club website. When registration opens, follow the sign-up link or email the team with questions.",
+      "check": "Check dates and remaining places before joining the club. Couch to 5k is free. Beginners and 10k Improvers require membership.",
       "url": "https://www.serpentine.org.uk/beginner-runners/",
       "phone": "",
       "picture": "community",
@@ -10033,27 +10081,32 @@
         "Hyde Park",
         "concessions"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-12",
+      "nextReview": "2027-01-09",
       "sourceUrl": "https://www.serpentine.org.uk/beginner-runners/",
       "sourceOwner": "Serpentine Running and Triathlon Club",
-      "verificationStatus": "Automated source check; current availability not confirmed",
+      "verificationStatus": "Automated source check. Confirm availability with the provider",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-12",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
-          "who",
           "access",
           "check",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "Registration for Beginners was open on 12 December. The provider lists a planned start of 30 January 2027.",
         "evidenceUrls": [
           "https://www.serpentine.org.uk/beginner-runners/"
         ]
+      },
+      "serviceNotice": {
+        "text": "Registration opened for the Beginners course starting on 30 January 2027. Check for remaining places. Couch to 5k and 10k Improvers are planned for spring 2027.",
+        "through": "2027-01-30",
+        "checkedOn": "2026-12-12",
+        "source": "https://www.serpentine.org.uk/beginner-runners/"
       }
     },
     {
@@ -11805,6 +11858,12 @@
         "evidenceUrls": [
           "https://www.camdencabservice.org.uk/"
         ]
+      },
+      "serviceNotice": {
+        "text": "On 24 December 2026, Adviceline is open 10am to 4pm and Help to Claim is closed. Both are closed on 25 and 28 December. Check the holiday timetable before calling.",
+        "through": "2027-01-04",
+        "checkedOn": "2026-12-12",
+        "source": "https://www.camdencabservice.org.uk/"
       }
     },
     {
@@ -13075,8 +13134,7 @@
         ],
         "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
         "evidenceUrls": [
-          "https://www.hestia.org/the-lantern-islington",
-          "https://www.hestia.org/FAQs/the-lantern-islington-faq"
+          "https://www.hestia.org/the-lantern-islington"
         ]
       }
     },
@@ -14731,6 +14789,12 @@
         "evidenceUrls": [
           "https://pre.hillingdon.gov.uk/libraries"
         ]
+      },
+      "serviceNotice": {
+        "text": "Check your branch’s Christmas and New Year opening hours before travelling.",
+        "through": "2027-01-04",
+        "checkedOn": "2026-12-12",
+        "source": "https://pre.hillingdon.gov.uk/libraries"
       }
     },
     {
@@ -20489,7 +20553,7 @@
       "sourceUrl": "https://communitymarketplace.surreycc.gov.uk/organisation-profile/829",
       "sourceOwner": "Surrey County Council Community Marketplace",
       "verificationStatus": "Council organisation listing checked",
-      "lastUnconfirmedOn": "2026-11-26",
+      "lastUnconfirmedOn": "2026-12-12",
       "unconfirmedContact": {
         "label": "Council listing for Liaise",
         "url": "https://communitymarketplace.surreycc.gov.uk/organisation-profile/829"
@@ -22510,10 +22574,10 @@
       "category": "Money and benefits",
       "description": "Free, impartial help with energy bills, available support schemes and ways to make your home warmer.",
       "who": "People in Surrey seeking help with energy costs or fuel poverty.",
-      "access": "Call the helpline or use the website to find a local Warm Welcome energy advice session.",
-      "check": "The published helpline hours are Monday, 10am–2pm. Check the current schedule and eligibility for any grant or scheme.",
-      "url": "https://surreyca.org.uk/warmth-matters-helpline-launches/",
-      "phone": "07442 482284",
+      "access": "Call 01483 447110 on Mondays from 10am to 2pm for energy advice, or check the website for local advice sessions.",
+      "check": "Check holiday opening times and whether you qualify for any grants or schemes.",
+      "url": "https://surreyca.org.uk/strengthening-communities/warmth-matters/",
+      "phone": "01483 447110",
       "picture": "money",
       "tags": [
         "energy",
@@ -22522,23 +22586,26 @@
         "fuel poverty",
         "grants"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
-      "sourceUrl": "https://surreyca.org.uk/warmth-matters-helpline-launches/",
+      "lastChecked": "2026-12-12",
+      "nextReview": "2027-01-09",
+      "sourceUrl": "https://surreyca.org.uk/strengthening-communities/warmth-matters/",
       "sourceOwner": "Surrey Community Action",
-      "verificationStatus": "Automated source check; current availability not confirmed",
+      "verificationStatus": "Automated source check. Confirm availability with the provider",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-12",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
+          "access",
+          "phone",
+          "check",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "The current project page gives the Monday helpline number and hours. Holiday exceptions have not been confirmed.",
         "evidenceUrls": [
-          "https://surreyca.org.uk/warmth-matters-helpline-launches/"
+          "https://surreyca.org.uk/strengthening-communities/warmth-matters/"
         ]
       }
     },
@@ -24736,9 +24803,9 @@
       "category": "Faith and belief communities",
       "description": "A local mosque offering worship and pre-booked visits to learn about Muslim faith and community life.",
       "who": "Muslim adults seeking a local mosque and people or groups interested in visiting.",
-      "access": "Phone or email info@wlicgreenfordmosque.com. Tours and organised visits must be booked through the office in writing.",
+      "access": "To arrange a visit or tour, email info@wlicgreenfordmosque.com in advance. The office requires bookings in writing. You can phone with questions.",
       "check": "Confirm the current prayer or visit arrangements, access needs, dress guidance and any event charges before travelling.",
-      "url": "https://www.wlicgreenfordmosque.com/services/visits-and-tours/",
+      "url": "https://www.wlicgreenfordmosque.com/visits-and-tours",
       "phone": "020 8566 6777",
       "picture": "community",
       "tags": [
@@ -24749,24 +24816,27 @@
         "worship",
         "visits"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
-      "sourceUrl": "https://www.wlicgreenfordmosque.com/services/visits-and-tours/",
+      "lastChecked": "2026-12-12",
+      "nextReview": "2027-01-09",
+      "sourceUrl": "https://www.wlicgreenfordmosque.com/visits-and-tours",
       "sourceOwner": "West London Islamic Centre Greenford Medina Mosque",
-      "verificationStatus": "Automated source check; current availability not confirmed",
+      "verificationStatus": "Automated source check. Confirm availability with the provider",
       "audiences": [
         "culture-faith"
       ],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-12",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "phone",
+          "access",
+          "url"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "The current visits page lists the office number and requires advance booking in writing.",
         "evidenceUrls": [
-          "https://www.wlicgreenfordmosque.com/services/visits-and-tours/"
+          "https://www.wlicgreenfordmosque.com/visits-and-tours"
         ]
       }
     },
@@ -25466,10 +25536,10 @@
       "name": "West London NHS employment support (IPS)",
       "category": "Learning, work and volunteering",
       "description": "One-to-one help to find or keep paid work, with job searches, applications and interview preparation.",
-      "who": "People using eligible West London NHS mental health or primary care services.",
-      "access": "Ask your care team about referral, or contact wlt.ips@nhs.net.",
-      "check": "The team will check which employment support route fits your situation and local service.",
-      "url": "https://www.westlondon.nhs.uk/our-services/adult/mental-health-services/Employment-Support-Services-Individual-Placement-and-Support",
+      "who": "People with serious or complex mental health difficulties who want help finding or keeping paid work. Some people can get support through primary care without a specialist mental health team.",
+      "access": "You can refer yourself using the online form on the NHS page. Someone else can refer you with your agreement. For questions, email wlt.ips@nhs.net.",
+      "check": "Support is free. Check the criteria for your referral route on the NHS page. The primary care route has specific age, GP registration and work eligibility requirements.",
+      "url": "https://www.westlondon.nhs.uk/our-services/adult/mental-health-services/Employment-Support",
       "phone": "",
       "picture": "book",
       "tags": [
@@ -25479,24 +25549,30 @@
         "employment",
         "mental health"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
-      "sourceUrl": "https://www.westlondon.nhs.uk/our-services/adult/mental-health-services/Employment-Support-Services-Individual-Placement-and-Support",
+      "lastChecked": "2026-12-12",
+      "nextReview": "2027-01-09",
+      "sourceUrl": "https://www.westlondon.nhs.uk/our-services/adult/mental-health-services/Employment-Support",
       "sourceOwner": "West London NHS Trust",
-      "verificationStatus": "Automated source check; current availability not confirmed",
+      "verificationStatus": "Automated source check. Confirm availability with the provider",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-12",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "coverage",
+          "check",
+          "url"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "The Trust describes the specialist and primary care routes, self-referral and referral with consent.",
         "evidenceUrls": [
-          "https://www.westlondon.nhs.uk/our-services/adult/mental-health-services/Employment-Support-Services-Individual-Placement-and-Support"
+          "https://www.westlondon.nhs.uk/our-services/adult/mental-health-services/Employment-Support"
         ]
-      }
+      },
+      "coverage": "Ealing, Hammersmith and Fulham, and Hounslow"
     },
     {
       "id": "ealing-urgent-mental-health",
@@ -26124,6 +26200,12 @@
         "evidenceUrls": [
           "https://www.gov.uk/attendance-allowance/how-to-claim"
         ]
+      },
+      "serviceNotice": {
+        "text": "The helpline is closed on 24, 25 and 28 December 2026 and 1 January 2027. It closes at 5pm on 31 December.",
+        "through": "2027-01-04",
+        "checkedOn": "2026-12-12",
+        "source": "https://www.gov.uk/attendance-allowance/how-to-claim"
       }
     },
     {
@@ -27672,6 +27754,12 @@
         "evidenceUrls": [
           "https://www.trussell.org.uk/help-and-advice/help-through-hardship-helpline"
         ]
+      },
+      "serviceNotice": {
+        "text": "The helpline closes at 5pm on 23 December 2026 and reopens at 9am on 4 January 2027. If you need food during the break, check local food banks and council support.",
+        "through": "2027-01-04",
+        "checkedOn": "2026-12-12",
+        "source": "https://www.trussell.org.uk/help-and-advice/help-through-hardship-helpline"
       }
     },
     {
@@ -27988,6 +28076,12 @@
         "evidenceUrls": [
           "https://londonlgbtqcentre.org/whats-on/"
         ]
+      },
+      "serviceNotice": {
+        "text": "The centre closes from 25 December 2026 and plans to reopen on 7 January 2027.",
+        "through": "2027-01-07",
+        "checkedOn": "2026-12-12",
+        "source": "https://londonlgbtqcentre.org/whats-on/"
       }
     },
     {
@@ -30479,6 +30573,12 @@
         "evidenceUrls": [
           "https://menssheds.org.uk/find-a-shed/"
         ]
+      },
+      "serviceNotice": {
+        "text": "The national office is closed from 24 December 2026 to 3 January 2027. Check with your local shed for its own opening times.",
+        "through": "2027-01-03",
+        "checkedOn": "2026-12-12",
+        "source": "https://menssheds.org.uk/find-a-shed/"
       }
     },
     {
@@ -30557,6 +30657,12 @@
         "evidenceUrls": [
           "https://www.gov.uk/universal-credit/how-to-claim"
         ]
+      },
+      "serviceNotice": {
+        "text": "Check the Christmas and New Year helpline hours on GOV.UK before calling.",
+        "through": "2027-01-04",
+        "checkedOn": "2026-12-12",
+        "source": "https://www.gov.uk/universal-credit/how-to-claim"
       }
     },
     {
@@ -30910,6 +31016,12 @@
         "evidenceUrls": [
           "https://centrepoint.org.uk/do-you-need-help/i-need-help-now/speak-someone"
         ]
+      },
+      "serviceNotice": {
+        "text": "The helpline is closed on 25 and 26 December 2026 and 1 January 2027. Check your council’s emergency housing contact if you need urgent help.",
+        "through": "2027-01-01",
+        "checkedOn": "2026-12-12",
+        "source": "https://centrepoint.org.uk/do-you-need-help/i-need-help-now/speak-someone"
       }
     },
     {
@@ -32184,22 +32296,21 @@
       "category": "Sport and movement",
       "description": "Previously listed gentle yoga at Willesden Library. Current sessions could not be confirmed.",
       "who": "People wanting a gentle introduction or return to activity in Willesden.",
-      "access": "Before travelling, ask Our Parks whether Willesden Library yoga is running and how to book. Call 0800 111 4464 or email getfitnow@ourparks.org.uk.",
+      "access": "Choose Brent on the Our Parks timetable. Check the venue and date before travelling. We could not confirm a current Willesden Library yoga class.",
       "check": "Earlier information described free sessions. Current timetable, price and access arrangements are unconfirmed.",
-      "url": "https://ourparks.org.uk/content/contact-us",
-      "phone": "0800 111 4464",
+      "url": "https://www.ourparks.org.uk/timetable",
+      "phone": "",
       "picture": "community",
       "tags": [
         "yoga",
         "gentle movement",
         "relaxation",
         "Willesden",
-        "free",
         "beginners"
       ],
       "lastChecked": "2026-10-26",
       "nextReview": "2026-11-23",
-      "sourceUrl": "https://ourparks.org.uk/borough/willesden-library",
+      "sourceUrl": "https://www.ourparks.org.uk/timetable",
       "sourceOwner": "Our Parks",
       "verificationStatus": "Provider website checked",
       "audiences": [],
@@ -32207,10 +32318,10 @@
         "yoga",
         "wellbeing"
       ],
-      "lastUnconfirmedOn": "2026-11-26",
+      "lastUnconfirmedOn": "2026-12-12",
       "unconfirmedContact": {
-        "label": "Enquire with Our Parks",
-        "url": "https://ourparks.org.uk/content/contact-us"
+        "label": "Check the Our Parks timetable",
+        "url": "https://www.ourparks.org.uk/timetable"
       }
     },
     {
@@ -33962,52 +34073,6 @@
       }
     },
     {
-      "id": "westminster-indaba-yoga",
-      "directoryId": "westminster",
-      "name": "Indaba Yoga — Marylebone (closing 30 November 2026)",
-      "category": "Sport and movement",
-      "description": "Marylebone yoga studio offering in-person and online classes until its permanent closure on 30 November 2026.",
-      "who": "People seeking yoga in Marylebone; ask about a suitable level before booking.",
-      "access": "Check the studio’s remaining sessions before booking. Indaba’s final day is 30 November 2026. Contact welcome@indabayoga.com with booking questions.",
-      "check": "Prices and class packs are valid only up to 30 November 2026. The studio says unused credits will expire at closure and will not be refunded.",
-      "url": "https://indabayoga.com/prices",
-      "phone": "",
-      "picture": "people",
-      "tags": [
-        "yoga studio",
-        "Marylebone",
-        "yoga",
-        "wellbeing",
-        "paid",
-        "online"
-      ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
-      "sourceUrl": "https://indabayoga.com/prices",
-      "sourceOwner": "Indaba Yoga",
-      "verificationStatus": "Automated source check; current availability not confirmed",
-      "audiences": [],
-      "facets": [
-        "yoga",
-        "wellbeing"
-      ],
-      "sourceCheck": {
-        "date": "2026-11-23",
-        "method": "automated",
-        "checkedFields": [
-          "name",
-          "description",
-          "access",
-          "check"
-        ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
-        "evidenceUrls": [
-          "https://indabayoga.com/prices",
-          "https://indabayoga.com/the-final-gathering"
-        ]
-      }
-    },
-    {
       "id": "westminster-buddhist-centre-meditation",
       "directoryId": "westminster",
       "name": "West London Buddhist Centre — meditation and yoga",
@@ -34754,6 +34819,12 @@
         "evidenceUrls": [
           "https://guildfordyoga.co.uk/guildfordyoga-weekly-class-timetable/"
         ]
+      },
+      "serviceNotice": {
+        "text": "The autumn term ended on 10 December 2026. Check the new timetable before going to a class.",
+        "through": "2027-01-15",
+        "checkedOn": "2026-12-12",
+        "source": "https://guildfordyoga.co.uk/guildfordyoga-weekly-class-timetable/"
       }
     },
     {
@@ -36873,7 +36944,7 @@
       "access": "Ask Sangam Foundation whether legal advice is currently offered and how to book. Call 020 8952 7062 or email info@sangamfoundation.org.uk.",
       "check": "The earlier NHS profile is no longer available. Ask Sangam whether legal advice is currently offered, whether there is a cost and which areas it covers.",
       "url": "https://sangamfoundation.org.uk/contact/",
-      "sourceUrl": "https://sangamfoundation.org.uk/",
+      "sourceUrl": "https://sangamfoundation.org.uk/contact/",
       "sourceOwner": "Sangam Foundation; current legal advice offer unconfirmed",
       "phone": "020 8952 7062",
       "picture": "book",
@@ -36896,12 +36967,10 @@
           "coverage",
           "check"
         ],
-        "notes": "NHS record supplied on 18 August 2026. Current waiting times, appointment arrangements and accessibility were not confirmed. No duplicate local entries were created for other areas.",
-        "evidenceUrls": [
-          "https://www.nhs.uk/services/service-directory/sangam-centre/N10498810"
-        ]
+        "notes": "The historical NHS profile is no longer available. The current provider contact page is for enquiries only and does not confirm legal advice.",
+        "evidenceUrls": []
       },
-      "lastUnconfirmedOn": "2026-11-26",
+      "lastUnconfirmedOn": "2026-12-12",
       "unconfirmedContact": {
         "label": "Enquire with Sangam Foundation",
         "url": "https://sangamfoundation.org.uk/contact/"
@@ -37656,6 +37725,12 @@
         "evidenceUrls": [
           "https://www.hounslow.gov.uk/hub"
         ]
+      },
+      "serviceNotice": {
+        "text": "Hubs and libraries have different Christmas and New Year opening times. Check your location before visiting.",
+        "through": "2027-01-04",
+        "checkedOn": "2026-12-12",
+        "source": "https://www.hounslow.gov.uk/hub"
       }
     },
     {
@@ -38090,7 +38165,7 @@
       "description": "A group for trying poetry and prose and sharing your writing with others. It meets on Monday mornings in term time in North Finchley.",
       "who": "People aged 55 and over who would like to write with others.",
       "access": "Choose a dated session on the project page, or contact the artsdepot box office to ask about a free taster.",
-      "check": "The current term ends 14 December 2026. Sessions cost £10, with a £7 rate if money is tight and a £15 supporter rate. Check the page for future dates and prices.",
+      "check": "Check the next term dates, prices and concession rates with artsdepot before booking.",
       "coverage": "At artsdepot, 5 Nether Street, North Finchley, N12 0GA.",
       "url": "https://www.artsdepot.co.uk/project/creative-circle/",
       "sourceUrl": "https://www.artsdepot.co.uk/project/creative-circle/",
@@ -38123,6 +38198,12 @@
         "evidenceUrls": [
           "https://www.artsdepot.co.uk/project/creative-opportunities-for-older-adults/"
         ]
+      },
+      "serviceNotice": {
+        "text": "The advertised autumn term ends on 14 December 2026. Ask the box office about dates for the next term.",
+        "through": "2027-01-10",
+        "checkedOn": "2026-12-12",
+        "source": "https://www.artsdepot.co.uk/project/creative-circle/"
       }
     },
     {
@@ -39835,6 +39916,12 @@
         "evidenceUrls": [
           "https://www.harrow.gov.uk/safehavens"
         ]
+      },
+      "serviceNotice": {
+        "text": "Opening times vary over Christmas and New Year. Check which Safe Haven is open. Roxeth Library is closed for refurbishment.",
+        "through": "2027-01-04",
+        "checkedOn": "2026-12-12",
+        "source": "https://www.harrow.gov.uk/safehavens"
       }
     },
     {
@@ -40121,8 +40208,7 @@
         ],
         "notes": "The pages do not establish the current timetable, availability or membership and activity charges. Individual activities may have different access requirements.",
         "evidenceUrls": [
-          "https://islingtonchinese.com/",
-          "https://www.nhs.uk/services/service-directory/islington-chinese-association/N10499798"
+          "https://islingtonchinese.com/"
         ]
       }
     },
@@ -40738,15 +40824,16 @@
     "write": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMjAiIGhlaWdodD0iMTkwIiB2aWV3Qm94PSIwIDAgMjIwIDE5MCI+PGcgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIj48cGF0aCBkPSJNMzYgMjBoMTIwbDMwIDMwdjEyN0gzNloiIGZpbGw9IiNmNGY3ZjkiIHN0cm9rZT0iIzE4M2Q1NSIgc3Ryb2tlLXdpZHRoPSIzIi8+PHBhdGggZD0iTTE1NiAyMHYzMmgzMCIgZmlsbD0iI2JkZDVlMyIgc3Ryb2tlPSIjMTgzZDU1IiBzdHJva2Utd2lkdGg9IjMiLz48cGF0aCBkPSJNNTUgNjhoODBNNTUgOTFoNThNNTUgMTE2aDQ1TTU1IDE0MWgzMiIgc3Ryb2tlPSIjN2I5YmFhIiBzdHJva2Utd2lkdGg9IjUiLz48ZyB0cmFuc2Zvcm09InJvdGF0ZSgzMiAxNDIgMTIwKSI+PHBhdGggZD0iTTEzMiA2N2gyNHY4N2wtMTIgMjItMTItMjJaIiBmaWxsPSIjZThiOTVjIiBzdHJva2U9IiMxODNkNTUiIHN0cm9rZS13aWR0aD0iMyIvPjxwYXRoIGQ9Ik0xMzIgNjd2LTEycTAtNyA3LTdoMTBxNyAwIDcgN3YxMloiIGZpbGw9IiNkYzljOTAiIHN0cm9rZT0iIzE4M2Q1NSIgc3Ryb2tlLXdpZHRoPSIzIi8+PHBhdGggZD0ibTEzNyAxNjQgNyAxMiA3LTEyWiIgZmlsbD0iIzE4M2Q1NSIvPjwvZz48L2c+PC9zdmc+"
   },
   "directoryRelease": {
-    "version": 19,
-    "updated": "2026-11-24",
+    "version": 20,
+    "updated": "2026-12-12",
     "baselineCount": 311,
-    "newListings": 647,
-    "sourceNote": "All 958 listings reviewed. Official sources supported the named service and offer for 952. The other 6 retain their earlier check dates and show a follow-up notice.",
-    "previousListings": 958,
+    "newListings": 669,
+    "sourceNote": "980 listings. December updates include contact details, referral routes and temporary opening times. Three programmes still need confirmation. See individual listings for source dates.",
+    "previousListings": 981,
     "addedThisRelease": 0,
-    "updatedThisRelease": 952,
-    "audienceIndexNote": "Audience filters use the groups explicitly named in each listing, intended users or recorded tags. They do not imply exclusive eligibility. Everyone shows all listings. General services are not duplicated under every audience."
+    "updatedThisRelease": 34,
+    "audienceIndexNote": "Audience filters use the groups explicitly named in each listing, intended users or recorded tags. They do not imply exclusive eligibility. Everyone shows all listings. General services are not duplicated under every audience.",
+    "removedThisRelease": 1
   },
   "searchRelease": {
     "version": 18,
