@@ -17,3 +17,12 @@ test('a successful later check clears the old warning in both PDF and web data',
  assert.equal(printableListing(current).warning,'');
  assert.equal(printableListing(current).url,current.url);
 });
+
+test('temporary notices have an inclusive end date and never hide a verification warning',()=>{
+ const item={...resource,lastUnconfirmedOn:'2026-11-26',serviceNotice:{checkedOn:'2026-12-12',through:'2027-01-04',text:'Holiday timetable'}};
+ assert.equal(printableListing(item,'2026-12-11').notice,'');
+ assert.equal(printableListing(item,'2026-12-12').notice,'Holiday timetable');
+ assert.equal(printableListing(item,'2027-01-04').notice,'Holiday timetable');
+ assert.equal(printableListing(item,'2027-01-05').notice,'');
+ assert.match(printableListing(item,'2027-01-05').warning,/could not confirm/);
+});

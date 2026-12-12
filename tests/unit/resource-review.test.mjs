@@ -83,3 +83,14 @@ test('published source checks count in the summary and unsuccessful attempts ret
  assert.equal(saved.entries[sample[0].id].lastSourceRead,null);
  assert.equal(prepare(sample,saved,'2026-11-25').entries[0].kind,'retry');
 });
+
+test('same-day reviews prioritise essential support without bypassing older checks or limits',()=>{
+ const regular = resources.slice(0,12).map(r=>({...r,sourceCheck:{method:'automated'}}));
+ regular[10].category='Urgent help';
+ regular[9].category='Food and essentials';
+ regular[8].serviceNotice={through:'2026-11-01'};
+ regular[11].lastChecked='2026-09-30';
+ const plan=prepare(regular,emptyState(),'2026-10-26');
+ assert.equal(plan.entries.length,8);
+ assert.deepEqual(plan.entries.slice(0,4).map(e=>e.id),[11,10,9,8].map(i=>regular[i].id));
+});

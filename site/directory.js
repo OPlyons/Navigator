@@ -153,6 +153,8 @@
   const location=r.national?'National ('+(r.coverage||'check service area').replace(/\.$/,'')+')':dir?.name;
   card.append(heading,make('p',[r.category,location].filter(Boolean).join(', '),'category'),make('p',r.description));
   const pending=window.CNWLNavigatorCore.unresolvedSourceNotice(r);
+  const notice=window.CNWLNavigatorCore.serviceNotice(r);
+  if(notice)card.append(make('p',notice,'source-unconfirmed'));
   if(pending)card.append(make('p',pending,'source-unconfirmed'));
   if(!pending&&r.nextStep){const step=make('p',undefined,'resource-next-step');step.append(make('strong','Next step: '),document.createTextNode(r.nextStep));card.append(step);}
   const links=make('div',undefined,'contact-links');

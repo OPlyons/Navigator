@@ -1,0 +1,86 @@
+{
+  "day": "2026-12-12",
+  "previousListings": 981,
+  "total": 980,
+  "updated": [
+    "harrow-conversation-cafe",
+    "harrow-law-centre",
+    "harrow-libraries",
+    "harrow-sangat-activities",
+    "kensington-chelsea-chelsea-sports",
+    "westminster-grand-junction-chair-yoga",
+    "westminster-grand-junction-art",
+    "westminster-grand-junction-choir",
+    "westminster-grand-junction-knit",
+    "westminster-little-venice-sports",
+    "westminster-moberly-sports",
+    "westminster-porchester-centre",
+    "westminster-queen-mother-sports",
+    "westminster-serpentine-beginners",
+    "camden-citizens-advice",
+    "camden-lantern",
+    "hillingdon-libraries",
+    "surrey-liaise-womens-centre",
+    "surrey-warmth-matters",
+    "ealing-greenford-medina-mosque",
+    "ealing-ips-employment",
+    "wider-attendance-allowance-claim",
+    "wider-help-through-hardship",
+    "wider-london-lgbtq-centre",
+    "wider-mens-sheds",
+    "wider-universal-credit-claim",
+    "wider-centrepoint-helpline",
+    "brent-our-parks-library-yoga",
+    "surrey-guildford-yoga",
+    "harrow-discovered-5b9ab492f902",
+    "hounslow-community-hubs",
+    "barnet-discovered-8a0ac1893f2c",
+    "harrow-discovered-f5b5c4712d24",
+    "islington-discovered-d844ce350c8e"
+  ],
+  "removed": [
+    {
+      "id": "westminster-indaba-yoga",
+      "source": "https://indabayoga.com/prices",
+      "reason": "Provider announced permanent closure on 30 November 2026."
+    }
+  ],
+  "temporaryNotices": [
+    "harrow-libraries",
+    "westminster-serpentine-beginners",
+    "wider-help-through-hardship",
+    "harrow-conversation-cafe",
+    "camden-citizens-advice",
+    "wider-centrepoint-helpline",
+    "wider-london-lgbtq-centre",
+    "wider-mens-sheds",
+    "surrey-guildford-yoga",
+    "harrow-law-centre",
+    "harrow-discovered-f5b5c4712d24",
+    "hounslow-community-hubs",
+    "hillingdon-libraries",
+    "wider-attendance-allowance-claim",
+    "wider-universal-credit-claim",
+    "barnet-discovered-8a0ac1893f2c",
+    "kensington-chelsea-chelsea-sports",
+    "westminster-porchester-centre",
+    "westminster-moberly-sports",
+    "westminster-little-venice-sports",
+    "westminster-queen-mother-sports"
+  ],
+  "unconfirmed": [
+    {
+      "id": "surrey-liaise-womens-centre",
+      "url": "https://communitymarketplace.surreycc.gov.uk/organisation-profile/829"
+    },
+    {
+      "id": "brent-our-parks-library-yoga",
+      "url": "https://www.ourparks.org.uk/timetable"
+    },
+    {
+      "id": "harrow-discovered-5b9ab492f902",
+      "url": "https://sangamfoundation.org.uk/contact/"
+    }
+  ],
+  "scope": "Targeted corrections and seasonal notices. Source dates advanced only for readable service checks. Unavailable historical citations retained in Git history. Board IDs reconciled against 311 active resource cards. No routine review history reset."
+}
