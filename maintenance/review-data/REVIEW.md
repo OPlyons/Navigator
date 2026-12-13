@@ -14,5 +14,5 @@ No suggested corrections awaiting review.
 ## Could not verify
 
 - **Our Parks — Willesden Library yoga** (brent): The older timetable lists two Willesden Library classes for 14 December, but its direct page now returns 404. Verify current sessions, access and price on the provider timetable before updating the listing. [Source](<https://ourparks.org.uk/borough/willesden-library>). Last attempt: 2026-12-13.
-- **Sangam Advice Centre — legal advice** (harrow): The general enquiry route is confirmed, but the current legal advice offer, eligibility, geographic coverage, cost and booking arrangements remain uncertain. [Source](<https://www.nhs.uk/services/service-directory/sangam-centre/N10498810>). Last attempt: 2026-12-12.
+- **Sangam Advice Centre — legal advice** (harrow): Sangam confirms the general enquiry route, but the council and provider descriptions do not establish whether legal advice is running now, who it covers, how to book or what it costs. [Source](<https://www.nhs.uk/services/service-directory/sangam-centre/N10498810>). Last attempt: 2026-12-13.
 - **Liaise Women’s Centre — Woking** (surrey): Current activities, how to join, costs and access arrangements could not be confirmed from the council profile or the linked programme. [Source](<https://communitymarketplace.surreycc.gov.uk/organisation-profile/829>). Last attempt: 2026-12-12.

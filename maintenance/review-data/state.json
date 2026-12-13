@@ -1971,20 +1971,20 @@
       "name": "Sangam Advice Centre — legal advice",
       "area": "harrow",
       "fingerprint": "445d72549c96f85614d6a2b14670c881560d21ec01fff5bdcadadb3d52d14bae",
-      "lastAttempt": "2026-12-12",
+      "lastAttempt": "2026-12-13",
       "lastRegularAttempt": "2026-12-12",
       "lastSourceRead": null,
       "lastOutcome": "unable_to_verify",
-      "lastSummary": "Sangam’s general enquiry details match. Its projects page describes plans for legal advice but does not confirm that appointments are available.",
+      "lastSummary": "Sangam’s general enquiry details match. Its Project Maitri page describes legal advice as planned, and the council listing alone cannot confirm current appointments.",
       "checkedFields": [
         "name",
         "phone",
         "url",
         "access"
       ],
-      "consecutiveFailures": 5,
-      "retryCount": 0,
-      "nextRetry": "2026-12-13"
+      "consecutiveFailures": 6,
+      "retryCount": 1,
+      "nextRetry": "2026-12-16"
     }
   },
   "days": {
@@ -2177,7 +2177,8 @@
     "2026-12-13": {
       "regular": [],
       "retry": [
-        "brent-our-parks-library-yoga"
+        "brent-our-parks-library-yoga",
+        "harrow-discovered-5b9ab492f902"
       ]
     }
   },
@@ -3039,14 +3040,14 @@
       "resourceId": "harrow-discovered-5b9ab492f902",
       "name": "Sangam Advice Centre — legal advice",
       "area": "harrow",
-      "reason": "The general enquiry route is confirmed, but the current legal advice offer, eligibility, geographic coverage, cost and booking arrangements remain uncertain.",
+      "reason": "Sangam confirms the general enquiry route, but the council and provider descriptions do not establish whether legal advice is running now, who it covers, how to book or what it costs.",
       "sourceUrl": "https://www.nhs.uk/services/service-directory/sangam-centre/N10498810",
       "priority": "normal",
       "key": "813d4747d08397d2879a5b6549e8c56a70bef95452672133185e0f4c3236874b",
       "status": "open",
       "firstSeen": "2026-11-24",
-      "lastSeen": "2026-12-12",
-      "occurrences": 5
+      "lastSeen": "2026-12-13",
+      "occurrences": 6
     },
     {
       "kind": "change",

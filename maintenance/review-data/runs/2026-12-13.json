@@ -35,6 +35,41 @@
       "failureReason": "The older timetable lists two Willesden Library classes for 14 December, but its direct page now returns 404. Verify current sessions, access and price on the provider timetable before updating the listing.",
       "kind": "retry",
       "fingerprint": "c5a5b8dcbf98b2ee0914301e49ad50c71717841230096d418ec25ebf19adbf95"
+    },
+    {
+      "id": "harrow-discovered-5b9ab492f902",
+      "status": "unable_to_verify",
+      "checkedFields": [
+        "name",
+        "phone",
+        "url",
+        "access"
+      ],
+      "summary": "Sangam’s general enquiry details match. Its Project Maitri page describes legal advice as planned, and the council listing alone cannot confirm current appointments.",
+      "sources": [
+        {
+          "url": "https://sangamfoundation.org.uk/contact/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The contact page confirms the listed general phone and email for enquiries. It does not give a specific booking route for legal advice."
+        },
+        {
+          "url": "https://www.barnet.gov.uk/directories/directme/sangam-centre",
+          "ownerType": "council",
+          "retrieval": "official_indexed",
+          "note": "A council entry indexed last month names Sangam Advice Centre and describes free advice. It does not establish whether this offer is still running on those terms."
+        },
+        {
+          "url": "https://sangamfoundation.org.uk/projects/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The provider describes pro bono legal advice as part of the planned full launch of Project Maitri, without confirming that legal appointments have started."
+        }
+      ],
+      "findings": [],
+      "failureReason": "Sangam confirms the general enquiry route, but the council and provider descriptions do not establish whether legal advice is running now, who it covers, how to book or what it costs.",
+      "kind": "retry",
+      "fingerprint": "445d72549c96f85614d6a2b14670c881560d21ec01fff5bdcadadb3d52d14bae"
     }
   ]
 }
