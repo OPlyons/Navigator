@@ -1894,19 +1894,20 @@
       "name": "Liaise Women’s Centre — Woking",
       "area": "surrey",
       "fingerprint": "66f260f2d980f487949f65ce41154ef8145dff862c7edbccd6b1f94a8aaea6d1",
-      "lastAttempt": "2026-12-12",
+      "lastAttempt": "2026-12-13",
       "lastRegularAttempt": "2026-12-12",
       "lastSourceRead": "2026-12-10",
       "lastOutcome": "unable_to_verify",
-      "lastSummary": "Indexed Surrey council information matches the centre’s purpose and Woking audience. No readable current programme was available.",
+      "lastSummary": "Surrey’s organisation profile was readable and matches the centre’s name, purpose and Woking audience. The only listed contact link did not yield a current programme or joining details.",
       "checkedFields": [
         "name",
         "description",
-        "who"
+        "who",
+        "url"
       ],
-      "consecutiveFailures": 1,
-      "retryCount": 0,
-      "nextRetry": "2026-12-13"
+      "consecutiveFailures": 2,
+      "retryCount": 1,
+      "nextRetry": "2026-12-16"
     },
     "westminster-community-fitness": {
       "name": "Everyone Active — Westminster community fitness",
@@ -2178,7 +2179,8 @@
       "regular": [],
       "retry": [
         "brent-our-parks-library-yoga",
-        "harrow-discovered-5b9ab492f902"
+        "harrow-discovered-5b9ab492f902",
+        "surrey-liaise-womens-centre"
       ]
     }
   },
@@ -3240,14 +3242,14 @@
       "resourceId": "surrey-liaise-womens-centre",
       "name": "Liaise Women’s Centre — Woking",
       "area": "surrey",
-      "reason": "Current activities, how to join, costs and access arrangements could not be confirmed from the council profile or the linked programme.",
+      "reason": "The council profile describes Liaise, but its only contact link timed out after redirecting. Current activities, how to join, costs and accessibility remain unconfirmed.",
       "sourceUrl": "https://communitymarketplace.surreycc.gov.uk/organisation-profile/829",
       "priority": "normal",
       "key": "e5e49d3eac70d681dae9dc74f5335784dba654de715d6818f47a5d7b3028d47d",
       "status": "open",
       "firstSeen": "2026-12-12",
-      "lastSeen": "2026-12-12",
-      "occurrences": 1
+      "lastSeen": "2026-12-13",
+      "occurrences": 2
     }
   ]
 }

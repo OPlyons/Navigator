@@ -70,6 +70,35 @@
       "failureReason": "Sangam confirms the general enquiry route, but the council and provider descriptions do not establish whether legal advice is running now, who it covers, how to book or what it costs.",
       "kind": "retry",
       "fingerprint": "445d72549c96f85614d6a2b14670c881560d21ec01fff5bdcadadb3d52d14bae"
+    },
+    {
+      "id": "surrey-liaise-womens-centre",
+      "status": "unable_to_verify",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "url"
+      ],
+      "summary": "Surrey’s organisation profile was readable and matches the centre’s name, purpose and Woking audience. The only listed contact link did not yield a current programme or joining details.",
+      "sources": [
+        {
+          "url": "https://communitymarketplace.surreycc.gov.uk/organisation-profile/829",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "Surrey lists Liaise at the Maybury Centre and describes its women-led work on isolation and skills for women living or working in Woking. No sessions, fees or joining instructions were visible."
+        },
+        {
+          "url": "https://www.mayburycentre.co.uk/liaise",
+          "ownerType": "provider",
+          "retrieval": "failed",
+          "note": "The contact link on the council profile redirected to https://mayburycentre.org.uk/liaise and timed out. This does not establish that the service has closed or that the new destination is usable."
+        }
+      ],
+      "findings": [],
+      "failureReason": "The council profile describes Liaise, but its only contact link timed out after redirecting. Current activities, how to join, costs and accessibility remain unconfirmed.",
+      "kind": "retry",
+      "fingerprint": "66f260f2d980f487949f65ce41154ef8145dff862c7edbccd6b1f94a8aaea6d1"
     }
   ]
 }
