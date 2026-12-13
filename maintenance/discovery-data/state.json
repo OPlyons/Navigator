@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-12-11",
+  "updatedOn": "2026-12-13",
   "cells": {
     "[\"brent\",\"Legal advice and rights\"]": {
       "directoryId": "brent",
@@ -613,6 +613,42 @@
       "category": "Culture, identity and belonging",
       "lastAttempt": "2026-12-11",
       "outcome": "completed"
+    },
+    "[\"camden\",\"Voice and advocacy\"]": {
+      "directoryId": "camden",
+      "category": "Voice and advocacy",
+      "lastAttempt": "2026-12-13",
+      "outcome": "completed"
+    },
+    "[\"camden\",\"Arts and creativity\"]": {
+      "directoryId": "camden",
+      "category": "Arts and creativity",
+      "lastAttempt": "2026-12-13",
+      "outcome": "completed"
+    },
+    "[\"camden\",\"Local service directories\"]": {
+      "directoryId": "camden",
+      "category": "Local service directories",
+      "lastAttempt": "2026-12-13",
+      "outcome": "completed"
+    },
+    "[\"hillingdon\",\"Food and essentials\"]": {
+      "directoryId": "hillingdon",
+      "category": "Food and essentials",
+      "lastAttempt": "2026-12-13",
+      "outcome": "completed"
+    },
+    "[\"hillingdon\",\"Housing and homelessness\"]": {
+      "directoryId": "hillingdon",
+      "category": "Housing and homelessness",
+      "lastAttempt": "2026-12-13",
+      "outcome": "completed"
+    },
+    "[\"hillingdon\",\"Local service directories\"]": {
+      "directoryId": "hillingdon",
+      "category": "Local service directories",
+      "lastAttempt": "2026-12-13",
+      "outcome": "completed"
     }
   },
   "days": {
@@ -882,6 +918,22 @@
         "discovery-983951c24ccedce24ba0",
         "discovery-26395b8d2579adca7ac7",
         "discovery-9f9f3afcf419ccb6a554"
+      ]
+    },
+    "2026-12-13": {
+      "cells": [
+        "[\"camden\",\"Voice and advocacy\"]",
+        "[\"camden\",\"Arts and creativity\"]",
+        "[\"camden\",\"Local service directories\"]",
+        "[\"hillingdon\",\"Food and essentials\"]",
+        "[\"hillingdon\",\"Housing and homelessness\"]",
+        "[\"hillingdon\",\"Local service directories\"]"
+      ],
+      "candidateIds": [
+        "discovery-47b31cb5a89b30d67ecd",
+        "discovery-6e630d8829a17a0cf396",
+        "discovery-e85b74502a02ab35fb78",
+        "discovery-4616072b835c75d5d7b3"
       ]
     }
   },
@@ -4572,6 +4624,170 @@
       ],
       "evidence": "Westminster Council's current page establishes an open community venue with a clear address, hours and drop-in route, plus regular creative, cultural and social activities intended to connect local residents.",
       "limitations": "The current page does not state that every activity is free or publish complete booking, age and accessibility details for each session. People should check the latest programme before attending."
+    },
+    {
+      "id": "discovery-47b31cb5a89b30d67ecd",
+      "status": "proposed",
+      "firstSeen": "2026-12-13",
+      "sourceCheckedOn": "2026-12-13",
+      "resource": {
+        "name": "Rethink Advocacy — Camden and Islington advocacy service",
+        "directoryId": "camden",
+        "category": "Voice and advocacy",
+        "description": "Independent statutory and non-statutory advocacy for people dealing with important health, care, safeguarding or treatment decisions, including mental health, mental capacity, Care Act and NHS complaints advocacy.",
+        "who": "Camden residents who meet the criteria for the relevant advocacy route, including some people receiving mental health treatment, detained under the Mental Health Act, involved in care or safeguarding decisions, or needing help with an NHS complaint. Each route has different eligibility rules.",
+        "access": "Use the Rethink Advocacy service page to read the eligibility information and make a referral through the public referral route. The service can explain which form of advocacy may apply.",
+        "check": "Check the eligibility for the particular advocacy route before referring. Community advocacy has additional criteria and the provider currently reports a waiting list for new community-advocacy cases.",
+        "url": "https://www.rethinkadvocacy.org.uk/our-services/london-and-south-east/camden-and-islington-advocacy-service/",
+        "sourceUrl": "https://www.rethinkadvocacy.org.uk/our-services/london-and-south-east/camden-and-islington-advocacy-service/",
+        "sourceOwner": "Rethink Advocacy",
+        "coverage": "Camden and Islington, with the Camden page specifying borough-based routes including mental health, mental capacity, Care Act, NHS complaints and community advocacy."
+      },
+      "sources": [
+        {
+          "url": "https://www.rethinkadvocacy.org.uk/our-services/london-and-south-east/camden-and-islington-advocacy-service/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The current provider page describes the Camden and Islington service, advocacy types, eligibility details, public referral route and the current community-advocacy waiting list."
+        },
+        {
+          "url": "https://camdencarechoices.camden.gov.uk/search/services/?id=c205b96d-1131-4f5c-bdee-ac8400e12d03",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "Camden Care Choices confirms that Rethink delivers the integrated service, lists its statutory and non-statutory advocacy routes, explains its limits and gives the public contact route."
+        }
+      ],
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "coverage"
+      ],
+      "evidence": "The provider and council pages independently establish a current Camden service, its advocacy functions, its public referral route and the need to match a person to the relevant eligibility criteria.",
+      "limitations": "Eligibility varies between advocacy routes, community advocacy currently has a waiting list, and the pages do not guarantee allocation times or that every person will qualify. The service does not provide legal or medical advice, counselling or ongoing peer support."
+    },
+    {
+      "id": "discovery-6e630d8829a17a0cf396",
+      "status": "proposed",
+      "firstSeen": "2026-12-13",
+      "sourceCheckedOn": "2026-12-13",
+      "resource": {
+        "name": "Camden People's Theatre — community programme",
+        "directoryId": "camden",
+        "category": "Arts and creativity",
+        "description": "Community-led theatre and creative activity including free workshops, performances, festivals, family takeover days, a local steering group and a free weekly performance workshop for Camden teenagers.",
+        "who": "Camden residents interested in community arts and performance. Different activities are intended for different groups, including local residents of all ages, families and teenagers in Camden.",
+        "access": "Use the community page to view current opportunities, join the community mailing list or contact the theatre about the local steering group. Teenagers can follow the Camden Youth Theatre link for current joining information.",
+        "check": "Activities run at different times and may have their own age, booking, capacity and accessibility arrangements. Check the current opportunity and venue access before attending.",
+        "url": "https://cptheatre.co.uk/Our-Community",
+        "sourceUrl": "https://cptheatre.co.uk/Our-Community",
+        "sourceOwner": "Camden People's Theatre",
+        "coverage": "Community activity centred on Camden and local residents, delivered from Camden People's Theatre in NW1 and through its Camden partnerships."
+      },
+      "sources": [
+        {
+          "url": "https://cptheatre.co.uk/Our-Community",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The current provider page describes free community workshops, performances and festivals, local takeover days, the resident steering group, Camden Youth Theatre and public routes to current opportunities and contact."
+        }
+      ],
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "coverage"
+      ],
+      "evidence": "The theatre's current community page establishes an ongoing Camden-focused creative programme, names the free activities and provides public routes for residents and young people to find or join current opportunities.",
+      "limitations": "The page does not publish a complete current timetable, capacity, accessibility or cost information for every activity. Free access is stated for the community workshops and youth theatre, but should not be assumed for all performances or events."
+    },
+    {
+      "id": "discovery-e85b74502a02ab35fb78",
+      "status": "proposed",
+      "firstSeen": "2026-12-13",
+      "sourceCheckedOn": "2026-12-13",
+      "resource": {
+        "name": "P3 Yiewsley Navigator — young people's housing advice",
+        "directoryId": "hillingdon",
+        "category": "Housing and homelessness",
+        "description": "Advice and practical support for young people with housing problems, homelessness risk or independent living needs, alongside help with benefits, education, employment, health and wellbeing and signposting to specialist services.",
+        "who": "Young people aged 16 to 25 who have a local connection to Hillingdon and need housing advice or wider practical support.",
+        "access": "Use the P3 service page to contact Yiewsley Navigator and request a referral form. The page also provides the current centre address, opening times and a housing-advice video playlist.",
+        "check": "Confirm the local-connection requirement, current opening hours, referral process, accessibility and whether the service can meet the particular housing need before travelling.",
+        "url": "https://p3charity.org/services/yiewsley-navigator-housing-advice",
+        "sourceUrl": "https://p3charity.org/services/yiewsley-navigator-housing-advice",
+        "sourceOwner": "P3 Charity",
+        "coverage": "Young people aged 16 to 25 with a local connection to the London Borough of Hillingdon, from the P3 Yiewsley Navigator centre."
+      },
+      "sources": [
+        {
+          "url": "https://p3charity.org/services/yiewsley-navigator-housing-advice",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The current provider page states the age and Hillingdon local-connection criteria, support offered, public referral route, centre address, opening times and that the service is commissioned by Hillingdon Council."
+        },
+        {
+          "url": "https://pre.hillingdon.gov.uk/homelessness/finding-accommodation",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "Hillingdon Council's current housing page links residents to P3 Hillingdon support within its accommodation and housing-advice guidance."
+        }
+      ],
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "coverage"
+      ],
+      "evidence": "The provider page establishes the specialist youth offer, Hillingdon eligibility, activities, referral route and current centre arrangements; the council separately includes P3 in its housing guidance.",
+      "limitations": "The sources do not guarantee an appointment, referral acceptance, accommodation or a particular response time. Detailed accessibility and any programme capacity should be confirmed with the service."
+    },
+    {
+      "id": "discovery-4616072b835c75d5d7b3",
+      "status": "proposed",
+      "firstSeen": "2026-12-13",
+      "sourceCheckedOn": "2026-12-13",
+      "resource": {
+        "name": "Simply Connect Hillingdon",
+        "directoryId": "hillingdon",
+        "category": "Local service directories",
+        "description": "A searchable directory of local advice, support, healthy-living services, social groups, activities and volunteering opportunities in Hillingdon.",
+        "who": "People looking for community services or activities in and around Hillingdon. Individual listings may have their own age, location, referral or eligibility conditions.",
+        "access": "Search by organisation or keyword, town or postcode and activity type. Optional filters include distance, online or face-to-face delivery, age, time of day and disability-friendly information.",
+        "check": "Directory entries and filters do not guarantee that a service is available or suitable. Open the individual listing and confirm its current eligibility, cost, accessibility, timetable and contact route with the provider.",
+        "url": "https://hillingdon.simplyconnect.uk/",
+        "sourceUrl": "https://hillingdon.simplyconnect.uk/",
+        "sourceOwner": "Simply Connect Hillingdon",
+        "coverage": "Local community services and activities searchable by Hillingdon town, postcode and distance."
+      },
+      "sources": [
+        {
+          "url": "https://hillingdon.simplyconnect.uk/",
+          "ownerType": "official_network",
+          "retrieval": "page",
+          "note": "The current Hillingdon directory page provides public keyword, postcode, distance and activity searches across advice, healthy living, social groups and volunteering, with age, delivery and disability-friendly filters."
+        }
+      ],
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "coverage"
+      ],
+      "evidence": "The live Hillingdon directory page establishes the local coverage, searchable service categories, public access route and practical filters for finding community support and activities.",
+      "limitations": "The directory page does not guarantee that every entry is current, accessible or accepting new people. Users should verify important eligibility, cost, referral and availability details on the provider's own page."
     }
   ]
 }

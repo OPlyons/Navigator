@@ -1,7 +1,7 @@
 # New resource suggestions
 
-Last saved search: 2026-12-11. 102 of 300 area/category combinations attempted.
-27 resources await publication. Search coverage is limited, not exhaustive.
+Last saved search: 2026-12-13. 108 of 300 area/category combinations attempted.
+31 resources await publication. Search coverage is limited, not exhaustive.
 
 Candidates are public-source research only. They have not been added to the public directory. Eligible additions publish automatically after the normal quality checks; uncertain cases remain flagged. Existing listing reviews have their own progress and limits.
 
@@ -372,4 +372,58 @@ Category: Culture, identity and belonging
 - Evidence: Westminster Council's current page establishes an open community venue with a clear address, hours and drop-in route, plus regular creative, cultural and social activities intended to connect local residents.
 - Limitations: The current page does not state that every activity is free or publish complete booking, age and accessibility details for each session. People should check the latest programme before attending.
 - Source: <https://www.westminster.gov.uk/leisure-libraries-and-community/community-hubs/lilestone-street-community-hub> — The current council page describes the Church Street location, regular public opening hours, drop-in access, community café, free creative sessions, social groups, cultural events, family activity and current contact route.
+
+## Rethink Advocacy — Camden and Islington advocacy service — camden
+Candidate: discovery-47b31cb5a89b30d67ecd. Source checked: 2026-12-13.
+Category: Voice and advocacy
+- What it offers: Independent statutory and non-statutory advocacy for people dealing with important health, care, safeguarding or treatment decisions, including mental health, mental capacity, Care Act and NHS complaints advocacy.
+- Who: Camden residents who meet the criteria for the relevant advocacy route, including some people receiving mental health treatment, detained under the Mental Health Act, involved in care or safeguarding decisions, or needing help with an NHS complaint. Each route has different eligibility rules.
+- Access: Use the Rethink Advocacy service page to read the eligibility information and make a referral through the public referral route. The service can explain which form of advocacy may apply.
+- Costs/checks: Check the eligibility for the particular advocacy route before referring. Community advocacy has additional criteria and the provider currently reports a waiting list for new community-advocacy cases.
+- Coverage: Camden and Islington, with the Camden page specifying borough-based routes including mental health, mental capacity, Care Act, NHS complaints and community advocacy.
+- Website: <https://www.rethinkadvocacy.org.uk/our-services/london-and-south-east/camden-and-islington-advocacy-service/>
+- Evidence: The provider and council pages independently establish a current Camden service, its advocacy functions, its public referral route and the need to match a person to the relevant eligibility criteria.
+- Limitations: Eligibility varies between advocacy routes, community advocacy currently has a waiting list, and the pages do not guarantee allocation times or that every person will qualify. The service does not provide legal or medical advice, counselling or ongoing peer support.
+- Source: <https://www.rethinkadvocacy.org.uk/our-services/london-and-south-east/camden-and-islington-advocacy-service/> — The current provider page describes the Camden and Islington service, advocacy types, eligibility details, public referral route and the current community-advocacy waiting list.
+- Source: <https://camdencarechoices.camden.gov.uk/search/services/?id=c205b96d-1131-4f5c-bdee-ac8400e12d03> — Camden Care Choices confirms that Rethink delivers the integrated service, lists its statutory and non-statutory advocacy routes, explains its limits and gives the public contact route.
+
+## Camden People's Theatre — community programme — camden
+Candidate: discovery-6e630d8829a17a0cf396. Source checked: 2026-12-13.
+Category: Arts and creativity
+- What it offers: Community-led theatre and creative activity including free workshops, performances, festivals, family takeover days, a local steering group and a free weekly performance workshop for Camden teenagers.
+- Who: Camden residents interested in community arts and performance. Different activities are intended for different groups, including local residents of all ages, families and teenagers in Camden.
+- Access: Use the community page to view current opportunities, join the community mailing list or contact the theatre about the local steering group. Teenagers can follow the Camden Youth Theatre link for current joining information.
+- Costs/checks: Activities run at different times and may have their own age, booking, capacity and accessibility arrangements. Check the current opportunity and venue access before attending.
+- Coverage: Community activity centred on Camden and local residents, delivered from Camden People's Theatre in NW1 and through its Camden partnerships.
+- Website: <https://cptheatre.co.uk/Our-Community>
+- Evidence: The theatre's current community page establishes an ongoing Camden-focused creative programme, names the free activities and provides public routes for residents and young people to find or join current opportunities.
+- Limitations: The page does not publish a complete current timetable, capacity, accessibility or cost information for every activity. Free access is stated for the community workshops and youth theatre, but should not be assumed for all performances or events.
+- Source: <https://cptheatre.co.uk/Our-Community> — The current provider page describes free community workshops, performances and festivals, local takeover days, the resident steering group, Camden Youth Theatre and public routes to current opportunities and contact.
+
+## P3 Yiewsley Navigator — young people's housing advice — hillingdon
+Candidate: discovery-e85b74502a02ab35fb78. Source checked: 2026-12-13.
+Category: Housing and homelessness
+- What it offers: Advice and practical support for young people with housing problems, homelessness risk or independent living needs, alongside help with benefits, education, employment, health and wellbeing and signposting to specialist services.
+- Who: Young people aged 16 to 25 who have a local connection to Hillingdon and need housing advice or wider practical support.
+- Access: Use the P3 service page to contact Yiewsley Navigator and request a referral form. The page also provides the current centre address, opening times and a housing-advice video playlist.
+- Costs/checks: Confirm the local-connection requirement, current opening hours, referral process, accessibility and whether the service can meet the particular housing need before travelling.
+- Coverage: Young people aged 16 to 25 with a local connection to the London Borough of Hillingdon, from the P3 Yiewsley Navigator centre.
+- Website: <https://p3charity.org/services/yiewsley-navigator-housing-advice>
+- Evidence: The provider page establishes the specialist youth offer, Hillingdon eligibility, activities, referral route and current centre arrangements; the council separately includes P3 in its housing guidance.
+- Limitations: The sources do not guarantee an appointment, referral acceptance, accommodation or a particular response time. Detailed accessibility and any programme capacity should be confirmed with the service.
+- Source: <https://p3charity.org/services/yiewsley-navigator-housing-advice> — The current provider page states the age and Hillingdon local-connection criteria, support offered, public referral route, centre address, opening times and that the service is commissioned by Hillingdon Council.
+- Source: <https://pre.hillingdon.gov.uk/homelessness/finding-accommodation> — Hillingdon Council's current housing page links residents to P3 Hillingdon support within its accommodation and housing-advice guidance.
+
+## Simply Connect Hillingdon — hillingdon
+Candidate: discovery-4616072b835c75d5d7b3. Source checked: 2026-12-13.
+Category: Local service directories
+- What it offers: A searchable directory of local advice, support, healthy-living services, social groups, activities and volunteering opportunities in Hillingdon.
+- Who: People looking for community services or activities in and around Hillingdon. Individual listings may have their own age, location, referral or eligibility conditions.
+- Access: Search by organisation or keyword, town or postcode and activity type. Optional filters include distance, online or face-to-face delivery, age, time of day and disability-friendly information.
+- Costs/checks: Directory entries and filters do not guarantee that a service is available or suitable. Open the individual listing and confirm its current eligibility, cost, accessibility, timetable and contact route with the provider.
+- Coverage: Local community services and activities searchable by Hillingdon town, postcode and distance.
+- Website: <https://hillingdon.simplyconnect.uk/>
+- Evidence: The live Hillingdon directory page establishes the local coverage, searchable service categories, public access route and practical filters for finding community support and activities.
+- Limitations: The directory page does not guarantee that every entry is current, accessible or accepting new people. Users should verify important eligibility, cost, referral and availability details on the provider's own page.
+- Source: <https://hillingdon.simplyconnect.uk/> — The current Hillingdon directory page provides public keyword, postcode, distance and activity searches across advice, healthy living, social groups and volunteering, with age, delivery and disability-friendly filters.
 
