@@ -4627,7 +4627,7 @@
     },
     {
       "id": "discovery-47b31cb5a89b30d67ecd",
-      "status": "proposed",
+      "status": "added",
       "firstSeen": "2026-12-13",
       "sourceCheckedOn": "2026-12-13",
       "resource": {
@@ -4667,11 +4667,14 @@
         "coverage"
       ],
       "evidence": "The provider and council pages independently establish a current Camden service, its advocacy functions, its public referral route and the need to match a person to the relevant eligibility criteria.",
-      "limitations": "Eligibility varies between advocacy routes, community advocacy currently has a waiting list, and the pages do not guarantee allocation times or that every person will qualify. The service does not provide legal or medical advice, counselling or ongoing peer support."
+      "limitations": "Eligibility varies between advocacy routes, community advocacy currently has a waiting list, and the pages do not guarantee allocation times or that every person will qualify. The service does not provide legal or medical advice, counselling or ongoing peer support.",
+      "publishedResourceId": "camden-discovered-3cbdc5a3e75a",
+      "publishedCommit": "cef4bc5647e502090ebd6e04c25e24105c76cd52",
+      "publishedOn": "2026-12-13"
     },
     {
       "id": "discovery-6e630d8829a17a0cf396",
-      "status": "proposed",
+      "status": "added",
       "firstSeen": "2026-12-13",
       "sourceCheckedOn": "2026-12-13",
       "resource": {
@@ -4705,11 +4708,14 @@
         "coverage"
       ],
       "evidence": "The theatre's current community page establishes an ongoing Camden-focused creative programme, names the free activities and provides public routes for residents and young people to find or join current opportunities.",
-      "limitations": "The page does not publish a complete current timetable, capacity, accessibility or cost information for every activity. Free access is stated for the community workshops and youth theatre, but should not be assumed for all performances or events."
+      "limitations": "The page does not publish a complete current timetable, capacity, accessibility or cost information for every activity. Free access is stated for the community workshops and youth theatre, but should not be assumed for all performances or events.",
+      "publishedResourceId": "camden-discovered-2c021fde7bd6",
+      "publishedCommit": "cef4bc5647e502090ebd6e04c25e24105c76cd52",
+      "publishedOn": "2026-12-13"
     },
     {
       "id": "discovery-e85b74502a02ab35fb78",
-      "status": "proposed",
+      "status": "added",
       "firstSeen": "2026-12-13",
       "sourceCheckedOn": "2026-12-13",
       "resource": {
@@ -4749,11 +4755,14 @@
         "coverage"
       ],
       "evidence": "The provider page establishes the specialist youth offer, Hillingdon eligibility, activities, referral route and current centre arrangements; the council separately includes P3 in its housing guidance.",
-      "limitations": "The sources do not guarantee an appointment, referral acceptance, accommodation or a particular response time. Detailed accessibility and any programme capacity should be confirmed with the service."
+      "limitations": "The sources do not guarantee an appointment, referral acceptance, accommodation or a particular response time. Detailed accessibility and any programme capacity should be confirmed with the service.",
+      "publishedResourceId": "hillingdon-discovered-bf9d13cc7a09",
+      "publishedCommit": "cef4bc5647e502090ebd6e04c25e24105c76cd52",
+      "publishedOn": "2026-12-13"
     },
     {
       "id": "discovery-4616072b835c75d5d7b3",
-      "status": "proposed",
+      "status": "added",
       "firstSeen": "2026-12-13",
       "sourceCheckedOn": "2026-12-13",
       "resource": {
@@ -4787,7 +4796,10 @@
         "coverage"
       ],
       "evidence": "The live Hillingdon directory page establishes the local coverage, searchable service categories, public access route and practical filters for finding community support and activities.",
-      "limitations": "The directory page does not guarantee that every entry is current, accessible or accepting new people. Users should verify important eligibility, cost, referral and availability details on the provider's own page."
+      "limitations": "The directory page does not guarantee that every entry is current, accessible or accepting new people. Users should verify important eligibility, cost, referral and availability details on the provider's own page.",
+      "publishedResourceId": "hillingdon-discovered-4c69cc18ee3a",
+      "publishedCommit": "cef4bc5647e502090ebd6e04c25e24105c76cd52",
+      "publishedOn": "2026-12-13"
     }
   ]
 }
