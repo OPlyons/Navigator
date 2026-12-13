@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "day": "2026-12-13",
+  "catalogueCount": 980,
+  "results": [
+    {
+      "id": "brent-our-parks-library-yoga",
+      "status": "unable_to_verify",
+      "checkedFields": [
+        "name",
+        "description"
+      ],
+      "summary": "The indexed Our Parks list links yoga at Willesden Library to two scheduled sessions on 14 December 2026. The current timetable could not be read, so the sessions and joining arrangements remain unconfirmed.",
+      "sources": [
+        {
+          "url": "https://www.ourparks.org.uk/timetable",
+          "ownerType": "provider",
+          "retrieval": "failed",
+          "note": "The published timetable was inaccessible during this retry. No booking, eligibility or cost information could be verified."
+        },
+        {
+          "url": "https://ourparks.org.uk/classes?field_class_type_tid=All&og_group_ref_target_id=77043&page=14",
+          "ownerType": "provider",
+          "retrieval": "official_indexed",
+          "note": "The provider list indexed last month pairs Willesden Library yoga with 14 December at 14:30 and 15:30. These are historical timetable entries for a future date, not confirmation of current availability or suitability."
+        },
+        {
+          "url": "https://www.ourparks.org.uk/classes?field_class_type_tid=All&og_group_ref_target_id=77043&page=14",
+          "ownerType": "provider",
+          "retrieval": "failed",
+          "note": "The indexed link redirected here and returned HTTP 404 without class details. This does not establish cancellation or closure."
+        }
+      ],
+      "findings": [],
+      "failureReason": "The older timetable lists two Willesden Library classes for 14 December, but its direct page now returns 404. Verify current sessions, access and price on the provider timetable before updating the listing.",
+      "kind": "retry",
+      "fingerprint": "c5a5b8dcbf98b2ee0914301e49ad50c71717841230096d418ec25ebf19adbf95"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-12-12",
+  "updatedOn": "2026-12-13",
   "entries": {
     "acas": {
       "name": "Acas employment advice",
@@ -1933,17 +1933,18 @@
       "name": "Our Parks — Willesden Library yoga",
       "area": "brent",
       "fingerprint": "c5a5b8dcbf98b2ee0914301e49ad50c71717841230096d418ec25ebf19adbf95",
-      "lastAttempt": "2026-12-12",
+      "lastAttempt": "2026-12-13",
       "lastRegularAttempt": "2026-12-12",
       "lastSourceRead": null,
       "lastOutcome": "unable_to_verify",
-      "lastSummary": "The indexed Our Parks timetable mentions Willesden Library and yoga, but the current class could not be confirmed.",
+      "lastSummary": "The indexed Our Parks list links yoga at Willesden Library to two scheduled sessions on 14 December 2026. The current timetable could not be read, so the sessions and joining arrangements remain unconfirmed.",
       "checkedFields": [
-        "name"
+        "name",
+        "description"
       ],
-      "consecutiveFailures": 5,
-      "retryCount": 0,
-      "nextRetry": "2026-12-13"
+      "consecutiveFailures": 6,
+      "retryCount": 1,
+      "nextRetry": "2026-12-16"
     },
     "milton-keynes-moon-stars-yoga": {
       "name": "Moon and Stars Yoga — Stony Stratford",
@@ -2172,6 +2173,12 @@
         "surrey-liaise-womens-centre"
       ],
       "retry": []
+    },
+    "2026-12-13": {
+      "regular": [],
+      "retry": [
+        "brent-our-parks-library-yoga"
+      ]
     }
   },
   "queue": [
@@ -2923,14 +2930,14 @@
       "resourceId": "brent-our-parks-library-yoga",
       "name": "Our Parks — Willesden Library yoga",
       "area": "brent",
-      "reason": "No readable current timetable confirming yoga at Willesden Library. Recheck the venue, date, booking and cost before describing sessions as running.",
+      "reason": "The older timetable lists two Willesden Library classes for 14 December, but its direct page now returns 404. Verify current sessions, access and price on the provider timetable before updating the listing.",
       "sourceUrl": "https://ourparks.org.uk/borough/willesden-library",
       "priority": "normal",
       "key": "e2fcc22f5218926573d465d5baf69f537a71854520f6edeb1ca3034b54fb0825",
       "status": "open",
       "firstSeen": "2026-11-24",
-      "lastSeen": "2026-12-12",
-      "occurrences": 5
+      "lastSeen": "2026-12-13",
+      "occurrences": 6
     },
     {
       "kind": "change",
