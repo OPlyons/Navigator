@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "kind": "source_reviews",
+  "sourceDay": "2026-12-14",
+  "applied": [
+    {
+      "id": "brent-cove",
+      "checkedOn": "2026-12-14",
+      "fields": [],
+      "beforeFingerprint": "2f3ca4caab3f75be20a15eb566321949b12769510303fa6482dcc6cc0359b0dd",
+      "afterFingerprint": "2f3ca4caab3f75be20a15eb566321949b12769510303fa6482dcc6cc0359b0dd"
+    },
+    {
+      "id": "camden-crisis-sanctuary",
+      "checkedOn": "2026-12-14",
+      "fields": [
+        "check"
+      ],
+      "beforeFingerprint": "8f8308994bfd31a1cbcb4704da61ce8bfa552ef4907ddc2fbc9a5766bbe7b3d8",
+      "afterFingerprint": "e75a0a28fc8beb5b564679e02065402235230081345541ae97f17e73838e1862"
+    },
+    {
+      "id": "camden-lantern",
+      "checkedOn": "2026-12-14",
+      "fields": [],
+      "beforeFingerprint": "a42fb14dc43c4dd8c75377957f0966f4be34f8a71102a0c126c078720ca76350",
+      "afterFingerprint": "a42fb14dc43c4dd8c75377957f0966f4be34f8a71102a0c126c078720ca76350"
+    },
+    {
+      "id": "camden-urgent-mental-health",
+      "checkedOn": "2026-12-14",
+      "fields": [],
+      "beforeFingerprint": "9c27384239f56661b2fe249029ebc4d97d743fb4ae3d9d849d2f5fb3b47c8997",
+      "afterFingerprint": "9c27384239f56661b2fe249029ebc4d97d743fb4ae3d9d849d2f5fb3b47c8997"
+    },
+    {
+      "id": "cove",
+      "checkedOn": "2026-12-14",
+      "fields": [],
+      "beforeFingerprint": "35a9532642d1f3ae5887ebb9ffcc67cefc49a8a64b2c8cd6fa22c000a5277ef3",
+      "afterFingerprint": "35a9532642d1f3ae5887ebb9ffcc67cefc49a8a64b2c8cd6fa22c000a5277ef3"
+    },
+    {
+      "id": "ealing-safe-space",
+      "checkedOn": "2026-12-14",
+      "fields": [],
+      "beforeFingerprint": "ef6da6a13bdcf04adfe8345109e4e0dcf308d9b5e56d803e6da21376240a399f",
+      "afterFingerprint": "ef6da6a13bdcf04adfe8345109e4e0dcf308d9b5e56d803e6da21376240a399f"
+    },
+    {
+      "id": "ealing-urgent-mental-health",
+      "checkedOn": "2026-12-14",
+      "fields": [],
+      "beforeFingerprint": "ac1b82289f9b7fcdb12031fde562917fc15b999ee719faa68f3e783953bcfd08",
+      "afterFingerprint": "ac1b82289f9b7fcdb12031fde562917fc15b999ee719faa68f3e783953bcfd08"
+    },
+    {
+      "id": "hillingdon-cove",
+      "checkedOn": "2026-12-14",
+      "fields": [],
+      "beforeFingerprint": "1f23c5f2dd9f0a26135c2d02d0c3dd695fb7059522dafc8bf5409e80eff5ddc4",
+      "afterFingerprint": "1f23c5f2dd9f0a26135c2d02d0c3dd695fb7059522dafc8bf5409e80eff5ddc4"
+    }
+  ],
+  "skipped": []
+}
