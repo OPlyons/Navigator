@@ -4657,7 +4657,7 @@
       "category": "Housing and homelessness",
       "description": "Advice and assessment if you are at risk of homelessness or need help to keep your home.",
       "who": "People at risk of homelessness in Harrow.",
-      "access": "Complete the homeless enquiry form or contact the council assessment team.",
+      "access": "Complete the homeless enquiry form or contact the assessment team. If you are homeless today or need urgent help, call the team. The phone line is open Monday to Friday, 9am to 5pm. Outside these hours, emergency calls go to Emergency Social Services.",
       "check": "Get in touch as early as you can. Support depends on assessment; the website also links to help when already homeless.",
       "url": "https://www.harrow.gov.uk/housing-property/homelessness",
       "phone": "020 8424 1093",
@@ -4669,23 +4669,28 @@
         "rent arrears",
         "discharge"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-14",
+      "nextReview": "2027-01-11",
       "sourceUrl": "https://www.harrow.gov.uk/housing-property/homelessness",
       "sourceOwner": "Harrow Council",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-14",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
+          "who",
+          "access",
+          "check",
+          "phone",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "Harrow Council confirms its enquiry form and assessment team number. For urgent housing help it directs people to call, with emergency calls diverted outside office hours.",
         "evidenceUrls": [
-          "https://www.harrow.gov.uk/housing-property/homelessness"
+          "https://www.harrow.gov.uk/housing-property/homelessness",
+          "https://www.harrow.gov.uk/housing-property/when-you-are-homeless"
         ]
       }
     },
@@ -11760,7 +11765,7 @@
       "category": "Housing and homelessness",
       "description": "Help if you have no suitable home to return to, or need support to manage at home after hospital.",
       "who": "People leaving hospital who may need Camden housing or social care support; eligibility is assessed.",
-      "access": "Tell the hospital discharge team early, or use the housing assistance referral form on the page.",
+      "access": "Tell the hospital discharge team early. You can also use Camden’s housing assistance referral form. If you cannot go online, contact the council for help. You do not need to wait until you have all your documents.",
       "check": "The council assesses your circumstances and local connection. A referral does not guarantee accommodation.",
       "url": "https://www.camden.gov.uk/leaving-hospital-and-at-risk-of-being-homeless",
       "phone": "",
@@ -11771,20 +11776,24 @@
         "homelessness",
         "daily living"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-14",
+      "nextReview": "2027-01-11",
       "sourceUrl": "https://www.camden.gov.uk/leaving-hospital-and-at-risk-of-being-homeless",
       "sourceOwner": "Camden Council",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-14",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "check",
+          "url"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "Camden Council explains how the discharge team can help with housing or support at home. It confirms self-referral, local connection checks and what to do if documents are missing.",
         "evidenceUrls": [
           "https://www.camden.gov.uk/leaving-hospital-and-at-risk-of-being-homeless"
         ]
@@ -12529,7 +12538,7 @@
       "category": "Housing and homelessness",
       "description": "Specialist legal advice on housing, debt and welfare benefits, with some additional legal advice services.",
       "who": "Londoners on low incomes are the priority. For housing advice, people who live, work or study in Camden do not need to qualify for Legal Help. Eligibility differs by service.",
-      "access": "For housing, use the online form on Monday. If you cannot complete it, call Monday or Wednesday, 10am–noon; help filling it in is available on Monday only. For debt or benefits, use the separate contact instructions on the homepage.",
+      "access": "For housing, use the online form on Monday. If you cannot complete it, call Monday or Wednesday, 10am to noon. Help filling it in is available on Monday only. For debt, use the separate debt number or enquiry form on the homepage. For welfare benefits, call and leave a message.",
       "check": "Housing capacity is limited. If you get no reply within five days, seek another adviser. As of 21 November 2026, no pro bono appointments are available; check the homepage before trying to book.",
       "url": "https://www.marywardlegal.org.uk/",
       "phone": "020 7831 7079",
@@ -12540,23 +12549,29 @@
         "benefits",
         "legal advice"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-14",
+      "nextReview": "2027-01-11",
       "sourceUrl": "https://www.marywardlegal.org.uk/",
       "sourceOwner": "Mary Ward Legal Centre",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-14",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
+          "who",
+          "access",
+          "check",
+          "phone",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "Mary Ward confirms its housing enquiry days, phone hours, five-day advice and Camden eligibility exception. The pro bono notice still points to a November target for the form, so current appointment availability is uncertain.",
         "evidenceUrls": [
-          "https://www.marywardlegal.org.uk/"
+          "https://www.marywardlegal.org.uk/",
+          "https://www.marywardlegal.org.uk/legal-advice/housing-advice/",
+          "https://www.marywardlegal.org.uk/legal-advice/general-legal-advice/"
         ]
       }
     },
@@ -12677,7 +12692,7 @@
       "category": "Housing and homelessness",
       "description": "Support with housing, health and skills for young people facing homelessness or insecure housing.",
       "who": "Young people aged 16 to 24.",
-      "access": "If you are aged 16 to 24 and facing homelessness in London, you can come to the day centre in the morning or use the self-referral route on its Get Help page.",
+      "access": "If you are aged 16 to 24 and facing homelessness in London, you can drop in Monday to Friday, 10am to 1.15pm. If you cannot visit, see the self-referral options on the Get Help page.",
       "check": "Check the current access route and service availability with the centre.",
       "url": "https://nhyouthcentre.org.uk/young-person/get-help/",
       "phone": "",
@@ -12688,8 +12703,8 @@
         "housing",
         "skills"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-14",
+      "nextReview": "2027-01-11",
       "sourceUrl": "https://www.camden.gov.uk/camden-advice-network",
       "sourceOwner": "Camden Council / Camden Advice Network",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -12697,15 +12712,21 @@
         "young-adults"
       ],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-14",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "check",
+          "url"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "New Horizon and Camden confirm day centre support for 16 to 24 year olds facing homelessness in London. The centre lists weekday drop-in hours. The age guidance for the separate London Youth Gateway route differs between pages.",
         "evidenceUrls": [
-          "https://nhyouthcentre.org.uk/"
+          "https://www.camden.gov.uk/camden-advice-network",
+          "https://nhyouthcentre.org.uk/young-person/get-help/",
+          "https://www.londonyouthgateway.org.uk/get-help/"
         ]
       }
     },
@@ -14693,21 +14714,25 @@
         "eviction",
         "discharge planning"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-14",
+      "nextReview": "2027-01-11",
       "sourceUrl": "https://pre.hillingdon.gov.uk/homelessness/assistance-homelessness/11",
       "sourceOwner": "London Borough of Hillingdon",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-14",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
+          "who",
+          "access",
+          "check",
+          "phone",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "Hillingdon Council confirms the phone route for people homeless today and the online housing advice assessment for those at risk. Registering for the assessment requires an email address.",
         "evidenceUrls": [
           "https://pre.hillingdon.gov.uk/homelessness/assistance-homelessness/11"
         ]
@@ -24184,7 +24209,7 @@
       "category": "Housing and homelessness",
       "description": "Specialist legal advice on housing, welfare benefits and immigration.",
       "who": "People needing advice in the centre’s areas of work; funding and case eligibility apply.",
-      "access": "Call the centre or use its website contact information to ask about an appointment.",
+      "access": "For housing advice, complete the contact form on the centre’s housing page or visit its offices to fill it in. For other enquiries, call the centre or use its website contact details.",
       "check": "Check whether your case is covered by legal aid or grant-funded advice and whether the team can take it on.",
       "url": "https://ealinglawcentre.org.uk/",
       "phone": "020 8579 4598",
@@ -24196,22 +24221,28 @@
         "immigration",
         "legal advice"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-14",
+      "nextReview": "2027-01-11",
       "sourceUrl": "https://ealinglawcentre.org.uk/",
       "sourceOwner": "Ealing Law Centre",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-14",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "check",
+          "phone",
+          "url"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "Ealing Law Centre confirms its areas of advice, contact details and funding arrangements. The housing team has limited capacity and explains how to request advice online or in person.",
         "evidenceUrls": [
-          "https://ealinglawcentre.org.uk/"
+          "https://ealinglawcentre.org.uk/",
+          "https://ealinglawcentre.org.uk/housing/"
         ]
       }
     },
@@ -24708,21 +24739,23 @@
         "housing",
         "hospital"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-14",
+      "nextReview": "2027-01-11",
       "sourceUrl": "https://www.ealing.gov.uk/info/201102/finding_a_home/2553/housing_advice_for_people_who_will_be_homeless_after_leaving_hospital",
       "sourceOwner": "Ealing Council",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-14",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
+          "access",
+          "check",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "Ealing Council advises telling ward staff early, explains the discharge team’s role and describes a housing assessment and plan. Accommodation is not guaranteed.",
         "evidenceUrls": [
           "https://www.ealing.gov.uk/info/201102/finding_a_home/2553/housing_advice_for_people_who_will_be_homeless_after_leaving_hospital"
         ]
@@ -36988,7 +37021,7 @@
       "description": "A local drop-in offering food, showers and contact with homelessness support.",
       "who": "People with no accommodation who are sleeping rough in Harrow.",
       "access": "Use the provider contact page or phone 020 8426 5515 to check visiting arrangements at the Welldon Centre, Welldon Crescent, Harrow HA1 1QR.",
-      "check": "Confirm current opening times and any charges before travelling. This is a drop-in support route, not a promise of a shelter bed.",
+      "check": "Drop in on Monday or Friday, 1pm to 4pm, or Wednesday, 10am to 1pm. Check for changes and ask about any charges before travelling. A visit does not guarantee a shelter bed.",
       "coverage": "People sleeping rough in Harrow.",
       "url": "https://firmfoundation.org.uk/how-to-get-referred/",
       "sourceUrl": "https://firmfoundation.org.uk/how-to-get-referred/",
@@ -37000,20 +37033,25 @@
         "Housing and homelessness"
       ],
       "audiences": [],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-14",
+      "nextReview": "2027-01-11",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-14",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
-          "url"
+          "who",
+          "access",
+          "check",
+          "url",
+          "coverage"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "FirmFoundation confirms its Harrow food and shower drop-in, who it is for, the Welldon Centre address and weekly hours. The office number matched older indexed contact information. Charges and shelter places were not verified.",
         "evidenceUrls": [
-          "https://firmfoundation.org.uk/how-to-get-referred/"
+          "https://firmfoundation.org.uk/how-to-get-referred/",
+          "https://firmfoundation.org.uk/contact-us/"
         ]
       }
     },

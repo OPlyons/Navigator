@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "kind": "source_reviews",
+  "sourceDay": "2026-12-14",
+  "applied": [
+    {
+      "id": "camden-housing-after-hospital",
+      "checkedOn": "2026-12-14",
+      "fields": [
+        "access"
+      ],
+      "beforeFingerprint": "da5f9323b311c586a007ed24f29322cf6695f30f7ed0b6d7a96ebdfd4304d3e7",
+      "afterFingerprint": "a0367a087924929dddb8162bc94253e97482f1613e4150dbaed2358ae62255c7"
+    },
+    {
+      "id": "camden-mary-ward",
+      "checkedOn": "2026-12-14",
+      "fields": [
+        "access"
+      ],
+      "beforeFingerprint": "29e73344f8c3d84c8c96b46fc8a9cab49cf43054015ad63cf3a446171004d494",
+      "afterFingerprint": "bbd7142105c534445878719e0366a54e57044c7259801f0d200ef5c8a79820db"
+    },
+    {
+      "id": "camden-new-horizon",
+      "checkedOn": "2026-12-14",
+      "fields": [
+        "access"
+      ],
+      "beforeFingerprint": "678f509c5961281a7715402b70f903e88c1698d26baf3c820e5efb67a63ad4c2",
+      "afterFingerprint": "fe80bd437e4d6f195bccfecd721362e27a0887dbd99a83ec358c1afb5cb2dcc8"
+    },
+    {
+      "id": "ealing-housing-after-hospital",
+      "checkedOn": "2026-12-14",
+      "fields": [],
+      "beforeFingerprint": "d54e4c8d551e13121a2e7c0c98126e7fd71e2d9a631e92b543df091c6b5a8280",
+      "afterFingerprint": "d54e4c8d551e13121a2e7c0c98126e7fd71e2d9a631e92b543df091c6b5a8280"
+    },
+    {
+      "id": "ealing-law-centre",
+      "checkedOn": "2026-12-14",
+      "fields": [
+        "access"
+      ],
+      "beforeFingerprint": "0db79da69c27781e63a6a00e98dcd589eef25ad5ad12f82c8fc4edbc288c09a0",
+      "afterFingerprint": "4fde710b478edb3e3bc5bb0b37b7488f2e30ebcc8d0f09085b60e5fe2d8878f8"
+    },
+    {
+      "id": "harrow-discovered-4a4be2415f45",
+      "checkedOn": "2026-12-14",
+      "fields": [
+        "check"
+      ],
+      "beforeFingerprint": "bcce83958188b9ca3c1782947926484687a5834485e6e4346546c6f6c01bc220",
+      "afterFingerprint": "307e98b34ead05d36831accf6db5d319bf1f1c1fee8569376de342661a1b89cf"
+    },
+    {
+      "id": "harrow-housing",
+      "checkedOn": "2026-12-14",
+      "fields": [
+        "access"
+      ],
+      "beforeFingerprint": "1bc154fd037664da298aca6d077fd0a2cffe891957ad58a7cb8270de47004436",
+      "afterFingerprint": "f4009ec5b81e1aaa30c1c07841535b4387fe02d5875900dfae8d2dceca7294c8"
+    },
+    {
+      "id": "hillingdon-housing",
+      "checkedOn": "2026-12-14",
+      "fields": [],
+      "beforeFingerprint": "2831fb0ffa298e2e89d4aaa4791ac178a1b8ceda6770e846759eae3656fe9a18",
+      "afterFingerprint": "2831fb0ffa298e2e89d4aaa4791ac178a1b8ceda6770e846759eae3656fe9a18"
+    }
+  ],
+  "skipped": []
+}
