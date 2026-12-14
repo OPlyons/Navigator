@@ -943,7 +943,7 @@
       "category": "Housing and homelessness",
       "description": "Help if you may lose your home, have nowhere safe to stay, or need housing advice.",
       "who": "People homeless or at risk of homelessness in Brent.",
-      "access": "Call the housing team or complete the online housing needs assessment.",
+      "access": "If you are homeless today, call the housing team. If you may lose your home in the next few weeks, you can complete the online housing needs assessment. To apply for housing assistance online, register or sign in to My Account and select “Applications for Housing Assistance”.",
       "check": "If homeless today, call 020 8937 2000 option 2; out of hours 020 8937 1234. Housing help depends on assessment.",
       "url": "https://www.brent.gov.uk/housing/housing-assistance/at-risk-of-homelessness-or-need-housing",
       "phone": "020 8937 2000",
@@ -956,20 +956,25 @@
         "sofa surfing",
         "discharge"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-14",
+      "nextReview": "2027-01-11",
       "sourceUrl": "https://www.brent.gov.uk/housing/housing-assistance/at-risk-of-homelessness-or-need-housing",
       "sourceOwner": "Brent Council",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-14",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "check",
+          "url",
+          "phone"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "Brent Council confirms the daytime and out-of-hours phone routes for people who are homeless today. It also explains the online assessment for people at risk and how to start a housing assistance application.",
         "evidenceUrls": [
           "https://www.brent.gov.uk/housing/housing-assistance/at-risk-of-homelessness-or-need-housing"
         ]
@@ -8317,8 +8322,8 @@
         "girls",
         "safety"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-14",
+      "nextReview": "2027-01-11",
       "sourceUrl": "https://www.angelou.org/",
       "sourceOwner": "Angelou — domestic and sexual abuse support",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -8326,7 +8331,7 @@
         "women"
       ],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-14",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -8337,7 +8342,7 @@
           "phone",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "Angelou confirms free and confidential support for women and girls across the three listed boroughs, with separate contact routes for domestic abuse and sexual violence. Advance also lists the domestic abuse number.",
         "evidenceUrls": [
           "https://www.angelou.org/",
           "https://www.advancecharity.org.uk/get-help/"
@@ -17889,8 +17894,8 @@
         "relationships",
         "housing"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-14",
+      "nextReview": "2027-01-11",
       "sourceUrl": "https://www.milton-keynes.gov.uk/housing/housing-solutions-and-homelessness-advice/domestic-abuse-and-housing",
       "sourceOwner": "Milton Keynes City Council",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -17898,7 +17903,7 @@
         "relationships"
       ],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-14",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -17907,7 +17912,7 @@
           "access",
           "phone"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "Milton Keynes City Council confirms MK Act provides local domestic abuse support and lists the support line. The provider site could not be read, so opening times and individual service criteria were not verified.",
         "evidenceUrls": [
           "https://www.milton-keynes.gov.uk/housing/housing-solutions-and-homelessness-advice/domestic-abuse-and-housing"
         ]
@@ -18291,7 +18296,7 @@
       "category": "Safety and abuse support",
       "description": "Specialist support after sexual assault or abuse, including abuse that happened in childhood.",
       "who": "People affected by sexual assault or abuse in Milton Keynes and Buckinghamshire; ask about the appropriate service for your age.",
-      "access": "Contact the Milton Keynes number or email support@saassbmk.org.uk.",
+      "access": "Contact the Milton Keynes number or email support@saassbmk.org.uk. To refer yourself, use the confidential referral form on the provider’s website, not the general message box.",
       "check": "Ask about the available support, referral process and waiting times. You can discuss historical abuse as well as recent experiences.",
       "url": "https://www.milton-keynes.gov.uk/adult-social-care/adult-social-care-directory/sexual-assault-and-abuse-support-service",
       "phone": "01908 201971",
@@ -18302,14 +18307,14 @@
         "trauma",
         "support"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-14",
+      "nextReview": "2027-01-11",
       "sourceUrl": "https://www.milton-keynes.gov.uk/adult-social-care/adult-social-care-directory/sexual-assault-and-abuse-support-service",
       "sourceOwner": "Milton Keynes City Council: local service listing",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-14",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -18320,10 +18325,11 @@
           "phone",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "The council confirms support for sexual abuse, including past experiences and childhood abuse. The provider confirms the local contact details and a confidential form for self-referral. Waiting times and holiday opening were not confirmed.",
         "evidenceUrls": [
           "https://www.milton-keynes.gov.uk/adult-social-care/adult-social-care-directory/sexual-assault-and-abuse-support-service",
-          "https://saassbmk.org.uk/contact/"
+          "https://saassbmk.org.uk/contact/",
+          "https://saassbmk.org.uk/make-a-referral/"
         ]
       }
     },
@@ -19648,7 +19654,7 @@
       "description": "Free, confidential support to talk through abuse, safety and practical options at your own pace.",
       "who": "Anyone affected by domestic abuse who lives or works in Reigate and Banstead, Tandridge or Mole Valley.",
       "access": "Contact ESDAS directly or use its website referral route.",
-      "check": "This service covers the three named districts. Ask about safe contact, current hours and the right support for your circumstances.",
+      "check": "Phone Monday to Friday, 9am to noon or 1pm to 4pm. An answerphone is available during the lunch break. Ask about safe contact and the right support for you.",
       "url": "https://www.esdas.org.uk/",
       "phone": "01737 771350",
       "picture": "help",
@@ -19659,14 +19665,14 @@
         "Tandridge",
         "Mole Valley"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-14",
+      "nextReview": "2027-01-11",
       "sourceUrl": "https://www.esdas.org.uk/",
       "sourceOwner": "East Surrey Domestic Abuse Services",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-14",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -19677,7 +19683,7 @@
           "phone",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "ESDAS confirms free, confidential domestic abuse support for people living or working in the three listed districts. Its contact page gives weekday telephone hours and a lunchtime break.",
         "evidenceUrls": [
           "https://www.esdas.org.uk/",
           "https://www.esdas.org.uk/contact-us",
@@ -23066,7 +23072,7 @@
       "name": "Your Sanctuary",
       "category": "Safety and abuse support",
       "description": "Domestic abuse advice and support, including a Surrey helpline and services for adults and young people.",
-      "who": "People affected by abuse in Surrey. Women’s community outreach covers north-west Surrey; men’s outreach covers Surrey.",
+      "who": "People affected by domestic abuse in Surrey. Women’s outreach is for women living or working in north-west Surrey. Men’s outreach is for men living in Surrey.",
       "access": "Call the helpline or use the website’s online chat and service information.",
       "check": "Helpline: Monday–Friday, 9am–9pm. Check the age and area criteria for the specific service you need.",
       "url": "https://www.yoursanctuary.org.uk/",
@@ -23080,8 +23086,8 @@
         "men",
         "women"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-14",
+      "nextReview": "2027-01-11",
       "sourceUrl": "https://www.yoursanctuary.org.uk/",
       "sourceOwner": "Your Sanctuary",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -23090,7 +23096,7 @@
         "men"
       ],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-14",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -23101,7 +23107,7 @@
           "phone",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "Your Sanctuary confirms the Surrey helpline number, weekday hours, online chat and services for adults and young people. The provider sets different area criteria for its two adult outreach services.",
         "evidenceUrls": [
           "https://www.yoursanctuary.org.uk/"
         ]
@@ -28474,7 +28480,7 @@
       "category": "Safety and abuse support",
       "description": "Confidential support to talk through abuse, safety and the options available to you.",
       "who": "Women experiencing domestic abuse and people concerned about them.",
-      "access": "Call the helpline or use the website’s online contact options.",
+      "access": "Call the helpline or use the website’s online contact options. British Sign Language (BSL) support is available Monday to Friday, 10am to 6pm.",
       "check": "The free helpline is open 24 hours a day. In immediate danger, call 999.",
       "url": "https://www.nationaldahelpline.org.uk/",
       "phone": "0808 2000247",
@@ -28486,8 +28492,8 @@
         "refuge",
         "24 hours"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-14",
+      "nextReview": "2027-01-11",
       "sourceUrl": "https://www.nationaldahelpline.org.uk/",
       "sourceOwner": "Refuge",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -28495,7 +28501,7 @@
         "women"
       ],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-14",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -28506,9 +28512,10 @@
           "phone",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "Refuge confirms free, confidential 24-hour telephone support, safety planning and help for people concerned about someone else. British Sign Language support has separate weekday hours.",
         "evidenceUrls": [
-          "https://www.nationaldahelpline.org.uk/"
+          "https://www.nationaldahelpline.org.uk/",
+          "https://www.nationaldahelpline.org.uk/supporting-a-survivor/"
         ]
       }
     },
@@ -37961,19 +37968,25 @@
         "housing"
       ],
       "audiences": [],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-14",
+      "nextReview": "2027-01-11",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-14",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "check",
+          "coverage",
+          "url"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "The centre confirms the Barnet connection, daytime advice and facilities, weekday morning drop-in criteria, appointment arrangements and address. It does not provide overnight accommodation.",
         "evidenceUrls": [
-          "https://www.habcentre.org/get-help/"
+          "https://www.habcentre.org/get-help/",
+          "https://www.habcentre.org/contact-us/"
         ]
       }
     },
