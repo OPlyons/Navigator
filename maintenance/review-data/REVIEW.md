@@ -1,7 +1,7 @@
 # Directory review queue
 
-Updated: 2026-12-14. 984 of 984 listings attempted in the last 28 days.
-982 listings had provider or official source content read in that period.
+Updated: 2026-12-14. 988 of 988 listings attempted in the last 28 days.
+986 listings had provider or official source content read in that period.
 Last recorded run: 2026-12-14.
 2 listings are overdue for a source check. Routine capacity: 1344 per 28 days.
 
@@ -9,40 +9,76 @@ Automated source checks do not confirm availability. Evidence-backed factual upd
 
 ## Findings
 
-### Brent housing and homelessness help — brent
+### Camden: housing help when leaving hospital — camden
 Field: **access**
-- Current: Call the housing team or complete the online housing needs assessment.
-- Suggested: If you are homeless today, call the housing team. If you may lose your home in the next few weeks, you can complete the online housing needs assessment. To apply for housing assistance online, register or sign in to My Account and select “Applications for Housing Assistance”.
-- Why: Distinguish same-day help from assessment and application routes.
-- Evidence summary: Brent directs people who are homeless today to phone. For people facing homelessness in the next few weeks it offers an online assessment. It gives the My Account sign-in and menu option for applications.
-- Source: <https://www.brent.gov.uk/housing/housing-assistance/at-risk-of-homelessness-or-need-housing>
+- Current: Tell the hospital discharge team early, or use the housing assistance referral form on the page.
+- Suggested: Tell the hospital discharge team early. You can also use Camden’s housing assistance referral form. If you cannot go online, contact the council for help. You do not need to wait until you have all your documents.
+- Why: Help people ask for support promptly, even if they cannot complete an online form or gather documents straight away.
+- Evidence summary: Camden advises people without online access to contact the council, and says to get in touch even if documents cannot be found straight away.
+- Source: <https://www.camden.gov.uk/leaving-hospital-and-at-risk-of-being-homeless>
 - First found: 2026-12-14; last seen: 2026-12-14.
 
-### East Surrey Domestic Abuse Services — surrey
+### Ealing Law Centre — ealing
+Field: **access**
+- Current: Call the centre or use its website contact information to ask about an appointment.
+- Suggested: For housing advice, complete the contact form on the centre’s housing page or visit its offices to fill it in. For other enquiries, call the centre or use its website contact details.
+- Why: Direct people to the housing team’s stated enquiry route without promising an appointment.
+- Evidence summary: The housing page asks people to complete a form online or by visiting the office and notes that the team can take only a limited number of cases.
+- Source: <https://ealinglawcentre.org.uk/housing/>
+- First found: 2026-12-14; last seen: 2026-12-14.
+
+### FirmFoundation — Harrow food and shower drop-in — harrow
 Field: **check**
-- Current: This service covers the three named districts. Ask about safe contact, current hours and the right support for your circumstances.
-- Suggested: Phone Monday to Friday, 9am to noon or 1pm to 4pm. An answerphone is available during the lunch break. Ask about safe contact and the right support for you.
-- Why: Specify when someone answers the phone, including the lunch break.
-- Evidence summary: The contact page lists Monday to Friday, 9am to 4pm, with the phone line closed from noon to 1pm and an answerphone available.
-- Source: <https://www.esdas.org.uk/contact-us>
+- Current: Confirm current opening times and any charges before travelling. This is a drop-in support route, not a promise of a shelter bed.
+- Suggested: Drop in on Monday or Friday, 1pm to 4pm, or Wednesday, 10am to 1pm. Check for changes and ask about any charges before travelling. A visit does not guarantee a shelter bed.
+- Why: Include the provider’s published hours for the food and shower drop-in.
+- Evidence summary: The drop-in page lists Monday and Friday from 1pm to 4pm and Wednesday from 10am to 1pm at the Welldon Centre.
+- Source: <https://firmfoundation.org.uk/how-to-get-referred/>
 - First found: 2026-12-14; last seen: 2026-12-14.
 
-### National Domestic Abuse Helpline — wider-support
+### Harrow — help if you may lose your home — harrow
 Field: **access**
-- Current: Call the helpline or use the website’s online contact options.
-- Suggested: Call the helpline or use the website’s online contact options. British Sign Language (BSL) support is available Monday to Friday, 10am to 6pm.
-- Why: Distinguish signed support hours from the round-the-clock phone service.
-- Evidence summary: Refuge lists British Sign Language support from 10am to 6pm Monday to Friday, separately from the 24-hour phone line.
-- Source: <https://www.nationaldahelpline.org.uk/>
+- Current: Complete the homeless enquiry form or contact the council assessment team.
+- Suggested: Complete the homeless enquiry form or contact the assessment team. If you are homeless today or need urgent help, call the team. The phone line is open Monday to Friday, 9am to 5pm. Outside these hours, emergency calls go to Emergency Social Services.
+- Why: Distinguish the urgent phone route from the routine enquiry form.
+- Evidence summary: Harrow’s assessment team section directs urgent enquiries and people who are homeless now to the phone line. It gives weekday business hours of 9am to 5pm and confirms diversion of urgent calls outside those hours.
+- Source: <https://www.harrow.gov.uk/housing-property/homelessness>
 - First found: 2026-12-14; last seen: 2026-12-14.
 
-### Sexual Assault and Abuse Support Service — milton-keynes
+### Mary Ward Legal Centre — camden
 Field: **access**
-- Current: Contact the Milton Keynes number or email support@saassbmk.org.uk.
-- Suggested: Contact the Milton Keynes number or email support@saassbmk.org.uk. To refer yourself, use the confidential referral form on the provider’s website, not the general message box.
-- Why: Help people use the confidential route for referrals.
-- Evidence summary: The contact page directs people seeking help for themselves to the confidential referral form and says not to use the general message box for referrals. The referral page confirms self-referral.
-- Source: <https://saassbmk.org.uk/contact/>
+- Current: For housing, use the online form on Monday. If you cannot complete it, call Monday or Wednesday, 10am–noon; help filling it in is available on Monday only. For debt or benefits, use the separate contact instructions on the homepage.
+- Suggested: For housing, use the online form on Monday. If you cannot complete it, call Monday or Wednesday, 10am to noon. Help filling it in is available on Monday only. For debt, use the separate debt number or enquiry form on the homepage. For welfare benefits, call and leave a message.
+- Why: Make clear that the debt line is different and explain the welfare benefits message service.
+- Evidence summary: The homepage lists a separate debt advice number and form. For welfare benefits it asks callers to leave a message on the number also given for housing. It confirms the Monday form and Monday and Wednesday housing phone hours.
+- Source: <https://www.marywardlegal.org.uk/>
+- First found: 2026-12-14; last seen: 2026-12-14.
+
+### Mary Ward Legal Centre — camden
+Field: **check**
+- Current: Housing capacity is limited. If you get no reply within five days, seek another adviser. As of 21 November 2026, no pro bono appointments are available; check the homepage before trying to book.
+- Suggested: Housing capacity is limited. If you get no reply within five days, seek another adviser. Check directly with the centre whether pro bono appointments are available.
+- Why: Manual review only: the previous appointment notice is dated and the target week for the form has passed. Do not assume bookings reopened.
+- Evidence summary: The pro bono page still says no appointments are available alongside a target of the week starting 30 November for the form to return. It gives no subsequent status.
+- Source: <https://www.marywardlegal.org.uk/legal-advice/general-legal-advice/>
+- First found: 2026-12-14; last seen: 2026-12-14.
+
+### New Horizon Youth Centre — camden
+Field: **access**
+- Current: If you are aged 16 to 24 and facing homelessness in London, you can come to the day centre in the morning or use the self-referral route on its Get Help page.
+- Suggested: If you are aged 16 to 24 and facing homelessness in London, you can drop in Monday to Friday, 10am to 1.15pm. If you cannot visit, see the self-referral options on the Get Help page.
+- Why: Give the published drop-in hours so people can plan a visit.
+- Evidence summary: New Horizon lists the morning drop-in as Monday to Friday, 10am to 1.15pm. Afternoons are for appointments, workshops and activities. Its Get Help page includes self-referral information.
+- Source: <https://nhyouthcentre.org.uk/young-person/get-help/>
+- First found: 2026-12-14; last seen: 2026-12-14.
+
+### New Horizon Youth Centre — camden
+Field: **check**
+- Current: Check the current access route and service availability with the centre.
+- Suggested: If you are 16 or 17, ask New Horizon which self-referral route to use. You can still visit the day centre during drop-in hours.
+- Why: Manual review only: the two pages differ on the age range for the separate Gateway route. Check before specifying a minimum age for that route.
+- Evidence summary: New Horizon welcomes ages 16 to 24 and offers advice for 16 and 17 year olds. It describes the Gateway as 18 to 25, whereas the Gateway help page addresses ages 16 to 25. No exclusion inferred.
+- Source: <https://nhyouthcentre.org.uk/young-person/get-help/>
 - First found: 2026-12-14; last seen: 2026-12-14.
 
 ### Sexual Assault and Abuse Support Service — milton-keynes
@@ -52,15 +88,6 @@ Field: **check**
 - Why: Manual review only: the referral page gives no year for its holiday closure. Confirm which winter it covers before publishing any seasonal change.
 - Evidence summary: The notice mentions 23 December to 2 January and a response by 6 January, with no year attached. The footer copyright does not date this notice.
 - Source: <https://saassbmk.org.uk/make-a-referral/>
-- First found: 2026-12-14; last seen: 2026-12-14.
-
-### Your Sanctuary — surrey
-Field: **who**
-- Current: People affected by abuse in Surrey. Women’s community outreach covers north-west Surrey; men’s outreach covers Surrey.
-- Suggested: People affected by domestic abuse in Surrey. Women’s outreach is for women living or working in north-west Surrey. Men’s outreach is for men living in Surrey.
-- Why: Clarify when working in the area is sufficient for outreach without applying the criteria to the helpline.
-- Evidence summary: The adult community service for women experiencing domestic abuse covers those living or working in north-west Surrey. The equivalent service for men specifies living in Surrey.
-- Source: <https://www.yoursanctuary.org.uk/>
 - First found: 2026-12-14; last seen: 2026-12-14.
 
 
