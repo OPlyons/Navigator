@@ -27,8 +27,8 @@ button:focus-visible,a:focus-visible,summary:focus-visible,select:focus-visible,
 .neo-brand{flex:none;display:inline-flex;align-items:center;gap:.6rem;font:790 1.14rem/.96 var(--body);letter-spacing:-.055em;color:var(--ink);text-decoration:none}
 .neo-brand-mark{width:2.52rem;height:2.52rem;background:var(--acid);display:grid;place-items:center;border:var(--stroke);transform:rotate(-4deg);box-shadow:2px 2px 0 var(--ink)}
 .neo-brand-mark .neo-ico{width:88%;height:88%}
-#primary-nav{margin:0 0 0 auto;display:flex;gap:clamp(.7rem,2.1vw,2.4rem);padding:0;align-items:center;border:0;min-width:0}
-#primary-nav a{color:var(--ink);text-decoration:none;font-size:.94rem;font-weight:680;min-height:44px;display:flex;align-items:center;border:0;min-width:0;white-space:nowrap}
+#primary-nav{margin:0 0 0 auto;display:flex;flex-wrap:wrap;gap:0 clamp(.7rem,1.45vw,2.4rem);padding:0;align-items:center;border:0;min-width:0}
+#primary-nav a{flex-shrink:0;color:var(--ink);text-decoration:none;font-size:.94rem;font-weight:680;min-height:44px;display:flex;align-items:center;border:0;min-width:0;white-space:nowrap}
 #primary-nav a:hover,#primary-nav a[aria-current=page]{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.4em}
 .neo-utility{display:flex;align-items:center;gap:1rem}
 #reading-options{border:0;background:transparent;padding:0;margin:0;position:relative}
@@ -46,7 +46,10 @@ button:focus-visible,a:focus-visible,summary:focus-visible,select:focus-visible,
 #menu-toggle{display:none;align-items:center;justify-content:center;width:44px;flex:none;padding:0}
 main{margin:0 auto;padding:1.2rem 0 1rem;max-width:none;width:min(calc(100% - var(--edge)*2),var(--max));min-height:0;background:transparent}
 main h1,main h2,main h3{color:var(--ink)}
-#support .support-heading{display:grid;grid-template-columns:minmax(0,1.63fr) minmax(0,1fr);gap:1.2rem;align-items:center;margin:0 0 1.05rem;padding:0;background:none;border:0}
+#support .support-heading{display:block;margin:0 0 1.05rem;padding:0;background:none;border:0}
+@media screen and (min-width:55.01rem){
+ #support .support-introduction{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.25rem 1rem}
+}
 #support .support-title-line{display:flex;align-items:center;justify-content:flex-start;gap:.75rem;flex-wrap:wrap}
 #support #support-heading{font:400 clamp(2rem,3.15vw,3.7rem)/1.04 var(--display);letter-spacing:-.077em;margin:0}
 .neo-marker{isolation:isolate;position:relative;white-space:nowrap}
@@ -61,13 +64,6 @@ main h1,main h2,main h3{color:var(--ink)}
 #support .support-intro-links button .neo-ico{width:1rem;height:1rem}
 #support #view-matches{background:var(--acid);border:1px solid var(--ink);padding:.15rem .4rem;text-decoration:none}
 #support #support-start{margin:0;min-height:0}
-#support .workforce-advice-card{display:flex;gap:.7rem;align-items:center;position:static;padding:.45rem 0;min-width:0;background:none;border:0;border-radius:0;box-shadow:none;color:var(--ink);text-decoration:none}
-.workforce-advice-card::before{display:none}
-.workforce-advice-icon{display:grid;place-items:center;width:2.55rem;height:2.55rem;flex:0 0 2.55rem;background:var(--acid);color:var(--ink);border:var(--stroke);border-radius:0}
-.workforce-advice-icon svg{width:1.65rem;height:1.65rem}
-#support .workforce-advice-card h2{font:780 1.03rem/1.2 var(--body);letter-spacing:-.02em;color:var(--ink);margin:0 0 .16rem;text-decoration:underline;text-underline-offset:.16em}
-#support .workforce-advice-card .workforce-advice-copy{font:.87rem/1.32 var(--body);color:var(--muted);margin:0;max-width:none}
-.workforce-advice-copy strong{color:var(--ink);font-weight:740}
 #support .support-dashboard{display:grid;grid-template-columns:minmax(0,.86fr) minmax(0,1.34fr);gap:var(--gap);align-items:stretch}
 #support .wizard-panel,#support .dashboard-panel{margin:0;padding:clamp(.76rem,1.12vw,1.25rem) 0;border:0;border-top:3px solid var(--ink);box-shadow:none;background:none;border-radius:0;min-width:0}
 #support .support-search-section{display:grid;grid-template-columns:minmax(0,1fr) minmax(12rem,17rem);gap:var(--gap);align-items:start;margin:var(--gap) 0 .25rem}
@@ -244,22 +240,20 @@ main>.page:not(#support) p{font-size:1rem;line-height:1.48}
 }
 @media(max-width:1149px){
  .neo-bar{gap:.9rem;min-height:3.85rem}.neo-utility{gap:.55rem}.reading-name{display:none}
- #primary-nav{gap:1.1rem}
  #support .support-dashboard{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr)}
  #support .activity-choice{font-size:.9rem}
  #support #borough-map{max-width:22.5rem}
  #support .resource-list{grid-template-columns:repeat(2,minmax(0,1fr))}
  .navigator-foot{justify-content:flex-start}
-}
-@media(max-width:55rem){
- #support .support-search-section{grid-template-columns:minmax(0,1fr)}
  .neo-bar{flex-wrap:wrap;position:relative;justify-content:space-between;padding:.42rem 0}
  .neo-utility{margin-left:auto}
  #menu-toggle{display:inline-flex}
  #primary-nav{display:none;order:3;flex-basis:100%;width:100%;margin:0;padding:.2rem 0;border-top:1px solid var(--ink);gap:.2rem .9rem;flex-wrap:wrap}
  #primary-nav.opened{display:flex}
  #primary-nav a{min-height:2.6rem}
- #support .support-heading{grid-template-columns:minmax(0,1.48fr) minmax(0,1fr);gap:.75rem}
+}
+@media(max-width:55rem){
+ #support .support-search-section{grid-template-columns:minmax(0,1fr)}
  #support #support-heading{font-size:clamp(1.9rem,4.2vw,3rem)}
  #support .activity-choices{grid-template-columns:repeat(4,minmax(0,1fr))}
 }
@@ -270,11 +264,10 @@ main>.page:not(#support) p{font-size:1rem;line-height:1.48}
  #support #support-heading{font-size:clamp(2.06rem,7.1vw,2.9rem)}
  #support .support-title-line{gap:.4rem .62rem}
  #support .support-heading-actions{display:flex;align-items:center;gap:.5rem;margin:0}
- #support .support-intro-links{gap:.05rem .25rem;margin:.25rem 0 .55rem}
+ #support .support-intro-links{gap:.05rem .85rem;margin:.25rem 0 .55rem}
  .mobile-jumps{display:flex;flex-wrap:wrap;gap:0 .85rem;margin:0 0 .6rem;padding:0;border:0}
  .mobile-jumps a{display:inline-flex;align-items:center;gap:.24rem;min-height:2.65rem;font:.85rem/1.2 var(--body);font-weight:720;text-underline-offset:.2em}
  #support .support-intro-links button,#support #browse-all-areas{min-height:2.55rem;font-size:.92rem}
- #support .workforce-advice-card{margin:0}
  #support .support-dashboard{grid-template-columns:minmax(0,1fr);gap:.95rem}
  #support .wizard-panel{grid-template-columns:minmax(0,1fr);gap:.7rem}
  #support .support-search-section{margin-top:1rem}
@@ -370,7 +363,6 @@ html:not(.js) #menu-toggle{display:none}
  #support .wizard-intro label{margin:.08rem 0 .18rem}
  #support .wizard-panel textarea{height:3.25rem;min-height:3.25rem}
  #support .support-search-section{margin-top:.55rem}
- #support .workforce-advice-card{padding:.36rem .66rem}
  #support .support-intro-links button,#support #browse-all-areas{min-height:1.92rem}
 }
 
