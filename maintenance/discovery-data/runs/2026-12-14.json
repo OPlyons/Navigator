@@ -1,0 +1,231 @@
+{
+  "schemaVersion": 1,
+  "day": "2026-12-14",
+  "results": [
+    {
+      "key": "[\"milton-keynes\",\"Safety and abuse support\"]",
+      "outcome": "completed",
+      "queries": [
+        "Milton Keynes domestic abuse support council current service",
+        "Milton Keynes sexual violence support charity official current service",
+        "Milton Keynes safeguarding adults support service council current"
+      ],
+      "summary": "The bounded search reviewed domestic abuse, sexual violence and adult-safeguarding routes. MK Act and the Sexual Assault and Abuse Support Service are already listed. Milton Keynes City Council's Healthy Relationships Project is a separate programme for children, young people and adults affected by domestic abuse, with current course information and public referral or booking routes.",
+      "candidates": [
+        {
+          "resource": {
+            "name": "Healthy Relationships Project",
+            "directoryId": "milton-keynes",
+            "category": "Safety and abuse support",
+            "description": "Courses and tailored one-to-one support to help children, young people and adults address the effects of domestic abuse, understand feelings and safety, recognise healthy relationships and support recovery.",
+            "who": "Children, young people and adults affected by domestic abuse in Milton Keynes. The project predominantly supports families open to children's social care, and individual programmes have their own age, gender and relationship-status criteria.",
+            "access": "Use the council's Healthy Relationships Project page for current programme information. Contact the team using the public email or telephone route shown there to ask about a course; the council also publishes referral forms for relevant programmes.",
+            "check": "Confirm which programme is suitable and its current eligibility, waiting time, cost and accessibility before referring. The one-to-one service currently reports a waiting list.",
+            "url": "https://www.milton-keynes.gov.uk/supporting-families/healthy-relationships-project",
+            "sourceUrl": "https://www.milton-keynes.gov.uk/supporting-families/healthy-relationships-project",
+            "sourceOwner": "Milton Keynes City Council",
+            "coverage": "Milton Keynes council programme, predominantly for families open to children's social care who have been affected by domestic abuse."
+          },
+          "checkedFields": [
+            "name",
+            "description",
+            "who",
+            "access",
+            "check",
+            "url",
+            "coverage"
+          ],
+          "sources": [
+            {
+              "url": "https://www.milton-keynes.gov.uk/supporting-families/healthy-relationships-project",
+              "ownerType": "council",
+              "retrieval": "page",
+              "note": "The current council programme page describes the courses and one-to-one work, participant groups, programme-specific criteria, current waiting-list information and the public route to book or enquire."
+            },
+            {
+              "url": "https://www.milton-keynes.gov.uk/adult-social-care/raise-safeguarding-concern/domestic-abuse",
+              "ownerType": "council",
+              "retrieval": "page",
+              "note": "The council's domestic-abuse page confirms that the project supports children, young people and adults, and provides an adult referral route and team email."
+            }
+          ],
+          "evidence": "Two current council pages establish a distinct Milton Keynes domestic-abuse programme, the support offered, its principal audience and public booking or referral routes.",
+          "limitations": "Programme eligibility varies, the service predominantly works with families open to children's social care, one-to-one work has a waiting list, and the pages do not publish complete cost or accessibility information."
+        }
+      ]
+    },
+    {
+      "key": "[\"milton-keynes\",\"Voice and advocacy\"]",
+      "outcome": "completed",
+      "queries": [
+        "Milton Keynes independent advocacy service council current",
+        "Milton Keynes mental health advocacy charity official current service",
+        "Milton Keynes self advocacy disability residents official current group"
+      ],
+      "summary": "The bounded search reviewed statutory advocacy, mental-health advocacy and disability self-advocacy. The Advocacy People and Healthwatch Milton Keynes are already listed. Talkback Milton Keynes is a distinct current service developing self-advocacy, participation and involvement for people with learning disabilities, with council-listed contact routes and age-specific programmes.",
+      "candidates": [
+        {
+          "resource": {
+            "name": "Talkback Milton Keynes — self-advocacy and participation",
+            "directoryId": "milton-keynes",
+            "category": "Voice and advocacy",
+            "description": "Self-advocacy, participation and personal-development support for people with learning disabilities, including community and college support for young people, adult life-skills activities and employability support.",
+            "who": "People with learning disabilities in Milton Keynes. Individual programmes have different age criteria, including support for young people aged 16 to 25 and adult personal-development activity.",
+            "access": "Use the Milton Keynes City Council directory page to contact Talkback by the published telephone or email route and ask which current programme is appropriate.",
+            "check": "Confirm current programme eligibility, referral arrangements, timetable, cost and accessibility with Talkback before attending.",
+            "url": "https://www.milton-keynes.gov.uk/adult-social-care/adult-social-care-directory/talkback-milton-keynes-autism-and-learning-disability",
+            "sourceUrl": "https://www.milton-keynes.gov.uk/adult-social-care/adult-social-care-directory/talkback-milton-keynes-autism-and-learning-disability",
+            "sourceOwner": "Milton Keynes City Council",
+            "coverage": "Self-advocacy and participation support for learning-disability groups across Milton Keynes."
+          },
+          "checkedFields": [
+            "name",
+            "description",
+            "who",
+            "access",
+            "check",
+            "url",
+            "coverage"
+          ],
+          "sources": [
+            {
+              "url": "https://www.milton-keynes.gov.uk/adult-social-care/adult-social-care-directory/talkback-milton-keynes-autism-and-learning-disability",
+              "ownerType": "council",
+              "retrieval": "page",
+              "note": "The current council directory page confirms Milton Keynes coverage, the self-advocacy and participation purpose, age-specific programmes, employability support and public enquiry routes."
+            }
+          ],
+          "evidence": "The current council directory page establishes a Milton Keynes self-advocacy service, describes its activities and provides direct public contact routes.",
+          "limitations": "The page does not publish a complete timetable, referral process, costs, capacity or detailed accessibility information; programme suitability should be confirmed directly."
+        }
+      ]
+    },
+    {
+      "key": "[\"milton-keynes\",\"Food and essentials\"]",
+      "outcome": "completed",
+      "queries": [
+        "Milton Keynes food pantry community fridge council current",
+        "Milton Keynes affordable food community larder official provider current",
+        "Milton Keynes essentials support food charity no referral current"
+      ],
+      "summary": "The bounded search reviewed community fridges, foodbanks, top-up shops and community larders. MK Community Fridge and MK Food Bank are already listed. The strongest additional results were locations or projects within those existing networks, including MK Food Bank-linked top-up shops and SOFEA larders, so no overlapping listing was forced.",
+      "candidates": []
+    },
+    {
+      "key": "[\"surrey\",\"Physical health and care\"]",
+      "outcome": "completed",
+      "queries": [
+        "Surrey community physical health support NHS directory current",
+        "Surrey carers health wellbeing practical support official current",
+        "Surrey social prescribing community health service official current"
+      ],
+      "summary": "The bounded search reviewed health and care directories, carers' support and social prescribing. Action for Carers Surrey is already listed. First Community Health and Care's Neighbourhood Navigation service is a distinct current social-prescribing route for adults registered with an east Surrey GP, with clearly stated coverage, professional referral and public self-help access.",
+      "candidates": [
+        {
+          "resource": {
+            "name": "First Community Neighbourhood Navigation",
+            "directoryId": "surrey",
+            "category": "Physical health and care",
+            "description": "Social-prescribing support that connects adults with non-medical community services, groups and activities to improve health and wellbeing, with personalised help for people who face barriers to finding support independently.",
+            "who": "Adults aged 18 or over who are registered with an east Surrey GP practice. Personalised one-to-one navigation requires a referral from a GP or other healthcare professional.",
+            "access": "Ask an east Surrey GP or healthcare professional for a referral to Neighbourhood Navigation. People can also use the Joy marketplace linked from the provider page to search independently for local community support.",
+            "check": "Confirm that the person's GP practice is within the east Surrey service area and whether professional referral is needed for the support they want. Availability, accessibility and any costs of onward community services vary.",
+            "url": "https://www.firstcommunityhealthcare.co.uk/neighbourhood-navigation/",
+            "sourceUrl": "https://www.firstcommunityhealthcare.co.uk/neighbourhood-navigation/",
+            "sourceOwner": "First Community Health and Care",
+            "coverage": "Adults registered with east Surrey GP practices; the provider publishes a practice map and search route."
+          },
+          "checkedFields": [
+            "name",
+            "description",
+            "who",
+            "access",
+            "check",
+            "url",
+            "coverage"
+          ],
+          "sources": [
+            {
+              "url": "https://www.firstcommunityhealthcare.co.uk/neighbourhood-navigation/",
+              "ownerType": "provider",
+              "retrieval": "page",
+              "note": "The current healthcare-provider page describes the social-prescribing offer, age and east Surrey GP criteria, professional referral route, Joy self-help option and navigator support."
+            }
+          ],
+          "evidence": "The current provider page establishes a defined east Surrey service, the community-navigation activity, the 18+ and GP-registration criteria and both professional and public access routes.",
+          "limitations": "The personalised service is not open to all Surrey residents, professional referral is required for one-to-one support, and the page does not guarantee referral acceptance, waiting time or the availability and cost of onward services."
+        }
+      ]
+    },
+    {
+      "key": "[\"surrey\",\"Safety and abuse support\"]",
+      "outcome": "completed",
+      "queries": [
+        "Surrey domestic abuse support county council current service",
+        "Surrey sexual violence support charity official current service",
+        "Surrey safeguarding adults support service council current"
+      ],
+      "summary": "The bounded search reviewed county domestic-abuse outreach, sexual-violence services and adult safeguarding. East Surrey Domestic Abuse Services and Your Sanctuary are already listed. The Solace Centre is a distinct Surrey sexual-assault referral centre with current NHS and provider evidence, confidential healthcare and practical support, and a clear appointment and self-referral route.",
+      "candidates": [
+        {
+          "resource": {
+            "name": "The Solace Centre — Surrey sexual assault referral centre",
+            "directoryId": "surrey",
+            "category": "Safety and abuse support",
+            "description": "Confidential healthcare, practical and emotional support for people who have experienced sexual assault or rape, including crisis and non-recent care, forensic examinations, follow-up and referrals to specialist counselling or advocacy.",
+            "who": "People of all ages in Surrey who have experienced sexual assault, including rape, at any time. People aged 14 or over can self-refer by telephone; other referral routes apply for younger people.",
+            "access": "Use the provider page to call the centre and discuss support or book an in-person appointment. People aged 14 or over can self-refer without police involvement; police and professionals can also refer.",
+            "check": "An appointment is required before attending in person. The centre states that it is not an emergency service; use the current provider guidance if there is immediate danger or urgent medical need.",
+            "url": "https://surreysolace.org/",
+            "sourceUrl": "https://surreysolace.org/",
+            "sourceOwner": "The Solace Centre",
+            "coverage": "People of all ages in Surrey who have experienced sexual assault or rape."
+          },
+          "checkedFields": [
+            "name",
+            "description",
+            "who",
+            "access",
+            "check",
+            "url",
+            "coverage"
+          ],
+          "sources": [
+            {
+              "url": "https://surreysolace.org/",
+              "ownerType": "provider",
+              "retrieval": "page",
+              "note": "The current provider page describes the healthcare and support offered, Surrey coverage, appointment requirement, 14+ self-referral route and professional referral route."
+            },
+            {
+              "url": "https://www.nhs.uk/services/service-directory/solace-centre-surrey-sarc/N10943636",
+              "ownerType": "nhs",
+              "retrieval": "page",
+              "note": "The current NHS service profile confirms the Surrey sexual-assault referral centre, confidential practical and emotional support, availability and appointment contact route."
+            }
+          ],
+          "evidence": "Current provider and NHS pages establish a Surrey-wide specialist service, its healthcare and practical support, public appointment route and self-referral option.",
+          "limitations": "Self-referral by telephone is stated for people aged 14 or over; referral arrangements for younger people should be confirmed. The centre requires an appointment and is not an emergency service."
+        }
+      ]
+    },
+    {
+      "key": "[\"surrey\",\"Urgent help\"]",
+      "outcome": "completed",
+      "queries": [
+        "Surrey urgent mental health help NHS current",
+        "Surrey crisis support walk in Safe Haven NHS current",
+        "Surrey urgent welfare practical help council current"
+      ],
+      "summary": "The bounded search reviewed the current NHS crisis line, in-person and online Safe Havens, and council welfare or crisis-payment routes. The Surrey crisis line and Safe Havens are already listed. The welfare results fit existing money, benefits or essentials routes rather than adding a distinct urgent-support service, so no candidate was forced.",
+      "candidates": []
+    }
+  ],
+  "newCandidateIds": [
+    "discovery-942a06e65e1900974f80",
+    "discovery-793b5583d16194102f0e",
+    "discovery-433516cc29b1728c5c0d",
+    "discovery-bb08f04af9f0289182e1"
+  ],
+  "skippedCandidates": []
+}
