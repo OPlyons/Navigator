@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "kind": "source_reviews",
+  "sourceDay": "2026-12-14",
+  "applied": [
+    {
+      "id": "hillingdon-trinity",
+      "checkedOn": "2026-12-14",
+      "fields": [
+        "who",
+        "access",
+        "check"
+      ],
+      "beforeFingerprint": "75a204b9ab728983145015cf386cac2742d8df8744e86807679c358b9ac821b0",
+      "afterFingerprint": "07ec4823c9cff31284ab762189137c5974f31ccff4261326b1411ca7477e66d0"
+    },
+    {
+      "id": "hounslow-discovered-457accfdd6f0",
+      "checkedOn": "2026-12-14",
+      "fields": [],
+      "beforeFingerprint": "655ae7343d2b6f0c1ac5793028c55369ef2d98041e285e207ba581c59229a336",
+      "afterFingerprint": "655ae7343d2b6f0c1ac5793028c55369ef2d98041e285e207ba581c59229a336"
+    },
+    {
+      "id": "islington-discovered-e3ce54e7e804",
+      "checkedOn": "2026-12-14",
+      "fields": [],
+      "beforeFingerprint": "ad3e4eb80b0863233707a9b51c571d8904ef5508303eab8c021431702e965cc0",
+      "afterFingerprint": "ad3e4eb80b0863233707a9b51c571d8904ef5508303eab8c021431702e965cc0"
+    },
+    {
+      "id": "kensington-chelsea-housing-solutions",
+      "checkedOn": "2026-12-14",
+      "fields": [
+        "access"
+      ],
+      "beforeFingerprint": "3a3cf9f5ebaa33e2c94fd8a70aa9a568a5bf5c49b6c8dc5c5b2f7f3368a66e7a",
+      "afterFingerprint": "ee1f078fcbf46683ba694ef4a82813cc3a166e82f21c36e94ac3b875b326680e"
+    },
+    {
+      "id": "milton-keynes-housing-solutions",
+      "checkedOn": "2026-12-14",
+      "fields": [
+        "access"
+      ],
+      "beforeFingerprint": "e2035f27aa96db3778839b473b767ab34e2fbbb0c1a6f37398c701f273b6e71b",
+      "afterFingerprint": "7b2314a3996f5a8eaf829ce914995d53b873aa5f4aebf3a8c58c6bb42c5e29bb"
+    },
+    {
+      "id": "milton-keynes-shelter-mk",
+      "checkedOn": "2026-12-14",
+      "fields": [
+        "access",
+        "check"
+      ],
+      "beforeFingerprint": "45ff799e84b1acffd6d3af58d913849fec5dbc1859f19f6a531953aaca5f080e",
+      "afterFingerprint": "e25f2bb9d9de90d1ff5120b70002a02bd3fd731fca5b2f25db7cfcf8c99aef3c"
+    },
+    {
+      "id": "milton-keynes-unity",
+      "checkedOn": "2026-12-14",
+      "fields": [
+        "access"
+      ],
+      "beforeFingerprint": "137a9d8dab99a6061f12dcba044673ba27c1040f8e0ccd2d91dd0071ecf1cb69",
+      "afterFingerprint": "d3eec93eefa467f009221e277437ba355bcb7ceb0ca56b3a311f5dff6e16a356"
+    },
+    {
+      "id": "richmond-upon-thames-discovered-d881af755d0d",
+      "checkedOn": "2026-12-14",
+      "fields": [],
+      "beforeFingerprint": "2865491c49afdaeb13d10dfafb091956fbb1e144bb7f088958a360c7d0951af8",
+      "afterFingerprint": "2865491c49afdaeb13d10dfafb091956fbb1e144bb7f088958a360c7d0951af8"
+    }
+  ],
+  "skipped": []
+}

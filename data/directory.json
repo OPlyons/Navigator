@@ -6755,7 +6755,7 @@
       "category": "Housing and homelessness",
       "description": "Advice if you are homeless or worried about losing your home.",
       "who": "People experiencing or at risk of homelessness in K&C.",
-      "access": "Use the council Housing Hub contact details or visit the Customer Service Centre.",
+      "access": "Call or email the Housing Solutions Team first. You can also visit the Customer Service Centre Monday to Friday, 9am to 5pm, except bank holidays.",
       "check": "Contact as early as possible; tell the team if your situation is urgent.",
       "url": "https://www.rbkc.gov.uk/housing-solutions-team",
       "phone": "",
@@ -6765,22 +6765,28 @@
         "homelessness",
         "tenancy"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-14",
+      "nextReview": "2027-01-11",
       "sourceUrl": "https://www.rbkc.gov.uk/housing-solutions-team",
       "sourceOwner": "Royal Borough of Kensington and Chelsea",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-14",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "check",
+          "url"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "Kensington and Chelsea Council advises contacting Housing Solutions early by phone or email and gives weekday visiting hours. It advises immediate contact for urgent situations.",
         "evidenceUrls": [
-          "https://www.rbkc.gov.uk/housing-solutions-team"
+          "https://www.rbkc.gov.uk/housing-solutions-team",
+          "https://www.rbkc.gov.uk/housing",
+          "https://www.rbkc.gov.uk/housing/homelessness"
         ]
       }
     },
@@ -15753,9 +15759,9 @@
       "name": "Trinity Homeless Projects",
       "category": "Housing and homelessness",
       "description": "Help for people facing homelessness, including supported housing and support to rebuild stability.",
-      "who": "People who are homeless or at risk of homelessness in Hillingdon or Slough.",
-      "access": "Call or email the team through the Get Help Now page.",
-      "check": "Ask about assessment, referrals and vacancies. Contacting the charity does not guarantee an immediate place to stay.",
+      "who": "People who are homeless or at risk of homelessness in Hillingdon or Slough. Trinity’s shared supported housing is for single people over 18.",
+      "access": "For shared supported housing, call or email Trinity using the Get Help Now page. For emergency accommodation at Olympic House in Hillingdon, referrals go through the local council.",
+      "check": "Shared supported housing has rent and a weekly service charge. Ask Trinity about costs and vacancies. Contacting the charity does not guarantee a place to stay.",
       "url": "https://www.wearetrinity.org.uk/get-help-now/",
       "phone": "020 87979500",
       "picture": "home",
@@ -15764,22 +15770,29 @@
         "supported housing",
         "practical support"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-14",
+      "nextReview": "2027-01-11",
       "sourceUrl": "https://www.wearetrinity.org.uk/get-help-now/",
       "sourceOwner": "Trinity Homeless Projects",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-14",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "check",
+          "phone",
+          "url"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "Trinity confirms direct enquiries for shared supported housing, its eligibility and charges, and a separate council referral route for Olympic House. Vacancies were not confirmed.",
         "evidenceUrls": [
-          "https://www.wearetrinity.org.uk/get-help-now/"
+          "https://www.wearetrinity.org.uk/get-help-now/",
+          "https://www.wearetrinity.org.uk/rough-sleeping/",
+          "https://www.wearetrinity.org.uk/shared-supported-housing/"
         ]
       }
     },
@@ -17441,7 +17454,7 @@
       "category": "Housing and homelessness",
       "description": "Council advice if you are homeless, facing eviction or concerned that you may lose your home.",
       "who": "People homeless or at risk of homelessness in Milton Keynes. The council assesses each situation.",
-      "access": "Use the council housing advice page and online advice tool, or contact Housing Solutions.",
+      "access": "Use the online housing advice tool or call Housing Solutions. The phone line is open Monday to Friday, 9am to 5pm, except Wednesday when it opens at 10.30am. For emergencies outside these hours, see “How housing solutions can help you” on the council website.",
       "check": "Contact the council early. What help can be offered depends on your circumstances and does not always mean accommodation.",
       "url": "https://www.milton-keynes.gov.uk/housing/housing-solutions-and-homelessness-advice",
       "phone": "01908 253481",
@@ -17453,22 +17466,28 @@
         "council",
         "tenancy"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-14",
+      "nextReview": "2027-01-11",
       "sourceUrl": "https://www.milton-keynes.gov.uk/housing/housing-solutions-and-homelessness-advice",
       "sourceOwner": "Milton Keynes City Council",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-14",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "check",
+          "phone",
+          "url"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "Milton Keynes City Council confirms its housing advice tool, the Housing Solutions phone number and the later Wednesday opening time. It lists separate out-of-hours emergency help.",
         "evidenceUrls": [
-          "https://www.milton-keynes.gov.uk/housing/housing-solutions-and-homelessness-advice"
+          "https://www.milton-keynes.gov.uk/housing/housing-solutions-and-homelessness-advice",
+          "https://www.milton-keynes.gov.uk/housing/housing-solutions-and-homelessness-advice/how-housing-solutions-can-help-you"
         ]
       }
     },
@@ -18560,8 +18579,8 @@
       "category": "Housing and homelessness",
       "description": "Supported accommodation and practical help for people experiencing homelessness, including people with dogs.",
       "who": "People experiencing homelessness in Milton Keynes; accommodation depends on assessment and available spaces.",
-      "access": "Use the Get Help form to refer yourself or another person, or call the team.",
-      "check": "A referral does not guarantee a bed. Ask about suitability, availability and any accommodation costs.",
+      "access": "Call or email The Shelter MK to refer yourself or ask about someone else. If you have nowhere to sleep tonight, see “Nowhere to sleep tonight?” on its Get Help page.",
+      "check": "This is not an emergency night shelter. The team assesses everyone before a stay and aims to respond to enquiries within two working days. A referral does not guarantee a bed. Ask about any accommodation costs.",
       "url": "https://thesheltermk.org/",
       "phone": "01908 429889",
       "picture": "home",
@@ -18571,23 +18590,29 @@
         "dogs",
         "self-referral"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-14",
+      "nextReview": "2027-01-11",
       "sourceUrl": "https://thesheltermk.org/",
       "sourceOwner": "The Shelter MK",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-14",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
+          "who",
+          "access",
+          "check",
+          "phone",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "The Shelter MK confirms self-referral by phone or email and an assessment before a stay. It welcomes dogs and is not an emergency night shelter. Costs and vacancies were not confirmed.",
         "evidenceUrls": [
-          "https://thesheltermk.org/"
+          "https://thesheltermk.org/",
+          "https://thesheltermk.org/get-help/",
+          "https://thesheltermk.org/faq/"
         ]
       }
     },
@@ -18598,7 +18623,7 @@
       "category": "Housing and homelessness",
       "description": "Practical and emotional support around homelessness, including meals, washing facilities, welfare advice and tenancy support.",
       "who": "People in Milton Keynes who are homeless, sofa surfing, in temporary housing or worried about losing their home.",
-      "access": "Email welfare@unitymk.org or visit Unity Park Station, 401 Elder Gate, MK9 1LR, during welfare opening hours.",
+      "access": "Email welfare@unitymk.org or visit Unity Park Station, 401 Elder Gate, MK9 1LR, during welfare opening hours. If you are sleeping rough or homeless, you can also come for breakfast, showers and laundry Monday to Friday, 8am to 9.30am.",
       "check": "Welfare drop-in: Monday–Thursday 10am–12.30pm; Friday 11am–12.30pm. Night shelters are seasonal; contact the team about access.",
       "url": "https://www.unitymk.org/need-help",
       "phone": "",
@@ -18611,23 +18636,28 @@
         "meals",
         "tenancy"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-14",
+      "nextReview": "2027-01-11",
       "sourceUrl": "https://www.unitymk.org/need-help",
       "sourceOwner": "UnityMK",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-14",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
+          "who",
+          "access",
+          "check",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "UnityMK confirms the welfare drop-in times, address and email, a separate weekday breakfast service and seasonal night shelters. Check holiday arrangements directly before travelling.",
         "evidenceUrls": [
-          "https://www.unitymk.org/need-help"
+          "https://www.unitymk.org/need-help",
+          "https://www.unitymk.org/nightshelter",
+          "https://www.unitymk.org/ups-welfare-centre"
         ]
       }
     },
@@ -38280,20 +38310,25 @@
         "laundry"
       ],
       "audiences": [],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-14",
+      "nextReview": "2027-01-11",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-14",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
-          "url"
+          "who",
+          "access",
+          "check",
+          "url",
+          "coverage"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "Union Chapel confirms the Compton Avenue entrance, Monday and Wednesday drop-in hours, meals, limited showers and laundry, and how to get housing and benefits advice.",
         "evidenceUrls": [
-          "https://unionchapel.org.uk/projects/margins"
+          "https://unionchapel.org.uk/projects/margins",
+          "https://unionchapel.org.uk/margins"
         ]
       }
     },
@@ -38887,19 +38922,26 @@
         "nowhere to go"
       ],
       "audiences": [],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-14",
+      "nextReview": "2027-01-11",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-14",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "check",
+          "url",
+          "coverage"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "Hounslow Council confirms the 56-day prevention window, online and telephone routes, urgent help and the hospital discharge process. Support depends on assessment.",
         "evidenceUrls": [
-          "https://www.hounslow.gov.uk/homelessness/advice-support-youre-facing-homelessness"
+          "https://www.hounslow.gov.uk/homelessness/homeless-worried-becoming-homeless",
+          "https://www.hounslow.gov.uk/homelessness/advice-support-youre-facing-homelessness",
+          "https://www.hounslow.gov.uk/homelessness/well-help-tell-us-youre-homeless"
         ]
       }
     },
@@ -39276,18 +39318,22 @@
         "housing advice"
       ],
       "audiences": [],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-14",
+      "nextReview": "2027-01-11",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-14",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
-          "url"
+          "who",
+          "access",
+          "check",
+          "url",
+          "coverage"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "Richmond Council confirms that new applicants can request a callback. Anyone who has already applied should contact their housing options officer. The council assesses what help it can offer.",
         "evidenceUrls": [
           "https://www.richmond.gov.uk/services/housing/worried_about_losing_your_home/how_we_can_help_homelessness/homelessness_application_guide"
         ]
