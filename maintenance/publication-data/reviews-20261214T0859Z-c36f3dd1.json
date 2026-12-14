@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "kind": "source_reviews",
+  "sourceDay": "2026-12-14",
+  "applied": [
+    {
+      "id": "brent-awrc",
+      "checkedOn": "2026-12-14",
+      "fields": [],
+      "beforeFingerprint": "abe1156e6ed2a83ac5c9ccad8734da416febf9f4061611a13627fb08f65896a2",
+      "afterFingerprint": "abe1156e6ed2a83ac5c9ccad8734da416febf9f4061611a13627fb08f65896a2"
+    },
+    {
+      "id": "camden-hopscotch",
+      "checkedOn": "2026-12-14",
+      "fields": [],
+      "beforeFingerprint": "a85d08740fd92bf45cb4ca6ad2b21340080d08e1b55711e6dfaf5b675a6f9799",
+      "afterFingerprint": "a85d08740fd92bf45cb4ca6ad2b21340080d08e1b55711e6dfaf5b675a6f9799"
+    },
+    {
+      "id": "ealing-southall-black-sisters",
+      "checkedOn": "2026-12-14",
+      "fields": [],
+      "beforeFingerprint": "3a4603a041c3ef7eb1395c9b39847fe4e3c8cc117b968a2a5cb1a0ed1573b535",
+      "afterFingerprint": "3a4603a041c3ef7eb1395c9b39847fe4e3c8cc117b968a2a5cb1a0ed1573b535"
+    },
+    {
+      "id": "galop",
+      "checkedOn": "2026-12-14",
+      "fields": [
+        "check"
+      ],
+      "beforeFingerprint": "d7e2b13ce2860fd3132bcf12e38cbdf7a3972025b7acefa8616285de4f781db3",
+      "afterFingerprint": "e4b3e52985c83ee6dc38e9966cae5f6a2405d65529e56445a8dff0cc7d83a213"
+    },
+    {
+      "id": "harrow-domestic-abuse",
+      "checkedOn": "2026-12-14",
+      "fields": [],
+      "beforeFingerprint": "5afc25a348645db887f80120adeb1b079970dda8fa2e1b08249ccec2f8969da4",
+      "afterFingerprint": "5afc25a348645db887f80120adeb1b079970dda8fa2e1b08249ccec2f8969da4"
+    },
+    {
+      "id": "hillingdon-womens-centre",
+      "checkedOn": "2026-12-14",
+      "fields": [],
+      "beforeFingerprint": "c4f0690a4560d666613d867677519770f90aec795df42b8ad53b75771b3baa60",
+      "afterFingerprint": "c4f0690a4560d666613d867677519770f90aec795df42b8ad53b75771b3baa60"
+    },
+    {
+      "id": "kensington-chelsea-angelou",
+      "checkedOn": "2026-12-14",
+      "fields": [],
+      "beforeFingerprint": "ae9b97a8ded191e7aa5bd9011f438d320f82d616e17ca86aafb136eb397bc586",
+      "afterFingerprint": "ae9b97a8ded191e7aa5bd9011f438d320f82d616e17ca86aafb136eb397bc586"
+    },
+    {
+      "id": "mens-advice-line",
+      "checkedOn": "2026-12-14",
+      "fields": [],
+      "beforeFingerprint": "04e0ddb5f656c34147ad247af3ecac86ba5d9efd743e5d2060b2805c6d8f71a4",
+      "afterFingerprint": "04e0ddb5f656c34147ad247af3ecac86ba5d9efd743e5d2060b2805c6d8f71a4"
+    }
+  ],
+  "skipped": []
+}
