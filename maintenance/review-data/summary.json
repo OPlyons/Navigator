@@ -1,10 +1,10 @@
 {
-  "asOf": "2026-12-13",
-  "total": 980,
-  "attempted": 980,
-  "attemptedInLast28Days": 980,
-  "sourceReadInLast28Days": 978,
-  "lastRecordedRun": "2026-12-13",
+  "asOf": "2026-12-14",
+  "total": 984,
+  "attempted": 984,
+  "attemptedInLast28Days": 984,
+  "sourceReadInLast28Days": 982,
+  "lastRecordedRun": "2026-12-14",
   "monthlySourceChecksOverdue": [
     {
       "id": "brent-our-parks-library-yoga",
@@ -21,7 +21,26 @@
   ],
   "monthlyRoutineCapacity": 1344,
   "capacitySufficient": true,
-  "openChanges": [],
+  "openChanges": [
+    {
+      "kind": "change",
+      "resourceId": "camden-crisis-sanctuary",
+      "name": "Camden Crisis Sanctuary",
+      "area": "camden",
+      "field": "check",
+      "currentValue": "Open daily, 5.30pm to 10.30pm, including bank holidays, at 50–52 Hampstead Road, NW1 2PY.",
+      "proposedValue": "Free. Open daily, 5.30pm to 10.30pm, including bank holidays, at 50–52 Hampstead Road, NW1 2PY.",
+      "reason": "The existing note gives hours and location but omits the confirmed cost.",
+      "sourceUrl": "https://www.hestia.org/camden-crisis-sanctuary",
+      "evidence": "Hestia explicitly describes Camden Crisis Sanctuary as a free service and confirms the existing opening times and address.",
+      "priority": "normal",
+      "key": "f7681180e67e2d79348aa78c5d0bb1aa0de2ba5ffa1e65c96889c0276327dbda",
+      "status": "open",
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "occurrences": 1
+    }
+  ],
   "unableToVerify": [
     {
       "kind": "verification",
@@ -98,6 +117,11 @@
       "day": "2026-12-13",
       "regular": 0,
       "retries": 3
+    },
+    {
+      "day": "2026-12-14",
+      "regular": 8,
+      "retries": 0
     }
   ]
 }

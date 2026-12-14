@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-12-13",
+  "updatedOn": "2026-12-14",
   "entries": {
     "acas": {
       "name": "Acas employment advice",
@@ -485,17 +485,18 @@
       "name": "Brent Cove",
       "area": "brent",
       "fingerprint": "2f3ca4caab3f75be20a15eb566321949b12769510303fa6482dcc6cc0359b0dd",
-      "lastAttempt": "2026-10-26",
-      "lastRegularAttempt": "2026-10-26",
-      "lastSourceRead": "2026-10-26",
+      "lastAttempt": "2026-12-14",
+      "lastRegularAttempt": "2026-12-14",
+      "lastSourceRead": "2026-12-14",
       "lastOutcome": "no_change_found",
-      "lastSummary": "Hestia supports the listed Brent-resident age eligibility, listening/crisis support, appointment-free drop-in and daily 2pm–10pm opening. The page contains conflicting address information between its main contact section and location footer. The directory does not assert an address and already advises calling before travelling; retain that advice. The correct address and individual access needs remain unresolved. No changed crisis contact is proposed or reproduced.",
+      "lastSummary": "Brent residents aged 16 and over can drop in for individual crisis support without an appointment, daily from 2pm to 10pm. The telephone contact matches.",
       "checkedFields": [
         "name",
         "description",
         "who",
         "access",
         "check",
+        "phone",
         "url"
       ],
       "consecutiveFailures": 0,
@@ -1292,11 +1293,11 @@
       "name": "Camden Crisis Sanctuary",
       "area": "camden",
       "fingerprint": "8f8308994bfd31a1cbcb4704da61ce8bfa552ef4907ddc2fbc9a5766bbe7b3d8",
-      "lastAttempt": "2026-11-21",
-      "lastRegularAttempt": "2026-11-21",
-      "lastSourceRead": "2026-11-21",
-      "lastOutcome": "no_change_found",
-      "lastSummary": "Hestia confirms free listening and practical support for adults who live in Camden or have used its mental health services. It accepts walk-ins and calls during evening opening times, including bank holidays, at the listed location. Current availability was not confirmed.",
+      "lastAttempt": "2026-12-14",
+      "lastRegularAttempt": "2026-12-14",
+      "lastSourceRead": "2026-12-14",
+      "lastOutcome": "changes_found",
+      "lastSummary": "The provider confirms that support is free for adults aged 18 and over living in Camden or who have used mental health services there. Walk-in and telephone access, daily hours including bank holidays, the Hampstead Road address and phone match.",
       "checkedFields": [
         "name",
         "description",
@@ -1439,12 +1440,12 @@
     "camden-lantern": {
       "name": "The Lantern, Islington",
       "area": "camden",
-      "fingerprint": "132b22df2ecbb0ba153b3b114b7f44ddfe8cfda77c90be264263415a7149cfa9",
-      "lastAttempt": "2026-11-21",
-      "lastRegularAttempt": "2026-11-21",
-      "lastSourceRead": "2026-11-21",
+      "fingerprint": "a42fb14dc43c4dd8c75377957f0966f4be34f8a71102a0c126c078720ca76350",
+      "lastAttempt": "2026-12-14",
+      "lastRegularAttempt": "2026-12-14",
+      "lastSourceRead": "2026-12-14",
       "lastOutcome": "no_change_found",
-      "lastSummary": "Hestia confirms the Camden catchment, adult age threshold, walk-in or telephone access, address, opening hours and daily activities. Groups follow an initial session. The separate online referral route is for organisations; an individual does not need it to visit. The page did not establish fees or the availability of a place at a particular time.",
+      "lastSummary": "The provider confirms emotional and practical support for adults in the five listed boroughs, ways to arrange a first session, groups after that session, opening times, address and phone. An immediate appointment depends on staff availability.",
       "checkedFields": [
         "name",
         "description",
@@ -1668,16 +1669,17 @@
       "name": "Urgent NHS mental health help: Camden",
       "area": "camden",
       "fingerprint": "9c27384239f56661b2fe249029ebc4d97d743fb4ae3d9d849d2f5fb3b47c8997",
-      "lastAttempt": "2026-11-21",
-      "lastRegularAttempt": "2026-11-21",
-      "lastSourceRead": "2026-11-21",
+      "lastAttempt": "2026-12-14",
+      "lastRegularAttempt": "2026-12-14",
+      "lastSourceRead": "2026-12-14",
       "lastOutcome": "no_change_found",
-      "lastSummary": "The trust confirms the urgent mental health route and distinguishes it from immediate danger. Local response times and capacity were not established.",
+      "lastSummary": "The Trust confirms the urgent mental health telephone option for assessment and direction to appropriate help. NHS emergency advice matches. The urgent help page does not set out specific Camden eligibility criteria.",
       "checkedFields": [
-        "description",
         "name",
+        "description",
         "access",
         "check",
+        "phone",
         "url"
       ],
       "consecutiveFailures": 0,
@@ -1770,17 +1772,19 @@
       "name": "Harrow Cove",
       "area": "harrow",
       "fingerprint": "35a9532642d1f3ae5887ebb9ffcc67cefc49a8a64b2c8cd6fa22c000a5277ef3",
-      "lastAttempt": "2026-11-21",
-      "lastRegularAttempt": "2026-11-21",
-      "lastSourceRead": "2026-11-21",
+      "lastAttempt": "2026-12-14",
+      "lastRegularAttempt": "2026-12-14",
+      "lastSourceRead": "2026-12-14",
       "lastOutcome": "no_change_found",
-      "lastSummary": "Hestia’s indexed Harrow listing agrees on the age, borough or GP route and daily opening hours. CNWL independently describes the Cove drop-in model and hours. The Harrow provider page could not be opened directly; current contact details and same-day availability were not verified.",
+      "lastSummary": "Harrow residents or people with a Harrow GP aged 16 and over can drop in without an appointment for crisis support daily from 2pm to 10pm. The telephone contact matches.",
       "checkedFields": [
         "name",
         "description",
         "who",
         "access",
-        "check"
+        "check",
+        "phone",
+        "url"
       ],
       "consecutiveFailures": 0,
       "retryCount": 0,
@@ -1986,6 +1990,72 @@
       "consecutiveFailures": 6,
       "retryCount": 1,
       "nextRetry": "2026-12-16"
+    },
+    "ealing-safe-space": {
+      "name": "Ealing Safe Space",
+      "area": "ealing",
+      "fingerprint": "ef6da6a13bdcf04adfe8345109e4e0dcf308d9b5e56d803e6da21376240a399f",
+      "lastAttempt": "2026-12-14",
+      "lastRegularAttempt": "2026-12-14",
+      "lastSourceRead": "2026-12-14",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "The provider confirms walk-in crisis support, the Wolsey Wing address, daily hours and phone. West London NHS confirms the three eligibility routes for adults, telephone support and the 9.30pm cut-off for drop-ins.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "ealing-urgent-mental-health": {
+      "name": "West London NHS mental health crisis line",
+      "area": "ealing",
+      "fingerprint": "ac1b82289f9b7fcdb12031fde562917fc15b999ee719faa68f3e783953bcfd08",
+      "lastAttempt": "2026-12-14",
+      "lastRegularAttempt": "2026-12-14",
+      "lastSourceRead": "2026-12-14",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "The Trust confirms free, round-the-clock telephone support from trained staff. National NHS emergency guidance matches. Ealing coverage was corroborated by indexed Trust text only, without reading the full area page.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "hillingdon-cove": {
+      "name": "Hillingdon Cove",
+      "area": "hillingdon",
+      "fingerprint": "1f23c5f2dd9f0a26135c2d02d0c3dd695fb7059522dafc8bf5409e80eff5ddc4",
+      "lastAttempt": "2026-12-14",
+      "lastRegularAttempt": "2026-12-14",
+      "lastSourceRead": "2026-12-14",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "The provider confirms walk-in crisis support for Hillingdon residents aged 16 and over, daily hours and phone. Its two venue addresses still conflict. CNWL agrees with the Ruislip location in the main text; retain the advice to call before travelling.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
     }
   },
   "days": {
@@ -2182,6 +2252,19 @@
         "harrow-discovered-5b9ab492f902",
         "surrey-liaise-womens-centre"
       ]
+    },
+    "2026-12-14": {
+      "regular": [
+        "brent-cove",
+        "camden-crisis-sanctuary",
+        "camden-lantern",
+        "camden-urgent-mental-health",
+        "cove",
+        "ealing-safe-space",
+        "ealing-urgent-mental-health",
+        "hillingdon-cove"
+      ],
+      "retry": []
     }
   },
   "queue": [
@@ -3250,6 +3333,24 @@
       "firstSeen": "2026-12-12",
       "lastSeen": "2026-12-13",
       "occurrences": 2
+    },
+    {
+      "kind": "change",
+      "resourceId": "camden-crisis-sanctuary",
+      "name": "Camden Crisis Sanctuary",
+      "area": "camden",
+      "field": "check",
+      "currentValue": "Open daily, 5.30pm to 10.30pm, including bank holidays, at 50–52 Hampstead Road, NW1 2PY.",
+      "proposedValue": "Free. Open daily, 5.30pm to 10.30pm, including bank holidays, at 50–52 Hampstead Road, NW1 2PY.",
+      "reason": "The existing note gives hours and location but omits the confirmed cost.",
+      "sourceUrl": "https://www.hestia.org/camden-crisis-sanctuary",
+      "evidence": "Hestia explicitly describes Camden Crisis Sanctuary as a free service and confirms the existing opening times and address.",
+      "priority": "normal",
+      "key": "f7681180e67e2d79348aa78c5d0bb1aa0de2ba5ffa1e65c96889c0276327dbda",
+      "status": "open",
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "occurrences": 1
     }
   ]
 }

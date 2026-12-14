@@ -1,0 +1,258 @@
+{
+  "schemaVersion": 1,
+  "day": "2026-12-14",
+  "catalogueCount": 984,
+  "results": [
+    {
+      "id": "brent-cove",
+      "status": "no_change_found",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "summary": "Brent residents aged 16 and over can drop in for individual crisis support without an appointment, daily from 2pm to 10pm. The telephone contact matches.",
+      "sources": [
+        {
+          "url": "https://www.hestia.org/brent-cove",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Brent residents aged 16 and over can drop in for individual crisis support without an appointment, daily from 2pm to 10pm. The telephone contact matches."
+        },
+        {
+          "url": "https://www.cnwl.nhs.uk/services/coves",
+          "ownerType": "nhs",
+          "retrieval": "page",
+          "note": "CNWL confirms local Cove support for people aged 16 and over, walk-in access without an appointment, telephone support and daily opening from 2pm to 10pm."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "2f3ca4caab3f75be20a15eb566321949b12769510303fa6482dcc6cc0359b0dd"
+    },
+    {
+      "id": "camden-crisis-sanctuary",
+      "status": "changes_found",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "summary": "The provider confirms that support is free for adults aged 18 and over living in Camden or who have used mental health services there. Walk-in and telephone access, daily hours including bank holidays, the Hampstead Road address and phone match.",
+      "sources": [
+        {
+          "url": "https://www.hestia.org/camden-crisis-sanctuary",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The provider confirms that support is free for adults aged 18 and over living in Camden or who have used mental health services there. Walk-in and telephone access, daily hours including bank holidays, the Hampstead Road address and phone match."
+        }
+      ],
+      "findings": [
+        {
+          "field": "check",
+          "currentValue": "Open daily, 5.30pm to 10.30pm, including bank holidays, at 50–52 Hampstead Road, NW1 2PY.",
+          "proposedValue": "Free. Open daily, 5.30pm to 10.30pm, including bank holidays, at 50–52 Hampstead Road, NW1 2PY.",
+          "reason": "The existing note gives hours and location but omits the confirmed cost.",
+          "sourceUrl": "https://www.hestia.org/camden-crisis-sanctuary",
+          "evidence": "Hestia explicitly describes Camden Crisis Sanctuary as a free service and confirms the existing opening times and address.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "8f8308994bfd31a1cbcb4704da61ce8bfa552ef4907ddc2fbc9a5766bbe7b3d8"
+    },
+    {
+      "id": "camden-lantern",
+      "status": "no_change_found",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "summary": "The provider confirms emotional and practical support for adults in the five listed boroughs, ways to arrange a first session, groups after that session, opening times, address and phone. An immediate appointment depends on staff availability.",
+      "sources": [
+        {
+          "url": "https://www.hestia.org/the-lantern-islington",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The provider confirms emotional and practical support for adults in the five listed boroughs, ways to arrange a first session, groups after that session, opening times, address and phone. An immediate appointment depends on staff availability."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "a42fb14dc43c4dd8c75377957f0966f4be34f8a71102a0c126c078720ca76350"
+    },
+    {
+      "id": "camden-urgent-mental-health",
+      "status": "no_change_found",
+      "checkedFields": [
+        "name",
+        "description",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "summary": "The Trust confirms the urgent mental health telephone option for assessment and direction to appropriate help. NHS emergency advice matches. The urgent help page does not set out specific Camden eligibility criteria.",
+      "sources": [
+        {
+          "url": "https://www.northlondonmentalhealth.nhs.uk/urgent-help",
+          "ownerType": "nhs",
+          "retrieval": "page",
+          "note": "The Trust confirms the urgent mental health telephone option for assessment and direction to appropriate help."
+        },
+        {
+          "url": "https://www.nhs.uk/nhs-services/mental-health-services/where-to-get-urgent-help-for-mental-health/",
+          "ownerType": "nhs",
+          "retrieval": "page",
+          "note": "The NHS distinguishes urgent mental health support from emergency help when life is at risk or someone cannot keep safe."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "9c27384239f56661b2fe249029ebc4d97d743fb4ae3d9d849d2f5fb3b47c8997"
+    },
+    {
+      "id": "cove",
+      "status": "no_change_found",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "summary": "Harrow residents or people with a Harrow GP aged 16 and over can drop in without an appointment for crisis support daily from 2pm to 10pm. The telephone contact matches.",
+      "sources": [
+        {
+          "url": "https://www.hestia.org/harrow-cove",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Harrow residents or people with a Harrow GP aged 16 and over can drop in without an appointment for crisis support daily from 2pm to 10pm. The telephone contact matches."
+        },
+        {
+          "url": "https://www.cnwl.nhs.uk/services/coves",
+          "ownerType": "nhs",
+          "retrieval": "page",
+          "note": "CNWL confirms local Cove support for people aged 16 and over, walk-in access without an appointment, telephone support and daily opening from 2pm to 10pm."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "35a9532642d1f3ae5887ebb9ffcc67cefc49a8a64b2c8cd6fa22c000a5277ef3"
+    },
+    {
+      "id": "ealing-safe-space",
+      "status": "no_change_found",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "summary": "The provider confirms walk-in crisis support, the Wolsey Wing address, daily hours and phone. West London NHS confirms the three eligibility routes for adults, telephone support and the 9.30pm cut-off for drop-ins.",
+      "sources": [
+        {
+          "url": "https://www.hestia.org/ealing-safe-space",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The provider confirms walk-in crisis support, the Wolsey Wing address, daily hours and phone."
+        },
+        {
+          "url": "https://www.westlondon.nhs.uk/our-services/adult/communuty-services/safe-spaces",
+          "ownerType": "nhs",
+          "retrieval": "page",
+          "note": "Adults aged 18 or over living in Ealing, registered with a local GP or caring for someone living there can use the service. Drop in by 9.30pm; telephone support runs until 10pm."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "ef6da6a13bdcf04adfe8345109e4e0dcf308d9b5e56d803e6da21376240a399f"
+    },
+    {
+      "id": "ealing-urgent-mental-health",
+      "status": "no_change_found",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "summary": "The Trust confirms free, round-the-clock telephone support from trained staff. National NHS emergency guidance matches. Ealing coverage was corroborated by indexed Trust text only, without reading the full area page.",
+      "sources": [
+        {
+          "url": "https://www.westlondon.nhs.uk/i-need-help-now/0800-328-4444",
+          "ownerType": "nhs",
+          "retrieval": "page",
+          "note": "The Trust confirms free, round-the-clock telephone support from trained staff."
+        },
+        {
+          "url": "https://www.nhs.uk/nhs-services/mental-health-services/where-to-get-urgent-help-for-mental-health/",
+          "ownerType": "nhs",
+          "retrieval": "page",
+          "note": "The NHS distinguishes urgent mental health support from emergency help when life is at risk or someone cannot keep safe."
+        },
+        {
+          "url": "https://www.westlondon.nhs.uk/our-services/adult/mental-health-services/single-point-access",
+          "ownerType": "nhs",
+          "retrieval": "official_indexed",
+          "note": "Indexed Trust text connects Ealing with the listed crisis service and contact. Limited to the indexed excerpt for local coverage."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "ac1b82289f9b7fcdb12031fde562917fc15b999ee719faa68f3e783953bcfd08"
+    },
+    {
+      "id": "hillingdon-cove",
+      "status": "no_change_found",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "summary": "The provider confirms walk-in crisis support for Hillingdon residents aged 16 and over, daily hours and phone. Its two venue addresses still conflict. CNWL agrees with the Ruislip location in the main text; retain the advice to call before travelling.",
+      "sources": [
+        {
+          "url": "https://www.hestia.org/hillingdon-cove",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The provider confirms walk-in crisis support for Hillingdon residents aged 16 and over, daily hours and phone. The main description and the location details list different addresses."
+        },
+        {
+          "url": "https://www.cnwl.nhs.uk/services/coves",
+          "ownerType": "nhs",
+          "retrieval": "page",
+          "note": "CNWL confirms local Cove support for people aged 16 and over, walk-in access without an appointment, telephone support and daily opening from 2pm to 10pm. The NHS location is in Ruislip."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "1f23c5f2dd9f0a26135c2d02d0c3dd695fb7059522dafc8bf5409e80eff5ddc4"
+    }
+  ]
+}
