@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "kind": "source_reviews",
+  "sourceDay": "2026-12-14",
+  "applied": [
+    {
+      "id": "hillingdon-spa",
+      "checkedOn": "2026-12-14",
+      "fields": [],
+      "beforeFingerprint": "c590c98a37879530130baec4ab70f631b51ed757846d2443267998b404f9be92",
+      "afterFingerprint": "c590c98a37879530130baec4ab70f631b51ed757846d2443267998b404f9be92"
+    },
+    {
+      "id": "milton-keynes-crisis-cafe",
+      "checkedOn": "2026-12-14",
+      "fields": [],
+      "beforeFingerprint": "f2e23d9eb45543a1c59a93f9f0b24c6059cd4d14cd39c7a75da8e48ec5e61fc8",
+      "afterFingerprint": "f2e23d9eb45543a1c59a93f9f0b24c6059cd4d14cd39c7a75da8e48ec5e61fc8"
+    },
+    {
+      "id": "nhs-111-mental-health",
+      "checkedOn": "2026-12-14",
+      "fields": [],
+      "beforeFingerprint": "5d8706223a9b048d3a9c88de87ca3bf612d56de803c4782e7f4a75faa57bd452",
+      "afterFingerprint": "5d8706223a9b048d3a9c88de87ca3bf612d56de803c4782e7f4a75faa57bd452"
+    },
+    {
+      "id": "samaritans",
+      "checkedOn": "2026-12-14",
+      "fields": [],
+      "beforeFingerprint": "86195e6d2324e88112f8d7d5c90ee5c404156920edbd0382a6030bf6c635b582",
+      "afterFingerprint": "86195e6d2324e88112f8d7d5c90ee5c404156920edbd0382a6030bf6c635b582"
+    },
+    {
+      "id": "shout",
+      "checkedOn": "2026-12-14",
+      "fields": [],
+      "beforeFingerprint": "dddc5e0f8e467c9f6740dc2212b181644759113da4970cd894b432f845196bef",
+      "afterFingerprint": "dddc5e0f8e467c9f6740dc2212b181644759113da4970cd894b432f845196bef"
+    },
+    {
+      "id": "surrey-crisis-line",
+      "checkedOn": "2026-12-14",
+      "fields": [
+        "who"
+      ],
+      "beforeFingerprint": "43e2f92f02ed641e4ea2c6797cd0cd6a0c6aebe8ab3ae50583a09c7c8255d6ed",
+      "afterFingerprint": "615d2f407f512b1878ed2426d8901ed11febd8d61702e0ada6738a20b518257b"
+    },
+    {
+      "id": "surrey-safe-havens",
+      "checkedOn": "2026-12-14",
+      "fields": [
+        "access"
+      ],
+      "beforeFingerprint": "15f925753ef124967feb29785c54a1039a516eb416063edee5efb55c89c352ae",
+      "afterFingerprint": "bf9f24813606f9fdfa9c841ebb1284f74ac4b692fefeba76676c9a46c54038a8"
+    },
+    {
+      "id": "brent-advance",
+      "checkedOn": "2026-12-14",
+      "fields": [
+        "access"
+      ],
+      "beforeFingerprint": "3861e0ba30c0f218a93352242b5a45d9f03a2194ca1fd96e6abdb2023a8b146c",
+      "afterFingerprint": "8f96a87c6ff9ba8720dfdea31e775643a34946756f9b33b714423d23d2f48b4c"
+    }
+  ],
+  "skipped": []
+}
