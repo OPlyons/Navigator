@@ -4,7 +4,7 @@ import {interceptSentry,openPracticalGuides} from './support.js';
 test.beforeEach(async ({page}) => { await interceptSentry(page); });
 
 const controls = [
-  '#crisis-help-button', '#workforce-advice-link', '#support [data-suggest-resource]',
+  '#crisis-help-button', '#support [data-suggest-resource]',
   '#primary-nav [data-nav=guides]', '.directory-update-note', '#navigator-warning', '#service-search', '#navigator-submit',
   '#search-help', '#area', '#borough-map', '#support-more-filters > summary',
   '#activity-choices > button', '#browse-all-areas',

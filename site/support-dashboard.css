@@ -25,7 +25,7 @@
  body:has(#support.active) .lx-brand{width:72px;height:72px}
  body:has(#support.active) .brand-title{font-size:1rem}
  body:has(#support.active) .brand-subtitle{font-size:.75rem}
- #support .support-heading{display:grid;grid-template-columns:1.05fr 1fr;align-items:center;gap:1rem;margin:0 0 1rem;min-height:0}
+ #support .support-heading{display:block;margin:0 0 1rem;min-height:0}
  #support .support-heading h1{font-size:1.85rem;line-height:1.2;margin:0 0 .35rem;letter-spacing:-.035em}
  #support .support-heading p{font-size:.88rem;line-height:1.5;margin:0;color:#536878;max-width:none}
  .support-heading-actions{display:flex;align-items:center;gap:.7rem;flex-shrink:0}
@@ -34,16 +34,6 @@
  #support .support-title-line h1{margin:0}
  #support .support-introduction>p{margin-top:.3rem}
  #support .support-title-line .support-heading-actions{margin:0;gap:.5rem}
- #support .workforce-advice-card{position:relative;display:flex;align-items:center;gap:.6rem;min-width:0;padding:.4rem .65rem .4rem .8rem;border:1px solid #a7b8d1;border-radius:13px;background:linear-gradient(115deg,#e1f4ed,#ece7fb 68%,#fff1d8);box-shadow:0 3px 10px #4d47740b;color:#244951;text-decoration:none;overflow:hidden}
- .workforce-advice-card::before{content:'';position:absolute;inset:0 auto 0 0;width:4px;background:linear-gradient(#1f8c79,#7862b2,#d98b6b)}
- .workforce-advice-icon{display:grid;place-items:center;width:37px;height:37px;flex:0 0 37px;border-radius:11px;background:#fff9;color:#4f527f}
- .workforce-advice-icon svg{width:30px;height:30px}
- #support .workforce-advice-card h2{font-size:.82rem;line-height:1.25;margin:0 0 .12rem;color:#234c55;letter-spacing:-.015em}
- #support .workforce-advice-card .workforce-advice-copy{font-size:.7rem;line-height:1.35;margin:0;color:#3c5266;max-width:none}
- .workforce-advice-copy strong{color:#553b73;font-weight:700}
- .workforce-advice-arrow{font-size:1.3rem;line-height:1;color:#5c4488;margin-left:auto;flex:0 0 auto}
- #support .workforce-advice-card:hover{border-color:#7862a4;box-shadow:0 4px 13px #4d47741c}
- .workforce-advice-card:hover h2{text-decoration:underline;text-underline-offset:.15em}
  .directory-coverage{font-size:.74rem;font-weight:600;color:#425c66;background:#fff;border:1px solid #d6e3e4;border-radius:24px;padding:.4rem .7rem;white-space:nowrap}
  #support .support-reset{border:1px solid #c7d9d7;background:#fff;border-radius:10px;min-height:42px;font-size:.8rem;font-weight:600;color:#1f615b;padding:.45rem .7rem;display:inline-flex;align-items:center;gap:.4rem}
  .support-reset span{font-size:1.15rem;line-height:1}
@@ -164,8 +154,6 @@
  .reduced-colours #support .wizard-panel,.reduced-colours #support .dashboard-panel,.reduced-colours #support .activity-choice .activity-icon{background:#f8f8fa}
  .reduced-colours #support .activity-choice[aria-pressed=true]{background:#e9edf0;color:#273b4b;border-color:#6f7e8b;box-shadow:inset 0 0 0 1px #6f7e8b}
  .no-pictures #support .wizard-picture,.no-pictures #support .wizard-spark{display:none}
- .reduced-colours #support .workforce-advice-card{background:#edf0f3;border-color:#758392;box-shadow:none}
- .reduced-colours .workforce-advice-card::before{background:#526473}
  @media(min-width:1150px) and (max-height:790px){
   body:has(#support.active) main{padding-top:.5rem;padding-bottom:.6rem}
   body:has(#support.active) .brand-inner{padding-top:.3rem;padding-bottom:.3rem}
@@ -183,9 +171,6 @@
   #support .directory-coverage{padding:.2rem .6rem}
   #support .support-heading h1{font-size:1.4rem}
   #support .support-heading p{font-size:.8rem;line-height:1.4}
-  #support .workforce-advice-card{padding-top:.3rem;padding-bottom:.3rem}
-  #support .workforce-advice-card h2{font-size:.78rem}
-  #support .workforce-advice-card .workforce-advice-copy{font-size:.68rem;line-height:1.35}
   #support .dashboard-panel,#support .wizard-panel{padding:.8rem}
   #support .borough-map{max-width:285px}
   #support .activity-choices{gap:.3rem}
@@ -195,7 +180,6 @@
   #support .support-toolbar{margin-top:.4rem}
  }
  @media(max-width:1149px) and (min-width:761px){
-  #support .support-heading{grid-template-columns:1fr}
   #support .support-dashboard{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
   #support .support-types{grid-column:1/-1}
   #support .activity-choices{grid-template-columns:repeat(7,minmax(0,1fr))}
@@ -211,9 +195,6 @@
   #support .support-heading h1{font-size:1.8rem}
   #support .support-heading p{font-size:.85rem}
   #support .support-title-line .directory-coverage{display:none}
-  #support .workforce-advice-card{margin-top:.7rem;padding:.7rem .75rem .7rem .9rem}
-  #support .workforce-advice-card h2{font-size:.88rem}
-  #support .workforce-advice-card .workforce-advice-copy{font-size:.78rem;line-height:1.45}
   .support-heading-actions{justify-content:space-between;margin-top:.7rem}
   #support .support-dashboard{grid-template-columns:1fr;gap:.8rem}
   #support .dashboard-panel,#support .wizard-panel{padding:1rem;border-radius:15px}
@@ -314,7 +295,7 @@ body .brand-header .brand-inner{display:flex;align-items:center;min-height:64px}
   border:1px solid var(--line);border-radius:12px;background:#fff;box-shadow:0 6px 22px #163d4a24;
  }
  html:not(.large) body:has(#support.active) main{max-width:var(--desk-width);padding:.65rem var(--desk-edge) .2rem}
- html:not(.large) #support .support-heading{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:1rem;margin-bottom:.6rem}
+ html:not(.large) #support .support-heading{margin-bottom:.6rem}
  html:not(.large) #support .support-title-line{justify-content:flex-start;gap:.8rem}
  html:not(.large) #support .support-heading h1{font-size:1.65rem}
  html:not(.large) #support .support-intro-links{margin-top:.15rem;gap:.45rem;flex-wrap:wrap}

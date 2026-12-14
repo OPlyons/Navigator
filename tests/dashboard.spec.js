@@ -6,7 +6,8 @@ test('borough map and support icons open above the Support wizard',async({page,i
  if(!isMobile)await page.setViewportSize({width:1280,height:720});
  await page.goto('/');await (await openMainNavigation(page)).getByRole('link',{name:'Find support',exact:true}).click();await expect(page.locator('#service-search')).toBeEnabled();
  await expect(page.locator('.wizard-panel')).toBeVisible();await expect(page.locator('#borough-map')).toBeVisible();await expect(page.locator('#activity-choices')).toBeVisible();
- const workforce=page.locator('#workforce-advice-link');await expect(workforce).toBeVisible();await expect(workforce).toHaveAttribute('href','https://map.lxportal.space/');await expect(workforce).toHaveAttribute('target','_blank');await expect(workforce).toContainText('on behalf of the service user');await expect(workforce).toContainText('Not a referral process.');
+ await expect(page.locator('#workforce-advice-link, a[href*="map.lxportal.space"]')).toHaveCount(0);
+ await expect(page.getByRole('link',{name:/find a (local )?peer support worker|workforce map/i})).toHaveCount(0);
  await expect(page.locator('[data-search-mode]')).toHaveCount(0);await expect(page.locator('#activity-choices > button')).toHaveCount(20);
  if(!isMobile){
   const wizard=await page.locator('.wizard-panel').boundingBox(),map=await page.locator('.support-area').boundingBox(),types=await page.locator('.support-types').boundingBox();
@@ -16,7 +17,8 @@ test('borough map and support icons open above the Support wizard',async({page,i
   const sizing=await page.evaluate(()=>Object.fromEntries(['.neo-bar','#primary-nav','.neo-utility','main','.support-heading','.wizard-panel','.support-area','.support-types'].map(selector=>{const n=document.querySelector(selector),s=getComputedStyle(n),r=n.getBoundingClientRect();return[selector,{y:r.y,height:r.height,padding:s.padding,fontSize:s.fontSize,has:document.body.matches(':has(#support.active)')}];})));
   expect(Math.max(wizard.y+wizard.height,map.y+map.height,types.y+types.height),JSON.stringify(sizing)).toBeLessThanOrEqual(720);
   const more=await page.locator('#support-more-filters').boundingBox();expect(more.y+more.height).toBeLessThanOrEqual(720);
-  const workforceBox=await workforce.boundingBox();expect(workforceBox.y+workforceBox.height).toBeLessThanOrEqual(map.y);expect(workforceBox.y).toBeGreaterThanOrEqual(0);
+  const heading=await page.locator('.support-heading').boundingBox();
+  expect(heading.y+heading.height).toBeLessThanOrEqual(map.y);
  }
  expect(calls).toHaveLength(0);
  await test.info().attach('Opening support dashboard',{body:await page.screenshot(),contentType:'image/png'});
