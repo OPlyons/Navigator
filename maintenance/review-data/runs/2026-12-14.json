@@ -790,6 +790,311 @@
       "findings": [],
       "kind": "regular",
       "fingerprint": "04e0ddb5f656c34147ad247af3ecac86ba5d9efd743e5d2060b2805c6d8f71a4"
+    },
+    {
+      "id": "milton-keynes-mk-act",
+      "status": "no_change_found",
+      "summary": "Milton Keynes City Council confirms MK Act provides local domestic abuse support and lists the support line. The provider site could not be read, so opening times and individual service criteria were not verified.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "phone"
+      ],
+      "sources": [
+        {
+          "url": "https://www.milton-keynes.gov.uk/housing/housing-solutions-and-homelessness-advice/domestic-abuse-and-housing",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "The council names MK Act as providing support on its behalf for people experiencing or previously affected by abuse, with the matching telephone number and service link."
+        },
+        {
+          "url": "https://www.mkact.com/",
+          "ownerType": "provider",
+          "retrieval": "failed",
+          "note": "The provider page did not return readable content."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "d10256c49741d4454fb58ed5f0fb6bb865f52eda9f62809516e9785f0ca1b46c"
+    },
+    {
+      "id": "milton-keynes-saass",
+      "status": "changes_found",
+      "summary": "The council confirms support for sexual abuse, including past experiences and childhood abuse. The provider confirms the local contact details and a confidential form for self-referral. Waiting times and holiday opening were not confirmed.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.milton-keynes.gov.uk/adult-social-care/adult-social-care-directory/sexual-assault-and-abuse-support-service",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "Council directory confirms the named service, support for non-recent and childhood abuse, and contact routes."
+        },
+        {
+          "url": "https://saassbmk.org.uk/contact/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The provider lists the local number and support email. It directs referrals to the confidential form, not the general message box."
+        },
+        {
+          "url": "https://saassbmk.org.uk/make-a-referral/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Self-referrals are accepted through the confidential form. Manual check needed: the holiday notice specifies 23 December to 2 January without giving a year."
+        }
+      ],
+      "findings": [
+        {
+          "field": "access",
+          "currentValue": "Contact the Milton Keynes number or email support@saassbmk.org.uk.",
+          "proposedValue": "Contact the Milton Keynes number or email support@saassbmk.org.uk. To refer yourself, use the confidential referral form on the provider’s website, not the general message box.",
+          "reason": "Help people use the confidential route for referrals.",
+          "sourceUrl": "https://saassbmk.org.uk/contact/",
+          "evidence": "The contact page directs people seeking help for themselves to the confidential referral form and says not to use the general message box for referrals. The referral page confirms self-referral.",
+          "priority": "normal"
+        },
+        {
+          "field": "check",
+          "currentValue": "Ask about the available support, referral process and waiting times. You can discuss historical abuse as well as recent experiences.",
+          "proposedValue": "Ask about the available support, referral process and waiting times. You can discuss historical abuse as well as recent experiences. Check holiday opening with the service before relying on its Christmas notice.",
+          "reason": "Manual review only: the referral page gives no year for its holiday closure. Confirm which winter it covers before publishing any seasonal change.",
+          "sourceUrl": "https://saassbmk.org.uk/make-a-referral/",
+          "evidence": "The notice mentions 23 December to 2 January and a response by 6 January, with no year attached. The footer copyright does not date this notice.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "971ca3d795542edfb145d24810e55f7e6747cac2577e58c60f747b6df309c49c"
+    },
+    {
+      "id": "refuge",
+      "status": "changes_found",
+      "summary": "Refuge confirms free, confidential 24-hour telephone support, safety planning and help for people concerned about someone else. British Sign Language support has separate weekday hours.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.nationaldahelpline.org.uk/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The telephone number, free 24-hour service, confidential support and weekday British Sign Language hours are listed by Refuge."
+        },
+        {
+          "url": "https://www.nationaldahelpline.org.uk/supporting-a-survivor/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Guidance for people concerned about a survivor includes emergency advice and contacting the helpline."
+        }
+      ],
+      "findings": [
+        {
+          "field": "access",
+          "currentValue": "Call the helpline or use the website’s online contact options.",
+          "proposedValue": "Call the helpline or use the website’s online contact options. British Sign Language (BSL) support is available Monday to Friday, 10am to 6pm.",
+          "reason": "Distinguish signed support hours from the round-the-clock phone service.",
+          "sourceUrl": "https://www.nationaldahelpline.org.uk/",
+          "evidence": "Refuge lists British Sign Language support from 10am to 6pm Monday to Friday, separately from the 24-hour phone line.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "ba96b507e060bd0fa79cb82329d55026a77fa7b0fd27e6190b48232de1d9e3ec"
+    },
+    {
+      "id": "surrey-esdas",
+      "status": "changes_found",
+      "summary": "ESDAS confirms free, confidential domestic abuse support for people living or working in the three listed districts. Its contact page gives weekday telephone hours and a lunchtime break.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.esdas.org.uk/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The provider describes independent support, practical options and safety advice, lists the phone number and names the three districts for residence or work."
+        },
+        {
+          "url": "https://www.esdas.org.uk/contact-us",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The telephone line is answered on weekdays from 9am to 4pm with a break from noon to 1pm and an answerphone."
+        },
+        {
+          "url": "https://www.esdas.org.uk/support/i-need-help",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The support page provides direct contact options and a referral form link."
+        }
+      ],
+      "findings": [
+        {
+          "field": "check",
+          "currentValue": "This service covers the three named districts. Ask about safe contact, current hours and the right support for your circumstances.",
+          "proposedValue": "Phone Monday to Friday, 9am to noon or 1pm to 4pm. An answerphone is available during the lunch break. Ask about safe contact and the right support for you.",
+          "reason": "Specify when someone answers the phone, including the lunch break.",
+          "sourceUrl": "https://www.esdas.org.uk/contact-us",
+          "evidence": "The contact page lists Monday to Friday, 9am to 4pm, with the phone line closed from noon to 1pm and an answerphone available.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "4a2aa901408d59f6675fcae09ac9de48b3e20ed705f51047b193bd3816055d85"
+    },
+    {
+      "id": "surrey-your-sanctuary",
+      "status": "changes_found",
+      "summary": "Your Sanctuary confirms the Surrey helpline number, weekday hours, online chat and services for adults and young people. The provider sets different area criteria for its two adult outreach services.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yoursanctuary.org.uk/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The provider describes its 9am to 9pm weekday helpline, online chat, youth service and the areas served by each adult outreach service."
+        }
+      ],
+      "findings": [
+        {
+          "field": "who",
+          "currentValue": "People affected by abuse in Surrey. Women’s community outreach covers north-west Surrey; men’s outreach covers Surrey.",
+          "proposedValue": "People affected by domestic abuse in Surrey. Women’s outreach is for women living or working in north-west Surrey. Men’s outreach is for men living in Surrey.",
+          "reason": "Clarify when working in the area is sufficient for outreach without applying the criteria to the helpline.",
+          "sourceUrl": "https://www.yoursanctuary.org.uk/",
+          "evidence": "The adult community service for women experiencing domestic abuse covers those living or working in north-west Surrey. The equivalent service for men specifies living in Surrey.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "02877d994004439a8208e6f13f4d7b31551f60734fab644127289d426789dccd"
+    },
+    {
+      "id": "westminster-angelou",
+      "status": "no_change_found",
+      "summary": "Angelou confirms free and confidential support for women and girls across the three listed boroughs, with separate contact routes for domestic abuse and sexual violence. Advance also lists the domestic abuse number.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.angelou.org/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The partnership names the three boroughs, describes support for women and girls and shows the two contact routes."
+        },
+        {
+          "url": "https://www.advancecharity.org.uk/get-help/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Advance lists the same domestic abuse contact for Hammersmith and Fulham, Kensington and Chelsea and Westminster."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "4754ad6fcaa299bd7935357f22c84c8c4534034000d9c1313fbb4de9833436a6"
+    },
+    {
+      "id": "barnet-discovered-bb3803d3a5f9",
+      "status": "no_change_found",
+      "summary": "The centre confirms the Barnet connection, daytime advice and facilities, weekday morning drop-in criteria, appointment arrangements and address. It does not provide overnight accommodation.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "coverage",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.habcentre.org/get-help/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The centre describes food, showers, laundry and housing advice. People sleeping rough or without accommodation may drop in weekdays from 9am to 12.30pm. Others need an appointment. The centre has no accommodation."
+        },
+        {
+          "url": "https://www.habcentre.org/contact-us/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The provider confirms the Woodhouse Road address and postcode."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "193c2241a08dbec3eb0a41e1b2e3de72fa1825ee27278ae7cb254f27be72f213"
+    },
+    {
+      "id": "brent-housing",
+      "status": "changes_found",
+      "summary": "Brent Council confirms the daytime and out-of-hours phone routes for people who are homeless today. It also explains the online assessment for people at risk and how to start a housing assistance application.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "phone"
+      ],
+      "sources": [
+        {
+          "url": "https://www.brent.gov.uk/housing/housing-assistance/at-risk-of-homelessness-or-need-housing",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "The council confirms the homeless team number and option, out-of-hours number, housing needs assessment and My Account application instructions."
+        }
+      ],
+      "findings": [
+        {
+          "field": "access",
+          "currentValue": "Call the housing team or complete the online housing needs assessment.",
+          "proposedValue": "If you are homeless today, call the housing team. If you may lose your home in the next few weeks, you can complete the online housing needs assessment. To apply for housing assistance online, register or sign in to My Account and select “Applications for Housing Assistance”.",
+          "reason": "Distinguish same-day help from assessment and application routes.",
+          "sourceUrl": "https://www.brent.gov.uk/housing/housing-assistance/at-risk-of-homelessness-or-need-housing",
+          "evidence": "Brent directs people who are homeless today to phone. For people facing homelessness in the next few weeks it offers an online assessment. It gives the My Account sign-in and menu option for applications.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "3701a1b03764b641e280c16ffdb919c7a3636e8dc265b5da58548dcb30846ce7"
     }
   ]
 }

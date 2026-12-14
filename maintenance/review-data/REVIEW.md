@@ -9,13 +9,58 @@ Automated source checks do not confirm availability. Evidence-backed factual upd
 
 ## Findings
 
-### Galop LGBT+ abuse support — wider-support
-Field: **check** · **Priority review**
-- Current: Open Monday–Tuesday, 9:15am–8pm; Wednesday–Friday, 9:15am–4:30pm. Closed 1–2pm daily and at weekends.
-- Suggested: Temporary helpline hours: Monday to Friday, 9:15am–4:30pm, closed 1–2pm and at weekends. Check the Galop helpline page for festive hours and other exceptions before calling.
-- Why: Galop is temporarily closing earlier on Mondays and Tuesdays. Its current schedule also gives festive exceptions.
-- Evidence summary: Both the provider homepage and the dedicated helpline page explicitly label 9:15am–4:30pm on weekdays as the current reduced schedule. An older evening last-call sentence remains on the page; the current schedule is separately labelled.
-- Source: <https://www.galop.org.uk/helpline>
+### Brent housing and homelessness help — brent
+Field: **access**
+- Current: Call the housing team or complete the online housing needs assessment.
+- Suggested: If you are homeless today, call the housing team. If you may lose your home in the next few weeks, you can complete the online housing needs assessment. To apply for housing assistance online, register or sign in to My Account and select “Applications for Housing Assistance”.
+- Why: Distinguish same-day help from assessment and application routes.
+- Evidence summary: Brent directs people who are homeless today to phone. For people facing homelessness in the next few weeks it offers an online assessment. It gives the My Account sign-in and menu option for applications.
+- Source: <https://www.brent.gov.uk/housing/housing-assistance/at-risk-of-homelessness-or-need-housing>
+- First found: 2026-12-14; last seen: 2026-12-14.
+
+### East Surrey Domestic Abuse Services — surrey
+Field: **check**
+- Current: This service covers the three named districts. Ask about safe contact, current hours and the right support for your circumstances.
+- Suggested: Phone Monday to Friday, 9am to noon or 1pm to 4pm. An answerphone is available during the lunch break. Ask about safe contact and the right support for you.
+- Why: Specify when someone answers the phone, including the lunch break.
+- Evidence summary: The contact page lists Monday to Friday, 9am to 4pm, with the phone line closed from noon to 1pm and an answerphone available.
+- Source: <https://www.esdas.org.uk/contact-us>
+- First found: 2026-12-14; last seen: 2026-12-14.
+
+### National Domestic Abuse Helpline — wider-support
+Field: **access**
+- Current: Call the helpline or use the website’s online contact options.
+- Suggested: Call the helpline or use the website’s online contact options. British Sign Language (BSL) support is available Monday to Friday, 10am to 6pm.
+- Why: Distinguish signed support hours from the round-the-clock phone service.
+- Evidence summary: Refuge lists British Sign Language support from 10am to 6pm Monday to Friday, separately from the 24-hour phone line.
+- Source: <https://www.nationaldahelpline.org.uk/>
+- First found: 2026-12-14; last seen: 2026-12-14.
+
+### Sexual Assault and Abuse Support Service — milton-keynes
+Field: **access**
+- Current: Contact the Milton Keynes number or email support@saassbmk.org.uk.
+- Suggested: Contact the Milton Keynes number or email support@saassbmk.org.uk. To refer yourself, use the confidential referral form on the provider’s website, not the general message box.
+- Why: Help people use the confidential route for referrals.
+- Evidence summary: The contact page directs people seeking help for themselves to the confidential referral form and says not to use the general message box for referrals. The referral page confirms self-referral.
+- Source: <https://saassbmk.org.uk/contact/>
+- First found: 2026-12-14; last seen: 2026-12-14.
+
+### Sexual Assault and Abuse Support Service — milton-keynes
+Field: **check**
+- Current: Ask about the available support, referral process and waiting times. You can discuss historical abuse as well as recent experiences.
+- Suggested: Ask about the available support, referral process and waiting times. You can discuss historical abuse as well as recent experiences. Check holiday opening with the service before relying on its Christmas notice.
+- Why: Manual review only: the referral page gives no year for its holiday closure. Confirm which winter it covers before publishing any seasonal change.
+- Evidence summary: The notice mentions 23 December to 2 January and a response by 6 January, with no year attached. The footer copyright does not date this notice.
+- Source: <https://saassbmk.org.uk/make-a-referral/>
+- First found: 2026-12-14; last seen: 2026-12-14.
+
+### Your Sanctuary — surrey
+Field: **who**
+- Current: People affected by abuse in Surrey. Women’s community outreach covers north-west Surrey; men’s outreach covers Surrey.
+- Suggested: People affected by domestic abuse in Surrey. Women’s outreach is for women living or working in north-west Surrey. Men’s outreach is for men living in Surrey.
+- Why: Clarify when working in the area is sufficient for outreach without applying the criteria to the helpline.
+- Evidence summary: The adult community service for women experiencing domestic abuse covers those living or working in north-west Surrey. The equivalent service for men specifies living in Surrey.
+- Source: <https://www.yoursanctuary.org.uk/>
 - First found: 2026-12-14; last seen: 2026-12-14.
 
 
