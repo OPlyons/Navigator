@@ -40968,6 +40968,172 @@
           "https://hillingdon.simplyconnect.uk/"
         ]
       }
+    },
+    {
+      "id": "milton-keynes-discovered-3c65929c4996",
+      "directoryId": "milton-keynes",
+      "name": "Healthy Relationships Project",
+      "category": "Safety and abuse support",
+      "description": "Courses and tailored one-to-one support to help children, young people and adults address the effects of domestic abuse, understand feelings and safety, recognise healthy relationships and support recovery.",
+      "who": "Children, young people and adults affected by domestic abuse in Milton Keynes. The project predominantly supports families open to children's social care, and individual programmes have their own age, gender and relationship-status criteria.",
+      "access": "Use the council's Healthy Relationships Project page for current programme information. Contact the team using the public email or telephone route shown there to ask about a course; the council also publishes referral forms for relevant programmes.",
+      "check": "Confirm which programme is suitable and its current eligibility, waiting time, cost and accessibility before referring. The one-to-one service currently reports a waiting list.",
+      "coverage": "Milton Keynes council programme, predominantly for families open to children's social care who have been affected by domestic abuse.",
+      "url": "https://www.milton-keynes.gov.uk/supporting-families/healthy-relationships-project",
+      "sourceUrl": "https://www.milton-keynes.gov.uk/supporting-families/healthy-relationships-project",
+      "sourceOwner": "Milton Keynes City Council",
+      "phone": "",
+      "picture": "help",
+      "tags": [
+        "Healthy Relationships Project",
+        "Safety and abuse support"
+      ],
+      "audiences": [],
+      "lastChecked": "2026-12-14",
+      "nextReview": "2027-01-11",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-12-14",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "url",
+          "coverage"
+        ],
+        "notes": "Programme eligibility varies, the service predominantly works with families open to children's social care, one-to-one work has a waiting list, and the pages do not publish complete cost or accessibility information.",
+        "evidenceUrls": [
+          "https://www.milton-keynes.gov.uk/supporting-families/healthy-relationships-project",
+          "https://www.milton-keynes.gov.uk/adult-social-care/raise-safeguarding-concern/domestic-abuse"
+        ]
+      }
+    },
+    {
+      "id": "milton-keynes-discovered-63fbfccd010e",
+      "directoryId": "milton-keynes",
+      "name": "Talkback Milton Keynes — self-advocacy and participation",
+      "category": "Voice and advocacy",
+      "description": "Self-advocacy, participation and personal-development support for people with learning disabilities, including community and college support for young people, adult life-skills activities and employability support.",
+      "who": "People with learning disabilities in Milton Keynes. Individual programmes have different age criteria, including support for young people aged 16 to 25 and adult personal-development activity.",
+      "access": "Use the Milton Keynes City Council directory page to contact Talkback by the published telephone or email route and ask which current programme is appropriate.",
+      "check": "Confirm current programme eligibility, referral arrangements, timetable, cost and accessibility with Talkback before attending.",
+      "coverage": "Self-advocacy and participation support for learning-disability groups across Milton Keynes.",
+      "url": "https://www.milton-keynes.gov.uk/adult-social-care/adult-social-care-directory/talkback-milton-keynes-autism-and-learning-disability",
+      "sourceUrl": "https://www.milton-keynes.gov.uk/adult-social-care/adult-social-care-directory/talkback-milton-keynes-autism-and-learning-disability",
+      "sourceOwner": "Milton Keynes City Council",
+      "phone": "",
+      "picture": "talk",
+      "tags": [
+        "Talkback Milton Keynes — self-advocacy and participation",
+        "Voice and advocacy"
+      ],
+      "audiences": [],
+      "lastChecked": "2026-12-14",
+      "nextReview": "2027-01-11",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-12-14",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "url",
+          "coverage"
+        ],
+        "notes": "The page does not publish a complete timetable, referral process, costs, capacity or detailed accessibility information; programme suitability should be confirmed directly.",
+        "evidenceUrls": [
+          "https://www.milton-keynes.gov.uk/adult-social-care/adult-social-care-directory/talkback-milton-keynes-autism-and-learning-disability"
+        ]
+      }
+    },
+    {
+      "id": "surrey-discovered-ff5c29bd84d3",
+      "directoryId": "surrey",
+      "name": "First Community Neighbourhood Navigation",
+      "category": "Physical health and care",
+      "description": "Social-prescribing support that connects adults with non-medical community services, groups and activities to improve health and wellbeing, with personalised help for people who face barriers to finding support independently.",
+      "who": "Adults aged 18 or over who are registered with an east Surrey GP practice. Personalised one-to-one navigation requires a referral from a GP or other healthcare professional.",
+      "access": "Ask an east Surrey GP or healthcare professional for a referral to Neighbourhood Navigation. People can also use the Joy marketplace linked from the provider page to search independently for local community support.",
+      "check": "Confirm that the person's GP practice is within the east Surrey service area and whether professional referral is needed for the support they want. Availability, accessibility and any costs of onward community services vary.",
+      "coverage": "Adults registered with east Surrey GP practices; the provider publishes a practice map and search route.",
+      "url": "https://www.firstcommunityhealthcare.co.uk/neighbourhood-navigation/",
+      "sourceUrl": "https://www.firstcommunityhealthcare.co.uk/neighbourhood-navigation/",
+      "sourceOwner": "First Community Health and Care",
+      "phone": "",
+      "picture": "hospital",
+      "tags": [
+        "First Community Neighbourhood Navigation",
+        "Physical health and care"
+      ],
+      "audiences": [],
+      "lastChecked": "2026-12-14",
+      "nextReview": "2027-01-11",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-12-14",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "url",
+          "coverage"
+        ],
+        "notes": "The personalised service is not open to all Surrey residents, professional referral is required for one-to-one support, and the page does not guarantee referral acceptance, waiting time or the availability and cost of onward services.",
+        "evidenceUrls": [
+          "https://www.firstcommunityhealthcare.co.uk/neighbourhood-navigation/"
+        ]
+      }
+    },
+    {
+      "id": "surrey-discovered-f665407ec150",
+      "directoryId": "surrey",
+      "name": "The Solace Centre — Surrey sexual assault referral centre",
+      "category": "Safety and abuse support",
+      "description": "Confidential healthcare, practical and emotional support for people who have experienced sexual assault or rape, including crisis and non-recent care, forensic examinations, follow-up and referrals to specialist counselling or advocacy.",
+      "who": "People of all ages in Surrey who have experienced sexual assault, including rape, at any time. People aged 14 or over can self-refer by telephone; other referral routes apply for younger people.",
+      "access": "Use the provider page to call the centre and discuss support or book an in-person appointment. People aged 14 or over can self-refer without police involvement; police and professionals can also refer.",
+      "check": "An appointment is required before attending in person. The centre states that it is not an emergency service; use the current provider guidance if there is immediate danger or urgent medical need.",
+      "coverage": "People of all ages in Surrey who have experienced sexual assault or rape.",
+      "url": "https://surreysolace.org/",
+      "sourceUrl": "https://surreysolace.org/",
+      "sourceOwner": "The Solace Centre",
+      "phone": "",
+      "picture": "help",
+      "tags": [
+        "The Solace Centre — Surrey sexual assault referral centre",
+        "Safety and abuse support"
+      ],
+      "audiences": [],
+      "lastChecked": "2026-12-14",
+      "nextReview": "2027-01-11",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-12-14",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "url",
+          "coverage"
+        ],
+        "notes": "Self-referral by telephone is stated for people aged 14 or over; referral arrangements for younger people should be confirmed. The centre requires an appointment and is not an emergency service.",
+        "evidenceUrls": [
+          "https://surreysolace.org/",
+          "https://www.nhs.uk/services/service-directory/solace-centre-surrey-sarc/N10943636"
+        ]
+      }
     }
   ],
   "areaDownloads": {
