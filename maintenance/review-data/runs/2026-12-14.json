@@ -253,6 +253,294 @@
       "findings": [],
       "kind": "regular",
       "fingerprint": "1f23c5f2dd9f0a26135c2d02d0c3dd695fb7059522dafc8bf5409e80eff5ddc4"
+    },
+    {
+      "id": "hillingdon-spa",
+      "status": "no_change_found",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "summary": "CNWL confirms round-the-clock advice, assessment and crisis support, all ages in the five named London boroughs, Milton Keynes out of hours, and enquiries from family or carers. The phone matches. It distinguishes urgent self-referral from professional referrals.",
+      "sources": [
+        {
+          "url": "https://www.cnwl.nhs.uk/services/mental-health-services/adult-and-older-adult/single-point-access",
+          "ownerType": "nhs",
+          "retrieval": "page",
+          "note": "CNWL confirms round-the-clock advice, assessment and crisis support, all ages in the five named London boroughs, Milton Keynes out of hours, and enquiries from family or carers. The phone matches. It distinguishes urgent self-referral from professional referrals."
+        },
+        {
+          "url": "https://www.nhs.uk/nhs-services/mental-health-services/where-to-get-urgent-help-for-mental-health/",
+          "ownerType": "nhs",
+          "retrieval": "page",
+          "note": "NHS guidance confirms emergency action for immediate risk to life or inability to keep someone safe."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "c590c98a37879530130baec4ab70f631b51ed757846d2443267998b404f9be92"
+    },
+    {
+      "id": "milton-keynes-crisis-cafe",
+      "status": "no_change_found",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "summary": "Mind BLMK confirms evening support for adults aged 18 and over in severe distress or crisis. Drop in at 226 Queensway or call during the daily 5pm to 11pm service. The address and telephone contact match.",
+      "sources": [
+        {
+          "url": "https://www.mind-blmk.org.uk/how-we-can-help/milton-keynes/crisis-cafe-milton-keynes/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Mind BLMK confirms evening support for adults aged 18 and over in severe distress or crisis. Drop in at 226 Queensway or call during the daily 5pm to 11pm service. The address and telephone contact match."
+        },
+        {
+          "url": "https://www.nhs.uk/nhs-services/mental-health-services/where-to-get-urgent-help-for-mental-health/",
+          "ownerType": "nhs",
+          "retrieval": "page",
+          "note": "NHS guidance confirms emergency action for immediate risk to life or inability to keep someone safe."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "f2e23d9eb45543a1c59a93f9f0b24c6059cd4d14cd39c7a75da8e48ec5e61fc8"
+    },
+    {
+      "id": "nhs-111-mental-health",
+      "status": "no_change_found",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "summary": "The NHS confirms the telephone mental health option, online advice, help finding the right service and emergency action if life is at risk or someone cannot stay safe. Indexed NHS England text confirms that someone else can call for support.",
+      "sources": [
+        {
+          "url": "https://www.nhs.uk/nhs-services/mental-health-services/where-to-get-urgent-help-for-mental-health/",
+          "ownerType": "nhs",
+          "retrieval": "page",
+          "note": "The NHS confirms the telephone mental health option, online advice, help finding the right service and emergency action if life is at risk or someone cannot stay safe."
+        },
+        {
+          "url": "https://www.england.nhs.uk/2024/08/nhs-111-offering-crisis-mental-health-support-for-the-first-time/",
+          "ownerType": "nhs",
+          "retrieval": "official_indexed",
+          "note": "The NHS England page required JavaScript. Its indexed text explicitly covers family and loved ones seeking help for someone in crisis."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "5d8706223a9b048d3a9c88de87ca3bf612d56de803c4782e7f4a75faa57bd452"
+    },
+    {
+      "id": "samaritans",
+      "status": "no_change_found",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "summary": "Samaritans confirms that anyone struggling can contact a listening volunteer, not only people feeling suicidal. The call is free at any time and the listed contact matches. Its phone guidance covers the UK and Ireland.",
+      "sources": [
+        {
+          "url": "https://www.samaritans.org/how-we-can-help/contact-samaritan/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Samaritans confirms that anyone struggling can contact a listening volunteer, not only people feeling suicidal. The call is free at any time and the listed contact matches."
+        },
+        {
+          "url": "https://www.samaritans.org/how-we-can-help/contact-samaritan/talk-us-phone/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The provider confirms free telephone listening for a wide range of concerns, with volunteers throughout the UK and Ireland."
+        },
+        {
+          "url": "https://www.nhs.uk/nhs-services/mental-health-services/where-to-get-urgent-help-for-mental-health/",
+          "ownerType": "nhs",
+          "retrieval": "page",
+          "note": "NHS guidance confirms emergency action for immediate risk to life or inability to keep someone safe."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "86195e6d2324e88112f8d7d5c90ee5c404156920edbd0382a6030bf6c635b582"
+    },
+    {
+      "id": "shout",
+      "status": "no_change_found",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url"
+      ],
+      "summary": "Shout confirms its UK text service is free and available around the clock. The keyword and text destination match. Trained volunteers provide support; responses can take longer at busy times. The immediate danger advice matches.",
+      "sources": [
+        {
+          "url": "https://giveusashout.org/get-help/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Shout confirms its UK text service is free and available around the clock. The keyword and text destination match. Trained volunteers provide support; responses can take longer at busy times. The immediate danger advice matches."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "dddc5e0f8e467c9f6740dc2212b181644759113da4970cd894b432f845196bef"
+    },
+    {
+      "id": "surrey-crisis-line",
+      "status": "changes_found",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "summary": "The Trust confirms the listed phone contact, NHS mental health option, round-the-clock support without an appointment, Relay access and the adult SMS route for people with speech or hearing difficulties. The Trust confirms that the free telephone service covers all ages in Surrey and North East Hampshire.",
+      "sources": [
+        {
+          "url": "https://www.sabp.nhs.uk/crisis-helpline",
+          "ownerType": "nhs",
+          "retrieval": "page",
+          "note": "The Trust confirms the listed phone contact, NHS mental health option, round-the-clock support without an appointment, Relay access and the adult SMS route for people with speech or hearing difficulties."
+        },
+        {
+          "url": "https://www.sabp.nhs.uk/our-services/mental-health/safe-havens",
+          "ownerType": "nhs",
+          "retrieval": "page",
+          "note": "The linked NHS Safe Havens page also lists the regional crisis line, the matching freephone contact and an alternative text route."
+        },
+        {
+          "url": "https://www.sabp.nhs.uk/help",
+          "ownerType": "nhs",
+          "retrieval": "page",
+          "note": "The Trust describes free support at all ages in Surrey and North East Hampshire, including concerns about someone else, and distinguishes immediate danger."
+        }
+      ],
+      "findings": [
+        {
+          "field": "who",
+          "currentValue": "People in Surrey or North East Hampshire who need urgent mental health support.",
+          "proposedValue": "People of all ages in Surrey or North East Hampshire who need urgent mental health support.",
+          "sourceUrl": "https://www.sabp.nhs.uk/help",
+          "reason": "Clarify that the age limit on the accessible SMS route does not apply to the telephone service.",
+          "evidence": "The Trust explicitly says the free crisis helpline is for people of all ages in Surrey and North East Hampshire. Its separate SMS guidance remains unchanged.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "43e2f92f02ed641e4ea2c6797cd0cd6a0c6aebe8ab3ae50583a09c7c8255d6ed"
+    },
+    {
+      "id": "surrey-safe-havens",
+      "status": "changes_found",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url"
+      ],
+      "summary": "The Trust confirms free walk-in support for adults aged 18 and over, including carers, at the five named locations from 6pm to 11pm daily. No referral or appointment is needed. Video access requires a camera and Chrome or Safari.",
+      "sources": [
+        {
+          "url": "https://www.sabp.nhs.uk/our-services/mental-health/safe-havens",
+          "ownerType": "nhs",
+          "retrieval": "page",
+          "note": "The Trust confirms free walk-in support for adults aged 18 and over, including carers, at the five named locations from 6pm to 11pm daily. No referral or appointment is needed. Video access requires a camera and Chrome or Safari."
+        },
+        {
+          "url": "https://www.nhs.uk/nhs-services/mental-health-services/where-to-get-urgent-help-for-mental-health/",
+          "ownerType": "nhs",
+          "retrieval": "page",
+          "note": "NHS guidance confirms emergency action for immediate risk to life or inability to keep someone safe."
+        }
+      ],
+      "findings": [
+        {
+          "field": "access",
+          "currentValue": "Use the NHS page to find walk-in locations in Epsom, Guildford, Redhill, Woking or Aldershot, or the virtual service.",
+          "proposedValue": "You can walk in for free without a referral or appointment in Epsom, Guildford, Redhill, Woking or Aldershot. If you cannot visit in person, use the NHS page to join by video. You need a camera and Chrome or Safari.",
+          "sourceUrl": "https://www.sabp.nhs.uk/our-services/mental-health/safe-havens",
+          "reason": "Explain how to access free support in person and what is needed to join online.",
+          "evidence": "The NHS lists free support, no referral or booking, five walk-in locations and local video links for people unable to attend. It specifies a camera and either Chrome or Safari.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "15f925753ef124967feb29785c54a1039a516eb416063edee5efb55c89c352ae"
+    },
+    {
+      "id": "brent-advance",
+      "status": "changes_found",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "summary": "Advance confirms confidential support with rights, options and safety planning. Its Brent telephone contact and immediate danger advice match. The provider confirms self-referral by phone or email. All-gender coverage is explicit in indexed Brent Council text.",
+      "sources": [
+        {
+          "url": "https://www.advancecharity.org.uk/get-help/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Advance confirms confidential support with rights, options and safety planning. Its Brent telephone contact and immediate danger advice match."
+        },
+        {
+          "url": "https://www.advancecharity.org.uk/what-we-do/domestic-abuse-services/where-we-work/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The Brent section confirms support for people living in Brent who experience domestic abuse and gives the phone and email routes for self-referral."
+        },
+        {
+          "url": "https://www.brent.gov.uk/safetysupport",
+          "ownerType": "council",
+          "retrieval": "official_indexed",
+          "note": "Indexed Brent Council text explicitly describes Advance as supporting all genders in Brent. This scope check is limited to the indexed text."
+        }
+      ],
+      "findings": [
+        {
+          "field": "access",
+          "currentValue": "Phone the Brent team or use the provider’s referral information.",
+          "proposedValue": "You can refer yourself by phone or email to the Brent team. The provider’s website lists both options.",
+          "sourceUrl": "https://www.advancecharity.org.uk/what-we-do/domestic-abuse-services/where-we-work/",
+          "reason": "Make the personal contact route clear for someone seeking support.",
+          "evidence": "The Brent section explicitly offers self-referral by phone or email and lists the same team number as the directory.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "3861e0ba30c0f218a93352242b5a45d9f03a2194ca1fd96e6abdb2023a8b146c"
     }
   ]
 }

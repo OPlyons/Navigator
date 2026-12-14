@@ -9,13 +9,31 @@ Automated source checks do not confirm availability. Evidence-backed factual upd
 
 ## Findings
 
-### Camden Crisis Sanctuary — camden
-Field: **check**
-- Current: Open daily, 5.30pm to 10.30pm, including bank holidays, at 50–52 Hampstead Road, NW1 2PY.
-- Suggested: Free. Open daily, 5.30pm to 10.30pm, including bank holidays, at 50–52 Hampstead Road, NW1 2PY.
-- Why: The existing note gives hours and location but omits the confirmed cost.
-- Evidence summary: Hestia explicitly describes Camden Crisis Sanctuary as a free service and confirms the existing opening times and address.
-- Source: <https://www.hestia.org/camden-crisis-sanctuary>
+### Advance — Brent domestic abuse support — brent
+Field: **access**
+- Current: Phone the Brent team or use the provider’s referral information.
+- Suggested: You can refer yourself by phone or email to the Brent team. The provider’s website lists both options.
+- Why: Make the personal contact route clear for someone seeking support.
+- Evidence summary: The Brent section explicitly offers self-referral by phone or email and lists the same team number as the directory.
+- Source: <https://www.advancecharity.org.uk/what-we-do/domestic-abuse-services/where-we-work/>
+- First found: 2026-12-14; last seen: 2026-12-14.
+
+### Surrey and North East Hampshire mental health crisis line — surrey
+Field: **who**
+- Current: People in Surrey or North East Hampshire who need urgent mental health support.
+- Suggested: People of all ages in Surrey or North East Hampshire who need urgent mental health support.
+- Why: Clarify that the age limit on the accessible SMS route does not apply to the telephone service.
+- Evidence summary: The Trust explicitly says the free crisis helpline is for people of all ages in Surrey and North East Hampshire. Its separate SMS guidance remains unchanged.
+- Source: <https://www.sabp.nhs.uk/help>
+- First found: 2026-12-14; last seen: 2026-12-14.
+
+### Surrey and North East Hampshire Safe Havens — surrey
+Field: **access**
+- Current: Use the NHS page to find walk-in locations in Epsom, Guildford, Redhill, Woking or Aldershot, or the virtual service.
+- Suggested: You can walk in for free without a referral or appointment in Epsom, Guildford, Redhill, Woking or Aldershot. If you cannot visit in person, use the NHS page to join by video. You need a camera and Chrome or Safari.
+- Why: Explain how to access free support in person and what is needed to join online.
+- Evidence summary: The NHS lists free support, no referral or booking, five walk-in locations and local video links for people unable to attend. It specifies a camera and either Chrome or Safari.
+- Source: <https://www.sabp.nhs.uk/our-services/mental-health/safe-havens>
 - First found: 2026-12-14; last seen: 2026-12-14.
 
 
