@@ -4855,7 +4855,7 @@
     },
     {
       "id": "discovery-942a06e65e1900974f80",
-      "status": "proposed",
+      "status": "added",
       "firstSeen": "2026-12-14",
       "sourceCheckedOn": "2026-12-14",
       "resource": {
@@ -4895,11 +4895,14 @@
         "coverage"
       ],
       "evidence": "Two current council pages establish a distinct Milton Keynes domestic-abuse programme, the support offered, its principal audience and public booking or referral routes.",
-      "limitations": "Programme eligibility varies, the service predominantly works with families open to children's social care, one-to-one work has a waiting list, and the pages do not publish complete cost or accessibility information."
+      "limitations": "Programme eligibility varies, the service predominantly works with families open to children's social care, one-to-one work has a waiting list, and the pages do not publish complete cost or accessibility information.",
+      "publishedResourceId": "milton-keynes-discovered-3c65929c4996",
+      "publishedCommit": "8f37da904c695b903f2b0d2e5a1271739d730fc6",
+      "publishedOn": "2026-12-14"
     },
     {
       "id": "discovery-793b5583d16194102f0e",
-      "status": "proposed",
+      "status": "added",
       "firstSeen": "2026-12-14",
       "sourceCheckedOn": "2026-12-14",
       "resource": {
@@ -4933,11 +4936,14 @@
         "coverage"
       ],
       "evidence": "The current council directory page establishes a Milton Keynes self-advocacy service, describes its activities and provides direct public contact routes.",
-      "limitations": "The page does not publish a complete timetable, referral process, costs, capacity or detailed accessibility information; programme suitability should be confirmed directly."
+      "limitations": "The page does not publish a complete timetable, referral process, costs, capacity or detailed accessibility information; programme suitability should be confirmed directly.",
+      "publishedResourceId": "milton-keynes-discovered-63fbfccd010e",
+      "publishedCommit": "8f37da904c695b903f2b0d2e5a1271739d730fc6",
+      "publishedOn": "2026-12-14"
     },
     {
       "id": "discovery-433516cc29b1728c5c0d",
-      "status": "proposed",
+      "status": "added",
       "firstSeen": "2026-12-14",
       "sourceCheckedOn": "2026-12-14",
       "resource": {
@@ -4971,11 +4977,14 @@
         "coverage"
       ],
       "evidence": "The current provider page establishes a defined east Surrey service, the community-navigation activity, the 18+ and GP-registration criteria and both professional and public access routes.",
-      "limitations": "The personalised service is not open to all Surrey residents, professional referral is required for one-to-one support, and the page does not guarantee referral acceptance, waiting time or the availability and cost of onward services."
+      "limitations": "The personalised service is not open to all Surrey residents, professional referral is required for one-to-one support, and the page does not guarantee referral acceptance, waiting time or the availability and cost of onward services.",
+      "publishedResourceId": "surrey-discovered-ff5c29bd84d3",
+      "publishedCommit": "8f37da904c695b903f2b0d2e5a1271739d730fc6",
+      "publishedOn": "2026-12-14"
     },
     {
       "id": "discovery-bb08f04af9f0289182e1",
-      "status": "proposed",
+      "status": "added",
       "firstSeen": "2026-12-14",
       "sourceCheckedOn": "2026-12-14",
       "resource": {
@@ -5015,7 +5024,10 @@
         "coverage"
       ],
       "evidence": "Current provider and NHS pages establish a Surrey-wide specialist service, its healthcare and practical support, public appointment route and self-referral option.",
-      "limitations": "Self-referral by telephone is stated for people aged 14 or over; referral arrangements for younger people should be confirmed. The centre requires an appointment and is not an emergency service."
+      "limitations": "Self-referral by telephone is stated for people aged 14 or over; referral arrangements for younger people should be confirmed. The centre requires an appointment and is not an emergency service.",
+      "publishedResourceId": "surrey-discovered-f665407ec150",
+      "publishedCommit": "8f37da904c695b903f2b0d2e5a1271739d730fc6",
+      "publishedOn": "2026-12-14"
     }
   ]
 }
