@@ -541,6 +541,255 @@
       ],
       "kind": "regular",
       "fingerprint": "3861e0ba30c0f218a93352242b5a45d9f03a2194ca1fd96e6abdb2023a8b146c"
+    },
+    {
+      "id": "brent-awrc",
+      "status": "no_change_found",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "phone",
+        "url",
+        "check"
+      ],
+      "summary": "AWRC identifies its specialist support for Black and minoritised women and girls experiencing abuse across London, from its base in Harlesden. It lists several languages. The centre’s published contact route and telephone match the listing.",
+      "sources": [
+        {
+          "url": "https://www.awrc.org.uk/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "AWRC identifies its specialist support for Black and minoritised women and girls experiencing abuse across London, from its base in Harlesden. It lists several languages."
+        },
+        {
+          "url": "https://www.awrc.org.uk/contact-us",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The centre’s published contact route and telephone match the listing."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "abe1156e6ed2a83ac5c9ccad8734da416febf9f4061611a13627fb08f65896a2"
+    },
+    {
+      "id": "camden-hopscotch",
+      "status": "no_change_found",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "phone",
+        "url"
+      ],
+      "summary": "The Women’s Centre contact section lists the same telephone number and a Camden address. The programme page confirms advocacy for women aged 18 and over affected by domestic abuse, with advice, mental health advocacy and employment support.",
+      "sources": [
+        {
+          "url": "https://hopscotchuk.org/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The Women’s Centre contact section lists the same telephone number and a Camden address."
+        },
+        {
+          "url": "https://hopscotchuk.org/womens-centre/domestic-abuse/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The programme page confirms advocacy for women aged 18 and over affected by domestic abuse, with advice, mental health advocacy and employment support."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "a85d08740fd92bf45cb4ca6ad2b21340080d08e1b55711e6dfaf5b675a6f9799"
+    },
+    {
+      "id": "ealing-southall-black-sisters",
+      "status": "no_change_found",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "summary": "Southall Black Sisters confirms advice and advocacy for women and girls affected by violence and services for people with immigration and public funds barriers. The helpline page confirms the listed phone and email route. Its main text and footer give different closing times; use the provider’s guidance and do not assert a single closing time.",
+      "sources": [
+        {
+          "url": "https://southallblacksisters.org.uk/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Southall Black Sisters confirms advice and advocacy for women and girls affected by violence and services for people with immigration and public funds barriers."
+        },
+        {
+          "url": "https://southallblacksisters.org.uk/our-services/domestic-abuse-helpline/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The helpline page confirms the listed phone and email route. Its main text and footer give different closing times; use the provider’s guidance and do not assert a single closing time."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "3a4603a041c3ef7eb1395c9b39847fe4e3c8cc117b968a2a5cb1a0ed1573b535"
+    },
+    {
+      "id": "galop",
+      "status": "changes_found",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "summary": "Galop’s homepage advertises the same reduced weekday hours as its main helpline page. It identifies the UK offer and says concerned friends, family and professionals can also call. The current temporary schedule lists weekdays 9:15am–4:30pm, with a 1–2pm break and weekends closed. The same page lists December and New Year exceptions and retains an older sentence about evening last calls. The phone matches.",
+      "sources": [
+        {
+          "url": "https://www.galop.org.uk/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Galop’s homepage advertises the same reduced weekday hours as its main helpline page. It identifies the UK offer and says concerned friends, family and professionals can also call."
+        },
+        {
+          "url": "https://www.galop.org.uk/helpline",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The current temporary schedule lists weekdays 9:15am–4:30pm, with a 1–2pm break and weekends closed. The same page lists December and New Year exceptions and retains an older sentence about evening last calls. The phone matches."
+        }
+      ],
+      "findings": [
+        {
+          "field": "check",
+          "currentValue": "Open Monday–Tuesday, 9:15am–8pm; Wednesday–Friday, 9:15am–4:30pm. Closed 1–2pm daily and at weekends.",
+          "proposedValue": "Temporary helpline hours: Monday to Friday, 9:15am–4:30pm, closed 1–2pm and at weekends. Check the Galop helpline page for festive hours and other exceptions before calling.",
+          "reason": "Galop is temporarily closing earlier on Mondays and Tuesdays. Its current schedule also gives festive exceptions.",
+          "sourceUrl": "https://www.galop.org.uk/helpline",
+          "evidence": "Both the provider homepage and the dedicated helpline page explicitly label 9:15am–4:30pm on weekdays as the current reduced schedule. An older evening last-call sentence remains on the page; the current schedule is separately labelled.",
+          "priority": "urgent"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "d7e2b13ce2860fd3132bcf12e38cbdf7a3972025b7acefa8616285de4f781db3"
+    },
+    {
+      "id": "harrow-domestic-abuse",
+      "status": "no_change_found",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "phone",
+        "url"
+      ],
+      "summary": "The council confirms the current Cranstoun contact, Harrow coverage and confidential emotional and practical advice for survivors and their children. Cranstoun confirms the Harrow service and describes its specialist support for people aged 16 and over, alongside routes for other needs.",
+      "sources": [
+        {
+          "url": "https://www.harrow.gov.uk/adult-social-care/violence-women-girls-domestic-abuse/3",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "The council confirms the current Cranstoun contact, Harrow coverage and confidential emotional and practical advice for survivors and their children."
+        },
+        {
+          "url": "https://cranstoun.org/help-and-advice/domestic-abuse/harrow-dass/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Cranstoun confirms the Harrow service and describes its specialist support for people aged 16 and over, alongside routes for other needs."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "5afc25a348645db887f80120adeb1b079970dda8fa2e1b08249ccec2f8969da4"
+    },
+    {
+      "id": "hillingdon-womens-centre",
+      "status": "no_change_found",
+      "checkedFields": [
+        "name",
+        "description",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "summary": "The provider confirms support with domestic abuse, the matching telephone contact, web form and caseworker appointments. The centre says it is open to women aged 18 or over. The extent of coverage outside Hillingdon was not specified on the pages read.",
+      "sources": [
+        {
+          "url": "https://hillingdonwomenscentre.org/getting-support/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The provider confirms support with domestic abuse, the matching telephone contact, web form and caseworker appointments."
+        },
+        {
+          "url": "https://hillingdonwomenscentre.org/what-we-do/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The centre says it is open to women aged 18 or over. The extent of coverage outside Hillingdon was not specified on the pages read."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "c4f0690a4560d666613d867677519770f90aec795df42b8ad53b75771b3baa60"
+    },
+    {
+      "id": "kensington-chelsea-angelou",
+      "status": "no_change_found",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "summary": "Angelou lists separate domestic abuse and sexual violence routes, free confidential support and the three boroughs. The domestic abuse phone matches. Advance confirms the partnership and the same three boroughs.",
+      "sources": [
+        {
+          "url": "https://www.angelou.org/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Angelou lists separate domestic abuse and sexual violence routes, free confidential support and the three boroughs. The domestic abuse phone matches."
+        },
+        {
+          "url": "https://www.advancecharity.org.uk/what-we-do/domestic-abuse-services/whole-vawg-services/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Advance confirms the partnership and the same three boroughs."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "ae9b97a8ded191e7aa5bd9011f438d320f82d616e17ca86aafb136eb397bc586"
+    },
+    {
+      "id": "mens-advice-line",
+      "status": "no_change_found",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "summary": "The provider confirms the matching freephone contact, confidential support for men and those supporting them, and explicitly welcomes trans and non-binary people who feel it fits their needs. Phone and webchat hours match the listing.",
+      "sources": [
+        {
+          "url": "https://mensadviceline.org.uk/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The provider confirms the matching freephone contact, confidential support for men and those supporting them, and explicitly welcomes trans and non-binary people who feel it fits their needs. Phone and webchat hours match the listing."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "04e0ddb5f656c34147ad247af3ecac86ba5d9efd743e5d2060b2805c6d8f71a4"
     }
   ]
 }

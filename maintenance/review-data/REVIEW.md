@@ -9,31 +9,13 @@ Automated source checks do not confirm availability. Evidence-backed factual upd
 
 ## Findings
 
-### Advance — Brent domestic abuse support — brent
-Field: **access**
-- Current: Phone the Brent team or use the provider’s referral information.
-- Suggested: You can refer yourself by phone or email to the Brent team. The provider’s website lists both options.
-- Why: Make the personal contact route clear for someone seeking support.
-- Evidence summary: The Brent section explicitly offers self-referral by phone or email and lists the same team number as the directory.
-- Source: <https://www.advancecharity.org.uk/what-we-do/domestic-abuse-services/where-we-work/>
-- First found: 2026-12-14; last seen: 2026-12-14.
-
-### Surrey and North East Hampshire mental health crisis line — surrey
-Field: **who**
-- Current: People in Surrey or North East Hampshire who need urgent mental health support.
-- Suggested: People of all ages in Surrey or North East Hampshire who need urgent mental health support.
-- Why: Clarify that the age limit on the accessible SMS route does not apply to the telephone service.
-- Evidence summary: The Trust explicitly says the free crisis helpline is for people of all ages in Surrey and North East Hampshire. Its separate SMS guidance remains unchanged.
-- Source: <https://www.sabp.nhs.uk/help>
-- First found: 2026-12-14; last seen: 2026-12-14.
-
-### Surrey and North East Hampshire Safe Havens — surrey
-Field: **access**
-- Current: Use the NHS page to find walk-in locations in Epsom, Guildford, Redhill, Woking or Aldershot, or the virtual service.
-- Suggested: You can walk in for free without a referral or appointment in Epsom, Guildford, Redhill, Woking or Aldershot. If you cannot visit in person, use the NHS page to join by video. You need a camera and Chrome or Safari.
-- Why: Explain how to access free support in person and what is needed to join online.
-- Evidence summary: The NHS lists free support, no referral or booking, five walk-in locations and local video links for people unable to attend. It specifies a camera and either Chrome or Safari.
-- Source: <https://www.sabp.nhs.uk/our-services/mental-health/safe-havens>
+### Galop LGBT+ abuse support — wider-support
+Field: **check** · **Priority review**
+- Current: Open Monday–Tuesday, 9:15am–8pm; Wednesday–Friday, 9:15am–4:30pm. Closed 1–2pm daily and at weekends.
+- Suggested: Temporary helpline hours: Monday to Friday, 9:15am–4:30pm, closed 1–2pm and at weekends. Check the Galop helpline page for festive hours and other exceptions before calling.
+- Why: Galop is temporarily closing earlier on Mondays and Tuesdays. Its current schedule also gives festive exceptions.
+- Evidence summary: Both the provider homepage and the dedicated helpline page explicitly label 9:15am–4:30pm on weekdays as the current reduced schedule. An older evening last-call sentence remains on the page; the current schedule is separately labelled.
+- Source: <https://www.galop.org.uk/helpline>
 - First found: 2026-12-14; last seen: 2026-12-14.
 
 
