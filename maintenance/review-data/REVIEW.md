@@ -9,49 +9,13 @@ Automated source checks do not confirm availability. Evidence-backed factual upd
 
 ## Findings
 
-### Camden: housing help when leaving hospital — camden
+### Kensington & Chelsea Housing Solutions — kensington-chelsea
 Field: **access**
-- Current: Tell the hospital discharge team early, or use the housing assistance referral form on the page.
-- Suggested: Tell the hospital discharge team early. You can also use Camden’s housing assistance referral form. If you cannot go online, contact the council for help. You do not need to wait until you have all your documents.
-- Why: Help people ask for support promptly, even if they cannot complete an online form or gather documents straight away.
-- Evidence summary: Camden advises people without online access to contact the council, and says to get in touch even if documents cannot be found straight away.
-- Source: <https://www.camden.gov.uk/leaving-hospital-and-at-risk-of-being-homeless>
-- First found: 2026-12-14; last seen: 2026-12-14.
-
-### Ealing Law Centre — ealing
-Field: **access**
-- Current: Call the centre or use its website contact information to ask about an appointment.
-- Suggested: For housing advice, complete the contact form on the centre’s housing page or visit its offices to fill it in. For other enquiries, call the centre or use its website contact details.
-- Why: Direct people to the housing team’s stated enquiry route without promising an appointment.
-- Evidence summary: The housing page asks people to complete a form online or by visiting the office and notes that the team can take only a limited number of cases.
-- Source: <https://ealinglawcentre.org.uk/housing/>
-- First found: 2026-12-14; last seen: 2026-12-14.
-
-### FirmFoundation — Harrow food and shower drop-in — harrow
-Field: **check**
-- Current: Confirm current opening times and any charges before travelling. This is a drop-in support route, not a promise of a shelter bed.
-- Suggested: Drop in on Monday or Friday, 1pm to 4pm, or Wednesday, 10am to 1pm. Check for changes and ask about any charges before travelling. A visit does not guarantee a shelter bed.
-- Why: Include the provider’s published hours for the food and shower drop-in.
-- Evidence summary: The drop-in page lists Monday and Friday from 1pm to 4pm and Wednesday from 10am to 1pm at the Welldon Centre.
-- Source: <https://firmfoundation.org.uk/how-to-get-referred/>
-- First found: 2026-12-14; last seen: 2026-12-14.
-
-### Harrow — help if you may lose your home — harrow
-Field: **access**
-- Current: Complete the homeless enquiry form or contact the council assessment team.
-- Suggested: Complete the homeless enquiry form or contact the assessment team. If you are homeless today or need urgent help, call the team. The phone line is open Monday to Friday, 9am to 5pm. Outside these hours, emergency calls go to Emergency Social Services.
-- Why: Distinguish the urgent phone route from the routine enquiry form.
-- Evidence summary: Harrow’s assessment team section directs urgent enquiries and people who are homeless now to the phone line. It gives weekday business hours of 9am to 5pm and confirms diversion of urgent calls outside those hours.
-- Source: <https://www.harrow.gov.uk/housing-property/homelessness>
-- First found: 2026-12-14; last seen: 2026-12-14.
-
-### Mary Ward Legal Centre — camden
-Field: **access**
-- Current: For housing, use the online form on Monday. If you cannot complete it, call Monday or Wednesday, 10am–noon; help filling it in is available on Monday only. For debt or benefits, use the separate contact instructions on the homepage.
-- Suggested: For housing, use the online form on Monday. If you cannot complete it, call Monday or Wednesday, 10am to noon. Help filling it in is available on Monday only. For debt, use the separate debt number or enquiry form on the homepage. For welfare benefits, call and leave a message.
-- Why: Make clear that the debt line is different and explain the welfare benefits message service.
-- Evidence summary: The homepage lists a separate debt advice number and form. For welfare benefits it asks callers to leave a message on the number also given for housing. It confirms the Monday form and Monday and Wednesday housing phone hours.
-- Source: <https://www.marywardlegal.org.uk/>
+- Current: Use the council Housing Hub contact details or visit the Customer Service Centre.
+- Suggested: Call or email the Housing Solutions Team first. You can also visit the Customer Service Centre Monday to Friday, 9am to 5pm, except bank holidays.
+- Why: Explain how the council recommends making contact and when people can visit.
+- Evidence summary: The council asks people to phone or email first, and lists visits from 9am to 5pm Monday to Friday with bank holidays excluded.
+- Source: <https://www.rbkc.gov.uk/housing-solutions-team>
 - First found: 2026-12-14; last seen: 2026-12-14.
 
 ### Mary Ward Legal Centre — camden
@@ -63,13 +27,13 @@ Field: **check**
 - Source: <https://www.marywardlegal.org.uk/legal-advice/general-legal-advice/>
 - First found: 2026-12-14; last seen: 2026-12-14.
 
-### New Horizon Youth Centre — camden
+### Milton Keynes Housing Solutions — milton-keynes
 Field: **access**
-- Current: If you are aged 16 to 24 and facing homelessness in London, you can come to the day centre in the morning or use the self-referral route on its Get Help page.
-- Suggested: If you are aged 16 to 24 and facing homelessness in London, you can drop in Monday to Friday, 10am to 1.15pm. If you cannot visit, see the self-referral options on the Get Help page.
-- Why: Give the published drop-in hours so people can plan a visit.
-- Evidence summary: New Horizon lists the morning drop-in as Monday to Friday, 10am to 1.15pm. Afternoons are for appointments, workshops and activities. Its Get Help page includes self-referral information.
-- Source: <https://nhyouthcentre.org.uk/young-person/get-help/>
+- Current: Use the council housing advice page and online advice tool, or contact Housing Solutions.
+- Suggested: Use the online housing advice tool or call Housing Solutions. The phone line is open Monday to Friday, 9am to 5pm, except Wednesday when it opens at 10.30am. For emergencies outside these hours, see “How housing solutions can help you” on the council website.
+- Why: Show the different Wednesday opening time and where to find the emergency contact.
+- Evidence summary: The council lists 9am to 5pm on Monday, Tuesday, Thursday and Friday, 10.30am to 5pm on Wednesday, and a separate out-of-hours emergency contact.
+- Source: <https://www.milton-keynes.gov.uk/housing/housing-solutions-and-homelessness-advice/how-housing-solutions-can-help-you>
 - First found: 2026-12-14; last seen: 2026-12-14.
 
 ### New Horizon Youth Centre — camden
@@ -88,6 +52,69 @@ Field: **check**
 - Why: Manual review only: the referral page gives no year for its holiday closure. Confirm which winter it covers before publishing any seasonal change.
 - Evidence summary: The notice mentions 23 December to 2 January and a response by 6 January, with no year attached. The footer copyright does not date this notice.
 - Source: <https://saassbmk.org.uk/make-a-referral/>
+- First found: 2026-12-14; last seen: 2026-12-14.
+
+### The Shelter MK — milton-keynes
+Field: **access**
+- Current: Use the Get Help form to refer yourself or another person, or call the team.
+- Suggested: Call or email The Shelter MK to refer yourself or ask about someone else. If you have nowhere to sleep tonight, see “Nowhere to sleep tonight?” on its Get Help page.
+- Why: Use the contact methods the provider gives for referrals and distinguish them from same-night help.
+- Evidence summary: The Get Help page directs people to phone or email for self-referrals and for help with someone else. It has a separate section on emergency options for tonight.
+- Source: <https://thesheltermk.org/get-help/>
+- First found: 2026-12-14; last seen: 2026-12-14.
+
+### The Shelter MK — milton-keynes
+Field: **check**
+- Current: A referral does not guarantee a bed. Ask about suitability, availability and any accommodation costs.
+- Suggested: This is not an emergency night shelter. The team assesses everyone before a stay and aims to respond to enquiries within two working days. A referral does not guarantee a bed. Ask about any accommodation costs.
+- Why: Make clear that a referral is not a way to secure an emergency bed for tonight.
+- Evidence summary: The provider says people cannot simply turn up for emergency shelter. All guests are assessed and its response target is two working days, not a guaranteed placement.
+- Source: <https://thesheltermk.org/faq/>
+- First found: 2026-12-14; last seen: 2026-12-14.
+
+### Trinity Homeless Projects — hillingdon
+Field: **who**
+- Current: People who are homeless or at risk of homelessness in Hillingdon or Slough.
+- Suggested: People who are homeless or at risk of homelessness in Hillingdon or Slough. Trinity’s shared supported housing is for single people over 18.
+- Why: Specify the criteria for shared supported housing without applying them to emergency accommodation.
+- Evidence summary: Trinity describes shared housing in Hillingdon and Slough. Its housing FAQ specifies single people over 18.
+- Source: <https://www.wearetrinity.org.uk/shared-supported-housing/>
+- First found: 2026-12-14; last seen: 2026-12-14.
+
+### Trinity Homeless Projects — hillingdon
+Field: **access**
+- Current: Call or email the team through the Get Help Now page.
+- Suggested: For shared supported housing, call or email Trinity using the Get Help Now page. For emergency accommodation at Olympic House in Hillingdon, referrals go through the local council.
+- Why: Distinguish a direct housing enquiry from the council referral route for Olympic House.
+- Evidence summary: Trinity states that referrals to Olympic House are made through the local authority. Its Get Help Now page lists direct telephone and email contact for shared housing.
+- Source: <https://www.wearetrinity.org.uk/rough-sleeping/>
+- First found: 2026-12-14; last seen: 2026-12-14.
+
+### Trinity Homeless Projects — hillingdon
+Field: **check**
+- Current: Ask about assessment, referrals and vacancies. Contacting the charity does not guarantee an immediate place to stay.
+- Suggested: Shared supported housing has rent and a weekly service charge. Ask Trinity about costs and vacancies. Contacting the charity does not guarantee a place to stay.
+- Why: Make the stated costs of shared supported housing visible without estimating the amount or assuming benefit entitlement.
+- Evidence summary: Trinity describes rent for supported accommodation and states that residents pay a weekly service charge.
+- Source: <https://www.wearetrinity.org.uk/shared-supported-housing/>
+- First found: 2026-12-14; last seen: 2026-12-14.
+
+### UnityMK — milton-keynes
+Field: **access**
+- Current: Email welfare@unitymk.org or visit Unity Park Station, 401 Elder Gate, MK9 1LR, during welfare opening hours.
+- Suggested: Email welfare@unitymk.org or visit Unity Park Station, 401 Elder Gate, MK9 1LR, during welfare opening hours. If you are sleeping rough or homeless, you can also come for breakfast, showers and laundry Monday to Friday, 8am to 9.30am.
+- Why: Distinguish the breakfast service from the later welfare drop-in.
+- Evidence summary: The Need Help page states that the weekday breakfast service runs from 8am to 9.30am for people sleeping rough or homeless and includes showers and laundry.
+- Source: <https://www.unitymk.org/need-help>
+- First found: 2026-12-14; last seen: 2026-12-14.
+
+### UnityMK — milton-keynes
+Field: **check**
+- Current: Welfare drop-in: Monday–Thursday 10am–12.30pm; Friday 11am–12.30pm. Night shelters are seasonal; contact the team about access.
+- Suggested: Welfare drop-in: Monday–Thursday 10am–12.30pm; Friday 11am–12.30pm. Check Christmas and New Year bank holiday arrangements before travelling. Night shelters are seasonal; contact the team about access.
+- Why: Manual review only: confirm which year the Christmas and New Year bank holiday notice covers before publishing seasonal restrictions.
+- Evidence summary: The centre page lists crisis support for people sleeping rough or homeless from 8am to 10.30am on Christmas and New Year bank holidays without specifying a year. Do not assume these times apply this winter.
+- Source: <https://www.unitymk.org/ups-welfare-centre>
 - First found: 2026-12-14; last seen: 2026-12-14.
 
 
