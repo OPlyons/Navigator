@@ -885,15 +885,38 @@
         }
       ],
       "sourceUrls": [
-        "https://www.ceacard.co.uk/"
+        "https://www.ceacard.co.uk/",
+        "https://www.ceacard.co.uk/eligibility",
+        "https://www.ceacard.co.uk/apply"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-15",
+      "nextEligibleCheck": "2027-01-05",
+      "dueOn": "2027-01-12",
+      "lastAttempt": "2026-12-15",
+      "lastOutcome": "source_confirmed",
+      "evidence": "The official scheme confirms a free companion ticket with the applicable full-price ticket at participating cinemas. The minimum age is five. Applications need proof of eligibility, a photograph and £6.50.",
+      "attempts": [
+        {
+          "day": "2026-12-15",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://www.ceacard.co.uk/",
+            "https://www.ceacard.co.uk/eligibility",
+            "https://www.ceacard.co.uk/apply"
+          ],
+          "evidence": "The official scheme confirms a free companion ticket with the applicable full-price ticket at participating cinemas. The minimum age is five. Applications need proof of eligibility, a photograph and £6.50.",
+          "finding": {
+            "field": "description",
+            "currentValue": "Learn how a disabled cinemagoer can apply for a card for a companion ticket at participating cinemas.",
+            "proposedValue": "Disabled people aged 5 or over who need someone with them at the cinema can apply for a £6.50 card. At participating cinemas, a companion goes free when the cardholder buys the qualifying full-price ticket.",
+            "sourceUrls": [
+              "https://www.ceacard.co.uk/",
+              "https://www.ceacard.co.uk/eligibility",
+              "https://www.ceacard.co.uk/apply"
+            ]
+          }
+        }
+      ]
     },
     "2CP3t676": {
       "title": "Autistic Parents UK",
@@ -909,13 +932,30 @@
       "sourceUrls": [
         "https://www.autisticparentsuk.org/"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-15",
+      "nextEligibleCheck": "2027-01-05",
+      "dueOn": "2027-01-12",
+      "lastAttempt": "2026-12-15",
+      "lastOutcome": "source_confirmed",
+      "evidence": "The charity confirms peer support for autistic parents through online groups and individual peer support, alongside parenting resources. Availability was not checked.",
+      "attempts": [
+        {
+          "day": "2026-12-15",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://www.autisticparentsuk.org/"
+          ],
+          "evidence": "The charity confirms peer support for autistic parents through online groups and individual peer support, alongside parenting resources. Availability was not checked.",
+          "finding": {
+            "field": "description",
+            "currentValue": "Peer support and resources for parents who are themselves autistic.",
+            "proposedValue": "Autistic parents can find online groups, one-to-one peer support and parenting resources from this autistic-led charity.",
+            "sourceUrls": [
+              "https://www.autisticparentsuk.org/"
+            ]
+          }
+        }
+      ]
     },
     "2QekLkVU": {
       "title": "UCL autism and education research events",
@@ -931,13 +971,22 @@
       "sourceUrls": [
         "https://www.ucl.ac.uk/ioe/departments-and-centres/centre-research-autism-and-education/centre-research-autism-and-education-crae-events"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-15",
+      "nextEligibleCheck": "2027-01-05",
+      "dueOn": "2027-01-12",
+      "lastAttempt": "2026-12-15",
+      "lastOutcome": "source_confirmed",
+      "evidence": "UCL’s Centre for Research in Autism and Education maintains an events search. Its upcoming events feed showed no items when read. The link is for checking dates, not a claim that an event is open.",
+      "attempts": [
+        {
+          "day": "2026-12-15",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://www.ucl.ac.uk/ioe/departments-and-centres/centre-research-autism-and-education/centre-research-autism-and-education-crae-events"
+          ],
+          "evidence": "UCL’s Centre for Research in Autism and Education maintains an events search. Its upcoming events feed showed no items when read. The link is for checking dates, not a claim that an event is open."
+        }
+      ]
     },
     "2Tr6sl4P": {
       "title": "Scope guide to adjustments at college and university",
@@ -7206,12 +7255,12 @@
     "asOf": "2026-12-15",
     "total": 293,
     "sourceChecksOverdue": 0,
-    "eligibleRemaining": 280,
+    "eligibleRemaining": 277,
     "firstDueOn": "2026-12-22",
-    "remainingDueByFirstDeadline": 281,
-    "remainingCapacityByFirstDeadline": 132,
+    "remainingDueByFirstDeadline": 278,
+    "remainingCapacityByFirstDeadline": 129,
     "minimumShortfallByFirstDeadline": 149,
     "capacitySufficient": false,
-    "note": "292 resources shared the 24 November baseline. At most 144 checks are possible from 15 to 22 December inclusive. Of 12 attempts so far, 11 were confirmed. One remains due for retry on 16 December. Further failed attempts may reduce coverage."
+    "note": "292 resources shared the 24 November baseline. At most 144 checks are possible from 15 to 22 December inclusive. Of 15 attempts so far, 14 were confirmed. One remains due for retry on 16 December. Further failed attempts may reduce coverage."
   }
 }

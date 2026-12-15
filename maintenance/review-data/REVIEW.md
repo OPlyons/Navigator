@@ -1,22 +1,13 @@
 # Directory review queue
 
-Updated: 2026-12-15. 988 of 988 listings attempted in the last 28 days.
-986 listings had provider or official source content read in that period.
+Updated: 2026-12-15. 991 of 991 listings attempted in the last 28 days.
+989 listings had provider or official source content read in that period.
 Last recorded run: 2026-12-15.
 2 listings are overdue for a source check. Routine capacity: 1344 per 28 days.
 
 Automated source checks do not confirm availability. Evidence-backed factual updates and actual source-check dates are published through the normal quality checks; ambiguous findings stay here.
 
 ## Findings
-
-### Brent Foodbank — brent
-Field: **check** · **Priority review**
-- Current: A voucher is issued after discussing your situation. Get the code before collecting and check the current centre and times.
-- Suggested: Get a voucher code before collecting. Each code is for one visit. Christmas 2026: Kingsbury’s last session is 16 December and it reopens on 6 January. Neasden has an extra session on 23 December, 12.30pm–3pm, then reopens on 5 January. Check the centre and times before travelling.
-- Why: The normal timetable would send people to closed centres during Christmas.
-- Evidence summary: The locations notice specifies the last Kingsbury session, the extra Neasden session and both January reopening dates. The dated outreach timetable confirms the December changes. The voucher page confirms one code per visit.
-- Source: <https://brent.foodbank.org.uk/locations/>
-- First found: 2026-12-15; last seen: 2026-12-15.
 
 ### Centrepoint — housing help for ages 16–25 — wider-support
 Field: **check** · **Priority review**
@@ -27,13 +18,76 @@ Field: **check** · **Priority review**
 - Source: <https://centrepoint.org.uk/do-you-need-help/i-need-help-now/speak-someone>
 - First found: 2026-12-15; last seen: 2026-12-15.
 
-### Finchley Foodbank — barnet
+### Ealing Foodbank — ealing
+Field: **access** · **Priority review**
+- Current: Contact an Ealing Community Hub or call Ealing Advice Service on 020 8579 8429 to discuss food support. The foodbank website lists organisations that can issue vouchers.
+- Suggested: If this is your first ever visit to a foodbank, ask Ealing Foodbank whether you can come without a voucher. For a voucher, contact an Ealing Community Hub or, if you use Ealing Advice Service, call 020 8579 8429.
+- Why: Hold for review: the provider’s two visitor guides describe a first-visit route without a voucher, while its locations guidance says a voucher is always needed. Do not promise this exception.
+- Evidence summary: The voucher page names the hub and advice service, limits the latter’s vouchers to clients and says the first visit to a foodbank is exempt. The locations page conflicts.
+- Source: <https://ealing.foodbank.org.uk/get-help/extra-help-and-foodbank-vouchers/>
+- First found: 2026-12-15; last seen: 2026-12-15.
+
+### Hounslow FoodBox — emergency food parcels — hounslow
+Field: **check** · **Priority review**
+- Current: You cannot refer yourself. Wait for FoodBox to confirm your parcel before travelling to collect it.
+- Suggested: You cannot refer yourself. You need a new voucher for each parcel, with up to eight referrals in 12 months. Wait for FoodBox to confirm your parcel is ready. If you get a text, collect within five days of the text or you’ll need a new voucher. Bring your five-digit collection number.
+- Why: Make the referral limit and time to collect clear so people do not lose their parcel.
+- Evidence summary: The provider specifies a new voucher for each parcel, a maximum of eight referrals in 12 months, and return to stock after the five-day text window. It requires the collection number.
+- Source: <https://hounslowfoodbox.org.uk/need-support/>
+- First found: 2026-12-15; last seen: 2026-12-15.
+
+### Ealing Foodbank — ealing
+Field: **who**
+- Current: People in Ealing experiencing financial hardship.
+- Suggested: Ealing residents who don’t have enough food for the week and have no money left to buy more.
+- Why: Clarify the foodbank’s stated area and circumstances.
+- Evidence summary: The provider directs residents of other boroughs to their local services and describes a food shortfall for the week and no funds for food.
+- Source: <https://ealing.foodbank.org.uk/get-help/extra-help-and-foodbank-vouchers/>
+- First found: 2026-12-15; last seen: 2026-12-15.
+
+### Ealing Foodbank — ealing
 Field: **check**
-- Current: Bring recent proof of address for each adult over 18 you are collecting for. If you do not have it for the first visit, the foodbank says to bring it next time. Check the provider page for what to bring for a baby under one.
-- Suggested: Bring proof of address dated within the last three months for each adult over 18 you collect for. For a baby under one, bring an official document showing their name, date of birth and address. If evidence is missing on your first visit, bring it next time. The foodbank says it cannot continue support after three visits without it.
-- Why: Give the evidence deadline and the documents needed for babies so people can prepare before travelling.
-- Evidence summary: The registration instructions specify the three-month limit, the details required for infants and the three-visit limit if evidence is missing.
-- Source: <https://www.finchleyfoodbank.org.uk/get-help>
+- Current: A voucher is needed. Agencies generally issue vouchers to people they are supporting, after discussing their situation. Check the current collection session.
+- Suggested: Most visitors need a voucher. If you’ve never used a foodbank before, call Ealing Foodbank before travelling without one, as its guidance differs between pages. Check your centre’s holiday times before setting out.
+- Why: Avoid a blanket requirement or a guarantee of admission. The visiting and voucher guides differ from the locations page, which also lists holiday changes.
+- Evidence summary: The locations page requires a voucher and lists venue-specific holiday arrangements. Both visitor guides describe an exception for first-time visitors.
+- Source: <https://ealing.foodbank.org.uk/locations/>
+- First found: 2026-12-15; last seen: 2026-12-15.
+
+### Hammersmith and Fulham Foodbank — getting a food parcel — hammersmith-fulham
+Field: **who**
+- Current: People in or around Hammersmith and Fulham who need emergency food.
+- Suggested: People in Hammersmith and Fulham who need emergency food and have a referral. If you live outside the borough, check with the foodbank before travelling.
+- Why: Distinguish the collection instructions from the wider area mentioned in the charity’s aims without assuming exclusions.
+- Evidence summary: The foodbank names borough residents with a referral for collection. Its wider mission statement does not confirm access for other residents.
+- Source: <https://hammersmithfulham.foodbank.org.uk/locations/>
+- First found: 2026-12-15; last seen: 2026-12-15.
+
+### Hammersmith and Fulham Foodbank — getting a food parcel — hammersmith-fulham
+Field: **check**
+- Current: The agency decides whether to issue a voucher. Take your referral to a collection centre and check its opening times first.
+- Suggested: The agency decides whether to issue a voucher. Check collection times and bring your referral. Someone else can collect for you. If health problems stop you attending and no one can collect, ask your referral agency about delivery. This is a last resort.
+- Why: Explain alternatives when someone cannot get to the collection point.
+- Evidence summary: The FAQ allows collection by another person. It directs people with health barriers and no one to collect to ask their referral agency about limited delivery.
+- Source: <https://hammersmithfulham.foodbank.org.uk/get-help/faq/>
+- First found: 2026-12-15; last seen: 2026-12-15.
+
+### Hammersmith and Fulham Foodbank — getting a food parcel — hammersmith-fulham
+Field: **coverage**
+- Current: Hammersmith and Fulham and the surrounding area.
+- Suggested: Collection centres in Hammersmith and Fulham. Check with the foodbank if you live outside the borough.
+- Why: The wider charitable aim does not establish who can collect a parcel. Describe where the centres are without promising out-of-area access.
+- Evidence summary: The provider’s locations page identifies collection points within the borough serving referred borough residents.
+- Source: <https://hammersmithfulham.foodbank.org.uk/locations/>
+- First found: 2026-12-15; last seen: 2026-12-15.
+
+### Hillingdon Foodbank — hillingdon
+Field: **check**
+- Current: Take the voucher code to a listed collection session. The office and sorting warehouse do not issue or accept vouchers.
+- Suggested: Take your voucher number to a collection session and tell volunteers about dietary needs. The office and sorting centre cannot handle vouchers. Delivery is only considered in exceptional circumstances if you are too unwell to attend. Distance alone is not a reason for delivery.
+- Why: Help people who cannot attend understand the limits on delivery and avoid a trip to the warehouse.
+- Evidence summary: The provider limits delivery to exceptional cases where health prevents attendance and excludes distance alone. Its collection guide asks for the voucher number and discusses dietary needs.
+- Source: <https://hillingdon.foodbank.org.uk/locations/>
 - First found: 2026-12-15; last seen: 2026-12-15.
 
 ### Mary Ward Legal Centre — camden
@@ -62,51 +116,6 @@ Field: **check**
 - Evidence summary: The notice mentions 23 December to 2 January and a response by 6 January, with no year attached. The footer copyright does not date this notice.
 - Source: <https://saassbmk.org.uk/make-a-referral/>
 - First found: 2026-12-14; last seen: 2026-12-14.
-
-### Stonewall Housing — LGBTQ+ housing advice — wider-support
-Field: **who**
-- Current: LGBTQ+ people in the UK who are homeless or at risk of homelessness.
-- Suggested: LGBTQ+ people of any age living in the UK who need housing advice, including people facing homelessness or living somewhere unsafe.
-- Why: The previous description limits the advice offer to homelessness or risk of homelessness.
-- Evidence summary: Stonewall Housing explicitly offers nationwide housing advice at every age and includes unsafe living conditions and housing benefit issues.
-- Source: <https://stonewallhousing.org/gethelp/>
-- First found: 2026-12-15; last seen: 2026-12-15.
-
-### Stonewall Housing — LGBTQ+ housing advice — wider-support
-Field: **access**
-- Current: Call the housing advice line or complete the Get Help form on the provider’s website.
-- Suggested: Use the Self Referral Form for the quickest response. You can also call the housing advice line on weekdays from 10am to 1pm or use live chat on weekdays from 2pm to 5pm.
-- Why: Identify the public form and the different times for phone and chat.
-- Evidence summary: The provider distinguishes self-referral from agency referral and gives separate weekday hours for advice calls and chat.
-- Source: <https://stonewallhousing.org/gethelp/>
-- First found: 2026-12-15; last seen: 2026-12-15.
-
-### Stonewall Housing — LGBTQ+ housing advice — wider-support
-Field: **check**
-- Current: Free and confidential advice. Check current opening times. Advice is not a guarantee of an available home or emergency accommodation.
-- Suggested: Advice is free and confidential. Stonewall Housing cannot provide or arrange emergency accommodation.
-- Why: Make clear that the advice service cannot secure emergency accommodation.
-- Evidence summary: The provider states that it does not provide or have access to emergency accommodation.
-- Source: <https://stonewallhousing.org/gethelp/>
-- First found: 2026-12-15; last seen: 2026-12-15.
-
-### Sufra — community kitchens — brent
-Field: **access**
-- Current: Come along without booking; see the current venue timetable.
-- Suggested: No booking needed. New Horizons Centre: Monday to Wednesday, 6pm–8pm. Ark Elvin Academy: Wednesday, 6pm–8pm in term time only. Laurence’s Larder: Thursday, noon–2pm. Check the timetable before travelling.
-- Why: Distinguish the term-time session from the other weekly kitchens.
-- Evidence summary: The provider lists the regular service hours for all three kitchens and marks only Ark Elvin Academy as term time.
-- Source: <https://www.sufra-nwlondon.org.uk/our-services/community-kitchen/>
-- First found: 2026-12-15; last seen: 2026-12-15.
-
-### Sufra — emergency food and toiletries — brent
-Field: **check**
-- Current: Food Bank support needs a referral. Tell the adviser about dietary needs and cooking facilities; check session times before travelling.
-- Suggested: A referral is needed. Tell the adviser about dietary needs and cooking facilities. If an agency referred you and you have already had six parcels in the past year, contact Brent Hubs about a further assessment. If you cannot get to a hub, ask for a callback. Check session times before travelling.
-- Why: Explain how to seek further help without promising a new parcel or assuming everyone can attend in person.
-- Evidence summary: Sufra directs people referred by an agency who have had six parcels in the last year to Brent Hubs for assessment. People unable to get there can request a callback.
-- Source: <https://www.sufra-nwlondon.org.uk/get-help/get-a-food-parcel/>
-- First found: 2026-12-15; last seen: 2026-12-15.
 
 ### UnityMK — milton-keynes
 Field: **check**
