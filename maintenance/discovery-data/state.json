@@ -5082,7 +5082,7 @@
     },
     {
       "id": "discovery-32a5aff22ab068202dd2",
-      "status": "proposed",
+      "status": "added",
       "firstSeen": "2026-12-15",
       "sourceCheckedOn": "2026-12-15",
       "resource": {
@@ -5116,11 +5116,14 @@
         "coverage"
       ],
       "evidence": "Barnet Council's current service page establishes the local domestic-abuse service, resident and age criteria, safety and practical support, and a public self-referral route.",
-      "limitations": "Current capacity, waiting or response times, accessibility arrangements and the support offered after assessment are not published. No particular housing, legal or financial outcome is guaranteed."
+      "limitations": "Current capacity, waiting or response times, accessibility arrangements and the support offered after assessment are not published. No particular housing, legal or financial outcome is guaranteed.",
+      "publishedResourceId": "barnet-discovered-bbd71cc07ab5",
+      "publishedCommit": "ba376aa05c004ce1f5ab20fe98daa0f4678e1216",
+      "publishedOn": "2026-12-15"
     },
     {
       "id": "discovery-2e9ff0abda191a44964d",
-      "status": "proposed",
+      "status": "added",
       "firstSeen": "2026-12-15",
       "sourceCheckedOn": "2026-12-15",
       "resource": {
@@ -5160,11 +5163,14 @@
         "coverage"
       ],
       "evidence": "Current provider and council pages establish a Barnet-specific adult crisis-prevention service, its assessment and follow-up activity, appointment-only access and public referral route.",
-      "limitations": "Suitability is assessed and support is not guaranteed. Current capacity, waiting time, accessibility and cost information are not published. Crisis contact numbers have deliberately not been copied into this proposal and should be checked by a person if later needed."
+      "limitations": "Suitability is assessed and support is not guaranteed. Current capacity, waiting time, accessibility and cost information are not published. Crisis contact numbers have deliberately not been copied into this proposal and should be checked by a person if later needed.",
+      "publishedResourceId": "barnet-discovered-00096080f17e",
+      "publishedCommit": "ba376aa05c004ce1f5ab20fe98daa0f4678e1216",
+      "publishedOn": "2026-12-15"
     },
     {
       "id": "discovery-8805017d7dd5bfe3f977",
-      "status": "proposed",
+      "status": "added",
       "firstSeen": "2026-12-15",
       "sourceCheckedOn": "2026-12-15",
       "resource": {
@@ -5204,7 +5210,10 @@
         "coverage"
       ],
       "evidence": "The provider and council identify POhWER as Barnet's independent advocacy route and confirm the advocacy types, local coverage and public referral forms.",
-      "limitations": "Detailed eligibility and who can refer differ between advocacy types. Current capacity, waiting times and accessibility arrangements are not stated on the overview pages."
+      "limitations": "Detailed eligibility and who can refer differ between advocacy types. Current capacity, waiting times and accessibility arrangements are not stated on the overview pages.",
+      "publishedResourceId": "barnet-discovered-17cc3d38471b",
+      "publishedCommit": "ba376aa05c004ce1f5ab20fe98daa0f4678e1216",
+      "publishedOn": "2026-12-15"
     }
   ]
 }
