@@ -9,6 +9,15 @@ Automated source checks do not confirm availability. Evidence-backed factual upd
 
 ## Findings
 
+### Brent Foodbank — brent
+Field: **check** · **Priority review**
+- Current: A voucher is issued after discussing your situation. Get the code before collecting and check the current centre and times.
+- Suggested: Get a voucher code before collecting. Each code is for one visit. Christmas 2026: Kingsbury’s last session is 16 December and it reopens on 6 January. Neasden has an extra session on 23 December, 12.30pm–3pm, then reopens on 5 January. Check the centre and times before travelling.
+- Why: The normal timetable would send people to closed centres during Christmas.
+- Evidence summary: The locations notice specifies the last Kingsbury session, the extra Neasden session and both January reopening dates. The dated outreach timetable confirms the December changes. The voucher page confirms one code per visit.
+- Source: <https://brent.foodbank.org.uk/locations/>
+- First found: 2026-12-15; last seen: 2026-12-15.
+
 ### Centrepoint — housing help for ages 16–25 — wider-support
 Field: **check** · **Priority review**
 - Current: The helpline normally opens Monday–Friday, 9am–5pm. Centrepoint accommodation needs a council referral and is not arranged directly through the helpline.
@@ -18,31 +27,13 @@ Field: **check** · **Priority review**
 - Source: <https://centrepoint.org.uk/do-you-need-help/i-need-help-now/speak-someone>
 - First found: 2026-12-15; last seen: 2026-12-15.
 
-### Homeless England — hostels, day centres and local help — wider-support
-Field: **access**
-- Current: Search by location and select a service type on Homeless Link’s directory. Contact the listed service to ask how to access it.
-- Suggested: Search by area and service type, then check how to access the service. If you are facing homelessness, Homeless Link suggests contacting your council’s housing service first in most cases. It may be listed as Housing Options.
-- Why: Help people recognise the council service in the directory without treating it as a compulsory referral route.
-- Evidence summary: Homeless Link recommends the council’s housing service for most people facing homelessness and gives Housing Options as an alternative name.
-- Source: <https://homeless.org.uk/homeless-england/>
-- First found: 2026-12-15; last seen: 2026-12-15.
-
-### Housing Loss Prevention Advice Service — wider-support
-Field: **access**
-- Current: Use the government page to find a local housing legal adviser by postcode. Contact them as soon as you receive the notice.
-- Suggested: Use the postcode search on GOV.UK to find a housing legal adviser as soon as you receive written notice. If you have a possession hearing, arrive at least 30 minutes early and ask the court usher for the housing adviser.
-- Why: Include the route to same-day advice for someone already due in court.
-- Evidence summary: The official guidance advises arriving at least 30 minutes before the hearing and speaking to the usher to find the housing adviser.
-- Source: <https://www.gov.uk/guidance/legal-aid-for-possession-proceedings>
-- First found: 2026-12-15; last seen: 2026-12-15.
-
-### HousingCare — retirement and sheltered housing finder — wider-support
-Field: **access**
-- Current: Search the directory or choose an area, then contact a housing provider to ask about its application route.
-- Suggested: Browse by area or use Advanced Search to enter a postcode and filter by housing type, rent, ownership or shared ownership. Contact the provider to ask how to apply.
-- Why: Show people how to narrow the search to the housing arrangement they need.
-- Evidence summary: The advanced search provides postcode, housing type and tenure controls, including rent and shared ownership.
-- Source: <https://housingcare.org/housing-care/search>
+### Finchley Foodbank — barnet
+Field: **check**
+- Current: Bring recent proof of address for each adult over 18 you are collecting for. If you do not have it for the first visit, the foodbank says to bring it next time. Check the provider page for what to bring for a baby under one.
+- Suggested: Bring proof of address dated within the last three months for each adult over 18 you collect for. For a baby under one, bring an official document showing their name, date of birth and address. If evidence is missing on your first visit, bring it next time. The foodbank says it cannot continue support after three visits without it.
+- Why: Give the evidence deadline and the documents needed for babies so people can prepare before travelling.
+- Evidence summary: The registration instructions specify the three-month limit, the details required for infants and the three-visit limit if evidence is missing.
+- Source: <https://www.finchleyfoodbank.org.uk/get-help>
 - First found: 2026-12-15; last seen: 2026-12-15.
 
 ### Mary Ward Legal Centre — camden
@@ -63,24 +54,6 @@ Field: **check**
 - Source: <https://nhyouthcentre.org.uk/young-person/get-help/>
 - First found: 2026-12-14; last seen: 2026-12-14.
 
-### Op FORTITUDE — housing support for veterans — wider-support
-Field: **access**
-- Current: Call free or use the online referral link. Veterans can contact the service themselves.
-- Suggested: You can refer yourself online or call free, 24 hours a day, every day of the year. An out-of-hours team can help outside office hours.
-- Why: Make clear that veterans can seek support outside normal office hours.
-- Evidence summary: VALOUR gives a freephone and online referral route, confirms self-referral and specifies 24-hour service every day, including out-of-hours assistance.
-- Source: <https://valour.campaign.gov.uk/support-for-homeless-veterans-op-fortitude/>
-- First found: 2026-12-15; last seen: 2026-12-15.
-
-### Rethink — supported housing and mental illness — wider-support
-Field: **check**
-- Current: Supported housing access, referrals and charges vary. This information page does not offer an available placement or guarantee funding.
-- Suggested: Access, referrals and charges vary. Rent and care can be charged separately, so ask what is included and how each cost is funded. The guide does not guarantee a place or funding.
-- Why: Clarify that care funding and rent can be separate costs.
-- Evidence summary: Rethink explains that rent and care may be billed separately and can be funded differently, even if shown on one bill.
-- Source: <https://www.rethink.org/advice-and-information/living-with-mental-illness/treatment-and-support/supported-housing-for-adults-living-with-mental-illness/>
-- First found: 2026-12-15; last seen: 2026-12-15.
-
 ### Sexual Assault and Abuse Support Service — milton-keynes
 Field: **check**
 - Current: Ask about the available support, referral process and waiting times. You can discuss historical abuse as well as recent experiences.
@@ -89,6 +62,51 @@ Field: **check**
 - Evidence summary: The notice mentions 23 December to 2 January and a response by 6 January, with no year attached. The footer copyright does not date this notice.
 - Source: <https://saassbmk.org.uk/make-a-referral/>
 - First found: 2026-12-14; last seen: 2026-12-14.
+
+### Stonewall Housing — LGBTQ+ housing advice — wider-support
+Field: **who**
+- Current: LGBTQ+ people in the UK who are homeless or at risk of homelessness.
+- Suggested: LGBTQ+ people of any age living in the UK who need housing advice, including people facing homelessness or living somewhere unsafe.
+- Why: The previous description limits the advice offer to homelessness or risk of homelessness.
+- Evidence summary: Stonewall Housing explicitly offers nationwide housing advice at every age and includes unsafe living conditions and housing benefit issues.
+- Source: <https://stonewallhousing.org/gethelp/>
+- First found: 2026-12-15; last seen: 2026-12-15.
+
+### Stonewall Housing — LGBTQ+ housing advice — wider-support
+Field: **access**
+- Current: Call the housing advice line or complete the Get Help form on the provider’s website.
+- Suggested: Use the Self Referral Form for the quickest response. You can also call the housing advice line on weekdays from 10am to 1pm or use live chat on weekdays from 2pm to 5pm.
+- Why: Identify the public form and the different times for phone and chat.
+- Evidence summary: The provider distinguishes self-referral from agency referral and gives separate weekday hours for advice calls and chat.
+- Source: <https://stonewallhousing.org/gethelp/>
+- First found: 2026-12-15; last seen: 2026-12-15.
+
+### Stonewall Housing — LGBTQ+ housing advice — wider-support
+Field: **check**
+- Current: Free and confidential advice. Check current opening times. Advice is not a guarantee of an available home or emergency accommodation.
+- Suggested: Advice is free and confidential. Stonewall Housing cannot provide or arrange emergency accommodation.
+- Why: Make clear that the advice service cannot secure emergency accommodation.
+- Evidence summary: The provider states that it does not provide or have access to emergency accommodation.
+- Source: <https://stonewallhousing.org/gethelp/>
+- First found: 2026-12-15; last seen: 2026-12-15.
+
+### Sufra — community kitchens — brent
+Field: **access**
+- Current: Come along without booking; see the current venue timetable.
+- Suggested: No booking needed. New Horizons Centre: Monday to Wednesday, 6pm–8pm. Ark Elvin Academy: Wednesday, 6pm–8pm in term time only. Laurence’s Larder: Thursday, noon–2pm. Check the timetable before travelling.
+- Why: Distinguish the term-time session from the other weekly kitchens.
+- Evidence summary: The provider lists the regular service hours for all three kitchens and marks only Ark Elvin Academy as term time.
+- Source: <https://www.sufra-nwlondon.org.uk/our-services/community-kitchen/>
+- First found: 2026-12-15; last seen: 2026-12-15.
+
+### Sufra — emergency food and toiletries — brent
+Field: **check**
+- Current: Food Bank support needs a referral. Tell the adviser about dietary needs and cooking facilities; check session times before travelling.
+- Suggested: A referral is needed. Tell the adviser about dietary needs and cooking facilities. If an agency referred you and you have already had six parcels in the past year, contact Brent Hubs about a further assessment. If you cannot get to a hub, ask for a callback. Check session times before travelling.
+- Why: Explain how to seek further help without promising a new parcel or assuming everyone can attend in person.
+- Evidence summary: Sufra directs people referred by an agency who have had six parcels in the last year to Brent Hubs for assessment. People unable to get there can request a callback.
+- Source: <https://www.sufra-nwlondon.org.uk/get-help/get-a-food-parcel/>
+- First found: 2026-12-15; last seen: 2026-12-15.
 
 ### UnityMK — milton-keynes
 Field: **check**

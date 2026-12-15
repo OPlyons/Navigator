@@ -790,13 +790,22 @@
       "sourceUrls": [
         "https://forrestwilliamssolicitors.com/"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-15",
+      "nextEligibleCheck": "2027-01-05",
+      "dueOn": "2027-01-12",
+      "lastAttempt": "2026-12-15",
+      "lastOutcome": "source_confirmed",
+      "evidence": "Forrest Williams confirms that it is a privately funded criminal defence firm and does not accept legal aid. No particular fees were verified.",
+      "attempts": [
+        {
+          "day": "2026-12-15",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://forrestwilliamssolicitors.com/"
+          ],
+          "evidence": "Forrest Williams confirms that it is a privately funded criminal defence firm and does not accept legal aid. No particular fees were verified."
+        }
+      ]
     },
     "1tGhE7L9": {
       "title": "Gendered Intelligence",
@@ -812,13 +821,22 @@
       "sourceUrls": [
         "https://genderedintelligence.co.uk:443/"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-15",
+      "nextEligibleCheck": "2027-01-05",
+      "dueOn": "2027-01-12",
+      "lastAttempt": "2026-12-15",
+      "lastOutcome": "source_confirmed",
+      "evidence": "The Gendered Intelligence site confirms services for trans, non-binary and gender questioning people, and separate support for parents, carers and other adult relatives of young people.",
+      "attempts": [
+        {
+          "day": "2026-12-15",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://genderedintelligence.co.uk:443/"
+          ],
+          "evidence": "The Gendered Intelligence site confirms services for trans, non-binary and gender questioning people, and separate support for parents, carers and other adult relatives of young people."
+        }
+      ]
     },
     "26Z7gZg3": {
       "title": "ASSIST women’s group in Ealing",
@@ -835,12 +853,25 @@
         "https://www.rbkc.gov.uk/kb5/rbkc/fis/service.page?id=VBn3dIQmVq0"
       ],
       "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
+      "nextEligibleCheck": "2026-12-16",
       "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastAttempt": "2026-12-15",
+      "lastOutcome": "unable_to_verify",
+      "evidence": "The council page confirms ASSIST London offers social groups and covers Ealing, but does not confirm this specific women’s group or a current meeting. No current official listing for the named group was found. Retain the enquiry route and retry.",
+      "attempts": [
+        {
+          "day": "2026-12-15",
+          "outcome": "unable_to_verify",
+          "sourceUrls": [
+            "https://www.rbkc.gov.uk/kb5/rbkc/fis/service.page?id=VBn3dIQmVq0"
+          ],
+          "evidence": "The council page confirms ASSIST London offers social groups and covers Ealing, but does not confirm this specific women’s group or a current meeting. No current official listing for the named group was found. Retain the enquiry route and retry.",
+          "nextRetry": "2026-12-16"
+        }
+      ],
+      "consecutiveFailures": 1,
+      "retryCount": 0,
+      "nextRetry": "2026-12-16"
     },
     "27uLdKM6": {
       "title": "CEA cinema card",
@@ -7175,12 +7206,12 @@
     "asOf": "2026-12-15",
     "total": 293,
     "sourceChecksOverdue": 0,
-    "eligibleRemaining": 283,
+    "eligibleRemaining": 280,
     "firstDueOn": "2026-12-22",
-    "remainingDueByFirstDeadline": 283,
-    "remainingCapacityByFirstDeadline": 135,
-    "minimumShortfallByFirstDeadline": 148,
+    "remainingDueByFirstDeadline": 281,
+    "remainingCapacityByFirstDeadline": 132,
+    "minimumShortfallByFirstDeadline": 149,
     "capacitySufficient": false,
-    "note": "292 resources shared the 24 November baseline. At most 144 checks are possible from 15 to 22 December inclusive. Nine completed so far. Retries may reduce capacity."
+    "note": "292 resources shared the 24 November baseline. At most 144 checks are possible from 15 to 22 December inclusive. Of 12 attempts so far, 11 were confirmed. One remains due for retry on 16 December. Further failed attempts may reduce coverage."
   }
 }
