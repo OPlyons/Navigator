@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "kind": "source_reviews",
+  "sourceDay": "2026-12-15",
+  "applied": [
+    {
+      "id": "westminster-cardinal-hume",
+      "checkedOn": "2026-12-15",
+      "fields": [
+        "who",
+        "access",
+        "phone"
+      ],
+      "beforeFingerprint": "8d689930e0fd227518c6bbb51ebc1fc1375bdd77d4bd7bd5c7c09b4f5151b198",
+      "afterFingerprint": "94e9ee30a3710cea4da8a32b61f1f5b9f0e64eeb3c0cd0db9fe42de83a89eb5b"
+    },
+    {
+      "id": "westminster-connection",
+      "checkedOn": "2026-12-15",
+      "fields": [
+        "check"
+      ],
+      "beforeFingerprint": "fea97c8c323440358f0692ce979c1ae0a79ba07b7e54144d082f4f33e4de8c4d",
+      "afterFingerprint": "73bf0c2f7a9e4c976a4a10e9065b8950958ac0cc1cca157e0a5da7f75005885c"
+    },
+    {
+      "id": "westminster-housing-solutions",
+      "checkedOn": "2026-12-15",
+      "fields": [
+        "access",
+        "url"
+      ],
+      "beforeFingerprint": "ce19d13e90a4155f69d79b5ca28c4595f0d4fa8b3a12afb9571c55721d5b3c98",
+      "afterFingerprint": "d1772d2d32c0b2477488d5a9512b02a2a2ba6e0bd0c770783ab22eae8c67b2f3"
+    },
+    {
+      "id": "westminster-passage",
+      "checkedOn": "2026-12-15",
+      "fields": [
+        "check"
+      ],
+      "beforeFingerprint": "6c1e9c252db61172778702bc001fbb2875166ce91227f8c6c0d1d9bac1572ee3",
+      "afterFingerprint": "7e9e95c7132de0be02f9434f20cae5d6dedfab99e14538321eae47604121b2bf"
+    },
+    {
+      "id": "wider-akt-housing",
+      "checkedOn": "2026-12-15",
+      "fields": [
+        "access"
+      ],
+      "beforeFingerprint": "afe7efc099d2bfe64e91e85dddd4f921b860171b2d50078a74f846bfcda39bb9",
+      "afterFingerprint": "48cfb8cd34af88aec5cfd3ec898ff8f9d454d68651684e72ad487359a43b4cf1"
+    },
+    {
+      "id": "wider-council-homeless-help",
+      "checkedOn": "2026-12-15",
+      "fields": [],
+      "beforeFingerprint": "dde40f7400111354b1497c7989366afe18f97cc7b7bc9791cd7fa66beada9d0c",
+      "afterFingerprint": "dde40f7400111354b1497c7989366afe18f97cc7b7bc9791cd7fa66beada9d0c"
+    },
+    {
+      "id": "wider-council-housing-register",
+      "checkedOn": "2026-12-15",
+      "fields": [],
+      "beforeFingerprint": "1ca2ba5487c5a39fbbf71f3375d9bd8f8235733ead7336898682c393de357da4",
+      "afterFingerprint": "1ca2ba5487c5a39fbbf71f3375d9bd8f8235733ead7336898682c393de357da4"
+    }
+  ],
+  "skipped": []
+}
