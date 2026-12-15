@@ -1541,6 +1541,361 @@
       ],
       "kind": "regular",
       "fingerprint": "a76cd6eed7c34133a4bef398badd310a2be309c39d21d5063bfe06356e0a1010"
+    },
+    {
+      "id": "hounslow-discovered-a487743bcee3",
+      "status": "no_change_found",
+      "summary": "Muslim Hands lists free meals in Hounslow from 1pm to 2pm daily, including holidays. Hounslow Council confirms anyone in need can attend without a referral. The sources do not address food bank vouchers separately.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "coverage",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://muslimhands.org.uk/giving/uk-projects/the-open-kitchen",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The Hounslow kitchen is at 514 Great West Road, TW5 0TE in west London. Muslim Hands lists daily hot meals and holiday opening."
+        },
+        {
+          "url": "https://www.hounslow.gov.uk/support-asylum-seekers/accommodation-essential-living-support/2",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "The council lists this location and hours, with free hot meals for anyone in need and no referral required."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "c274d1941fe863902fdc034efdd0f2dbfc26408b062bb19720fa6ec83d93d1a2"
+    },
+    {
+      "id": "islington-access-hubs",
+      "status": "changes_found",
+      "summary": "Islington Council confirms three advice hubs, both booking routes and weekday hours. Its Access Islington Hubs Christmas notice gives different arrangements for Central and for North and South. Check the chosen hub before travelling.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "coverage",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.islington.gov.uk/contact-us/our-offices/access-islington-hubs",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "The council confirms drop-ins, telephone and email booking, all three addresses and advice about food vouchers, debt, housing and wellbeing. Normal weekday hours are 9am to 5pm."
+        },
+        {
+          "url": "https://www.islington.gov.uk/contact-us/christmas-opening-times",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "The hub section specifies early closing on Christmas Eve, closures on Christmas Day, Boxing Day and New Year’s Day, and a longer break at North and South. Other council services have separate schedules."
+        }
+      ],
+      "findings": [
+        {
+          "field": "check",
+          "currentValue": "The council lists all three locations and weekday opening times. Ask the adviser about your situation; food or housing support is not guaranteed.",
+          "proposedValue": "Usually Monday to Friday, 9am–5pm. All hubs close at 4pm on 24 December 2026 and are closed on 25 and 26 December and 1 January. North and South reopen on 4 January 2027. Central closes at 4pm on 31 December. Check before travelling. Support depends on your circumstances.",
+          "reason": "Show the holiday exceptions to normal weekday opening, including the longer closures at North and South.",
+          "sourceUrl": "https://www.islington.gov.uk/contact-us/christmas-opening-times",
+          "evidence": "The council’s hub notice gives Thursday 24 December and Thursday 31 December early closures, Friday 1 January closure and Monday 4 January reopening for North and South.",
+          "priority": "urgent"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "01cceb8bef4542bd54b9357acd3ee9eff3d2b96f454c041d8affb9c2ebcfe045"
+    },
+    {
+      "id": "islington-discovered-05f45a946bb5",
+      "status": "changes_found",
+      "summary": "FoodCycle confirms its free Saturday meal for everyone at Andover Estate Community Centre. There is no meal on 26 December 2026 or 2 January 2027. The provider says the meal returns on 9 January.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://foodcycle.org.uk/location/foodcycle-finsbury-park/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The venue page lists the address, Saturday 1pm meal, volunteers, no booking, holiday closures and reopening. It confirms level access and an accessible toilet but no disabled parking."
+        }
+      ],
+      "findings": [
+        {
+          "field": "access",
+          "currentValue": "Come to Andover Estate Community Centre, Corker Walk, N7 7RY. The meal is listed for Saturdays at 1pm; no booking is needed.",
+          "proposedValue": "Come to Andover Estate Community Centre, Corker Walk, N7 7RY on Saturdays at 1pm. No booking needed. There’s no meal on 26 December 2026 or 2 January 2027. Meals restart on 9 January 2027.",
+          "reason": "Prevent journeys to the venue on the two Saturdays without a meal.",
+          "sourceUrl": "https://foodcycle.org.uk/location/foodcycle-finsbury-park/",
+          "evidence": "FoodCycle’s dated notice for Finsbury Park cancels the meals on 26 December and 2 January and gives 9 January 2027 as the return date.",
+          "priority": "urgent"
+        },
+        {
+          "field": "check",
+          "currentValue": "This is a meal to eat together, rather than a food parcel to take home. The venue lists level access and an accessible toilet.",
+          "proposedValue": "This is a shared meal, not a food parcel. The venue lists level access and an accessible toilet, but no disabled parking.",
+          "reason": "Include the venue’s parking information for visitors planning their journey.",
+          "sourceUrl": "https://foodcycle.org.uk/location/foodcycle-finsbury-park/",
+          "evidence": "The venue lists a flat approach and a disabled toilet, and marks disabled parking as unavailable.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "a4a29f4c2f4b6df2450dc8fad550140f3e3265f9d5a27cec85e637f3b76efcb0"
+    },
+    {
+      "id": "kensington-chelsea-foodbank",
+      "status": "changes_found",
+      "summary": "Kensington & Chelsea Foodbank confirms both advice numbers, the foodbank phone number and the voucher requirement. The regular client timetable is separate from donation times. Christmas collection dates were not confirmed.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://kensingtonchelsea.foodbank.org.uk/get-help/how-to-get-help/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The provider describes referral agencies, support if a voucher is hard to obtain, three days of emergency food and discussion of dietary needs. Both advice routes and the foodbank number match."
+        },
+        {
+          "url": "https://kensingtonchelsea.foodbank.org.uk/locations/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The locations page confirms local crisis support, the required voucher and the client collection days, hours and address."
+        }
+      ],
+      "findings": [
+        {
+          "field": "check",
+          "currentValue": "A voucher is needed before collection. Check collection times and tell the team about dietary needs.",
+          "proposedValue": "Bring a valid voucher to Notting Hill Methodist Church, 240 Lancaster Road, W11 4AH. Usual collection times are Tuesdays and Fridays, 10.30am–12.30pm. Check holiday times before travelling and tell the team about dietary needs.",
+          "reason": "Distinguish client collection hours from office and donation hours.",
+          "sourceUrl": "https://kensingtonchelsea.foodbank.org.uk/locations/",
+          "evidence": "The foodbank lists Tuesday and Friday morning collections for clients with a voucher at Notting Hill Methodist Church. The regular timetable does not confirm holiday sessions.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "d9131efc7e503c6b065d4b3df9e3b4b2098130b7614b38b5cc82b27a08b44ec8"
+    },
+    {
+      "id": "kensington-chelsea-refettorio-felix",
+      "status": "changes_found",
+      "summary": "Refettorio Felix confirms its open-door community kitchen in Earl’s Court, the contact number and a three-course weekday lunch. The normal indoor service runs from noon to 2pm. Holiday hours and prices were not confirmed.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.refettoriofelix.com/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The centre describes its open-door support for people facing homelessness, isolation, substance use or mental health difficulties. The address and phone number match."
+        },
+        {
+          "url": "https://www.refettoriofelix.com/programmes-1",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The programmes page describes weekday meals, practical services and a space to discuss problems."
+        },
+        {
+          "url": "https://www.refettoriofelix.com/lunch-service",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The indoor lunch page gives the weekday hours, three courses, surplus ingredients and a phone contact for questions."
+        }
+      ],
+      "findings": [
+        {
+          "field": "access",
+          "currentValue": "Contact the centre or use its drop-in information to plan a first visit to Philbeach Gardens. It describes an open-door approach.",
+          "proposedValue": "The centre welcomes drop-ins at 51 Philbeach Gardens, Earl’s Court, SW5 9EB. Indoor lunch normally runs Monday to Friday, noon–2pm.",
+          "reason": "Give the full address and regular lunch hours so visitors can plan a first visit.",
+          "sourceUrl": "https://www.refettoriofelix.com/lunch-service",
+          "evidence": "The indoor dining page lists service from midday until 2pm each weekday. The centre’s homepage confirms the full address and open-door policy.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "4085c4094be2b74bdfd96e469a94f7091db1d76d3d014b67e211c73b5fa24228"
+    },
+    {
+      "id": "kensington-chelsea-restart-react",
+      "status": "changes_found",
+      "summary": "RESTART Lives confirms its Friday adults-only drop-in for people experiencing or recovering from homelessness. It lists a hot meal, company and optional one-to-one support. Individual holiday sessions were not confirmed.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.restartlives.org/react-drop-in",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The provider specifies St Columba’s side entrance, Friday hours, approximate meal time, the audience and its no alcohol or drugs rule."
+        },
+        {
+          "url": "https://www.restartlives.org/copy-of-represent",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The seasonal sessions page describes occasional activities without confirming individual festive meal dates."
+        }
+      ],
+      "findings": [
+        {
+          "field": "access",
+          "currentValue": "Visit the Friday drop-in at St Columba’s, Pont Street, using the side entrance.",
+          "proposedValue": "Use the side entrance at St Columba’s Church, Pont Street. The Friday drop-in normally runs from 6.30pm to 8.30pm, with food served from around 7pm.",
+          "reason": "Distinguish the time the doors open from the start of the meal.",
+          "sourceUrl": "https://www.restartlives.org/react-drop-in",
+          "evidence": "The REACT page gives Friday opening and closing times and says food starts at about 7pm.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "9bbd9a9c26227a3fb5b091dde3a4636e6d166e0103daafddacc04cd4f89bef29"
+    },
+    {
+      "id": "milton-keynes-community-fridges",
+      "status": "changes_found",
+      "summary": "MK Community Fridge welcomes everyone without a referral. The network asks for a £1 donation only if you can afford it. It lists limits on the number of items and bags, and asks visitors to record the food they take.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.mkcommunityfridge.org/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The network lists fridge locations and opening times and describes local food sharing to prevent waste without eligibility tests."
+        },
+        {
+          "url": "https://www.mkcommunityfridge.org/how-to-use-the-fridge.html",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The receiving guide specifies one bag per household, up to ten items per person and no more than three of the same item."
+        },
+        {
+          "url": "https://www.mkcommunityfridge.org/faq--further-information.html",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The FAQ confirms no referral or eligibility conditions. It asks visitors to register shared food and to donate £1 per visit if possible."
+        }
+      ],
+      "findings": [
+        {
+          "field": "access",
+          "currentValue": "Find a nearby fridge on the website and visit during its listed session.",
+          "proposedValue": "Check the local fridge’s opening times. Bring one reusable bag per household. Take only what you need, up to 10 items per person and no more than 3 of the same item.",
+          "reason": "Include the network’s stated collection limits.",
+          "sourceUrl": "https://www.mkcommunityfridge.org/how-to-use-the-fridge.html",
+          "evidence": "The receiving guide sets the individual and duplicate limits and restricts each household to one bag.",
+          "priority": "normal"
+        },
+        {
+          "field": "check",
+          "currentValue": "Free surplus food, subject to supply. Check current opening and collection guidance.",
+          "proposedValue": "Surplus food varies. The network asks for a £1 donation per visit if you can afford it. You do not need a referral. Record the food you take and ask a volunteer if you need help.",
+          "reason": "Make the optional donation clear without treating it as a charge.",
+          "sourceUrl": "https://www.mkcommunityfridge.org/faq--further-information.html",
+          "evidence": "The FAQ asks for £1 only if possible, records the food shared and says there are no access criteria.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "dfe6da0c459271eba2ffc24d9bd5b290381f1f889cc1e0607d36f2b7d5cb4833"
+    },
+    {
+      "id": "milton-keynes-food-bank",
+      "status": "changes_found",
+      "summary": "MK Food Bank confirms direct requests, the phone and text routes, six parcels a year and further advice. It closes after 23 December 2026 and reopens on 4 January 2027. Unity Park and Hedgerows have limited emergency hours during the break. Exact holiday slots were not verified.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://mkfoodbank.org.uk/contact-us-2/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The FAQ confirms direct access without an outside agency, the helpline, collection rather than delivery, repeat parcel guidance, dietary support and packs for people without cooking facilities."
+        },
+        {
+          "url": "https://mkfoodbank.org.uk/i-need-help/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The provider gives normal helpline hours, both contact routes, collection code and ID requirements and the Christmas 2026 closure with two limited exceptions."
+        },
+        {
+          "url": "https://mkfoodbank.org.uk/wp-content/uploads/2026/12/Xmas-appeals-10-1024x722.png",
+          "ownerType": "provider",
+          "retrieval": "link_only",
+          "note": "The linked festive graphic had no readable timetable text. Only the explicit notice on the help page was used."
+        }
+      ],
+      "findings": [
+        {
+          "field": "access",
+          "currentValue": "You can ask the Food Bank directly: call 0300 303 4933 or text HELP to 07874 964505. The team will ask about your situation and explain how to collect.",
+          "proposedValue": "Call 0300 303 4933 or text HELP to 07874 964505. The helpline normally runs Monday to Friday, 9am–3pm. The team will ask about your situation and tell you where to collect. MK Food Bank closes after 23 December 2026 and reopens on 4 January 2027. Unity Park and Hedgerows have limited emergency hours during the break. Check times before travelling.",
+          "reason": "Explain the holiday closure and limited alternatives without guessing individual centre times.",
+          "sourceUrl": "https://mkfoodbank.org.uk/i-need-help/",
+          "evidence": "The provider’s Christmas notice gives the closure and reopening dates, names both exceptions and separately lists the normal helpline hours.",
+          "priority": "urgent"
+        },
+        {
+          "field": "check",
+          "currentValue": "No outside agency referral is needed. The provider normally offers up to six parcels a year, then discusses further support. Take the collection code and household ID requested; mention dietary or cooking needs.",
+          "proposedValue": "No outside referral is needed. Bring your six-digit collection number and ID for yourself and the people in your household. Mention any dietary or cooking needs when you call. You can get up to six parcels a year, then ask about further support.",
+          "reason": "Identify what to bring for collection.",
+          "sourceUrl": "https://mkfoodbank.org.uk/i-need-help/",
+          "evidence": "The help page requires a six-digit number and household ID. It lists six parcels per year and further advice. The FAQ covers self-referral and dietary needs.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "fca53ed886a1e6a4c66076af074fd51a032fde07f57a0bf845f6e8d6b1023d74"
     }
   ]
 }

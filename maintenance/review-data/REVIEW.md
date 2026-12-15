@@ -9,6 +9,15 @@ Automated source checks do not confirm availability. Evidence-backed factual upd
 
 ## Findings
 
+### Access Islington Hubs — islington
+Field: **check** · **Priority review**
+- Current: The council lists all three locations and weekday opening times. Ask the adviser about your situation; food or housing support is not guaranteed.
+- Suggested: Usually Monday to Friday, 9am–5pm. All hubs close at 4pm on 24 December 2026 and are closed on 25 and 26 December and 1 January. North and South reopen on 4 January 2027. Central closes at 4pm on 31 December. Check before travelling. Support depends on your circumstances.
+- Why: Show the holiday exceptions to normal weekday opening, including the longer closures at North and South.
+- Evidence summary: The council’s hub notice gives Thursday 24 December and Thursday 31 December early closures, Friday 1 January closure and Monday 4 January reopening for North and South.
+- Source: <https://www.islington.gov.uk/contact-us/christmas-opening-times>
+- First found: 2026-12-15; last seen: 2026-12-15.
+
 ### Centrepoint — housing help for ages 16–25 — wider-support
 Field: **check** · **Priority review**
 - Current: The helpline normally opens Monday–Friday, 9am–5pm. Centrepoint accommodation needs a council referral and is not arranged directly through the helpline.
@@ -27,67 +36,40 @@ Field: **access** · **Priority review**
 - Source: <https://ealing.foodbank.org.uk/get-help/extra-help-and-foodbank-vouchers/>
 - First found: 2026-12-15; last seen: 2026-12-15.
 
-### Hounslow FoodBox — emergency food parcels — hounslow
-Field: **check** · **Priority review**
-- Current: You cannot refer yourself. Wait for FoodBox to confirm your parcel before travelling to collect it.
-- Suggested: You cannot refer yourself. You need a new voucher for each parcel, with up to eight referrals in 12 months. Wait for FoodBox to confirm your parcel is ready. If you get a text, collect within five days of the text or you’ll need a new voucher. Bring your five-digit collection number.
-- Why: Make the referral limit and time to collect clear so people do not lose their parcel.
-- Evidence summary: The provider specifies a new voucher for each parcel, a maximum of eight referrals in 12 months, and return to stock after the five-day text window. It requires the collection number.
-- Source: <https://hounslowfoodbox.org.uk/need-support/>
+### FoodCycle Finsbury Park — community meal — islington
+Field: **access** · **Priority review**
+- Current: Come to Andover Estate Community Centre, Corker Walk, N7 7RY. The meal is listed for Saturdays at 1pm; no booking is needed.
+- Suggested: Come to Andover Estate Community Centre, Corker Walk, N7 7RY on Saturdays at 1pm. No booking needed. There’s no meal on 26 December 2026 or 2 January 2027. Meals restart on 9 January 2027.
+- Why: Prevent journeys to the venue on the two Saturdays without a meal.
+- Evidence summary: FoodCycle’s dated notice for Finsbury Park cancels the meals on 26 December and 2 January and gives 9 January 2027 as the return date.
+- Source: <https://foodcycle.org.uk/location/foodcycle-finsbury-park/>
 - First found: 2026-12-15; last seen: 2026-12-15.
 
-### Ealing Foodbank — ealing
-Field: **who**
-- Current: People in Ealing experiencing financial hardship.
-- Suggested: Ealing residents who don’t have enough food for the week and have no money left to buy more.
-- Why: Clarify the foodbank’s stated area and circumstances.
-- Evidence summary: The provider directs residents of other boroughs to their local services and describes a food shortfall for the week and no funds for food.
-- Source: <https://ealing.foodbank.org.uk/get-help/extra-help-and-foodbank-vouchers/>
+### MK Food Bank — milton-keynes
+Field: **access** · **Priority review**
+- Current: You can ask the Food Bank directly: call 0300 303 4933 or text HELP to 07874 964505. The team will ask about your situation and explain how to collect.
+- Suggested: Call 0300 303 4933 or text HELP to 07874 964505. The helpline normally runs Monday to Friday, 9am–3pm. The team will ask about your situation and tell you where to collect. MK Food Bank closes after 23 December 2026 and reopens on 4 January 2027. Unity Park and Hedgerows have limited emergency hours during the break. Check times before travelling.
+- Why: Explain the holiday closure and limited alternatives without guessing individual centre times.
+- Evidence summary: The provider’s Christmas notice gives the closure and reopening dates, names both exceptions and separately lists the normal helpline hours.
+- Source: <https://mkfoodbank.org.uk/i-need-help/>
 - First found: 2026-12-15; last seen: 2026-12-15.
 
-### Ealing Foodbank — ealing
+### FoodCycle Finsbury Park — community meal — islington
 Field: **check**
-- Current: A voucher is needed. Agencies generally issue vouchers to people they are supporting, after discussing their situation. Check the current collection session.
-- Suggested: Most visitors need a voucher. If you’ve never used a foodbank before, call Ealing Foodbank before travelling without one, as its guidance differs between pages. Check your centre’s holiday times before setting out.
-- Why: Avoid a blanket requirement or a guarantee of admission. The visiting and voucher guides differ from the locations page, which also lists holiday changes.
-- Evidence summary: The locations page requires a voucher and lists venue-specific holiday arrangements. Both visitor guides describe an exception for first-time visitors.
-- Source: <https://ealing.foodbank.org.uk/locations/>
+- Current: This is a meal to eat together, rather than a food parcel to take home. The venue lists level access and an accessible toilet.
+- Suggested: This is a shared meal, not a food parcel. The venue lists level access and an accessible toilet, but no disabled parking.
+- Why: Include the venue’s parking information for visitors planning their journey.
+- Evidence summary: The venue lists a flat approach and a disabled toilet, and marks disabled parking as unavailable.
+- Source: <https://foodcycle.org.uk/location/foodcycle-finsbury-park/>
 - First found: 2026-12-15; last seen: 2026-12-15.
 
-### Hammersmith and Fulham Foodbank — getting a food parcel — hammersmith-fulham
-Field: **who**
-- Current: People in or around Hammersmith and Fulham who need emergency food.
-- Suggested: People in Hammersmith and Fulham who need emergency food and have a referral. If you live outside the borough, check with the foodbank before travelling.
-- Why: Distinguish the collection instructions from the wider area mentioned in the charity’s aims without assuming exclusions.
-- Evidence summary: The foodbank names borough residents with a referral for collection. Its wider mission statement does not confirm access for other residents.
-- Source: <https://hammersmithfulham.foodbank.org.uk/locations/>
-- First found: 2026-12-15; last seen: 2026-12-15.
-
-### Hammersmith and Fulham Foodbank — getting a food parcel — hammersmith-fulham
+### Kensington & Chelsea Foodbank — kensington-chelsea
 Field: **check**
-- Current: The agency decides whether to issue a voucher. Take your referral to a collection centre and check its opening times first.
-- Suggested: The agency decides whether to issue a voucher. Check collection times and bring your referral. Someone else can collect for you. If health problems stop you attending and no one can collect, ask your referral agency about delivery. This is a last resort.
-- Why: Explain alternatives when someone cannot get to the collection point.
-- Evidence summary: The FAQ allows collection by another person. It directs people with health barriers and no one to collect to ask their referral agency about limited delivery.
-- Source: <https://hammersmithfulham.foodbank.org.uk/get-help/faq/>
-- First found: 2026-12-15; last seen: 2026-12-15.
-
-### Hammersmith and Fulham Foodbank — getting a food parcel — hammersmith-fulham
-Field: **coverage**
-- Current: Hammersmith and Fulham and the surrounding area.
-- Suggested: Collection centres in Hammersmith and Fulham. Check with the foodbank if you live outside the borough.
-- Why: The wider charitable aim does not establish who can collect a parcel. Describe where the centres are without promising out-of-area access.
-- Evidence summary: The provider’s locations page identifies collection points within the borough serving referred borough residents.
-- Source: <https://hammersmithfulham.foodbank.org.uk/locations/>
-- First found: 2026-12-15; last seen: 2026-12-15.
-
-### Hillingdon Foodbank — hillingdon
-Field: **check**
-- Current: Take the voucher code to a listed collection session. The office and sorting warehouse do not issue or accept vouchers.
-- Suggested: Take your voucher number to a collection session and tell volunteers about dietary needs. The office and sorting centre cannot handle vouchers. Delivery is only considered in exceptional circumstances if you are too unwell to attend. Distance alone is not a reason for delivery.
-- Why: Help people who cannot attend understand the limits on delivery and avoid a trip to the warehouse.
-- Evidence summary: The provider limits delivery to exceptional cases where health prevents attendance and excludes distance alone. Its collection guide asks for the voucher number and discusses dietary needs.
-- Source: <https://hillingdon.foodbank.org.uk/locations/>
+- Current: A voucher is needed before collection. Check collection times and tell the team about dietary needs.
+- Suggested: Bring a valid voucher to Notting Hill Methodist Church, 240 Lancaster Road, W11 4AH. Usual collection times are Tuesdays and Fridays, 10.30am–12.30pm. Check holiday times before travelling and tell the team about dietary needs.
+- Why: Distinguish client collection hours from office and donation hours.
+- Evidence summary: The foodbank lists Tuesday and Friday morning collections for clients with a voucher at Notting Hill Methodist Church. The regular timetable does not confirm holiday sessions.
+- Source: <https://kensingtonchelsea.foodbank.org.uk/locations/>
 - First found: 2026-12-15; last seen: 2026-12-15.
 
 ### Mary Ward Legal Centre — camden
@@ -99,6 +81,33 @@ Field: **check**
 - Source: <https://www.marywardlegal.org.uk/legal-advice/general-legal-advice/>
 - First found: 2026-12-14; last seen: 2026-12-14.
 
+### MK Community Fridge network — milton-keynes
+Field: **access**
+- Current: Find a nearby fridge on the website and visit during its listed session.
+- Suggested: Check the local fridge’s opening times. Bring one reusable bag per household. Take only what you need, up to 10 items per person and no more than 3 of the same item.
+- Why: Include the network’s stated collection limits.
+- Evidence summary: The receiving guide sets the individual and duplicate limits and restricts each household to one bag.
+- Source: <https://www.mkcommunityfridge.org/how-to-use-the-fridge.html>
+- First found: 2026-12-15; last seen: 2026-12-15.
+
+### MK Community Fridge network — milton-keynes
+Field: **check**
+- Current: Free surplus food, subject to supply. Check current opening and collection guidance.
+- Suggested: Surplus food varies. The network asks for a £1 donation per visit if you can afford it. You do not need a referral. Record the food you take and ask a volunteer if you need help.
+- Why: Make the optional donation clear without treating it as a charge.
+- Evidence summary: The FAQ asks for £1 only if possible, records the food shared and says there are no access criteria.
+- Source: <https://www.mkcommunityfridge.org/faq--further-information.html>
+- First found: 2026-12-15; last seen: 2026-12-15.
+
+### MK Food Bank — milton-keynes
+Field: **check**
+- Current: No outside agency referral is needed. The provider normally offers up to six parcels a year, then discusses further support. Take the collection code and household ID requested; mention dietary or cooking needs.
+- Suggested: No outside referral is needed. Bring your six-digit collection number and ID for yourself and the people in your household. Mention any dietary or cooking needs when you call. You can get up to six parcels a year, then ask about further support.
+- Why: Identify what to bring for collection.
+- Evidence summary: The help page requires a six-digit number and household ID. It lists six parcels per year and further advice. The FAQ covers self-referral and dietary needs.
+- Source: <https://mkfoodbank.org.uk/i-need-help/>
+- First found: 2026-12-15; last seen: 2026-12-15.
+
 ### New Horizon Youth Centre — camden
 Field: **check**
 - Current: Check the current access route and service availability with the centre.
@@ -107,6 +116,24 @@ Field: **check**
 - Evidence summary: New Horizon welcomes ages 16 to 24 and offers advice for 16 and 17 year olds. It describes the Gateway as 18 to 25, whereas the Gateway help page addresses ages 16 to 25. No exclusion inferred.
 - Source: <https://nhyouthcentre.org.uk/young-person/get-help/>
 - First found: 2026-12-14; last seen: 2026-12-14.
+
+### Refettorio Felix at St Cuthbert’s — community kitchen — kensington-chelsea
+Field: **access**
+- Current: Contact the centre or use its drop-in information to plan a first visit to Philbeach Gardens. It describes an open-door approach.
+- Suggested: The centre welcomes drop-ins at 51 Philbeach Gardens, Earl’s Court, SW5 9EB. Indoor lunch normally runs Monday to Friday, noon–2pm.
+- Why: Give the full address and regular lunch hours so visitors can plan a first visit.
+- Evidence summary: The indoor dining page lists service from midday until 2pm each weekday. The centre’s homepage confirms the full address and open-door policy.
+- Source: <https://www.refettoriofelix.com/lunch-service>
+- First found: 2026-12-15; last seen: 2026-12-15.
+
+### RESTART Lives — REACT community meal — kensington-chelsea
+Field: **access**
+- Current: Visit the Friday drop-in at St Columba’s, Pont Street, using the side entrance.
+- Suggested: Use the side entrance at St Columba’s Church, Pont Street. The Friday drop-in normally runs from 6.30pm to 8.30pm, with food served from around 7pm.
+- Why: Distinguish the time the doors open from the start of the meal.
+- Evidence summary: The REACT page gives Friday opening and closing times and says food starts at about 7pm.
+- Source: <https://www.restartlives.org/react-drop-in>
+- First found: 2026-12-15; last seen: 2026-12-15.
 
 ### Sexual Assault and Abuse Support Service — milton-keynes
 Field: **check**

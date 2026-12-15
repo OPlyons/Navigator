@@ -1002,13 +1002,30 @@
       "sourceUrls": [
         "https://www.scope.org.uk/advice-and-support/reasonable-adjustments-college-university"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-15",
+      "nextEligibleCheck": "2027-01-05",
+      "dueOn": "2027-01-12",
+      "lastAttempt": "2026-12-15",
+      "lastOutcome": "source_confirmed",
+      "evidence": "Scope’s guide covers England and Wales and explains adjustments including exam arrangements. It suggests starting with student support, a course leader or tutor.",
+      "attempts": [
+        {
+          "day": "2026-12-15",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://www.scope.org.uk/advice-and-support/reasonable-adjustments-college-university"
+          ],
+          "evidence": "Scope’s guide covers England and Wales and explains adjustments including exam arrangements. It suggests starting with student support, a course leader or tutor.",
+          "finding": {
+            "field": "description",
+            "currentValue": "Ideas for discussing support with your college, university or course team.",
+            "proposedValue": "Scope explains how to ask for changes to your studies or exams in England and Wales. You can start by speaking to student support, your tutor or your course leader.",
+            "sourceUrls": [
+              "https://www.scope.org.uk/advice-and-support/reasonable-adjustments-college-university"
+            ]
+          }
+        }
+      ]
     },
     "2aAFEDaU": {
       "title": "Asking for a PIP decision to be looked at again",
@@ -1024,13 +1041,30 @@
       "sourceUrls": [
         "https://www.advicenow.org.uk/get-help/benefits/personal-independence-payment-pip/pip-mandatory-reconsideration-letter-tool"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-15",
+      "nextEligibleCheck": "2027-01-05",
+      "dueOn": "2027-01-12",
+      "lastAttempt": "2026-12-15",
+      "lastOutcome": "source_confirmed",
+      "evidence": "Advicenow describes a free PIP mandatory reconsideration letter tool for England and Wales. The page requires sign-in or registration to submit the form. No information was entered or submitted.",
+      "attempts": [
+        {
+          "day": "2026-12-15",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://www.advicenow.org.uk/get-help/benefits/personal-independence-payment-pip/pip-mandatory-reconsideration-letter-tool"
+          ],
+          "evidence": "Advicenow describes a free PIP mandatory reconsideration letter tool for England and Wales. The page requires sign-in or registration to submit the form. No information was entered or submitted.",
+          "finding": {
+            "field": "description",
+            "currentValue": "Advicenow’s letter tool helps you put together a request for mandatory reconsideration.",
+            "proposedValue": "Use Advicenow’s free letter tool to ask for a PIP decision to be looked at again. This is called mandatory reconsideration. You need to sign in or create an account to submit the form.",
+            "sourceUrls": [
+              "https://www.advicenow.org.uk/get-help/benefits/personal-independence-payment-pip/pip-mandatory-reconsideration-letter-tool"
+            ]
+          }
+        }
+      ]
     },
     "2aDOwzCm": {
       "title": "Harrow SENDIASS",
@@ -1044,15 +1078,35 @@
         }
       ],
       "sourceUrls": [
-        "https://www.harrow.gov.uk/send-local-offer/send-information-support"
+        "https://www.harrow.gov.uk/send-local-offer/send-information-support",
+        "https://family-action.org.uk/services/harrow-sendiass/"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-15",
+      "nextEligibleCheck": "2027-01-05",
+      "dueOn": "2027-01-12",
+      "lastAttempt": "2026-12-15",
+      "lastOutcome": "source_confirmed",
+      "evidence": "Harrow Council confirms free, confidential and impartial advice for Harrow residents aged 0 to 25 with SEND and their parents or carers, including when education is elsewhere. Family Action confirms support for possible or diagnosed needs.",
+      "attempts": [
+        {
+          "day": "2026-12-15",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://www.harrow.gov.uk/send-local-offer/send-information-support",
+            "https://family-action.org.uk/services/harrow-sendiass/"
+          ],
+          "evidence": "Harrow Council confirms free, confidential and impartial advice for Harrow residents aged 0 to 25 with SEND and their parents or carers, including when education is elsewhere. Family Action confirms support for possible or diagnosed needs.",
+          "finding": {
+            "field": "description",
+            "currentValue": "Information and advice about special educational needs and disabilities for children, young people and families.",
+            "proposedValue": "Free, confidential and impartial advice for Harrow residents aged 0 to 25 with special educational needs or disabilities, and their parents or carers. You can get support even if your school or college is outside Harrow.",
+            "sourceUrls": [
+              "https://www.harrow.gov.uk/send-local-offer/send-information-support",
+              "https://family-action.org.uk/services/harrow-sendiass/"
+            ]
+          }
+        }
+      ]
     },
     "30Nm1x5E": {
       "title": "Healthy Hounslow",
@@ -7255,12 +7309,12 @@
     "asOf": "2026-12-15",
     "total": 293,
     "sourceChecksOverdue": 0,
-    "eligibleRemaining": 277,
+    "eligibleRemaining": 274,
     "firstDueOn": "2026-12-22",
-    "remainingDueByFirstDeadline": 278,
-    "remainingCapacityByFirstDeadline": 129,
+    "remainingDueByFirstDeadline": 275,
+    "remainingCapacityByFirstDeadline": 126,
     "minimumShortfallByFirstDeadline": 149,
     "capacitySufficient": false,
-    "note": "292 resources shared the 24 November baseline. At most 144 checks are possible from 15 to 22 December inclusive. Of 15 attempts so far, 14 were confirmed. One remains due for retry on 16 December. Further failed attempts may reduce coverage."
+    "note": "292 resources shared the 24 November baseline. At most 144 checks are possible from 15 to 22 December inclusive. Of 18 attempts so far, 17 were confirmed. One remains due for retry on 16 December. Further failed attempts may reduce coverage."
   }
 }
