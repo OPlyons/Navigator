@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "kind": "source_reviews",
+  "sourceDay": "2026-12-15",
+  "applied": [
+    {
+      "id": "ealing-foodbank",
+      "checkedOn": "2026-12-15",
+      "fields": [
+        "who",
+        "check"
+      ],
+      "beforeFingerprint": "b4b71b6e5862e5b034e515650bd9a8e39f8bc0dfe61219f9556f20b787b83b4d",
+      "afterFingerprint": "83fb8dc370cf04cbe1a37c3c9e77fd99a6ff7bf071cc91c316cf6b6ae040f116"
+    },
+    {
+      "id": "hammersmith-fulham-discovered-82ad1b34fa3f",
+      "checkedOn": "2026-12-15",
+      "fields": [
+        "who",
+        "check",
+        "coverage"
+      ],
+      "beforeFingerprint": "33eaa253519dc473dd0c80c755f55a235fe04b05713958dd0b3fa78662b22267",
+      "afterFingerprint": "f5516914357323e7865e8b811564e3c01bae12868ba9477c6b05258a3ff732c4"
+    },
+    {
+      "id": "hammersmith-fulham-nourish-hub",
+      "checkedOn": "2026-12-15",
+      "fields": [],
+      "beforeFingerprint": "9d30a373e0e13f6d015c600bfd19301b9cdce1aff2b1edff4b4f99e36f8d3de5",
+      "afterFingerprint": "9d30a373e0e13f6d015c600bfd19301b9cdce1aff2b1edff4b4f99e36f8d3de5"
+    },
+    {
+      "id": "harrow-food-directory",
+      "checkedOn": "2026-12-15",
+      "fields": [],
+      "beforeFingerprint": "29d1732fdd926d7d1b9322f9c07bbe729ef4e34e862394ab5b1bda643067ce12",
+      "afterFingerprint": "29d1732fdd926d7d1b9322f9c07bbe729ef4e34e862394ab5b1bda643067ce12"
+    },
+    {
+      "id": "harrow-foodbank",
+      "checkedOn": "2026-12-15",
+      "fields": [],
+      "beforeFingerprint": "f5c79f1805a8addf324c8421e12deb5e7e5ececc3d7a33b9e5c5a14000187aae",
+      "afterFingerprint": "f5c79f1805a8addf324c8421e12deb5e7e5ececc3d7a33b9e5c5a14000187aae"
+    },
+    {
+      "id": "hillingdon-cost-of-living",
+      "checkedOn": "2026-12-15",
+      "fields": [],
+      "beforeFingerprint": "498e323afc5b23ba90dc5ed40c8da5d8d0cfe66e98c86b4a0e0decfadf924b96",
+      "afterFingerprint": "498e323afc5b23ba90dc5ed40c8da5d8d0cfe66e98c86b4a0e0decfadf924b96"
+    },
+    {
+      "id": "hillingdon-foodbank",
+      "checkedOn": "2026-12-15",
+      "fields": [
+        "check"
+      ],
+      "beforeFingerprint": "aecc466352ec6795d28659c0974e303c2c71c63b48e9b072acab90c12acb990e",
+      "afterFingerprint": "d364e956dc21a4ed0313c2fe5bdf2fdbfccf9cde9aa73118c2022ce1e413d25c"
+    },
+    {
+      "id": "hounslow-discovered-6895c1c99c9d",
+      "checkedOn": "2026-12-15",
+      "fields": [
+        "check"
+      ],
+      "beforeFingerprint": "a76cd6eed7c34133a4bef398badd310a2be309c39d21d5063bfe06356e0a1010",
+      "afterFingerprint": "6aaa75336ba61b95d409c645e651219ead4379e13bc1931066c2903f3dd0b54f"
+    }
+  ],
+  "skipped": []
+}
