@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-12-14",
+  "updatedOn": "2026-12-15",
   "cells": {
     "[\"brent\",\"Legal advice and rights\"]": {
       "directoryId": "brent",
@@ -685,6 +685,42 @@
       "category": "Urgent help",
       "lastAttempt": "2026-12-14",
       "outcome": "completed"
+    },
+    "[\"ealing\",\"Housing and homelessness\"]": {
+      "directoryId": "ealing",
+      "category": "Housing and homelessness",
+      "lastAttempt": "2026-12-15",
+      "outcome": "completed"
+    },
+    "[\"ealing\",\"Local service directories\"]": {
+      "directoryId": "ealing",
+      "category": "Local service directories",
+      "lastAttempt": "2026-12-15",
+      "outcome": "completed"
+    },
+    "[\"ealing\",\"Physical health and care\"]": {
+      "directoryId": "ealing",
+      "category": "Physical health and care",
+      "lastAttempt": "2026-12-15",
+      "outcome": "completed"
+    },
+    "[\"barnet\",\"Safety and abuse support\"]": {
+      "directoryId": "barnet",
+      "category": "Safety and abuse support",
+      "lastAttempt": "2026-12-15",
+      "outcome": "completed"
+    },
+    "[\"barnet\",\"Urgent help\"]": {
+      "directoryId": "barnet",
+      "category": "Urgent help",
+      "lastAttempt": "2026-12-15",
+      "outcome": "completed"
+    },
+    "[\"barnet\",\"Voice and advocacy\"]": {
+      "directoryId": "barnet",
+      "category": "Voice and advocacy",
+      "lastAttempt": "2026-12-15",
+      "outcome": "completed"
     }
   },
   "days": {
@@ -986,6 +1022,21 @@
         "discovery-793b5583d16194102f0e",
         "discovery-433516cc29b1728c5c0d",
         "discovery-bb08f04af9f0289182e1"
+      ]
+    },
+    "2026-12-15": {
+      "cells": [
+        "[\"ealing\",\"Housing and homelessness\"]",
+        "[\"ealing\",\"Local service directories\"]",
+        "[\"ealing\",\"Physical health and care\"]",
+        "[\"barnet\",\"Safety and abuse support\"]",
+        "[\"barnet\",\"Urgent help\"]",
+        "[\"barnet\",\"Voice and advocacy\"]"
+      ],
+      "candidateIds": [
+        "discovery-32a5aff22ab068202dd2",
+        "discovery-2e9ff0abda191a44964d",
+        "discovery-8805017d7dd5bfe3f977"
       ]
     }
   },
@@ -5028,6 +5079,132 @@
       "publishedResourceId": "surrey-discovered-f665407ec150",
       "publishedCommit": "8f37da904c695b903f2b0d2e5a1271739d730fc6",
       "publishedOn": "2026-12-14"
+    },
+    {
+      "id": "discovery-32a5aff22ab068202dd2",
+      "status": "proposed",
+      "firstSeen": "2026-12-15",
+      "sourceCheckedOn": "2026-12-15",
+      "resource": {
+        "name": "Barnet Domestic Abuse Support Hub",
+        "directoryId": "barnet",
+        "category": "Safety and abuse support",
+        "description": "Free, confidential and independent domestic-abuse support, including safety planning and information about housing, legal and financial options.",
+        "who": "People aged 16 or over who live in Barnet and are currently experiencing domestic abuse or experienced it within the previous six months.",
+        "access": "Use the self-referral form on the Barnet Council service page. Professionals have a separate practitioner referral form.",
+        "check": "Use a safe device and contact method where possible. The service assesses each referral; current capacity, response time and the support offered will depend on the person's circumstances.",
+        "url": "https://www.barnet.gov.uk/children-and-families/domestic-abuse/barnet-domestic-abuse-support-hub-bdash",
+        "sourceUrl": "https://www.barnet.gov.uk/children-and-families/domestic-abuse/barnet-domestic-abuse-support-hub-bdash",
+        "sourceOwner": "Barnet Council",
+        "coverage": "People aged 16 or over living in the London Borough of Barnet who are currently experiencing domestic abuse or experienced it within the previous six months."
+      },
+      "sources": [
+        {
+          "url": "https://www.barnet.gov.uk/children-and-families/domestic-abuse/barnet-domestic-abuse-support-hub-bdash",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "Barnet Council describes a free, confidential and independent service for residents aged 16 or over, its recent-experience criterion, the support offered and separate self-referral and practitioner routes."
+        }
+      ],
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "coverage"
+      ],
+      "evidence": "Barnet Council's current service page establishes the local domestic-abuse service, resident and age criteria, safety and practical support, and a public self-referral route.",
+      "limitations": "Current capacity, waiting or response times, accessibility arrangements and the support offered after assessment are not published. No particular housing, legal or financial outcome is guaranteed."
+    },
+    {
+      "id": "discovery-2e9ff0abda191a44964d",
+      "status": "proposed",
+      "firstSeen": "2026-12-15",
+      "sourceCheckedOn": "2026-12-15",
+      "resource": {
+        "name": "Sanctuary and Crisis Hub — Barnet",
+        "directoryId": "barnet",
+        "category": "Urgent help",
+        "description": "Short-term mental-health crisis intervention and prevention, including an initial assessment, safety planning, one-to-one follow-up, information and links to other support.",
+        "who": "People aged 18 or over in Barnet who are experiencing a mental-health crisis or serious distress and may be suitable for the service.",
+        "access": "Use the Barnet self-referral route on the provider page. The service is appointment only and does not offer drop-in support; professionals use the referral form.",
+        "check": "The service assesses whether it is appropriate and may direct someone to other support. Check the current opening and referral arrangements on the provider page before making contact.",
+        "url": "https://www.mindeb.org.uk/services-for-individuals/wellbeing/sanctuary-and-crisis-hub/",
+        "sourceUrl": "https://www.mindeb.org.uk/services-for-individuals/wellbeing/sanctuary-and-crisis-hub/",
+        "sourceOwner": "Mind in Enfield and Barnet",
+        "coverage": "Adults aged 18 or over in the London Borough of Barnet; the provider also operates a separate Enfield hub."
+      },
+      "sources": [
+        {
+          "url": "https://www.mindeb.org.uk/services-for-individuals/wellbeing/sanctuary-and-crisis-hub/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The provider's current page confirms the Barnet adult crisis-prevention offer, assessment and follow-up support, local self-referral route, professional referral form and appointment-only access."
+        },
+        {
+          "url": "https://www.barnet.gov.uk/adult-social-care/specialised-support/mental-health",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "Barnet Council identifies Sanctuary in Barnet as a local crisis-support option staffed by trained mental-health professionals and links residents to the service."
+        }
+      ],
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "coverage"
+      ],
+      "evidence": "Current provider and council pages establish a Barnet-specific adult crisis-prevention service, its assessment and follow-up activity, appointment-only access and public referral route.",
+      "limitations": "Suitability is assessed and support is not guaranteed. Current capacity, waiting time, accessibility and cost information are not published. Crisis contact numbers have deliberately not been copied into this proposal and should be checked by a person if later needed."
+    },
+    {
+      "id": "discovery-8805017d7dd5bfe3f977",
+      "status": "proposed",
+      "firstSeen": "2026-12-15",
+      "sourceCheckedOn": "2026-12-15",
+      "resource": {
+        "name": "POhWER — independent advocacy in Barnet",
+        "directoryId": "barnet",
+        "category": "Voice and advocacy",
+        "description": "Independent advocacy covering mental health, mental capacity, Care Act decisions, NHS complaints and community advocacy.",
+        "who": "People in Barnet who may qualify for one of POhWER's commissioned advocacy services. Eligibility and who can refer depend on the type of advocacy needed.",
+        "access": "Use the Barnet provider page to choose the relevant referral form. Contact POhWER through the route on that page if you are unsure which advocacy service applies.",
+        "check": "Each advocacy type has different legal criteria and referral rules. Confirm eligibility and the correct referral form with POhWER before submitting a request.",
+        "url": "https://www.pohwer.net/lbbarnet",
+        "sourceUrl": "https://www.pohwer.net/lbbarnet",
+        "sourceOwner": "POhWER",
+        "coverage": "The London Borough of Barnet, with some statutory advocacy delivered through a wider Barnet, Enfield and Haringey service."
+      },
+      "sources": [
+        {
+          "url": "https://www.pohwer.net/lbbarnet",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "POhWER's current Barnet page lists mental-health, mental-capacity, Care Act, NHS complaints and community advocacy, the local partnership and referral forms."
+        },
+        {
+          "url": "https://www.barnet.gov.uk/adult-social-care/carers/help-carers/specialist-advice-and-advocacy-carers",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "Barnet Council identifies POhWER as the provider of Barnet's statutory and independent community advocacy and describes the service as free, confidential and independent."
+        }
+      ],
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "coverage"
+      ],
+      "evidence": "The provider and council identify POhWER as Barnet's independent advocacy route and confirm the advocacy types, local coverage and public referral forms.",
+      "limitations": "Detailed eligibility and who can refer differ between advocacy types. Current capacity, waiting times and accessibility arrangements are not stated on the overview pages."
     }
   ]
 }

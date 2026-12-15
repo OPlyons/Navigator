@@ -1,7 +1,7 @@
 # New resource suggestions
 
-Last saved search: 2026-12-14. 114 of 300 area/category combinations attempted.
-27 resources await publication. Search coverage is limited, not exhaustive.
+Last saved search: 2026-12-15. 120 of 300 area/category combinations attempted.
+30 resources await publication. Search coverage is limited, not exhaustive.
 
 Candidates are public-source research only. They have not been added to the public directory. Eligible additions publish automatically after the normal quality checks; uncertain cases remain flagged. Existing listing reviews have their own progress and limits.
 
@@ -372,4 +372,45 @@ Category: Culture, identity and belonging
 - Evidence: Westminster Council's current page establishes an open community venue with a clear address, hours and drop-in route, plus regular creative, cultural and social activities intended to connect local residents.
 - Limitations: The current page does not state that every activity is free or publish complete booking, age and accessibility details for each session. People should check the latest programme before attending.
 - Source: <https://www.westminster.gov.uk/leisure-libraries-and-community/community-hubs/lilestone-street-community-hub> — The current council page describes the Church Street location, regular public opening hours, drop-in access, community café, free creative sessions, social groups, cultural events, family activity and current contact route.
+
+## Barnet Domestic Abuse Support Hub — barnet
+Candidate: discovery-32a5aff22ab068202dd2. Source checked: 2026-12-15.
+Category: Safety and abuse support
+- What it offers: Free, confidential and independent domestic-abuse support, including safety planning and information about housing, legal and financial options.
+- Who: People aged 16 or over who live in Barnet and are currently experiencing domestic abuse or experienced it within the previous six months.
+- Access: Use the self-referral form on the Barnet Council service page. Professionals have a separate practitioner referral form.
+- Costs/checks: Use a safe device and contact method where possible. The service assesses each referral; current capacity, response time and the support offered will depend on the person's circumstances.
+- Coverage: People aged 16 or over living in the London Borough of Barnet who are currently experiencing domestic abuse or experienced it within the previous six months.
+- Website: <https://www.barnet.gov.uk/children-and-families/domestic-abuse/barnet-domestic-abuse-support-hub-bdash>
+- Evidence: Barnet Council's current service page establishes the local domestic-abuse service, resident and age criteria, safety and practical support, and a public self-referral route.
+- Limitations: Current capacity, waiting or response times, accessibility arrangements and the support offered after assessment are not published. No particular housing, legal or financial outcome is guaranteed.
+- Source: <https://www.barnet.gov.uk/children-and-families/domestic-abuse/barnet-domestic-abuse-support-hub-bdash> — Barnet Council describes a free, confidential and independent service for residents aged 16 or over, its recent-experience criterion, the support offered and separate self-referral and practitioner routes.
+
+## Sanctuary and Crisis Hub — Barnet — barnet
+Candidate: discovery-2e9ff0abda191a44964d. Source checked: 2026-12-15.
+Category: Urgent help
+- What it offers: Short-term mental-health crisis intervention and prevention, including an initial assessment, safety planning, one-to-one follow-up, information and links to other support.
+- Who: People aged 18 or over in Barnet who are experiencing a mental-health crisis or serious distress and may be suitable for the service.
+- Access: Use the Barnet self-referral route on the provider page. The service is appointment only and does not offer drop-in support; professionals use the referral form.
+- Costs/checks: The service assesses whether it is appropriate and may direct someone to other support. Check the current opening and referral arrangements on the provider page before making contact.
+- Coverage: Adults aged 18 or over in the London Borough of Barnet; the provider also operates a separate Enfield hub.
+- Website: <https://www.mindeb.org.uk/services-for-individuals/wellbeing/sanctuary-and-crisis-hub/>
+- Evidence: Current provider and council pages establish a Barnet-specific adult crisis-prevention service, its assessment and follow-up activity, appointment-only access and public referral route.
+- Limitations: Suitability is assessed and support is not guaranteed. Current capacity, waiting time, accessibility and cost information are not published. Crisis contact numbers have deliberately not been copied into this proposal and should be checked by a person if later needed.
+- Source: <https://www.mindeb.org.uk/services-for-individuals/wellbeing/sanctuary-and-crisis-hub/> — The provider's current page confirms the Barnet adult crisis-prevention offer, assessment and follow-up support, local self-referral route, professional referral form and appointment-only access.
+- Source: <https://www.barnet.gov.uk/adult-social-care/specialised-support/mental-health> — Barnet Council identifies Sanctuary in Barnet as a local crisis-support option staffed by trained mental-health professionals and links residents to the service.
+
+## POhWER — independent advocacy in Barnet — barnet
+Candidate: discovery-8805017d7dd5bfe3f977. Source checked: 2026-12-15.
+Category: Voice and advocacy
+- What it offers: Independent advocacy covering mental health, mental capacity, Care Act decisions, NHS complaints and community advocacy.
+- Who: People in Barnet who may qualify for one of POhWER's commissioned advocacy services. Eligibility and who can refer depend on the type of advocacy needed.
+- Access: Use the Barnet provider page to choose the relevant referral form. Contact POhWER through the route on that page if you are unsure which advocacy service applies.
+- Costs/checks: Each advocacy type has different legal criteria and referral rules. Confirm eligibility and the correct referral form with POhWER before submitting a request.
+- Coverage: The London Borough of Barnet, with some statutory advocacy delivered through a wider Barnet, Enfield and Haringey service.
+- Website: <https://www.pohwer.net/lbbarnet>
+- Evidence: The provider and council identify POhWER as Barnet's independent advocacy route and confirm the advocacy types, local coverage and public referral forms.
+- Limitations: Detailed eligibility and who can refer differ between advocacy types. Current capacity, waiting times and accessibility arrangements are not stated on the overview pages.
+- Source: <https://www.pohwer.net/lbbarnet> — POhWER's current Barnet page lists mental-health, mental-capacity, Care Act, NHS complaints and community advocacy, the local partnership and referral forms.
+- Source: <https://www.barnet.gov.uk/adult-social-care/carers/help-carers/specialist-advice-and-advocacy-carers> — Barnet Council identifies POhWER as the provider of Barnet's statutory and independent community advocacy and describes the service as free, confidential and independent.
 
