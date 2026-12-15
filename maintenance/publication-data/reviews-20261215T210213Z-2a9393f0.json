@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "kind": "source_reviews",
+  "sourceDay": "2026-12-15",
+  "applied": [
+    {
+      "id": "hounslow-discovered-a487743bcee3",
+      "checkedOn": "2026-12-15",
+      "fields": [],
+      "beforeFingerprint": "c274d1941fe863902fdc034efdd0f2dbfc26408b062bb19720fa6ec83d93d1a2",
+      "afterFingerprint": "c274d1941fe863902fdc034efdd0f2dbfc26408b062bb19720fa6ec83d93d1a2"
+    },
+    {
+      "id": "islington-access-hubs",
+      "checkedOn": "2026-12-15",
+      "fields": [
+        "check"
+      ],
+      "beforeFingerprint": "01cceb8bef4542bd54b9357acd3ee9eff3d2b96f454c041d8affb9c2ebcfe045",
+      "afterFingerprint": "3382a96203a819d53877e489388fc85313dd697d0c7ee153b90c61a17026b00e"
+    },
+    {
+      "id": "islington-discovered-05f45a946bb5",
+      "checkedOn": "2026-12-15",
+      "fields": [
+        "access",
+        "check"
+      ],
+      "beforeFingerprint": "a4a29f4c2f4b6df2450dc8fad550140f3e3265f9d5a27cec85e637f3b76efcb0",
+      "afterFingerprint": "0ff2918934458e75b58d05d5165de501aca7b2f54aeaf2d68bfe716fefe133b0"
+    },
+    {
+      "id": "kensington-chelsea-foodbank",
+      "checkedOn": "2026-12-15",
+      "fields": [
+        "check"
+      ],
+      "beforeFingerprint": "d9131efc7e503c6b065d4b3df9e3b4b2098130b7614b38b5cc82b27a08b44ec8",
+      "afterFingerprint": "232a0c6bfa9d04af187687dcaaed9df5855e990a75e1627c29a5cc7c1f917d32"
+    },
+    {
+      "id": "kensington-chelsea-refettorio-felix",
+      "checkedOn": "2026-12-15",
+      "fields": [
+        "access"
+      ],
+      "beforeFingerprint": "4085c4094be2b74bdfd96e469a94f7091db1d76d3d014b67e211c73b5fa24228",
+      "afterFingerprint": "316ac26af6a6a12447219a5e341dcb6779e50de7e3229179ea81db8803192c77"
+    },
+    {
+      "id": "kensington-chelsea-restart-react",
+      "checkedOn": "2026-12-15",
+      "fields": [
+        "access"
+      ],
+      "beforeFingerprint": "9bbd9a9c26227a3fb5b091dde3a4636e6d166e0103daafddacc04cd4f89bef29",
+      "afterFingerprint": "2825da3fbea7f7e5ee9eee09d2aa00bfa699b7f3e9a2b4af53d8e0a4eef835bf"
+    },
+    {
+      "id": "milton-keynes-community-fridges",
+      "checkedOn": "2026-12-15",
+      "fields": [
+        "access",
+        "check"
+      ],
+      "beforeFingerprint": "dfe6da0c459271eba2ffc24d9bd5b290381f1f889cc1e0607d36f2b7d5cb4833",
+      "afterFingerprint": "cb163b05b603f88265eef1059642331affba1aa30f41352f69a0f4c8bcdfc031"
+    },
+    {
+      "id": "milton-keynes-food-bank",
+      "checkedOn": "2026-12-15",
+      "fields": [
+        "access",
+        "check"
+      ],
+      "beforeFingerprint": "fca53ed886a1e6a4c66076af074fd51a032fde07f57a0bf845f6e8d6b1023d74",
+      "afterFingerprint": "82effe861ca1e8b41cfa898a3eb582c9767c3bf8000abcc8702d9692ddf754c7"
+    }
+  ],
+  "skipped": []
+}
