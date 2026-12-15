@@ -9,13 +9,49 @@ Automated source checks do not confirm availability. Evidence-backed factual upd
 
 ## Findings
 
-### Build on Belief — housing and benefits support — westminster
+### Centrepoint — housing help for ages 16–25 — wider-support
+Field: **check** · **Priority review**
+- Current: The helpline normally opens Monday–Friday, 9am–5pm. Centrepoint accommodation needs a council referral and is not arranged directly through the helpline.
+- Suggested: The helpline normally opens Monday–Friday, 9am–5pm. Check Centrepoint’s Christmas opening hours before calling over the holidays. Centrepoint accommodation needs a council referral and is not arranged directly through the helpline.
+- Why: Check the separate serviceNotice before publishing this reminder. Navigator says 25 and 26 December 2026 and 1 January 2027. The provider lists 25 and 28 December and 1 January with no year. Verify the year and dates before changing that notice.
+- Evidence summary: Centrepoint gives normal weekday hours and council referrals for housing. Its phone and WhatsApp sections both include a Christmas closure on 28 December without specifying the year.
+- Source: <https://centrepoint.org.uk/do-you-need-help/i-need-help-now/speak-someone>
+- First found: 2026-12-15; last seen: 2026-12-15.
+
+### akt — LGBTQ+ housing support for ages 16–25 — wider-support
 Field: **access**
-- Current: Phone the Housing Support team or contact them through the website. You can ask directly for help.
-- Suggested: Phone the Housing Support team or contact them through the website. You can ask directly for help. Support is available online and in person at service hubs.
-- Why: Show the two ways support is delivered without implying that a hub accepts walk-ins.
-- Evidence summary: The service access section lists online support and in-person support through hubs. It invites direct enquiries via the website or team.
-- Source: <https://www.buildonbelief.org.uk/westminster-housing-support>
+- Current: Use the provider’s live chat or complete the self-referral form. Check the form for availability in your region.
+- Suggested: Use live chat Monday to Thursday, 10am–4.30pm, or Friday, 10am–3pm. You can also refer yourself online. Check the form for availability in your region.
+- Why: Show when a live adviser is available, including the earlier Friday finish.
+- Evidence summary: The provider gives regular chat hours for Monday to Thursday and Friday and a separate self-referral route.
+- Source: <https://www.akt.org.uk/get-immediate-support/>
+- First found: 2026-12-15; last seen: 2026-12-15.
+
+### Cardinal Hume Centre — westminster
+Field: **who**
+- Current: Children, young people and families facing poverty or homelessness; service criteria vary.
+- Suggested: For welcome and assessment, you must be aged 16–25 or a parent or carer with children under 25. You must also live in Westminster or have a connection to the area and need help with housing, money, work, learning or immigration. If you are unsure, contact the Centre.
+- Why: The current wording misses the criteria for initial assessment.
+- Evidence summary: The welcome team specifies the age or parenting criteria, a Westminster connection and a relevant support need. It invites enquiries if unsure.
+- Source: <https://www.cardinalhumecentre.org.uk/get-help/welcome-and-assessment/>
+- First found: 2026-12-15; last seen: 2026-12-15.
+
+### Cardinal Hume Centre — westminster
+Field: **access**
+- Current: Telephone or use the Get Help section.
+- Suggested: Call the welcome hub Monday to Friday, 9am–3pm, or email to make an appointment. You can also walk in Monday to Thursday, 9.30am–3.30pm. The last walk-in appointment is at 2pm. Ask for an interpreter when you contact the team if you need one.
+- Why: Give the assessment route and the earlier cut-off for walk-in appointments.
+- Evidence summary: The team accepts phone, email and in-person enquiries. Its contact section distinguishes phone and walk-in hours, the last appointment and interpreter requests.
+- Source: <https://www.cardinalhumecentre.org.uk/get-help/welcome-and-assessment/>
+- First found: 2026-12-15; last seen: 2026-12-15.
+
+### Cardinal Hume Centre — westminster
+Field: **phone**
+- Current: 020 7222 1602
+- Suggested: 020 7227 1673
+- Why: Use the dedicated welcome hub number for people seeking help. The current number is general reception.
+- Evidence summary: The Centre gives this number for help, assessment and appointments. It also appears on the welcome and assessment page.
+- Source: <https://www.cardinalhumecentre.org.uk/about-us/find-us/>
 - First found: 2026-12-15; last seen: 2026-12-15.
 
 ### Mary Ward Legal Centre — camden
@@ -45,31 +81,22 @@ Field: **check**
 - Source: <https://saassbmk.org.uk/make-a-referral/>
 - First found: 2026-12-14; last seen: 2026-12-14.
 
-### Shelter emergency housing advice — wider-support
-Field: **access**
-- Current: Call the free helpline or use Shelter’s online housing advice. Ask for an interpreter if you need one.
-- Suggested: Call the free helpline or use Shelter’s online housing advice. Ask for an interpreter if you need one. If you are deaf or have a speech impairment, you can try webchat or use Relay UK by app or textphone.
-- Why: Include the alternatives Shelter gives for people who cannot use a voice call.
-- Evidence summary: The provider describes webchat and conversations by Relay UK app or textphone alongside the interpreter option.
-- Source: <https://england.shelter.org.uk/get_help/helpline>
+### The Connection at St Martin’s — westminster
+Field: **check**
+- Current: Free. General drop-in Mon, Tue, Thu and Fri mornings; Wednesday morning is a women’s space.
+- Suggested: Free. General drop-in is Monday, Tuesday, Thursday and Friday, 9am–1.30pm. Wednesday mornings are for women only. The centre is closed at weekends.
+- Why: Give the actual end of general drop-in and clarify weekend access.
+- Evidence summary: The Westminster timetable gives four general drop-in days, separate Wednesday arrangements and no weekend opening.
+- Source: <https://www.connection-at-stmartins.org.uk/get-help-homelessness/>
 - First found: 2026-12-15; last seen: 2026-12-15.
 
-### Transform Housing & Support — surrey
-Field: **who**
-- Current: People whose needs match a local Transform service. Surrey coverage, age criteria and accommodation vary by project.
-- Suggested: People whose needs match a local Transform service. Surrey coverage, age criteria and accommodation vary by project. For temporary accommodation, you need a connection to the local area.
-- Why: Explain the local connection requirement only for the temporary accommodation projects.
-- Evidence summary: Transform states in its temporary accommodation section that clients must have a local connection to be eligible.
-- Source: <https://transformhousing.org.uk/services-we-provide>
-- First found: 2026-12-15; last seen: 2026-12-15.
-
-### Transform Housing & Support — surrey
-Field: **access**
-- Current: Contact the relevant local team. Referrals are generally made by housing, social care, probation or another support agency.
-- Suggested: Contact the relevant local team. Referrals generally come from housing, social care, probation or another support agency. For temporary accommodation, the local council makes the referral.
-- Why: Distinguish the council route for temporary accommodation from general agency referrals.
-- Evidence summary: Transform’s temporary accommodation section specifies council referrals. Its general referral guidance lists several agencies for other services.
-- Source: <https://transformhousing.org.uk/services-we-provide>
+### The Passage — homelessness resource centre — westminster
+Field: **check**
+- Current: Check current opening times. Step-free entrance is available through St Vincent’s Centre.
+- Suggested: Visit Monday to Friday, 9am–noon or 1pm–3.30pm. For step-free access, go to the St Vincent’s Centre entrance and ring the buzzer. Check opening times before travelling.
+- Why: Show the midday break and how to use the step-free entrance.
+- Evidence summary: The provider lists two weekday visiting periods and directs people needing step-free access to the St Vincent’s Centre buzzer.
+- Source: <https://passage.org.uk/get-help/>
 - First found: 2026-12-15; last seen: 2026-12-15.
 
 ### UnityMK — milton-keynes
@@ -80,6 +107,24 @@ Field: **check**
 - Evidence summary: The centre page lists crisis support for people sleeping rough or homeless from 8am to 10.30am on Christmas and New Year bank holidays without specifying a year. Do not assume these times apply this winter.
 - Source: <https://www.unitymk.org/ups-welfare-centre>
 - First found: 2026-12-14; last seen: 2026-12-14.
+
+### Westminster Housing Solutions — westminster
+Field: **access**
+- Current: Use the online contact form or call.
+- Suggested: Use Westminster’s housing advice portal if you are homeless or worried about losing your home. You can also call Housing Solutions. The general enquiries form is for other questions.
+- Why: The existing wording could send people seeking housing help to the general enquiries form.
+- Evidence summary: The council distinguishes its Housing advice portal for homelessness and housing concerns from its general enquiries form. The homelessness page provides the phone route.
+- Source: <https://www.westminster.gov.uk/contact-housing-solutions-service>
+- First found: 2026-12-15; last seen: 2026-12-15.
+
+### Westminster Housing Solutions — westminster
+Field: **url**
+- Current: https://www.westminster.gov.uk/housing/homelessness/help-and-assistance-singles
+- Suggested: https://www.westminster.gov.uk/contact-housing-solutions-service
+- Why: Take people directly to the council page that identifies the correct portal.
+- Evidence summary: The council contact page links to the housing advice portal for people who are homeless or worried about becoming homeless.
+- Source: <https://www.westminster.gov.uk/contact-housing-solutions-service>
+- First found: 2026-12-15; last seen: 2026-12-15.
 
 
 ## Could not verify

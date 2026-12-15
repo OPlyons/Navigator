@@ -592,13 +592,22 @@
       "sourceUrls": [
         "https://www.cnwl.nhs.uk/services/mental-health-services/adult-and-older-adult/single-point-access"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-15",
+      "nextEligibleCheck": "2027-01-05",
+      "dueOn": "2027-01-12",
+      "lastAttempt": "2026-12-15",
+      "lastOutcome": "source_confirmed",
+      "evidence": "CNWL’s Single Point of Access page gives current urgent mental health support routes, including geographical and out-of-hours details. Keep the direct NHS page.",
+      "attempts": [
+        {
+          "day": "2026-12-15",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://www.cnwl.nhs.uk/services/mental-health-services/adult-and-older-adult/single-point-access"
+          ],
+          "evidence": "CNWL’s Single Point of Access page gives current urgent mental health support routes, including geographical and out-of-hours details. Keep the direct NHS page."
+        }
+      ]
     },
     "1IUjBS1t": {
       "title": "Coaching and mentoring providers",
@@ -614,15 +623,28 @@
       "sourceUrls": [
         "https://www.asmentoring.co.uk/",
         "https://connectionsinmind.com/",
-        "https://www.hendrickxautism.com/"
+        "https://www.hendrickxautism.com/",
+        "https://connectionsinmind.com/coaching/"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-15",
+      "nextEligibleCheck": "2027-01-05",
+      "dueOn": "2027-01-12",
+      "lastAttempt": "2026-12-15",
+      "lastOutcome": "source_confirmed",
+      "evidence": "ASM and Hendrickx Associates describe mentoring and coaching. The Connections in Mind homepage showed a verification screen; its readable coaching page confirms one-to-one executive function coaching for children and adults. Use the direct coaching page. Fees not verified.",
+      "attempts": [
+        {
+          "day": "2026-12-15",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://www.asmentoring.co.uk/",
+            "https://connectionsinmind.com/",
+            "https://www.hendrickxautism.com/",
+            "https://connectionsinmind.com/coaching/"
+          ],
+          "evidence": "ASM and Hendrickx Associates describe mentoring and coaching. The Connections in Mind homepage showed a verification screen; its readable coaching page confirms one-to-one executive function coaching for children and adults. Use the direct coaching page. Fees not verified."
+        }
+      ]
     },
     "1MSSw4T6": {
       "title": "Young Hounslow Sexual Health",
@@ -638,13 +660,22 @@
       "sourceUrls": [
         "https://www.turning-point.co.uk/services/young-hounslow-sexual-health"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-15",
+      "nextEligibleCheck": "2027-01-05",
+      "dueOn": "2027-01-12",
+      "lastAttempt": "2026-12-15",
+      "lastOutcome": "source_confirmed",
+      "evidence": "Turning Point confirms free sexual health advice and relationships education for young people up to age 24 in Hounslow. Its page describes self-referral by email and links to local clinics.",
+      "attempts": [
+        {
+          "day": "2026-12-15",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://www.turning-point.co.uk/services/young-hounslow-sexual-health"
+          ],
+          "evidence": "Turning Point confirms free sexual health advice and relationships education for young people up to age 24 in Hounslow. Its page describes self-referral by email and links to local clinics."
+        }
+      ]
     },
     "1MaracR2": {
       "title": "ADHD assessments",
@@ -7113,12 +7144,12 @@
     "asOf": "2026-12-15",
     "total": 293,
     "sourceChecksOverdue": 0,
-    "eligibleRemaining": 289,
+    "eligibleRemaining": 286,
     "firstDueOn": "2026-12-22",
-    "remainingDueByFirstDeadline": 289,
-    "remainingCapacityByFirstDeadline": 141,
+    "remainingDueByFirstDeadline": 286,
+    "remainingCapacityByFirstDeadline": 138,
     "minimumShortfallByFirstDeadline": 148,
     "capacitySufficient": false,
-    "note": "292 resources shared the 24 November baseline. At three checks per batch and six batches a day, at most 144 checks are possible from 15 to 22 December inclusive. Three completed in this batch. Retries may reduce capacity."
+    "note": "292 resources shared the 24 November baseline. At most 144 checks are possible from 15 to 22 December inclusive. Six completed so far. Retries may reduce capacity."
   }
 }
