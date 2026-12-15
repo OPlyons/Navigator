@@ -865,7 +865,7 @@
       "description": "Emergency food parcels and practical support when you cannot afford food.",
       "who": "Local people experiencing financial hardship.",
       "access": "Contact Brent Hubs on 020 8937 6792, or an organisation already supporting you, to discuss a voucher. Help through Hardship can also help on 0808 208 2138.",
-      "check": "A voucher is issued after discussing your situation. Get the code before collecting and check the current centre and times.",
+      "check": "Get a voucher code before collecting. Each code is for one visit. Christmas 2026: Kingsbury’s last session is 16 December and it reopens on 6 January. Neasden has an extra session on 23 December, 12.30pm–3pm, then reopens on 5 January. Check the centre and times before travelling.",
       "url": "https://brent.foodbank.org.uk/get-help/foodbank-vouchers/",
       "phone": "020 3745 5972",
       "picture": "help",
@@ -878,22 +878,29 @@
         "foodbank referral",
         "how to get a voucher"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-15",
+      "nextReview": "2027-01-12",
       "sourceUrl": "https://brent.foodbank.org.uk/get-help/foodbank-vouchers/",
       "sourceOwner": "Brent Foodbank",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-15",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "check",
+          "phone",
+          "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "Brent Foodbank confirms one voucher code per visit. Its December 2026 timetable and temporary hours show different Christmas arrangements for Kingsbury and Neasden. Check the venue before travelling.",
         "evidenceUrls": [
-          "https://brent.foodbank.org.uk/get-help/how-to-get-help/"
+          "https://brent.foodbank.org.uk/get-help/foodbank-vouchers/",
+          "https://brent.foodbank.org.uk/locations/",
+          "https://brent.foodbank.org.uk/get-help/outreach-timetable/"
         ]
       }
     },
@@ -2368,7 +2375,7 @@
       "category": "Food and essentials",
       "description": "Free hot meals and friendly company in a welcoming community setting.",
       "who": "People who would like a community meal.",
-      "access": "Come along without booking; see the current venue timetable.",
+      "access": "No booking needed. New Horizons Centre: Monday to Wednesday, 6pm–8pm. Ark Elvin Academy: Wednesday, 6pm–8pm in term time only. Laurence’s Larder: Thursday, noon–2pm. Check the timetable before travelling.",
       "check": "The meals are free. Venues and days vary; check before travelling.",
       "url": "https://www.sufra-nwlondon.org.uk/our-services/community-kitchen/",
       "phone": "020 3441 1335",
@@ -2380,21 +2387,25 @@
         "social connection",
         "free"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-15",
+      "nextReview": "2027-01-12",
       "sourceUrl": "https://www.sufra-nwlondon.org.uk/our-services/community-kitchen/",
       "sourceOwner": "Sufra NW London",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-15",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
+          "who",
+          "access",
+          "check",
+          "phone",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "Sufra lists free hot meals without booking, including a term-time-only Wednesday service at Ark Elvin Academy. The regular timetable does not confirm individual holiday sessions.",
         "evidenceUrls": [
           "https://www.sufra-nwlondon.org.uk/our-services/community-kitchen/"
         ]
@@ -2419,21 +2430,25 @@
         "advice",
         "membership"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-15",
+      "nextReview": "2027-01-12",
       "sourceUrl": "https://www.sufra-nwlondon.org.uk/our-services/community-wellbeing-service/",
       "sourceOwner": "Sufra NW London",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-15",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
+          "who",
+          "access",
+          "check",
+          "phone",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "Sufra confirms the Brent family eligibility criteria, the £4 weekly fee, three-month model and online application. The community shop, café, advice and wellbeing activities are separate from emergency food aid. Membership availability was not confirmed.",
         "evidenceUrls": [
           "https://www.sufra-nwlondon.org.uk/our-services/community-wellbeing-service/"
         ]
@@ -2447,7 +2462,7 @@
       "description": "Food parcels, toiletries and help finding further support.",
       "who": "People who cannot afford food, mainly in Brent.",
       "access": "Ask a listed Sufra referral agency, or call Brent Hubs on 020 8937 6792. If you cannot call or are unsure, visit a Sufra Food Bank session for help getting a referral.",
-      "check": "Food Bank support needs a referral. Tell the adviser about dietary needs and cooking facilities; check session times before travelling.",
+      "check": "A referral is needed. Tell the adviser about dietary needs and cooking facilities. If an agency referred you and you have already had six parcels in the past year, contact Brent Hubs about a further assessment. If you cannot get to a hub, ask for a callback. Check session times before travelling.",
       "url": "https://www.sufra-nwlondon.org.uk/get-help/get-a-food-parcel/",
       "phone": "020 3441 1335",
       "picture": "help",
@@ -2460,23 +2475,28 @@
         "foodbank referral",
         "how to get a voucher"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-15",
+      "nextReview": "2027-01-12",
       "sourceUrl": "https://www.sufra-nwlondon.org.uk/get-help/get-a-food-parcel/",
       "sourceOwner": "Sufra NW London",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-15",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
+          "who",
+          "access",
+          "check",
+          "phone",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "Sufra confirms food parcels and toiletries by referral, with Brent Hubs advice after six parcels. Its parcel page specifies an in-person assessment and a callback option if unable to attend. Its wider food aid page also describes phone contact. Confirm arrangements with Brent Hubs.",
         "evidenceUrls": [
-          "https://www.sufra-nwlondon.org.uk/get-help/get-a-food-parcel/"
+          "https://www.sufra-nwlondon.org.uk/get-help/get-a-food-parcel/",
+          "https://www.sufra-nwlondon.org.uk/our-services/food-aid/"
         ]
       }
     },
@@ -11529,23 +11549,28 @@
         "foodbank referral",
         "how to get a voucher"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-15",
+      "nextReview": "2027-01-12",
       "sourceUrl": "https://camden.foodbank.org.uk/emergency-food/get-a-food-voucher",
       "sourceOwner": "Camden Foodbank / Trussell",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-15",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
+          "who",
+          "access",
+          "phone",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "Camden Foodbank confirms that Camden Citizens Advice Bureau can issue vouchers after discussing your circumstances. The foodbank lists telephone contact as the quickest way to reach it. Current festive opening hours were not confirmed.",
         "evidenceUrls": [
-          "https://camden.foodbank.org.uk/emergency-food/get-a-food-voucher"
+          "https://camden.foodbank.org.uk/emergency-food/get-a-food-voucher",
+          "https://camden.foodbank.org.uk/",
+          "https://camden.foodbank.org.uk/contact-us"
         ]
       }
     },
@@ -30158,9 +30183,9 @@
       "name": "Stonewall Housing — LGBTQ+ housing advice",
       "category": "Housing and homelessness",
       "description": "Specialist housing advice and advocacy for LGBTQ+ people facing housing problems.",
-      "who": "LGBTQ+ people in the UK who are homeless or at risk of homelessness.",
-      "access": "Call the housing advice line or complete the Get Help form on the provider’s website.",
-      "check": "Free and confidential advice. Check current opening times. Advice is not a guarantee of an available home or emergency accommodation.",
+      "who": "LGBTQ+ people of any age living in the UK who need housing advice, including people facing homelessness or living somewhere unsafe.",
+      "access": "Use the Self Referral Form for the quickest response. You can also call the housing advice line on weekdays from 10am to 1pm or use live chat on weekdays from 2pm to 5pm.",
+      "check": "Advice is free and confidential. Stonewall Housing cannot provide or arrange emergency accommodation.",
       "url": "https://stonewallhousing.org/gethelp/",
       "phone": "0800 6 404 404",
       "picture": "people",
@@ -30175,19 +30200,24 @@
       "audiences": [
         "lgbtq"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-15",
+      "nextReview": "2027-01-12",
       "sourceUrl": "https://stonewallhousing.org/gethelp/",
       "sourceOwner": "Stonewall Housing",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-15",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "check",
+          "phone",
+          "url"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "Stonewall Housing offers free, confidential housing advice to LGBTQ+ people of all ages across the UK. It lists self-referral, weekday phone and live chat hours, and states it cannot provide or access emergency accommodation.",
         "evidenceUrls": [
           "https://stonewallhousing.org/gethelp/"
         ]
@@ -31220,8 +31250,8 @@
         "rough sleeper",
         "somewhere to sleep"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-15",
+      "nextReview": "2027-01-12",
       "sourceUrl": "https://thestreetlink.org.uk/start",
       "sourceOwner": "StreetLink",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -31234,16 +31264,19 @@
         "emergency-housing"
       ],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-15",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
-          "url"
+          "access",
+          "check",
+          "coverage"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "StreetLink’s live alert page returned no readable text. Indexed official information confirms the over-18 rough sleeping alert route in England and Wales. Hackney Council confirms location and time details and that this is not an emergency service. Self-alerts were not independently confirmed.",
         "evidenceUrls": [
-          "https://thestreetlink.org.uk/start"
+          "https://thestreetlink.org.uk/start",
+          "https://www.hackney.gov.uk/housing/homelessness/help-if-youre-homeless-or-rough-sleeping/tell-us-about-rough-sleeper"
         ]
       }
     },
@@ -38154,7 +38187,7 @@
       "description": "Emergency groceries for three days, with some toiletries and household essentials.",
       "who": "People of any age living in the London Borough of Barnet who are struggling to afford food.",
       "access": "No voucher or referral needed. Register at the hall behind St Mary’s, 279 High Road, East Finchley, N2 8HG. Arrive between noon and 1pm on a Tuesday or Saturday for your first visit.",
-      "check": "Bring recent proof of address for each adult over 18 you are collecting for. If you do not have it for the first visit, the foodbank says to bring it next time. Check the provider page for what to bring for a baby under one.",
+      "check": "Bring proof of address dated within the last three months for each adult over 18 you collect for. For a baby under one, bring an official document showing their name, date of birth and address. If evidence is missing on your first visit, bring it next time. The foodbank says it cannot continue support after three visits without it.",
       "coverage": "Barnet residents; collection in East Finchley.",
       "url": "https://www.finchleyfoodbank.org.uk/get-help",
       "sourceUrl": "https://www.finchleyfoodbank.org.uk/get-help",
@@ -38171,18 +38204,22 @@
         "toiletries"
       ],
       "audiences": [],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-15",
+      "nextReview": "2027-01-12",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-15",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
-          "url"
+          "who",
+          "access",
+          "check",
+          "url",
+          "coverage"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "Finchley Foodbank confirms three days of emergency food for Barnet residents without a voucher, first registration before 1pm on Tuesdays or Saturdays, and evidence requirements for adults and babies. Holiday hours were not confirmed.",
         "evidenceUrls": [
           "https://www.finchleyfoodbank.org.uk/get-help"
         ]

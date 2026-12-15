@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "kind": "source_reviews",
+  "sourceDay": "2026-12-15",
+  "applied": [
+    {
+      "id": "wider-stonewall-housing",
+      "checkedOn": "2026-12-15",
+      "fields": [
+        "who",
+        "access",
+        "check"
+      ],
+      "beforeFingerprint": "16d91e71b43cfedaa1580a815906fae5948687c8a6d99b874f7a34ad5ac726c9",
+      "afterFingerprint": "3dbd7bfdb35256acf40a7cd09fb1f1df048b5742849ada4bf6f49996ef32a7f7"
+    },
+    {
+      "id": "wider-streetlink",
+      "checkedOn": "2026-12-15",
+      "fields": [],
+      "beforeFingerprint": "306a76b0691c069ea7ca9ad7b2c79c6d87cc850ab7b157d56e158377f85d43b4",
+      "afterFingerprint": "306a76b0691c069ea7ca9ad7b2c79c6d87cc850ab7b157d56e158377f85d43b4"
+    },
+    {
+      "id": "barnet-discovered-fde4b129238c",
+      "checkedOn": "2026-12-15",
+      "fields": [
+        "check"
+      ],
+      "beforeFingerprint": "80ba75c9b25ed6d5549806c59b09662459704525282eb43705b987d4658611be",
+      "afterFingerprint": "2d43ce8104a1ba010894f4fbd3e6a8e48d12e6db85c28da45156f7944fc141ad"
+    },
+    {
+      "id": "brent-foodbank",
+      "checkedOn": "2026-12-15",
+      "fields": [
+        "check"
+      ],
+      "beforeFingerprint": "b75c20000b84c43d344005871d627bb1cdc359bc19ece2005e8956f5227fdcf5",
+      "afterFingerprint": "2e6e2124202b8a200efe2840bd01430e6cafccffb7c4526c4d8341b3533d30d7"
+    },
+    {
+      "id": "brent-sufra-food",
+      "checkedOn": "2026-12-15",
+      "fields": [
+        "check"
+      ],
+      "beforeFingerprint": "538a6193d6bab6452773a6dc8890e3cc40c1a19c68404f0b2ec12a38cb7240d7",
+      "afterFingerprint": "6ed4e562bafdb3f9b91f82c93da7d956edd8b3fd40924623c3615da7e3a2806a"
+    },
+    {
+      "id": "brent-sufra-kitchen",
+      "checkedOn": "2026-12-15",
+      "fields": [
+        "access"
+      ],
+      "beforeFingerprint": "9c85cb75f71fc3daee1be2acf5bc1184dd7efc64e7f8b2596e7ef357222e23c7",
+      "afterFingerprint": "8293328e65058861c46da932a34c6a9bfa95f16b0dfe248caf9209ee9f535464"
+    },
+    {
+      "id": "brent-sufra-wellbeing",
+      "checkedOn": "2026-12-15",
+      "fields": [],
+      "beforeFingerprint": "2cf50c7dfe9504c049e86c16139fbe6edbd1ed0ceedc549b335ba20d406009d9",
+      "afterFingerprint": "2cf50c7dfe9504c049e86c16139fbe6edbd1ed0ceedc549b335ba20d406009d9"
+    },
+    {
+      "id": "camden-foodbank",
+      "checkedOn": "2026-12-15",
+      "fields": [],
+      "beforeFingerprint": "91ca21f2463433dc9d0677c78d00f3c6a0a7580ed254f627043a66ba83cae24e",
+      "afterFingerprint": "91ca21f2463433dc9d0677c78d00f3c6a0a7580ed254f627043a66ba83cae24e"
+    }
+  ],
+  "skipped": []
+}
