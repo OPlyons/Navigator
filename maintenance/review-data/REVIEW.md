@@ -1,22 +1,22 @@
 # Directory review queue
 
-Updated: 2026-12-14. 988 of 988 listings attempted in the last 28 days.
+Updated: 2026-12-15. 988 of 988 listings attempted in the last 28 days.
 986 listings had provider or official source content read in that period.
-Last recorded run: 2026-12-14.
+Last recorded run: 2026-12-15.
 2 listings are overdue for a source check. Routine capacity: 1344 per 28 days.
 
 Automated source checks do not confirm availability. Evidence-backed factual updates and actual source-check dates are published through the normal quality checks; ambiguous findings stay here.
 
 ## Findings
 
-### Kensington & Chelsea Housing Solutions — kensington-chelsea
+### Build on Belief — housing and benefits support — westminster
 Field: **access**
-- Current: Use the council Housing Hub contact details or visit the Customer Service Centre.
-- Suggested: Call or email the Housing Solutions Team first. You can also visit the Customer Service Centre Monday to Friday, 9am to 5pm, except bank holidays.
-- Why: Explain how the council recommends making contact and when people can visit.
-- Evidence summary: The council asks people to phone or email first, and lists visits from 9am to 5pm Monday to Friday with bank holidays excluded.
-- Source: <https://www.rbkc.gov.uk/housing-solutions-team>
-- First found: 2026-12-14; last seen: 2026-12-14.
+- Current: Phone the Housing Support team or contact them through the website. You can ask directly for help.
+- Suggested: Phone the Housing Support team or contact them through the website. You can ask directly for help. Support is available online and in person at service hubs.
+- Why: Show the two ways support is delivered without implying that a hub accepts walk-ins.
+- Evidence summary: The service access section lists online support and in-person support through hubs. It invites direct enquiries via the website or team.
+- Source: <https://www.buildonbelief.org.uk/westminster-housing-support>
+- First found: 2026-12-15; last seen: 2026-12-15.
 
 ### Mary Ward Legal Centre — camden
 Field: **check**
@@ -25,15 +25,6 @@ Field: **check**
 - Why: Manual review only: the previous appointment notice is dated and the target week for the form has passed. Do not assume bookings reopened.
 - Evidence summary: The pro bono page still says no appointments are available alongside a target of the week starting 30 November for the form to return. It gives no subsequent status.
 - Source: <https://www.marywardlegal.org.uk/legal-advice/general-legal-advice/>
-- First found: 2026-12-14; last seen: 2026-12-14.
-
-### Milton Keynes Housing Solutions — milton-keynes
-Field: **access**
-- Current: Use the council housing advice page and online advice tool, or contact Housing Solutions.
-- Suggested: Use the online housing advice tool or call Housing Solutions. The phone line is open Monday to Friday, 9am to 5pm, except Wednesday when it opens at 10.30am. For emergencies outside these hours, see “How housing solutions can help you” on the council website.
-- Why: Show the different Wednesday opening time and where to find the emergency contact.
-- Evidence summary: The council lists 9am to 5pm on Monday, Tuesday, Thursday and Friday, 10.30am to 5pm on Wednesday, and a separate out-of-hours emergency contact.
-- Source: <https://www.milton-keynes.gov.uk/housing/housing-solutions-and-homelessness-advice/how-housing-solutions-can-help-you>
 - First found: 2026-12-14; last seen: 2026-12-14.
 
 ### New Horizon Youth Centre — camden
@@ -54,59 +45,32 @@ Field: **check**
 - Source: <https://saassbmk.org.uk/make-a-referral/>
 - First found: 2026-12-14; last seen: 2026-12-14.
 
-### The Shelter MK — milton-keynes
+### Shelter emergency housing advice — wider-support
 Field: **access**
-- Current: Use the Get Help form to refer yourself or another person, or call the team.
-- Suggested: Call or email The Shelter MK to refer yourself or ask about someone else. If you have nowhere to sleep tonight, see “Nowhere to sleep tonight?” on its Get Help page.
-- Why: Use the contact methods the provider gives for referrals and distinguish them from same-night help.
-- Evidence summary: The Get Help page directs people to phone or email for self-referrals and for help with someone else. It has a separate section on emergency options for tonight.
-- Source: <https://thesheltermk.org/get-help/>
-- First found: 2026-12-14; last seen: 2026-12-14.
+- Current: Call the free helpline or use Shelter’s online housing advice. Ask for an interpreter if you need one.
+- Suggested: Call the free helpline or use Shelter’s online housing advice. Ask for an interpreter if you need one. If you are deaf or have a speech impairment, you can try webchat or use Relay UK by app or textphone.
+- Why: Include the alternatives Shelter gives for people who cannot use a voice call.
+- Evidence summary: The provider describes webchat and conversations by Relay UK app or textphone alongside the interpreter option.
+- Source: <https://england.shelter.org.uk/get_help/helpline>
+- First found: 2026-12-15; last seen: 2026-12-15.
 
-### The Shelter MK — milton-keynes
-Field: **check**
-- Current: A referral does not guarantee a bed. Ask about suitability, availability and any accommodation costs.
-- Suggested: This is not an emergency night shelter. The team assesses everyone before a stay and aims to respond to enquiries within two working days. A referral does not guarantee a bed. Ask about any accommodation costs.
-- Why: Make clear that a referral is not a way to secure an emergency bed for tonight.
-- Evidence summary: The provider says people cannot simply turn up for emergency shelter. All guests are assessed and its response target is two working days, not a guaranteed placement.
-- Source: <https://thesheltermk.org/faq/>
-- First found: 2026-12-14; last seen: 2026-12-14.
-
-### Trinity Homeless Projects — hillingdon
+### Transform Housing & Support — surrey
 Field: **who**
-- Current: People who are homeless or at risk of homelessness in Hillingdon or Slough.
-- Suggested: People who are homeless or at risk of homelessness in Hillingdon or Slough. Trinity’s shared supported housing is for single people over 18.
-- Why: Specify the criteria for shared supported housing without applying them to emergency accommodation.
-- Evidence summary: Trinity describes shared housing in Hillingdon and Slough. Its housing FAQ specifies single people over 18.
-- Source: <https://www.wearetrinity.org.uk/shared-supported-housing/>
-- First found: 2026-12-14; last seen: 2026-12-14.
+- Current: People whose needs match a local Transform service. Surrey coverage, age criteria and accommodation vary by project.
+- Suggested: People whose needs match a local Transform service. Surrey coverage, age criteria and accommodation vary by project. For temporary accommodation, you need a connection to the local area.
+- Why: Explain the local connection requirement only for the temporary accommodation projects.
+- Evidence summary: Transform states in its temporary accommodation section that clients must have a local connection to be eligible.
+- Source: <https://transformhousing.org.uk/services-we-provide>
+- First found: 2026-12-15; last seen: 2026-12-15.
 
-### Trinity Homeless Projects — hillingdon
+### Transform Housing & Support — surrey
 Field: **access**
-- Current: Call or email the team through the Get Help Now page.
-- Suggested: For shared supported housing, call or email Trinity using the Get Help Now page. For emergency accommodation at Olympic House in Hillingdon, referrals go through the local council.
-- Why: Distinguish a direct housing enquiry from the council referral route for Olympic House.
-- Evidence summary: Trinity states that referrals to Olympic House are made through the local authority. Its Get Help Now page lists direct telephone and email contact for shared housing.
-- Source: <https://www.wearetrinity.org.uk/rough-sleeping/>
-- First found: 2026-12-14; last seen: 2026-12-14.
-
-### Trinity Homeless Projects — hillingdon
-Field: **check**
-- Current: Ask about assessment, referrals and vacancies. Contacting the charity does not guarantee an immediate place to stay.
-- Suggested: Shared supported housing has rent and a weekly service charge. Ask Trinity about costs and vacancies. Contacting the charity does not guarantee a place to stay.
-- Why: Make the stated costs of shared supported housing visible without estimating the amount or assuming benefit entitlement.
-- Evidence summary: Trinity describes rent for supported accommodation and states that residents pay a weekly service charge.
-- Source: <https://www.wearetrinity.org.uk/shared-supported-housing/>
-- First found: 2026-12-14; last seen: 2026-12-14.
-
-### UnityMK — milton-keynes
-Field: **access**
-- Current: Email welfare@unitymk.org or visit Unity Park Station, 401 Elder Gate, MK9 1LR, during welfare opening hours.
-- Suggested: Email welfare@unitymk.org or visit Unity Park Station, 401 Elder Gate, MK9 1LR, during welfare opening hours. If you are sleeping rough or homeless, you can also come for breakfast, showers and laundry Monday to Friday, 8am to 9.30am.
-- Why: Distinguish the breakfast service from the later welfare drop-in.
-- Evidence summary: The Need Help page states that the weekday breakfast service runs from 8am to 9.30am for people sleeping rough or homeless and includes showers and laundry.
-- Source: <https://www.unitymk.org/need-help>
-- First found: 2026-12-14; last seen: 2026-12-14.
+- Current: Contact the relevant local team. Referrals are generally made by housing, social care, probation or another support agency.
+- Suggested: Contact the relevant local team. Referrals generally come from housing, social care, probation or another support agency. For temporary accommodation, the local council makes the referral.
+- Why: Distinguish the council route for temporary accommodation from general agency referrals.
+- Evidence summary: Transform’s temporary accommodation section specifies council referrals. Its general referral guidance lists several agencies for other services.
+- Source: <https://transformhousing.org.uk/services-we-provide>
+- First found: 2026-12-15; last seen: 2026-12-15.
 
 ### UnityMK — milton-keynes
 Field: **check**

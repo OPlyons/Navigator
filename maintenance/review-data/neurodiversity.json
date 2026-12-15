@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-12-14",
+  "updatedOn": "2026-12-15",
   "sourceSnapshot": {
     "url": "https://trello.com/b/qVjC7adv",
     "publisher": "Centre for ADHD & Autism Support (CAAS)",
@@ -10,7 +10,7 @@
     "publishedOutboundLinksReviewed": 375
   },
   "board": {
-    "lastComparedOn": "2026-12-14",
+    "lastComparedOn": "2026-12-15",
     "status": "active_cards_compared",
     "activePublishedCardIds": [
       "0IRkC4Om",
@@ -60,7 +60,6 @@
       "7kXuv0Pd",
       "86g2XTTI",
       "886eVasW",
-      "8XkMEmWG",
       "8aJo8vPs",
       "8fk0XjVJ",
       "8mU1kK1S",
@@ -343,9 +342,9 @@
       }
     ],
     "archivedCards": [],
-    "evidence": "Compared the active cards in open lists with published source IDs on 2026-12-14. All 311 published cards remain active. The other 27 are known navigation cards. No new resources or missing published cards. Provider check dates were unchanged.",
-    "boardLastActivity": "2026-11-26T11:37:37.486Z",
-    "activeCardCount": 338,
+    "evidence": "337 active cards across 30 open lists: 310 of 311 published IDs and 27 known navigation cards. No new resource cards. The Royal Holloway research card is missing from the public board.",
+    "boardLastActivity": "2026-12-14T10:19:30.395Z",
+    "activeCardCount": 337,
     "ignoredNavigationCardIds": [
       "22JDChRf",
       "2gr3pZM6",
@@ -458,6 +457,28 @@
         "ignoredNavigationCards": 27,
         "newResourceCards": [],
         "missingPublishedCards": []
+      },
+      {
+        "day": "2026-12-15",
+        "activeCards": 337,
+        "publishedCards": 311,
+        "unseenCards": 27,
+        "ignoredNavigationCards": 27,
+        "newResourceCards": [],
+        "missingPublishedCards": [
+          "8XkMEmWG"
+        ]
+      }
+    ],
+    "missingCards": [
+      {
+        "cardId": "8XkMEmWG",
+        "title": "Research on cognition in older autistic adults",
+        "topic": "research",
+        "sourceCardUrl": "https://trello.com/c/8XkMEmWG",
+        "checkedOn": "2026-12-15",
+        "status": "missing_from_public_board",
+        "evidence": "Also absent from the public all-cards response. Card metadata returned HTTP 404. Neither archival nor study recruitment status is confirmed."
       }
     ]
   },
@@ -476,13 +497,22 @@
       "sourceUrls": [
         "https://www.acas.org.uk/neurodiversity-at-work"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-15",
+      "nextEligibleCheck": "2027-01-05",
+      "dueOn": "2027-01-12",
+      "lastAttempt": "2026-12-15",
+      "lastOutcome": "source_confirmed",
+      "evidence": "Acas explains neurodiversity at work, how employers can make workplaces more inclusive and how workers can request adjustments.",
+      "attempts": [
+        {
+          "day": "2026-12-15",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://www.acas.org.uk/neurodiversity-at-work"
+          ],
+          "evidence": "Acas explains neurodiversity at work, how employers can make workplaces more inclusive and how workers can request adjustments."
+        }
+      ]
     },
     "0KRUNySZ": {
       "title": "Coloured reading overlays and rulers",
@@ -498,13 +528,22 @@
       "sourceUrls": [
         "https://www.crossboweducation.com/reading-rulers/plain-window-eye-level-reading-rulers-for-visual-stress"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-15",
+      "nextEligibleCheck": "2027-01-05",
+      "dueOn": "2027-01-12",
+      "lastAttempt": "2026-12-15",
+      "lastOutcome": "source_confirmed",
+      "evidence": "Crossbow Education lists its tinted Plain Window Eye Level reading rulers with a tracking line as a priced retail product. This confirms the item, not clinical effectiveness.",
+      "attempts": [
+        {
+          "day": "2026-12-15",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://www.crossboweducation.com/reading-rulers/plain-window-eye-level-reading-rulers-for-visual-stress"
+          ],
+          "evidence": "Crossbow Education lists its tinted Plain Window Eye Level reading rulers with a tracking line as a priced retail product. This confirms the item, not clinical effectiveness."
+        }
+      ]
     },
     "0pNZBVAV": {
       "title": "Valla workplace discrimination support",
@@ -518,15 +557,26 @@
         }
       ],
       "sourceUrls": [
-        "https://valla.uk/"
+        "https://valla.uk/",
+        "https://valla.uk/pricing"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-15",
+      "nextEligibleCheck": "2027-01-05",
+      "dueOn": "2027-01-12",
+      "lastAttempt": "2026-12-15",
+      "lastOutcome": "source_confirmed",
+      "evidence": "Valla offers workplace discrimination resources and a free issue tracker. Its pricing page distinguishes free tools from paid legal coaching and case assessments.",
+      "attempts": [
+        {
+          "day": "2026-12-15",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://valla.uk/",
+            "https://valla.uk/pricing"
+          ],
+          "evidence": "Valla offers workplace discrimination resources and a free issue tracker. Its pricing page distinguishes free tools from paid legal coaching and case assessments."
+        }
+      ]
     },
     "12ksDHje": {
       "title": "CNWL Single Point of Access",
@@ -7058,5 +7108,17 @@
         }
       ]
     }
+  },
+  "summary": {
+    "asOf": "2026-12-15",
+    "total": 293,
+    "sourceChecksOverdue": 0,
+    "eligibleRemaining": 289,
+    "firstDueOn": "2026-12-22",
+    "remainingDueByFirstDeadline": 289,
+    "remainingCapacityByFirstDeadline": 141,
+    "minimumShortfallByFirstDeadline": 148,
+    "capacitySufficient": false,
+    "note": "292 resources shared the 24 November baseline. At three checks per batch and six batches a day, at most 144 checks are possible from 15 to 22 December inclusive. Three completed in this batch. Retries may reduce capacity."
   }
 }

@@ -1,0 +1,305 @@
+{
+  "schemaVersion": 1,
+  "day": "2026-12-15",
+  "catalogueCount": 988,
+  "results": [
+    {
+      "id": "milton-keynes-saass",
+      "status": "no_change_found",
+      "summary": "Milton Keynes City Council confirms the support offered, including for childhood and non-recent abuse, and the contact details. The provider confirms confidential self-referral. Waiting times and holiday dates are unconfirmed.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.milton-keynes.gov.uk/adult-social-care/adult-social-care-directory/sexual-assault-and-abuse-support-service",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "The council directory lists the service for Buckinghamshire and Milton Keynes, including help for non-recent abuse. Its phone number and support email match."
+        },
+        {
+          "url": "https://saassbmk.org.uk/contact/",
+          "ownerType": "provider",
+          "retrieval": "failed",
+          "note": "The general contact page could not be read on this check."
+        },
+        {
+          "url": "https://saassbmk.org.uk/make-a-referral/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The provider offers a confidential form for people seeking help for themselves. The holiday notice still has no year, so the existing query remains open."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "24ee98875ee55c93b123899fe207d3d25a18a25335ef343d3aa3ec1118685ebd"
+    },
+    {
+      "id": "camden-mary-ward",
+      "status": "no_change_found",
+      "summary": "Mary Ward confirms its housing form and phone hours, separate debt and benefits routes, reduced housing capacity and Camden eligibility exception. The pro bono form notice still refers to November, so current availability remains unclear.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.marywardlegal.org.uk/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The centre prioritises Londoners on low incomes. The Monday housing form, weekday contact instructions, debt and welfare benefits routes and listed number match."
+        },
+        {
+          "url": "https://www.marywardlegal.org.uk/legal-advice/housing-advice/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Camden residents and people working or studying there need not qualify for Legal Help for housing advice. The centre suggests seeking another provider after five days without a reply."
+        },
+        {
+          "url": "https://www.marywardlegal.org.uk/legal-advice/general-legal-advice/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The clinic page still mentions no appointments and a target week of 30 November for the form. Neither current bookings nor a reopening date could be confirmed."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "bbd7142105c534445878719e0366a54e57044c7259801f0d200ef5c8a79820db"
+    },
+    {
+      "id": "camden-new-horizon",
+      "status": "no_change_found",
+      "summary": "New Horizon and Camden confirm support for people aged 16 to 24 and the centre lists weekday drop-ins from 10am to 1.15pm. The separate Gateway age guidance still differs between the two providers.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.camden.gov.uk/camden-advice-network",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "The council confirms housing, health and life skills support for ages 16 to 24."
+        },
+        {
+          "url": "https://nhyouthcentre.org.uk/young-person/get-help/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The centre lists the weekday drop-in, support for 16 and 17 year olds and self-referral information. It describes the separate Gateway route as 18 to 25."
+        },
+        {
+          "url": "https://www.londonyouthgateway.org.uk/get-help/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The Gateway describes its offer as ages 16 to 25. The existing question about the separate route remains open. No restriction inferred."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "fe80bd437e4d6f195bccfecd721362e27a0887dbd99a83ec358c1afb5cb2dcc8"
+    },
+    {
+      "id": "milton-keynes-unity",
+      "status": "no_change_found",
+      "summary": "UnityMK confirms housing and welfare support, the Unity Park Station address, welfare contact, weekday drop-in and breakfast hours, and seasonal shelter provision. Bank holiday arrangements remain unconfirmed.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.unitymk.org/need-help",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The provider lists the matching welfare email, breakfast, showers and laundry on weekdays from 8am to 9.30am, and support before and during homelessness."
+        },
+        {
+          "url": "https://www.unitymk.org/nightshelter",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The provider describes shelters operating during the coldest months. No places were confirmed."
+        },
+        {
+          "url": "https://www.unitymk.org/ups-welfare-centre",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The station address and Monday to Thursday and Friday welfare hours match. The Christmas and New Year bank holiday note is still undated."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "d3eec93eefa467f009221e277437ba355bcb7ceb0ca56b3a311f5dff6e16a356"
+    },
+    {
+      "id": "shelter",
+      "status": "changes_found",
+      "summary": "Shelter confirms its free England housing helpline, opening hours, eligibility and interpreter service. It also lists webchat and Relay UK for people who are deaf or have a speech impairment. The service gives advice, not accommodation.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://england.shelter.org.uk/get_help/helpline",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Shelter lists the matching phone number, advice on homelessness, unsafe housing and losing a home within two months, weekday hours, bank holiday closure and accessible contact options."
+        }
+      ],
+      "findings": [
+        {
+          "field": "access",
+          "currentValue": "Call the free helpline or use Shelter’s online housing advice. Ask for an interpreter if you need one.",
+          "proposedValue": "Call the free helpline or use Shelter’s online housing advice. Ask for an interpreter if you need one. If you are deaf or have a speech impairment, you can try webchat or use Relay UK by app or textphone.",
+          "reason": "Include the alternatives Shelter gives for people who cannot use a voice call.",
+          "sourceUrl": "https://england.shelter.org.uk/get_help/helpline",
+          "evidence": "The provider describes webchat and conversations by Relay UK app or textphone alongside the interpreter option.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "107802407217fee47c2b6f5754d2e61e0bc71b7db86b874ff7f902692313b005"
+    },
+    {
+      "id": "surrey-transform",
+      "status": "changes_found",
+      "summary": "Transform confirms supported housing and help to live independently. Routes vary by service. Its temporary accommodation projects require a council referral and a local connection. Charges and vacancies were not confirmed.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://transformhousing.org.uk/referrals",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The provider lists typical referring agencies and says to contact the relevant team because the process varies by service and client group."
+        },
+        {
+          "url": "https://transformhousing.org.uk/services-we-provide",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The provider describes supported housing in Surrey and other areas and one-to-one support. Under temporary accommodation it states that the council refers clients and a local connection is required."
+        },
+        {
+          "url": "https://transformhousing.org.uk/client-groups",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Transform describes different projects for adults, older people and young people. No single age threshold has been assumed."
+        }
+      ],
+      "findings": [
+        {
+          "field": "who",
+          "currentValue": "People whose needs match a local Transform service. Surrey coverage, age criteria and accommodation vary by project.",
+          "proposedValue": "People whose needs match a local Transform service. Surrey coverage, age criteria and accommodation vary by project. For temporary accommodation, you need a connection to the local area.",
+          "reason": "Explain the local connection requirement only for the temporary accommodation projects.",
+          "sourceUrl": "https://transformhousing.org.uk/services-we-provide",
+          "evidence": "Transform states in its temporary accommodation section that clients must have a local connection to be eligible.",
+          "priority": "normal"
+        },
+        {
+          "field": "access",
+          "currentValue": "Contact the relevant local team. Referrals are generally made by housing, social care, probation or another support agency.",
+          "proposedValue": "Contact the relevant local team. Referrals generally come from housing, social care, probation or another support agency. For temporary accommodation, the local council makes the referral.",
+          "reason": "Distinguish the council route for temporary accommodation from general agency referrals.",
+          "sourceUrl": "https://transformhousing.org.uk/services-we-provide",
+          "evidence": "Transform’s temporary accommodation section specifies council referrals. Its general referral guidance lists several agencies for other services.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "cb6c65f8e86bc9abbb7910c9e42644329919a54eb0f7d0a917074334be1d5db9"
+    },
+    {
+      "id": "surrey-york-road-project",
+      "status": "no_change_found",
+      "summary": "Limited check using indexed York Road Project information. Its Woking contact form and urgent phone number match. The live page was not readable, so eligibility, wider coverage, charges and spaces could not be confirmed.",
+      "checkedFields": [
+        "name",
+        "access",
+        "phone"
+      ],
+      "sources": [
+        {
+          "url": "https://yorkroadproject.org.uk/get-help/",
+          "ownerType": "provider",
+          "retrieval": "failed",
+          "note": "The direct page displayed a waiting screen without service information."
+        },
+        {
+          "url": "https://yorkroadproject.org.uk/get-help/",
+          "ownerType": "provider",
+          "retrieval": "official_indexed",
+          "note": "Indexed provider text from last month identifies York Road Project in Woking, the Get Help form and the matching number for urgent contact. No change based on older planning materials."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "7bdf54e88b4fca72048bf5d7ae345ab3d22c90a732278f2c9005e6a859be621f"
+    },
+    {
+      "id": "westminster-bob-housing-support",
+      "status": "changes_found",
+      "summary": "Build on Belief confirms housing and benefits support for Westminster residents, including help with forms and preventing homelessness. It lists direct contact, online and in-person support, separate from the weekend social club.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.buildonbelief.org.uk/westminster-housing-support",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The provider confirms the Westminster-only service, housing and benefit claims support, the team number and direct enquiries. It describes seven-day provision through online and in-person services, without promising walk-in access."
+        }
+      ],
+      "findings": [
+        {
+          "field": "access",
+          "currentValue": "Phone the Housing Support team or contact them through the website. You can ask directly for help.",
+          "proposedValue": "Phone the Housing Support team or contact them through the website. You can ask directly for help. Support is available online and in person at service hubs.",
+          "reason": "Show the two ways support is delivered without implying that a hub accepts walk-ins.",
+          "sourceUrl": "https://www.buildonbelief.org.uk/westminster-housing-support",
+          "evidence": "The service access section lists online support and in-person support through hubs. It invites direct enquiries via the website or team.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "39e2d34056d9ff734ac1435961e1ac3cab632483c95a48db6febbbdfe35ce063"
+    }
+  ]
+}
