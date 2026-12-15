@@ -4118,23 +4118,28 @@
         "foodbank referral",
         "how to get a voucher"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-15",
+      "nextReview": "2027-01-12",
       "sourceUrl": "https://harrow.foodbank.org.uk/emergency-food/get-a-food-voucher",
       "sourceOwner": "Harrow Foodbank",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-15",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
+          "who",
+          "access",
+          "check",
+          "phone",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "Harrow Foodbank lists Citizens Advice Harrow and Help Through Hardship as voucher partners and confirms both advice numbers. Its collection page confirms the foodbank number and voucher exchange locations. Specific dietary provision and festive sessions were not confirmed.",
         "evidenceUrls": [
-          "https://harrow.foodbank.org.uk/emergency-food/get-a-food-voucher"
+          "https://harrow.foodbank.org.uk/emergency-food/get-a-food-voucher",
+          "https://harrow.foodbank.org.uk/emergency-food/i-have-a-food-voucher"
         ]
       }
     },
@@ -4893,20 +4898,24 @@
         "local directory",
         "low cost"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-15",
+      "nextReview": "2027-01-12",
       "sourceUrl": "https://healthyharrow.org.uk/food-banks/",
       "sourceOwner": "Healthy Harrow",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-15",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "check",
+          "url"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "Healthy Harrow lists free or low-cost food hubs, meals and foodbanks by postcode area. Some require a voucher and others do not. The directory advises confirming the venue and times before visiting.",
         "evidenceUrls": [
           "https://healthyharrow.org.uk/food-banks/"
         ]
@@ -14526,23 +14535,27 @@
         "hardship",
         "grants"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-15",
+      "nextReview": "2027-01-12",
       "sourceUrl": "https://pre.hillingdon.gov.uk/support-cost-living",
       "sourceOwner": "London Borough of Hillingdon",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-15",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
+          "who",
+          "access",
+          "check",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "The council’s guide links Hillingdon households to financial, food and energy support. Its Crisis and Resilience Fund page confirms residence and evidence checks, online applications and alternatives. This does not establish eligibility for every scheme.",
         "evidenceUrls": [
-          "https://pre.hillingdon.gov.uk/support-cost-living"
+          "https://pre.hillingdon.gov.uk/support-cost-living",
+          "https://pre.hillingdon.gov.uk/support-cost-living/crisis-resilience-grant"
         ]
       }
     },
@@ -14677,7 +14690,7 @@
       "description": "Emergency food parcels for local people and families who are struggling to afford food.",
       "who": "People in financial crisis who can obtain a foodbank referral voucher.",
       "access": "Call Hillingdon Council on 020 3949 5786 or Help through Hardship on 0808 208 2138. An adviser will discuss your situation and may issue a voucher.",
-      "check": "Take the voucher code to a listed collection session. The office and sorting warehouse do not issue or accept vouchers.",
+      "check": "Take your voucher number to a collection session and tell volunteers about dietary needs. The office and sorting centre cannot handle vouchers. Delivery is only considered in exceptional circumstances if you are too unwell to attend. Distance alone is not a reason for delivery.",
       "url": "https://hillingdon.foodbank.org.uk/get-help/how-to-get-help/",
       "phone": "07859 710747",
       "picture": "help",
@@ -14690,23 +14703,28 @@
         "foodbank referral",
         "how to get a voucher"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-15",
+      "nextReview": "2027-01-12",
       "sourceUrl": "https://hillingdon.foodbank.org.uk/get-help/how-to-get-help/",
       "sourceOwner": "Hillingdon Foodbank",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-15",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
+          "who",
+          "access",
+          "check",
+          "phone",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "Hillingdon Foodbank confirms the two advice numbers and use of a voucher number at a collection centre. The office deals with administration and the sorting centre cannot handle vouchers. Delivery is exceptional.",
         "evidenceUrls": [
-          "https://hillingdon.foodbank.org.uk/get-help/how-to-get-help/"
+          "https://hillingdon.foodbank.org.uk/get-help/how-to-get-help/",
+          "https://hillingdon.foodbank.org.uk/locations/"
         ]
       }
     },
@@ -24252,9 +24270,9 @@
       "name": "Ealing Foodbank",
       "category": "Food and essentials",
       "description": "Emergency food and practical support when you do not have enough money for food.",
-      "who": "People in Ealing experiencing financial hardship.",
+      "who": "Ealing residents who don’t have enough food for the week and have no money left to buy more.",
       "access": "Contact an Ealing Community Hub or call Ealing Advice Service on 020 8579 8429 to discuss food support. The foodbank website lists organisations that can issue vouchers.",
-      "check": "A voucher is needed. Agencies generally issue vouchers to people they are supporting, after discussing their situation. Check the current collection session.",
+      "check": "Most visitors need a voucher. If you’ve never used a foodbank before, call Ealing Foodbank before travelling without one, as its guidance differs between pages. Check your centre’s holiday times before setting out.",
       "url": "https://ealing.foodbank.org.uk/get-help/extra-help-and-foodbank-vouchers/",
       "phone": "020 8840 9428",
       "picture": "help",
@@ -24266,23 +24284,29 @@
         "foodbank referral",
         "how to get a voucher"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-15",
+      "nextReview": "2027-01-12",
       "sourceUrl": "https://ealing.foodbank.org.uk/get-help/extra-help-and-foodbank-vouchers/",
       "sourceOwner": "Ealing Foodbank",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-15",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
+          "who",
+          "access",
+          "check",
+          "phone",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "Ealing Foodbank helps borough residents who have run short of food and have no money for more. Its voucher and visiting guides describe a first-visit exception, but the locations page says everyone needs a voucher. Confirm before travelling without one. Holiday sessions vary by centre.",
         "evidenceUrls": [
-          "https://ealing.foodbank.org.uk/get-help/extra-help-and-foodbank-vouchers/"
+          "https://ealing.foodbank.org.uk/get-help/extra-help-and-foodbank-vouchers/",
+          "https://ealing.foodbank.org.uk/get-help/visiting-a-foodbank/",
+          "https://ealing.foodbank.org.uk/locations/"
         ]
       }
     },
@@ -37821,20 +37845,25 @@
         "affordable lunch"
       ],
       "audiences": [],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-15",
+      "nextReview": "2027-01-12",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-15",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
+          "who",
+          "access",
+          "check",
+          "coverage",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "Nourish Hub confirms weekday drop-in vegetarian and vegan lunches from noon to 3pm, starting at £3. The monthly supper has separate reservations and a pay-what-you-can arrangement. Holiday opening was not confirmed.",
         "evidenceUrls": [
-          "https://www.nourishhub.org.uk/community/"
+          "https://www.nourishhub.org.uk/community/",
+          "https://www.nourishhub.org.uk/contact-us/"
         ]
       }
     },
@@ -38687,10 +38716,10 @@
       "name": "Hammersmith and Fulham Foodbank — getting a food parcel",
       "category": "Food and essentials",
       "description": "Emergency food parcels for people who cannot afford food.",
-      "who": "People in or around Hammersmith and Fulham who need emergency food.",
+      "who": "People in Hammersmith and Fulham who need emergency food and have a referral. If you live outside the borough, check with the foodbank before travelling.",
       "access": "Ask a local agency you already know about a foodbank voucher. If unsure where to start, ask H&F Citizens Advice or contact the foodbank for help finding an agency.",
-      "check": "The agency decides whether to issue a voucher. Take your referral to a collection centre and check its opening times first.",
-      "coverage": "Hammersmith and Fulham and the surrounding area.",
+      "check": "The agency decides whether to issue a voucher. Check collection times and bring your referral. Someone else can collect for you. If health problems stop you attending and no one can collect, ask your referral agency about delivery. This is a last resort.",
+      "coverage": "Collection centres in Hammersmith and Fulham. Check with the foodbank if you live outside the borough.",
       "url": "https://hammersmithfulham.foodbank.org.uk/get-help/how-to-get-help/",
       "sourceUrl": "https://hammersmithfulham.foodbank.org.uk/get-help/how-to-get-help/",
       "sourceOwner": "Hammersmith and Fulham Foodbank",
@@ -38706,20 +38735,26 @@
         "cannot afford food"
       ],
       "audiences": [],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-15",
+      "nextReview": "2027-01-12",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-15",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
+          "who",
+          "access",
+          "check",
+          "coverage",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "The foodbank’s collection page specifies referred Hammersmith and Fulham residents. Its broader charitable aim also mentions nearby areas, so people outside the borough should check first. Another person can collect; delivery is exceptional.",
         "evidenceUrls": [
-          "https://hammersmithfulham.foodbank.org.uk/get-help/how-to-get-help/"
+          "https://hammersmithfulham.foodbank.org.uk/get-help/how-to-get-help/",
+          "https://hammersmithfulham.foodbank.org.uk/locations/",
+          "https://hammersmithfulham.foodbank.org.uk/get-help/faq/"
         ]
       }
     },
@@ -38946,7 +38981,7 @@
       "description": "Emergency food parcels and basic supplies for households struggling to afford food.",
       "who": "People living in the London Borough of Hounslow who need emergency food.",
       "access": "Ask a registered FoodBox partner, such as the council Community Hub, about a voucher. If you are unsure where to start, email info@hounslowfoodbox.org.uk and ask for help finding a partner.",
-      "check": "You cannot refer yourself. Wait for FoodBox to confirm your parcel before travelling to collect it.",
+      "check": "You cannot refer yourself. You need a new voucher for each parcel, with up to eight referrals in 12 months. Wait for FoodBox to confirm your parcel is ready. If you get a text, collect within five days of the text or you’ll need a new voucher. Bring your five-digit collection number.",
       "coverage": "London Borough of Hounslow; collection in Brentford.",
       "url": "https://hounslowfoodbox.org.uk/need-support/",
       "sourceUrl": "https://hounslowfoodbox.org.uk/need-support/",
@@ -38963,20 +38998,26 @@
         "Brentford"
       ],
       "audiences": [],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-15",
+      "nextReview": "2027-01-12",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-15",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
+          "who",
+          "access",
+          "check",
+          "coverage",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "Hounslow FoodBox requires a partner referral for each parcel. It lists up to eight referrals in 12 months and asks the partner to review other support at that point. Collection in Brentford requires confirmation and a five-digit number.",
         "evidenceUrls": [
-          "https://hounslowfoodbox.org.uk/need-support/"
+          "https://hounslowfoodbox.org.uk/need-support/",
+          "https://hounslowfoodbox.org.uk/",
+          "https://hounslowfoodbox.org.uk/our-referral-partners/"
         ]
       }
     },
