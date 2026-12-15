@@ -8531,11 +8531,11 @@
       "name": "Cardinal Hume Centre",
       "category": "Housing and homelessness",
       "description": "Support with housing, benefits, immigration, learning and family life.",
-      "who": "Children, young people and families facing poverty or homelessness; service criteria vary.",
-      "access": "Telephone or use the Get Help section.",
+      "who": "For welcome and assessment, you must be aged 16–25 or a parent or carer with children under 25. You must also live in Westminster or have a connection to the area and need help with housing, money, work, learning or immigration. If you are unsure, contact the Centre.",
+      "access": "Call the welcome hub Monday to Friday, 9am–3pm, or email to make an appointment. You can also walk in Monday to Thursday, 9.30am–3.30pm. The last walk-in appointment is at 2pm. Ask for an interpreter when you contact the team if you need one.",
       "check": "Ask about assessment, current availability and the right service for you.",
       "url": "https://www.cardinalhumecentre.org.uk/",
-      "phone": "020 7222 1602",
+      "phone": "020 7227 1673",
       "picture": "home",
       "tags": [
         "housing",
@@ -8544,8 +8544,8 @@
         "immigration",
         "employment"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-15",
+      "nextReview": "2027-01-12",
       "sourceUrl": "https://www.cardinalhumecentre.org.uk/",
       "sourceOwner": "Cardinal Hume Centre",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -8553,16 +8553,22 @@
         "young-adults"
       ],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-15",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
+          "who",
+          "access",
+          "check",
+          "phone",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "The Centre lists a separate welcome hub for help and assessment. Its assessment page sets out age, family and Westminster connection criteria, phone and walk-in hours and how to ask for an interpreter. Individual services may have different criteria. No places were confirmed.",
         "evidenceUrls": [
-          "https://www.cardinalhumecentre.org.uk/"
+          "https://www.cardinalhumecentre.org.uk/",
+          "https://www.cardinalhumecentre.org.uk/get-help/welcome-and-assessment/",
+          "https://www.cardinalhumecentre.org.uk/about-us/find-us/"
         ]
       }
     },
@@ -10257,7 +10263,7 @@
       "description": "Support with rough sleeping, housing, food, washing facilities, benefits and work.",
       "who": "People sleeping rough in London.",
       "access": "Visit 12 Adelaide Street, WC2N 4HW, or call first.",
-      "check": "Free. General drop-in Mon, Tue, Thu and Fri mornings; Wednesday morning is a women’s space.",
+      "check": "Free. General drop-in is Monday, Tuesday, Thursday and Friday, 9am–1.30pm. Wednesday mornings are for women only. The centre is closed at weekends.",
       "url": "https://www.connection-at-stmartins.org.uk/get-help-homelessness/",
       "phone": "020 7766 5544",
       "picture": "home",
@@ -10268,8 +10274,8 @@
         "showers",
         "women"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-15",
+      "nextReview": "2027-01-12",
       "sourceUrl": "https://www.connection-at-stmartins.org.uk/get-help-homelessness/",
       "sourceOwner": "The Connection at St Martin’s",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -10277,14 +10283,18 @@
         "women"
       ],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-15",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
+          "who",
+          "access",
+          "check",
+          "phone",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "The Connection confirms free support for people sleeping rough in London, including meals, washing, housing, benefits and employment advice. Its Westminster centre distinguishes general drop-in times from Wednesday mornings and afternoon appointments.",
         "evidenceUrls": [
           "https://www.connection-at-stmartins.org.uk/get-help-homelessness/"
         ]
@@ -10336,7 +10346,7 @@
       "description": "Practical support with housing, meals, health, benefits and finding work.",
       "who": "People experiencing or at risk of homelessness in or around London.",
       "access": "Visit St Vincent’s Centre, Carlisle Place, SW1P 1NL.",
-      "check": "Check current opening times. Step-free entrance is available through St Vincent’s Centre.",
+      "check": "Visit Monday to Friday, 9am–noon or 1pm–3.30pm. For step-free access, go to the St Vincent’s Centre entrance and ring the buzzer. Check opening times before travelling.",
       "url": "https://passage.org.uk/get-help/",
       "phone": "",
       "picture": "home",
@@ -10348,20 +10358,24 @@
         "housing",
         "employment"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-15",
+      "nextReview": "2027-01-12",
       "sourceUrl": "https://passage.org.uk/get-help/",
       "sourceOwner": "The Passage — homelessness resource centre",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-15",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "check",
+          "url"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "The Passage confirms housing, benefits, meals, health and employment support for people facing homelessness in or around London. It lists two weekday visiting periods, with a separate step-free entrance and buzzer.",
         "evidenceUrls": [
           "https://passage.org.uk/get-help/"
         ]
@@ -10601,9 +10615,9 @@
       "category": "Housing and homelessness",
       "description": "Help if you are homeless or may lose your home.",
       "who": "People facing homelessness in Westminster.",
-      "access": "Use the online contact form or call.",
+      "access": "Use Westminster’s housing advice portal if you are homeless or worried about losing your home. You can also call Housing Solutions. The general enquiries form is for other questions.",
       "check": "Contact early; the council will assess your circumstances and housing options.",
-      "url": "https://www.westminster.gov.uk/housing/homelessness/help-and-assistance-singles",
+      "url": "https://www.westminster.gov.uk/contact-housing-solutions-service",
       "phone": "020 7641 1000",
       "picture": "home",
       "tags": [
@@ -10611,22 +10625,28 @@
         "housing",
         "tenancy"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-15",
+      "nextReview": "2027-01-12",
       "sourceUrl": "https://www.westminster.gov.uk/housing/homelessness/help-and-assistance-singles",
       "sourceOwner": "Westminster City Council",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-15",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "check",
+          "phone",
+          "url"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "Westminster Council confirms the Housing Solutions service, phone contact, early assessment and online housing advice route. The general enquiries form is separate. The singles page also mentions families, so no household restriction was added.",
         "evidenceUrls": [
-          "https://www.westminster.gov.uk/housing/homelessness/help-and-assistance-singles"
+          "https://www.westminster.gov.uk/housing/homelessness/help-and-assistance-singles",
+          "https://www.westminster.gov.uk/contact-housing-solutions-service"
         ]
       }
     },
@@ -30977,8 +30997,8 @@
         "temporary accommodation",
         "leaving hospital"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-15",
+      "nextReview": "2027-01-12",
       "sourceUrl": "https://www.gov.uk/homelessness-help-from-council",
       "sourceOwner": "UK Government",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -30991,15 +31011,21 @@
         "emergency-housing"
       ],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-15",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "check",
+          "url",
+          "coverage"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "GOV.UK provides a postcode finder for council homelessness help, with separate Scotland and Northern Ireland routes. Its guidance explains the assessment in England and types of help that may be offered. No individual housing outcome is confirmed.",
         "evidenceUrls": [
-          "https://www.gov.uk/homelessness-help-from-council"
+          "https://www.gov.uk/homelessness-help-from-council",
+          "https://www.gov.uk/if-youre-homeless-at-risk-of-homelessness"
         ]
       }
     },
@@ -31113,7 +31139,7 @@
       "category": "Housing and homelessness",
       "description": "Housing advice and practical support for LGBTQ+ young people facing homelessness or an unsafe home.",
       "who": "LGBTQ+ people aged 16–25 living in the UK, including people sofa surfing or in a hostile home.",
-      "access": "Use the provider’s live chat or complete the self-referral form. Check the form for availability in your region.",
+      "access": "Use live chat Monday to Thursday, 10am–4.30pm, or Friday, 10am–3pm. You can also refer yourself online. Check the form for availability in your region.",
       "check": "akt checks whether its support fits your circumstances. Support and accommodation depend on assessment, local availability and capacity; a place is not guaranteed.",
       "url": "https://www.akt.org.uk/get-immediate-support/",
       "phone": "",
@@ -31129,8 +31155,8 @@
         "unsafe home",
         "16 to 25"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-15",
+      "nextReview": "2027-01-12",
       "sourceUrl": "https://www.akt.org.uk/get-immediate-support/",
       "sourceOwner": "akt",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -31147,14 +31173,18 @@
         "emergency-housing"
       ],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-15",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
-          "url"
+          "who",
+          "access",
+          "check",
+          "url",
+          "coverage"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "akt confirms UK support for LGBTQ+ young people aged 16–25 who are homeless, at risk or in a hostile home. The provider lists live chat hours and self-referral, with regional availability to check on the form. No accommodation was confirmed.",
         "evidenceUrls": [
           "https://www.akt.org.uk/get-immediate-support/"
         ]
@@ -31226,8 +31256,8 @@
         "long term home",
         "waiting list"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-15",
+      "nextReview": "2027-01-12",
       "sourceUrl": "https://www.gov.uk/apply-for-council-housing",
       "sourceOwner": "UK Government",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -31240,15 +31270,20 @@
       ],
       "housingRoute": "long-term",
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-15",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "check",
+          "url"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "GOV.UK confirms that council housing applications start with the local council. The postcode finder, local rules, waiting list and priority process match the listing. A property is not guaranteed. No local waiting time was checked.",
         "evidenceUrls": [
-          "https://www.gov.uk/apply-for-council-housing"
+          "https://www.gov.uk/apply-for-council-housing",
+          "https://www.gov.uk/council-housing"
         ]
       }
     },
