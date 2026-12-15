@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "kind": "source_reviews",
+  "sourceDay": "2026-12-15",
+  "applied": [
+    {
+      "id": "wider-crisis-help-to-rent",
+      "checkedOn": "2026-12-15",
+      "fields": [],
+      "beforeFingerprint": "97c6eed1854a2d6be2bab43e3ec670419ad901c9ec18c7151729ee761313d5a9",
+      "afterFingerprint": "97c6eed1854a2d6be2bab43e3ec670419ad901c9ec18c7151729ee761313d5a9"
+    },
+    {
+      "id": "wider-homeless-england",
+      "checkedOn": "2026-12-15",
+      "fields": [
+        "access"
+      ],
+      "beforeFingerprint": "a86d91d6020d09759e14dfef9675562d46707e6611d6e23484fa77156b925d52",
+      "afterFingerprint": "db7497d203592e76bd8c5e50dbe7e7344b645f7e18e5ab506d26ac82bb089235"
+    },
+    {
+      "id": "wider-housing-association-homes",
+      "checkedOn": "2026-12-15",
+      "fields": [],
+      "beforeFingerprint": "53e6413e21f99af72e31dc50f93beacbf7350d0f42aa965a3768df65b3e552bc",
+      "afterFingerprint": "53e6413e21f99af72e31dc50f93beacbf7350d0f42aa965a3768df65b3e552bc"
+    },
+    {
+      "id": "wider-housing-loss-prevention",
+      "checkedOn": "2026-12-15",
+      "fields": [
+        "access"
+      ],
+      "beforeFingerprint": "6820668de5070ae63988b0890a3e162afc1d13824265489d8429153cc3e40218",
+      "afterFingerprint": "2fb8076f5dfd20eb97193403ff2d5c729a7cbdd00791e0365c777be6f9d8cc88"
+    },
+    {
+      "id": "wider-housingcare-older-housing",
+      "checkedOn": "2026-12-15",
+      "fields": [
+        "access"
+      ],
+      "beforeFingerprint": "c41cc4164bf625ed2f268865db8866030304f2766be01baf1ec7df008fe6a175",
+      "afterFingerprint": "72367e2e9df7593c8d1facd685defd4fee49c4e1a828c6d0f26cd6a7ab10e4af"
+    },
+    {
+      "id": "wider-op-fortitude",
+      "checkedOn": "2026-12-15",
+      "fields": [
+        "access"
+      ],
+      "beforeFingerprint": "5cc3f5e752bcd90fbf91c503e8f7a7344dd349e4e253708e0bab8aea04e3b2e2",
+      "afterFingerprint": "b3bed218946754e07c86eac23f86ecc3db93a43ff4dad3f0256eb67bf152c4f6"
+    },
+    {
+      "id": "wider-rent-deposit-help",
+      "checkedOn": "2026-12-15",
+      "fields": [],
+      "beforeFingerprint": "0ca6505709cf8d7aeffefb4374916341f2e5088def1164c749d137a6937c5cd1",
+      "afterFingerprint": "0ca6505709cf8d7aeffefb4374916341f2e5088def1164c749d137a6937c5cd1"
+    },
+    {
+      "id": "wider-rethink-supported-housing",
+      "checkedOn": "2026-12-15",
+      "fields": [
+        "check"
+      ],
+      "beforeFingerprint": "721ec369a2650af7bcbbaa30f43427f6ca0a4766fe858d414a3dd61b0993c89e",
+      "afterFingerprint": "9be4c4b4e22b210e37778666f8b7e86a0fe4eb5f9a8ccf0a661c7516f46e6614"
+    }
+  ],
+  "skipped": []
+}

@@ -27909,7 +27909,7 @@
       "category": "Housing and homelessness",
       "description": "Free legal advice and court support for people facing the loss of their home.",
       "who": "People in England or Wales who receive written notice seeking possession of their home.",
-      "access": "Use the government page to find a local housing legal adviser by postcode. Contact them as soon as you receive the notice.",
+      "access": "Use the postcode search on GOV.UK to find a housing legal adviser as soon as you receive written notice. If you have a possession hearing, arrive at least 30 minutes early and ask the court usher for the housing adviser.",
       "check": "This service is free regardless of finances. It offers advice and possible representation; it does not provide accommodation.",
       "url": "https://www.gov.uk/guidance/legal-aid-for-possession-proceedings",
       "phone": "",
@@ -27924,8 +27924,8 @@
         "homelessness",
         "HLPAS"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-15",
+      "nextReview": "2027-01-12",
       "sourceUrl": "https://www.gov.uk/guidance/legal-aid-for-possession-proceedings",
       "sourceOwner": "Ministry of Justice and Legal Aid Agency",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -27940,13 +27940,18 @@
         "eviction"
       ],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-15",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "check",
+          "url",
+          "coverage"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "Government guidance confirms free help in England and Wales from written notice of possession, regardless of finances. It explains the postcode search and how to find an adviser at court. Representation depends on the case.",
         "evidenceUrls": [
           "https://www.gov.uk/guidance/legal-aid-for-possession-proceedings"
         ]
@@ -31036,7 +31041,7 @@
       "category": "Housing and homelessness",
       "description": "Search homelessness services, including accommodation, day centres and council housing teams.",
       "who": "People looking for homelessness services in England.",
-      "access": "Search by location and select a service type on Homeless Link’s directory. Contact the listed service to ask how to access it.",
+      "access": "Search by area and service type, then check how to access the service. If you are facing homelessness, Homeless Link suggests contacting your council’s housing service first in most cases. It may be listed as Housing Options.",
       "check": "Many accommodation services need a council or outreach referral. Check availability, charges and access before travelling. The directory does not reserve beds.",
       "url": "https://homeless.org.uk/homeless-england/",
       "phone": "",
@@ -31051,8 +31056,8 @@
         "accommodation",
         "homeless services"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-15",
+      "nextReview": "2027-01-12",
       "sourceUrl": "https://homeless.org.uk/homeless-england/",
       "sourceOwner": "Homeless Link",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -31065,15 +31070,21 @@
         "emergency-housing"
       ],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-15",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "url",
+          "coverage"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "Homeless Link lists hostels, day centres and council services in England. It recommends the local council housing service as a first contact for most people facing homelessness. Access depends on the individual listing. Charges and bed availability were not checked.",
         "evidenceUrls": [
-          "https://homeless.org.uk/homeless-england/"
+          "https://homeless.org.uk/homeless-england/",
+          "https://homeless.org.uk/homeless-england/?service_types=accommodation",
+          "https://homeless.org.uk/homeless-england/?query=&service_types=day-centre&support_offered=people-who-are-homeless"
         ]
       }
     },
@@ -31306,8 +31317,8 @@
         "apply for housing",
         "long term housing"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-15",
+      "nextReview": "2027-01-12",
       "sourceUrl": "https://www.gov.uk/housing-association-homes",
       "sourceOwner": "UK Government",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -31320,13 +31331,17 @@
       ],
       "housingRoute": "long-term",
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-15",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "check",
+          "url"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "GOV.UK confirms that people can apply to housing associations directly and often through a council. It describes low incomes or extra support needs, multiple applications and waiting lists. No individual provider’s eligibility or waiting time was checked.",
         "evidenceUrls": [
           "https://www.gov.uk/housing-association-homes"
         ]
@@ -31353,8 +31368,8 @@
         "cannot afford deposit",
         "guarantor"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-15",
+      "nextReview": "2027-01-12",
       "sourceUrl": "https://england.shelter.org.uk/housing_advice/private_renting/rent_deposit_bond_and_guarantee_schemes",
       "sourceOwner": "Shelter",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -31368,14 +31383,18 @@
         "benefits"
       ],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-15",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
-          "url"
+          "who",
+          "access",
+          "check",
+          "url",
+          "coverage"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "Shelter England explains the council postcode lookup, possible housing payments and local deposit schemes. Grants, loans and guarantees have different repayment conditions. Local eligibility and awards were not checked.",
         "evidenceUrls": [
           "https://england.shelter.org.uk/housing_advice/private_renting/rent_deposit_bond_and_guarantee_schemes"
         ]
@@ -31401,8 +31420,8 @@
         "find a tenancy",
         "tenancy sustainment"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-15",
+      "nextReview": "2027-01-12",
       "sourceUrl": "https://www.crisis.org.uk/ending-homelessness/resources-for-practitioners/prs-database/",
       "sourceOwner": "Crisis",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -31415,14 +31434,18 @@
         "rent"
       ],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-15",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
-          "url"
+          "who",
+          "access",
+          "check",
+          "url",
+          "coverage"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "Crisis describes a UK directory of private renting schemes, including help with deposits, rent in advance and keeping a tenancy. It advises contacting the scheme because information may be out of date. Local eligibility and funding were not checked.",
         "evidenceUrls": [
           "https://www.crisis.org.uk/ending-homelessness/resources-for-practitioners/prs-database/"
         ]
@@ -31436,7 +31459,7 @@
       "description": "A plain-language guide to housing with support, including how to ask for an assessment and plan housing after hospital.",
       "who": "Adults aged 18+ living with mental illness in England, and their carers or loved ones.",
       "access": "Read the guide. You can ask your mental health team about options or contact adult social care for a needs assessment.",
-      "check": "Supported housing access, referrals and charges vary. This information page does not offer an available placement or guarantee funding.",
+      "check": "Access, referrals and charges vary. Rent and care can be charged separately, so ask what is included and how each cost is funded. The guide does not guarantee a place or funding.",
       "url": "https://www.rethink.org/advice-and-information/living-with-mental-illness/treatment-and-support/supported-housing-for-adults-living-with-mental-illness/",
       "phone": "",
       "picture": "home",
@@ -31448,8 +31471,8 @@
         "social care assessment",
         "living independently"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-15",
+      "nextReview": "2027-01-12",
       "sourceUrl": "https://www.rethink.org/advice-and-information/living-with-mental-illness/treatment-and-support/supported-housing-for-adults-living-with-mental-illness/",
       "sourceOwner": "Rethink Mental Illness",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -31464,14 +31487,18 @@
         "supported-housing"
       ],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-15",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
-          "url"
+          "who",
+          "access",
+          "check",
+          "url",
+          "coverage"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "Rethink covers supported housing in England for adults with mental illness and their carers. It explains mental health team advice, social care assessments, discharge planning and separate funding for rent and care. Individual charges were not checked.",
         "evidenceUrls": [
           "https://www.rethink.org/advice-and-information/living-with-mental-illness/treatment-and-support/supported-housing-for-adults-living-with-mental-illness/"
         ]
@@ -31484,7 +31511,7 @@
       "category": "Housing and homelessness",
       "description": "A national route for veterans who are homeless, may lose their home or need help keeping a tenancy.",
       "who": "Single UK veterans facing homelessness or struggling to maintain their home. The provider assesses individual needs.",
-      "access": "Call free or use the online referral link. Veterans can contact the service themselves.",
+      "access": "You can refer yourself online or call free, 24 hours a day, every day of the year. An out-of-hours team can help outside office hours.",
       "check": "The team assesses safety, housing needs and suitable support. Help depends on circumstances and available services; a housing place is not guaranteed.",
       "url": "https://valour.campaign.gov.uk/support-for-homeless-veterans-op-fortitude/",
       "phone": "0800 952 0774",
@@ -31497,8 +31524,8 @@
         "housing support",
         "tenancy"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-15",
+      "nextReview": "2027-01-12",
       "sourceUrl": "https://valour.campaign.gov.uk/support-for-homeless-veterans-op-fortitude/",
       "sourceOwner": "Office for Veterans’ Affairs / Riverside",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -31512,15 +31539,22 @@
         "supported-housing"
       ],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-15",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "check",
+          "phone",
+          "url",
+          "coverage"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "The government confirms UK-wide support, the freephone number, round-the-clock access and self-referral. Riverside confirms the service is for single veterans and assesses safety, housing and support needs. A housing place is not guaranteed.",
         "evidenceUrls": [
-          "https://valour.campaign.gov.uk/support-for-homeless-veterans-op-fortitude/"
+          "https://valour.campaign.gov.uk/support-for-homeless-veterans-op-fortitude/",
+          "https://www.riverside.org.uk/care-and-support-services/services-for-veterans/op-fortitude"
         ]
       }
     },
@@ -31531,7 +31565,7 @@
       "category": "Housing and homelessness",
       "description": "Browse retirement, sheltered and extra-care housing by area and type.",
       "who": "Older people and those helping someone explore housing options; each scheme sets its age and other criteria.",
-      "access": "Search the directory or choose an area, then contact a housing provider to ask about its application route.",
+      "access": "Browse by area or use Advanced Search to enter a postcode and filter by housing type, rent, ownership or shared ownership. Contact the provider to ask how to apply.",
       "check": "Listings are not a guarantee of a vacancy. Confirm age criteria, purchase or rent costs, service charges and care arrangements with the provider. This is a longer-term housing finder.",
       "url": "https://housingcare.org/elderly-uk-sheltered-housing",
       "phone": "",
@@ -31544,8 +31578,8 @@
         "assisted living",
         "housing with care"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-15",
+      "nextReview": "2027-01-12",
       "sourceUrl": "https://housingcare.org/elderly-uk-sheltered-housing",
       "sourceOwner": "Elderly Accommodation Counsel / HousingCare",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -31561,16 +31595,20 @@
       ],
       "housingRoute": "long-term",
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-15",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
-          "url"
+          "who",
+          "access",
+          "url",
+          "coverage"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "HousingCare confirms its UK directory for older people, including retirement, sheltered and extra care housing. Its advanced search offers postcode, housing type and tenure filters. Scheme rules, costs and vacancies were not verified.",
         "evidenceUrls": [
-          "https://housingcare.org/elderly-uk-sheltered-housing"
+          "https://housingcare.org/elderly-uk-sheltered-housing",
+          "https://housingcare.org/housing-care/search"
         ]
       }
     },
