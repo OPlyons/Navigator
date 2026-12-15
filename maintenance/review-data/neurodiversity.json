@@ -693,13 +693,24 @@
         "https://adhdrighttochoose.com/",
         "https://www.adhdcentre.co.uk/assessment-costs-child-adult/"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-15",
+      "nextEligibleCheck": "2027-01-05",
+      "dueOn": "2027-01-12",
+      "lastAttempt": "2026-12-15",
+      "lastOutcome": "source_confirmed",
+      "evidence": "NHS adult ADHD guidance describes GP assessment and possible specialist referral. Harrow Health’s adult Right to Choose service in England accepts only GP referrals. The ADHD Centre lists private child and adult assessment fees with separate follow-up costs.",
+      "attempts": [
+        {
+          "day": "2026-12-15",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://www.nhs.uk/conditions/adhd-adults/",
+            "https://adhdrighttochoose.com/",
+            "https://www.adhdcentre.co.uk/assessment-costs-child-adult/"
+          ],
+          "evidence": "NHS adult ADHD guidance describes GP assessment and possible specialist referral. Harrow Health’s adult Right to Choose service in England accepts only GP referrals. The ADHD Centre lists private child and adult assessment fees with separate follow-up costs."
+        }
+      ]
     },
     "1Z5dYfKS": {
       "title": "West Met Skills",
@@ -713,15 +724,26 @@
         }
       ],
       "sourceUrls": [
-        "https://www.hruc.ac.uk/apprenticeships-and-skills"
+        "https://www.hruc.ac.uk/apprenticeships-and-skills",
+        "https://www.cnwl.nhs.uk/patients-and-carers/employment-services/external-employment-services/hillingdon"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-15",
+      "nextEligibleCheck": "2027-01-05",
+      "dueOn": "2027-01-12",
+      "lastAttempt": "2026-12-15",
+      "lastOutcome": "source_confirmed",
+      "evidence": "HRUC Apprenticeships and Skills lists subjects, current vacancies and employer services for Harrow, Richmond and Uxbridge Colleges. Indexed CNWL information links West Met Skills to these colleges. No individual vacancy was verified.",
+      "attempts": [
+        {
+          "day": "2026-12-15",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://www.hruc.ac.uk/apprenticeships-and-skills",
+            "https://www.cnwl.nhs.uk/patients-and-carers/employment-services/external-employment-services/hillingdon"
+          ],
+          "evidence": "HRUC Apprenticeships and Skills lists subjects, current vacancies and employer services for Harrow, Richmond and Uxbridge Colleges. Indexed CNWL information links West Met Skills to these colleges. No individual vacancy was verified."
+        }
+      ]
     },
     "1cEifqg3": {
       "title": "Housing rights for disabled people",
@@ -737,13 +759,22 @@
       "sourceUrls": [
         "https://www.equalityhumanrights.com/sites/default/files/housing-and-disabled-people-your-rights-england.pdf"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-15",
+      "nextEligibleCheck": "2027-01-05",
+      "dueOn": "2027-01-12",
+      "lastAttempt": "2026-12-15",
+      "lastOutcome": "source_confirmed",
+      "evidence": "The Equality and Human Rights Commission PDF is its October 2018 guide to accessible and adaptable housing in England. It covers private renting, social housing and adaptations. The publication date and contents were checked, not the current legal position.",
+      "attempts": [
+        {
+          "day": "2026-12-15",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://www.equalityhumanrights.com/sites/default/files/housing-and-disabled-people-your-rights-england.pdf"
+          ],
+          "evidence": "The Equality and Human Rights Commission PDF is its October 2018 guide to accessible and adaptable housing in England. It covers private renting, social housing and adaptations. The publication date and contents were checked, not the current legal position."
+        }
+      ]
     },
     "1s3ZhuJj": {
       "title": "Forrest Williams Solicitors",
@@ -7144,12 +7175,12 @@
     "asOf": "2026-12-15",
     "total": 293,
     "sourceChecksOverdue": 0,
-    "eligibleRemaining": 286,
+    "eligibleRemaining": 283,
     "firstDueOn": "2026-12-22",
-    "remainingDueByFirstDeadline": 286,
-    "remainingCapacityByFirstDeadline": 138,
+    "remainingDueByFirstDeadline": 283,
+    "remainingCapacityByFirstDeadline": 135,
     "minimumShortfallByFirstDeadline": 148,
     "capacitySufficient": false,
-    "note": "292 resources shared the 24 November baseline. At most 144 checks are possible from 15 to 22 December inclusive. Six completed so far. Retries may reduce capacity."
+    "note": "292 resources shared the 24 November baseline. At most 144 checks are possible from 15 to 22 December inclusive. Nine completed so far. Retries may reduce capacity."
   }
 }

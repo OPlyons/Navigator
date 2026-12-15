@@ -3032,6 +3032,180 @@
       "consecutiveFailures": 0,
       "retryCount": 0,
       "nextRetry": null
+    },
+    "wider-crisis-help-to-rent": {
+      "name": "Crisis Help to Rent — local private-renting schemes",
+      "area": "wider-support",
+      "fingerprint": "97c6eed1854a2d6be2bab43e3ec670419ad901c9ec18c7151729ee761313d5a9",
+      "lastAttempt": "2026-12-15",
+      "lastRegularAttempt": "2026-12-15",
+      "lastSourceRead": "2026-12-15",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "Crisis describes a UK directory of private renting schemes, including help with deposits, rent in advance and keeping a tenancy. It advises contacting the scheme because information may be out of date. Local eligibility and funding were not checked.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "coverage"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "wider-homeless-england": {
+      "name": "Homeless England — hostels, day centres and local help",
+      "area": "wider-support",
+      "fingerprint": "a86d91d6020d09759e14dfef9675562d46707e6611d6e23484fa77156b925d52",
+      "lastAttempt": "2026-12-15",
+      "lastRegularAttempt": "2026-12-15",
+      "lastSourceRead": "2026-12-15",
+      "lastOutcome": "changes_found",
+      "lastSummary": "Homeless Link lists hostels, day centres and council services in England. It recommends the local council housing service as a first contact for most people facing homelessness. Access depends on the individual listing. Charges and bed availability were not checked.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "url",
+        "coverage"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "wider-housing-association-homes": {
+      "name": "Housing association homes — how to apply",
+      "area": "wider-support",
+      "fingerprint": "53e6413e21f99af72e31dc50f93beacbf7350d0f42aa965a3768df65b3e552bc",
+      "lastAttempt": "2026-12-15",
+      "lastRegularAttempt": "2026-12-15",
+      "lastSourceRead": "2026-12-15",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "GOV.UK confirms that people can apply to housing associations directly and often through a council. It describes low incomes or extra support needs, multiple applications and waiting lists. No individual provider’s eligibility or waiting time was checked.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "wider-housing-loss-prevention": {
+      "name": "Housing Loss Prevention Advice Service",
+      "area": "wider-support",
+      "fingerprint": "6820668de5070ae63988b0890a3e162afc1d13824265489d8429153cc3e40218",
+      "lastAttempt": "2026-12-15",
+      "lastRegularAttempt": "2026-12-15",
+      "lastSourceRead": "2026-12-15",
+      "lastOutcome": "changes_found",
+      "lastSummary": "Government guidance confirms free help in England and Wales from written notice of possession, regardless of finances. It explains the postcode search and how to find an adviser at court. Representation depends on the case.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "coverage"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "wider-housingcare-older-housing": {
+      "name": "HousingCare — retirement and sheltered housing finder",
+      "area": "wider-support",
+      "fingerprint": "c41cc4164bf625ed2f268865db8866030304f2766be01baf1ec7df008fe6a175",
+      "lastAttempt": "2026-12-15",
+      "lastRegularAttempt": "2026-12-15",
+      "lastSourceRead": "2026-12-15",
+      "lastOutcome": "changes_found",
+      "lastSummary": "HousingCare confirms its UK directory for older people, including retirement, sheltered and extra care housing. Its advanced search offers postcode, housing type and tenure filters. Scheme rules, costs and vacancies were not verified.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "url",
+        "coverage"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "wider-op-fortitude": {
+      "name": "Op FORTITUDE — housing support for veterans",
+      "area": "wider-support",
+      "fingerprint": "5cc3f5e752bcd90fbf91c503e8f7a7344dd349e4e253708e0bab8aea04e3b2e2",
+      "lastAttempt": "2026-12-15",
+      "lastRegularAttempt": "2026-12-15",
+      "lastSourceRead": "2026-12-15",
+      "lastOutcome": "changes_found",
+      "lastSummary": "The government confirms UK-wide support, the freephone number, round-the-clock access and self-referral. Riverside confirms the service is for single veterans and assesses safety, housing and support needs. A housing place is not guaranteed.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url",
+        "coverage"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "wider-rent-deposit-help": {
+      "name": "Help with a rent deposit or rent in advance",
+      "area": "wider-support",
+      "fingerprint": "0ca6505709cf8d7aeffefb4374916341f2e5088def1164c749d137a6937c5cd1",
+      "lastAttempt": "2026-12-15",
+      "lastRegularAttempt": "2026-12-15",
+      "lastSourceRead": "2026-12-15",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "Shelter England explains the council postcode lookup, possible housing payments and local deposit schemes. Grants, loans and guarantees have different repayment conditions. Local eligibility and awards were not checked.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "coverage"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "wider-rethink-supported-housing": {
+      "name": "Rethink — supported housing and mental illness",
+      "area": "wider-support",
+      "fingerprint": "721ec369a2650af7bcbbaa30f43427f6ca0a4766fe858d414a3dd61b0993c89e",
+      "lastAttempt": "2026-12-15",
+      "lastRegularAttempt": "2026-12-15",
+      "lastSourceRead": "2026-12-15",
+      "lastOutcome": "changes_found",
+      "lastSummary": "Rethink covers supported housing in England for adults with mental illness and their carers. It explains mental health team advice, social care assessments, discharge planning and separate funding for rent and care. Individual charges were not checked.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "coverage"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
     }
   },
   "days": {
@@ -3299,7 +3473,15 @@
         "wider-akt-housing",
         "wider-centrepoint-helpline",
         "wider-council-homeless-help",
-        "wider-council-housing-register"
+        "wider-council-housing-register",
+        "wider-crisis-help-to-rent",
+        "wider-homeless-england",
+        "wider-housing-association-homes",
+        "wider-housing-loss-prevention",
+        "wider-housingcare-older-housing",
+        "wider-op-fortitude",
+        "wider-rent-deposit-help",
+        "wider-rethink-supported-housing"
       ],
       "retry": []
     }
@@ -4988,10 +5170,11 @@
       "evidence": "The welcome team specifies the age or parenting criteria, a Westminster connection and a relevant support need. It invites enquiries if unsure.",
       "priority": "normal",
       "key": "9444618c49c3cfa2765c9788f3d0d48f2006b9abcb0b66212cbad2df78b6e642",
-      "status": "open",
+      "status": "applied",
       "firstSeen": "2026-12-15",
       "lastSeen": "2026-12-15",
-      "occurrences": 1
+      "occurrences": 1,
+      "closedOn": "2026-12-15"
     },
     {
       "kind": "change",
@@ -5006,10 +5189,11 @@
       "evidence": "The team accepts phone, email and in-person enquiries. Its contact section distinguishes phone and walk-in hours, the last appointment and interpreter requests.",
       "priority": "normal",
       "key": "4279a7ee45aadc6c9e69070fa31464de308a6416d5ca57d87f58422fd84de2a3",
-      "status": "open",
+      "status": "applied",
       "firstSeen": "2026-12-15",
       "lastSeen": "2026-12-15",
-      "occurrences": 1
+      "occurrences": 1,
+      "closedOn": "2026-12-15"
     },
     {
       "kind": "change",
@@ -5024,10 +5208,11 @@
       "evidence": "The Centre gives this number for help, assessment and appointments. It also appears on the welcome and assessment page.",
       "priority": "normal",
       "key": "7f4ab1a00bb4e0c9f0e242963fde609e3223253f23b166208edec54a720bd065",
-      "status": "open",
+      "status": "applied",
       "firstSeen": "2026-12-15",
       "lastSeen": "2026-12-15",
-      "occurrences": 1
+      "occurrences": 1,
+      "closedOn": "2026-12-15"
     },
     {
       "kind": "change",
@@ -5042,10 +5227,11 @@
       "evidence": "The Westminster timetable gives four general drop-in days, separate Wednesday arrangements and no weekend opening.",
       "priority": "normal",
       "key": "1f79fdb7076532ba8ea6f8b709d260d6c149ebf58fc349c16ea9c486e425c19c",
-      "status": "open",
+      "status": "applied",
       "firstSeen": "2026-12-15",
       "lastSeen": "2026-12-15",
-      "occurrences": 1
+      "occurrences": 1,
+      "closedOn": "2026-12-15"
     },
     {
       "kind": "change",
@@ -5060,10 +5246,11 @@
       "evidence": "The council distinguishes its Housing advice portal for homelessness and housing concerns from its general enquiries form. The homelessness page provides the phone route.",
       "priority": "normal",
       "key": "d0677f84d86ba31019439a250ae2d87da3f48bc12daa87524ccf0bba6d240177",
-      "status": "open",
+      "status": "applied",
       "firstSeen": "2026-12-15",
       "lastSeen": "2026-12-15",
-      "occurrences": 1
+      "occurrences": 1,
+      "closedOn": "2026-12-15"
     },
     {
       "kind": "change",
@@ -5078,10 +5265,11 @@
       "evidence": "The council contact page links to the housing advice portal for people who are homeless or worried about becoming homeless.",
       "priority": "normal",
       "key": "0111af3f1cbc456e7277c36cc914d2196f14218487f39958e93bcef33cd7d555",
-      "status": "open",
+      "status": "applied",
       "firstSeen": "2026-12-15",
       "lastSeen": "2026-12-15",
-      "occurrences": 1
+      "occurrences": 1,
+      "closedOn": "2026-12-15"
     },
     {
       "kind": "change",
@@ -5096,10 +5284,11 @@
       "evidence": "The provider lists two weekday visiting periods and directs people needing step-free access to the St Vincent’s Centre buzzer.",
       "priority": "normal",
       "key": "0a17013797da5713720a1fc4f29da66f4506a95de24600f79b4abd4edefeaf24",
-      "status": "open",
+      "status": "applied",
       "firstSeen": "2026-12-15",
       "lastSeen": "2026-12-15",
-      "occurrences": 1
+      "occurrences": 1,
+      "closedOn": "2026-12-15"
     },
     {
       "kind": "change",
@@ -5114,10 +5303,11 @@
       "evidence": "The provider gives regular chat hours for Monday to Thursday and Friday and a separate self-referral route.",
       "priority": "normal",
       "key": "398757d6a4e8a0cf3b598d20331ad62d95943b8cf966c40bff3e2ab6eaf0788f",
-      "status": "open",
+      "status": "applied",
       "firstSeen": "2026-12-15",
       "lastSeen": "2026-12-15",
-      "occurrences": 1
+      "occurrences": 1,
+      "closedOn": "2026-12-15"
     },
     {
       "kind": "change",
@@ -5132,6 +5322,96 @@
       "evidence": "Centrepoint gives normal weekday hours and council referrals for housing. Its phone and WhatsApp sections both include a Christmas closure on 28 December without specifying the year.",
       "priority": "urgent",
       "key": "5917d1a9728e9e79206f32f3d8acce24b93d473b92fec0ad09b08f7069b7570a",
+      "status": "open",
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "occurrences": 1
+    },
+    {
+      "kind": "change",
+      "resourceId": "wider-homeless-england",
+      "name": "Homeless England — hostels, day centres and local help",
+      "area": "wider-support",
+      "field": "access",
+      "currentValue": "Search by location and select a service type on Homeless Link’s directory. Contact the listed service to ask how to access it.",
+      "proposedValue": "Search by area and service type, then check how to access the service. If you are facing homelessness, Homeless Link suggests contacting your council’s housing service first in most cases. It may be listed as Housing Options.",
+      "reason": "Help people recognise the council service in the directory without treating it as a compulsory referral route.",
+      "sourceUrl": "https://homeless.org.uk/homeless-england/",
+      "evidence": "Homeless Link recommends the council’s housing service for most people facing homelessness and gives Housing Options as an alternative name.",
+      "priority": "normal",
+      "key": "bddd3966f01b15465e471e299d81a70f993cc67756804fab9a0adf72e38a809c",
+      "status": "open",
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "occurrences": 1
+    },
+    {
+      "kind": "change",
+      "resourceId": "wider-housing-loss-prevention",
+      "name": "Housing Loss Prevention Advice Service",
+      "area": "wider-support",
+      "field": "access",
+      "currentValue": "Use the government page to find a local housing legal adviser by postcode. Contact them as soon as you receive the notice.",
+      "proposedValue": "Use the postcode search on GOV.UK to find a housing legal adviser as soon as you receive written notice. If you have a possession hearing, arrive at least 30 minutes early and ask the court usher for the housing adviser.",
+      "reason": "Include the route to same-day advice for someone already due in court.",
+      "sourceUrl": "https://www.gov.uk/guidance/legal-aid-for-possession-proceedings",
+      "evidence": "The official guidance advises arriving at least 30 minutes before the hearing and speaking to the usher to find the housing adviser.",
+      "priority": "normal",
+      "key": "f298ce9de2cbe4238b7045bcb54d30563c6a4832077e8bbd4085747f06b1c10a",
+      "status": "open",
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "occurrences": 1
+    },
+    {
+      "kind": "change",
+      "resourceId": "wider-housingcare-older-housing",
+      "name": "HousingCare — retirement and sheltered housing finder",
+      "area": "wider-support",
+      "field": "access",
+      "currentValue": "Search the directory or choose an area, then contact a housing provider to ask about its application route.",
+      "proposedValue": "Browse by area or use Advanced Search to enter a postcode and filter by housing type, rent, ownership or shared ownership. Contact the provider to ask how to apply.",
+      "reason": "Show people how to narrow the search to the housing arrangement they need.",
+      "sourceUrl": "https://housingcare.org/housing-care/search",
+      "evidence": "The advanced search provides postcode, housing type and tenure controls, including rent and shared ownership.",
+      "priority": "normal",
+      "key": "9ffd105c9bbcfa50d29e5ee3d8949a73cbf3e8032b03230b4ef6351c34411085",
+      "status": "open",
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "occurrences": 1
+    },
+    {
+      "kind": "change",
+      "resourceId": "wider-op-fortitude",
+      "name": "Op FORTITUDE — housing support for veterans",
+      "area": "wider-support",
+      "field": "access",
+      "currentValue": "Call free or use the online referral link. Veterans can contact the service themselves.",
+      "proposedValue": "You can refer yourself online or call free, 24 hours a day, every day of the year. An out-of-hours team can help outside office hours.",
+      "reason": "Make clear that veterans can seek support outside normal office hours.",
+      "sourceUrl": "https://valour.campaign.gov.uk/support-for-homeless-veterans-op-fortitude/",
+      "evidence": "VALOUR gives a freephone and online referral route, confirms self-referral and specifies 24-hour service every day, including out-of-hours assistance.",
+      "priority": "normal",
+      "key": "73e162683eef8b5add31ecc06610a196698c29e6b06627efb4bb7041cf4805d1",
+      "status": "open",
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "occurrences": 1
+    },
+    {
+      "kind": "change",
+      "resourceId": "wider-rethink-supported-housing",
+      "name": "Rethink — supported housing and mental illness",
+      "area": "wider-support",
+      "field": "check",
+      "currentValue": "Supported housing access, referrals and charges vary. This information page does not offer an available placement or guarantee funding.",
+      "proposedValue": "Access, referrals and charges vary. Rent and care can be charged separately, so ask what is included and how each cost is funded. The guide does not guarantee a place or funding.",
+      "reason": "Clarify that care funding and rent can be separate costs.",
+      "sourceUrl": "https://www.rethink.org/advice-and-information/living-with-mental-illness/treatment-and-support/supported-housing-for-adults-living-with-mental-illness/",
+      "evidence": "Rethink explains that rent and care may be billed separately and can be funded differently, even if shown on one bill.",
+      "priority": "normal",
+      "key": "3b2aaa14bf9b93e121dc01322e85028e149632aff0eb8bedca9c4d78ce90415b",
       "status": "open",
       "firstSeen": "2026-12-15",
       "lastSeen": "2026-12-15",

@@ -616,6 +616,284 @@
       "findings": [],
       "kind": "regular",
       "fingerprint": "1ca2ba5487c5a39fbbf71f3375d9bd8f8235733ead7336898682c393de357da4"
+    },
+    {
+      "id": "wider-crisis-help-to-rent",
+      "status": "no_change_found",
+      "summary": "Crisis describes a UK directory of private renting schemes, including help with deposits, rent in advance and keeping a tenancy. It advises contacting the scheme because information may be out of date. Local eligibility and funding were not checked.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://www.crisis.org.uk/ending-homelessness/resources-for-practitioners/prs-database/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Crisis lists all four UK nations and search options by town or city, local authority, county or region. It describes possible help and tells users to check with individual schemes."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "97c6eed1854a2d6be2bab43e3ec670419ad901c9ec18c7151729ee761313d5a9"
+    },
+    {
+      "id": "wider-homeless-england",
+      "status": "changes_found",
+      "summary": "Homeless Link lists hostels, day centres and council services in England. It recommends the local council housing service as a first contact for most people facing homelessness. Access depends on the individual listing. Charges and bed availability were not checked.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://homeless.org.uk/homeless-england/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The directory explains its location, service type and support filters. It directs people facing homelessness to council housing services, also called Housing Options."
+        },
+        {
+          "url": "https://homeless.org.uk/homeless-england/?service_types=accommodation",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The accommodation results include hostels and supported housing with differing local connection and referral criteria."
+        },
+        {
+          "url": "https://homeless.org.uk/homeless-england/?query=&service_types=day-centre&support_offered=people-who-are-homeless",
+          "ownerType": "provider",
+          "retrieval": "official_indexed",
+          "note": "Indexed Homeless Link results also include day centres. Individual services were not reviewed."
+        }
+      ],
+      "findings": [
+        {
+          "field": "access",
+          "currentValue": "Search by location and select a service type on Homeless Link’s directory. Contact the listed service to ask how to access it.",
+          "proposedValue": "Search by area and service type, then check how to access the service. If you are facing homelessness, Homeless Link suggests contacting your council’s housing service first in most cases. It may be listed as Housing Options.",
+          "reason": "Help people recognise the council service in the directory without treating it as a compulsory referral route.",
+          "sourceUrl": "https://homeless.org.uk/homeless-england/",
+          "evidence": "Homeless Link recommends the council’s housing service for most people facing homelessness and gives Housing Options as an alternative name.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "a86d91d6020d09759e14dfef9675562d46707e6611d6e23484fa77156b925d52"
+    },
+    {
+      "id": "wider-housing-association-homes",
+      "status": "no_change_found",
+      "summary": "GOV.UK confirms that people can apply to housing associations directly and often through a council. It describes low incomes or extra support needs, multiple applications and waiting lists. No individual provider’s eligibility or waiting time was checked.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.gov.uk/housing-association-homes",
+          "ownerType": "official_network",
+          "retrieval": "page",
+          "note": "The guide explains how to apply, that multiple applications are possible, and that people may wait a long time for a suitable home."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "53e6413e21f99af72e31dc50f93beacbf7350d0f42aa965a3768df65b3e552bc"
+    },
+    {
+      "id": "wider-housing-loss-prevention",
+      "status": "changes_found",
+      "summary": "Government guidance confirms free help in England and Wales from written notice of possession, regardless of finances. It explains the postcode search and how to find an adviser at court. Representation depends on the case.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://www.gov.uk/guidance/legal-aid-for-possession-proceedings",
+          "ownerType": "official_network",
+          "retrieval": "page",
+          "note": "The Ministry of Justice and Legal Aid Agency explain the written notice trigger, free support, postcode search and court usher route for a possession hearing."
+        }
+      ],
+      "findings": [
+        {
+          "field": "access",
+          "currentValue": "Use the government page to find a local housing legal adviser by postcode. Contact them as soon as you receive the notice.",
+          "proposedValue": "Use the postcode search on GOV.UK to find a housing legal adviser as soon as you receive written notice. If you have a possession hearing, arrive at least 30 minutes early and ask the court usher for the housing adviser.",
+          "reason": "Include the route to same-day advice for someone already due in court.",
+          "sourceUrl": "https://www.gov.uk/guidance/legal-aid-for-possession-proceedings",
+          "evidence": "The official guidance advises arriving at least 30 minutes before the hearing and speaking to the usher to find the housing adviser.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "6820668de5070ae63988b0890a3e162afc1d13824265489d8429153cc3e40218"
+    },
+    {
+      "id": "wider-housingcare-older-housing",
+      "status": "changes_found",
+      "summary": "HousingCare confirms its UK directory for older people, including retirement, sheltered and extra care housing. Its advanced search offers postcode, housing type and tenure filters. Scheme rules, costs and vacancies were not verified.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://housingcare.org/elderly-uk-sheltered-housing",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The directory covers all four UK nations and lists retirement housing and housing with care, with area links and an advanced search."
+        },
+        {
+          "url": "https://housingcare.org/housing-care/search",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "HousingCare’s search includes postcode, housing type, rent, ownership and shared ownership filters. A notified vacancy is not confirmation of availability."
+        },
+        {
+          "url": "https://housingcare.org/guides/item-sheltered-or-retirement-housing.aspx",
+          "ownerType": "provider",
+          "retrieval": "failed",
+          "note": "An optional background guide could not be read. The directory and its advanced search were both readable."
+        }
+      ],
+      "findings": [
+        {
+          "field": "access",
+          "currentValue": "Search the directory or choose an area, then contact a housing provider to ask about its application route.",
+          "proposedValue": "Browse by area or use Advanced Search to enter a postcode and filter by housing type, rent, ownership or shared ownership. Contact the provider to ask how to apply.",
+          "reason": "Show people how to narrow the search to the housing arrangement they need.",
+          "sourceUrl": "https://housingcare.org/housing-care/search",
+          "evidence": "The advanced search provides postcode, housing type and tenure controls, including rent and shared ownership.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "c41cc4164bf625ed2f268865db8866030304f2766be01baf1ec7df008fe6a175"
+    },
+    {
+      "id": "wider-op-fortitude",
+      "status": "changes_found",
+      "summary": "The government confirms UK-wide support, the freephone number, round-the-clock access and self-referral. Riverside confirms the service is for single veterans and assesses safety, housing and support needs. A housing place is not guaranteed.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://valour.campaign.gov.uk/support-for-homeless-veterans-op-fortitude/",
+          "ownerType": "official_network",
+          "retrieval": "page",
+          "note": "The government’s VALOUR page lists the matching freephone number, online self-referral, all-day and out-of-hours support, the UK remit and assessment process."
+        },
+        {
+          "url": "https://www.riverside.org.uk/care-and-support-services/services-for-veterans/op-fortitude",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Riverside describes support for single veterans who are homeless, at risk or struggling with a tenancy. Veterans can refer themselves. Housing options depend on assessed needs."
+        }
+      ],
+      "findings": [
+        {
+          "field": "access",
+          "currentValue": "Call free or use the online referral link. Veterans can contact the service themselves.",
+          "proposedValue": "You can refer yourself online or call free, 24 hours a day, every day of the year. An out-of-hours team can help outside office hours.",
+          "reason": "Make clear that veterans can seek support outside normal office hours.",
+          "sourceUrl": "https://valour.campaign.gov.uk/support-for-homeless-veterans-op-fortitude/",
+          "evidence": "VALOUR gives a freephone and online referral route, confirms self-referral and specifies 24-hour service every day, including out-of-hours assistance.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "5cc3f5e752bcd90fbf91c503e8f7a7344dd349e4e253708e0bab8aea04e3b2e2"
+    },
+    {
+      "id": "wider-rent-deposit-help",
+      "status": "no_change_found",
+      "summary": "Shelter England explains the council postcode lookup, possible housing payments and local deposit schemes. Grants, loans and guarantees have different repayment conditions. Local eligibility and awards were not checked.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://england.shelter.org.uk/housing_advice/private_renting/rent_deposit_bond_and_guarantee_schemes",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Shelter describes help with deposits or rent in advance, council housing or crisis payment enquiries, grants, loans and potential repayment if a deposit is retained."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "0ca6505709cf8d7aeffefb4374916341f2e5088def1164c749d137a6937c5cd1"
+    },
+    {
+      "id": "wider-rethink-supported-housing",
+      "status": "changes_found",
+      "summary": "Rethink covers supported housing in England for adults with mental illness and their carers. It explains mental health team advice, social care assessments, discharge planning and separate funding for rent and care. Individual charges were not checked.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://www.rethink.org/advice-and-information/living-with-mental-illness/treatment-and-support/supported-housing-for-adults-living-with-mental-illness/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The guide covers adults aged 18 and over, loved ones and carers. It describes routes through a care team or assessment, discharge planning, variable waiting times and how rent and care can be billed."
+        }
+      ],
+      "findings": [
+        {
+          "field": "check",
+          "currentValue": "Supported housing access, referrals and charges vary. This information page does not offer an available placement or guarantee funding.",
+          "proposedValue": "Access, referrals and charges vary. Rent and care can be charged separately, so ask what is included and how each cost is funded. The guide does not guarantee a place or funding.",
+          "reason": "Clarify that care funding and rent can be separate costs.",
+          "sourceUrl": "https://www.rethink.org/advice-and-information/living-with-mental-illness/treatment-and-support/supported-housing-for-adults-living-with-mental-illness/",
+          "evidence": "Rethink explains that rent and care may be billed separately and can be funded differently, even if shown on one bill.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "721ec369a2650af7bcbbaa30f43427f6ca0a4766fe858d414a3dd61b0993c89e"
     }
   ]
 }
