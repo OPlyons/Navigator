@@ -8448,7 +8448,7 @@
       "category": "Housing and homelessness",
       "description": "Practical help with housing problems, benefit forms and keeping a home.",
       "who": "Westminster residents facing homelessness or insecure housing.",
-      "access": "Phone the Housing Support team or contact them through the website. You can ask directly for help.",
+      "access": "Phone the Housing Support team or contact them through the website. You can ask directly for help. Support is available online and in person at service hubs.",
       "check": "This service covers Westminster only. Ask about current availability and the help offered; this is separate from the weekend social club.",
       "url": "https://www.buildonbelief.org.uk/westminster-housing-support",
       "phone": "07739 796045",
@@ -8463,21 +8463,25 @@
         "foodbank",
         "practical help"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-15",
+      "nextReview": "2027-01-12",
       "sourceUrl": "https://www.buildonbelief.org.uk/westminster-housing-support",
       "sourceOwner": "Build on Belief",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-15",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
+          "who",
+          "access",
+          "check",
+          "phone",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "Build on Belief confirms housing and benefits support for Westminster residents, including help with forms and preventing homelessness. It lists direct contact, online and in-person support, separate from the weekend social club.",
         "evidenceUrls": [
           "https://www.buildonbelief.org.uk/westminster-housing-support"
         ]
@@ -12555,14 +12559,14 @@
         "benefits",
         "legal advice"
       ],
-      "lastChecked": "2026-12-14",
-      "nextReview": "2027-01-11",
+      "lastChecked": "2026-12-15",
+      "nextReview": "2027-01-12",
       "sourceUrl": "https://www.marywardlegal.org.uk/",
       "sourceOwner": "Mary Ward Legal Centre",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-12-14",
+        "date": "2026-12-15",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -12573,7 +12577,7 @@
           "phone",
           "url"
         ],
-        "notes": "Mary Ward confirms its housing enquiry days, phone hours, five-day advice and Camden eligibility exception. The pro bono notice still points to a November target for the form, so current appointment availability is uncertain.",
+        "notes": "Mary Ward confirms its housing form and phone hours, separate debt and benefits routes, reduced housing capacity and Camden eligibility exception. The pro bono form notice still refers to November, so current availability remains unclear.",
         "evidenceUrls": [
           "https://www.marywardlegal.org.uk/",
           "https://www.marywardlegal.org.uk/legal-advice/housing-advice/",
@@ -12709,8 +12713,8 @@
         "housing",
         "skills"
       ],
-      "lastChecked": "2026-12-14",
-      "nextReview": "2027-01-11",
+      "lastChecked": "2026-12-15",
+      "nextReview": "2027-01-12",
       "sourceUrl": "https://www.camden.gov.uk/camden-advice-network",
       "sourceOwner": "Camden Council / Camden Advice Network",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -12718,17 +12722,16 @@
         "young-adults"
       ],
       "sourceCheck": {
-        "date": "2026-12-14",
+        "date": "2026-12-15",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
           "who",
           "access",
-          "check",
           "url"
         ],
-        "notes": "New Horizon and Camden confirm day centre support for 16 to 24 year olds facing homelessness in London. The centre lists weekday drop-in hours. The age guidance for the separate London Youth Gateway route differs between pages.",
+        "notes": "New Horizon and Camden confirm support for people aged 16 to 24 and the centre lists weekday drop-ins from 10am to 1.15pm. The separate Gateway age guidance still differs between the two providers.",
         "evidenceUrls": [
           "https://www.camden.gov.uk/camden-advice-network",
           "https://nhyouthcentre.org.uk/young-person/get-help/",
@@ -18351,14 +18354,14 @@
         "trauma",
         "support"
       ],
-      "lastChecked": "2026-12-14",
-      "nextReview": "2027-01-11",
+      "lastChecked": "2026-12-15",
+      "nextReview": "2027-01-12",
       "sourceUrl": "https://www.milton-keynes.gov.uk/adult-social-care/adult-social-care-directory/sexual-assault-and-abuse-support-service",
       "sourceOwner": "Milton Keynes City Council: local service listing",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-12-14",
+        "date": "2026-12-15",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -18369,10 +18372,9 @@
           "phone",
           "url"
         ],
-        "notes": "The council confirms support for sexual abuse, including past experiences and childhood abuse. The provider confirms the local contact details and a confidential form for self-referral. Waiting times and holiday opening were not confirmed.",
+        "notes": "Milton Keynes City Council confirms the support offered, including for childhood and non-recent abuse, and the contact details. The provider confirms confidential self-referral. Waiting times and holiday dates are unconfirmed.",
         "evidenceUrls": [
           "https://www.milton-keynes.gov.uk/adult-social-care/adult-social-care-directory/sexual-assault-and-abuse-support-service",
-          "https://saassbmk.org.uk/contact/",
           "https://saassbmk.org.uk/make-a-referral/"
         ]
       }
@@ -18636,14 +18638,14 @@
         "meals",
         "tenancy"
       ],
-      "lastChecked": "2026-12-14",
-      "nextReview": "2027-01-11",
+      "lastChecked": "2026-12-15",
+      "nextReview": "2027-01-12",
       "sourceUrl": "https://www.unitymk.org/need-help",
       "sourceOwner": "UnityMK",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-12-14",
+        "date": "2026-12-15",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -18653,7 +18655,7 @@
           "check",
           "url"
         ],
-        "notes": "UnityMK confirms the welfare drop-in times, address and email, a separate weekday breakfast service and seasonal night shelters. Check holiday arrangements directly before travelling.",
+        "notes": "UnityMK confirms housing and welfare support, the Unity Park Station address, welfare contact, weekday drop-in and breakfast hours, and seasonal shelter provision. Bank holiday arrangements remain unconfirmed.",
         "evidenceUrls": [
           "https://www.unitymk.org/need-help",
           "https://www.unitymk.org/nightshelter",
@@ -22515,8 +22517,8 @@
       "name": "Transform Housing & Support",
       "category": "Housing and homelessness",
       "description": "Supported housing and help with the skills and confidence needed to live more independently.",
-      "who": "People whose needs match a local Transform service. Surrey coverage, age criteria and accommodation vary by project.",
-      "access": "Contact the relevant local team. Referrals are generally made by housing, social care, probation or another support agency.",
+      "who": "People whose needs match a local Transform service. Surrey coverage, age criteria and accommodation vary by project. For temporary accommodation, you need a connection to the local area.",
+      "access": "Contact the relevant local team. Referrals generally come from housing, social care, probation or another support agency. For temporary accommodation, the local council makes the referral.",
       "check": "Check the referral pathway, current vacancies and any rent or service charges. Accommodation is not guaranteed by making an enquiry.",
       "url": "https://transformhousing.org.uk/referrals",
       "phone": "",
@@ -22527,22 +22529,28 @@
         "independent living",
         "referral"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-15",
+      "nextReview": "2027-01-12",
       "sourceUrl": "https://transformhousing.org.uk/referrals",
       "sourceOwner": "Transform Housing & Support",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-15",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "check",
+          "url"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "Transform confirms supported housing and help to live independently. Routes vary by service. Its temporary accommodation projects require a council referral and a local connection. Charges and vacancies were not confirmed.",
         "evidenceUrls": [
-          "https://transformhousing.org.uk/referrals"
+          "https://transformhousing.org.uk/referrals",
+          "https://transformhousing.org.uk/services-we-provide",
+          "https://transformhousing.org.uk/client-groups"
         ]
       }
     },
@@ -23102,20 +23110,21 @@
         "accommodation",
         "advice"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-15",
+      "nextReview": "2027-01-12",
       "sourceUrl": "https://yorkroadproject.org.uk/get-help/",
       "sourceOwner": "York Road Project",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-15",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "access",
+          "phone"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "Limited check using indexed York Road Project information. Its Woking contact form and urgent phone number match. The live page was not readable, so eligibility, wider coverage, charges and spaces could not be confirmed.",
         "evidenceUrls": [
           "https://yorkroadproject.org.uk/get-help/"
         ]
@@ -29727,7 +29736,7 @@
       "category": "Housing and homelessness",
       "description": "Free housing advice if you are homeless, have nowhere to stay tonight, or may lose your home.",
       "who": "People in England who are homeless, at risk of homelessness within two months, or in unsafe housing.",
-      "access": "Call the free helpline or use Shelter’s online housing advice. Ask for an interpreter if you need one.",
+      "access": "Call the free helpline or use Shelter’s online housing advice. Ask for an interpreter if you need one. If you are deaf or have a speech impairment, you can try webchat or use Relay UK by app or textphone.",
       "check": "The helpline opens Monday–Friday, 8am–5pm, excluding bank holidays. Shelter gives advice and does not provide accommodation.",
       "url": "https://england.shelter.org.uk/get_help/helpline",
       "phone": "0808 800 4444",
@@ -29742,8 +29751,8 @@
         "somewhere to stay",
         "unsafe home"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-15",
+      "nextReview": "2027-01-12",
       "sourceUrl": "https://england.shelter.org.uk/get_help/helpline",
       "sourceOwner": "Shelter",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -29757,13 +29766,19 @@
         "legal"
       ],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-15",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "check",
+          "phone",
+          "url",
+          "coverage"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "Shelter confirms its free England housing helpline, opening hours, eligibility and interpreter service. It also lists webchat and Relay UK for people who are deaf or have a speech impairment. The service gives advice, not accommodation.",
         "evidenceUrls": [
           "https://england.shelter.org.uk/get_help/helpline"
         ]

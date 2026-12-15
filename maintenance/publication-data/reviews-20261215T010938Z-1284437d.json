@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "kind": "source_reviews",
+  "sourceDay": "2026-12-15",
+  "applied": [
+    {
+      "id": "milton-keynes-saass",
+      "checkedOn": "2026-12-15",
+      "fields": [],
+      "beforeFingerprint": "24ee98875ee55c93b123899fe207d3d25a18a25335ef343d3aa3ec1118685ebd",
+      "afterFingerprint": "24ee98875ee55c93b123899fe207d3d25a18a25335ef343d3aa3ec1118685ebd"
+    },
+    {
+      "id": "camden-mary-ward",
+      "checkedOn": "2026-12-15",
+      "fields": [],
+      "beforeFingerprint": "bbd7142105c534445878719e0366a54e57044c7259801f0d200ef5c8a79820db",
+      "afterFingerprint": "bbd7142105c534445878719e0366a54e57044c7259801f0d200ef5c8a79820db"
+    },
+    {
+      "id": "camden-new-horizon",
+      "checkedOn": "2026-12-15",
+      "fields": [],
+      "beforeFingerprint": "fe80bd437e4d6f195bccfecd721362e27a0887dbd99a83ec358c1afb5cb2dcc8",
+      "afterFingerprint": "fe80bd437e4d6f195bccfecd721362e27a0887dbd99a83ec358c1afb5cb2dcc8"
+    },
+    {
+      "id": "milton-keynes-unity",
+      "checkedOn": "2026-12-15",
+      "fields": [],
+      "beforeFingerprint": "d3eec93eefa467f009221e277437ba355bcb7ceb0ca56b3a311f5dff6e16a356",
+      "afterFingerprint": "d3eec93eefa467f009221e277437ba355bcb7ceb0ca56b3a311f5dff6e16a356"
+    },
+    {
+      "id": "shelter",
+      "checkedOn": "2026-12-15",
+      "fields": [
+        "access"
+      ],
+      "beforeFingerprint": "107802407217fee47c2b6f5754d2e61e0bc71b7db86b874ff7f902692313b005",
+      "afterFingerprint": "d43912bb2b234754ea8cf3e94303092b55efccf5621eb23307c81969649a44de"
+    },
+    {
+      "id": "surrey-transform",
+      "checkedOn": "2026-12-15",
+      "fields": [
+        "who",
+        "access"
+      ],
+      "beforeFingerprint": "cb6c65f8e86bc9abbb7910c9e42644329919a54eb0f7d0a917074334be1d5db9",
+      "afterFingerprint": "474ce3057eefeb588cb0ba7255fac6bca96c9d69481ee6ed52001f7e2697a2f7"
+    },
+    {
+      "id": "surrey-york-road-project",
+      "checkedOn": "2026-12-15",
+      "fields": [],
+      "beforeFingerprint": "7bdf54e88b4fca72048bf5d7ae345ab3d22c90a732278f2c9005e6a859be621f",
+      "afterFingerprint": "7bdf54e88b4fca72048bf5d7ae345ab3d22c90a732278f2c9005e6a859be621f"
+    },
+    {
+      "id": "westminster-bob-housing-support",
+      "checkedOn": "2026-12-15",
+      "fields": [
+        "access"
+      ],
+      "beforeFingerprint": "39e2d34056d9ff734ac1435961e1ac3cab632483c95a48db6febbbdfe35ce063",
+      "afterFingerprint": "093e7e2ccb06629ed8e3a54df110eaf85759370991b01e4cb7fd8e557b516cc3"
+    }
+  ],
+  "skipped": []
+}
