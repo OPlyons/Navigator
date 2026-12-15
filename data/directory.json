@@ -41343,6 +41343,131 @@
           "https://www.nhs.uk/services/service-directory/solace-centre-surrey-sarc/N10943636"
         ]
       }
+    },
+    {
+      "id": "barnet-discovered-bbd71cc07ab5",
+      "directoryId": "barnet",
+      "name": "Barnet Domestic Abuse Support Hub",
+      "category": "Safety and abuse support",
+      "description": "Free, confidential and independent domestic-abuse support, including safety planning and information about housing, legal and financial options.",
+      "who": "People aged 16 or over who live in Barnet and are currently experiencing domestic abuse or experienced it within the previous six months.",
+      "access": "Use the self-referral form on the Barnet Council service page. Professionals have a separate practitioner referral form.",
+      "check": "Use a safe device and contact method where possible. The service assesses each referral; current capacity, response time and the support offered will depend on the person's circumstances.",
+      "coverage": "People aged 16 or over living in the London Borough of Barnet who are currently experiencing domestic abuse or experienced it within the previous six months.",
+      "url": "https://www.barnet.gov.uk/children-and-families/domestic-abuse/barnet-domestic-abuse-support-hub-bdash",
+      "sourceUrl": "https://www.barnet.gov.uk/children-and-families/domestic-abuse/barnet-domestic-abuse-support-hub-bdash",
+      "sourceOwner": "Barnet Council",
+      "phone": "",
+      "picture": "help",
+      "tags": [
+        "Barnet Domestic Abuse Support Hub",
+        "Safety and abuse support"
+      ],
+      "audiences": [],
+      "lastChecked": "2026-12-15",
+      "nextReview": "2027-01-12",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-12-15",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "url",
+          "coverage"
+        ],
+        "notes": "Current capacity, waiting or response times, accessibility arrangements and the support offered after assessment are not published. No particular housing, legal or financial outcome is guaranteed.",
+        "evidenceUrls": [
+          "https://www.barnet.gov.uk/children-and-families/domestic-abuse/barnet-domestic-abuse-support-hub-bdash"
+        ]
+      }
+    },
+    {
+      "id": "barnet-discovered-00096080f17e",
+      "directoryId": "barnet",
+      "name": "Sanctuary and Crisis Hub — Barnet",
+      "category": "Urgent help",
+      "description": "Short-term mental-health crisis intervention and prevention, including an initial assessment, safety planning, one-to-one follow-up, information and links to other support.",
+      "who": "People aged 18 or over in Barnet who are experiencing a mental-health crisis or serious distress and may be suitable for the service.",
+      "access": "Use the Barnet self-referral route on the provider page. The service is appointment only and does not offer drop-in support; professionals use the referral form.",
+      "check": "The service assesses whether it is appropriate and may direct someone to other support. Check the current opening and referral arrangements on the provider page before making contact.",
+      "coverage": "Adults aged 18 or over in the London Borough of Barnet; the provider also operates a separate Enfield hub.",
+      "url": "https://www.mindeb.org.uk/services-for-individuals/wellbeing/sanctuary-and-crisis-hub/",
+      "sourceUrl": "https://www.mindeb.org.uk/services-for-individuals/wellbeing/sanctuary-and-crisis-hub/",
+      "sourceOwner": "Mind in Enfield and Barnet",
+      "phone": "",
+      "picture": "phone",
+      "tags": [
+        "Sanctuary and Crisis Hub — Barnet",
+        "Urgent help"
+      ],
+      "audiences": [],
+      "lastChecked": "2026-12-15",
+      "nextReview": "2027-01-12",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-12-15",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "url",
+          "coverage"
+        ],
+        "notes": "Suitability is assessed and support is not guaranteed. Current capacity, waiting time, accessibility and cost information are not published. Crisis contact numbers have deliberately not been copied into this proposal and should be checked by a person if later needed.",
+        "evidenceUrls": [
+          "https://www.mindeb.org.uk/services-for-individuals/wellbeing/sanctuary-and-crisis-hub/",
+          "https://www.barnet.gov.uk/adult-social-care/specialised-support/mental-health"
+        ]
+      }
+    },
+    {
+      "id": "barnet-discovered-17cc3d38471b",
+      "directoryId": "barnet",
+      "name": "POhWER — independent advocacy in Barnet",
+      "category": "Voice and advocacy",
+      "description": "Independent advocacy covering mental health, mental capacity, Care Act decisions, NHS complaints and community advocacy.",
+      "who": "People in Barnet who may qualify for one of POhWER's commissioned advocacy services. Eligibility and who can refer depend on the type of advocacy needed.",
+      "access": "Use the Barnet provider page to choose the relevant referral form. Contact POhWER through the route on that page if you are unsure which advocacy service applies.",
+      "check": "Each advocacy type has different legal criteria and referral rules. Confirm eligibility and the correct referral form with POhWER before submitting a request.",
+      "coverage": "The London Borough of Barnet, with some statutory advocacy delivered through a wider Barnet, Enfield and Haringey service.",
+      "url": "https://www.pohwer.net/lbbarnet",
+      "sourceUrl": "https://www.pohwer.net/lbbarnet",
+      "sourceOwner": "POhWER",
+      "phone": "",
+      "picture": "talk",
+      "tags": [
+        "POhWER — independent advocacy in Barnet",
+        "Voice and advocacy"
+      ],
+      "audiences": [],
+      "lastChecked": "2026-12-15",
+      "nextReview": "2027-01-12",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-12-15",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "url",
+          "coverage"
+        ],
+        "notes": "Detailed eligibility and who can refer differ between advocacy types. Current capacity, waiting times and accessibility arrangements are not stated on the overview pages.",
+        "evidenceUrls": [
+          "https://www.pohwer.net/lbbarnet",
+          "https://www.barnet.gov.uk/adult-social-care/carers/help-carers/specialist-advice-and-advocacy-carers"
+        ]
+      }
     }
   ],
   "areaDownloads": {
