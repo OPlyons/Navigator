@@ -3074,7 +3074,7 @@
       "category": "Money and benefits",
       "description": "Free independent advice to help you work through practical problems and understand your options.",
       "who": "People living in Harrow.",
-      "access": "Call the advice line or use the web enquiry form.",
+      "access": "Call the free advice line. Citizens Advice Harrow says its web enquiry form is currently closed because of high demand. There is no drop-in service. Call first to discuss whether you need an appointment.",
       "check": "Freephone advice Monday–Friday, 9am–5pm, excluding bank holidays.",
       "url": "https://www.citizensadviceharrow.org.uk/how-to-get-help/",
       "phone": "0808 250 5705",
@@ -3087,22 +3087,28 @@
         "advice",
         "rights"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-16",
+      "nextReview": "2027-01-13",
       "sourceUrl": "https://www.citizensadviceharrow.org.uk/how-to-get-help/",
       "sourceOwner": "Citizens Advice Harrow",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-16",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "access",
+          "check",
+          "phone",
+          "url"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "Citizens Advice Harrow says its enquiry form is closed due to high demand. Its freephone service continues on weekdays, 9am to 5pm except bank holidays. Appointments must be booked. The contact pages do not spell out residency rules.",
         "evidenceUrls": [
-          "https://www.citizensadviceharrow.org.uk/how-to-get-help/"
+          "https://www.citizensadviceharrow.org.uk/how-to-get-help/",
+          "https://www.citizensadviceharrow.org.uk/email/",
+          "https://www.citizensadviceharrow.org.uk/phone/"
         ]
       }
     },
@@ -9543,21 +9549,24 @@
         "financial hardship",
         "Paddington"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-16",
+      "nextReview": "2027-01-13",
       "sourceUrl": "https://www.npfoodbank.org.uk/",
       "sourceOwner": "North Paddington Foodbank — cash-first support",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-16",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
+          "access",
+          "check",
+          "phone",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "North Paddington Foodbank confirms cash support in place of food parcels and lists phone and email contact routes. The page does not establish eligibility, payment amounts or current availability.",
         "evidenceUrls": [
           "https://www.npfoodbank.org.uk/"
         ]
@@ -19890,7 +19899,7 @@
       "category": "Food and essentials",
       "description": "Emergency food parcels and support for people facing a financial crisis in the local area.",
       "who": "People in crisis in the Epsom and Ewell area. Ask the team to confirm coverage for your address.",
-      "access": "Ask Citizens Advice, the local council or another service supporting you about a voucher. If you are unsure, call the foodbank on 020 8786 8221 to find the right referral route.",
+      "access": "Ask Citizens Advice, the council or another local agency about a voucher. If you’re unsure who to ask, call the foodbank on 020 8786 8221. Take your voucher code to a collection centre and tell the team about any dietary needs.",
       "check": "A voucher is needed. Confirm coverage, collection times and dietary needs; warehouse donation hours are not food-collection times.",
       "url": "https://epsomewell.foodbank.org.uk/get-help/how-to-get-help/",
       "phone": "020 8786 8221",
@@ -19905,22 +19914,27 @@
         "foodbank referral",
         "how to get a voucher"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-16",
+      "nextReview": "2027-01-13",
       "sourceUrl": "https://epsomewell.foodbank.org.uk/locations/",
       "sourceOwner": "Epsom and Ewell Foodbank / Good Company",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-16",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
+          "who",
+          "access",
+          "check",
+          "phone",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "Epsom and Ewell Foodbank confirms the local agency voucher route, telephone number and collection sites. It describes three days of emergency food and a discussion of dietary needs. Exact postcode eligibility was not confirmed.",
         "evidenceUrls": [
+          "https://epsomewell.foodbank.org.uk/locations/",
           "https://epsomewell.foodbank.org.uk/get-help/how-to-get-help/"
         ]
       }
@@ -22957,23 +22971,26 @@
         "foodbank referral",
         "how to get a voucher"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-16",
+      "nextReview": "2027-01-13",
       "sourceUrl": "https://woking.foodbank.org.uk/emergency-food/get-a-food-voucher",
       "sourceOwner": "Woking Foodbank",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-16",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
-          "url"
+          "access",
+          "check",
+          "phone"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "Woking Foodbank confirms that a local partner can issue a voucher after discussing your circumstances. The listed voucher page was unreadable. Indexed provider information supports the phone number and voicemail advice. Email and current collection times were not confirmed.",
         "evidenceUrls": [
-          "https://woking.foodbank.org.uk/emergency-food/get-a-food-voucher"
+          "https://woking.foodbank.org.uk/emergency-food/i-have-a-food-voucher",
+          "https://woking.foodbank.org.uk/emergency-food"
         ]
       }
     },
@@ -27482,7 +27499,7 @@
       "description": "A simple guide to getting a foodbank voucher and asking for emergency food.",
       "who": "People in England who cannot afford the food they need.",
       "access": "Ask a local Citizens Advice adviser about a voucher, or contact the foodbank to ask which local organisations can help.",
-      "check": "Some independent food services do not need a referral. Check the local foodbank’s rules, collection time and dietary arrangements.",
+      "check": "Some food banks do not need a referral. If you have a voucher, ask whether you need to use it on a particular day. Check collection times and tell the food bank about allergies or dietary needs.",
       "url": "https://www.citizensadvice.org.uk/debt-and-money/food-bank/using-a-food-bank/",
       "phone": "",
       "picture": "community",
@@ -27496,20 +27513,24 @@
         "CAB",
         "financial hardship"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-16",
+      "nextReview": "2027-01-13",
       "sourceUrl": "https://www.citizensadvice.org.uk/debt-and-money/food-bank/using-a-food-bank/",
       "sourceOwner": "Citizens Advice",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-16",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "check",
+          "url"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "Citizens Advice explains food bank referrals in England, eligibility checks, vouchers and exceptions. It advises checking whether the voucher is valid only on a specific day and mentioning dietary needs.",
         "evidenceUrls": [
           "https://www.citizensadvice.org.uk/debt-and-money/food-bank/using-a-food-bank/"
         ]
@@ -36887,22 +36908,23 @@
       "verificationStatus": "Automated source check; current availability not confirmed",
       "coverage": "UK; local centres and delivery areas vary",
       "nextStep": "Find a nearby reuse centre and ask about the item you need and its total cost.",
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-16",
+      "nextReview": "2027-01-13",
       "national": true,
       "phone": "",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-16",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
-          "url"
+          "access"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "The listed page showed only a member login in the retrieved view. Recent indexed Reuse Network content confirms the household item finder, furniture, appliances and search by town or postcode. An older guide also describes contacting centres. Live search, prices, stock and delivery were not verified.",
         "evidenceUrls": [
-          "https://reuse-network.org.uk/find-items/"
+          "https://reuse-network.org.uk/find-items/",
+          "https://reuse-network.org.uk/how-to-use-the-reuse-network-service-finder/"
         ]
       }
     },
@@ -36913,7 +36935,7 @@
       "category": "Food and essentials",
       "description": "Free mobile SIM cards and data through participating local Digital Inclusion Hubs.",
       "who": "Adults aged 18+ on a low income who cannot afford or do not have enough internet access.",
-      "access": "Use Find support near you on the provider’s website to locate a participating hub and ask about the National Databank.",
+      "access": "Choose “Find support near you” and open the map in full screen to search. Contact your local hub before visiting to check whether it has National Databank SIM cards available.",
       "check": "Access depends on eligibility and local availability. The person must access the service themselves; someone else cannot collect for them.",
       "url": "https://www.goodthingsfoundation.org/our-services/national-databank",
       "picture": "phone",
@@ -36937,22 +36959,27 @@
       "verificationStatus": "Automated source check; current availability not confirmed",
       "coverage": "UK; participating local hubs",
       "nextStep": "Find a local hub and ask whether it can help you access mobile data.",
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-16",
+      "nextReview": "2027-01-13",
       "national": true,
       "phone": "",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-16",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
-          "url"
+          "who",
+          "access",
+          "check",
+          "url",
+          "coverage"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "Good Things Foundation confirms the UK hub route, free mobile data, age, household income and internet access criteria. People must access the service themselves. The map does not guarantee that a hub has data available.",
         "evidenceUrls": [
-          "https://www.goodthingsfoundation.org/our-services/national-databank"
+          "https://www.goodthingsfoundation.org/our-services/national-databank",
+          "https://www.goodthingsfoundation.org/find-support/map"
         ]
       }
     },
@@ -37113,7 +37140,7 @@
       "directoryId": "westminster",
       "name": "The Abbey Centre — Community Pantry",
       "category": "Food and essentials",
-      "description": "Affordable food and household essentials through a weekly membership pantry.",
+      "description": "Members can choose at least 10 items each week, including food, cleaning products and toiletries.",
       "who": "Westminster residents, or people living in Kensington and Chelsea, Hammersmith and Fulham, Lambeth or Southwark whose children attend school in Westminster. Priority may be given to people near the centre in south Westminster.",
       "access": "Register as an Abbey Centre member, then email pantry@theabbeycentre.org.uk or phone to ask about joining and arrange a shopping appointment.",
       "check": "£5 a week. Provider lists Wednesday and Friday shopping, 9am–3pm, by appointment. Confirm membership availability before travelling.",
@@ -37131,17 +37158,22 @@
       "sourceUrl": "https://www.theabbeycentre.org.uk/community-pantry/",
       "sourceOwner": "The Abbey Centre",
       "audiences": [],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-16",
+      "nextReview": "2027-01-13",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-16",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "check",
+          "phone",
+          "url"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "The Abbey Centre confirms the £5 weekly subscription, eligibility by address or school, priority near the centre, registration process and phone number. Shopping is by appointment on Wednesday or Friday, 9am to 3pm. Places were not confirmed.",
         "evidenceUrls": [
           "https://www.theabbeycentre.org.uk/community-pantry/"
         ]
