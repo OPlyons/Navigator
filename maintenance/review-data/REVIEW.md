@@ -18,13 +18,31 @@ Field: **check** · **Priority review**
 - Source: <https://centrepoint.org.uk/do-you-need-help/i-need-help-now/speak-someone>
 - First found: 2026-12-15; last seen: 2026-12-16.
 
-### Citizens Advice Kensington & Chelsea — kensington-chelsea
+### Citizens Advice Richmond — richmond-upon-thames
+Field: **access** · **Priority review**
+- Current: Use the online enquiry form to ask for help. The Get Advice page also lists phone and in-person routes.
+- Suggested: Use the online enquiry form to request a call or appointment. The Adviceline closes at 1pm on 23 December 2026 and reopens at 10am on 4 January 2027. Emails sent over the break will be answered after reopening.
+- Why: Give the dated Adviceline break and explain when to expect an email reply.
+- Evidence summary: The Visit Us holiday table gives both Adviceline times. The accompanying notice says emails will be answered when services reopen.
+- Source: <https://www.citizensadvicerichmond.org/get-advice/visit-us/>
+- First found: 2026-12-16; last seen: 2026-12-16.
+
+### Citizens Advice Richmond — richmond-upon-thames
 Field: **check** · **Priority review**
-- Current: The advice is free. Check opening times before visiting.
-- Suggested: Advice is free. The last drop-in before Christmas is at Kensington Town Hall on 23 December 2026. There are no drop-ins from 28 December to 1 January. Only a limited phone service runs on 29–31 December, 10am to 4pm. Normal service resumes on 4 January 2027.
-- Why: Distinguish the temporary drop-in break from the limited phone service.
-- Evidence summary: The dated provider notice identifies Kensington Town Hall on 23 December as the last drop-in, no sessions the week of 28 December, limited phone cover on 29–31 December and normal service from 4 January.
-- Source: <https://www.citizensadvicekc.org.uk/christmas-opening-hours>
+- Current: Advice is free. The team can arrange a call or appointment if needed.
+- Suggested: Advice is free. Check the Visit Us page for each venue’s holiday dates. There is no Hampton Hill drop-in on 13 January 2027. From 20 January it moves to York House Annex, Twickenham, on Wednesdays from 10am to noon.
+- Why: Prevent visits to the old location or the cancelled session.
+- Evidence summary: The relocation notice confirms the gap on 13 January and the new venue from 20 January. The office details give the Wednesday session times.
+- Source: <https://www.citizensadvicerichmond.org/get-advice/visit-us/>
+- First found: 2026-12-16; last seen: 2026-12-16.
+
+### Citizens Advice South West Surrey — surrey
+Field: **check** · **Priority review**
+- Current: Check local office and appointment arrangements before travelling. Specialist advice may require a follow-up appointment.
+- Suggested: Farnham’s 17 December drop-in is cancelled. Drop-ins across South West Surrey pause from 21 December and the local Adviceline closes from 23 December. Both reopen on 4 January. Check the Visit Us page before travelling.
+- Why: Flag the immediate Farnham cancellation and separate dates for visiting and calling.
+- Evidence summary: The Farnham row gives a staff shortage on 17 December. The provider lists drop-ins closed 21 December to 3 January and Adviceline closed 23 December to 3 January, both reopening 4 January.
+- Source: <https://casws.org.uk/get-advice/visit-us/>
 - First found: 2026-12-16; last seen: 2026-12-16.
 
 ### Ealing Advice Service: mental health advice route — ealing
@@ -45,85 +63,67 @@ Field: **access** · **Priority review**
 - Source: <https://ealing.foodbank.org.uk/get-help/extra-help-and-foodbank-vouchers/>
 - First found: 2026-12-15; last seen: 2026-12-15.
 
-### Harrow Crisis and Resilience Fund — harrow
-Field: **access** · **Priority review**
-- Current: Use Citizens Advice Harrow’s crisis payment application; housing-cost routes are also linked.
-- Suggested: The Citizens Advice Harrow Crisis Payment form is paused from 5pm on 11 December 2026 until 9am on 4 January 2027. For rent or other housing costs, use the separate Harrow Council links on the same page.
-- Why: Prevent people relying on a temporarily suspended application form. The notice only concerns Crisis Payments.
-- Evidence summary: The administrator dates the form suspension from 11 December 2026 at 5pm to 4 January 2027 at 9am and links separately to the council for housing costs.
-- Source: <https://www.citizensadviceharrow.org.uk/crisis-and-resilience-fund/>
-- First found: 2026-12-16; last seen: 2026-12-16.
-
-### Citizens Advice Hounslow — hounslow
-Field: **who**
-- Current: People seeking local advice in Hounslow.
-- Suggested: For in-person advice, you must live in the London Borough of Hounslow.
-- Why: Make the published residence rule clear for visits without extending it to other channels.
-- Evidence summary: The initial assessment section on the in-person page explicitly restricts services to borough residents because of funding.
-- Source: <https://hounslowcabs.org.uk/advice/in-person/>
-- First found: 2026-12-16; last seen: 2026-12-16.
-
-### Citizens Advice Hounslow — hounslow
+### Citizens Advice Epsom and Ewell — surrey
 Field: **access**
-- Current: Call the local Adviceline or check the website for a drop-in session. Drop-ins do not need an appointment.
-- Suggested: Call the free Adviceline Monday to Friday, 10am to 4pm, or check the website for drop-ins. You do not need an appointment for a drop-in.
-- Why: Show the telephone hours separately from in-person sessions.
-- Evidence summary: The phone section gives weekday hours of 10am to 4pm. The in-person section offers drop-ins without an appointment.
-- Source: <https://hounslowcabs.org.uk/advice/>
+- Current: Call the advice line or use the website’s How to get advice section.
+- Suggested: Call the free Adviceline on weekdays, 10am to 4pm. You can leave a voicemail at any time or request a call through the website.
+- Why: Give alternatives if the line is busy or calling is difficult.
+- Evidence summary: The provider gives weekday hours and offers voicemail at any time as well as an online callback request.
+- Source: <https://caee.org.uk/get-advice/>
 - First found: 2026-12-16; last seen: 2026-12-16.
 
-### Citizens Advice Hounslow — hounslow
+### Citizens Advice Epsom and Ewell — surrey
 Field: **check**
-- Current: Advice is free. Drop-ins see people in arrival order, so check the venue and times first.
-- Suggested: Advice is free. Drop-in tickets are limited and given out in arrival order. Check the venue and times and try to arrive early.
-- Why: Explain that an advertised drop-in does not guarantee a space.
-- Evidence summary: The provider says ticket numbers depend on how many advisers are available and recommends arriving early.
-- Source: <https://hounslowcabs.org.uk/advice/in-person/>
+- Current: Free. Check current drop-in and appointment arrangements before visiting.
+- Suggested: Advice is free. Drop-ins at the Old Town Hall in Epsom usually run Monday and Tuesday, 10am to 1pm, and Thursday, 10am to 3pm. Closed on bank holidays. Check before travelling.
+- Why: Distinguish drop-in hours from phone hours.
+- Evidence summary: The service page lists the Old Town Hall and three usual drop-in sessions and says the service closes on bank holidays.
+- Source: <https://caee.org.uk/get-advice/>
 - First found: 2026-12-16; last seen: 2026-12-16.
 
-### Citizens Advice Kensington & Chelsea — kensington-chelsea
+### Citizens Advice Reigate and Banstead — surrey
 Field: **access**
-- Current: Call the advice line or find a local advice hub on the website.
-- Suggested: Call the Adviceline or check the website for a local advice hub. If you cannot call or visit, the website has an online chatbot.
-- Why: Make alternative ways to get help clear during the break.
-- Evidence summary: The home page lists the phone and in-person routes and links to a chatbot for people unable to call or visit.
-- Source: <https://www.citizensadvicekc.org.uk/>
+- Current: Call the local advice line for an initial assessment and, if needed, an appointment.
+- Suggested: Call the free local Adviceline Monday to Friday, 10am to 4pm. An adviser will ask about your situation and may book a longer appointment if needed.
+- Why: Include telephone hours and what happens next.
+- Evidence summary: The call page lists 10am to 4pm on weekdays and describes an initial assessment with a possible follow-up.
+- Source: <https://www.carbs.org.uk/get-advice/call-us/>
 - First found: 2026-12-16; last seen: 2026-12-16.
 
-### Citizens Advice Milton Keynes — milton-keynes
-Field: **access**
-- Current: Call the advice line or use the website to request email advice, video advice or a local outreach appointment.
-- Suggested: Call the Adviceline or use the website for email advice, video advice or local outreach. The digital drop-in normally runs Tuesday to Thursday, 10am to 3pm.
-- Why: Include the published hours for the digital drop-in.
-- Evidence summary: The home page lists all four routes and gives the digital drop-in hours as Tuesday to Thursday, 10am to 3pm.
-- Source: <https://www.miltonkeynescab.org.uk/>
-- First found: 2026-12-16; last seen: 2026-12-16.
-
-### Citizens Advice Milton Keynes — milton-keynes
+### Citizens Advice Reigate and Banstead — surrey
 Field: **check**
-- Current: Check appointment arrangements before visiting. The organisation has moved from Acorn House.
-- Suggested: For an outreach appointment, check which service covers your address. The team checks where you live before booking. Check arrangements before visiting. Citizens Advice has moved from Acorn House.
-- Why: Explain the local residence requirement for outreach only.
-- Evidence summary: The outreach page restricts sessions to the areas funding them and describes address checks before scheduling. The main website confirms the existing move notice.
-- Source: <https://www.miltonkeynescab.org.uk/get-advice/outreach-locations/>
+- Current: Free. Redhill and Banstead have different visiting arrangements; check with the team before travelling.
+- Suggested: Advice is free. Drop-ins usually run from 10am to 1pm in Redhill on Mondays and Wednesdays, and in Banstead on Tuesdays, Thursdays and Fridays. Check before travelling.
+- Why: Give the correct days for each venue.
+- Evidence summary: The drop-in timetable lists two Redhill mornings and three Banstead mornings, all from 10am to 1pm.
+- Source: <https://www.carbs.org.uk/drop-ins/>
 - First found: 2026-12-16; last seen: 2026-12-16.
 
-### Community Living Well — practical support navigators — kensington-chelsea
+### Citizens Advice Runnymede and Spelthorne — surrey
 Field: **access**
-- Current: Use the self-referral form or ask your GP.
-- Suggested: Select “Navigators” on Community Living Well’s self-referral form, or ask your GP to refer you.
-- Why: Identify the correct option among several services on the form.
-- Evidence summary: The form has a Navigators option for practical support, distinct from Young Adult Navigators. The service page also confirms the existing GP route.
-- Source: <https://communitylivingwell.co.uk/wellbeing-services-referral-form/>
+- Current: Call Surrey Adviceline to speak to an adviser or arrange a telephone appointment. See the website for outreach sessions.
+- Suggested: Call Surrey Adviceline Monday to Friday, 10am to 4pm, except public holidays. You can speak to an adviser or arrange a phone appointment. For brief in-person advice, check the outreach dates and venues. No booking is needed.
+- Why: Distinguish telephone appointments from community outreach.
+- Evidence summary: The local Citizens Advice listing gives weekday hours, excludes public holidays and directs visitors to outreach for initial advice without an appointment.
+- Source: <https://www.citizensadvice.org.uk/local/runnymede-spelthorne/contact-us/0014K000009EMOuQAO/>
 - First found: 2026-12-16; last seen: 2026-12-16.
 
-### Community Living Well — practical support navigators — kensington-chelsea
+### Citizens Advice Runnymede and Spelthorne — surrey
 Field: **check**
-- Current: Check your GP is in the service catchment.
-- Suggested: Check your GP practice against Community Living Well’s list of eligible surgeries. Support is short term, usually up to six sessions.
-- Why: Explain the usual length of support without promising a number of sessions.
-- Evidence summary: The Navigator page links to eligible practices and describes short-term help, usually up to six sessions.
-- Source: <https://communitylivingwell.co.uk/how-we-can-help-mental-health/navigators-kensington-chelsea-westminster/>
+- Current: The Addlestone and Sunbury offices do not offer normal drop-in appointments. Check current outreach dates before travelling.
+- Suggested: The Addlestone and Sunbury offices do not offer drop-ins or face-to-face appointments. Check the outreach schedule before travelling.
+- Why: Clarify that booking ahead does not open an in-person route at these offices.
+- Evidence summary: The provider explicitly states that neither drop-ins nor face-to-face appointments are available at the two offices.
+- Source: <https://www.citizensadvice.org.uk/local/runnymede-spelthorne/contact-us/0014K000009EMOuQAO/>
+- First found: 2026-12-16; last seen: 2026-12-16.
+
+### Citizens Advice South West Surrey — surrey
+Field: **access**
+- Current: Call or use the website to find email advice and local appointment options.
+- Suggested: Call Surrey Adviceline or request information by email on the website. Check the Visit Us page for drop-ins. The Haslemere office has moved to The Link Community Hub on Derby Road.
+- Why: Direct people to the current Haslemere venue.
+- Evidence summary: The provider lists The Link Community Hub, Derby Road, as its new Haslemere office and explains drop-ins and pre-booked appointments.
+- Source: <https://casws.org.uk/get-advice/visit-us/>
 - First found: 2026-12-16; last seen: 2026-12-16.
 
 ### Ealing Advice Service: mental health advice route — ealing
@@ -133,33 +133,6 @@ Field: **who**
 - Why: Check the minimum age for this specialist route. Do not infer a new exclusion from the wording.
 - Evidence summary: Mind says “Over 18”, while Navigator says “18+”. The general advice service covers Ealing residents but does not settle this specialist criterion.
 - Source: <https://www.wlmind.org.uk/get-support/ealing-advice-service/>
-- First found: 2026-12-16; last seen: 2026-12-16.
-
-### Harrow Crisis and Resilience Fund — harrow
-Field: **check**
-- Current: Evidence and eligibility checks apply. Prior support can affect eligibility; funding is not guaranteed.
-- Suggested: For a Crisis Payment, show why the crisis was unexpected and provide all requested documents within 14 days of applying. Previous support can affect eligibility. A payment is not guaranteed.
-- Why: Explain the deadline for getting evidence to the administrator.
-- Evidence summary: Citizens Advice Harrow says it cannot process the application without the requested documents within 14 days. It checks the crisis and previous support individually.
-- Source: <https://www.citizensadviceharrow.org.uk/crisis-and-resilience-fund/>
-- First found: 2026-12-16; last seen: 2026-12-16.
-
-### Hillingdon benefits and council tax support — hillingdon
-Field: **access**
-- Current: Use the council benefits pages to check eligibility, apply or manage a claim.
-- Suggested: Choose Housing benefits or Council Tax Reduction on the council’s benefits page. You can also view award letters in your benefit account or report a change to your claim.
-- Why: Identify the separate application and account routes.
-- Evidence summary: The benefits hub lists both schemes, links to the benefit account for award letters and offers a separate change reporting link.
-- Source: <https://pre.hillingdon.gov.uk/benefits>
-- First found: 2026-12-16; last seen: 2026-12-16.
-
-### Hillingdon Citizens Advice — hillingdon
-Field: **access**
-- Current: Telephone the advice service or use the local website linked from the Citizens Advice page.
-- Suggested: Call the free Adviceline to speak to an assessor, or use the Hillingdon website linked from the Citizens Advice page.
-- Why: Explain the first phone contact and that the call is free.
-- Evidence summary: The local provider describes the freephone route for speaking to an assessor. The network listing links to this local site.
-- Source: <https://www.hillingdoncab.org.uk/contact/>
 - First found: 2026-12-16; last seen: 2026-12-16.
 
 ### Hillingdon Citizens Advice — hillingdon
@@ -189,6 +162,24 @@ Field: **check**
 - Source: <https://nhyouthcentre.org.uk/young-person/get-help/>
 - First found: 2026-12-14; last seen: 2026-12-16.
 
+### NHS Low Income Scheme — wider-support
+Field: **access**
+- Current: Use the NHSBSA website to check how to apply online or with an HC1 form.
+- Suggested: Use the NHSBSA website to check if you can apply online. If you cannot, post an HC1 form with proof of income. In England you can order the form by post or print it.
+- Why: Make clear that people who cannot apply online have another route.
+- Evidence summary: NHSBSA explains how to obtain the HC1 in England, include proof of income and return the form by post.
+- Source: <https://www.nhsbsa.nhs.uk/nhs-low-income-scheme/if-you-cannot-apply-online-nhs-low-income-scheme>
+- First found: 2026-12-16; last seen: 2026-12-16.
+
+### NHS Low Income Scheme — wider-support
+Field: **check**
+- Current: Eligibility is assessed. Check current rules and what costs an award covers before paying or claiming.
+- Suggested: NHSBSA assesses your application. An HC2 certificate gives full help with eligible costs. An HC3 certificate shows how much you need to pay. If you have already paid for treatment, you can apply for a refund when you apply for the scheme.
+- Why: Distinguish full and partial support and explain when to request a refund.
+- Evidence summary: NHSBSA explains both award types and permits a refund application at the same time as the scheme application. A refund is not guaranteed.
+- Source: <https://www.nhsbsa.nhs.uk/nhs-low-income-scheme>
+- First found: 2026-12-16; last seen: 2026-12-16.
+
 ### Sexual Assault and Abuse Support Service — milton-keynes
 Field: **check**
 - Current: Ask about the available support, referral process and waiting times. You can discuss historical abuse as well as recent experiences.
@@ -197,6 +188,24 @@ Field: **check**
 - Evidence summary: The notice mentions 23 December to 2 January and a response by 6 January, with no year attached. The footer copyright does not date this notice.
 - Source: <https://saassbmk.org.uk/make-a-referral/>
 - First found: 2026-12-14; last seen: 2026-12-16.
+
+### StepChange Debt Charity — wider-support
+Field: **access**
+- Current: Start online debt advice or telephone the charity.
+- Suggested: Start online at any time or call Monday to Friday, 8am to 8pm, or Saturday, 9am to 2pm. The Contact Us page offers a British Sign Language video interpreter during opening hours.
+- Why: Include the accessible contact route and distinguish online and phone hours.
+- Evidence summary: The charity lists round-the-clock online access, weekday and Saturday call times and video interpreters during team hours.
+- Source: <https://www.stepchange.org/contact-us.aspx>
+- First found: 2026-12-16; last seen: 2026-12-16.
+
+### StepChange Debt Charity — wider-support
+Field: **check**
+- Current: Advice is free and confidential. Check current telephone hours and the eligibility rules for any suggested debt option.
+- Suggested: Debt advice is free and confidential. If you’re self-employed, StepChange recommends Business Debtline in England, Wales and Scotland, or Advice NI in Northern Ireland. Check which options fit your circumstances.
+- Why: Point self-employed callers to the specialist services named by StepChange without assuming eligibility.
+- Evidence summary: The contact page directs self-employed people to Business Debtline in Great Britain and Advice NI in Northern Ireland.
+- Source: <https://www.stepchange.org/contact-us.aspx>
+- First found: 2026-12-16; last seen: 2026-12-16.
 
 ### UnityMK — milton-keynes
 Field: **check**

@@ -1718,13 +1718,30 @@
       "sourceUrls": [
         "https://www.westlondon.nhs.uk/our-services/adult/mental-health-services"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-16",
+      "nextEligibleCheck": "2027-01-06",
+      "dueOn": "2027-01-13",
+      "lastAttempt": "2026-12-16",
+      "lastOutcome": "source_confirmed",
+      "evidence": "West London NHS Trust describes its adult mental health services across Ealing, Hammersmith and Fulham, and Hounslow, with team pages and specialist services. This is a directory, not a single referral route.",
+      "attempts": [
+        {
+          "day": "2026-12-16",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://www.westlondon.nhs.uk/our-services/adult/mental-health-services"
+          ],
+          "evidence": "West London NHS Trust describes its adult mental health services across Ealing, Hammersmith and Fulham, and Hounslow, with team pages and specialist services. This is a directory, not a single referral route.",
+          "finding": {
+            "field": "description",
+            "currentValue": "Browse adult mental health services by area and read how each team can help.",
+            "proposedValue": "Explore West London NHS Trust’s adult mental health services in Ealing, Hammersmith and Fulham, and Hounslow. Follow the links to see what each team offers.",
+            "sourceUrls": [
+              "https://www.westlondon.nhs.uk/our-services/adult/mental-health-services"
+            ]
+          }
+        }
+      ]
     },
     "6e80G9Qu": {
       "title": "Google Keep",
@@ -1740,16 +1757,33 @@
       "sourceUrls": [
         "https://workspace.google.com/products/keep/"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-16",
+      "nextEligibleCheck": "2027-01-06",
+      "dueOn": "2027-01-13",
+      "lastAttempt": "2026-12-16",
+      "lastOutcome": "source_confirmed",
+      "evidence": "Google describes notes, shared lists, reminders, colour coding, labels and offline editing with sync when reconnected.",
+      "attempts": [
+        {
+          "day": "2026-12-16",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://workspace.google.com/products/keep/"
+          ],
+          "evidence": "Google describes notes, shared lists, reminders, colour coding, labels and offline editing with sync when reconnected.",
+          "finding": {
+            "field": "description",
+            "currentValue": "A Google app for making notes, checklists and reminders.",
+            "proposedValue": "Create notes and checklists, set reminders and share lists. You can use colours and labels to find notes, and edit them offline.",
+            "sourceUrls": [
+              "https://workspace.google.com/products/keep/"
+            ]
+          }
+        }
+      ]
     },
     "6i973hI9": {
-      "title": "Heat Pad: Relaxing Surface",
+      "title": "Heat Pad - Relaxing Meditation",
       "topics": [
         "apps"
       ],
@@ -1762,13 +1796,40 @@
       "sourceUrls": [
         "https://apps.apple.com/gb/app/heat-pad-relaxing-meditation/id445627681"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-16",
+      "nextEligibleCheck": "2027-01-06",
+      "dueOn": "2027-01-13",
+      "lastAttempt": "2026-12-16",
+      "lastOutcome": "source_confirmed",
+      "evidence": "The same UK App Store ID now displays Heat Pad - Relaxing Meditation. Its description confirms patterns responding to touch, sound mixes, in-app purchases and auto-renewing subscriptions. No clinical benefit was assessed.",
+      "attempts": [
+        {
+          "day": "2026-12-16",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://apps.apple.com/gb/app/heat-pad-relaxing-meditation/id445627681"
+          ],
+          "evidence": "The same UK App Store ID now displays Heat Pad - Relaxing Meditation. Its description confirms patterns responding to touch, sound mixes, in-app purchases and auto-renewing subscriptions. No clinical benefit was assessed.",
+          "findings": [
+            {
+              "field": "title",
+              "currentValue": "Heat Pad: Relaxing Surface",
+              "proposedValue": "Heat Pad - Relaxing Meditation",
+              "sourceUrls": [
+                "https://apps.apple.com/gb/app/heat-pad-relaxing-meditation/id445627681"
+              ]
+            },
+            {
+              "field": "description",
+              "currentValue": "An app that displays changing patterns when you touch the screen.",
+              "proposedValue": "Move your fingers across the screen to make changing patterns and mix sounds. The app is free to download and offers in-app purchases, including subscriptions that renew automatically.",
+              "sourceUrls": [
+                "https://apps.apple.com/gb/app/heat-pad-relaxing-meditation/id445627681"
+              ]
+            }
+          ]
+        }
+      ]
     },
     "6jObmKr7": {
       "title": "ADHD Kingston",
@@ -7589,12 +7650,12 @@
     "asOf": "2026-12-16",
     "total": 293,
     "sourceChecksOverdue": 0,
-    "eligibleRemaining": 260,
+    "eligibleRemaining": 257,
     "firstDueOn": "2026-12-22",
-    "remainingDueByFirstDeadline": 261,
-    "remainingCapacityByFirstDeadline": 111,
+    "remainingDueByFirstDeadline": 258,
+    "remainingCapacityByFirstDeadline": 108,
     "minimumShortfallByFirstDeadline": 150,
     "capacitySufficient": false,
-    "note": "292 resources shared the 24 November baseline. Of 33 attempts since 15 December, 31 were confirmed. The unverified Ealing group is due for retry on 19 December. Further failures may reduce coverage."
+    "note": "292 resources shared the 24 November baseline. Of 36 attempts since 15 December, 34 were confirmed. The unverified Ealing group is due for retry on 19 December. Further failures may reduce coverage."
   }
 }
