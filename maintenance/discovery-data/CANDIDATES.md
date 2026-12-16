@@ -1,7 +1,7 @@
 # New resource suggestions
 
 Last saved search: 2026-12-16. 126 of 300 area/category combinations attempted.
-31 resources await publication. Search coverage is limited, not exhaustive.
+27 resources await publication. Search coverage is limited, not exhaustive.
 
 Candidates are public-source research only. They have not been added to the public directory. Eligible additions publish automatically after the normal quality checks; uncertain cases remain flagged. Existing listing reviews have their own progress and limits.
 
@@ -372,58 +372,4 @@ Category: Culture, identity and belonging
 - Evidence: Westminster Council's current page establishes an open community venue with a clear address, hours and drop-in route, plus regular creative, cultural and social activities intended to connect local residents.
 - Limitations: The current page does not state that every activity is free or publish complete booking, age and accessibility details for each session. People should check the latest programme before attending.
 - Source: <https://www.westminster.gov.uk/leisure-libraries-and-community/community-hubs/lilestone-street-community-hub> — The current council page describes the Church Street location, regular public opening hours, drop-in access, community café, free creative sessions, social groups, cultural events, family activity and current contact route.
-
-## Find Your Islington — community service directory — islington
-Candidate: discovery-2ac8144536585b2ae7f1. Source checked: 2026-12-16.
-Category: Local service directories
-- What it offers: An online directory for finding activities, services, support groups and events in Islington, with search, category browsing and a printable shortlist.
-- Who: People living, visiting or working in Islington, including residents, carers and professionals looking for local support.
-- Access: Open the Find Your Islington website and search by words or browse by category. The council states that people can use the directory to find social-care services without having a needs assessment.
-- Costs/checks: Open the individual service page and confirm current eligibility, contact details, cost, accessibility and availability with that provider before attending or referring.
-- Coverage: Activities, services, support groups and events for people living, visiting or working in Islington.
-- Website: <https://findyour.islington.gov.uk/>
-- Evidence: Current council and NHS pages establish the Islington directory, its public access route, local coverage and the way people can search and shortlist services.
-- Limitations: The directory landing page could not be read by the research tool, so current individual listing accuracy, accessibility features and completeness were not established. Users should check details with each provider.
-- Source: <https://www.islington.gov.uk/social-care-and-health/get-social-care-assessment> — The current council page links directly to the Islington Directory and confirms that people can use it to find local social-care services without an assessment.
-- Source: <https://www.northlondonmentalhealth.nhs.uk/community-services-and-support> — The current NHS trust page describes Islington's online directory for people living, visiting or working in the borough, including search, category browsing and printable shortlists.
-
-## Islington Adult Social Care — needs assessment — islington
-Candidate: discovery-28063659d1829455b8c7. Source checked: 2026-12-16.
-Category: Physical health and care
-- What it offers: A council assessment with a care professional to understand what support may help someone live independently, including Care Act or occupational-therapy assessments and reviews of an existing care package.
-- Who: People in Islington who feel they need extra support to remain independent or want to discuss their social-care options.
-- Access: Use the council's online form to request a social-care assessment. People who cannot use the form can contact Islington Adult Social Services using the telephone route on the page.
-- Costs/checks: An assessment identifies possible needs and options; it does not guarantee that a particular service or funded support will be offered. Read the form's privacy notice before submitting it.
-- Coverage: Islington Council's adult social-care assessment route for people who may need support to live independently.
-- Website: <https://www.islington.gov.uk/social-care-and-health/get-social-care-assessment/how-to-get-a-needs-assessment>
-- Evidence: Current council pages establish the assessment purpose, the support needs considered and both online and telephone public access routes.
-- Limitations: Eligibility for funded care, assessment time, current capacity, costs and the support offered after assessment depend on individual circumstances and are not guaranteed by these pages.
-- Source: <https://www.islington.gov.uk/social-care-and-health/get-social-care-assessment> — The council explains the purpose of a needs assessment and the kinds of independence and community support it may consider.
-- Source: <https://www.islington.gov.uk/social-care-and-health/get-social-care-assessment/how-to-get-a-needs-assessment> — The council provides the public online request route, a telephone alternative and confirms that the route includes Care Act, occupational-therapy and care-package review requests.
-
-## Solace Advocacy & Support Service — Islington — islington
-Candidate: discovery-1f9fcc5e56f19879d384. Source checked: 2026-12-16.
-Category: Safety and abuse support
-- What it offers: Specialist advocacy and support for people experiencing or recently affected by domestic abuse or sexual violence, including risk assessment, safety planning and practical support.
-- Who: Women and men aged 16 or over who live in Islington and are experiencing or have recently experienced domestic abuse or sexual violence.
-- Access: Use the telephone or email self-referral route published on the NHS service page. GPs can also refer, and the service offers consultations to professionals.
-- Costs/checks: Use a safe device and contact method where possible. Confirm current eligibility, response time and the safest way for the service to contact you before sharing sensitive information.
-- Coverage: Islington residents aged 16 or over who are experiencing or have recently experienced domestic abuse or sexual violence.
-- Website: <https://gps.westandnorthlondon.icb.nhs.uk/services/solace-advocacy-and-support-service>
-- Evidence: The current NHS page establishes a defined Islington service, its advocacy and safety-planning activity, age and residence criteria, and direct self-referral route.
-- Limitations: The page is written for primary-care professionals even though it publishes a self-referral route. Current capacity, response time, accessibility arrangements and the support offered after assessment are not stated.
-- Source: <https://gps.westandnorthlondon.icb.nhs.uk/services/solace-advocacy-and-support-service> — The current NHS commissioning page confirms Islington coverage, the 16+ resident criteria, risk assessment and safety planning, and both self-referral and GP referral routes.
-
-## Angelou — domestic and sexual abuse support — hammersmith-fulham
-Candidate: discovery-9f7e58c762405b41d963. Source checked: 2026-12-16.
-Category: Safety and abuse support
-- What it offers: A partnership offering specialist support for women and girls affected by domestic abuse, sexual violence and other forms of violence against women and girls, including safety, practical and emotional support.
-- Who: Women and girls aged 13 or over who live in Hammersmith & Fulham and are experiencing domestic abuse or sexual violence. The partnership also describes specialist support for Black and minoritised and LGBT+ women and girls.
-- Access: Use the current Hammersmith & Fulham contact route on the Advance provider page to refer yourself or someone you know, or follow the link to the Angelou partnership website.
-- Costs/checks: Use a safe device and contact method where possible. Check the current contact hours, eligibility and the safest way for the service to respond before sharing sensitive information.
-- Coverage: Women and girls aged 13 or over living in Hammersmith & Fulham; Angelou also covers Kensington and Chelsea and Westminster.
-- Website: <https://www.angelou.org/>
-- Evidence: The current provider page establishes the borough-specific Angelou offer, the activity and eligibility, and a direct route for self-referral or referral of someone known to the caller.
-- Limitations: The programme is already represented in the two other borough directories that it covers. This proposal only fills the missing Hammersmith & Fulham area entry. Current capacity, response time, accessibility and the support offered after contact are not published.
-- Source: <https://www.advancecharity.org.uk/what-we-do/domestic-abuse-services/where-we-work/> — Advance's current area page confirms Hammersmith & Fulham residence, the 13+ women and girls criteria, domestic and sexual abuse support, specialist groups and a public self-referral route.
 

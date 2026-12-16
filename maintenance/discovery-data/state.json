@@ -5269,7 +5269,7 @@
     },
     {
       "id": "discovery-2ac8144536585b2ae7f1",
-      "status": "proposed",
+      "status": "added",
       "firstSeen": "2026-12-16",
       "sourceCheckedOn": "2026-12-16",
       "resource": {
@@ -5309,11 +5309,14 @@
         "coverage"
       ],
       "evidence": "Current council and NHS pages establish the Islington directory, its public access route, local coverage and the way people can search and shortlist services.",
-      "limitations": "The directory landing page could not be read by the research tool, so current individual listing accuracy, accessibility features and completeness were not established. Users should check details with each provider."
+      "limitations": "The directory landing page could not be read by the research tool, so current individual listing accuracy, accessibility features and completeness were not established. Users should check details with each provider.",
+      "publishedResourceId": "islington-discovered-2a81ea452b50",
+      "publishedCommit": "f3490b8e428ad1d3b1b8c11ec6baba5c640b3fd4",
+      "publishedOn": "2026-12-16"
     },
     {
       "id": "discovery-28063659d1829455b8c7",
-      "status": "proposed",
+      "status": "added",
       "firstSeen": "2026-12-16",
       "sourceCheckedOn": "2026-12-16",
       "resource": {
@@ -5353,11 +5356,14 @@
         "coverage"
       ],
       "evidence": "Current council pages establish the assessment purpose, the support needs considered and both online and telephone public access routes.",
-      "limitations": "Eligibility for funded care, assessment time, current capacity, costs and the support offered after assessment depend on individual circumstances and are not guaranteed by these pages."
+      "limitations": "Eligibility for funded care, assessment time, current capacity, costs and the support offered after assessment depend on individual circumstances and are not guaranteed by these pages.",
+      "publishedResourceId": "islington-discovered-e8d03f73301f",
+      "publishedCommit": "f3490b8e428ad1d3b1b8c11ec6baba5c640b3fd4",
+      "publishedOn": "2026-12-16"
     },
     {
       "id": "discovery-1f9fcc5e56f19879d384",
-      "status": "proposed",
+      "status": "added",
       "firstSeen": "2026-12-16",
       "sourceCheckedOn": "2026-12-16",
       "resource": {
@@ -5391,11 +5397,14 @@
         "coverage"
       ],
       "evidence": "The current NHS page establishes a defined Islington service, its advocacy and safety-planning activity, age and residence criteria, and direct self-referral route.",
-      "limitations": "The page is written for primary-care professionals even though it publishes a self-referral route. Current capacity, response time, accessibility arrangements and the support offered after assessment are not stated."
+      "limitations": "The page is written for primary-care professionals even though it publishes a self-referral route. Current capacity, response time, accessibility arrangements and the support offered after assessment are not stated.",
+      "publishedResourceId": "islington-discovered-1f37337e862c",
+      "publishedCommit": "f3490b8e428ad1d3b1b8c11ec6baba5c640b3fd4",
+      "publishedOn": "2026-12-16"
     },
     {
       "id": "discovery-9f7e58c762405b41d963",
-      "status": "proposed",
+      "status": "added",
       "firstSeen": "2026-12-16",
       "sourceCheckedOn": "2026-12-16",
       "resource": {
@@ -5429,7 +5438,10 @@
         "coverage"
       ],
       "evidence": "The current provider page establishes the borough-specific Angelou offer, the activity and eligibility, and a direct route for self-referral or referral of someone known to the caller.",
-      "limitations": "The programme is already represented in the two other borough directories that it covers. This proposal only fills the missing Hammersmith & Fulham area entry. Current capacity, response time, accessibility and the support offered after contact are not published."
+      "limitations": "The programme is already represented in the two other borough directories that it covers. This proposal only fills the missing Hammersmith & Fulham area entry. Current capacity, response time, accessibility and the support offered after contact are not published.",
+      "publishedResourceId": "hammersmith-fulham-discovered-c232a4bc9382",
+      "publishedCommit": "f3490b8e428ad1d3b1b8c11ec6baba5c640b3fd4",
+      "publishedOn": "2026-12-16"
     }
   ]
 }
