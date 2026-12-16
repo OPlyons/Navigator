@@ -390,6 +390,329 @@
       "failureReason": "The indexed January sessions could not be reproduced on the provider page and the direct timetable was unreadable. Confirm current classes, access and price before updating.",
       "kind": "retry",
       "fingerprint": "c5a5b8dcbf98b2ee0914301e49ad50c71717841230096d418ec25ebf19adbf95"
+    },
+    {
+      "id": "surrey-epsom-ewell-foodbank",
+      "status": "changes_found",
+      "summary": "Epsom and Ewell Foodbank confirms the local agency voucher route, telephone number and collection sites. It describes three days of emergency food and a discussion of dietary needs. Exact postcode eligibility was not confirmed.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://epsomewell.foodbank.org.uk/locations/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The locations page requires a valid voucher, names referral agencies and lists collection sites separately from donation times. It gives the published phone number."
+        },
+        {
+          "url": "https://epsomewell.foodbank.org.uk/get-help/how-to-get-help/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "People can contact the foodbank to find a partner agency. The agency considers their situation and can issue a voucher code for three days of food."
+        }
+      ],
+      "findings": [
+        {
+          "field": "access",
+          "currentValue": "Ask Citizens Advice, the local council or another service supporting you about a voucher. If you are unsure, call the foodbank on 020 8786 8221 to find the right referral route.",
+          "proposedValue": "Ask Citizens Advice, the council or another local agency about a voucher. If you’re unsure who to ask, call the foodbank on 020 8786 8221. Take your voucher code to a collection centre and tell the team about any dietary needs.",
+          "reason": "Explain what to take to the centre and when to discuss dietary needs.",
+          "sourceUrl": "https://epsomewell.foodbank.org.uk/get-help/how-to-get-help/",
+          "evidence": "The provider asks visitors to bring their voucher code and says volunteers discuss dietary needs at collection.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "72f94c80c3fc2d032ac84b78948ab6ee033c42b2398142b99b89ec91f4dd2903"
+    },
+    {
+      "id": "surrey-woking-foodbank",
+      "status": "no_change_found",
+      "summary": "Woking Foodbank confirms that a local partner can issue a voucher after discussing your circumstances. The listed voucher page was unreadable. Indexed provider information supports the phone number and voicemail advice. Email and current collection times were not confirmed.",
+      "checkedFields": [
+        "name",
+        "description",
+        "access",
+        "check",
+        "phone"
+      ],
+      "sources": [
+        {
+          "url": "https://woking.foodbank.org.uk/emergency-food/get-a-food-voucher",
+          "ownerType": "provider",
+          "retrieval": "failed",
+          "note": "The specific voucher page could not be read."
+        },
+        {
+          "url": "https://woking.foodbank.org.uk/emergency-food/i-have-a-food-voucher",
+          "ownerType": "provider",
+          "retrieval": "official_indexed",
+          "note": "Indexed Woking collection information shows the listed phone number and asks callers to leave a message if volunteers cannot answer."
+        },
+        {
+          "url": "https://woking.foodbank.org.uk/emergency-food",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The emergency food page confirms a referral for a voucher is required and explains the role of local partner organisations."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "739bf3787cf3bb12cf06b4490fd5589c3fced819cfba23b15fc875097542e33d"
+    },
+    {
+      "id": "westminster-abbey-centre-pantry",
+      "status": "changes_found",
+      "summary": "The Abbey Centre confirms the £5 weekly subscription, eligibility by address or school, priority near the centre, registration process and phone number. Shopping is by appointment on Wednesday or Friday, 9am to 3pm. Places were not confirmed.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.theabbeycentre.org.uk/community-pantry/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Members can choose at least ten items a week. The page names eligible boroughs and the school condition, explains registration and gives the fee and appointment hours."
+        }
+      ],
+      "findings": [
+        {
+          "field": "description",
+          "currentValue": "Affordable food and household essentials through a weekly membership pantry.",
+          "proposedValue": "Members can choose at least 10 items each week, including food, cleaning products and toiletries.",
+          "reason": "Describe what the weekly subscription covers.",
+          "sourceUrl": "https://www.theabbeycentre.org.uk/community-pantry/",
+          "evidence": "The pantry says members can choose at least ten items a week and lists food, household cleaning and personal hygiene items.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "c487eb8dda15f1d1b864455ba02276dad270b8d72f2f82008a17bf96a98e06a3"
+    },
+    {
+      "id": "westminster-north-paddington-foodbank",
+      "status": "no_change_found",
+      "summary": "North Paddington Foodbank confirms cash support in place of food parcels and lists phone and email contact routes. The page does not establish eligibility, payment amounts or current availability.",
+      "checkedFields": [
+        "name",
+        "description",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.npfoodbank.org.uk/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The provider describes its change from parcels to cash support. Its contact section lists the published phone number and an email enquiry route."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "55cb23fc4a881ce5c91f10010c3fa62387e4ea4ad7261883bc4ff0595ac619ea"
+    },
+    {
+      "id": "wider-foodbank-how-to",
+      "status": "changes_found",
+      "summary": "Citizens Advice explains food bank referrals in England, eligibility checks, vouchers and exceptions. It advises checking whether the voucher is valid only on a specific day and mentioning dietary needs.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.citizensadvice.org.uk/debt-and-money/food-bank/using-a-food-bank/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The England guide explains how a local adviser can assess need and issue a voucher, how independent food bank rules can differ and what to ask at collection."
+        }
+      ],
+      "findings": [
+        {
+          "field": "check",
+          "currentValue": "Some independent food services do not need a referral. Check the local foodbank’s rules, collection time and dietary arrangements.",
+          "proposedValue": "Some food banks do not need a referral. If you have a voucher, ask whether you need to use it on a particular day. Check collection times and tell the food bank about allergies or dietary needs.",
+          "reason": "Help people check the date on their voucher before travelling.",
+          "sourceUrl": "https://www.citizensadvice.org.uk/debt-and-money/food-bank/using-a-food-bank/",
+          "evidence": "The guide says that some vouchers apply on a specific day and advises visitors to discuss any allergies or dietary requirements.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "678d3a01281ddd051e753100618ca1b127c7be18c5f00b80df942b1c7ea09ba7"
+    },
+    {
+      "id": "wider-national-databank",
+      "status": "changes_found",
+      "summary": "Good Things Foundation confirms the UK hub route, free mobile data, age, household income and internet access criteria. People must access the service themselves. The map does not guarantee that a hub has data available.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://www.goodthingsfoundation.org/our-services/national-databank",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "People must be at least 18, live in a low-income household and lack adequate internet at home or away, or be unable to afford their contract or top-ups. Collection on behalf of others is not allowed."
+        },
+        {
+          "url": "https://www.goodthingsfoundation.org/find-support/map",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The hub finder says to open the full-screen version to search and to contact a hub before visiting as data and devices may not be available."
+        }
+      ],
+      "findings": [
+        {
+          "field": "access",
+          "currentValue": "Use Find support near you on the provider’s website to locate a participating hub and ask about the National Databank.",
+          "proposedValue": "Choose “Find support near you” and open the map in full screen to search. Contact your local hub before visiting to check whether it has National Databank SIM cards available.",
+          "reason": "Explain how to search the map and avoid travelling to a hub without stock.",
+          "sourceUrl": "https://www.goodthingsfoundation.org/find-support/map",
+          "evidence": "The provider’s map instructs visitors to use full screen to search and check availability directly with the hub before a visit.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "e95cd728e353683b74327049e6c3c2e0d150d4b80bb737c65b0934bcdd4da57d"
+    },
+    {
+      "id": "wider-reuse-household-essentials",
+      "status": "no_change_found",
+      "summary": "The listed page showed only a member login in the retrieved view. Recent indexed Reuse Network content confirms the household item finder, furniture, appliances and search by town or postcode. An older guide also describes contacting centres. Live search, prices, stock and delivery were not verified.",
+      "checkedFields": [
+        "name",
+        "description",
+        "access"
+      ],
+      "sources": [
+        {
+          "url": "https://reuse-network.org.uk/find-items/",
+          "ownerType": "provider",
+          "retrieval": "link_only",
+          "note": "The direct retrieval only exposed a member login. It did not establish that registration is needed to search."
+        },
+        {
+          "url": "https://reuse-network.org.uk/find-items/",
+          "ownerType": "provider",
+          "retrieval": "official_indexed",
+          "note": "Indexed text for the same page describes affordable items and a search by item type, postcode or town and travel distance."
+        },
+        {
+          "url": "https://reuse-network.org.uk/how-to-use-the-reuse-network-service-finder/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "A 2018 guide describes the finder and contacting local centres directly. It is supporting context only."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "af04fb1d28df972a82e4127a3b52ad04595d875287273825d2c179dc7fb5b4e6"
+    },
+    {
+      "id": "advice",
+      "status": "changes_found",
+      "summary": "Citizens Advice Harrow says its enquiry form is closed due to high demand. Its freephone service continues on weekdays, 9am to 5pm except bank holidays. Appointments must be booked. The contact pages do not spell out residency rules.",
+      "checkedFields": [
+        "name",
+        "description",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.citizensadviceharrow.org.uk/how-to-get-help/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The help page describes free independent advice and links to the phone and webform. It states there is no drop-in service."
+        },
+        {
+          "url": "https://www.citizensadviceharrow.org.uk/email/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The webform page explicitly says it is closed due to demand and directs people to the usual Adviceline. No reopening date is given."
+        },
+        {
+          "url": "https://www.citizensadviceharrow.org.uk/phone/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The phone page confirms the freephone number and weekday hours. There is no drop-in service. Appointments are pre-booked."
+        }
+      ],
+      "findings": [
+        {
+          "field": "access",
+          "currentValue": "Call the advice line or use the web enquiry form.",
+          "proposedValue": "Call the free advice line. Citizens Advice Harrow says its web enquiry form is currently closed because of high demand. There is no drop-in service. Call first to discuss whether you need an appointment.",
+          "reason": "The listing offers a webform that is currently closed. Direct people to the phone service and avoid unnecessary journeys.",
+          "sourceUrl": "https://www.citizensadviceharrow.org.uk/email/",
+          "evidence": "The form’s own notice says it is closed and the Adviceline is operating normally. The phone page confirms pre-booking and no drop-in service.",
+          "priority": "urgent"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "62465182385f11c72ac56fd7983a1ad983a750a5481d0a009b8b0a56b749a452"
+    },
+    {
+      "id": "harrow-discovered-5b9ab492f902",
+      "status": "unable_to_verify",
+      "summary": "Sangam confirms the centre’s general phone number and contact route. Its Project Maitri description mentions legal advice as a future service. This does not confirm that legal advice is available now.",
+      "checkedFields": [
+        "name",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://sangamfoundation.org.uk/contact/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The provider gives general centre contact details and opening hours, not legal advice sessions."
+        },
+        {
+          "url": "https://sangamfoundation.org.uk/get-involved/",
+          "ownerType": "provider",
+          "retrieval": "official_indexed",
+          "note": "Indexed provider material mentions legal advice in descriptions of Project Maitri, without confirming a current clinic."
+        },
+        {
+          "url": "https://sangamfoundation.org.uk/get-involved/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The provider describes the pilot and lists pro bono legal advice as part of a future full launch. Current appointments, eligibility and costs are not established."
+        }
+      ],
+      "findings": [],
+      "failureReason": "The general contact route is confirmed, but Sangam’s description of planned legal advice does not establish whether it is available now or how to book. Retain the previous source date.",
+      "kind": "retry",
+      "fingerprint": "445d72549c96f85614d6a2b14670c881560d21ec01fff5bdcadadb3d52d14bae"
     }
   ]
 }

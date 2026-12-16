@@ -1231,15 +1231,35 @@
         }
       ],
       "sourceUrls": [
-        "https://www.spear.org.uk/"
+        "https://www.spear.org.uk/",
+        "https://www.spear.org.uk/spear-programme/sign-up-to-spear/"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-16",
+      "nextEligibleCheck": "2027-01-06",
+      "dueOn": "2027-01-13",
+      "lastAttempt": "2026-12-16",
+      "lastOutcome": "source_confirmed",
+      "evidence": "Spear describes free group coaching, CV writing and interview practice for 16 to 24 year olds out of work and education who can attend a centre on weekday afternoons for four to six weeks. Places were not checked.",
+      "attempts": [
+        {
+          "day": "2026-12-16",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://www.spear.org.uk/",
+            "https://www.spear.org.uk/spear-programme/sign-up-to-spear/"
+          ],
+          "evidence": "Spear describes free group coaching, CV writing and interview practice for 16 to 24 year olds out of work and education who can attend a centre on weekday afternoons for four to six weeks. Places were not checked.",
+          "finding": {
+            "field": "description",
+            "currentValue": "The board lists Resurgo. Its link now leads to Spear, where young people can explore job coaching.",
+            "proposedValue": "Spear offers free job coaching, CV help and interview practice for people aged 16 to 24 who are not in work or education. You need to be able to attend a Spear centre on weekday afternoons for 4 to 6 weeks.",
+            "sourceUrls": [
+              "https://www.spear.org.uk/",
+              "https://www.spear.org.uk/spear-programme/sign-up-to-spear/"
+            ]
+          }
+        }
+      ]
     },
     "4CK6fI8Z": {
       "title": "Masked But Aware",
@@ -1255,13 +1275,30 @@
       "sourceUrls": [
         "https://www.maskedbutaware.nl/en"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-16",
+      "nextEligibleCheck": "2027-01-06",
+      "dueOn": "2027-01-13",
+      "lastAttempt": "2026-12-16",
+      "lastOutcome": "source_confirmed",
+      "evidence": "The English site offers free tools for adults to reflect on masking, energy and sensory overload. It explicitly says the tests cannot diagnose autism.",
+      "attempts": [
+        {
+          "day": "2026-12-16",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://www.maskedbutaware.nl/en"
+          ],
+          "evidence": "The English site offers free tools for adults to reflect on masking, energy and sensory overload. It explicitly says the tests cannot diagnose autism.",
+          "finding": {
+            "field": "description",
+            "currentValue": "A site for reflecting on autistic masking, personal limits and daily experiences. Its self-checks are for personal reflection.",
+            "proposedValue": "Free tools for adults to explore autistic masking, notice sensory overload and plan around their energy. The self-checks are for reflection and cannot diagnose autism.",
+            "sourceUrls": [
+              "https://www.maskedbutaware.nl/en"
+            ]
+          }
+        }
+      ]
     },
     "4Iq7NOZj": {
       "title": "The Aspie World",
@@ -1277,13 +1314,22 @@
       "sourceUrls": [
         "https://www.youtube.com/channel/UCOKKRcJey93Ms-dL630UNIQ"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-16",
+      "nextEligibleCheck": "2027-01-06",
+      "dueOn": "2027-01-13",
+      "lastAttempt": "2026-12-16",
+      "lastOutcome": "source_confirmed",
+      "evidence": "The direct YouTube destination identifies The Aspie World. Its recent indexed channel description and video titles cover autism and daily life. The direct view did not show the video list and the alternate handle was unreadable. Playback and individual video content were not checked.",
+      "attempts": [
+        {
+          "day": "2026-12-16",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://www.youtube.com/channel/UCOKKRcJey93Ms-dL630UNIQ"
+          ],
+          "evidence": "The direct YouTube destination identifies The Aspie World. Its recent indexed channel description and video titles cover autism and daily life. The direct view did not show the video list and the alternate handle was unreadable. Playback and individual video content were not checked."
+        }
+      ]
     },
     "4KXQhQM8": {
       "title": "CAAS resources before and after diagnosis",
@@ -7374,12 +7420,12 @@
     "asOf": "2026-12-16",
     "total": 293,
     "sourceChecksOverdue": 0,
-    "eligibleRemaining": 272,
+    "eligibleRemaining": 269,
     "firstDueOn": "2026-12-22",
-    "remainingDueByFirstDeadline": 273,
-    "remainingCapacityByFirstDeadline": 123,
+    "remainingDueByFirstDeadline": 270,
+    "remainingCapacityByFirstDeadline": 120,
     "minimumShortfallByFirstDeadline": 150,
     "capacitySufficient": false,
-    "note": "292 resources shared the 24 November baseline. Of 21 attempts since 15 December, 19 were confirmed. The unverified Ealing group is due for retry on 19 December. Further failures may reduce coverage."
+    "note": "292 resources shared the 24 November baseline. Of 24 attempts since 15 December, 22 were confirmed. The unverified Ealing group is due for retry on 19 December. Further failures may reduce coverage."
   }
 }

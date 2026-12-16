@@ -48,11 +48,11 @@
       "name": "Citizens Advice Harrow",
       "area": "harrow",
       "fingerprint": "62465182385f11c72ac56fd7983a1ad983a750a5481d0a009b8b0a56b749a452",
-      "lastAttempt": "2026-10-26",
-      "lastRegularAttempt": "2026-10-26",
-      "lastSourceRead": "2026-10-26",
-      "lastOutcome": "no_change_found",
-      "lastSummary": "The provider confirms free independent advice, the listed freephone number, weekday hours and web enquiry form. The precise residency rule was not repeated on this contact page.",
+      "lastAttempt": "2026-12-16",
+      "lastRegularAttempt": "2026-12-16",
+      "lastSourceRead": "2026-12-16",
+      "lastOutcome": "changes_found",
+      "lastSummary": "Citizens Advice Harrow says its enquiry form is closed due to high demand. Its freephone service continues on weekdays, 9am to 5pm except bank holidays. Appointments must be booked. The contact pages do not spell out residency rules.",
       "checkedFields": [
         "name",
         "description",
@@ -1979,20 +1979,19 @@
       "name": "Sangam Advice Centre — legal advice",
       "area": "harrow",
       "fingerprint": "445d72549c96f85614d6a2b14670c881560d21ec01fff5bdcadadb3d52d14bae",
-      "lastAttempt": "2026-12-13",
+      "lastAttempt": "2026-12-16",
       "lastRegularAttempt": "2026-12-12",
       "lastSourceRead": null,
       "lastOutcome": "unable_to_verify",
-      "lastSummary": "Sangam’s general enquiry details match. Its Project Maitri page describes legal advice as planned, and the council listing alone cannot confirm current appointments.",
+      "lastSummary": "Sangam confirms the centre’s general phone number and contact route. Its Project Maitri description mentions legal advice as a future service. This does not confirm that legal advice is available now.",
       "checkedFields": [
         "name",
         "phone",
-        "url",
-        "access"
+        "url"
       ],
-      "consecutiveFailures": 6,
-      "retryCount": 1,
-      "nextRetry": "2026-12-16"
+      "consecutiveFailures": 7,
+      "retryCount": 2,
+      "nextRetry": "2026-12-23"
     },
     "ealing-safe-space": {
       "name": "Ealing Safe Space",
@@ -3706,6 +3705,152 @@
       "consecutiveFailures": 0,
       "retryCount": 0,
       "nextRetry": null
+    },
+    "surrey-epsom-ewell-foodbank": {
+      "name": "Epsom and Ewell Foodbank",
+      "area": "surrey",
+      "fingerprint": "72f94c80c3fc2d032ac84b78948ab6ee033c42b2398142b99b89ec91f4dd2903",
+      "lastAttempt": "2026-12-16",
+      "lastRegularAttempt": "2026-12-16",
+      "lastSourceRead": "2026-12-16",
+      "lastOutcome": "changes_found",
+      "lastSummary": "Epsom and Ewell Foodbank confirms the local agency voucher route, telephone number and collection sites. It describes three days of emergency food and a discussion of dietary needs. Exact postcode eligibility was not confirmed.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "surrey-woking-foodbank": {
+      "name": "Woking Foodbank",
+      "area": "surrey",
+      "fingerprint": "739bf3787cf3bb12cf06b4490fd5589c3fced819cfba23b15fc875097542e33d",
+      "lastAttempt": "2026-12-16",
+      "lastRegularAttempt": "2026-12-16",
+      "lastSourceRead": "2026-12-16",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "Woking Foodbank confirms that a local partner can issue a voucher after discussing your circumstances. The listed voucher page was unreadable. Indexed provider information supports the phone number and voicemail advice. Email and current collection times were not confirmed.",
+      "checkedFields": [
+        "name",
+        "description",
+        "access",
+        "check",
+        "phone"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "westminster-abbey-centre-pantry": {
+      "name": "The Abbey Centre — Community Pantry",
+      "area": "westminster",
+      "fingerprint": "c487eb8dda15f1d1b864455ba02276dad270b8d72f2f82008a17bf96a98e06a3",
+      "lastAttempt": "2026-12-16",
+      "lastRegularAttempt": "2026-12-16",
+      "lastSourceRead": "2026-12-16",
+      "lastOutcome": "changes_found",
+      "lastSummary": "The Abbey Centre confirms the £5 weekly subscription, eligibility by address or school, priority near the centre, registration process and phone number. Shopping is by appointment on Wednesday or Friday, 9am to 3pm. Places were not confirmed.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "westminster-north-paddington-foodbank": {
+      "name": "North Paddington Foodbank — cash-first support",
+      "area": "westminster",
+      "fingerprint": "55cb23fc4a881ce5c91f10010c3fa62387e4ea4ad7261883bc4ff0595ac619ea",
+      "lastAttempt": "2026-12-16",
+      "lastRegularAttempt": "2026-12-16",
+      "lastSourceRead": "2026-12-16",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "North Paddington Foodbank confirms cash support in place of food parcels and lists phone and email contact routes. The page does not establish eligibility, payment amounts or current availability.",
+      "checkedFields": [
+        "name",
+        "description",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "wider-foodbank-how-to": {
+      "name": "Foodbanks — how to get a referral",
+      "area": "wider-support",
+      "fingerprint": "678d3a01281ddd051e753100618ca1b127c7be18c5f00b80df942b1c7ea09ba7",
+      "lastAttempt": "2026-12-16",
+      "lastRegularAttempt": "2026-12-16",
+      "lastSourceRead": "2026-12-16",
+      "lastOutcome": "changes_found",
+      "lastSummary": "Citizens Advice explains food bank referrals in England, eligibility checks, vouchers and exceptions. It advises checking whether the voucher is valid only on a specific day and mentioning dietary needs.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "wider-national-databank": {
+      "name": "National Databank — free mobile data",
+      "area": "wider-support",
+      "fingerprint": "e95cd728e353683b74327049e6c3c2e0d150d4b80bb737c65b0934bcdd4da57d",
+      "lastAttempt": "2026-12-16",
+      "lastRegularAttempt": "2026-12-16",
+      "lastSourceRead": "2026-12-16",
+      "lastOutcome": "changes_found",
+      "lastSummary": "Good Things Foundation confirms the UK hub route, free mobile data, age, household income and internet access criteria. People must access the service themselves. The map does not guarantee that a hub has data available.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "coverage"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "wider-reuse-household-essentials": {
+      "name": "Reuse Network — affordable furniture and appliances",
+      "area": "wider-support",
+      "fingerprint": "af04fb1d28df972a82e4127a3b52ad04595d875287273825d2c179dc7fb5b4e6",
+      "lastAttempt": "2026-12-16",
+      "lastRegularAttempt": "2026-12-16",
+      "lastSourceRead": "2026-12-16",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "The listed page showed only a member login in the retrieved view. Recent indexed Reuse Network content confirms the household item finder, furniture, appliances and search by town or postcode. An older guide also describes contacting centres. Live search, prices, stock and delivery were not verified.",
+      "checkedFields": [
+        "name",
+        "description",
+        "access"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
     }
   },
   "days": {
@@ -4018,10 +4163,19 @@
         "wider-centrepoint-helpline",
         "ealing-foodbank",
         "milton-keynes-melting-pot",
-        "richmond-upon-thames-discovered-d274dd1c200f"
+        "richmond-upon-thames-discovered-d274dd1c200f",
+        "surrey-epsom-ewell-foodbank",
+        "surrey-woking-foodbank",
+        "westminster-abbey-centre-pantry",
+        "westminster-north-paddington-foodbank",
+        "wider-foodbank-how-to",
+        "wider-national-databank",
+        "wider-reuse-household-essentials",
+        "advice"
       ],
       "retry": [
-        "brent-our-parks-library-yoga"
+        "brent-our-parks-library-yoga",
+        "harrow-discovered-5b9ab492f902"
       ]
     }
   },
@@ -4883,14 +5037,14 @@
       "resourceId": "harrow-discovered-5b9ab492f902",
       "name": "Sangam Advice Centre — legal advice",
       "area": "harrow",
-      "reason": "Sangam confirms the general enquiry route, but the council and provider descriptions do not establish whether legal advice is running now, who it covers, how to book or what it costs.",
+      "reason": "The general contact route is confirmed, but Sangam’s description of planned legal advice does not establish whether it is available now or how to book. Retain the previous source date.",
       "sourceUrl": "https://www.nhs.uk/services/service-directory/sangam-centre/N10498810",
       "priority": "normal",
       "key": "813d4747d08397d2879a5b6549e8c56a70bef95452672133185e0f4c3236874b",
       "status": "open",
       "firstSeen": "2026-11-24",
-      "lastSeen": "2026-12-13",
-      "occurrences": 6
+      "lastSeen": "2026-12-16",
+      "occurrences": 7
     },
     {
       "kind": "change",
@@ -6448,10 +6602,11 @@
       "evidence": "The provider describes counselling and weekly peer support through Thrive2gether, as well as advice about recent or earlier abuse.",
       "priority": "normal",
       "key": "e3fd45c75a4b1202b9d0e4f7d58177c7ebdf34378b384ce54d0f9dcbd2734288",
-      "status": "open",
+      "status": "applied",
       "firstSeen": "2026-12-16",
       "lastSeen": "2026-12-16",
-      "occurrences": 1
+      "occurrences": 1,
+      "closedOn": "2026-12-16"
     },
     {
       "kind": "change",
@@ -6466,10 +6621,11 @@
       "evidence": "The homepage lists a dedicated weekday debt advice number and online route, separate from housing and benefits enquiries.",
       "priority": "normal",
       "key": "8b0167e4083fdef24ded0d54806adf90c1c1aed3a0861ff0b9c345caaace3237",
-      "status": "open",
+      "status": "applied",
       "firstSeen": "2026-12-16",
       "lastSeen": "2026-12-16",
-      "occurrences": 1
+      "occurrences": 1,
+      "closedOn": "2026-12-16"
     },
     {
       "kind": "change",
@@ -6484,10 +6640,11 @@
       "evidence": "New Horizon says ID speeds up registration and staff can help obtain it. Afternoons are for workshops, activities and appointments.",
       "priority": "normal",
       "key": "8905bb5472cf839bb66878d96c8fbd9336ce2b647f52f138689e89e5f5395f22",
-      "status": "open",
+      "status": "applied",
       "firstSeen": "2026-12-16",
       "lastSeen": "2026-12-16",
-      "occurrences": 1
+      "occurrences": 1,
+      "closedOn": "2026-12-16"
     },
     {
       "kind": "change",
@@ -6502,10 +6659,11 @@
       "evidence": "The helpline page lists WhatsApp hours ending half an hour before the phone service and offers telephone translation.",
       "priority": "normal",
       "key": "4b27746ff6d3c9f2296ab221acf23ee7e48f05927e188be0d9cfa89f3408d08c",
-      "status": "open",
+      "status": "applied",
       "firstSeen": "2026-12-16",
       "lastSeen": "2026-12-16",
-      "occurrences": 1
+      "occurrences": 1,
+      "closedOn": "2026-12-16"
     },
     {
       "kind": "change",
@@ -6520,6 +6678,97 @@
       "evidence": "The Ham section explicitly marks the centre temporarily closed for refurbishment. The usual Tuesday slot remains listed, with no confirmed reopening date.",
       "priority": "urgent",
       "key": "f492ace1553fc8768dc5d78cdd496d740e1e5723e02e93def25a027520e6078a",
+      "status": "applied",
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "occurrences": 1,
+      "closedOn": "2026-12-16"
+    },
+    {
+      "kind": "change",
+      "resourceId": "surrey-epsom-ewell-foodbank",
+      "name": "Epsom and Ewell Foodbank",
+      "area": "surrey",
+      "field": "access",
+      "currentValue": "Ask Citizens Advice, the local council or another service supporting you about a voucher. If you are unsure, call the foodbank on 020 8786 8221 to find the right referral route.",
+      "proposedValue": "Ask Citizens Advice, the council or another local agency about a voucher. If you’re unsure who to ask, call the foodbank on 020 8786 8221. Take your voucher code to a collection centre and tell the team about any dietary needs.",
+      "reason": "Explain what to take to the centre and when to discuss dietary needs.",
+      "sourceUrl": "https://epsomewell.foodbank.org.uk/get-help/how-to-get-help/",
+      "evidence": "The provider asks visitors to bring their voucher code and says volunteers discuss dietary needs at collection.",
+      "priority": "normal",
+      "key": "38020ce28e0dac3ab2fc77e0ba2dd20a06c433262d415a0f6b9653da17056699",
+      "status": "open",
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "occurrences": 1
+    },
+    {
+      "kind": "change",
+      "resourceId": "westminster-abbey-centre-pantry",
+      "name": "The Abbey Centre — Community Pantry",
+      "area": "westminster",
+      "field": "description",
+      "currentValue": "Affordable food and household essentials through a weekly membership pantry.",
+      "proposedValue": "Members can choose at least 10 items each week, including food, cleaning products and toiletries.",
+      "reason": "Describe what the weekly subscription covers.",
+      "sourceUrl": "https://www.theabbeycentre.org.uk/community-pantry/",
+      "evidence": "The pantry says members can choose at least ten items a week and lists food, household cleaning and personal hygiene items.",
+      "priority": "normal",
+      "key": "d25d50678f9b7c9ad92392c2c095ffd9553a34393830a41be4bf791b9f6e847c",
+      "status": "open",
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "occurrences": 1
+    },
+    {
+      "kind": "change",
+      "resourceId": "wider-foodbank-how-to",
+      "name": "Foodbanks — how to get a referral",
+      "area": "wider-support",
+      "field": "check",
+      "currentValue": "Some independent food services do not need a referral. Check the local foodbank’s rules, collection time and dietary arrangements.",
+      "proposedValue": "Some food banks do not need a referral. If you have a voucher, ask whether you need to use it on a particular day. Check collection times and tell the food bank about allergies or dietary needs.",
+      "reason": "Help people check the date on their voucher before travelling.",
+      "sourceUrl": "https://www.citizensadvice.org.uk/debt-and-money/food-bank/using-a-food-bank/",
+      "evidence": "The guide says that some vouchers apply on a specific day and advises visitors to discuss any allergies or dietary requirements.",
+      "priority": "normal",
+      "key": "7076befad99615f91d1d44bfb41f4d6d2569aa0a41f76723e87479c7eb4d0332",
+      "status": "open",
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "occurrences": 1
+    },
+    {
+      "kind": "change",
+      "resourceId": "wider-national-databank",
+      "name": "National Databank — free mobile data",
+      "area": "wider-support",
+      "field": "access",
+      "currentValue": "Use Find support near you on the provider’s website to locate a participating hub and ask about the National Databank.",
+      "proposedValue": "Choose “Find support near you” and open the map in full screen to search. Contact your local hub before visiting to check whether it has National Databank SIM cards available.",
+      "reason": "Explain how to search the map and avoid travelling to a hub without stock.",
+      "sourceUrl": "https://www.goodthingsfoundation.org/find-support/map",
+      "evidence": "The provider’s map instructs visitors to use full screen to search and check availability directly with the hub before a visit.",
+      "priority": "normal",
+      "key": "d930e4d5137cae61e852f1c26e2c8fcb28b240b22971b93afb1e0bb60ecd9716",
+      "status": "open",
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "occurrences": 1
+    },
+    {
+      "kind": "change",
+      "resourceId": "advice",
+      "name": "Citizens Advice Harrow",
+      "area": "harrow",
+      "field": "access",
+      "currentValue": "Call the advice line or use the web enquiry form.",
+      "proposedValue": "Call the free advice line. Citizens Advice Harrow says its web enquiry form is currently closed because of high demand. There is no drop-in service. Call first to discuss whether you need an appointment.",
+      "reason": "The listing offers a webform that is currently closed. Direct people to the phone service and avoid unnecessary journeys.",
+      "sourceUrl": "https://www.citizensadviceharrow.org.uk/email/",
+      "evidence": "The form’s own notice says it is closed and the Adviceline is operating normally. The phone page confirms pre-booking and no drop-in service.",
+      "priority": "urgent",
+      "key": "26f28b09f6cc829d3c6cfc35646212c1a524444bb41d30f033e97d663bd9f759",
       "status": "open",
       "firstSeen": "2026-12-16",
       "lastSeen": "2026-12-16",

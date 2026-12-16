@@ -18,6 +18,15 @@ Field: **check** · **Priority review**
 - Source: <https://centrepoint.org.uk/do-you-need-help/i-need-help-now/speak-someone>
 - First found: 2026-12-15; last seen: 2026-12-16.
 
+### Citizens Advice Harrow — harrow
+Field: **access** · **Priority review**
+- Current: Call the advice line or use the web enquiry form.
+- Suggested: Call the free advice line. Citizens Advice Harrow says its web enquiry form is currently closed because of high demand. There is no drop-in service. Call first to discuss whether you need an appointment.
+- Why: The listing offers a webform that is currently closed. Direct people to the phone service and avoid unnecessary journeys.
+- Evidence summary: The form’s own notice says it is closed and the Adviceline is operating normally. The phone page confirms pre-booking and no drop-in service.
+- Source: <https://www.citizensadviceharrow.org.uk/email/>
+- First found: 2026-12-16; last seen: 2026-12-16.
+
 ### Ealing Foodbank — ealing
 Field: **access** · **Priority review**
 - Current: Contact an Ealing Community Hub or call Ealing Advice Service on 020 8579 8429 to discuss food support. The foodbank website lists organisations that can issue vouchers.
@@ -27,22 +36,22 @@ Field: **access** · **Priority review**
 - Source: <https://ealing.foodbank.org.uk/get-help/extra-help-and-foodbank-vouchers/>
 - First found: 2026-12-15; last seen: 2026-12-15.
 
-### Richmond Foodbank — food parcels and vouchers — richmond-upon-thames
-Field: **check** · **Priority review**
-- Current: You need a voucher to collect a food parcel. Check the locations and opening times before travelling.
-- Suggested: Bring a voucher and check collection times before travelling. Richmond Foodbank lists Ham Youth Centre as temporarily closed for refurbishment. Ask the foodbank which other centre you can use.
-- Why: Avoid a wasted journey to Ham. The provider’s temporary closure notice appears above a regular timetable.
-- Evidence summary: The Ham section explicitly marks the centre temporarily closed for refurbishment. The usual Tuesday slot remains listed, with no confirmed reopening date.
-- Source: <https://richmond.foodbank.org.uk/locations/>
+### Epsom and Ewell Foodbank — surrey
+Field: **access**
+- Current: Ask Citizens Advice, the local council or another service supporting you about a voucher. If you are unsure, call the foodbank on 020 8786 8221 to find the right referral route.
+- Suggested: Ask Citizens Advice, the council or another local agency about a voucher. If you’re unsure who to ask, call the foodbank on 020 8786 8221. Take your voucher code to a collection centre and tell the team about any dietary needs.
+- Why: Explain what to take to the centre and when to discuss dietary needs.
+- Evidence summary: The provider asks visitors to bring their voucher code and says volunteers discuss dietary needs at collection.
+- Source: <https://epsomewell.foodbank.org.uk/get-help/how-to-get-help/>
 - First found: 2026-12-16; last seen: 2026-12-16.
 
-### Centrepoint — housing help for ages 16–25 — wider-support
-Field: **access**
-- Current: Call the helpline, use live chat, WhatsApp or send a message through the website.
-- Suggested: Call the helpline, use live chat or WhatsApp, or send a message on the website. WhatsApp normally runs Monday to Friday, 9am to 4.30pm. You can ask for a translator when you call.
-- Why: Distinguish the WhatsApp closing time from phone hours and explain language support.
-- Evidence summary: The helpline page lists WhatsApp hours ending half an hour before the phone service and offers telephone translation.
-- Source: <https://centrepoint.org.uk/do-you-need-help/i-need-help-now/speak-someone>
+### Foodbanks — how to get a referral — wider-support
+Field: **check**
+- Current: Some independent food services do not need a referral. Check the local foodbank’s rules, collection time and dietary arrangements.
+- Suggested: Some food banks do not need a referral. If you have a voucher, ask whether you need to use it on a particular day. Check collection times and tell the food bank about allergies or dietary needs.
+- Why: Help people check the date on their voucher before travelling.
+- Evidence summary: The guide says that some vouchers apply on a specific day and advises visitors to discuss any allergies or dietary requirements.
+- Source: <https://www.citizensadvice.org.uk/debt-and-money/food-bank/using-a-food-bank/>
 - First found: 2026-12-16; last seen: 2026-12-16.
 
 ### Mary Ward Legal Centre — camden
@@ -54,13 +63,13 @@ Field: **check**
 - Source: <https://www.marywardlegal.org.uk/legal-advice/general-legal-advice/>
 - First found: 2026-12-14; last seen: 2026-12-16.
 
-### Mary Ward Legal Centre — camden
+### National Databank — free mobile data — wider-support
 Field: **access**
-- Current: For housing, use the online form on Monday. If you cannot complete it, call Monday or Wednesday, 10am to noon. Help filling it in is available on Monday only. For debt, use the separate debt number or enquiry form on the homepage. For welfare benefits, call and leave a message.
-- Suggested: For housing, use the online form on Monday. If you cannot complete it, call Monday or Wednesday, 10am to noon. Help filling it in is available on Monday only. For debt, call 020 7269 5455 Monday to Friday, 10am to 5pm, or use the debt form on the homepage. For welfare benefits, call the main number and leave a message.
-- Why: Give the separate debt contact and its hours so people can reach the correct team.
-- Evidence summary: The homepage lists a dedicated weekday debt advice number and online route, separate from housing and benefits enquiries.
-- Source: <https://www.marywardlegal.org.uk/>
+- Current: Use Find support near you on the provider’s website to locate a participating hub and ask about the National Databank.
+- Suggested: Choose “Find support near you” and open the map in full screen to search. Contact your local hub before visiting to check whether it has National Databank SIM cards available.
+- Why: Explain how to search the map and avoid travelling to a hub without stock.
+- Evidence summary: The provider’s map instructs visitors to use full screen to search and check availability directly with the hub before a visit.
+- Source: <https://www.goodthingsfoundation.org/find-support/map>
 - First found: 2026-12-16; last seen: 2026-12-16.
 
 ### New Horizon Youth Centre — camden
@@ -72,15 +81,6 @@ Field: **check**
 - Source: <https://nhyouthcentre.org.uk/young-person/get-help/>
 - First found: 2026-12-14; last seen: 2026-12-16.
 
-### New Horizon Youth Centre — camden
-Field: **access**
-- Current: If you are aged 16 to 24 and facing homelessness in London, you can drop in Monday to Friday, 10am to 1.15pm. If you cannot visit, see the self-referral options on the Get Help page.
-- Suggested: If you’re 16 to 24 and facing homelessness in London, drop in Monday to Friday, 10am to 1.15pm. Bring ID if you have it. The centre can help if you don’t. Afternoons are for activities, workshops and appointments only. If you can’t visit, check the Get Help page for other options.
-- Why: Clarify that lack of ID need not stop a visit and distinguish walk-in hours from afternoon sessions.
-- Evidence summary: New Horizon says ID speeds up registration and staff can help obtain it. Afternoons are for workshops, activities and appointments.
-- Source: <https://nhyouthcentre.org.uk/young-person/get-help/>
-- First found: 2026-12-16; last seen: 2026-12-16.
-
 ### Sexual Assault and Abuse Support Service — milton-keynes
 Field: **check**
 - Current: Ask about the available support, referral process and waiting times. You can discuss historical abuse as well as recent experiences.
@@ -90,13 +90,13 @@ Field: **check**
 - Source: <https://saassbmk.org.uk/make-a-referral/>
 - First found: 2026-12-14; last seen: 2026-12-16.
 
-### Sexual Assault and Abuse Support Service — milton-keynes
+### The Abbey Centre — Community Pantry — westminster
 Field: **description**
-- Current: Specialist support after sexual assault or abuse, including abuse that happened in childhood.
-- Suggested: Specialist support after sexual assault or abuse, including childhood abuse. The service offers information, counselling and a weekly peer support group.
-- Why: Make the provider’s peer support option visible without promising a place.
-- Evidence summary: The provider describes counselling and weekly peer support through Thrive2gether, as well as advice about recent or earlier abuse.
-- Source: <https://saassbmk.org.uk/>
+- Current: Affordable food and household essentials through a weekly membership pantry.
+- Suggested: Members can choose at least 10 items each week, including food, cleaning products and toiletries.
+- Why: Describe what the weekly subscription covers.
+- Evidence summary: The pantry says members can choose at least ten items a week and lists food, household cleaning and personal hygiene items.
+- Source: <https://www.theabbeycentre.org.uk/community-pantry/>
 - First found: 2026-12-16; last seen: 2026-12-16.
 
 ### UnityMK — milton-keynes
@@ -112,5 +112,5 @@ Field: **check**
 ## Could not verify
 
 - **Our Parks — Willesden Library yoga** (brent): The indexed January sessions could not be reproduced on the provider page and the direct timetable was unreadable. Confirm current classes, access and price before updating. [Source](<https://ourparks.org.uk/borough/willesden-library>). Last attempt: 2026-12-16.
-- **Sangam Advice Centre — legal advice** (harrow): Sangam confirms the general enquiry route, but the council and provider descriptions do not establish whether legal advice is running now, who it covers, how to book or what it costs. [Source](<https://www.nhs.uk/services/service-directory/sangam-centre/N10498810>). Last attempt: 2026-12-13.
+- **Sangam Advice Centre — legal advice** (harrow): The general contact route is confirmed, but Sangam’s description of planned legal advice does not establish whether it is available now or how to book. Retain the previous source date. [Source](<https://www.nhs.uk/services/service-directory/sangam-centre/N10498810>). Last attempt: 2026-12-16.
 - **Liaise Women’s Centre — Woking** (surrey): The council profile describes Liaise, but its only contact link timed out after redirecting. Current activities, how to join, costs and accessibility remain unconfirmed. [Source](<https://communitymarketplace.surreycc.gov.uk/organisation-profile/829>). Last attempt: 2026-12-13.
