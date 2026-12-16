@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "kind": "source_reviews",
+  "sourceDay": "2026-12-16",
+  "applied": [
+    {
+      "id": "harrow-crisis-fund",
+      "checkedOn": "2026-12-16",
+      "fields": [
+        "access",
+        "check"
+      ],
+      "beforeFingerprint": "70e0ce1117f836f017afab32e8e99f4deea673a7e06df3064b5c3c9829dd70df",
+      "afterFingerprint": "24021b38a13e5488067d1a0784ff88b603e01adfe9424e6041f27ddb41b73b05"
+    },
+    {
+      "id": "hillingdon-benefits",
+      "checkedOn": "2026-12-16",
+      "fields": [
+        "access"
+      ],
+      "beforeFingerprint": "8cfbc4f6f46d41b6e19a1cd71542732c0666e41383c96a9c6e77e0d959d33a8a",
+      "afterFingerprint": "d6ce0e162e4653973b544fa480663c2c955e8bc52267da2d5a04c7201cb134b3"
+    },
+    {
+      "id": "hillingdon-citizens-advice",
+      "checkedOn": "2026-12-16",
+      "fields": [
+        "access"
+      ],
+      "beforeFingerprint": "a18f1a7754d34db8c3ef629b70e01579bf85308e578bcc38317fe9dbde105561",
+      "afterFingerprint": "da05ccdda31df9b49fe7a15be7275ff93dcfe6ae9d47dca1f339eea52291100c"
+    },
+    {
+      "id": "hounslow-citizens-advice",
+      "checkedOn": "2026-12-16",
+      "fields": [
+        "who",
+        "access",
+        "check"
+      ],
+      "beforeFingerprint": "97a4488e217a1d0875fca4e2f6b11bd05fa62ca9770e271a35acabf8909e542f",
+      "afterFingerprint": "344fdb5013a07682ae14d8a1e395efde155e52124fd30bb3163a1bc1eeba7a53"
+    },
+    {
+      "id": "islington-discovered-b4de53048cb4",
+      "checkedOn": "2026-12-16",
+      "fields": [],
+      "beforeFingerprint": "90e87b236cd2e3d18fd04b135b599a6a78cfe610f68763fcd23d117fb8a4c76e",
+      "afterFingerprint": "90e87b236cd2e3d18fd04b135b599a6a78cfe610f68763fcd23d117fb8a4c76e"
+    },
+    {
+      "id": "kensington-chelsea-citizens-advice",
+      "checkedOn": "2026-12-16",
+      "fields": [
+        "access",
+        "check"
+      ],
+      "beforeFingerprint": "ffa41bb6dc1e8a7a9898f011b08a1703ccae7620da46efbb8aa06cc3a179f1ca",
+      "afterFingerprint": "40e156f859d2a5efa848563f274080857969f7e03f5917535268b000c8ba32f9"
+    },
+    {
+      "id": "kensington-chelsea-clw-navigators",
+      "checkedOn": "2026-12-16",
+      "fields": [
+        "access",
+        "check"
+      ],
+      "beforeFingerprint": "88481401ba3baaf9dd102708a4f7706ba022bba0acac630d02c338a67841ffcf",
+      "afterFingerprint": "ba19a78a39ff4d1b9d245d7a53f0330c191a707a54452f2785fc102ef60c6d2e"
+    },
+    {
+      "id": "milton-keynes-citizens-advice",
+      "checkedOn": "2026-12-16",
+      "fields": [
+        "access",
+        "check"
+      ],
+      "beforeFingerprint": "c77156765be404dcfddb8f0a3c9c75841a104f8314081b8d2c745e9f795d65c2",
+      "afterFingerprint": "45e6c8415fa18c8c4104dfe65a347e7211ca0e571b87c5cfeaaa688f448c7b61"
+    }
+  ],
+  "skipped": []
+}
