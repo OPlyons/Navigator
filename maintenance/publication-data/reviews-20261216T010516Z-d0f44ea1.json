@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "kind": "source_reviews",
+  "sourceDay": "2026-12-16",
+  "applied": [
+    {
+      "id": "milton-keynes-saass",
+      "checkedOn": "2026-12-16",
+      "fields": [
+        "description"
+      ],
+      "beforeFingerprint": "24ee98875ee55c93b123899fe207d3d25a18a25335ef343d3aa3ec1118685ebd",
+      "afterFingerprint": "44a3249953e9ccf35485d72bf3778b7a0aa60a8fa61517f30de545b4cf441052"
+    },
+    {
+      "id": "camden-mary-ward",
+      "checkedOn": "2026-12-16",
+      "fields": [
+        "access"
+      ],
+      "beforeFingerprint": "bbd7142105c534445878719e0366a54e57044c7259801f0d200ef5c8a79820db",
+      "afterFingerprint": "264685f2f52efd86f7b9f894704bad865c6aea25b12e879aa566747942ef67a9"
+    },
+    {
+      "id": "camden-new-horizon",
+      "checkedOn": "2026-12-16",
+      "fields": [
+        "access"
+      ],
+      "beforeFingerprint": "fe80bd437e4d6f195bccfecd721362e27a0887dbd99a83ec358c1afb5cb2dcc8",
+      "afterFingerprint": "cfab9f398a85ca4fa3e1846515eb526fe9229747a621b29efacce474ac9e89aa"
+    },
+    {
+      "id": "milton-keynes-unity",
+      "checkedOn": "2026-12-16",
+      "fields": [],
+      "beforeFingerprint": "d3eec93eefa467f009221e277437ba355bcb7ceb0ca56b3a311f5dff6e16a356",
+      "afterFingerprint": "d3eec93eefa467f009221e277437ba355bcb7ceb0ca56b3a311f5dff6e16a356"
+    },
+    {
+      "id": "wider-centrepoint-helpline",
+      "checkedOn": "2026-12-16",
+      "fields": [
+        "access"
+      ],
+      "beforeFingerprint": "d435c258e24adb750954dfd0cfcdcd4f829ce6cadd89d40c0564c2ab6aa735e0",
+      "afterFingerprint": "39b01990b08761dc5e2b7011c900951dea9786652a699f3f3e02089e102e6f84"
+    },
+    {
+      "id": "ealing-foodbank",
+      "checkedOn": "2026-12-16",
+      "fields": [],
+      "beforeFingerprint": "83fb8dc370cf04cbe1a37c3c9e77fd99a6ff7bf071cc91c316cf6b6ae040f116",
+      "afterFingerprint": "83fb8dc370cf04cbe1a37c3c9e77fd99a6ff7bf071cc91c316cf6b6ae040f116"
+    },
+    {
+      "id": "milton-keynes-melting-pot",
+      "checkedOn": "2026-12-16",
+      "fields": [],
+      "beforeFingerprint": "185e31446a4db89523feecdfa5a599480743ccbda4f92f6f28b243767e9b048e",
+      "afterFingerprint": "185e31446a4db89523feecdfa5a599480743ccbda4f92f6f28b243767e9b048e"
+    },
+    {
+      "id": "richmond-upon-thames-discovered-d274dd1c200f",
+      "checkedOn": "2026-12-16",
+      "fields": [
+        "check"
+      ],
+      "beforeFingerprint": "7886b6d4d0d240905e6985b0df916323171b4b18f1e166492cbaaee8731fce6e",
+      "afterFingerprint": "a187241596bb7a3d61d21cdc0fbc6bb5489c05d330344cc68826d34d3f5bd43d"
+    }
+  ],
+  "skipped": []
+}

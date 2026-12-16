@@ -12617,7 +12617,7 @@
       "category": "Housing and homelessness",
       "description": "Specialist legal advice on housing, debt and welfare benefits, with some additional legal advice services.",
       "who": "Londoners on low incomes are the priority. For housing advice, people who live, work or study in Camden do not need to qualify for Legal Help. Eligibility differs by service.",
-      "access": "For housing, use the online form on Monday. If you cannot complete it, call Monday or Wednesday, 10am to noon. Help filling it in is available on Monday only. For debt, use the separate debt number or enquiry form on the homepage. For welfare benefits, call and leave a message.",
+      "access": "For housing, use the online form on Monday. If you cannot complete it, call Monday or Wednesday, 10am to noon. Help filling it in is available on Monday only. For debt, call 020 7269 5455 Monday to Friday, 10am to 5pm, or use the debt form on the homepage. For welfare benefits, call the main number and leave a message.",
       "check": "Housing capacity is limited. If you get no reply within five days, seek another adviser. As of 21 November 2026, no pro bono appointments are available; check the homepage before trying to book.",
       "url": "https://www.marywardlegal.org.uk/",
       "phone": "020 7831 7079",
@@ -12628,14 +12628,14 @@
         "benefits",
         "legal advice"
       ],
-      "lastChecked": "2026-12-15",
-      "nextReview": "2027-01-12",
+      "lastChecked": "2026-12-16",
+      "nextReview": "2027-01-13",
       "sourceUrl": "https://www.marywardlegal.org.uk/",
       "sourceOwner": "Mary Ward Legal Centre",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-12-15",
+        "date": "2026-12-16",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -12646,7 +12646,7 @@
           "phone",
           "url"
         ],
-        "notes": "Mary Ward confirms its housing form and phone hours, separate debt and benefits routes, reduced housing capacity and Camden eligibility exception. The pro bono form notice still refers to November, so current availability remains unclear.",
+        "notes": "Mary Ward confirms its Monday housing form, telephone routes, Camden eligibility exception and limited housing capacity. The pro bono page still refers to a November target. Current appointment availability is unclear.",
         "evidenceUrls": [
           "https://www.marywardlegal.org.uk/",
           "https://www.marywardlegal.org.uk/legal-advice/housing-advice/",
@@ -12771,7 +12771,7 @@
       "category": "Housing and homelessness",
       "description": "Support with housing, health and skills for young people facing homelessness or insecure housing.",
       "who": "Young people aged 16 to 24.",
-      "access": "If you are aged 16 to 24 and facing homelessness in London, you can drop in Monday to Friday, 10am to 1.15pm. If you cannot visit, see the self-referral options on the Get Help page.",
+      "access": "If you’re 16 to 24 and facing homelessness in London, drop in Monday to Friday, 10am to 1.15pm. Bring ID if you have it. The centre can help if you don’t. Afternoons are for activities, workshops and appointments only. If you can’t visit, check the Get Help page for other options.",
       "check": "Check the current access route and service availability with the centre.",
       "url": "https://nhyouthcentre.org.uk/young-person/get-help/",
       "phone": "",
@@ -12782,8 +12782,8 @@
         "housing",
         "skills"
       ],
-      "lastChecked": "2026-12-15",
-      "nextReview": "2027-01-12",
+      "lastChecked": "2026-12-16",
+      "nextReview": "2027-01-13",
       "sourceUrl": "https://www.camden.gov.uk/camden-advice-network",
       "sourceOwner": "Camden Council / Camden Advice Network",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -12791,16 +12791,17 @@
         "young-adults"
       ],
       "sourceCheck": {
-        "date": "2026-12-15",
+        "date": "2026-12-16",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
           "who",
           "access",
+          "check",
           "url"
         ],
-        "notes": "New Horizon and Camden confirm support for people aged 16 to 24 and the centre lists weekday drop-ins from 10am to 1.15pm. The separate Gateway age guidance still differs between the two providers.",
+        "notes": "New Horizon confirms its weekday day-centre drop-in for ages 16 to 24, advice for 16 and 17 year olds and help getting ID. The separate Gateway page mentions ages 16 to 25 but its form describes housing support for ages 18 to 25. Check which route applies.",
         "evidenceUrls": [
           "https://www.camden.gov.uk/camden-advice-network",
           "https://nhyouthcentre.org.uk/young-person/get-help/",
@@ -18280,21 +18281,26 @@
       "audiences": [
         "culture-faith"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-16",
+      "nextReview": "2027-01-13",
       "sourceUrl": "https://www.mkmeltingpot.co.uk/",
       "sourceOwner": "MK Melting Pot",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-16",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "phone",
+          "url"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "MK Melting Pot lists food donations, financial advice and employability training. Its phone number and contact form match. Individual activities, eligibility, costs and availability were not confirmed.",
         "evidenceUrls": [
-          "https://www.mkmeltingpot.co.uk/"
+          "https://www.mkmeltingpot.co.uk/",
+          "https://www.mkmeltingpot.co.uk/contact"
         ]
       }
     },
@@ -18430,7 +18436,7 @@
       "directoryId": "milton-keynes",
       "name": "Sexual Assault and Abuse Support Service",
       "category": "Safety and abuse support",
-      "description": "Specialist support after sexual assault or abuse, including abuse that happened in childhood.",
+      "description": "Specialist support after sexual assault or abuse, including childhood abuse. The service offers information, counselling and a weekly peer support group.",
       "who": "People affected by sexual assault or abuse in Milton Keynes and Buckinghamshire; ask about the appropriate service for your age.",
       "access": "Contact the Milton Keynes number or email support@saassbmk.org.uk. To refer yourself, use the confidential referral form on the provider’s website, not the general message box.",
       "check": "Ask about the available support, referral process and waiting times. You can discuss historical abuse as well as recent experiences.",
@@ -18443,14 +18449,14 @@
         "trauma",
         "support"
       ],
-      "lastChecked": "2026-12-15",
-      "nextReview": "2027-01-12",
+      "lastChecked": "2026-12-16",
+      "nextReview": "2027-01-13",
       "sourceUrl": "https://www.milton-keynes.gov.uk/adult-social-care/adult-social-care-directory/sexual-assault-and-abuse-support-service",
       "sourceOwner": "Milton Keynes City Council: local service listing",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-12-15",
+        "date": "2026-12-16",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -18461,9 +18467,10 @@
           "phone",
           "url"
         ],
-        "notes": "Milton Keynes City Council confirms the support offered, including for childhood and non-recent abuse, and the contact details. The provider confirms confidential self-referral. Waiting times and holiday dates are unconfirmed.",
+        "notes": "Milton Keynes City Council and the provider confirm support after recent or non-recent sexual abuse, the contact details and confidential self-referral. The referral page does not give a year for its Christmas notice. Waiting times were not confirmed.",
         "evidenceUrls": [
           "https://www.milton-keynes.gov.uk/adult-social-care/adult-social-care-directory/sexual-assault-and-abuse-support-service",
+          "https://saassbmk.org.uk/",
           "https://saassbmk.org.uk/make-a-referral/"
         ]
       }
@@ -18727,14 +18734,14 @@
         "meals",
         "tenancy"
       ],
-      "lastChecked": "2026-12-15",
-      "nextReview": "2027-01-12",
+      "lastChecked": "2026-12-16",
+      "nextReview": "2027-01-13",
       "sourceUrl": "https://www.unitymk.org/need-help",
       "sourceOwner": "UnityMK",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-12-15",
+        "date": "2026-12-16",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -18744,11 +18751,11 @@
           "check",
           "url"
         ],
-        "notes": "UnityMK confirms housing and welfare support, the Unity Park Station address, welfare contact, weekday drop-in and breakfast hours, and seasonal shelter provision. Bank holiday arrangements remain unconfirmed.",
+        "notes": "UnityMK confirms regular drop-in and breakfast hours, welfare support and seasonal shelters. Its Christmas bank holiday note gives no year. Check holiday arrangements directly before visiting.",
         "evidenceUrls": [
           "https://www.unitymk.org/need-help",
-          "https://www.unitymk.org/nightshelter",
-          "https://www.unitymk.org/ups-welfare-centre"
+          "https://www.unitymk.org/ups-welfare-centre",
+          "https://www.unitymk.org/nightshelter"
         ]
       }
     },
@@ -24310,14 +24317,14 @@
         "foodbank referral",
         "how to get a voucher"
       ],
-      "lastChecked": "2026-12-15",
-      "nextReview": "2027-01-12",
+      "lastChecked": "2026-12-16",
+      "nextReview": "2027-01-13",
       "sourceUrl": "https://ealing.foodbank.org.uk/get-help/extra-help-and-foodbank-vouchers/",
       "sourceOwner": "Ealing Foodbank",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-12-15",
+        "date": "2026-12-16",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -24328,7 +24335,7 @@
           "phone",
           "url"
         ],
-        "notes": "Ealing Foodbank helps borough residents who have run short of food and have no money for more. Its voucher and visiting guides describe a first-visit exception, but the locations page says everyone needs a voucher. Confirm before travelling without one. Holiday sessions vary by centre.",
+        "notes": "Ealing Foodbank confirms the borough criteria, advice contacts and limited hub vouchers. Its visitor and voucher pages still describe an exception for first visits while the locations page requires a voucher. The current advice to call before travelling without one remains appropriate.",
         "evidenceUrls": [
           "https://ealing.foodbank.org.uk/get-help/extra-help-and-foodbank-vouchers/",
           "https://ealing.foodbank.org.uk/get-help/visiting-a-foodbank/",
@@ -31175,7 +31182,7 @@
       "category": "Housing and homelessness",
       "description": "Free advice about homelessness, sofa surfing, eviction and finding somewhere safe to live.",
       "who": "Young people aged 16–25 in England; family and friends can also ask for advice.",
-      "access": "Call the helpline, use live chat, WhatsApp or send a message through the website.",
+      "access": "Call the helpline, use live chat or WhatsApp, or send a message on the website. WhatsApp normally runs Monday to Friday, 9am to 4.30pm. You can ask for a translator when you call.",
       "check": "The helpline normally opens Monday–Friday, 9am–5pm. Centrepoint accommodation needs a council referral and is not arranged directly through the helpline.",
       "url": "https://centrepoint.org.uk/do-you-need-help/i-need-help-now/speak-someone",
       "phone": "0808 800 0661",
@@ -31188,8 +31195,8 @@
         "eviction",
         "16 to 25"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-16",
+      "nextReview": "2027-01-13",
       "sourceUrl": "https://centrepoint.org.uk/do-you-need-help/i-need-help-now/speak-someone",
       "sourceOwner": "Centrepoint",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -31204,14 +31211,19 @@
         "emergency-housing"
       ],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-16",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
-          "url"
+          "who",
+          "access",
+          "check",
+          "phone",
+          "url",
+          "coverage"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "Centrepoint confirms weekday housing advice, several contact options, the main helpline number and the council referral requirement for housing. Its undated Christmas dates differ from Navigator’s notice. Confirm holiday hours with Centrepoint.",
         "evidenceUrls": [
           "https://centrepoint.org.uk/do-you-need-help/i-need-help-now/speak-someone"
         ]
@@ -39330,7 +39342,7 @@
       "description": "Emergency food parcels for people struggling to afford food.",
       "who": "People in food crisis who can obtain a voucher through a partner agency.",
       "access": "Contact Citizens Advice Richmond to ask about a voucher. If you are unsure who to ask, contact Richmond Foodbank and they can help you find an agency.",
-      "check": "You need a voucher to collect a food parcel. Check the locations and opening times before travelling.",
+      "check": "Bring a voucher and check collection times before travelling. Richmond Foodbank lists Ham Youth Centre as temporarily closed for refurbishment. Ask the foodbank which other centre you can use.",
       "coverage": "Richmond Foodbank collection centres in the Richmond area.",
       "url": "https://richmond.foodbank.org.uk/get-help/how-to-get-help/",
       "sourceUrl": "https://richmond.foodbank.org.uk/get-help/how-to-get-help/",
@@ -39347,20 +39359,25 @@
         "cannot afford food"
       ],
       "audiences": [],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-16",
+      "nextReview": "2027-01-13",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-16",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
-          "url"
+          "who",
+          "access",
+          "check",
+          "url",
+          "coverage"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "Richmond Foodbank confirms vouchers are required. Its locations page marks Ham Youth Centre as temporarily closed for refurbishment despite the usual Tuesday hours still appearing below. No reopening date or specific festive hours were confirmed.",
         "evidenceUrls": [
-          "https://richmond.foodbank.org.uk/get-help/how-to-get-help/"
+          "https://richmond.foodbank.org.uk/get-help/how-to-get-help/",
+          "https://richmond.foodbank.org.uk/locations/"
         ]
       }
     },
