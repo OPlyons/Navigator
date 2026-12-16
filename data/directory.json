@@ -2935,7 +2935,7 @@
       "description": "Bilingual advice about benefits, forms, housing and employment options.",
       "who": "Women living in Brent or Harrow.",
       "access": "Email info@awrc.org.uk or phone the welfare-advice line to request an appointment.",
-      "check": "The provider lists free one-to-one advice by appointment. Check the advice-line opening time and language or access needs.",
+      "check": "Free one-to-one advice by appointment. The welfare advice line is open on Wednesdays, 1pm to 4pm. Ask about language or access needs when booking.",
       "url": "https://www.awrc.org.uk/services/do-you-need-welfare-advice",
       "phone": "020 8838 3462",
       "picture": "people",
@@ -2953,19 +2953,24 @@
         "women",
         "culture-faith"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-16",
+      "nextReview": "2027-01-13",
       "sourceUrl": "https://www.awrc.org.uk/services/do-you-need-welfare-advice",
       "sourceOwner": "Asian Women’s Resource Centre",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-16",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "check",
+          "phone",
+          "url"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "The centre confirms bilingual welfare advice for women in Brent and Harrow, the contact routes, the Wednesday phone line and free individual appointments.",
         "evidenceUrls": [
           "https://www.awrc.org.uk/services/do-you-need-welfare-advice"
         ]
@@ -3559,7 +3564,7 @@
       "category": "Money and benefits",
       "description": "Find council help with rent, Council Tax and benefits applications.",
       "who": "Harrow residents; eligibility differs between schemes.",
-      "access": "Use the benefit and support links on the council page.",
+      "access": "Use the council’s benefits page to choose a scheme. To upload evidence for your own Housing Benefit or Council Tax Support claim, have your benefit reference number ready. You can continue as a guest without a MyHarrow account.",
       "check": "Check current criteria and the evidence you need; Citizens Advice can help you understand options.",
       "url": "https://www.harrow.gov.uk/benefits",
       "phone": "",
@@ -3571,22 +3576,28 @@
         "money",
         "cost of living"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-16",
+      "nextReview": "2027-01-13",
       "sourceUrl": "https://www.harrow.gov.uk/benefits",
       "sourceOwner": "Harrow Council",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-16",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "check",
+          "url"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "Harrow Council confirms its benefits routes, different eligibility rules and the guest option for uploading evidence for your own claim.",
         "evidenceUrls": [
-          "https://www.harrow.gov.uk/benefits"
+          "https://www.harrow.gov.uk/benefits",
+          "https://www.harrow.gov.uk/council-tax/council-tax-evidence-upload-form/2",
+          "https://www.harrow.gov.uk/benefits/applying-housing-benefit"
         ]
       }
     },
@@ -11291,7 +11302,7 @@
       "category": "Money and benefits",
       "description": "Find council routes for money advice, benefits, Council Tax support and available grants or funds.",
       "who": "Camden residents; each benefit or funding scheme has its own criteria.",
-      "access": "Choose the relevant support on the council website and check how to apply.",
+      "access": "Choose the scheme you need on Camden’s website. For crisis payments or money advice, use the financial support form. The money advice page links to Easy Read and British Sign Language information.",
       "check": "Check current eligibility and evidence requirements. Not all funds or benefits are available to everyone.",
       "url": "https://www.camden.gov.uk/benefits-support",
       "phone": "",
@@ -11303,23 +11314,28 @@
         "grants",
         "money"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-16",
+      "nextReview": "2027-01-13",
       "sourceUrl": "https://www.camden.gov.uk/benefits-support",
       "sourceOwner": "Camden Council",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-16",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
+          "who",
+          "access",
+          "check",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "Camden lists benefits, Council Tax help and grants. Its Money Advice team explains how to apply and what evidence may be needed. Eligibility varies by scheme.",
         "evidenceUrls": [
-          "https://www.camden.gov.uk/benefits-support"
+          "https://www.camden.gov.uk/benefits-support",
+          "https://www.camden.gov.uk/grants-funds-and-loans",
+          "https://www.camden.gov.uk/en/financial-support-and-money-advice"
         ]
       }
     },
@@ -23793,7 +23809,7 @@
       "category": "Money and benefits",
       "description": "Local advice and links to specialist help with benefits, housing, debt and other practical problems.",
       "who": "Residents of the London Borough of Ealing.",
-      "access": "Call the advice line or browse the advice topics and organisations on the website.",
+      "access": "Call and choose option 1, normally Monday to Friday, 10am to 4pm. The first and last hours are busiest. Have any relevant letters to hand. You can also browse advice topics on the website.",
       "check": "The adviser will check which service can help. Specialist casework depends on eligibility and capacity.",
       "url": "https://ealingadvice.org/",
       "phone": "020 8579 8429",
@@ -23806,23 +23822,28 @@
         "advice",
         "money"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-16",
+      "nextReview": "2027-01-13",
       "sourceUrl": "https://ealingadvice.org/",
       "sourceOwner": "Ealing Advice Service",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-16",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
+          "who",
+          "access",
+          "check",
+          "phone",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "The advice service confirms its advice topics, phone number, option 1 and usual weekday hours. Advisers assess what help they can offer. Holiday hours were not verified.",
         "evidenceUrls": [
-          "https://ealingadvice.org/"
+          "https://ealingadvice.org/",
+          "https://www.ealingadvice.org/advice/ealing-advice-line/ealing-advice-line/"
         ]
       }
     },
@@ -23833,7 +23854,7 @@
       "category": "Money and benefits",
       "description": "Free advice on benefits, housing, debt and other practical problems affecting your wellbeing.",
       "who": "Adults aged 18+ in Ealing experiencing mental health difficulties.",
-      "access": "Contact the Ealing Specialist Advice Service route: call Ealing Mencap and choose option 1.",
+      "access": "Use the Ealing Specialist Advice Service website or call Ealing Mencap and choose option 1. Mind does not take referrals directly for this service.",
       "check": "Referrals go through the advice service, not directly to Mind. The phone line is Monday to Friday, 10am to 4pm.",
       "url": "https://www.wlmind.org.uk/get-support/ealing-advice-service/",
       "phone": "020 8579 8429",
@@ -23844,23 +23865,28 @@
         "housing",
         "legal advice"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-16",
+      "nextReview": "2027-01-13",
       "sourceUrl": "https://www.wlmind.org.uk/get-support/ealing-advice-service/",
       "sourceOwner": "West London Mind",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-16",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
+          "who",
+          "access",
+          "check",
+          "phone",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "West London Mind confirms free advice for Ealing adults experiencing mental health difficulties, the advice service route and usual phone hours. Eligibility at age 18 and exact holiday opening dates need confirmation.",
         "evidenceUrls": [
-          "https://www.wlmind.org.uk/get-support/ealing-advice-service/"
+          "https://www.wlmind.org.uk/get-support/ealing-advice-service/",
+          "https://www.ealingmencap.org.uk/help-services/advice-and-support/advice-service/"
         ]
       }
     },
@@ -24169,8 +24195,8 @@
       "category": "Money and benefits",
       "description": "Council financial support routes for a crisis, housing costs and help to build financial stability.",
       "who": "Ealing residents who meet the criteria for the relevant payment or service.",
-      "access": "Read the council’s current fund guidance and follow the application route that fits your situation.",
-      "check": "Check eligibility, evidence required and current funding. An application does not guarantee a payment.",
+      "access": "Choose Crisis Payments for urgent essentials such as food or fuel. For help with a rent shortfall, deposit or moving costs, see Housing Payments. A Community Hub can help you apply.",
+      "check": "For Housing Payments, you must receive Housing Benefit or the housing costs element of Universal Credit. Crisis Payments have separate rules. Check what evidence you need. Neither payment is guaranteed.",
       "url": "https://www.ealing.gov.uk/info/201103/benefits_and_financial_support/3043/crisis_and_resilience_fund",
       "phone": "",
       "picture": "money",
@@ -24180,22 +24206,28 @@
         "housing costs",
         "grants"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-16",
+      "nextReview": "2027-01-13",
       "sourceUrl": "https://www.ealing.gov.uk/info/201103/benefits_and_financial_support/3043/crisis_and_resilience_fund",
       "sourceOwner": "Ealing Council",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-16",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "check",
+          "url"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "Ealing Council describes separate Crisis and Housing Payments, evidence requirements and application support. The housing benefit condition applies to Housing Payments, not the whole fund.",
         "evidenceUrls": [
-          "https://www.ealing.gov.uk/info/201103/benefits_and_financial_support/3043/crisis_and_resilience_fund"
+          "https://www.ealing.gov.uk/info/201103/benefits_and_financial_support/3043/crisis_and_resilience_fund",
+          "https://www.ealing.gov.uk/info/201103/benefits_and_financial_support/3043/crisis_and_resilience_fund/2",
+          "https://www.ealing.gov.uk/info/201103/benefits_and_financial_support/3043/crisis_and_resilience_fund/3"
         ]
       }
     },
@@ -37908,8 +37940,8 @@
       "category": "Money and benefits",
       "description": "Get advice on benefits, debt, housing, work and consumer problems.",
       "who": "People who live, work or study in Hammersmith and Fulham.",
-      "access": "Call the Adviceline or send an enquiry using the link on the website.",
-      "check": "Advice is free. Check opening times before calling.",
+      "access": "Call the Adviceline or use the website’s enquiry link. If you cannot use the phone or online services, ask at Avonmore Library reception on weekdays, 10am to 3.30pm.",
+      "check": "Advice is free. The Adviceline is open Monday to Friday, 10am to 4pm.",
       "coverage": "Hammersmith and Fulham.",
       "url": "https://cahf.org.uk/",
       "sourceUrl": "https://cahf.org.uk/",
@@ -37924,20 +37956,26 @@
         "bills"
       ],
       "audiences": [],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-16",
+      "nextReview": "2027-01-13",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-16",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
-          "url"
+          "who",
+          "access",
+          "check",
+          "phone",
+          "url",
+          "coverage"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "Citizens Advice confirms free advice for people living, working or studying in Hammersmith and Fulham. Its website gives phone and reception hours. The enquiry form was not tested.",
         "evidenceUrls": [
-          "https://cahf.org.uk/"
+          "https://cahf.org.uk/",
+          "https://cahf.org.uk/visit-us/"
         ]
       }
     },
@@ -38996,18 +39034,22 @@
         "disabled",
         "carers"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-16",
+      "nextReview": "2027-01-13",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-16",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
-          "url"
+          "who",
+          "access",
+          "check",
+          "url",
+          "coverage"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "Action on Disability confirms free welfare benefits advice for disabled or ill Hammersmith and Fulham residents of all ages, support for families and carers, and the online request route.",
         "evidenceUrls": [
           "https://aod.org.uk/welfare-benefits/hf-welfare-benefits-service/"
         ]
