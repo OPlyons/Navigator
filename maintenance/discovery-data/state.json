@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-12-15",
+  "updatedOn": "2026-12-16",
   "cells": {
     "[\"brent\",\"Legal advice and rights\"]": {
       "directoryId": "brent",
@@ -721,6 +721,42 @@
       "category": "Voice and advocacy",
       "lastAttempt": "2026-12-15",
       "outcome": "completed"
+    },
+    "[\"islington\",\"Local service directories\"]": {
+      "directoryId": "islington",
+      "category": "Local service directories",
+      "lastAttempt": "2026-12-16",
+      "outcome": "completed"
+    },
+    "[\"islington\",\"Physical health and care\"]": {
+      "directoryId": "islington",
+      "category": "Physical health and care",
+      "lastAttempt": "2026-12-16",
+      "outcome": "completed"
+    },
+    "[\"islington\",\"Safety and abuse support\"]": {
+      "directoryId": "islington",
+      "category": "Safety and abuse support",
+      "lastAttempt": "2026-12-16",
+      "outcome": "completed"
+    },
+    "[\"hammersmith-fulham\",\"Local service directories\"]": {
+      "directoryId": "hammersmith-fulham",
+      "category": "Local service directories",
+      "lastAttempt": "2026-12-16",
+      "outcome": "completed"
+    },
+    "[\"hammersmith-fulham\",\"Physical health and care\"]": {
+      "directoryId": "hammersmith-fulham",
+      "category": "Physical health and care",
+      "lastAttempt": "2026-12-16",
+      "outcome": "completed"
+    },
+    "[\"hammersmith-fulham\",\"Safety and abuse support\"]": {
+      "directoryId": "hammersmith-fulham",
+      "category": "Safety and abuse support",
+      "lastAttempt": "2026-12-16",
+      "outcome": "completed"
     }
   },
   "days": {
@@ -1037,6 +1073,22 @@
         "discovery-32a5aff22ab068202dd2",
         "discovery-2e9ff0abda191a44964d",
         "discovery-8805017d7dd5bfe3f977"
+      ]
+    },
+    "2026-12-16": {
+      "cells": [
+        "[\"islington\",\"Local service directories\"]",
+        "[\"islington\",\"Physical health and care\"]",
+        "[\"islington\",\"Safety and abuse support\"]",
+        "[\"hammersmith-fulham\",\"Local service directories\"]",
+        "[\"hammersmith-fulham\",\"Physical health and care\"]",
+        "[\"hammersmith-fulham\",\"Safety and abuse support\"]"
+      ],
+      "candidateIds": [
+        "discovery-2ac8144536585b2ae7f1",
+        "discovery-28063659d1829455b8c7",
+        "discovery-1f9fcc5e56f19879d384",
+        "discovery-9f7e58c762405b41d963"
       ]
     }
   },
@@ -5214,6 +5266,170 @@
       "publishedResourceId": "barnet-discovered-17cc3d38471b",
       "publishedCommit": "ba376aa05c004ce1f5ab20fe98daa0f4678e1216",
       "publishedOn": "2026-12-15"
+    },
+    {
+      "id": "discovery-2ac8144536585b2ae7f1",
+      "status": "proposed",
+      "firstSeen": "2026-12-16",
+      "sourceCheckedOn": "2026-12-16",
+      "resource": {
+        "name": "Find Your Islington — community service directory",
+        "directoryId": "islington",
+        "category": "Local service directories",
+        "description": "An online directory for finding activities, services, support groups and events in Islington, with search, category browsing and a printable shortlist.",
+        "who": "People living, visiting or working in Islington, including residents, carers and professionals looking for local support.",
+        "access": "Open the Find Your Islington website and search by words or browse by category. The council states that people can use the directory to find social-care services without having a needs assessment.",
+        "check": "Open the individual service page and confirm current eligibility, contact details, cost, accessibility and availability with that provider before attending or referring.",
+        "url": "https://findyour.islington.gov.uk/",
+        "sourceUrl": "https://www.islington.gov.uk/social-care-and-health/get-social-care-assessment",
+        "sourceOwner": "Islington Council",
+        "coverage": "Activities, services, support groups and events for people living, visiting or working in Islington."
+      },
+      "sources": [
+        {
+          "url": "https://www.islington.gov.uk/social-care-and-health/get-social-care-assessment",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "The current council page links directly to the Islington Directory and confirms that people can use it to find local social-care services without an assessment."
+        },
+        {
+          "url": "https://www.northlondonmentalhealth.nhs.uk/community-services-and-support",
+          "ownerType": "nhs",
+          "retrieval": "page",
+          "note": "The current NHS trust page describes Islington's online directory for people living, visiting or working in the borough, including search, category browsing and printable shortlists."
+        }
+      ],
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "coverage"
+      ],
+      "evidence": "Current council and NHS pages establish the Islington directory, its public access route, local coverage and the way people can search and shortlist services.",
+      "limitations": "The directory landing page could not be read by the research tool, so current individual listing accuracy, accessibility features and completeness were not established. Users should check details with each provider."
+    },
+    {
+      "id": "discovery-28063659d1829455b8c7",
+      "status": "proposed",
+      "firstSeen": "2026-12-16",
+      "sourceCheckedOn": "2026-12-16",
+      "resource": {
+        "name": "Islington Adult Social Care — needs assessment",
+        "directoryId": "islington",
+        "category": "Physical health and care",
+        "description": "A council assessment with a care professional to understand what support may help someone live independently, including Care Act or occupational-therapy assessments and reviews of an existing care package.",
+        "who": "People in Islington who feel they need extra support to remain independent or want to discuss their social-care options.",
+        "access": "Use the council's online form to request a social-care assessment. People who cannot use the form can contact Islington Adult Social Services using the telephone route on the page.",
+        "check": "An assessment identifies possible needs and options; it does not guarantee that a particular service or funded support will be offered. Read the form's privacy notice before submitting it.",
+        "url": "https://www.islington.gov.uk/social-care-and-health/get-social-care-assessment/how-to-get-a-needs-assessment",
+        "sourceUrl": "https://www.islington.gov.uk/social-care-and-health/get-social-care-assessment/how-to-get-a-needs-assessment",
+        "sourceOwner": "Islington Council",
+        "coverage": "Islington Council's adult social-care assessment route for people who may need support to live independently."
+      },
+      "sources": [
+        {
+          "url": "https://www.islington.gov.uk/social-care-and-health/get-social-care-assessment",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "The council explains the purpose of a needs assessment and the kinds of independence and community support it may consider."
+        },
+        {
+          "url": "https://www.islington.gov.uk/social-care-and-health/get-social-care-assessment/how-to-get-a-needs-assessment",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "The council provides the public online request route, a telephone alternative and confirms that the route includes Care Act, occupational-therapy and care-package review requests."
+        }
+      ],
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "coverage"
+      ],
+      "evidence": "Current council pages establish the assessment purpose, the support needs considered and both online and telephone public access routes.",
+      "limitations": "Eligibility for funded care, assessment time, current capacity, costs and the support offered after assessment depend on individual circumstances and are not guaranteed by these pages."
+    },
+    {
+      "id": "discovery-1f9fcc5e56f19879d384",
+      "status": "proposed",
+      "firstSeen": "2026-12-16",
+      "sourceCheckedOn": "2026-12-16",
+      "resource": {
+        "name": "Solace Advocacy & Support Service — Islington",
+        "directoryId": "islington",
+        "category": "Safety and abuse support",
+        "description": "Specialist advocacy and support for people experiencing or recently affected by domestic abuse or sexual violence, including risk assessment, safety planning and practical support.",
+        "who": "Women and men aged 16 or over who live in Islington and are experiencing or have recently experienced domestic abuse or sexual violence.",
+        "access": "Use the telephone or email self-referral route published on the NHS service page. GPs can also refer, and the service offers consultations to professionals.",
+        "check": "Use a safe device and contact method where possible. Confirm current eligibility, response time and the safest way for the service to contact you before sharing sensitive information.",
+        "url": "https://gps.westandnorthlondon.icb.nhs.uk/services/solace-advocacy-and-support-service",
+        "sourceUrl": "https://gps.westandnorthlondon.icb.nhs.uk/services/solace-advocacy-and-support-service",
+        "sourceOwner": "West and North London Integrated Care Board",
+        "coverage": "Islington residents aged 16 or over who are experiencing or have recently experienced domestic abuse or sexual violence."
+      },
+      "sources": [
+        {
+          "url": "https://gps.westandnorthlondon.icb.nhs.uk/services/solace-advocacy-and-support-service",
+          "ownerType": "nhs",
+          "retrieval": "page",
+          "note": "The current NHS commissioning page confirms Islington coverage, the 16+ resident criteria, risk assessment and safety planning, and both self-referral and GP referral routes."
+        }
+      ],
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "coverage"
+      ],
+      "evidence": "The current NHS page establishes a defined Islington service, its advocacy and safety-planning activity, age and residence criteria, and direct self-referral route.",
+      "limitations": "The page is written for primary-care professionals even though it publishes a self-referral route. Current capacity, response time, accessibility arrangements and the support offered after assessment are not stated."
+    },
+    {
+      "id": "discovery-9f7e58c762405b41d963",
+      "status": "proposed",
+      "firstSeen": "2026-12-16",
+      "sourceCheckedOn": "2026-12-16",
+      "resource": {
+        "name": "Angelou — domestic and sexual abuse support",
+        "directoryId": "hammersmith-fulham",
+        "category": "Safety and abuse support",
+        "description": "A partnership offering specialist support for women and girls affected by domestic abuse, sexual violence and other forms of violence against women and girls, including safety, practical and emotional support.",
+        "who": "Women and girls aged 13 or over who live in Hammersmith & Fulham and are experiencing domestic abuse or sexual violence. The partnership also describes specialist support for Black and minoritised and LGBT+ women and girls.",
+        "access": "Use the current Hammersmith & Fulham contact route on the Advance provider page to refer yourself or someone you know, or follow the link to the Angelou partnership website.",
+        "check": "Use a safe device and contact method where possible. Check the current contact hours, eligibility and the safest way for the service to respond before sharing sensitive information.",
+        "url": "https://www.angelou.org/",
+        "sourceUrl": "https://www.advancecharity.org.uk/what-we-do/domestic-abuse-services/where-we-work/",
+        "sourceOwner": "Advance Charity",
+        "coverage": "Women and girls aged 13 or over living in Hammersmith & Fulham; Angelou also covers Kensington and Chelsea and Westminster."
+      },
+      "sources": [
+        {
+          "url": "https://www.advancecharity.org.uk/what-we-do/domestic-abuse-services/where-we-work/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Advance's current area page confirms Hammersmith & Fulham residence, the 13+ women and girls criteria, domestic and sexual abuse support, specialist groups and a public self-referral route."
+        }
+      ],
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "coverage"
+      ],
+      "evidence": "The current provider page establishes the borough-specific Angelou offer, the activity and eligibility, and a direct route for self-referral or referral of someone known to the caller.",
+      "limitations": "The programme is already represented in the two other borough directories that it covers. This proposal only fills the missing Hammersmith & Fulham area entry. Current capacity, response time, accessibility and the support offered after contact are not published."
     }
   ]
 }
