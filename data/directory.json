@@ -3986,8 +3986,8 @@
       "category": "Money and benefits",
       "description": "Possible help with essential costs during an unexpected financial crisis.",
       "who": "Harrow residents in financial hardship who meet the fund’s criteria.",
-      "access": "Use Citizens Advice Harrow’s crisis payment application; housing-cost routes are also linked.",
-      "check": "Evidence and eligibility checks apply. Prior support can affect eligibility; funding is not guaranteed.",
+      "access": "The Citizens Advice Harrow Crisis Payment form is paused from 5pm on 11 December 2026 until 9am on 4 January 2027. For rent or other housing costs, use the separate Harrow Council links on the same page.",
+      "check": "For a Crisis Payment, show why the crisis was unexpected and provide all requested documents within 14 days of applying. Previous support can affect eligibility. A payment is not guaranteed.",
       "url": "https://www.citizensadviceharrow.org.uk/crisis-and-resilience-fund/",
       "phone": "0808 250 5705",
       "picture": "money",
@@ -3998,23 +3998,28 @@
         "essentials",
         "housing costs"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-16",
+      "nextReview": "2027-01-13",
       "sourceUrl": "https://www.citizensadviceharrow.org.uk/crisis-and-resilience-fund/",
       "sourceOwner": "Citizens Advice Harrow",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-16",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
+          "who",
+          "access",
+          "check",
+          "phone",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "Citizens Advice Harrow has paused its Crisis Payment application form from 5pm on 11 December 2026 until 9am on 4 January 2027. Rent and other housing costs have separate council routes. Awards are discretionary.",
         "evidenceUrls": [
-          "https://www.citizensadviceharrow.org.uk/crisis-and-resilience-fund/"
+          "https://www.citizensadviceharrow.org.uk/crisis-and-resilience-fund/",
+          "https://www.harrow.gov.uk/homepage/10416/crisis-and-resilience-fund"
         ]
       }
     },
@@ -6353,8 +6358,8 @@
       "category": "Money and benefits",
       "description": "Independent advice about benefits, debt, housing, work and immigration.",
       "who": "People who live, work or study in K&C.",
-      "access": "Call the advice line or find a local advice hub on the website.",
-      "check": "The advice is free. Check opening times before visiting.",
+      "access": "Call the Adviceline or check the website for a local advice hub. If you cannot call or visit, the website has an online chatbot.",
+      "check": "Advice is free. The last drop-in before Christmas is at Kensington Town Hall on 23 December 2026. There are no drop-ins from 28 December to 1 January. Only a limited phone service runs on 29–31 December, 10am to 4pm. Normal service resumes on 4 January 2027.",
       "url": "https://www.citizensadvicekc.org.uk/",
       "phone": "0808 278 7982",
       "picture": "money",
@@ -6365,23 +6370,29 @@
         "immigration",
         "employment"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-16",
+      "nextReview": "2027-01-13",
       "sourceUrl": "https://www.citizensadvicekc.org.uk/",
       "sourceOwner": "Citizens Advice Kensington & Chelsea",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-16",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
+          "who",
+          "access",
+          "check",
+          "phone",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "Citizens Advice Kensington & Chelsea confirms free local advice, phone and hub access. The last drop-in before Christmas is 23 December 2026. Limited phone cover runs 29 to 31 December, with normal service due back on 4 January 2027.",
         "evidenceUrls": [
-          "https://www.citizensadvicekc.org.uk/"
+          "https://www.citizensadvicekc.org.uk/",
+          "https://www.citizensadvicekc.org.uk/christmas-opening-hours",
+          "https://www.citizensadvicekc.org.uk/in-person"
         ]
       }
     },
@@ -6472,8 +6483,8 @@
       "category": "Money and benefits",
       "description": "Help to work through benefits, debt, housing and finding local support.",
       "who": "People over 16 with mental health needs under GP care, and carers; eligible GP catchment applies.",
-      "access": "Use the self-referral form or ask your GP.",
-      "check": "Check your GP is in the service catchment.",
+      "access": "Select “Navigators” on Community Living Well’s self-referral form, or ask your GP to refer you.",
+      "check": "Check your GP practice against Community Living Well’s list of eligible surgeries. Support is short term, usually up to six sessions.",
       "url": "https://communitylivingwell.co.uk/how-we-can-help-mental-health/navigators-kensington-chelsea-westminster/",
       "phone": "",
       "picture": "money",
@@ -6484,8 +6495,8 @@
         "carers",
         "navigation"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-16",
+      "nextReview": "2027-01-13",
       "sourceUrl": "https://communitylivingwell.co.uk/how-we-can-help-mental-health/navigators-kensington-chelsea-westminster/",
       "sourceOwner": "Community Living Well",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -6493,16 +6504,21 @@
         "carers"
       ],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-16",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
+          "who",
+          "access",
+          "check",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "Community Living Well confirms practical support for people over 16 with mental health difficulties under GP care and their carers. The service has a GP practice list and a Navigators option on its self-referral form.",
         "evidenceUrls": [
-          "https://communitylivingwell.co.uk/how-we-can-help-mental-health/navigators-kensington-chelsea-westminster/"
+          "https://communitylivingwell.co.uk/how-we-can-help-mental-health/navigators-kensington-chelsea-westminster/",
+          "https://communitylivingwell.co.uk/eligible-gp-surgeries/",
+          "https://communitylivingwell.co.uk/wellbeing-services-referral-form/"
         ]
       }
     },
@@ -14448,7 +14464,7 @@
       "category": "Money and benefits",
       "description": "Find local benefit information and apply for help with housing costs or council tax.",
       "who": "Hillingdon residents who meet the relevant scheme rules.",
-      "access": "Use the council benefits pages to check eligibility, apply or manage a claim.",
+      "access": "Choose Housing benefits or Council Tax Reduction on the council’s benefits page. You can also view award letters in your benefit account or report a change to your claim.",
       "check": "Each scheme has different rules. Check the current evidence and application requirements.",
       "url": "https://pre.hillingdon.gov.uk/benefits",
       "phone": "",
@@ -14460,22 +14476,28 @@
         "housing costs",
         "financial support"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-16",
+      "nextReview": "2027-01-13",
       "sourceUrl": "https://pre.hillingdon.gov.uk/benefits",
       "sourceOwner": "London Borough of Hillingdon",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-16",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "check",
+          "url"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "Hillingdon Council confirms the housing benefit, Council Tax Reduction and account routes. Its main benefits address redirects to the listed page. Each scheme has its own rules.",
         "evidenceUrls": [
-          "https://pre.hillingdon.gov.uk/benefits"
+          "https://pre.hillingdon.gov.uk/benefits",
+          "https://www.hillingdon.gov.uk/benefits",
+          "https://pre.hillingdon.gov.uk/benefits/council-tax-reduction-scheme"
         ]
       }
     },
@@ -14562,7 +14584,7 @@
       "category": "Money and benefits",
       "description": "Independent advice on money, benefits, housing, work and other everyday problems.",
       "who": "People living in the London Borough of Hillingdon.",
-      "access": "Telephone the advice service or use the local website linked from the Citizens Advice page.",
+      "access": "Call the free Adviceline to speak to an assessor, or use the Hillingdon website linked from the Citizens Advice page.",
       "check": "There is no drop-in service and the office is not open to the public. Check current telephone opening hours.",
       "url": "https://www.citizensadvice.org.uk/about-us/contact-us/local-citizens-advice/0014K000009EMMuQAO/",
       "phone": "0808 2787893",
@@ -14574,23 +14596,29 @@
         "employment",
         "rights"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-16",
+      "nextReview": "2027-01-13",
       "sourceUrl": "https://www.citizensadvice.org.uk/about-us/contact-us/local-citizens-advice/0014K000009EMMuQAO/",
       "sourceOwner": "Citizens Advice",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-16",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
+          "who",
+          "access",
+          "check",
+          "phone",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "The network and local service confirm Hillingdon residency, the advice number and free advice. The Uxbridge office has no public drop-in. Published phone days differ, so check the local contact page.",
         "evidenceUrls": [
-          "https://www.citizensadvice.org.uk/about-us/contact-us/local-citizens-advice/0014K000009EMMuQAO/"
+          "https://www.citizensadvice.org.uk/about-us/contact-us/local-citizens-advice/0014K000009EMMuQAO/",
+          "https://www.hillingdoncab.org.uk/",
+          "https://www.hillingdoncab.org.uk/contact/"
         ]
       }
     },
@@ -16644,8 +16672,8 @@
       "category": "Money and benefits",
       "description": "Free, confidential advice about money, benefits, debt, housing and other everyday problems.",
       "who": "People in Milton Keynes seeking independent advice.",
-      "access": "Call the advice line or use the website to request email advice, video advice or a local outreach appointment.",
-      "check": "Check appointment arrangements before visiting. The organisation has moved from Acorn House.",
+      "access": "Call the Adviceline or use the website for email advice, video advice or local outreach. The digital drop-in normally runs Tuesday to Thursday, 10am to 3pm.",
+      "check": "For an outreach appointment, check which service covers your address. The team checks where you live before booking. Check arrangements before visiting. Citizens Advice has moved from Acorn House.",
       "url": "https://www.miltonkeynescab.org.uk/",
       "phone": "0808 278 7991",
       "picture": "money",
@@ -16657,23 +16685,27 @@
         "forms",
         "energy"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-16",
+      "nextReview": "2027-01-13",
       "sourceUrl": "https://www.miltonkeynescab.org.uk/",
       "sourceOwner": "Citizens Advice Milton Keynes",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-16",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description",
+          "who",
+          "access",
+          "check",
+          "phone",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "Citizens Advice Milton Keynes confirms free, confidential advice, the phone number, digital options and the move from Acorn House. Local outreach depends on where you live. The linked service guide did not yield readable text.",
         "evidenceUrls": [
-          "https://www.miltonkeynescab.org.uk/"
+          "https://www.miltonkeynescab.org.uk/",
+          "https://www.miltonkeynescab.org.uk/get-advice/outreach-locations/"
         ]
       }
     },
@@ -38160,9 +38192,9 @@
       "name": "Citizens Advice Hounslow",
       "category": "Money and benefits",
       "description": "Ask for help with benefits, debt, housing or employment problems.",
-      "who": "People seeking local advice in Hounslow.",
-      "access": "Call the local Adviceline or check the website for a drop-in session. Drop-ins do not need an appointment.",
-      "check": "Advice is free. Drop-ins see people in arrival order, so check the venue and times first.",
+      "who": "For in-person advice, you must live in the London Borough of Hounslow.",
+      "access": "Call the free Adviceline Monday to Friday, 10am to 4pm, or check the website for drop-ins. You do not need an appointment for a drop-in.",
+      "check": "Advice is free. Drop-in tickets are limited and given out in arrival order. Check the venue and times and try to arrive early.",
       "coverage": "Hounslow borough, including Chiswick and Feltham.",
       "url": "https://hounslowcabs.org.uk/advice/",
       "sourceUrl": "https://hounslowcabs.org.uk/advice/",
@@ -38178,18 +38210,26 @@
         "drop in"
       ],
       "audiences": [],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-16",
+      "nextReview": "2027-01-13",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-16",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "check",
+          "phone",
+          "url",
+          "coverage"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "Citizens Advice Hounslow specifies borough residency for its in-person service. It offers free advice, with limited drop-in tickets at Chiswick and Feltham. No place is guaranteed.",
         "evidenceUrls": [
+          "https://hounslowcabs.org.uk/advice/",
+          "https://hounslowcabs.org.uk/advice/in-person/",
           "https://hounslowcabs.org.uk/about-us/our-service/"
         ]
       }
@@ -38715,20 +38755,26 @@
         "money advice"
       ],
       "audiences": [],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-16",
+      "nextReview": "2027-01-13",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-16",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
-          "url"
+          "who",
+          "access",
+          "check",
+          "url",
+          "coverage"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "Islington People’s Rights confirms free, confidential benefits and debt advice for borough residents. The advice line books appointments in Holloway and at St Luke’s on the published schedule. Outreach arrangements differ.",
         "evidenceUrls": [
-          "https://www.ipradvice.org.uk/services/"
+          "https://www.ipradvice.org.uk/services/",
+          "https://www.ipradvice.org.uk/",
+          "https://www.ipradvice.org.uk/outreach-services/"
         ]
       }
     },
