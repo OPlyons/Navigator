@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "kind": "source_reviews",
+  "sourceDay": "2026-12-16",
+  "applied": [
+    {
+      "id": "camden-financial-support",
+      "checkedOn": "2026-12-16",
+      "fields": [
+        "access"
+      ],
+      "beforeFingerprint": "b73fc040d58863d690ba098e6d21b4aed9e64a331842a62a84436b51a5c60e9e",
+      "afterFingerprint": "37182cfb3f94224e4c0d06336b45c418b78b63c5b80e962f6fbf0a05fa9c87c9"
+    },
+    {
+      "id": "ealing-advice-general",
+      "checkedOn": "2026-12-16",
+      "fields": [
+        "access"
+      ],
+      "beforeFingerprint": "f23dd9d7582e3f501bb81508854f3ba81eb9bc55d3fa5ae14ac4a92d3fc78e74",
+      "afterFingerprint": "105b67c952b4aabf8d8912a7a48955f157674e07274df3df7925be0dabe7a758"
+    },
+    {
+      "id": "ealing-advice-service",
+      "checkedOn": "2026-12-16",
+      "fields": [
+        "access"
+      ],
+      "beforeFingerprint": "fec0f6f5d655b571c032e2b047b5c424dd2c5e09d4ba1a669e73a77e6624484e",
+      "afterFingerprint": "8af98bd1fa1929167f3e95c8d9a73f32cb03e58ca1931b98e716857202403638"
+    },
+    {
+      "id": "ealing-crisis-resilience-fund",
+      "checkedOn": "2026-12-16",
+      "fields": [
+        "access",
+        "check"
+      ],
+      "beforeFingerprint": "8a0c8eef8d7be1ab7b84f46c84022d1b6d5a05a4ce3b9fca55b685fcc3e0d694",
+      "afterFingerprint": "8bee2a24130f0e0ffc2c707387d1a7527ffc088f6a5cf97b739c2ad9121f3c35"
+    },
+    {
+      "id": "hammersmith-fulham-citizens-advice",
+      "checkedOn": "2026-12-16",
+      "fields": [
+        "access",
+        "check"
+      ],
+      "beforeFingerprint": "d749897ed6382e54603f55d543fb9c69ac7a50963fe5e41e1ce456a38f257dfb",
+      "afterFingerprint": "6c5f46f97422fae36bd80599ef5dd1fc2c5955998f95dbf750debac7c7ef74a3"
+    },
+    {
+      "id": "hammersmith-fulham-discovered-858a7d72f566",
+      "checkedOn": "2026-12-16",
+      "fields": [],
+      "beforeFingerprint": "d6016cba9852e19799d4dec78826cdd1c9bea32f27c656e9227e8225788293e4",
+      "afterFingerprint": "d6016cba9852e19799d4dec78826cdd1c9bea32f27c656e9227e8225788293e4"
+    },
+    {
+      "id": "harrow-awrc-welfare-advice",
+      "checkedOn": "2026-12-16",
+      "fields": [
+        "check"
+      ],
+      "beforeFingerprint": "2c33b93f79476383f20a4c75a1511f08fe459cf7528dd5d4cf7a682270c97e25",
+      "afterFingerprint": "434897153b2c8d6eb01269733b041091dbd8446b2cedf219593031f11a75e753"
+    },
+    {
+      "id": "harrow-benefits",
+      "checkedOn": "2026-12-16",
+      "fields": [
+        "access"
+      ],
+      "beforeFingerprint": "6fb144e18ab1d360ae44b099ed66da693ce082a6bf243df51fe802a0120588de",
+      "afterFingerprint": "7f44b3b40aa5ea1d3d1030ce0475c377b20cc4814cbd04cb696fac96f04ca56c"
+    }
+  ],
+  "skipped": []
+}
