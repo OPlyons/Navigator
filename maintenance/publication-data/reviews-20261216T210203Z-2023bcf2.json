@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "kind": "source_reviews",
+  "sourceDay": "2026-12-16",
+  "applied": [
+    {
+      "id": "nhs-low-income",
+      "checkedOn": "2026-12-16",
+      "fields": [
+        "access",
+        "check"
+      ],
+      "beforeFingerprint": "2dbe7a9933be08b62ba89da69e29b56fdf408e52dabbfc668638297f5c08a8a7",
+      "afterFingerprint": "00de2819c48f8219381e62c6035216afb6ed39e8e36bc4bf0d4db4982b6ca958"
+    },
+    {
+      "id": "richmond-upon-thames-citizens-advice",
+      "checkedOn": "2026-12-16",
+      "fields": [
+        "access",
+        "check"
+      ],
+      "beforeFingerprint": "2a3a6bcc5b4237a56e1a94a917f92d243697b676cee4103b9003f30589154509",
+      "afterFingerprint": "00ef257b1a1d1036e49c9a1ecd6154b34931f19d2035d1b96bf15898f9c88389"
+    },
+    {
+      "id": "stepchange",
+      "checkedOn": "2026-12-16",
+      "fields": [
+        "access",
+        "check"
+      ],
+      "beforeFingerprint": "ff1b2639bdbefc750a8e83b72a9b59c5f1357c835922f894fcb28df026dae9b7",
+      "afterFingerprint": "ee6a39faf84aad356a45024882a3cfb188e993c5fa53e89d71f9487e71d8e0a0"
+    },
+    {
+      "id": "surrey-citizens-advice-elmbridge-west",
+      "checkedOn": "2026-12-16",
+      "fields": [],
+      "beforeFingerprint": "7ab3da6a9276ea91c1709da1ec35e3fdb7621812fc42bafdc80c1e2ae644f49d",
+      "afterFingerprint": "7ab3da6a9276ea91c1709da1ec35e3fdb7621812fc42bafdc80c1e2ae644f49d"
+    },
+    {
+      "id": "surrey-citizens-advice-epsom-ewell",
+      "checkedOn": "2026-12-16",
+      "fields": [
+        "access",
+        "check"
+      ],
+      "beforeFingerprint": "c9273fe65a1c2f576118b4ddb1f0b1570b9f3ff46999fc1caff106a887053fec",
+      "afterFingerprint": "201d3e6bad1549abaf640e56870543786b4b9b6e562f810ada5f4bb63429b9ea"
+    },
+    {
+      "id": "surrey-citizens-advice-reigate-banstead",
+      "checkedOn": "2026-12-16",
+      "fields": [
+        "access",
+        "check"
+      ],
+      "beforeFingerprint": "e96f5a3e4d34b3eec7318af441fa68b28b0d2dcf4198294006669b698099b8c3",
+      "afterFingerprint": "051a5711face3a72c3c6b9056a65fd0f39375ae3257df663d270e53304578fc0"
+    },
+    {
+      "id": "surrey-citizens-advice-runnymede-spelthorne",
+      "checkedOn": "2026-12-16",
+      "fields": [
+        "access",
+        "check"
+      ],
+      "beforeFingerprint": "fe3f80ab1dfae150e946653abe3e7bd0e58ed1e205a79ead09ba2fb6a3122503",
+      "afterFingerprint": "3e1bcdc34dece273ff64027dab98c954243a160abc8698cde7c0122ce8e9b153"
+    },
+    {
+      "id": "surrey-citizens-advice-south-west",
+      "checkedOn": "2026-12-16",
+      "fields": [
+        "access",
+        "check"
+      ],
+      "beforeFingerprint": "3a950002a3b4f40a6be3082fd3595e3ae3131450cd8e30e45cb1a4086c64ce6f",
+      "afterFingerprint": "e488480fa62d41e29cd3610898868eafa17aa489917e35b7ed28936f7f35648e"
+    }
+  ],
+  "skipped": []
+}

@@ -19458,23 +19458,28 @@
         "Weybridge",
         "Hersham"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-16",
+      "nextReview": "2027-01-13",
       "sourceUrl": "https://www.citizensadvice.org.uk/about-us/contact-us/local-citizens-advice/0014K000009EMKtQAO/",
       "sourceOwner": "Citizens Advice Elmbridge West",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-16",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description",
+          "who",
+          "access",
+          "check",
+          "phone",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "Citizens Advice Elmbridge West confirms free advice, the helpline, online forms and advance booking. The provider explicitly includes people studying locally; the national listing only mentions living or working there.",
         "evidenceUrls": [
-          "https://www.caew.org.uk/"
+          "https://www.citizensadvice.org.uk/about-us/contact-us/local-citizens-advice/0014K000009EMKtQAO/",
+          "https://www.caew.org.uk/",
+          "https://www.caew.org.uk/how-to-get-help/"
         ]
       }
     },
@@ -19485,8 +19490,8 @@
       "category": "Money and benefits",
       "description": "Free advice on benefits, debt, housing and other everyday problems.",
       "who": "People who live, work or study in Epsom and Ewell.",
-      "access": "Call the advice line or use the website’s How to get advice section.",
-      "check": "Free. Check current drop-in and appointment arrangements before visiting.",
+      "access": "Call the free Adviceline on weekdays, 10am to 4pm. You can leave a voicemail at any time or request a call through the website.",
+      "check": "Advice is free. Drop-ins at the Old Town Hall in Epsom usually run Monday and Tuesday, 10am to 1pm, and Thursday, 10am to 3pm. Closed on bank holidays. Check before travelling.",
       "url": "https://caee.org.uk/get-advice/",
       "phone": "0808 278 7963",
       "picture": "phone",
@@ -19499,23 +19504,28 @@
         "Ewell",
         "advice"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-16",
+      "nextReview": "2027-01-13",
       "sourceUrl": "https://caee.org.uk/get-advice/",
       "sourceOwner": "Citizens Advice Epsom and Ewell",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-16",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description",
+          "who",
+          "access",
+          "check",
+          "phone",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "The local charity confirms free advice for people living, working or studying in Epsom and Ewell, weekday phone hours, voicemail and drop-ins at the Old Town Hall. A callback time is not guaranteed.",
         "evidenceUrls": [
-          "https://caee.org.uk/get-advice/"
+          "https://caee.org.uk/get-advice/",
+          "https://caee.org.uk/",
+          "https://caee.org.uk/get-advice/what-to-expect-when-you-call-us"
         ]
       }
     },
@@ -19526,8 +19536,8 @@
       "category": "Money and benefits",
       "description": "Independent advice to help resolve money, benefits, housing and other practical difficulties.",
       "who": "People in Reigate and Banstead; the team can confirm local coverage.",
-      "access": "Call the local advice line for an initial assessment and, if needed, an appointment.",
-      "check": "Free. Redhill and Banstead have different visiting arrangements; check with the team before travelling.",
+      "access": "Call the free local Adviceline Monday to Friday, 10am to 4pm. An adviser will ask about your situation and may book a longer appointment if needed.",
+      "check": "Advice is free. Drop-ins usually run from 10am to 1pm in Redhill on Mondays and Wednesdays, and in Banstead on Tuesdays, Thursdays and Fridays. Check before travelling.",
       "url": "https://www.carbs.org.uk/get-advice/call-us/",
       "phone": "0808 278 7945",
       "picture": "phone",
@@ -19541,23 +19551,27 @@
         "Redhill",
         "advice"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-16",
+      "nextReview": "2027-01-13",
       "sourceUrl": "https://www.carbs.org.uk/get-advice/call-us/",
       "sourceOwner": "Citizens Advice Reigate and Banstead",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-16",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description",
+          "access",
+          "check",
+          "phone",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "Citizens Advice Reigate and Banstead confirms freephone access, an initial assessment and separate morning drop-ins in Redhill and Banstead. The pages do not establish a precise eligibility boundary.",
         "evidenceUrls": [
-          "https://www.carbs.org.uk/get-advice/call-us/"
+          "https://www.carbs.org.uk/get-advice/call-us/",
+          "https://www.carbs.org.uk/get-advice/visit-us/",
+          "https://www.carbs.org.uk/drop-ins/"
         ]
       }
     },
@@ -19568,8 +19582,8 @@
       "category": "Money and benefits",
       "description": "Free advice on benefits, debt, bills, housing and other practical problems.",
       "who": "People living in Runnymede or Spelthorne.",
-      "access": "Call Surrey Adviceline to speak to an adviser or arrange a telephone appointment. See the website for outreach sessions.",
-      "check": "The Addlestone and Sunbury offices do not offer normal drop-in appointments. Check current outreach dates before travelling.",
+      "access": "Call Surrey Adviceline Monday to Friday, 10am to 4pm, except public holidays. You can speak to an adviser or arrange a phone appointment. For brief in-person advice, check the outreach dates and venues. No booking is needed.",
+      "check": "The Addlestone and Sunbury offices do not offer drop-ins or face-to-face appointments. Check the outreach schedule before travelling.",
       "url": "https://www.citizensadvice.org.uk/local/runnymede-spelthorne/",
       "phone": "0808 250 5706",
       "picture": "phone",
@@ -19584,22 +19598,28 @@
         "Sunbury",
         "advice"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-16",
+      "nextReview": "2027-01-13",
       "sourceUrl": "https://www.citizensadvice.org.uk/local/runnymede-spelthorne/contact-us/0014K000009EMOuQAO/",
       "sourceOwner": "Citizens Advice Runnymede and Spelthorne",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-16",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "who",
+          "access",
+          "check",
+          "phone",
+          "url"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "The provider confirms advice for Runnymede and Spelthorne residents, weekday phone help and outreach without an appointment. The two offices do not offer face-to-face appointments.",
         "evidenceUrls": [
-          "https://www.citizensadvice.org.uk/local/runnymede-spelthorne/contact-us/0014K000009EMOuQAO/"
+          "https://www.citizensadvice.org.uk/local/runnymede-spelthorne/contact-us/0014K000009EMOuQAO/",
+          "https://www.citizensadvice.org.uk/local/runnymede-spelthorne/",
+          "https://www.randscab.org.uk/contact-us/drop-in/"
         ]
       }
     },
@@ -19610,8 +19630,8 @@
       "category": "Money and benefits",
       "description": "Free, confidential advice about benefits, debt, housing, work and other practical problems.",
       "who": "People in south-west Surrey, including the Guildford and Waverley area. Check your postcode with the team.",
-      "access": "Call or use the website to find email advice and local appointment options.",
-      "check": "Check local office and appointment arrangements before travelling. Specialist advice may require a follow-up appointment.",
+      "access": "Call Surrey Adviceline or request information by email on the website. Check the Visit Us page for drop-ins. The Haslemere office has moved to The Link Community Hub on Derby Road.",
+      "check": "Farnham’s 17 December drop-in is cancelled. Drop-ins across South West Surrey pause from 21 December and the local Adviceline closes from 23 December. Both reopen on 4 January. Check the Visit Us page before travelling.",
       "url": "https://casws.org.uk/",
       "phone": "0808 812 7087",
       "picture": "money",
@@ -19624,22 +19644,29 @@
         "Farnham",
         "money"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-16",
+      "nextReview": "2027-01-13",
       "sourceUrl": "https://casws.org.uk/",
       "sourceOwner": "Citizens Advice South West Surrey",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-16",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "check",
+          "phone",
+          "url"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "Citizens Advice South West Surrey confirms phone, email and office routes. Its Visit Us page lists a Farnham cancellation on 17 December and different holiday dates for drop-ins and Adviceline. The notice gives days and months without a year.",
         "evidenceUrls": [
-          "https://casws.org.uk/"
+          "https://casws.org.uk/",
+          "https://casws.org.uk/get-advice/visit-us/",
+          "https://casws.org.uk/get-advice/call-us/"
         ]
       }
     },
@@ -28919,8 +28946,8 @@
       "category": "Money and benefits",
       "description": "Help with some NHS costs, including prescriptions, dental treatment, eye care and qualifying travel.",
       "who": "People on a low income who meet the scheme’s income and savings rules.",
-      "access": "Use the NHSBSA website to check how to apply online or with an HC1 form.",
-      "check": "Eligibility is assessed. Check current rules and what costs an award covers before paying or claiming.",
+      "access": "Use the NHSBSA website to check if you can apply online. If you cannot, post an HC1 form with proof of income. In England you can order the form by post or print it.",
+      "check": "NHSBSA assesses your application. An HC2 certificate gives full help with eligible costs. An HC3 certificate shows how much you need to pay. If you have already paid for treatment, you can apply for a refund when you apply for the scheme.",
       "url": "https://www.nhsbsa.nhs.uk/nhs-low-income-scheme",
       "phone": "",
       "picture": "money",
@@ -28931,23 +28958,28 @@
         "eye care",
         "low income"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-16",
+      "nextReview": "2027-01-13",
       "sourceUrl": "https://www.nhsbsa.nhs.uk/nhs-low-income-scheme",
       "sourceOwner": "NHS Business Services Authority",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-16",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
+          "who",
+          "access",
+          "check",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "NHSBSA confirms income and capital checks, different rules for online applications and the HC1 postal route. An award may provide full or partial help with costs.",
         "evidenceUrls": [
-          "https://www.nhsbsa.nhs.uk/nhs-low-income-scheme"
+          "https://www.nhsbsa.nhs.uk/nhs-low-income-scheme",
+          "https://www.nhsbsa.nhs.uk/nhs-low-income-scheme/if-you-cannot-apply-online-nhs-low-income-scheme",
+          "https://www.nhsbsa.nhs.uk/nhs-low-income-scheme/hc2-certificates-full-help-health-costs"
         ]
       }
     },
@@ -30319,8 +30351,8 @@
       "category": "Money and benefits",
       "description": "Free debt advice and help to understand options for dealing with money you owe.",
       "who": "People who need help with personal debt in the UK.",
-      "access": "Start online debt advice or telephone the charity.",
-      "check": "Advice is free and confidential. Check current telephone hours and the eligibility rules for any suggested debt option.",
+      "access": "Start online at any time or call Monday to Friday, 8am to 8pm, or Saturday, 9am to 2pm. The Contact Us page offers a British Sign Language video interpreter during opening hours.",
+      "check": "Debt advice is free and confidential. If you’re self-employed, StepChange recommends Business Debtline in England, Wales and Scotland, or Advice NI in Northern Ireland. Check which options fit your circumstances.",
       "url": "https://www.stepchange.org/",
       "phone": "0800 1381111",
       "picture": "money",
@@ -30330,8 +30362,8 @@
         "budgeting",
         "bills"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-16",
+      "nextReview": "2027-01-13",
       "sourceUrl": "https://www.stepchange.org/",
       "sourceOwner": "StepChange Debt Charity",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -30343,16 +30375,23 @@
       ],
       "national": true,
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-16",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
-          "url"
+          "who",
+          "access",
+          "check",
+          "phone",
+          "url",
+          "coverage"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "StepChange confirms free online and phone debt advice, a British Sign Language video service and specialist routes for self-employed people. UK-wide coverage is described in indexed charity guidance, not confirmed for every solution.",
         "evidenceUrls": [
-          "https://www.stepchange.org/"
+          "https://www.stepchange.org/",
+          "https://www.stepchange.org/contact-us.aspx",
+          "https://www.stepchange.org/how-we-help/debt-advice/DebthelpguidePlymo.aspx"
         ]
       }
     },
@@ -38241,8 +38280,8 @@
       "category": "Money and benefits",
       "description": "Get advice on topics such as debt, money and energy bills.",
       "who": "People who live, work or study in the London Borough of Richmond upon Thames.",
-      "access": "Use the online enquiry form to ask for help. The Get Advice page also lists phone and in-person routes.",
-      "check": "Advice is free. The team can arrange a call or appointment if needed.",
+      "access": "Use the online enquiry form to request a call or appointment. The Adviceline closes at 1pm on 23 December 2026 and reopens at 10am on 4 January 2027. Emails sent over the break will be answered after reopening.",
+      "check": "Advice is free. Check the Visit Us page for each venue’s holiday dates. There is no Hampton Hill drop-in on 13 January 2027. From 20 January it moves to York House Annex, Twickenham, on Wednesdays from 10am to noon.",
       "coverage": "London Borough of Richmond upon Thames.",
       "url": "https://www.citizensadvicerichmond.org/get-advice/",
       "sourceUrl": "https://www.citizensadvicerichmond.org/get-advice/",
@@ -38257,20 +38296,26 @@
         "advice"
       ],
       "audiences": [],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-16",
+      "nextReview": "2027-01-13",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-16",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
-          "url"
+          "who",
+          "access",
+          "check",
+          "url",
+          "coverage"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "Citizens Advice Richmond confirms free advice for people who live, work or study in the borough. Its Christmas notice gives separate dates for the Adviceline and local drop-ins, including a January change for Hampton Hill.",
         "evidenceUrls": [
-          "https://www.citizensadvicerichmond.org/get-advice/"
+          "https://www.citizensadvicerichmond.org/get-advice/",
+          "https://www.citizensadvicerichmond.org/get-advice/visit-us/",
+          "https://www.citizensadvicerichmond.org/get-advice/call-for-advice/"
         ]
       }
     },
