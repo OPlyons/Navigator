@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "kind": "source_reviews",
+  "sourceDay": "2026-12-16",
+  "applied": [
+    {
+      "id": "surrey-epsom-ewell-foodbank",
+      "checkedOn": "2026-12-16",
+      "fields": [
+        "access"
+      ],
+      "beforeFingerprint": "72f94c80c3fc2d032ac84b78948ab6ee033c42b2398142b99b89ec91f4dd2903",
+      "afterFingerprint": "17cf05442ddc0fd326a405012ed4a7282cd145f17269e47c8445d80fd7ebbcd5"
+    },
+    {
+      "id": "surrey-woking-foodbank",
+      "checkedOn": "2026-12-16",
+      "fields": [],
+      "beforeFingerprint": "739bf3787cf3bb12cf06b4490fd5589c3fced819cfba23b15fc875097542e33d",
+      "afterFingerprint": "739bf3787cf3bb12cf06b4490fd5589c3fced819cfba23b15fc875097542e33d"
+    },
+    {
+      "id": "westminster-abbey-centre-pantry",
+      "checkedOn": "2026-12-16",
+      "fields": [
+        "description"
+      ],
+      "beforeFingerprint": "c487eb8dda15f1d1b864455ba02276dad270b8d72f2f82008a17bf96a98e06a3",
+      "afterFingerprint": "aa9dd463f128c82c64a067479ee020f66575b25d2ee070c34710cf94daf617a3"
+    },
+    {
+      "id": "westminster-north-paddington-foodbank",
+      "checkedOn": "2026-12-16",
+      "fields": [],
+      "beforeFingerprint": "55cb23fc4a881ce5c91f10010c3fa62387e4ea4ad7261883bc4ff0595ac619ea",
+      "afterFingerprint": "55cb23fc4a881ce5c91f10010c3fa62387e4ea4ad7261883bc4ff0595ac619ea"
+    },
+    {
+      "id": "wider-foodbank-how-to",
+      "checkedOn": "2026-12-16",
+      "fields": [
+        "check"
+      ],
+      "beforeFingerprint": "678d3a01281ddd051e753100618ca1b127c7be18c5f00b80df942b1c7ea09ba7",
+      "afterFingerprint": "baf7191f7bd20a76671137b27c5d1bc324a9750bd95adf0b21017d5ca88eb788"
+    },
+    {
+      "id": "wider-national-databank",
+      "checkedOn": "2026-12-16",
+      "fields": [
+        "access"
+      ],
+      "beforeFingerprint": "e95cd728e353683b74327049e6c3c2e0d150d4b80bb737c65b0934bcdd4da57d",
+      "afterFingerprint": "127b3508306c14b8f6f202b461f52208dcecb62f532a382b7c6a206661e53da6"
+    },
+    {
+      "id": "wider-reuse-household-essentials",
+      "checkedOn": "2026-12-16",
+      "fields": [],
+      "beforeFingerprint": "af04fb1d28df972a82e4127a3b52ad04595d875287273825d2c179dc7fb5b4e6",
+      "afterFingerprint": "af04fb1d28df972a82e4127a3b52ad04595d875287273825d2c179dc7fb5b4e6"
+    },
+    {
+      "id": "advice",
+      "checkedOn": "2026-12-16",
+      "fields": [
+        "access"
+      ],
+      "beforeFingerprint": "62465182385f11c72ac56fd7983a1ad983a750a5481d0a009b8b0a56b749a452",
+      "afterFingerprint": "9ed054f0b10e2a19d4361b81ebb161ef831f7dad6692b4a57495fa2264fe1d0a"
+    }
+  ],
+  "skipped": []
+}
