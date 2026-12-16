@@ -1463,15 +1463,38 @@
         }
       ],
       "sourceUrls": [
-        "https://www.taxicard.london/"
+        "https://www.taxicard.london/",
+        "https://www.taxicard.london/apply/am-i-eligible",
+        "https://www.taxicard.london/about-card/costs"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-16",
+      "nextEligibleCheck": "2027-01-06",
+      "dueOn": "2027-01-13",
+      "lastAttempt": "2026-12-16",
+      "lastOutcome": "source_confirmed",
+      "evidence": "London Taxicard describes subsidised taxi and private hire journeys. It links to applications, borough criteria and a fare guide with a distance-based maximum quote.",
+      "attempts": [
+        {
+          "day": "2026-12-16",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://www.taxicard.london/",
+            "https://www.taxicard.london/apply/am-i-eligible",
+            "https://www.taxicard.london/about-card/costs"
+          ],
+          "evidence": "London Taxicard describes subsidised taxi and private hire journeys. It links to applications, borough criteria and a fare guide with a distance-based maximum quote.",
+          "finding": {
+            "field": "description",
+            "currentValue": "Read about the scheme, check your borough’s criteria and find how to apply.",
+            "proposedValue": "Taxicard helps with the cost of black taxis and minicabs when other transport is difficult to use. Check your borough’s eligibility rules, how to apply and what you’ll pay for a journey.",
+            "sourceUrls": [
+              "https://www.taxicard.london/",
+              "https://www.taxicard.london/apply/am-i-eligible",
+              "https://www.taxicard.london/about-card/costs"
+            ]
+          }
+        }
+      ]
     },
     "4pWgVZLl": {
       "title": "The Autistic Brain",
@@ -1487,13 +1510,30 @@
       "sourceUrls": [
         "https://www.penguin.co.uk/books/420484/the-autistic-brain-by-panek-temple-grandin-and-richard/9781473501850"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-16",
+      "nextEligibleCheck": "2027-01-06",
+      "dueOn": "2027-01-13",
+      "lastAttempt": "2026-12-16",
+      "lastOutcome": "source_confirmed",
+      "evidence": "Penguin credits Temple Grandin and Richard Panek. The publisher describes Grandin’s lived experience of autism alongside research and individual strengths.",
+      "attempts": [
+        {
+          "day": "2026-12-16",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://www.penguin.co.uk/books/420484/the-autistic-brain-by-panek-temple-grandin-and-richard/9781473501850"
+          ],
+          "evidence": "Penguin credits Temple Grandin and Richard Panek. The publisher describes Grandin’s lived experience of autism alongside research and individual strengths.",
+          "finding": {
+            "field": "description",
+            "currentValue": "Temple Grandin’s book explores ways of thinking and sensory experiences.",
+            "proposedValue": "Temple Grandin and Richard Panek explore autism through research and Grandin’s own experiences, with a focus on individual strengths.",
+            "sourceUrls": [
+              "https://www.penguin.co.uk/books/420484/the-autistic-brain-by-panek-temple-grandin-and-richard/9781473501850"
+            ]
+          }
+        }
+      ]
     },
     "56MBTfna": {
       "title": "Headstuff ADHD Therapy",
@@ -1507,15 +1547,35 @@
         }
       ],
       "sourceUrls": [
-        "https://www.headstuffadhdtherapy.co.uk/"
+        "https://www.headstuffadhdtherapy.co.uk/",
+        "https://www.headstuffadhdtherapy.co.uk/contact-us/"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-16",
+      "nextEligibleCheck": "2027-01-06",
+      "dueOn": "2027-01-13",
+      "lastAttempt": "2026-12-16",
+      "lastOutcome": "source_confirmed",
+      "evidence": "The provider offers ADHD counselling and coaching. Its fees page describes online and telephone sessions, some in-person options and a starting fee of £75 an hour for adult ADHD counselling or coaching. No availability was established.",
+      "attempts": [
+        {
+          "day": "2026-12-16",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://www.headstuffadhdtherapy.co.uk/",
+            "https://www.headstuffadhdtherapy.co.uk/contact-us/"
+          ],
+          "evidence": "The provider offers ADHD counselling and coaching. Its fees page describes online and telephone sessions, some in-person options and a starting fee of £75 an hour for adult ADHD counselling or coaching. No availability was established.",
+          "finding": {
+            "field": "description",
+            "currentValue": "Information about an independent ADHD therapy service. Check practitioner details and fees.",
+            "proposedValue": "Private ADHD counselling and coaching by phone or online. Some practitioners also offer in-person sessions. Check fees and practitioner details before booking.",
+            "sourceUrls": [
+              "https://www.headstuffadhdtherapy.co.uk/",
+              "https://www.headstuffadhdtherapy.co.uk/contact-us/"
+            ]
+          }
+        }
+      ]
     },
     "5mJjPpkk": {
       "title": "DASH in Hillingdon",
@@ -7473,12 +7533,12 @@
     "asOf": "2026-12-16",
     "total": 293,
     "sourceChecksOverdue": 0,
-    "eligibleRemaining": 266,
+    "eligibleRemaining": 263,
     "firstDueOn": "2026-12-22",
-    "remainingDueByFirstDeadline": 267,
-    "remainingCapacityByFirstDeadline": 117,
+    "remainingDueByFirstDeadline": 264,
+    "remainingCapacityByFirstDeadline": 114,
     "minimumShortfallByFirstDeadline": 150,
     "capacitySufficient": false,
-    "note": "292 resources shared the 24 November baseline. Of 27 attempts since 15 December, 25 were confirmed. The unverified Ealing group is due for retry on 19 December. Further failures may reduce coverage."
+    "note": "292 resources shared the 24 November baseline. Of 30 attempts since 15 December, 28 were confirmed. The unverified Ealing group is due for retry on 19 December. Further failures may reduce coverage."
   }
 }
