@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "kind": "source_reviews",
+  "sourceDay": "2026-12-16",
+  "applied": [
+    {
+      "id": "barnet-citizens-advice",
+      "checkedOn": "2026-12-16",
+      "fields": [
+        "access"
+      ],
+      "beforeFingerprint": "1d3a5bad2422b189f0029578acbf80ef9aede1b6fb891caefc8307f541309775",
+      "afterFingerprint": "2d4e78d5105e94b85d7fbe884b3319570dca3e0e2205177847da3a2ef2a835a1"
+    },
+    {
+      "id": "brent-awrc-welfare-advice",
+      "checkedOn": "2026-12-16",
+      "fields": [
+        "check"
+      ],
+      "beforeFingerprint": "5003ae254505b73134cdb9cf1c3e28fc6bce18cdfdb3ff5de851c98647774315",
+      "afterFingerprint": "f902294b0c250b5973a795de464c3075cd2efc3b7473950bd64a92bf563437cd"
+    },
+    {
+      "id": "brent-benefits",
+      "checkedOn": "2026-12-16",
+      "fields": [],
+      "beforeFingerprint": "92d551ea0333a51a051d1e13a1500190a0bae691d485eb31a1fb8efe30b7eccb",
+      "afterFingerprint": "92d551ea0333a51a051d1e13a1500190a0bae691d485eb31a1fb8efe30b7eccb"
+    },
+    {
+      "id": "brent-citizens-advice",
+      "checkedOn": "2026-12-16",
+      "fields": [
+        "access"
+      ],
+      "beforeFingerprint": "b14c2ae5a4803419429769a1f0f303ff7217913cb9aed2c821286f6c83065df9",
+      "afterFingerprint": "47a45533d5ae69f8af6f81c33725f67c83aa5126e4b8becc93174e1a7361b0da"
+    },
+    {
+      "id": "brent-crisis-fund",
+      "checkedOn": "2026-12-16",
+      "fields": [
+        "who",
+        "access"
+      ],
+      "beforeFingerprint": "7549048dce2765c07a94054b9dfb0f6e0286c3f0e3dde3a27d06917679850a50",
+      "afterFingerprint": "7037c37b8579baa9d4d1547d19afa2779c2294a2f0f05b0cbd861a79bb91f585"
+    },
+    {
+      "id": "brent-sufra-advice",
+      "checkedOn": "2026-12-16",
+      "fields": [
+        "access"
+      ],
+      "beforeFingerprint": "01140f6753530322f2339a3c3770ca32a08096ea4af6af6731ba4c730b1d09f6",
+      "afterFingerprint": "149199d1838a71eb91262f268a65d39100affdba1b206984e88a07501fc27cbd"
+    },
+    {
+      "id": "camden-age-uk-advice",
+      "checkedOn": "2026-12-16",
+      "fields": [
+        "access",
+        "check"
+      ],
+      "beforeFingerprint": "78ccb75a06afc2a4387aee023aaed83e68edbd3eb06a06d6e931a3bdba4b642c",
+      "afterFingerprint": "7190f3d923df6d00033260d7628f9aa7c7a095d62658d6d0ee860698ed988a01"
+    },
+    {
+      "id": "camden-citizens-advice",
+      "checkedOn": "2026-12-16",
+      "fields": [],
+      "beforeFingerprint": "478659ea06d1a7e5ab91bdc0689f3243e4d68fa2c3504cb943b175f4504f8ab4",
+      "afterFingerprint": "478659ea06d1a7e5ab91bdc0689f3243e4d68fa2c3504cb943b175f4504f8ab4"
+    }
+  ],
+  "skipped": []
+}

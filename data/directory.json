@@ -342,7 +342,7 @@
       "description": "Bilingual advice about benefits, forms, housing and employment options.",
       "who": "Women living in Brent or Harrow.",
       "access": "Email info@awrc.org.uk or phone the welfare-advice line to request an appointment.",
-      "check": "The provider lists free one-to-one advice by appointment. Check the advice-line opening time and language or access needs.",
+      "check": "Free one-to-one advice by appointment. The welfare advice line is open on Wednesdays, 1pm to 4pm. Ask about language or access needs when booking.",
       "url": "https://www.awrc.org.uk/services/do-you-need-welfare-advice",
       "phone": "020 8838 3462",
       "picture": "people",
@@ -360,19 +360,24 @@
         "women",
         "culture-faith"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-16",
+      "nextReview": "2027-01-13",
       "sourceUrl": "https://www.awrc.org.uk/services/do-you-need-welfare-advice",
       "sourceOwner": "Asian Women’s Resource Centre",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-16",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "check",
+          "phone",
+          "url"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "The Asian Women’s Resource Centre confirms free bilingual welfare advice for women in Brent or Harrow. Individual advice is by appointment and the welfare line runs on Wednesday afternoons. A particular language or appointment cannot be guaranteed.",
         "evidenceUrls": [
           "https://www.awrc.org.uk/services/do-you-need-welfare-advice"
         ]
@@ -598,22 +603,27 @@
         "energy",
         "cost of living"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-16",
+      "nextReview": "2027-01-13",
       "sourceUrl": "https://www.brent.gov.uk/benefits-and-money-advice",
       "sourceOwner": "Brent Council",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-16",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "check",
+          "url"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "Brent Council lists help with rent, Council Tax, benefits and essential bills. Its Housing Benefit guidance confirms that Brent Hubs can help with council forms. Eligibility and evidence depend on the scheme.",
         "evidenceUrls": [
-          "https://www.brent.gov.uk/benefits-and-money-advice"
+          "https://www.brent.gov.uk/benefits-and-money-advice",
+          "https://www.brent.gov.uk/benefits-and-money-advice/housing-benefits"
         ]
       }
     },
@@ -1317,8 +1327,8 @@
       "name": "Brent Resident Support Fund — crisis payment",
       "category": "Money and benefits",
       "description": "Help with essential costs during financial difficulty or an unexpected emergency.",
-      "who": "Brent residents aged 18+ meeting the fund’s savings and other eligibility rules.",
-      "access": "Apply online; Brent Hubs can help with the form.",
+      "who": "Brent residents aged 18 or over with less than £6,000 in savings who need help with everyday essentials. Other conditions apply, including rules about which costs the fund covers.",
+      "access": "Apply online. Brent Hubs can help with the form. Include the last two months of statements for all bank accounts, including digital accounts, linked budgeting pots and your partner’s accounts if you have a partner. The council rejects applications without bank statements. It also asks for your tenancy agreement and your latest utility bill if applicable.",
       "check": "You need to provide evidence. One application per rolling 12 months, even if declined. For couples, an application by either partner counts towards this limit; it does not apply to other adult household members. Awards are discretionary.",
       "url": "https://www.brent.gov.uk/benefits-and-money-advice/resident-support-fund",
       "phone": "020 8937 1800",
@@ -1331,20 +1341,25 @@
         "financial hardship",
         "white goods"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-16",
+      "nextReview": "2027-01-13",
       "sourceUrl": "https://www.brent.gov.uk/benefits-and-money-advice/resident-support-fund",
       "sourceOwner": "Brent Council",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-16",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "check",
+          "phone",
+          "url"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "Brent Council confirms the savings threshold, the rolling 12-month limit for couples and individuals, and mandatory bank statements. Applications are online and Brent Hubs can help. Awards are discretionary and other conditions apply.",
         "evidenceUrls": [
           "https://www.brent.gov.uk/benefits-and-money-advice/resident-support-fund"
         ]
@@ -1564,7 +1579,7 @@
       "category": "Money and benefits",
       "description": "Independent advice to help with money, benefits and other practical difficulties.",
       "who": "People who live in Brent.",
-      "access": "Call the local information and guidance line or check online and face-to-face options.",
+      "access": "Call the local information and guidance line or request advice online. The form may close when demand is high. For face-to-face guidance, check the days and locations of Brent Hubs before visiting.",
       "check": "Free. Local phone advice: Monday, Tuesday, Thursday and Friday, 10am–4pm.",
       "url": "https://www.citizensadvicebrent.org.uk/get-advice/call-our-helplines/",
       "phone": "020 8438 1249",
@@ -1577,22 +1592,29 @@
         "advice",
         "Universal Credit"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-16",
+      "nextReview": "2027-01-13",
       "sourceUrl": "https://www.citizensadvicebrent.org.uk/get-advice/call-our-helplines/",
       "sourceOwner": "Citizens Advice Brent",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-16",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "check",
+          "phone",
+          "url"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "Citizens Advice Brent confirms the residents’ guidance line, number and four opening days. Online requests may pause during high demand. General guidance at Brent Hubs uses a queue. Charges for every advice route were not independently confirmed.",
         "evidenceUrls": [
-          "https://www.citizensadvicebrent.org.uk/get-advice/call-our-helplines/"
+          "https://www.citizensadvicebrent.org.uk/get-advice/call-our-helplines/",
+          "https://www.citizensadvicebrent.org.uk/get-advice/make-an-online-enquiry/",
+          "https://www.citizensadvicebrent.org.uk/get-advice/brent-hubs-general-infomation-service/"
         ]
       }
     },
@@ -2334,7 +2356,7 @@
       "category": "Money and benefits",
       "description": "Help with benefit forms, housing problems, bills and other practical issues.",
       "who": "Sufra Food Bank guests; this advice service has its own access arrangements.",
-      "access": "Call the advice triage line to request an appointment. See the website for the current call times.",
+      "access": "Call the free advice triage line on Monday or Wednesday, 10am to 1pm. A volunteer will ask about your situation and can book an in-person appointment for the next day if one is available. If the week is full, call again the following week.",
       "check": "Free for Food Bank guests. Appointments depend on availability; this is not a general walk-in advice service.",
       "url": "https://www.sufra-nwlondon.org.uk/our-services/advice-service/",
       "phone": "020 3884 1946",
@@ -2348,21 +2370,25 @@
         "advice",
         "foodbank"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-16",
+      "nextReview": "2027-01-13",
       "sourceUrl": "https://www.sufra-nwlondon.org.uk/our-services/advice-service/",
       "sourceOwner": "Sufra NW London",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-16",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
+          "who",
+          "access",
+          "check",
+          "phone",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "Sufra confirms that the free advice service is for its Food Bank guests. The triage line opens Monday and Wednesday mornings. Face-to-face appointments are subject to availability. Holiday arrangements were not confirmed.",
         "evidenceUrls": [
           "https://www.sufra-nwlondon.org.uk/our-services/advice-service/"
         ]
@@ -11058,8 +11084,8 @@
       "category": "Money and benefits",
       "description": "Independent advice for older people on benefits, money, housing and getting support.",
       "who": "Older people in Camden; ask about any service-specific criteria.",
-      "access": "Call the advice team or use Age UK Camden’s contact information.",
-      "check": "Check appointment arrangements and the documents that may help with your question.",
+      "access": "Call the advice team or visit Henderson Court, 102 Fitzjohn’s Avenue, NW3 6NS, to book a phone or face-to-face appointment. If you cannot leave home, ask about a home visit.",
+      "check": "Advice is free. Check appointment arrangements and ask which documents would help with your question.",
       "url": "https://www.ageuk.org.uk/camden/",
       "phone": "020 7837 3777",
       "picture": "money",
@@ -11069,8 +11095,8 @@
         "housing",
         "advice"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-16",
+      "nextReview": "2027-01-13",
       "sourceUrl": "https://www.ageuk.org.uk/camden/",
       "sourceOwner": "Age UK Camden",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -11078,15 +11104,20 @@
         "older"
       ],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-16",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "access",
+          "check",
+          "phone",
+          "url"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "Age UK Camden confirms free independent advice on benefits, money, housing and care. The advice team takes appointment requests at Henderson Court and by phone, and offers home visits to people who cannot leave home. A precise age threshold and holiday hours were not confirmed.",
         "evidenceUrls": [
-          "https://www.ageuk.org.uk/camden/"
+          "https://www.ageuk.org.uk/camden/",
+          "https://www.ageuk.org.uk/camden/our-services/information-advice-0edb3c91-563b-ed11-97b0-0003ff4b081d/"
         ]
       }
     },
@@ -11944,22 +11975,28 @@
         "employment",
         "advice"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-16",
+      "nextReview": "2027-01-13",
       "sourceUrl": "https://www.camdencabservice.org.uk/",
       "sourceOwner": "Citizens Advice Camden",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-16",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "check",
+          "phone",
+          "url"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "Citizens Advice Camden confirms free, confidential advice for residents, the weekday freephone hours and the published December holiday notice. Its homepage links to callbacks. Older indexed text describes the process, but the live form and response time could not be verified.",
         "evidenceUrls": [
-          "https://www.camdencabservice.org.uk/"
+          "https://www.camdencabservice.org.uk/",
+          "https://www.camdencabservice.org.uk/get-advice/request-a-callback/"
         ]
       },
       "serviceNotice": {
@@ -37570,7 +37607,7 @@
       "category": "Money and benefits",
       "description": "Free advice on benefits, debt, housing and problems at work.",
       "who": "People who live, work or study in Barnet.",
-      "access": "Call the advice line, or use the email advice form yourself. The form cannot accept requests sent for someone else.",
+      "access": "Call free Monday to Friday, 10am to 3.30pm. You can also use the email advice form for your own problem. The form cannot accept requests on someone else’s behalf.",
       "check": "In-person advice needs an appointment. The email service cannot deal with urgent deadlines.",
       "coverage": "Barnet.",
       "url": "https://barnetcab.org.uk/get-advice/",
@@ -37587,20 +37624,27 @@
       ],
       "audiences": [],
       "sourceUrl": "https://barnetcab.org.uk/get-advice/",
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-16",
+      "nextReview": "2027-01-13",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-16",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
-          "url"
+          "who",
+          "access",
+          "check",
+          "phone",
+          "url",
+          "coverage"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "Citizens Advice Barnet confirms free weekday advice, the phone number and appointment-only visits. Its email form is for people who live, work or study in Barnet to use for their own issues. The team cannot handle urgent deadlines by email.",
         "evidenceUrls": [
-          "https://barnetcab.org.uk/get-advice/"
+          "https://barnetcab.org.uk/get-advice/",
+          "https://barnetcab.org.uk/get-advice/email-us/",
+          "https://barnetcab.org.uk/get-advice/call-us/"
         ]
       }
     },
