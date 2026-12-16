@@ -713,6 +713,378 @@
       "failureReason": "The general contact route is confirmed, but Sangam’s description of planned legal advice does not establish whether it is available now or how to book. Retain the previous source date.",
       "kind": "retry",
       "fingerprint": "445d72549c96f85614d6a2b14670c881560d21ec01fff5bdcadadb3d52d14bae"
+    },
+    {
+      "id": "barnet-citizens-advice",
+      "status": "changes_found",
+      "summary": "Citizens Advice Barnet confirms free weekday advice, the phone number and appointment-only visits. Its email form is for people who live, work or study in Barnet to use for their own issues. The team cannot handle urgent deadlines by email.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://barnetcab.org.uk/get-advice/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The advice page describes free independent help, including debt, work and benefits, and says visits require appointments."
+        },
+        {
+          "url": "https://barnetcab.org.uk/get-advice/email-us/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Email is for people living, working or studying in Barnet. The team aims to reply within seven working days but cannot handle urgent deadlines or third-party requests on that form."
+        },
+        {
+          "url": "https://barnetcab.org.uk/get-advice/call-us/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The freephone service operates Monday to Friday, 10am to 3.30pm. An initial assessment can lead to a telephone or in-person appointment."
+        }
+      ],
+      "findings": [
+        {
+          "field": "access",
+          "currentValue": "Call the advice line, or use the email advice form yourself. The form cannot accept requests sent for someone else.",
+          "proposedValue": "Call free Monday to Friday, 10am to 3.30pm. You can also use the email advice form for your own problem. The form cannot accept requests on someone else’s behalf.",
+          "reason": "Give the hours when the freephone team can be reached and retain the form restriction.",
+          "sourceUrl": "https://barnetcab.org.uk/get-advice/",
+          "evidence": "The Get Advice page confirms the freephone hours and links the email route. The email page limits the form to the person seeking help.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "1d3a5bad2422b189f0029578acbf80ef9aede1b6fb891caefc8307f541309775"
+    },
+    {
+      "id": "brent-awrc-welfare-advice",
+      "status": "changes_found",
+      "summary": "The Asian Women’s Resource Centre confirms free bilingual welfare advice for women in Brent or Harrow. Individual advice is by appointment and the welfare line runs on Wednesday afternoons. A particular language or appointment cannot be guaranteed.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.awrc.org.uk/services/do-you-need-welfare-advice",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The welfare service covers benefit forms, housing and employment options. The page gives an enquiry email, the dedicated line and Wednesday hours, distinct from general opening times."
+        }
+      ],
+      "findings": [
+        {
+          "field": "check",
+          "currentValue": "The provider lists free one-to-one advice by appointment. Check the advice-line opening time and language or access needs.",
+          "proposedValue": "Free one-to-one advice by appointment. The welfare advice line is open on Wednesdays, 1pm to 4pm. Ask about language or access needs when booking.",
+          "reason": "Distinguish the welfare line from the centre’s longer general opening hours.",
+          "sourceUrl": "https://www.awrc.org.uk/services/do-you-need-welfare-advice",
+          "evidence": "The welfare service page states that advice is free, one-to-one sessions require an appointment and telephone advice runs on Wednesdays from 1pm to 4pm.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "5003ae254505b73134cdb9cf1c3e28fc6bce18cdfdb3ff5de851c98647774315"
+    },
+    {
+      "id": "brent-benefits",
+      "status": "no_change_found",
+      "summary": "Brent Council lists help with rent, Council Tax, benefits and essential bills. Its Housing Benefit guidance confirms that Brent Hubs can help with council forms. Eligibility and evidence depend on the scheme.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.brent.gov.uk/benefits-and-money-advice",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "The council links to claims and support schemes for residents, including rent, Council Tax and urgent essential costs."
+        },
+        {
+          "url": "https://www.brent.gov.uk/benefits-and-money-advice/housing-benefits",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "The Housing Benefit page sets out scheme-specific criteria, evidence and help from local Hubs with council forms."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "92d551ea0333a51a051d1e13a1500190a0bae691d485eb31a1fb8efe30b7eccb"
+    },
+    {
+      "id": "brent-citizens-advice",
+      "status": "changes_found",
+      "summary": "Citizens Advice Brent confirms the residents’ guidance line, number and four opening days. Online requests may pause during high demand. General guidance at Brent Hubs uses a queue. Charges for every advice route were not independently confirmed.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.citizensadvicebrent.org.uk/get-advice/call-our-helplines/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The local line is for Brent residents on Monday, Tuesday, Thursday and Friday from 10am to 4pm. The page also lists debt and Universal Credit advice routes."
+        },
+        {
+          "url": "https://www.citizensadvicebrent.org.uk/get-advice/make-an-online-enquiry/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The provider warns the online request form can be disabled at busy times. Its separate Willesden reception is restricted and does not provide same-day appointments."
+        },
+        {
+          "url": "https://www.citizensadvicebrent.org.uk/get-advice/brent-hubs-general-infomation-service/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The provider lists Brent Hub venues and days and says people are seen in order of arrival."
+        }
+      ],
+      "findings": [
+        {
+          "field": "access",
+          "currentValue": "Call the local information and guidance line or check online and face-to-face options.",
+          "proposedValue": "Call the local information and guidance line or request advice online. The form may close when demand is high. For face-to-face guidance, check the days and locations of Brent Hubs before visiting.",
+          "reason": "Give a practical alternative when the online request form is unavailable.",
+          "sourceUrl": "https://www.citizensadvicebrent.org.uk/get-advice/make-an-online-enquiry/",
+          "evidence": "Citizens Advice Brent warns that the request form may be disabled during high demand. Its guidance page lists a separate face-to-face service at Brent Hubs.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "b14c2ae5a4803419429769a1f0f303ff7217913cb9aed2c821286f6c83065df9"
+    },
+    {
+      "id": "brent-crisis-fund",
+      "status": "changes_found",
+      "summary": "Brent Council confirms the savings threshold, the rolling 12-month limit for couples and individuals, and mandatory bank statements. Applications are online and Brent Hubs can help. Awards are discretionary and other conditions apply.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.brent.gov.uk/benefits-and-money-advice/resident-support-fund",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "The fund covers specified essential costs for Brent residents aged 18 or over with less than £6,000 in savings. The council requires bank statements with the application, lists other documents and gives its contact number."
+        }
+      ],
+      "findings": [
+        {
+          "field": "who",
+          "currentValue": "Brent residents aged 18+ meeting the fund’s savings and other eligibility rules.",
+          "proposedValue": "Brent residents aged 18 or over with less than £6,000 in savings who need help with everyday essentials. Other conditions apply, including rules about which costs the fund covers.",
+          "reason": "State the published savings threshold without suggesting it guarantees an award.",
+          "sourceUrl": "https://www.brent.gov.uk/benefits-and-money-advice/resident-support-fund",
+          "evidence": "Under “Who can apply”, Brent Council requires residence in Brent, age 18 or over, savings below £6,000 and a need for help with everyday costs. It lists other conditions and exclusions.",
+          "priority": "normal"
+        },
+        {
+          "field": "access",
+          "currentValue": "Apply online; Brent Hubs can help with the form.",
+          "proposedValue": "Apply online. Brent Hubs can help with the form. Include the last two months of statements for all bank accounts, including digital accounts, linked budgeting pots and your partner’s accounts if you have a partner. The council rejects applications without bank statements. It also asks for your tenancy agreement and your latest utility bill if applicable.",
+          "reason": "Prevent rejection for missing statements. The council’s application limit applies even after a refusal.",
+          "sourceUrl": "https://www.brent.gov.uk/benefits-and-money-advice/resident-support-fund",
+          "evidence": "Brent’s “Before you start” section requires two months of statements for all accounts, including digital accounts, linked budgeting tools and partner accounts. It explicitly warns of rejection without statements and lists a tenancy agreement and the most recent utility bill where applicable. The council confirms Hub assistance.",
+          "priority": "urgent"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "7549048dce2765c07a94054b9dfb0f6e0286c3f0e3dde3a27d06917679850a50"
+    },
+    {
+      "id": "brent-sufra-advice",
+      "status": "changes_found",
+      "summary": "Sufra confirms that the free advice service is for its Food Bank guests. The triage line opens Monday and Wednesday mornings. Face-to-face appointments are subject to availability. Holiday arrangements were not confirmed.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.sufra-nwlondon.org.uk/our-services/advice-service/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The provider lists help with benefits, housing and bills. Guests can call the free triage line on Mondays and Wednesdays from 10am to 1pm to ask about appointments on Tuesdays or Thursdays."
+        },
+        {
+          "url": "https://www.sufra-nwlondon.org.uk/our-services/advice-service/",
+          "ownerType": "provider",
+          "retrieval": "official_indexed",
+          "note": "Indexed service text repeats the normal triage hours but does not establish a separate holiday timetable."
+        }
+      ],
+      "findings": [
+        {
+          "field": "access",
+          "currentValue": "Call the advice triage line to request an appointment. See the website for the current call times.",
+          "proposedValue": "Call the free advice triage line on Monday or Wednesday, 10am to 1pm. A volunteer will ask about your situation and can book an in-person appointment for the next day if one is available. If the week is full, call again the following week.",
+          "reason": "Give the limited call window and explain what to do if appointments are full.",
+          "sourceUrl": "https://www.sufra-nwlondon.org.uk/our-services/advice-service/",
+          "evidence": "Sufra lists Monday and Wednesday calls between 10am and 1pm, possible next-day appointments and a request to call again the next week if full.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "01140f6753530322f2339a3c3770ca32a08096ea4af6af6731ba4c730b1d09f6"
+    },
+    {
+      "id": "camden-age-uk-advice",
+      "status": "changes_found",
+      "summary": "Age UK Camden confirms free independent advice on benefits, money, housing and care. The advice team takes appointment requests at Henderson Court and by phone, and offers home visits to people who cannot leave home. A precise age threshold and holiday hours were not confirmed.",
+      "checkedFields": [
+        "name",
+        "description",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.ageuk.org.uk/camden/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The Information & Advice section lists telephone and face-to-face appointments, the information desk, the dedicated phone and home visits for people who cannot leave home."
+        },
+        {
+          "url": "https://www.ageuk.org.uk/camden/our-services/information-advice-0edb3c91-563b-ed11-97b0-0003ff4b081d/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The service page confirms there is no charge, describes advice topics and gives the booking number."
+        },
+        {
+          "url": "https://www.ageuk.org.uk/camden/",
+          "ownerType": "provider",
+          "retrieval": "official_indexed",
+          "note": "The indexed Camden page shows its ordinary Information & Advice hours. No separate festive timetable for this service was confirmed."
+        }
+      ],
+      "findings": [
+        {
+          "field": "access",
+          "currentValue": "Call the advice team or use Age UK Camden’s contact information.",
+          "proposedValue": "Call the advice team or visit Henderson Court, 102 Fitzjohn’s Avenue, NW3 6NS, to book a phone or face-to-face appointment. If you cannot leave home, ask about a home visit.",
+          "reason": "Explain the booking options for someone who cannot get to the office.",
+          "sourceUrl": "https://www.ageuk.org.uk/camden/",
+          "evidence": "The homepage lists telephone and face-to-face appointments, the address and booking line, and home visits for people unable to leave home.",
+          "priority": "normal"
+        },
+        {
+          "field": "check",
+          "currentValue": "Check appointment arrangements and the documents that may help with your question.",
+          "proposedValue": "Advice is free. Check appointment arrangements and ask which documents would help with your question.",
+          "reason": "Make the cost of this specific service clear.",
+          "sourceUrl": "https://www.ageuk.org.uk/camden/our-services/information-advice-0edb3c91-563b-ed11-97b0-0003ff4b081d/",
+          "evidence": "The Information & Advice service page explicitly lists the price as free.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "78ccb75a06afc2a4387aee023aaed83e68edbd3eb06a06d6e931a3bdba4b642c"
+    },
+    {
+      "id": "camden-citizens-advice",
+      "status": "no_change_found",
+      "summary": "Citizens Advice Camden confirms free, confidential advice for residents, the weekday freephone hours and the published December holiday notice. Its homepage links to callbacks. Older indexed text describes the process, but the live form and response time could not be verified.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.camdencabservice.org.uk/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The homepage confirms local eligibility, free independent advice, weekday hours and the differing Adviceline and Help to Claim schedules for 24, 25 and 28 December 2026."
+        },
+        {
+          "url": "https://www.camdencabservice.org.uk/get-advice/request-a-callback/",
+          "ownerType": "provider",
+          "retrieval": "link_only",
+          "note": "The callback destination returned an interstitial without readable form details."
+        },
+        {
+          "url": "https://www.camdencabservice.org.uk/get-advice/request-a-callback/",
+          "ownerType": "provider",
+          "retrieval": "official_indexed",
+          "note": "Older indexed provider text describes a callback request for Camden residents subject to demand. It cannot establish whether the form is accepting requests today."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "478659ea06d1a7e5ab91bdc0689f3243e4d68fa2c3504cb943b175f4504f8ab4"
+    },
+    {
+      "id": "surrey-liaise-womens-centre",
+      "status": "unable_to_verify",
+      "summary": "Surrey County Council describes Liaise as a women-led centre for women living or working in Woking. The linked programme page could not be read. Older council grant information does not confirm that current sessions are running.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://communitymarketplace.surreycc.gov.uk/organisation-profile/829",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "Surrey’s organisation profile confirms the name, Woking audience, purpose and Maybury Centre link. It gives no current timetable or alternative joining route."
+        },
+        {
+          "url": "https://www.mayburycentre.co.uk/liaise",
+          "ownerType": "provider",
+          "retrieval": "failed",
+          "note": "The listed destination could not be read. This does not establish that the service has closed."
+        },
+        {
+          "url": "https://www.woking.gov.uk/sites/default/files/documents/community/Community%20Grants%20Awards%202022-2023.pdf#page=4",
+          "ownerType": "council",
+          "retrieval": "official_indexed",
+          "note": "Indexed Woking council grants information mentions the centre historically, without current programme or booking details."
+        }
+      ],
+      "findings": [],
+      "failureReason": "Surrey’s profile is readable, but the linked programme route was inaccessible and the council grant material is historical. Current sessions, joining arrangements, accessibility and costs remain unverified.",
+      "kind": "retry",
+      "fingerprint": "66f260f2d980f487949f65ce41154ef8145dff862c7edbccd6b1f94a8aaea6d1"
     }
   ]
 }

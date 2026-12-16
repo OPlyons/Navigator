@@ -9,6 +9,15 @@ Automated source checks do not confirm availability. Evidence-backed factual upd
 
 ## Findings
 
+### Brent Resident Support Fund — crisis payment — brent
+Field: **access** · **Priority review**
+- Current: Apply online; Brent Hubs can help with the form.
+- Suggested: Apply online. Brent Hubs can help with the form. Include the last two months of statements for all bank accounts, including digital accounts, linked budgeting pots and your partner’s accounts if you have a partner. The council rejects applications without bank statements. It also asks for your tenancy agreement and your latest utility bill if applicable.
+- Why: Prevent rejection for missing statements. The council’s application limit applies even after a refusal.
+- Evidence summary: Brent’s “Before you start” section requires two months of statements for all accounts, including digital accounts, linked budgeting tools and partner accounts. It explicitly warns of rejection without statements and lists a tenancy agreement and the most recent utility bill where applicable. The council confirms Hub assistance.
+- Source: <https://www.brent.gov.uk/benefits-and-money-advice/resident-support-fund>
+- First found: 2026-12-16; last seen: 2026-12-16.
+
 ### Centrepoint — housing help for ages 16–25 — wider-support
 Field: **check** · **Priority review**
 - Current: The helpline normally opens Monday–Friday, 9am–5pm. Centrepoint accommodation needs a council referral and is not arranged directly through the helpline.
@@ -17,15 +26,6 @@ Field: **check** · **Priority review**
 - Evidence summary: Centrepoint gives normal weekday hours and council referrals for housing. Its phone and WhatsApp sections both include a Christmas closure on 28 December without specifying the year.
 - Source: <https://centrepoint.org.uk/do-you-need-help/i-need-help-now/speak-someone>
 - First found: 2026-12-15; last seen: 2026-12-16.
-
-### Citizens Advice Harrow — harrow
-Field: **access** · **Priority review**
-- Current: Call the advice line or use the web enquiry form.
-- Suggested: Call the free advice line. Citizens Advice Harrow says its web enquiry form is currently closed because of high demand. There is no drop-in service. Call first to discuss whether you need an appointment.
-- Why: The listing offers a webform that is currently closed. Direct people to the phone service and avoid unnecessary journeys.
-- Evidence summary: The form’s own notice says it is closed and the Adviceline is operating normally. The phone page confirms pre-booking and no drop-in service.
-- Source: <https://www.citizensadviceharrow.org.uk/email/>
-- First found: 2026-12-16; last seen: 2026-12-16.
 
 ### Ealing Foodbank — ealing
 Field: **access** · **Priority review**
@@ -36,22 +36,58 @@ Field: **access** · **Priority review**
 - Source: <https://ealing.foodbank.org.uk/get-help/extra-help-and-foodbank-vouchers/>
 - First found: 2026-12-15; last seen: 2026-12-15.
 
-### Epsom and Ewell Foodbank — surrey
+### Age UK Camden: information and advice — camden
 Field: **access**
-- Current: Ask Citizens Advice, the local council or another service supporting you about a voucher. If you are unsure, call the foodbank on 020 8786 8221 to find the right referral route.
-- Suggested: Ask Citizens Advice, the council or another local agency about a voucher. If you’re unsure who to ask, call the foodbank on 020 8786 8221. Take your voucher code to a collection centre and tell the team about any dietary needs.
-- Why: Explain what to take to the centre and when to discuss dietary needs.
-- Evidence summary: The provider asks visitors to bring their voucher code and says volunteers discuss dietary needs at collection.
-- Source: <https://epsomewell.foodbank.org.uk/get-help/how-to-get-help/>
+- Current: Call the advice team or use Age UK Camden’s contact information.
+- Suggested: Call the advice team or visit Henderson Court, 102 Fitzjohn’s Avenue, NW3 6NS, to book a phone or face-to-face appointment. If you cannot leave home, ask about a home visit.
+- Why: Explain the booking options for someone who cannot get to the office.
+- Evidence summary: The homepage lists telephone and face-to-face appointments, the address and booking line, and home visits for people unable to leave home.
+- Source: <https://www.ageuk.org.uk/camden/>
 - First found: 2026-12-16; last seen: 2026-12-16.
 
-### Foodbanks — how to get a referral — wider-support
+### Age UK Camden: information and advice — camden
 Field: **check**
-- Current: Some independent food services do not need a referral. Check the local foodbank’s rules, collection time and dietary arrangements.
-- Suggested: Some food banks do not need a referral. If you have a voucher, ask whether you need to use it on a particular day. Check collection times and tell the food bank about allergies or dietary needs.
-- Why: Help people check the date on their voucher before travelling.
-- Evidence summary: The guide says that some vouchers apply on a specific day and advises visitors to discuss any allergies or dietary requirements.
-- Source: <https://www.citizensadvice.org.uk/debt-and-money/food-bank/using-a-food-bank/>
+- Current: Check appointment arrangements and the documents that may help with your question.
+- Suggested: Advice is free. Check appointment arrangements and ask which documents would help with your question.
+- Why: Make the cost of this specific service clear.
+- Evidence summary: The Information & Advice service page explicitly lists the price as free.
+- Source: <https://www.ageuk.org.uk/camden/our-services/information-advice-0edb3c91-563b-ed11-97b0-0003ff4b081d/>
+- First found: 2026-12-16; last seen: 2026-12-16.
+
+### Asian Women’s Resource Centre — welfare advice — brent
+Field: **check**
+- Current: The provider lists free one-to-one advice by appointment. Check the advice-line opening time and language or access needs.
+- Suggested: Free one-to-one advice by appointment. The welfare advice line is open on Wednesdays, 1pm to 4pm. Ask about language or access needs when booking.
+- Why: Distinguish the welfare line from the centre’s longer general opening hours.
+- Evidence summary: The welfare service page states that advice is free, one-to-one sessions require an appointment and telephone advice runs on Wednesdays from 1pm to 4pm.
+- Source: <https://www.awrc.org.uk/services/do-you-need-welfare-advice>
+- First found: 2026-12-16; last seen: 2026-12-16.
+
+### Brent Resident Support Fund — crisis payment — brent
+Field: **who**
+- Current: Brent residents aged 18+ meeting the fund’s savings and other eligibility rules.
+- Suggested: Brent residents aged 18 or over with less than £6,000 in savings who need help with everyday essentials. Other conditions apply, including rules about which costs the fund covers.
+- Why: State the published savings threshold without suggesting it guarantees an award.
+- Evidence summary: Under “Who can apply”, Brent Council requires residence in Brent, age 18 or over, savings below £6,000 and a need for help with everyday costs. It lists other conditions and exclusions.
+- Source: <https://www.brent.gov.uk/benefits-and-money-advice/resident-support-fund>
+- First found: 2026-12-16; last seen: 2026-12-16.
+
+### Citizens Advice Barnet — barnet
+Field: **access**
+- Current: Call the advice line, or use the email advice form yourself. The form cannot accept requests sent for someone else.
+- Suggested: Call free Monday to Friday, 10am to 3.30pm. You can also use the email advice form for your own problem. The form cannot accept requests on someone else’s behalf.
+- Why: Give the hours when the freephone team can be reached and retain the form restriction.
+- Evidence summary: The Get Advice page confirms the freephone hours and links the email route. The email page limits the form to the person seeking help.
+- Source: <https://barnetcab.org.uk/get-advice/>
+- First found: 2026-12-16; last seen: 2026-12-16.
+
+### Citizens Advice Brent — brent
+Field: **access**
+- Current: Call the local information and guidance line or check online and face-to-face options.
+- Suggested: Call the local information and guidance line or request advice online. The form may close when demand is high. For face-to-face guidance, check the days and locations of Brent Hubs before visiting.
+- Why: Give a practical alternative when the online request form is unavailable.
+- Evidence summary: Citizens Advice Brent warns that the request form may be disabled during high demand. Its guidance page lists a separate face-to-face service at Brent Hubs.
+- Source: <https://www.citizensadvicebrent.org.uk/get-advice/make-an-online-enquiry/>
 - First found: 2026-12-16; last seen: 2026-12-16.
 
 ### Mary Ward Legal Centre — camden
@@ -62,15 +98,6 @@ Field: **check**
 - Evidence summary: The pro bono page still says no appointments are available alongside a target of the week starting 30 November for the form to return. It gives no subsequent status.
 - Source: <https://www.marywardlegal.org.uk/legal-advice/general-legal-advice/>
 - First found: 2026-12-14; last seen: 2026-12-16.
-
-### National Databank — free mobile data — wider-support
-Field: **access**
-- Current: Use Find support near you on the provider’s website to locate a participating hub and ask about the National Databank.
-- Suggested: Choose “Find support near you” and open the map in full screen to search. Contact your local hub before visiting to check whether it has National Databank SIM cards available.
-- Why: Explain how to search the map and avoid travelling to a hub without stock.
-- Evidence summary: The provider’s map instructs visitors to use full screen to search and check availability directly with the hub before a visit.
-- Source: <https://www.goodthingsfoundation.org/find-support/map>
-- First found: 2026-12-16; last seen: 2026-12-16.
 
 ### New Horizon Youth Centre — camden
 Field: **check**
@@ -90,13 +117,13 @@ Field: **check**
 - Source: <https://saassbmk.org.uk/make-a-referral/>
 - First found: 2026-12-14; last seen: 2026-12-16.
 
-### The Abbey Centre — Community Pantry — westminster
-Field: **description**
-- Current: Affordable food and household essentials through a weekly membership pantry.
-- Suggested: Members can choose at least 10 items each week, including food, cleaning products and toiletries.
-- Why: Describe what the weekly subscription covers.
-- Evidence summary: The pantry says members can choose at least ten items a week and lists food, household cleaning and personal hygiene items.
-- Source: <https://www.theabbeycentre.org.uk/community-pantry/>
+### Sufra — benefits and housing advice — brent
+Field: **access**
+- Current: Call the advice triage line to request an appointment. See the website for the current call times.
+- Suggested: Call the free advice triage line on Monday or Wednesday, 10am to 1pm. A volunteer will ask about your situation and can book an in-person appointment for the next day if one is available. If the week is full, call again the following week.
+- Why: Give the limited call window and explain what to do if appointments are full.
+- Evidence summary: Sufra lists Monday and Wednesday calls between 10am and 1pm, possible next-day appointments and a request to call again the next week if full.
+- Source: <https://www.sufra-nwlondon.org.uk/our-services/advice-service/>
 - First found: 2026-12-16; last seen: 2026-12-16.
 
 ### UnityMK — milton-keynes
@@ -113,4 +140,4 @@ Field: **check**
 
 - **Our Parks — Willesden Library yoga** (brent): The indexed January sessions could not be reproduced on the provider page and the direct timetable was unreadable. Confirm current classes, access and price before updating. [Source](<https://ourparks.org.uk/borough/willesden-library>). Last attempt: 2026-12-16.
 - **Sangam Advice Centre — legal advice** (harrow): The general contact route is confirmed, but Sangam’s description of planned legal advice does not establish whether it is available now or how to book. Retain the previous source date. [Source](<https://www.nhs.uk/services/service-directory/sangam-centre/N10498810>). Last attempt: 2026-12-16.
-- **Liaise Women’s Centre — Woking** (surrey): The council profile describes Liaise, but its only contact link timed out after redirecting. Current activities, how to join, costs and accessibility remain unconfirmed. [Source](<https://communitymarketplace.surreycc.gov.uk/organisation-profile/829>). Last attempt: 2026-12-13.
+- **Liaise Women’s Centre — Woking** (surrey): Surrey’s profile is readable, but the linked programme route was inaccessible and the council grant material is historical. Current sessions, joining arrangements, accessibility and costs remain unverified. [Source](<https://communitymarketplace.surreycc.gov.uk/organisation-profile/829>). Last attempt: 2026-12-16.

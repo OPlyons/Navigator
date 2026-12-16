@@ -1346,13 +1346,32 @@
         "https://adhdandautism.org/resources/adults-resources/autism-pre/",
         "https://adhdandautism.org/resources/adults-resources/autism-post/"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-16",
+      "nextEligibleCheck": "2027-01-06",
+      "dueOn": "2027-01-13",
+      "lastAttempt": "2026-12-16",
+      "lastOutcome": "source_confirmed",
+      "evidence": "Both CAAS pages provide leaflets for adults about assessment, the meaning of a diagnosis and available support. Each includes an accessible scroll-through version.",
+      "attempts": [
+        {
+          "day": "2026-12-16",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://adhdandautism.org/resources/adults-resources/autism-pre/",
+            "https://adhdandautism.org/resources/adults-resources/autism-post/"
+          ],
+          "evidence": "Both CAAS pages provide leaflets for adults about assessment, the meaning of a diagnosis and available support. Each includes an accessible scroll-through version.",
+          "finding": {
+            "field": "description",
+            "currentValue": "Information for adults exploring an autism diagnosis, waiting for an assessment or thinking about what follows.",
+            "proposedValue": "CAAS explains what happens during an autism assessment and what support you can explore before and after diagnosis. Both pages offer a leaflet you can scroll through on screen.",
+            "sourceUrls": [
+              "https://adhdandautism.org/resources/adults-resources/autism-pre/",
+              "https://adhdandautism.org/resources/adults-resources/autism-post/"
+            ]
+          }
+        }
+      ]
     },
     "4OwVVLOd": {
       "title": "Neurodivergent-friendly women’s AA group",
@@ -1368,13 +1387,30 @@
       "sourceUrls": [
         "https://www.alcoholics-anonymous.org.uk/meeting/6048/"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-16",
+      "nextEligibleCheck": "2027-01-06",
+      "dueOn": "2027-01-13",
+      "lastAttempt": "2026-12-16",
+      "lastOutcome": "source_confirmed",
+      "evidence": "The AA meeting page lists this women’s meeting on Friday from 10.30am to 11.30am in the upstairs Mulberry Room at Muswell Hill Methodist Church. Step-free access and holiday arrangements were not confirmed.",
+      "attempts": [
+        {
+          "day": "2026-12-16",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://www.alcoholics-anonymous.org.uk/meeting/6048/"
+          ],
+          "evidence": "The AA meeting page lists this women’s meeting on Friday from 10.30am to 11.30am in the upstairs Mulberry Room at Muswell Hill Methodist Church. Step-free access and holiday arrangements were not confirmed.",
+          "finding": {
+            "field": "description",
+            "currentValue": "An Alcoholics Anonymous meeting in Muswell Hill. Check the organiser’s page for current times and access.",
+            "proposedValue": "Alcoholics Anonymous lists this meeting on Fridays, 10.30am to 11.30am, in the upstairs Mulberry Room at Muswell Hill Methodist Church. Check the meeting page before travelling.",
+            "sourceUrls": [
+              "https://www.alcoholics-anonymous.org.uk/meeting/6048/"
+            ]
+          }
+        }
+      ]
     },
     "4W0fie0f": {
       "title": "Clouds End CIC",
@@ -1390,13 +1426,30 @@
       "sourceUrls": [
         "https://cloudsend.org.uk/"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-16",
+      "nextEligibleCheck": "2027-01-06",
+      "dueOn": "2027-01-13",
+      "lastAttempt": "2026-12-16",
+      "lastOutcome": "source_confirmed",
+      "evidence": "The provider homepage was readable and describes support groups, guidance and free resources for people affected by hoarding, plus training for practitioners. Group and training fees were not confirmed.",
+      "attempts": [
+        {
+          "day": "2026-12-16",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://cloudsend.org.uk/"
+          ],
+          "evidence": "The provider homepage was readable and describes support groups, guidance and free resources for people affected by hoarding, plus training for practitioners. Group and training fees were not confirmed.",
+          "finding": {
+            "field": "note",
+            "currentValue": "The provider appears in search results. Direct access to the page could not be confirmed.",
+            "proposedValue": "Clouds End offers free resources. Ask about any fees for support groups or training.",
+            "sourceUrls": [
+              "https://cloudsend.org.uk/"
+            ]
+          }
+        }
+      ]
     },
     "4Y5bufca": {
       "title": "London Taxicard",
@@ -7420,12 +7473,12 @@
     "asOf": "2026-12-16",
     "total": 293,
     "sourceChecksOverdue": 0,
-    "eligibleRemaining": 269,
+    "eligibleRemaining": 266,
     "firstDueOn": "2026-12-22",
-    "remainingDueByFirstDeadline": 270,
-    "remainingCapacityByFirstDeadline": 120,
+    "remainingDueByFirstDeadline": 267,
+    "remainingCapacityByFirstDeadline": 117,
     "minimumShortfallByFirstDeadline": 150,
     "capacitySufficient": false,
-    "note": "292 resources shared the 24 November baseline. Of 24 attempts since 15 December, 22 were confirmed. The unverified Ealing group is due for retry on 19 December. Further failures may reduce coverage."
+    "note": "292 resources shared the 24 November baseline. Of 27 attempts since 15 December, 25 were confirmed. The unverified Ealing group is due for retry on 19 December. Further failures may reduce coverage."
   }
 }
