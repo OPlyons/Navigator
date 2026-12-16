@@ -1,0 +1,395 @@
+{
+  "schemaVersion": 1,
+  "day": "2026-12-16",
+  "catalogueCount": 991,
+  "results": [
+    {
+      "id": "milton-keynes-saass",
+      "status": "changes_found",
+      "summary": "Milton Keynes City Council and the provider confirm support after recent or non-recent sexual abuse, the contact details and confidential self-referral. The referral page does not give a year for its Christmas notice. Waiting times were not confirmed.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.milton-keynes.gov.uk/adult-social-care/adult-social-care-directory/sexual-assault-and-abuse-support-service",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "The council lists the Milton Keynes contact, support email, area and support following non-recent and childhood abuse."
+        },
+        {
+          "url": "https://saassbmk.org.uk/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The service describes initial advice, counselling and weekly peer support for people with shared experiences of sexual assault or abuse."
+        },
+        {
+          "url": "https://saassbmk.org.uk/make-a-referral/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The provider confirms a separate confidential self-referral form and a follow-up advice appointment. Its holiday notice is undated."
+        }
+      ],
+      "findings": [
+        {
+          "field": "description",
+          "currentValue": "Specialist support after sexual assault or abuse, including abuse that happened in childhood.",
+          "proposedValue": "Specialist support after sexual assault or abuse, including childhood abuse. The service offers information, counselling and a weekly peer support group.",
+          "reason": "Make the provider’s peer support option visible without promising a place.",
+          "sourceUrl": "https://saassbmk.org.uk/",
+          "evidence": "The provider describes counselling and weekly peer support through Thrive2gether, as well as advice about recent or earlier abuse.",
+          "priority": "normal"
+        },
+        {
+          "field": "check",
+          "currentValue": "Ask about the available support, referral process and waiting times. You can discuss historical abuse as well as recent experiences.",
+          "proposedValue": "Ask about the available support, referral process and waiting times. You can discuss historical abuse as well as recent experiences. Check holiday opening with the service before relying on its Christmas notice.",
+          "reason": "Manual review only: the referral page gives no year for its holiday closure. Confirm which winter it covers before publishing any seasonal change.",
+          "sourceUrl": "https://saassbmk.org.uk/make-a-referral/",
+          "evidence": "The notice mentions 23 December to 2 January and a response by 6 January, with no year attached. The footer copyright does not date this notice.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "24ee98875ee55c93b123899fe207d3d25a18a25335ef343d3aa3ec1118685ebd"
+    },
+    {
+      "id": "camden-mary-ward",
+      "status": "changes_found",
+      "summary": "Mary Ward confirms its Monday housing form, telephone routes, Camden eligibility exception and limited housing capacity. The pro bono page still refers to a November target. Current appointment availability is unclear.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.marywardlegal.org.uk/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The provider confirms free specialist advice, the main telephone number, separate debt line and hours, online forms and benefits voicemail."
+        },
+        {
+          "url": "https://www.marywardlegal.org.uk/legal-advice/housing-advice/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The housing page confirms the Camden exception to Legal Help eligibility, low income priority, Monday form, telephone support and five-day response guidance."
+        },
+        {
+          "url": "https://www.marywardlegal.org.uk/legal-advice/general-legal-advice/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The clinic describes one-off advice by appointment after assessment. The reference to the week of 30 November is not evidence of current availability."
+        }
+      ],
+      "findings": [
+        {
+          "field": "access",
+          "currentValue": "For housing, use the online form on Monday. If you cannot complete it, call Monday or Wednesday, 10am to noon. Help filling it in is available on Monday only. For debt, use the separate debt number or enquiry form on the homepage. For welfare benefits, call and leave a message.",
+          "proposedValue": "For housing, use the online form on Monday. If you cannot complete it, call Monday or Wednesday, 10am to noon. Help filling it in is available on Monday only. For debt, call 020 7269 5455 Monday to Friday, 10am to 5pm, or use the debt form on the homepage. For welfare benefits, call the main number and leave a message.",
+          "reason": "Give the separate debt contact and its hours so people can reach the correct team.",
+          "sourceUrl": "https://www.marywardlegal.org.uk/",
+          "evidence": "The homepage lists a dedicated weekday debt advice number and online route, separate from housing and benefits enquiries.",
+          "priority": "normal"
+        },
+        {
+          "field": "check",
+          "currentValue": "Housing capacity is limited. If you get no reply within five days, seek another adviser. As of 21 November 2026, no pro bono appointments are available; check the homepage before trying to book.",
+          "proposedValue": "Housing capacity is limited. If you get no reply within five days, seek another adviser. Check directly with the centre whether pro bono appointments are available.",
+          "reason": "Manual review only: the previous appointment notice is dated and the target week for the form has passed. Do not assume bookings reopened.",
+          "sourceUrl": "https://www.marywardlegal.org.uk/legal-advice/general-legal-advice/",
+          "evidence": "The pro bono page still says no appointments are available alongside a target of the week starting 30 November for the form to return. It gives no subsequent status.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "bbd7142105c534445878719e0366a54e57044c7259801f0d200ef5c8a79820db"
+    },
+    {
+      "id": "camden-new-horizon",
+      "status": "changes_found",
+      "summary": "New Horizon confirms its weekday day-centre drop-in for ages 16 to 24, advice for 16 and 17 year olds and help getting ID. The separate Gateway page mentions ages 16 to 25 but its form describes housing support for ages 18 to 25. Check which route applies.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.camden.gov.uk/camden-advice-network",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "Camden confirms the age range and advice about housing, health and life skills."
+        },
+        {
+          "url": "https://nhyouthcentre.org.uk/young-person/get-help/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The day centre confirms its drop-in times, help obtaining ID, afternoon arrangements and advice for under-18s. It describes Gateway self-referral for ages 18 to 25."
+        },
+        {
+          "url": "https://www.londonyouthgateway.org.uk/get-help/",
+          "ownerType": "official_network",
+          "retrieval": "page",
+          "note": "The Gateway introduction addresses ages 16 to 25 but the public form states 18 to 25 only. Its online route is self-referral only. No form was submitted."
+        }
+      ],
+      "findings": [
+        {
+          "field": "access",
+          "currentValue": "If you are aged 16 to 24 and facing homelessness in London, you can drop in Monday to Friday, 10am to 1.15pm. If you cannot visit, see the self-referral options on the Get Help page.",
+          "proposedValue": "If you’re 16 to 24 and facing homelessness in London, drop in Monday to Friday, 10am to 1.15pm. Bring ID if you have it. The centre can help if you don’t. Afternoons are for activities, workshops and appointments only. If you can’t visit, check the Get Help page for other options.",
+          "reason": "Clarify that lack of ID need not stop a visit and distinguish walk-in hours from afternoon sessions.",
+          "sourceUrl": "https://nhyouthcentre.org.uk/young-person/get-help/",
+          "evidence": "New Horizon says ID speeds up registration and staff can help obtain it. Afternoons are for workshops, activities and appointments.",
+          "priority": "normal"
+        },
+        {
+          "field": "check",
+          "currentValue": "Check the current access route and service availability with the centre.",
+          "proposedValue": "If you are 16 or 17, ask New Horizon which self-referral route to use. You can still visit the day centre during drop-in hours.",
+          "reason": "Manual review only: the Gateway introduction addresses 16 to 25 year olds but its public form says 18 to 25 only. Confirm the route for 16 and 17 year olds. New Horizon’s day centre explicitly supports them.",
+          "sourceUrl": "https://nhyouthcentre.org.uk/young-person/get-help/",
+          "evidence": "New Horizon lists its day centre for ages 16 to 24 and separate Gateway self-referral for ages 18 to 25. The Gateway’s public introduction and the form’s age guidance disagree.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "fe80bd437e4d6f195bccfecd721362e27a0887dbd99a83ec358c1afb5cb2dcc8"
+    },
+    {
+      "id": "milton-keynes-unity",
+      "status": "no_change_found",
+      "summary": "UnityMK confirms regular drop-in and breakfast hours, welfare support and seasonal shelters. Its Christmas bank holiday note gives no year. Check holiday arrangements directly before visiting.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.unitymk.org/need-help",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The provider lists support before and during homelessness, meals, showers, laundry, the welfare address and email, weekday breakfast times and drop-in hours."
+        },
+        {
+          "url": "https://www.unitymk.org/ups-welfare-centre",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The welfare centre confirms assessment and housing, debt and benefits support. Its Christmas crisis hours do not specify a year."
+        },
+        {
+          "url": "https://www.unitymk.org/nightshelter",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The winter service works with the council and describes seasonal support. No available beds or walk-in entitlement were established."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "d3eec93eefa467f009221e277437ba355bcb7ceb0ca56b3a311f5dff6e16a356"
+    },
+    {
+      "id": "wider-centrepoint-helpline",
+      "status": "changes_found",
+      "summary": "Centrepoint confirms weekday housing advice, several contact options, the main helpline number and the council referral requirement for housing. Its undated Christmas dates differ from Navigator’s notice. Confirm holiday hours with Centrepoint.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://centrepoint.org.uk/do-you-need-help/i-need-help-now/speak-someone",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The main phone section confirms the listed number, England coverage, ages 16 to 25 and support for those worried about a young person. The phone and WhatsApp sections list 28 December, not 26 December. No year was confirmed."
+        }
+      ],
+      "findings": [
+        {
+          "field": "access",
+          "currentValue": "Call the helpline, use live chat, WhatsApp or send a message through the website.",
+          "proposedValue": "Call the helpline, use live chat or WhatsApp, or send a message on the website. WhatsApp normally runs Monday to Friday, 9am to 4.30pm. You can ask for a translator when you call.",
+          "reason": "Distinguish the WhatsApp closing time from phone hours and explain language support.",
+          "sourceUrl": "https://centrepoint.org.uk/do-you-need-help/i-need-help-now/speak-someone",
+          "evidence": "The helpline page lists WhatsApp hours ending half an hour before the phone service and offers telephone translation.",
+          "priority": "normal"
+        },
+        {
+          "field": "check",
+          "currentValue": "The helpline normally opens Monday–Friday, 9am–5pm. Centrepoint accommodation needs a council referral and is not arranged directly through the helpline.",
+          "proposedValue": "The helpline normally opens Monday–Friday, 9am–5pm. Check Centrepoint’s Christmas opening hours before calling over the holidays. Centrepoint accommodation needs a council referral and is not arranged directly through the helpline.",
+          "reason": "Check the separate serviceNotice before publishing this reminder. Navigator says 25 and 26 December 2026 and 1 January 2027. The provider lists 25 and 28 December and 1 January with no year. Verify the year and dates before changing that notice.",
+          "sourceUrl": "https://centrepoint.org.uk/do-you-need-help/i-need-help-now/speak-someone",
+          "evidence": "Centrepoint gives normal weekday hours and council referrals for housing. Its phone and WhatsApp sections both include a Christmas closure on 28 December without specifying the year.",
+          "priority": "urgent"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "d435c258e24adb750954dfd0cfcdcd4f829ce6cadd89d40c0564c2ab6aa735e0"
+    },
+    {
+      "id": "ealing-foodbank",
+      "status": "no_change_found",
+      "summary": "Ealing Foodbank confirms the borough criteria, advice contacts and limited hub vouchers. Its visitor and voucher pages still describe an exception for first visits while the locations page requires a voucher. The current advice to call before travelling without one remains appropriate.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://ealing.foodbank.org.uk/get-help/extra-help-and-foodbank-vouchers/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The provider confirms the food shortfall and residency criteria, Ealing Community Hubs, advice service contact for clients and the foodbank number."
+        },
+        {
+          "url": "https://ealing.foodbank.org.uk/get-help/visiting-a-foodbank/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The visitor guide describes emergency food and an exception on a person’s first visit to a foodbank."
+        },
+        {
+          "url": "https://ealing.foodbank.org.uk/locations/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The locations page requires a voucher for everyone and has different holiday times at each centre. The existing conflict remains unresolved."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "83fb8dc370cf04cbe1a37c3c9e77fd99a6ff7bf071cc91c316cf6b6ae040f116"
+    },
+    {
+      "id": "milton-keynes-melting-pot",
+      "status": "no_change_found",
+      "summary": "MK Melting Pot lists food donations, financial advice and employability training. Its phone number and contact form match. Individual activities, eligibility, costs and availability were not confirmed.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.mkmeltingpot.co.uk/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The organisation describes work with young people and families from different cultures in Milton Keynes and ways to enquire about food, financial advice or training."
+        },
+        {
+          "url": "https://www.mkmeltingpot.co.uk/contact",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The contact page confirms the listed number and a public enquiry form. No request was submitted."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "185e31446a4db89523feecdfa5a599480743ccbda4f92f6f28b243767e9b048e"
+    },
+    {
+      "id": "richmond-upon-thames-discovered-d274dd1c200f",
+      "status": "changes_found",
+      "summary": "Richmond Foodbank confirms vouchers are required. Its locations page marks Ham Youth Centre as temporarily closed for refurbishment despite the usual Tuesday hours still appearing below. No reopening date or specific festive hours were confirmed.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://richmond.foodbank.org.uk/get-help/how-to-get-help/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Partners assess need and can issue vouchers. Citizens Advice Richmond can issue e-vouchers. The foodbank can help identify a partner and discusses dietary needs at collection."
+        },
+        {
+          "url": "https://richmond.foodbank.org.uk/locations/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The provider lists its distribution centres, including Barnes, Hampton and Richmond. It marks Ham as temporarily closed for refurbishment."
+        }
+      ],
+      "findings": [
+        {
+          "field": "check",
+          "currentValue": "You need a voucher to collect a food parcel. Check the locations and opening times before travelling.",
+          "proposedValue": "Bring a voucher and check collection times before travelling. Richmond Foodbank lists Ham Youth Centre as temporarily closed for refurbishment. Ask the foodbank which other centre you can use.",
+          "reason": "Avoid a wasted journey to Ham. The provider’s temporary closure notice appears above a regular timetable.",
+          "sourceUrl": "https://richmond.foodbank.org.uk/locations/",
+          "evidence": "The Ham section explicitly marks the centre temporarily closed for refurbishment. The usual Tuesday slot remains listed, with no confirmed reopening date.",
+          "priority": "urgent"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "7886b6d4d0d240905e6985b0df916323171b4b18f1e166492cbaaee8731fce6e"
+    },
+    {
+      "id": "brent-our-parks-library-yoga",
+      "status": "unable_to_verify",
+      "checkedFields": [
+        "name"
+      ],
+      "summary": "Indexed Our Parks class results mention Willesden Library yoga on 11 January 2027. The retrieved provider list showed July and August 2026 classes instead. No current booking, price or session could be verified.",
+      "sources": [
+        {
+          "url": "https://www.ourparks.org.uk/timetable",
+          "ownerType": "provider",
+          "retrieval": "failed",
+          "note": "The live timetable could not be read."
+        },
+        {
+          "url": "https://ourparks.org.uk/classes?field_geofield_distanceorigin=SE5+9EZ&page=21",
+          "ownerType": "provider",
+          "retrieval": "official_indexed",
+          "note": "The two-month-old index shows 11 January at 2.30pm and 3.30pm; not proof of a current class."
+        },
+        {
+          "url": "https://ourparks.org.uk/classes?field_geofield_distanceorigin=SE5+9EZ&page=21",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The retrieved results page showed July and August dates and did not confirm those Willesden sessions."
+        }
+      ],
+      "findings": [],
+      "failureReason": "The indexed January sessions could not be reproduced on the provider page and the direct timetable was unreadable. Confirm current classes, access and price before updating.",
+      "kind": "retry",
+      "fingerprint": "c5a5b8dcbf98b2ee0914301e49ad50c71717841230096d418ec25ebf19adbf95"
+    }
+  ]
+}

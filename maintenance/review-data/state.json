@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-12-15",
+  "updatedOn": "2026-12-16",
   "entries": {
     "acas": {
       "name": "Acas employment advice",
@@ -1527,11 +1527,11 @@
       "name": "Mary Ward Legal Centre",
       "area": "camden",
       "fingerprint": "bbd7142105c534445878719e0366a54e57044c7259801f0d200ef5c8a79820db",
-      "lastAttempt": "2026-12-15",
-      "lastRegularAttempt": "2026-12-15",
-      "lastSourceRead": "2026-12-15",
-      "lastOutcome": "no_change_found",
-      "lastSummary": "Mary Ward confirms its housing form and phone hours, separate debt and benefits routes, reduced housing capacity and Camden eligibility exception. The pro bono form notice still refers to November, so current availability remains unclear.",
+      "lastAttempt": "2026-12-16",
+      "lastRegularAttempt": "2026-12-16",
+      "lastSourceRead": "2026-12-16",
+      "lastOutcome": "changes_found",
+      "lastSummary": "Mary Ward confirms its Monday housing form, telephone routes, Camden eligibility exception and limited housing capacity. The pro bono page still refers to a November target. Current appointment availability is unclear.",
       "checkedFields": [
         "name",
         "description",
@@ -1592,16 +1592,17 @@
       "name": "New Horizon Youth Centre",
       "area": "camden",
       "fingerprint": "fe80bd437e4d6f195bccfecd721362e27a0887dbd99a83ec358c1afb5cb2dcc8",
-      "lastAttempt": "2026-12-15",
-      "lastRegularAttempt": "2026-12-15",
-      "lastSourceRead": "2026-12-15",
-      "lastOutcome": "no_change_found",
-      "lastSummary": "New Horizon and Camden confirm support for people aged 16 to 24 and the centre lists weekday drop-ins from 10am to 1.15pm. The separate Gateway age guidance still differs between the two providers.",
+      "lastAttempt": "2026-12-16",
+      "lastRegularAttempt": "2026-12-16",
+      "lastSourceRead": "2026-12-16",
+      "lastOutcome": "changes_found",
+      "lastSummary": "New Horizon confirms its weekday day-centre drop-in for ages 16 to 24, advice for 16 and 17 year olds and help getting ID. The separate Gateway page mentions ages 16 to 25 but its form describes housing support for ages 18 to 25. Check which route applies.",
       "checkedFields": [
         "name",
         "description",
         "who",
         "access",
+        "check",
         "url"
       ],
       "consecutiveFailures": 0,
@@ -1941,18 +1942,17 @@
       "name": "Our Parks — Willesden Library yoga",
       "area": "brent",
       "fingerprint": "c5a5b8dcbf98b2ee0914301e49ad50c71717841230096d418ec25ebf19adbf95",
-      "lastAttempt": "2026-12-13",
+      "lastAttempt": "2026-12-16",
       "lastRegularAttempt": "2026-12-12",
       "lastSourceRead": null,
       "lastOutcome": "unable_to_verify",
-      "lastSummary": "The indexed Our Parks list links yoga at Willesden Library to two scheduled sessions on 14 December 2026. The current timetable could not be read, so the sessions and joining arrangements remain unconfirmed.",
+      "lastSummary": "Indexed Our Parks class results mention Willesden Library yoga on 11 January 2027. The retrieved provider list showed July and August 2026 classes instead. No current booking, price or session could be verified.",
       "checkedFields": [
-        "name",
-        "description"
+        "name"
       ],
-      "consecutiveFailures": 6,
-      "retryCount": 1,
-      "nextRetry": "2026-12-16"
+      "consecutiveFailures": 7,
+      "retryCount": 2,
+      "nextRetry": "2026-12-23"
     },
     "milton-keynes-moon-stars-yoga": {
       "name": "Moon and Stars Yoga — Stony Stratford",
@@ -2366,11 +2366,11 @@
       "name": "Sexual Assault and Abuse Support Service",
       "area": "milton-keynes",
       "fingerprint": "24ee98875ee55c93b123899fe207d3d25a18a25335ef343d3aa3ec1118685ebd",
-      "lastAttempt": "2026-12-15",
-      "lastRegularAttempt": "2026-12-15",
-      "lastSourceRead": "2026-12-15",
-      "lastOutcome": "no_change_found",
-      "lastSummary": "Milton Keynes City Council confirms the support offered, including for childhood and non-recent abuse, and the contact details. The provider confirms confidential self-referral. Waiting times and holiday dates are unconfirmed.",
+      "lastAttempt": "2026-12-16",
+      "lastRegularAttempt": "2026-12-16",
+      "lastSourceRead": "2026-12-16",
+      "lastOutcome": "changes_found",
+      "lastSummary": "Milton Keynes City Council and the provider confirm support after recent or non-recent sexual abuse, the contact details and confidential self-referral. The referral page does not give a year for its Christmas notice. Waiting times were not confirmed.",
       "checkedFields": [
         "name",
         "description",
@@ -2737,11 +2737,11 @@
       "name": "UnityMK",
       "area": "milton-keynes",
       "fingerprint": "d3eec93eefa467f009221e277437ba355bcb7ceb0ca56b3a311f5dff6e16a356",
-      "lastAttempt": "2026-12-15",
-      "lastRegularAttempt": "2026-12-15",
-      "lastSourceRead": "2026-12-15",
+      "lastAttempt": "2026-12-16",
+      "lastRegularAttempt": "2026-12-16",
+      "lastSourceRead": "2026-12-16",
       "lastOutcome": "no_change_found",
-      "lastSummary": "UnityMK confirms housing and welfare support, the Unity Park Station address, welfare contact, weekday drop-in and breakfast hours, and seasonal shelter provision. Bank holiday arrangements remain unconfirmed.",
+      "lastSummary": "UnityMK confirms regular drop-in and breakfast hours, welfare support and seasonal shelters. Its Christmas bank holiday note gives no year. Check holiday arrangements directly before visiting.",
       "checkedFields": [
         "name",
         "description",
@@ -2973,11 +2973,11 @@
       "name": "Centrepoint — housing help for ages 16–25",
       "area": "wider-support",
       "fingerprint": "d435c258e24adb750954dfd0cfcdcd4f829ce6cadd89d40c0564c2ab6aa735e0",
-      "lastAttempt": "2026-12-15",
-      "lastRegularAttempt": "2026-12-15",
-      "lastSourceRead": "2026-12-15",
+      "lastAttempt": "2026-12-16",
+      "lastRegularAttempt": "2026-12-16",
+      "lastSourceRead": "2026-12-16",
       "lastOutcome": "changes_found",
-      "lastSummary": "Centrepoint confirms free housing advice for young people aged 16–25 in England, contact options, usual hours and the council referral route for accommodation. Its Christmas notice lists 25 and 28 December and 1 January without a year. The second December date differs from the current Navigator notice. Human review needed.",
+      "lastSummary": "Centrepoint confirms weekday housing advice, several contact options, the main helpline number and the council referral requirement for housing. Its undated Christmas dates differ from Navigator’s notice. Confirm holiday hours with Centrepoint.",
       "checkedFields": [
         "name",
         "description",
@@ -3319,12 +3319,12 @@
     "ealing-foodbank": {
       "name": "Ealing Foodbank",
       "area": "ealing",
-      "fingerprint": "b4b71b6e5862e5b034e515650bd9a8e39f8bc0dfe61219f9556f20b787b83b4d",
-      "lastAttempt": "2026-12-15",
-      "lastRegularAttempt": "2026-12-15",
-      "lastSourceRead": "2026-12-15",
-      "lastOutcome": "changes_found",
-      "lastSummary": "Ealing Foodbank helps borough residents who have run short of food and have no money for more. Its voucher and visiting guides describe a first-visit exception, but the locations page says everyone needs a voucher. Confirm before travelling without one. Holiday sessions vary by centre.",
+      "fingerprint": "83fb8dc370cf04cbe1a37c3c9e77fd99a6ff7bf071cc91c316cf6b6ae040f116",
+      "lastAttempt": "2026-12-16",
+      "lastRegularAttempt": "2026-12-16",
+      "lastSourceRead": "2026-12-16",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "Ealing Foodbank confirms the borough criteria, advice contacts and limited hub vouchers. Its visitor and voucher pages still describe an exception for first visits while the locations page requires a voucher. The current advice to call before travelling without one remains appropriate.",
       "checkedFields": [
         "name",
         "description",
@@ -3663,6 +3663,49 @@
       "consecutiveFailures": 0,
       "retryCount": 0,
       "nextRetry": null
+    },
+    "milton-keynes-melting-pot": {
+      "name": "MK Melting Pot — food and community support",
+      "area": "milton-keynes",
+      "fingerprint": "185e31446a4db89523feecdfa5a599480743ccbda4f92f6f28b243767e9b048e",
+      "lastAttempt": "2026-12-16",
+      "lastRegularAttempt": "2026-12-16",
+      "lastSourceRead": "2026-12-16",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "MK Melting Pot lists food donations, financial advice and employability training. Its phone number and contact form match. Individual activities, eligibility, costs and availability were not confirmed.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "phone",
+        "url"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "richmond-upon-thames-discovered-d274dd1c200f": {
+      "name": "Richmond Foodbank — food parcels and vouchers",
+      "area": "richmond-upon-thames",
+      "fingerprint": "7886b6d4d0d240905e6985b0df916323171b4b18f1e166492cbaaee8731fce6e",
+      "lastAttempt": "2026-12-16",
+      "lastRegularAttempt": "2026-12-16",
+      "lastSourceRead": "2026-12-16",
+      "lastOutcome": "changes_found",
+      "lastSummary": "Richmond Foodbank confirms vouchers are required. Its locations page marks Ham Youth Centre as temporarily closed for refurbishment despite the usual Tuesday hours still appearing below. No reopening date or specific festive hours were confirmed.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "coverage"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
     }
   },
   "days": {
@@ -3965,6 +4008,21 @@
         "milton-keynes-food-bank"
       ],
       "retry": []
+    },
+    "2026-12-16": {
+      "regular": [
+        "milton-keynes-saass",
+        "camden-mary-ward",
+        "camden-new-horizon",
+        "milton-keynes-unity",
+        "wider-centrepoint-helpline",
+        "ealing-foodbank",
+        "milton-keynes-melting-pot",
+        "richmond-upon-thames-discovered-d274dd1c200f"
+      ],
+      "retry": [
+        "brent-our-parks-library-yoga"
+      ]
     }
   },
   "queue": [
@@ -4716,14 +4774,14 @@
       "resourceId": "brent-our-parks-library-yoga",
       "name": "Our Parks — Willesden Library yoga",
       "area": "brent",
-      "reason": "The older timetable lists two Willesden Library classes for 14 December, but its direct page now returns 404. Verify current sessions, access and price on the provider timetable before updating the listing.",
+      "reason": "The indexed January sessions could not be reproduced on the provider page and the direct timetable was unreadable. Confirm current classes, access and price before updating.",
       "sourceUrl": "https://ourparks.org.uk/borough/willesden-library",
       "priority": "normal",
       "key": "e2fcc22f5218926573d465d5baf69f537a71854520f6edeb1ca3034b54fb0825",
       "status": "open",
       "firstSeen": "2026-11-24",
-      "lastSeen": "2026-12-13",
-      "occurrences": 6
+      "lastSeen": "2026-12-16",
+      "occurrences": 7
     },
     {
       "kind": "change",
@@ -5163,8 +5221,8 @@
       "key": "323112b050aeba1133170a24f76b60ce134681c1c4158bb85319d2d0f535e3f2",
       "status": "open",
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
-      "occurrences": 1
+      "lastSeen": "2026-12-16",
+      "occurrences": 2
     },
     {
       "kind": "change",
@@ -5295,8 +5353,8 @@
       "key": "abdddf77b39bdeaf4e87bb4daf3af782b4ec15a8416cd7fa2c3ccc1b7ad8f39e",
       "status": "open",
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
-      "occurrences": 1
+      "lastSeen": "2026-12-16",
+      "occurrences": 2
     },
     {
       "kind": "change",
@@ -5325,15 +5383,15 @@
       "field": "check",
       "currentValue": "Check the current access route and service availability with the centre.",
       "proposedValue": "If you are 16 or 17, ask New Horizon which self-referral route to use. You can still visit the day centre during drop-in hours.",
-      "reason": "Manual review only: the two pages differ on the age range for the separate Gateway route. Check before specifying a minimum age for that route.",
+      "reason": "Manual review only: the Gateway introduction addresses 16 to 25 year olds but its public form says 18 to 25 only. Confirm the route for 16 and 17 year olds. New Horizon’s day centre explicitly supports them.",
       "sourceUrl": "https://nhyouthcentre.org.uk/young-person/get-help/",
       "evidence": "New Horizon welcomes ages 16 to 24 and offers advice for 16 and 17 year olds. It describes the Gateway as 18 to 25, whereas the Gateway help page addresses ages 16 to 25. No exclusion inferred.",
       "priority": "normal",
       "key": "1aeb9201a14d4bedadc3eca71991e12442c8c59e9f103c802da307ce4b8aa482",
       "status": "open",
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
-      "occurrences": 1
+      "lastSeen": "2026-12-16",
+      "occurrences": 2
     },
     {
       "kind": "change",
@@ -5805,8 +5863,8 @@
       "key": "5917d1a9728e9e79206f32f3d8acce24b93d473b92fec0ad09b08f7069b7570a",
       "status": "open",
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
-      "occurrences": 1
+      "lastSeen": "2026-12-16",
+      "occurrences": 2
     },
     {
       "kind": "change",
@@ -6200,10 +6258,11 @@
       "evidence": "The council’s hub notice gives Thursday 24 December and Thursday 31 December early closures, Friday 1 January closure and Monday 4 January reopening for North and South.",
       "priority": "urgent",
       "key": "730492d08f8d5c557ed2bbba56c426656e55e6c221f1dd2eb5e7f37629afcb5e",
-      "status": "open",
+      "status": "applied",
       "firstSeen": "2026-12-15",
       "lastSeen": "2026-12-15",
-      "occurrences": 1
+      "occurrences": 1,
+      "closedOn": "2026-12-16"
     },
     {
       "kind": "change",
@@ -6218,10 +6277,11 @@
       "evidence": "FoodCycle’s dated notice for Finsbury Park cancels the meals on 26 December and 2 January and gives 9 January 2027 as the return date.",
       "priority": "urgent",
       "key": "aeb4188b25263b6a53113dce2876e0f17001ae4960bc95e7d3e2de7792c17c77",
-      "status": "open",
+      "status": "applied",
       "firstSeen": "2026-12-15",
       "lastSeen": "2026-12-15",
-      "occurrences": 1
+      "occurrences": 1,
+      "closedOn": "2026-12-16"
     },
     {
       "kind": "change",
@@ -6236,10 +6296,11 @@
       "evidence": "The venue lists a flat approach and a disabled toilet, and marks disabled parking as unavailable.",
       "priority": "normal",
       "key": "71290899b8ee6a3d654474d226cef4d2a88cc649221fe1eddafa6ed540a0571f",
-      "status": "open",
+      "status": "applied",
       "firstSeen": "2026-12-15",
       "lastSeen": "2026-12-15",
-      "occurrences": 1
+      "occurrences": 1,
+      "closedOn": "2026-12-16"
     },
     {
       "kind": "change",
@@ -6254,10 +6315,11 @@
       "evidence": "The foodbank lists Tuesday and Friday morning collections for clients with a voucher at Notting Hill Methodist Church. The regular timetable does not confirm holiday sessions.",
       "priority": "normal",
       "key": "a4f78f033cd00f9a31ae0a75bb20c6d096409343bbcf93e4e1f2f9fdb0db9c76",
-      "status": "open",
+      "status": "applied",
       "firstSeen": "2026-12-15",
       "lastSeen": "2026-12-15",
-      "occurrences": 1
+      "occurrences": 1,
+      "closedOn": "2026-12-16"
     },
     {
       "kind": "change",
@@ -6272,10 +6334,11 @@
       "evidence": "The indoor dining page lists service from midday until 2pm each weekday. The centre’s homepage confirms the full address and open-door policy.",
       "priority": "normal",
       "key": "2bf4465a160bb707624607c83b9a3c640e194d3a1bdc040c8b490c9f722b2949",
-      "status": "open",
+      "status": "applied",
       "firstSeen": "2026-12-15",
       "lastSeen": "2026-12-15",
-      "occurrences": 1
+      "occurrences": 1,
+      "closedOn": "2026-12-16"
     },
     {
       "kind": "change",
@@ -6290,10 +6353,11 @@
       "evidence": "The REACT page gives Friday opening and closing times and says food starts at about 7pm.",
       "priority": "normal",
       "key": "b80d924f59190dccde1fb186786f74de2ec9d0b175b4e87e73c703c80b46e588",
-      "status": "open",
+      "status": "applied",
       "firstSeen": "2026-12-15",
       "lastSeen": "2026-12-15",
-      "occurrences": 1
+      "occurrences": 1,
+      "closedOn": "2026-12-16"
     },
     {
       "kind": "change",
@@ -6308,10 +6372,11 @@
       "evidence": "The receiving guide sets the individual and duplicate limits and restricts each household to one bag.",
       "priority": "normal",
       "key": "0271fbf051f1ef0fcb23f4fbb96f9f7a2087e80116a34b50f4a95792428362f8",
-      "status": "open",
+      "status": "applied",
       "firstSeen": "2026-12-15",
       "lastSeen": "2026-12-15",
-      "occurrences": 1
+      "occurrences": 1,
+      "closedOn": "2026-12-16"
     },
     {
       "kind": "change",
@@ -6326,10 +6391,11 @@
       "evidence": "The FAQ asks for £1 only if possible, records the food shared and says there are no access criteria.",
       "priority": "normal",
       "key": "be265234c72b6b4ccea2d124ca3bee75b2cbf1cf96aea3618b0ac208b98d0216",
-      "status": "open",
+      "status": "applied",
       "firstSeen": "2026-12-15",
       "lastSeen": "2026-12-15",
-      "occurrences": 1
+      "occurrences": 1,
+      "closedOn": "2026-12-16"
     },
     {
       "kind": "change",
@@ -6344,10 +6410,11 @@
       "evidence": "The provider’s Christmas notice gives the closure and reopening dates, names both exceptions and separately lists the normal helpline hours.",
       "priority": "urgent",
       "key": "2dcb48964a3c8ca48432a7dd8a840f187b8c9adcd5a8d66ebade8978b7607fe2",
-      "status": "open",
+      "status": "applied",
       "firstSeen": "2026-12-15",
       "lastSeen": "2026-12-15",
-      "occurrences": 1
+      "occurrences": 1,
+      "closedOn": "2026-12-16"
     },
     {
       "kind": "change",
@@ -6362,9 +6429,100 @@
       "evidence": "The help page requires a six-digit number and household ID. It lists six parcels per year and further advice. The FAQ covers self-referral and dietary needs.",
       "priority": "normal",
       "key": "5ede3b87d84f898bf3b4285dd8e62b80abddbd27f68bae2a611aef6eaf408866",
-      "status": "open",
+      "status": "applied",
       "firstSeen": "2026-12-15",
       "lastSeen": "2026-12-15",
+      "occurrences": 1,
+      "closedOn": "2026-12-16"
+    },
+    {
+      "kind": "change",
+      "resourceId": "milton-keynes-saass",
+      "name": "Sexual Assault and Abuse Support Service",
+      "area": "milton-keynes",
+      "field": "description",
+      "currentValue": "Specialist support after sexual assault or abuse, including abuse that happened in childhood.",
+      "proposedValue": "Specialist support after sexual assault or abuse, including childhood abuse. The service offers information, counselling and a weekly peer support group.",
+      "reason": "Make the provider’s peer support option visible without promising a place.",
+      "sourceUrl": "https://saassbmk.org.uk/",
+      "evidence": "The provider describes counselling and weekly peer support through Thrive2gether, as well as advice about recent or earlier abuse.",
+      "priority": "normal",
+      "key": "e3fd45c75a4b1202b9d0e4f7d58177c7ebdf34378b384ce54d0f9dcbd2734288",
+      "status": "open",
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "occurrences": 1
+    },
+    {
+      "kind": "change",
+      "resourceId": "camden-mary-ward",
+      "name": "Mary Ward Legal Centre",
+      "area": "camden",
+      "field": "access",
+      "currentValue": "For housing, use the online form on Monday. If you cannot complete it, call Monday or Wednesday, 10am to noon. Help filling it in is available on Monday only. For debt, use the separate debt number or enquiry form on the homepage. For welfare benefits, call and leave a message.",
+      "proposedValue": "For housing, use the online form on Monday. If you cannot complete it, call Monday or Wednesday, 10am to noon. Help filling it in is available on Monday only. For debt, call 020 7269 5455 Monday to Friday, 10am to 5pm, or use the debt form on the homepage. For welfare benefits, call the main number and leave a message.",
+      "reason": "Give the separate debt contact and its hours so people can reach the correct team.",
+      "sourceUrl": "https://www.marywardlegal.org.uk/",
+      "evidence": "The homepage lists a dedicated weekday debt advice number and online route, separate from housing and benefits enquiries.",
+      "priority": "normal",
+      "key": "8b0167e4083fdef24ded0d54806adf90c1c1aed3a0861ff0b9c345caaace3237",
+      "status": "open",
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "occurrences": 1
+    },
+    {
+      "kind": "change",
+      "resourceId": "camden-new-horizon",
+      "name": "New Horizon Youth Centre",
+      "area": "camden",
+      "field": "access",
+      "currentValue": "If you are aged 16 to 24 and facing homelessness in London, you can drop in Monday to Friday, 10am to 1.15pm. If you cannot visit, see the self-referral options on the Get Help page.",
+      "proposedValue": "If you’re 16 to 24 and facing homelessness in London, drop in Monday to Friday, 10am to 1.15pm. Bring ID if you have it. The centre can help if you don’t. Afternoons are for activities, workshops and appointments only. If you can’t visit, check the Get Help page for other options.",
+      "reason": "Clarify that lack of ID need not stop a visit and distinguish walk-in hours from afternoon sessions.",
+      "sourceUrl": "https://nhyouthcentre.org.uk/young-person/get-help/",
+      "evidence": "New Horizon says ID speeds up registration and staff can help obtain it. Afternoons are for workshops, activities and appointments.",
+      "priority": "normal",
+      "key": "8905bb5472cf839bb66878d96c8fbd9336ce2b647f52f138689e89e5f5395f22",
+      "status": "open",
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "occurrences": 1
+    },
+    {
+      "kind": "change",
+      "resourceId": "wider-centrepoint-helpline",
+      "name": "Centrepoint — housing help for ages 16–25",
+      "area": "wider-support",
+      "field": "access",
+      "currentValue": "Call the helpline, use live chat, WhatsApp or send a message through the website.",
+      "proposedValue": "Call the helpline, use live chat or WhatsApp, or send a message on the website. WhatsApp normally runs Monday to Friday, 9am to 4.30pm. You can ask for a translator when you call.",
+      "reason": "Distinguish the WhatsApp closing time from phone hours and explain language support.",
+      "sourceUrl": "https://centrepoint.org.uk/do-you-need-help/i-need-help-now/speak-someone",
+      "evidence": "The helpline page lists WhatsApp hours ending half an hour before the phone service and offers telephone translation.",
+      "priority": "normal",
+      "key": "4b27746ff6d3c9f2296ab221acf23ee7e48f05927e188be0d9cfa89f3408d08c",
+      "status": "open",
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "occurrences": 1
+    },
+    {
+      "kind": "change",
+      "resourceId": "richmond-upon-thames-discovered-d274dd1c200f",
+      "name": "Richmond Foodbank — food parcels and vouchers",
+      "area": "richmond-upon-thames",
+      "field": "check",
+      "currentValue": "You need a voucher to collect a food parcel. Check the locations and opening times before travelling.",
+      "proposedValue": "Bring a voucher and check collection times before travelling. Richmond Foodbank lists Ham Youth Centre as temporarily closed for refurbishment. Ask the foodbank which other centre you can use.",
+      "reason": "Avoid a wasted journey to Ham. The provider’s temporary closure notice appears above a regular timetable.",
+      "sourceUrl": "https://richmond.foodbank.org.uk/locations/",
+      "evidence": "The Ham section explicitly marks the centre temporarily closed for refurbishment. The usual Tuesday slot remains listed, with no confirmed reopening date.",
+      "priority": "urgent",
+      "key": "f492ace1553fc8768dc5d78cdd496d740e1e5723e02e93def25a027520e6078a",
+      "status": "open",
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
       "occurrences": 1
     }
   ]

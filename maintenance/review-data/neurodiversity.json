@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-12-15",
+  "updatedOn": "2026-12-16",
   "sourceSnapshot": {
     "url": "https://trello.com/b/qVjC7adv",
     "publisher": "Centre for ADHD & Autism Support (CAAS)",
@@ -10,7 +10,7 @@
     "publishedOutboundLinksReviewed": 375
   },
   "board": {
-    "lastComparedOn": "2026-12-15",
+    "lastComparedOn": "2026-12-16",
     "status": "active_cards_compared",
     "activePublishedCardIds": [
       "0IRkC4Om",
@@ -342,7 +342,7 @@
       }
     ],
     "archivedCards": [],
-    "evidence": "337 active cards across 30 open lists: 310 of 311 published IDs and 27 known navigation cards. No new resource cards. The Royal Holloway research card is missing from the public board.",
+    "evidence": "337 active cards across 30 open lists: 310 of 311 published IDs and 27 known navigation cards. No new resource cards or newly missing cards. The Royal Holloway card remains absent; archival and recruitment status are unconfirmed.",
     "boardLastActivity": "2026-12-14T10:19:30.395Z",
     "activeCardCount": 337,
     "ignoredNavigationCardIds": [
@@ -460,6 +460,17 @@
       },
       {
         "day": "2026-12-15",
+        "activeCards": 337,
+        "publishedCards": 311,
+        "unseenCards": 27,
+        "ignoredNavigationCards": 27,
+        "newResourceCards": [],
+        "missingPublishedCards": [
+          "8XkMEmWG"
+        ]
+      },
+      {
+        "day": "2026-12-16",
         "activeCards": 337,
         "publishedCards": 311,
         "unseenCards": 27,
@@ -850,14 +861,16 @@
         }
       ],
       "sourceUrls": [
-        "https://www.rbkc.gov.uk/kb5/rbkc/fis/service.page?id=VBn3dIQmVq0"
+        "https://www.rbkc.gov.uk/kb5/rbkc/fis/service.page?id=VBn3dIQmVq0",
+        "https://www.ealing.gov.uk/download/downloads/id/13869/autistic_spectrum_disorders_-_jsna_2017.pdf#page=36",
+        "https://www.rbkc.gov.uk/assist-autism-support-signposting-information-services-team"
       ],
       "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-16",
+      "nextEligibleCheck": "2026-12-19",
       "dueOn": "2026-12-22",
-      "lastAttempt": "2026-12-15",
+      "lastAttempt": "2026-12-16",
       "lastOutcome": "unable_to_verify",
-      "evidence": "The council page confirms ASSIST London offers social groups and covers Ealing, but does not confirm this specific women’s group or a current meeting. No current official listing for the named group was found. Retain the enquiry route and retry.",
+      "evidence": "The displayed council route was not readable. An indexed 2017 Ealing report mentions a women’s group; the current council overview describes ASSIST groups in other boroughs. Neither confirms this named Ealing group is meeting. No closure inferred.",
       "attempts": [
         {
           "day": "2026-12-15",
@@ -867,11 +880,22 @@
           ],
           "evidence": "The council page confirms ASSIST London offers social groups and covers Ealing, but does not confirm this specific women’s group or a current meeting. No current official listing for the named group was found. Retain the enquiry route and retry.",
           "nextRetry": "2026-12-16"
+        },
+        {
+          "day": "2026-12-16",
+          "outcome": "unable_to_verify",
+          "sourceUrls": [
+            "https://www.rbkc.gov.uk/kb5/rbkc/fis/service.page?id=VBn3dIQmVq0",
+            "https://www.ealing.gov.uk/download/downloads/id/13869/autistic_spectrum_disorders_-_jsna_2017.pdf#page=36",
+            "https://www.rbkc.gov.uk/assist-autism-support-signposting-information-services-team"
+          ],
+          "evidence": "The displayed council route was not readable. An indexed 2017 Ealing report mentions a women’s group; the current council overview describes ASSIST groups in other boroughs. Neither confirms this named Ealing group is meeting. No closure inferred.",
+          "nextRetry": "2026-12-19"
         }
       ],
-      "consecutiveFailures": 1,
-      "retryCount": 0,
-      "nextRetry": "2026-12-16"
+      "consecutiveFailures": 2,
+      "retryCount": 1,
+      "nextRetry": "2026-12-19"
     },
     "27uLdKM6": {
       "title": "CEA cinema card",
@@ -1120,15 +1144,35 @@
         }
       ],
       "sourceUrls": [
-        "https://healthyhounslow.co.uk/"
+        "https://healthyhounslow.co.uk/",
+        "https://healthyhounslow.co.uk/health-and-wellbeing-coaching/"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-16",
+      "nextEligibleCheck": "2027-01-06",
+      "dueOn": "2027-01-13",
+      "lastAttempt": "2026-12-16",
+      "lastOutcome": "source_confirmed",
+      "evidence": "Healthy Hounslow confirms free wellbeing support for borough residents. Its coaching page describes up to ten individual sessions on food, movement, sleep and daily routines.",
+      "attempts": [
+        {
+          "day": "2026-12-16",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://healthyhounslow.co.uk/",
+            "https://healthyhounslow.co.uk/health-and-wellbeing-coaching/"
+          ],
+          "evidence": "Healthy Hounslow confirms free wellbeing support for borough residents. Its coaching page describes up to ten individual sessions on food, movement, sleep and daily routines.",
+          "finding": {
+            "field": "description",
+            "currentValue": "Find local coaching and activities for movement, food, sleep and wellbeing.",
+            "proposedValue": "Hounslow residents can get free coaching on food, movement, sleep and wellbeing. The service offers up to 10 one-to-one sessions and local activities.",
+            "sourceUrls": [
+              "https://healthyhounslow.co.uk/",
+              "https://healthyhounslow.co.uk/health-and-wellbeing-coaching/"
+            ]
+          }
+        }
+      ]
     },
     "3DXvauJo": {
       "title": "Completing the PIP form",
@@ -1146,13 +1190,34 @@
         "https://pipinfo.net/",
         "https://benefitsandwork.co.uk/"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-16",
+      "nextEligibleCheck": "2027-01-06",
+      "dueOn": "2027-01-13",
+      "lastAttempt": "2026-12-16",
+      "lastOutcome": "source_confirmed",
+      "evidence": "Citizens Advice gives question-by-question PIP2 help for England. pipinfo is an adviser guide to regulations and case law. Benefits and Work lists a free PIP test and members’ guides. Membership prices were not checked.",
+      "attempts": [
+        {
+          "day": "2026-12-16",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://www.citizensadvice.org.uk/benefits/sick-or-disabled-people-and-carers/pip/help-with-your-claim/fill-in-form-pip/",
+            "https://pipinfo.net/",
+            "https://benefitsandwork.co.uk/"
+          ],
+          "evidence": "Citizens Advice gives question-by-question PIP2 help for England. pipinfo is an adviser guide to regulations and case law. Benefits and Work lists a free PIP test and members’ guides. Membership prices were not checked.",
+          "finding": {
+            "field": "description",
+            "currentValue": "Find help with the questions on the form. The board includes free guidance and a site with paid member guides.",
+            "proposedValue": "Citizens Advice explains the PIP2 claim form question by question for England. PIP INFO explains the rules for advisers. Benefits and Work offers a free PIP test and paid member guides.",
+            "sourceUrls": [
+              "https://www.citizensadvice.org.uk/benefits/sick-or-disabled-people-and-carers/pip/help-with-your-claim/fill-in-form-pip/",
+              "https://pipinfo.net/",
+              "https://benefitsandwork.co.uk/"
+            ]
+          }
+        }
+      ]
     },
     "3ViQXxE1": {
       "title": "Spear youth employment programme",
@@ -7306,15 +7371,15 @@
     }
   },
   "summary": {
-    "asOf": "2026-12-15",
+    "asOf": "2026-12-16",
     "total": 293,
     "sourceChecksOverdue": 0,
-    "eligibleRemaining": 274,
+    "eligibleRemaining": 272,
     "firstDueOn": "2026-12-22",
-    "remainingDueByFirstDeadline": 275,
-    "remainingCapacityByFirstDeadline": 126,
-    "minimumShortfallByFirstDeadline": 149,
+    "remainingDueByFirstDeadline": 273,
+    "remainingCapacityByFirstDeadline": 123,
+    "minimumShortfallByFirstDeadline": 150,
     "capacitySufficient": false,
-    "note": "292 resources shared the 24 November baseline. At most 144 checks are possible from 15 to 22 December inclusive. Of 18 attempts so far, 17 were confirmed. One remains due for retry on 16 December. Further failed attempts may reduce coverage."
+    "note": "292 resources shared the 24 November baseline. Of 21 attempts since 15 December, 19 were confirmed. The unverified Ealing group is due for retry on 19 December. Further failures may reduce coverage."
   }
 }
