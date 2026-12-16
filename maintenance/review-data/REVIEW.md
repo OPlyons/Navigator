@@ -1,7 +1,7 @@
 # Directory review queue
 
-Updated: 2026-12-16. 991 of 991 listings attempted in the last 28 days.
-989 listings had provider or official source content read in that period.
+Updated: 2026-12-16. 995 of 995 listings attempted in the last 28 days.
+993 listings had provider or official source content read in that period.
 Last recorded run: 2026-12-16.
 2 listings are overdue for a source check. Routine capacity: 1344 per 28 days.
 
@@ -17,6 +17,15 @@ Field: **check** · **Priority review**
 - Evidence summary: Centrepoint gives normal weekday hours and council referrals for housing. Its phone and WhatsApp sections both include a Christmas closure on 28 December without specifying the year.
 - Source: <https://centrepoint.org.uk/do-you-need-help/i-need-help-now/speak-someone>
 - First found: 2026-12-15; last seen: 2026-12-16.
+
+### Citizens Advice Kensington & Chelsea — kensington-chelsea
+Field: **check** · **Priority review**
+- Current: The advice is free. Check opening times before visiting.
+- Suggested: Advice is free. The last drop-in before Christmas is at Kensington Town Hall on 23 December 2026. There are no drop-ins from 28 December to 1 January. Only a limited phone service runs on 29–31 December, 10am to 4pm. Normal service resumes on 4 January 2027.
+- Why: Distinguish the temporary drop-in break from the limited phone service.
+- Evidence summary: The dated provider notice identifies Kensington Town Hall on 23 December as the last drop-in, no sessions the week of 28 December, limited phone cover on 29–31 December and normal service from 4 January.
+- Source: <https://www.citizensadvicekc.org.uk/christmas-opening-hours>
+- First found: 2026-12-16; last seen: 2026-12-16.
 
 ### Ealing Advice Service: mental health advice route — ealing
 Field: **check** · **Priority review**
@@ -36,49 +45,85 @@ Field: **access** · **Priority review**
 - Source: <https://ealing.foodbank.org.uk/get-help/extra-help-and-foodbank-vouchers/>
 - First found: 2026-12-15; last seen: 2026-12-15.
 
-### Asian Women’s Resource Centre — welfare advice — harrow
+### Harrow Crisis and Resilience Fund — harrow
+Field: **access** · **Priority review**
+- Current: Use Citizens Advice Harrow’s crisis payment application; housing-cost routes are also linked.
+- Suggested: The Citizens Advice Harrow Crisis Payment form is paused from 5pm on 11 December 2026 until 9am on 4 January 2027. For rent or other housing costs, use the separate Harrow Council links on the same page.
+- Why: Prevent people relying on a temporarily suspended application form. The notice only concerns Crisis Payments.
+- Evidence summary: The administrator dates the form suspension from 11 December 2026 at 5pm to 4 January 2027 at 9am and links separately to the council for housing costs.
+- Source: <https://www.citizensadviceharrow.org.uk/crisis-and-resilience-fund/>
+- First found: 2026-12-16; last seen: 2026-12-16.
+
+### Citizens Advice Hounslow — hounslow
+Field: **who**
+- Current: People seeking local advice in Hounslow.
+- Suggested: For in-person advice, you must live in the London Borough of Hounslow.
+- Why: Make the published residence rule clear for visits without extending it to other channels.
+- Evidence summary: The initial assessment section on the in-person page explicitly restricts services to borough residents because of funding.
+- Source: <https://hounslowcabs.org.uk/advice/in-person/>
+- First found: 2026-12-16; last seen: 2026-12-16.
+
+### Citizens Advice Hounslow — hounslow
+Field: **access**
+- Current: Call the local Adviceline or check the website for a drop-in session. Drop-ins do not need an appointment.
+- Suggested: Call the free Adviceline Monday to Friday, 10am to 4pm, or check the website for drop-ins. You do not need an appointment for a drop-in.
+- Why: Show the telephone hours separately from in-person sessions.
+- Evidence summary: The phone section gives weekday hours of 10am to 4pm. The in-person section offers drop-ins without an appointment.
+- Source: <https://hounslowcabs.org.uk/advice/>
+- First found: 2026-12-16; last seen: 2026-12-16.
+
+### Citizens Advice Hounslow — hounslow
 Field: **check**
-- Current: The provider lists free one-to-one advice by appointment. Check the advice-line opening time and language or access needs.
-- Suggested: Free one-to-one advice by appointment. The welfare advice line is open on Wednesdays, 1pm to 4pm. Ask about language or access needs when booking.
-- Why: Distinguish welfare advice hours from general centre opening times.
-- Evidence summary: The dedicated welfare page lists free individual advice by appointment and a Wednesday telephone advice session from 1pm to 4pm.
-- Source: <https://www.awrc.org.uk/services/do-you-need-welfare-advice>
+- Current: Advice is free. Drop-ins see people in arrival order, so check the venue and times first.
+- Suggested: Advice is free. Drop-in tickets are limited and given out in arrival order. Check the venue and times and try to arrive early.
+- Why: Explain that an advertised drop-in does not guarantee a space.
+- Evidence summary: The provider says ticket numbers depend on how many advisers are available and recommends arriving early.
+- Source: <https://hounslowcabs.org.uk/advice/in-person/>
 - First found: 2026-12-16; last seen: 2026-12-16.
 
-### Camden benefits and financial support — camden
+### Citizens Advice Kensington & Chelsea — kensington-chelsea
 Field: **access**
-- Current: Choose the relevant support on the council website and check how to apply.
-- Suggested: Choose the scheme you need on Camden’s website. For crisis payments or money advice, use the financial support form. The money advice page links to Easy Read and British Sign Language information.
-- Why: Make the application and accessible information easier to find.
-- Evidence summary: The financial support page lists crisis payments and advice, links to the application form and provides Easy Read and BSL links.
-- Source: <https://www.camden.gov.uk/en/financial-support-and-money-advice>
+- Current: Call the advice line or find a local advice hub on the website.
+- Suggested: Call the Adviceline or check the website for a local advice hub. If you cannot call or visit, the website has an online chatbot.
+- Why: Make alternative ways to get help clear during the break.
+- Evidence summary: The home page lists the phone and in-person routes and links to a chatbot for people unable to call or visit.
+- Source: <https://www.citizensadvicekc.org.uk/>
 - First found: 2026-12-16; last seen: 2026-12-16.
 
-### Citizens Advice Hammersmith and Fulham — hammersmith-fulham
+### Citizens Advice Milton Keynes — milton-keynes
 Field: **access**
-- Current: Call the Adviceline or send an enquiry using the link on the website.
-- Suggested: Call the Adviceline or use the website’s enquiry link. If you cannot use the phone or online services, ask at Avonmore Library reception on weekdays, 10am to 3.30pm.
-- Why: Include the alternative for people who cannot use the main routes.
-- Evidence summary: The visit page directs people to phone or digital advice and describes assistance at Avonmore Library reception, Monday to Friday from 10am to 3.30pm.
-- Source: <https://cahf.org.uk/visit-us/>
+- Current: Call the advice line or use the website to request email advice, video advice or a local outreach appointment.
+- Suggested: Call the Adviceline or use the website for email advice, video advice or local outreach. The digital drop-in normally runs Tuesday to Thursday, 10am to 3pm.
+- Why: Include the published hours for the digital drop-in.
+- Evidence summary: The home page lists all four routes and gives the digital drop-in hours as Tuesday to Thursday, 10am to 3pm.
+- Source: <https://www.miltonkeynescab.org.uk/>
 - First found: 2026-12-16; last seen: 2026-12-16.
 
-### Citizens Advice Hammersmith and Fulham — hammersmith-fulham
+### Citizens Advice Milton Keynes — milton-keynes
 Field: **check**
-- Current: Advice is free. Check opening times before calling.
-- Suggested: Advice is free. The Adviceline is open Monday to Friday, 10am to 4pm.
-- Why: Give the regular telephone hours separately from reception hours.
-- Evidence summary: The provider states advice is free and lists 10am to 4pm on weekdays for the Adviceline.
-- Source: <https://cahf.org.uk/>
+- Current: Check appointment arrangements before visiting. The organisation has moved from Acorn House.
+- Suggested: For an outreach appointment, check which service covers your address. The team checks where you live before booking. Check arrangements before visiting. Citizens Advice has moved from Acorn House.
+- Why: Explain the local residence requirement for outreach only.
+- Evidence summary: The outreach page restricts sessions to the areas funding them and describes address checks before scheduling. The main website confirms the existing move notice.
+- Source: <https://www.miltonkeynescab.org.uk/get-advice/outreach-locations/>
 - First found: 2026-12-16; last seen: 2026-12-16.
 
-### Ealing Advice Service — general advice — ealing
+### Community Living Well — practical support navigators — kensington-chelsea
 Field: **access**
-- Current: Call the advice line or browse the advice topics and organisations on the website.
-- Suggested: Call and choose option 1, normally Monday to Friday, 10am to 4pm. The first and last hours are busiest. Have any relevant letters to hand. You can also browse advice topics on the website.
-- Why: Give callers the right phone option and usual hours.
-- Evidence summary: The advice line page lists option 1 for the published number, weekday hours, busy periods and examples of documents to have ready.
-- Source: <https://www.ealingadvice.org/advice/ealing-advice-line/ealing-advice-line/>
+- Current: Use the self-referral form or ask your GP.
+- Suggested: Select “Navigators” on Community Living Well’s self-referral form, or ask your GP to refer you.
+- Why: Identify the correct option among several services on the form.
+- Evidence summary: The form has a Navigators option for practical support, distinct from Young Adult Navigators. The service page also confirms the existing GP route.
+- Source: <https://communitylivingwell.co.uk/wellbeing-services-referral-form/>
+- First found: 2026-12-16; last seen: 2026-12-16.
+
+### Community Living Well — practical support navigators — kensington-chelsea
+Field: **check**
+- Current: Check your GP is in the service catchment.
+- Suggested: Check your GP practice against Community Living Well’s list of eligible surgeries. Support is short term, usually up to six sessions.
+- Why: Explain the usual length of support without promising a number of sessions.
+- Evidence summary: The Navigator page links to eligible practices and describes short-term help, usually up to six sessions.
+- Source: <https://communitylivingwell.co.uk/how-we-can-help-mental-health/navigators-kensington-chelsea-westminster/>
 - First found: 2026-12-16; last seen: 2026-12-16.
 
 ### Ealing Advice Service: mental health advice route — ealing
@@ -90,40 +135,40 @@ Field: **who**
 - Source: <https://www.wlmind.org.uk/get-support/ealing-advice-service/>
 - First found: 2026-12-16; last seen: 2026-12-16.
 
-### Ealing Advice Service: mental health advice route — ealing
-Field: **access**
-- Current: Contact the Ealing Specialist Advice Service route: call Ealing Mencap and choose option 1.
-- Suggested: Use the Ealing Specialist Advice Service website or call Ealing Mencap and choose option 1. Mind does not take referrals directly for this service.
-- Why: Include the online route alongside telephone access.
-- Evidence summary: Mind explicitly directs requests through the ESAS website or by phone, gives option 1 for Mencap and rules out direct referrals to Mind.
-- Source: <https://www.wlmind.org.uk/get-support/ealing-advice-service/>
-- First found: 2026-12-16; last seen: 2026-12-16.
-
-### Ealing Crisis and Resilience Fund — ealing
-Field: **access**
-- Current: Read the council’s current fund guidance and follow the application route that fits your situation.
-- Suggested: Choose Crisis Payments for urgent essentials such as food or fuel. For help with a rent shortfall, deposit or moving costs, see Housing Payments. A Community Hub can help you apply.
-- Why: Distinguish the application routes for essentials and housing costs.
-- Evidence summary: The council directs people in immediate hardship to Crisis Payments, lists rent shortfalls, deposits and moves under Housing Payments, and offers application help through Community Hubs.
-- Source: <https://www.ealing.gov.uk/info/201103/benefits_and_financial_support/3043/crisis_and_resilience_fund/3>
-- First found: 2026-12-16; last seen: 2026-12-16.
-
-### Ealing Crisis and Resilience Fund — ealing
+### Harrow Crisis and Resilience Fund — harrow
 Field: **check**
-- Current: Check eligibility, evidence required and current funding. An application does not guarantee a payment.
-- Suggested: For Housing Payments, you must receive Housing Benefit or the housing costs element of Universal Credit. Crisis Payments have separate rules. Check what evidence you need. Neither payment is guaranteed.
-- Why: Clarify the benefit requirement without applying it to the crisis route.
-- Evidence summary: The Housing Payments eligibility section requires receipt of Housing Benefit or the Universal Credit housing costs element. It links separately to Crisis Payments for essential living costs.
-- Source: <https://www.ealing.gov.uk/info/201103/benefits_and_financial_support/3043/crisis_and_resilience_fund/3>
+- Current: Evidence and eligibility checks apply. Prior support can affect eligibility; funding is not guaranteed.
+- Suggested: For a Crisis Payment, show why the crisis was unexpected and provide all requested documents within 14 days of applying. Previous support can affect eligibility. A payment is not guaranteed.
+- Why: Explain the deadline for getting evidence to the administrator.
+- Evidence summary: Citizens Advice Harrow says it cannot process the application without the requested documents within 14 days. It checks the crisis and previous support individually.
+- Source: <https://www.citizensadviceharrow.org.uk/crisis-and-resilience-fund/>
 - First found: 2026-12-16; last seen: 2026-12-16.
 
-### Harrow benefits and financial help — harrow
+### Hillingdon benefits and council tax support — hillingdon
 Field: **access**
-- Current: Use the benefit and support links on the council page.
-- Suggested: Use the council’s benefits page to choose a scheme. To upload evidence for your own Housing Benefit or Council Tax Support claim, have your benefit reference number ready. You can continue as a guest without a MyHarrow account.
-- Why: Explain how claimants without a council account can provide evidence.
-- Evidence summary: The evidence page requires a benefit reference and offers a guest option for claimants who do not have a MyHarrow account.
-- Source: <https://www.harrow.gov.uk/council-tax/council-tax-evidence-upload-form/2>
+- Current: Use the council benefits pages to check eligibility, apply or manage a claim.
+- Suggested: Choose Housing benefits or Council Tax Reduction on the council’s benefits page. You can also view award letters in your benefit account or report a change to your claim.
+- Why: Identify the separate application and account routes.
+- Evidence summary: The benefits hub lists both schemes, links to the benefit account for award letters and offers a separate change reporting link.
+- Source: <https://pre.hillingdon.gov.uk/benefits>
+- First found: 2026-12-16; last seen: 2026-12-16.
+
+### Hillingdon Citizens Advice — hillingdon
+Field: **access**
+- Current: Telephone the advice service or use the local website linked from the Citizens Advice page.
+- Suggested: Call the free Adviceline to speak to an assessor, or use the Hillingdon website linked from the Citizens Advice page.
+- Why: Explain the first phone contact and that the call is free.
+- Evidence summary: The local provider describes the freephone route for speaking to an assessor. The network listing links to this local site.
+- Source: <https://www.hillingdoncab.org.uk/contact/>
+- First found: 2026-12-16; last seen: 2026-12-16.
+
+### Hillingdon Citizens Advice — hillingdon
+Field: **check**
+- Current: There is no drop-in service and the office is not open to the public. Check current telephone opening hours.
+- Suggested: The Uxbridge office is not open to visitors and has no drop-in. Check the local contact page for Adviceline hours before calling.
+- Why: Confirm which days the listed phone route operates. The network lists Wednesday and Thursday; the local provider lists Monday to Friday. Do not substitute office hours.
+- Evidence summary: The national Uxbridge entry lists phone hours for just two days and no public drop-in. The provider contact page lists five weekdays.
+- Source: <https://www.citizensadvice.org.uk/about-us/contact-us/local-citizens-advice/0014K000009EMMuQAO/>
 - First found: 2026-12-16; last seen: 2026-12-16.
 
 ### Mary Ward Legal Centre — camden

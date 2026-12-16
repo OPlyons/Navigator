@@ -1591,13 +1591,30 @@
       "sourceUrls": [
         "https://www.dash.org.uk/programs"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-16",
+      "nextEligibleCheck": "2027-01-06",
+      "dueOn": "2027-01-13",
+      "lastAttempt": "2026-12-16",
+      "lastOutcome": "source_confirmed",
+      "evidence": "DASH lists Hillingdon Advice Partnership and sports and social activities for disabled people aged 16 and over at its hub in the Pavilions, Uxbridge. The age applies to activities.",
+      "attempts": [
+        {
+          "day": "2026-12-16",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://www.dash.org.uk/programs"
+          ],
+          "evidence": "DASH lists Hillingdon Advice Partnership and sports and social activities for disabled people aged 16 and over at its hub in the Pavilions, Uxbridge. The age applies to activities.",
+          "finding": {
+            "field": "description",
+            "currentValue": "Explore local support, activities and opportunities for disabled people.",
+            "proposedValue": "Find local advice through Hillingdon Advice Partnership. DASH also runs sports and social activities for disabled people aged 16 and over at its hub in Uxbridge.",
+            "sourceUrls": [
+              "https://www.dash.org.uk/programs"
+            ]
+          }
+        }
+      ]
     },
     "5mz76VN5": {
       "title": "Personal Independence Payment on GOV.UK",
@@ -1613,13 +1630,30 @@
       "sourceUrls": [
         "https://www.gov.uk/pip"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-16",
+      "nextEligibleCheck": "2027-01-06",
+      "dueOn": "2027-01-13",
+      "lastAttempt": "2026-12-16",
+      "lastOutcome": "source_confirmed",
+      "evidence": "GOV.UK explains extra living costs, daily living and mobility needs, and links to eligibility, application and review guidance. No individual entitlement was assessed.",
+      "attempts": [
+        {
+          "day": "2026-12-16",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://www.gov.uk/pip"
+          ],
+          "evidence": "GOV.UK explains extra living costs, daily living and mobility needs, and links to eligibility, application and review guidance. No individual entitlement was assessed.",
+          "finding": {
+            "field": "description",
+            "currentValue": "Official information about eligibility, making a claim and what happens after you apply.",
+            "proposedValue": "Find out how PIP can help with extra living costs if a long-term condition or disability makes everyday tasks or getting around difficult. Check eligibility, how to claim and what happens next.",
+            "sourceUrls": [
+              "https://www.gov.uk/pip"
+            ]
+          }
+        }
+      ]
     },
     "5z71qF59": {
       "title": "Hidden Disabilities Sunflower lanyards and cards",
@@ -1638,15 +1672,37 @@
       ],
       "sourceUrls": [
         "https://hdsunflower.com/uk/",
-        "https://www.royalfree.nhs.uk/patients-and-visitors/patient-information-leaflets/everyday-accessibility-supports"
+        "https://www.royalfree.nhs.uk/patients-and-visitors/patient-information-leaflets/everyday-accessibility-supports",
+        "https://hdsunflower.com/uk/insights/post/for-people-with-non-visible-disabilities"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-16",
+      "nextEligibleCheck": "2027-01-06",
+      "dueOn": "2027-01-13",
+      "lastAttempt": "2026-12-16",
+      "lastOutcome": "source_confirmed",
+      "evidence": "The UK Sunflower website lists lanyard and card packs. The Royal Free London leaflet describes the hidden disability lanyard and everyday supports for children and families. The Sunflower explainer exposed mainly navigation; no stock or entitlement was checked.",
+      "attempts": [
+        {
+          "day": "2026-12-16",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://hdsunflower.com/uk/",
+            "https://www.royalfree.nhs.uk/patients-and-visitors/patient-information-leaflets/everyday-accessibility-supports",
+            "https://hdsunflower.com/uk/insights/post/for-people-with-non-visible-disabilities"
+          ],
+          "evidence": "The UK Sunflower website lists lanyard and card packs. The Royal Free London leaflet describes the hidden disability lanyard and everyday supports for children and families. The Sunflower explainer exposed mainly navigation; no stock or entitlement was checked.",
+          "finding": {
+            "field": "description",
+            "currentValue": "A lanyard or card can let others know that you may need extra support. The Sunflower shop lists available items.",
+            "proposedValue": "A Sunflower lanyard or card can signal a non-visible disability. The Sunflower shop lists lanyards and cards. Royal Free London’s guide also covers everyday support for children and families.",
+            "sourceUrls": [
+              "https://hdsunflower.com/uk/",
+              "https://www.royalfree.nhs.uk/patients-and-visitors/patient-information-leaflets/everyday-accessibility-supports",
+              "https://hdsunflower.com/uk/insights/post/for-people-with-non-visible-disabilities"
+            ]
+          }
+        }
+      ]
     },
     "603fn9XT": {
       "title": "West London NHS mental health services",
@@ -7533,12 +7589,12 @@
     "asOf": "2026-12-16",
     "total": 293,
     "sourceChecksOverdue": 0,
-    "eligibleRemaining": 263,
+    "eligibleRemaining": 260,
     "firstDueOn": "2026-12-22",
-    "remainingDueByFirstDeadline": 264,
-    "remainingCapacityByFirstDeadline": 114,
+    "remainingDueByFirstDeadline": 261,
+    "remainingCapacityByFirstDeadline": 111,
     "minimumShortfallByFirstDeadline": 150,
     "capacitySufficient": false,
-    "note": "292 resources shared the 24 November baseline. Of 30 attempts since 15 December, 28 were confirmed. The unverified Ealing group is due for retry on 19 December. Further failures may reduce coverage."
+    "note": "292 resources shared the 24 November baseline. Of 33 attempts since 15 December, 31 were confirmed. The unverified Ealing group is due for retry on 19 December. Further failures may reduce coverage."
   }
 }
