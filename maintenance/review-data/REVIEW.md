@@ -36,31 +36,31 @@ Field: **access** · **Priority review**
 - Source: <https://ealing.foodbank.org.uk/get-help/extra-help-and-foodbank-vouchers/>
 - First found: 2026-12-15; last seen: 2026-12-15.
 
-### Citizens Advice Surrey Heath — surrey
+### Attendance Allowance — how to apply — wider-support
 Field: **access**
-- Current: Call or follow the website advice routes to arrange the appropriate support.
-- Suggested: Call the advice line Monday to Friday, 9am to 5pm, or use the advice request form on the website. You can ask for a phone or face-to-face appointment.
-- Why: Give the advice line hours and distinguish an advice request from a visit.
-- Evidence summary: The contact page gives weekday advice hours, a request form and phone or in-person appointments subject to availability.
-- Source: <https://www.citizensadvicesurreyheath.org.uk/contact-us/>
+- Current: Apply through GOV.UK online or by post. Call the helpline if you need a paper form.
+- Suggested: Apply online through GOV.UK or by post. You can print the form or call the helpline to request one. In Scotland, apply for Pension Age Disability Payment instead. Northern Ireland has a separate claim route.
+- Why: The general instructions did not distinguish the different application routes.
+- Evidence summary: The claim guide links to the Northern Ireland process and tells Scottish residents to claim Pension Age Disability Payment. It lists printing the form or requesting one by phone.
+- Source: <https://www.gov.uk/attendance-allowance/how-to-claim>
 - First found: 2026-12-17; last seen: 2026-12-17.
 
-### Citizens Advice Surrey Heath — surrey
-Field: **check**
-- Current: Face-to-face advice is normally arranged in advance. Check current opening times and urgent drop-in arrangements.
-- Suggested: Camberley drop-ins are for emergencies and urgent enquiries only, and depend on an adviser being available. The office is closed on bank holidays.
-- Why: Make the restriction clear before people travel.
-- Evidence summary: The provider limits walk-in appointments to urgent enquiries and emergencies and states that the office closes on bank holidays.
-- Source: <https://www.citizensadvicesurreyheath.org.uk/contact-us/>
+### Benefits after a hospital stay — report your discharge — wider-support
+Field: **access**
+- Current: Use the GOV.UK guide to contact the office that pays each benefit and report when you left hospital.
+- Suggested: Check the GOV.UK instructions for each benefit as soon as possible. You may need to tell more than one organisation. Give the dates you went into and left hospital, and say where you went afterwards. A friend or relative can call for you.
+- Why: The guide asks for admission and discharge details and describes help with calls. Reporting requirements differ between benefits.
+- Evidence summary: GOV.UK asks for the exact dates and discharge destination, permits a call from a friend or relative and lists different contacts for each benefit.
+- Source: <https://www.gov.uk/going-to-hospital-benefits>
 - First found: 2026-12-17; last seen: 2026-12-17.
 
-### Citizens Advice Westminster — westminster
+### Citizens Advice — find advice near you — wider-support
 Field: **access**
-- Current: Phone, send an online enquiry or find an advice hub.
-- Suggested: Call and choose option 4, send an online enquiry or check the events calendar for a local information hub. Drop-in assessments are first come, first served.
-- Why: Provide the confirmed phone menu and explain how to find in-person assessments.
-- Evidence summary: The homepage specifies option 4 and an online enquiry route. Its December hub listings state that drop-in assessments are offered in order of arrival.
-- Source: <https://www.westminstercab.org.uk/>
+- Current: Call Adviceline or use the website to find a local adviser by postcode or town.
+- Suggested: Call the free England Adviceline, usually open Monday to Friday, 9am to 5pm, except public holidays. For local help in England or Wales, search by postcode or town on the website.
+- Why: Distinguish the England telephone service from the wider local finder.
+- Evidence summary: The provider lists usual hours for England, excludes public holidays and directs people in both nations to the local search.
+- Source: <https://www.citizensadvice.org.uk/about-us/contact-us/>
 - First found: 2026-12-17; last seen: 2026-12-17.
 
 ### Citizens Advice Westminster — westminster
@@ -72,33 +72,6 @@ Field: **check**
 - Source: <https://www.westminstercab.org.uk/>
 - First found: 2026-12-17; last seen: 2026-12-17.
 
-### Citizens Advice Woking — surrey
-Field: **access**
-- Current: Call Adviceline or check the website for local assessment and appointment options.
-- Suggested: Call the free Adviceline Monday to Friday, 10am to 3.30pm. You can also drop in at Provincial House, 26 Commercial Way, Woking GU21 6EN, Tuesday to Thursday, 10am to 1pm. The website lists other local sessions.
-- Why: Distinguish phone hours from the shorter main drop-in timetable.
-- Evidence summary: The contact page lists the weekday phone service separately from the Tuesday to Thursday drop-in at Provincial House and community outreach sessions.
-- Source: <https://citizensadvicewoking.org/get-in-touch/>
-- First found: 2026-12-17; last seen: 2026-12-17.
-
-### Community Living Well — practical support navigators — westminster
-Field: **check**
-- Current: Check your GP is in the service catchment.
-- Suggested: Check your GP practice on Community Living Well’s list for Kensington and Chelsea, Queen’s Park and Paddington. Support is usually up to six sessions.
-- Why: Help people check the GP catchment and understand the usual duration without implying a guaranteed number of sessions.
-- Evidence summary: The Navigators page links to the eligible practice list and states that support is normally up to six sessions. The linked list names these areas.
-- Source: <https://communitylivingwell.co.uk/how-we-can-help-mental-health/navigators-kensington-chelsea-westminster/>
-- First found: 2026-12-17; last seen: 2026-12-17.
-
-### Community Living Well — practical support navigators — westminster
-Field: **access**
-- Current: Use the self-referral form or ask your GP.
-- Suggested: Choose “Navigators” on the Community Living Well self-referral form, or ask your GP to refer you. The form asks which GP practice you are registered with.
-- Why: Distinguish the practical support option from the other services on the form.
-- Evidence summary: The provider’s wellbeing form lists Navigators and asks for the registered GP practice. The service page also confirms the GP route.
-- Source: <https://communitylivingwell.co.uk/wellbeing-services-referral-form/>
-- First found: 2026-12-17; last seen: 2026-12-17.
-
 ### Ealing Advice Service: mental health advice route — ealing
 Field: **who**
 - Current: Adults aged 18+ in Ealing experiencing mental health difficulties.
@@ -107,6 +80,24 @@ Field: **who**
 - Evidence summary: Mind says “Over 18”, while Navigator says “18+”. The general advice service covers Ealing residents but does not settle this specialist criterion.
 - Source: <https://www.wlmind.org.uk/get-support/ealing-advice-service/>
 - First found: 2026-12-16; last seen: 2026-12-16.
+
+### GOV.UK — appeal a benefit decision — wider-support
+Field: **check**
+- Current: Appealing is free, but time limits and procedural rules apply. Usually a reconsideration decision is needed first; the guide explains exceptions. Ask an adviser if you are unsure.
+- Suggested: Appealing is free. You usually need a mandatory reconsideration first. Check your decision letter for exceptions. Normally, appeal within one month of receiving the reconsideration decision. If you’re late, explain why. The tribunal may not accept a late appeal.
+- Why: State the usual time limit and what happens if it is missed without ruling out a late appeal.
+- Evidence summary: GOV.UK specifies one month from receipt of the reconsideration decision, requires reasons for a late appeal and says that acceptance is not assured. The decision letter explains exceptions to reconsideration.
+- Source: <https://www.gov.uk/appeal-benefit-decision>
+- First found: 2026-12-17; last seen: 2026-12-17.
+
+### Help through Hardship — money and emergency food advice — wider-support
+Field: **access**
+- Current: Call the free helpline and explain what you need. An adviser can discuss support and, where appropriate, a foodbank referral.
+- Suggested: Call the free helpline Monday to Friday, 9am to 5pm, except public holidays. An adviser can discuss benefits and grants. If you need emergency food, they can help you find out where to get a food bank voucher.
+- Why: Use the provider’s stated hours and describe voucher guidance without suggesting the helpline always issues referrals.
+- Evidence summary: Trussell gives the usual weekday opening times and says advisers can help callers find out where to obtain a voucher.
+- Source: <https://www.trussell.org.uk/help-and-advice/help-through-hardship-helpline>
+- First found: 2026-12-17; last seen: 2026-12-17.
 
 ### Hillingdon Citizens Advice — hillingdon
 Field: **check**
@@ -126,6 +117,24 @@ Field: **check**
 - Source: <https://nhyouthcentre.org.uk/young-person/get-help/>
 - First found: 2026-12-14; last seen: 2026-12-16.
 
+### NHS Healthcare Travel Costs Scheme — wider-support
+Field: **who**
+- Current: People in England who meet the scheme’s benefit or low-income rules and have a qualifying NHS appointment.
+- Suggested: In England, you or your partner must meet the qualifying benefit or low-income rules. You need a referral from a health professional for specialist NHS care or tests. The appointment must be on a separate visit from the referral.
+- Why: Explain the separate-visit requirement and whose financial circumstances may qualify.
+- Evidence summary: The scheme lists three conditions: qualifying benefits or low income for the patient or partner, a specialist referral and a separate visit for treatment or tests.
+- Source: <https://www.nhs.uk/nhs-services/help-with-health-costs/healthcare-travel-costs-scheme-htcs/>
+- First found: 2026-12-17; last seen: 2026-12-17.
+
+### NHS Healthcare Travel Costs Scheme — wider-support
+Field: **access**
+- Current: Read the NHS eligibility guide and ask the hospital or clinic how to claim. Keep travel receipts and appointment information.
+- Suggested: Keep your travel receipts, appointment letter or card and proof of eligibility. Ask reception where to claim. If the hospital or clinic has no cashier, use form HC5(T) by post. Normally, claim within three months of your appointment.
+- Why: Make the evidence, postal route and usual refund window clear.
+- Evidence summary: The NHS lists receipts, the appointment letter or card and proof of entitlement. It directs patients without cashier facilities to HC5(T) and gives a three-month postal claim period.
+- Source: <https://www.nhs.uk/nhs-services/help-with-health-costs/healthcare-travel-costs-scheme-htcs/>
+- First found: 2026-12-17; last seen: 2026-12-17.
+
 ### Sexual Assault and Abuse Support Service — milton-keynes
 Field: **check**
 - Current: Ask about the available support, referral process and waiting times. You can discuss historical abuse as well as recent experiences.
@@ -143,24 +152,6 @@ Field: **check**
 - Evidence summary: The centre page lists crisis support for people sleeping rough or homeless from 8am to 10.30am on Christmas and New Year bank holidays without specifying a year. Do not assume these times apply this winter.
 - Source: <https://www.unitymk.org/ups-welfare-centre>
 - First found: 2026-12-14; last seen: 2026-12-14.
-
-### Westminster — cost of living support hub — westminster
-Field: **access**
-- Current: Choose the type of help you need on the council page.
-- Suggested: Choose the type of help you need on the council page. For food support, you can check services by day of the week or use the map. Check whether you need a referral or an application before travelling.
-- Why: Point people to the food timetable and service-specific access requirements.
-- Evidence summary: The council lists services by day, links to an interactive map and distinguishes referral-only services from those requiring an application.
-- Source: <https://www.westminster.gov.uk/cost-of-living-support/food-support-services>
-- First found: 2026-12-17; last seen: 2026-12-17.
-
-### Westminster — Housing Benefit and Council Tax Support — westminster
-Field: **access**
-- Current: Call or follow the online application links.
-- Suggested: Call free, including from a mobile, Monday to Friday, 8am to 6pm. You can ask for language support or a home visit. Online, you can apply for Housing Benefit or Council Tax Support, report a change and upload evidence.
-- Why: Explain options for residents who need help using the online service and those reporting a change.
-- Evidence summary: The council lists the freephone number and hours, language line, home visits on request and online options for applications, changes and supporting documents.
-- Source: <https://www.westminster.gov.uk/benefits/contact-us-about-housing-benefit-and-council-tax-support>
-- First found: 2026-12-17; last seen: 2026-12-17.
 
 
 ## Could not verify

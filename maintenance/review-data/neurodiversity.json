@@ -2092,13 +2092,23 @@
         "https://atlantic-books.co.uk/book/neurotribes/",
         "https://www.ted.com/talks/steve_silberman_the_forgotten_history_of_autism"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-17",
+      "nextEligibleCheck": "2027-01-07",
+      "dueOn": "2027-01-14",
+      "lastAttempt": "2026-12-17",
+      "lastOutcome": "source_confirmed",
+      "evidence": "Atlantic Books describes NeuroTribes as a history of autism. TED identifies the accompanying talk, The forgotten history of autism, and summarises its subject. The talk page was checked, not video playback.",
+      "attempts": [
+        {
+          "day": "2026-12-17",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://atlantic-books.co.uk/book/neurotribes/",
+            "https://www.ted.com/talks/steve_silberman_the_forgotten_history_of_autism"
+          ],
+          "evidence": "Atlantic Books describes NeuroTribes as a history of autism. TED identifies the accompanying talk, The forgotten history of autism, and summarises its subject. The talk page was checked, not video playback."
+        }
+      ]
     },
     "86g2XTTI": {
       "title": "ADHD Working",
@@ -2112,15 +2122,56 @@
         }
       ],
       "sourceUrls": [
-        "https://adhdworking.co.uk/"
+        "https://adhdworking.co.uk/",
+        "https://adhdworking.co.uk/adhd-training-for-businesses/"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-17",
+      "nextEligibleCheck": "2027-01-07",
+      "dueOn": "2027-01-14",
+      "lastAttempt": "2026-12-17",
+      "lastOutcome": "source_confirmed",
+      "evidence": "The provider homepage introduces its ADHD work. The dedicated business course page lists self-paced video lessons, assessment, a three-hour study time and £75 for single access. Group pricing varies.",
+      "attempts": [
+        {
+          "day": "2026-12-17",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://adhdworking.co.uk/",
+            "https://adhdworking.co.uk/adhd-training-for-businesses/"
+          ],
+          "evidence": "The provider homepage introduces its ADHD work. The dedicated business course page lists self-paced video lessons, assessment, a three-hour study time and £75 for single access. Group pricing varies.",
+          "findings": [
+            {
+              "field": "description",
+              "currentValue": "Training about ADHD at work. The provider lists course content, formats and prices.",
+              "proposedValue": "A self-paced online course about ADHD at work for managers and colleagues. It includes video lessons and an assessment. The provider lists three hours of study and £75 for one person. Check the course page for group prices.",
+              "sourceUrls": [
+                "https://adhdworking.co.uk/",
+                "https://adhdworking.co.uk/adhd-training-for-businesses/"
+              ]
+            },
+            {
+              "field": "links",
+              "currentValue": [
+                {
+                  "label": "ADHDworking",
+                  "url": "https://adhdworking.co.uk/"
+                }
+              ],
+              "proposedValue": [
+                {
+                  "label": "ADHDworking workplace course and prices",
+                  "url": "https://adhdworking.co.uk/adhd-training-for-businesses/"
+                }
+              ],
+              "sourceUrls": [
+                "https://adhdworking.co.uk/",
+                "https://adhdworking.co.uk/adhd-training-for-businesses/"
+              ]
+            }
+          ]
+        }
+      ]
     },
     "886eVasW": {
       "title": "Autism Links group directory",
@@ -2134,15 +2185,32 @@
         }
       ],
       "sourceUrls": [
-        "https://www.autism.org.uk/autism-services-directory"
+        "https://www.autism.org.uk/autism-services-directory",
+        "https://www.autism.org.uk/autism-services-directory/directory-user-guides",
+        "https://www.autismlinks.co.uk/support-groups"
       ],
       "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
+      "nextEligibleCheck": "2026-12-18",
       "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastAttempt": "2026-12-17",
+      "lastOutcome": "unable_to_verify",
+      "evidence": "The public source card points to Autism Links support groups. That page returned HTTP 403, so the named directory could not be verified. The displayed National Autistic Society alternative and its guide confirm a UK directory covering social groups. No closure inferred.",
+      "attempts": [
+        {
+          "day": "2026-12-17",
+          "outcome": "unable_to_verify",
+          "sourceUrls": [
+            "https://www.autism.org.uk/autism-services-directory",
+            "https://www.autism.org.uk/autism-services-directory/directory-user-guides",
+            "https://www.autismlinks.co.uk/support-groups"
+          ],
+          "evidence": "The public source card points to Autism Links support groups. That page returned HTTP 403, so the named directory could not be verified. The displayed National Autistic Society alternative and its guide confirm a UK directory covering social groups. No closure inferred.",
+          "nextRetry": "2026-12-18"
+        }
+      ],
+      "nextRetry": "2026-12-18",
+      "retryCount": 0,
+      "consecutiveFailures": 1
     },
     "8XkMEmWG": {
       "title": "Research on cognition in older autistic adults",
@@ -7764,12 +7832,12 @@
     "asOf": "2026-12-17",
     "total": 293,
     "sourceChecksOverdue": 0,
-    "eligibleRemaining": 251,
+    "eligibleRemaining": 248,
     "firstDueOn": "2026-12-22",
-    "remainingDueByFirstDeadline": 252,
-    "remainingCapacityByFirstDeadline": 102,
-    "minimumShortfallByFirstDeadline": 150,
+    "remainingDueByFirstDeadline": 250,
+    "remainingCapacityByFirstDeadline": 99,
+    "minimumShortfallByFirstDeadline": 151,
     "capacitySufficient": false,
-    "note": "292 resources shared the 24 November baseline. Of 42 attempts since 15 December, 40 were confirmed. The unverified Ealing group is due for retry on 19 December. Further failures may reduce coverage."
+    "note": "292 resources shared the 24 November baseline. Of 45 attempts since 15 December, 42 were confirmed. Autism Links is due for retry on 18 December and the Ealing group on 19 December. Further failures may reduce coverage."
   }
 }

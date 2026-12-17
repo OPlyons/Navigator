@@ -665,6 +665,332 @@
       "findings": [],
       "kind": "regular",
       "fingerprint": "9fb7b49c3c4f6b92ee1b26210b20fc102520601ead13f7c2277f98ea734d38e4"
+    },
+    {
+      "id": "wider-attendance-allowance-claim",
+      "status": "changes_found",
+      "summary": "GOV.UK confirms the State Pension age and care or supervision requirements, online and postal claims, the helpline, Relay UK and BSL. Its dated Christmas and New Year hours match the existing notice.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.gov.uk/attendance-allowance/how-to-claim",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The claim guide explains online and paper applications, the form request line, different routes for Scotland and Northern Ireland and the December 2026 and January 2027 timetable."
+        },
+        {
+          "url": "https://www.gov.uk/attendance-allowance/eligibility",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Eligibility depends on care or supervision needs as well as age, disability or health condition and the other qualifying rules."
+        }
+      ],
+      "findings": [
+        {
+          "field": "access",
+          "currentValue": "Apply through GOV.UK online or by post. Call the helpline if you need a paper form.",
+          "proposedValue": "Apply online through GOV.UK or by post. You can print the form or call the helpline to request one. In Scotland, apply for Pension Age Disability Payment instead. Northern Ireland has a separate claim route.",
+          "reason": "The general instructions did not distinguish the different application routes.",
+          "sourceUrl": "https://www.gov.uk/attendance-allowance/how-to-claim",
+          "evidence": "The claim guide links to the Northern Ireland process and tells Scottish residents to claim Pension Age Disability Payment. It lists printing the form or requesting one by phone.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "4f623fd95b5d9547a681a1f92e8296a07567d0f0ee503603c7ebb639e69de06a"
+    },
+    {
+      "id": "wider-benefit-appeal-guidance",
+      "status": "changes_found",
+      "summary": "GOV.UK confirms independent tribunal appeals for eligible benefits and Child Maintenance decisions. It explains free appeals, reconsideration, time limits and exceptions. Separate processes apply in Northern Ireland and for Social Security Scotland decisions.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://www.gov.uk/appeal-benefit-decision",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The tribunal overview states that appeals are free, sets out the usual deadline and late appeal process, and explains when reconsideration is not needed."
+        },
+        {
+          "url": "https://www.gov.uk/appeal-benefit-decision/submit-appeal",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The submission guide distinguishes online appeals from postal forms, including separate forms for Child Maintenance and HMRC decisions."
+        }
+      ],
+      "findings": [
+        {
+          "field": "check",
+          "currentValue": "Appealing is free, but time limits and procedural rules apply. Usually a reconsideration decision is needed first; the guide explains exceptions. Ask an adviser if you are unsure.",
+          "proposedValue": "Appealing is free. You usually need a mandatory reconsideration first. Check your decision letter for exceptions. Normally, appeal within one month of receiving the reconsideration decision. If you’re late, explain why. The tribunal may not accept a late appeal.",
+          "reason": "State the usual time limit and what happens if it is missed without ruling out a late appeal.",
+          "sourceUrl": "https://www.gov.uk/appeal-benefit-decision",
+          "evidence": "GOV.UK specifies one month from receipt of the reconsideration decision, requires reasons for a late appeal and says that acceptance is not assured. The decision letter explains exceptions to reconsideration.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "f3b607f833cba57921173589bd9f901f37d61d91645ee7ee3662334285737eb8"
+    },
+    {
+      "id": "wider-benefits-after-hospital",
+      "status": "changes_found",
+      "summary": "GOV.UK asks for exact dates and the discharge destination, and lists different reporting routes by benefit. A friend or relative can call on your behalf. The guide does not confirm how any individual payment will change.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.gov.uk/going-to-hospital-benefits",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The guide lists information needed about a stay and explains that more than one organisation may need to be notified. It gives benefit-specific instructions, including an online route for Universal Credit."
+        }
+      ],
+      "findings": [
+        {
+          "field": "access",
+          "currentValue": "Use the GOV.UK guide to contact the office that pays each benefit and report when you left hospital.",
+          "proposedValue": "Check the GOV.UK instructions for each benefit as soon as possible. You may need to tell more than one organisation. Give the dates you went into and left hospital, and say where you went afterwards. A friend or relative can call for you.",
+          "reason": "The guide asks for admission and discharge details and describes help with calls. Reporting requirements differ between benefits.",
+          "sourceUrl": "https://www.gov.uk/going-to-hospital-benefits",
+          "evidence": "GOV.UK asks for the exact dates and discharge destination, permits a call from a friend or relative and lists different contacts for each benefit.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "ab86c08b80b79f56057ec58dbbdf34f6e3e7e214063f560ab97cdf2d77cce28f"
+    },
+    {
+      "id": "wider-carers-allowance-claim",
+      "status": "no_change_found",
+      "summary": "GOV.UK confirms the caring, age, residence and earnings rules, online and postal claims, the form request number and independent advice routes. A claim can affect benefits for both people.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.gov.uk/carers-allowance/how-to-claim",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The claim page lists online applications, postal forms, the telephone route, Carers UK and Citizens Advice. It directs people in Scotland to Carer Support Payment."
+        },
+        {
+          "url": "https://www.gov.uk/carers-allowance/eligibility",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The provider sets out care hours, age, residence, earnings and other qualifying rules."
+        },
+        {
+          "url": "https://www.gov.uk/carers-allowance/effect-on-other-benefits",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The guidance explains how an award may affect other payments for the carer and the person receiving care."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "0c481ef79ddf6ba1d770aff2a3985779e7887fa95dc59d8f8c8c68dc0088210d"
+    },
+    {
+      "id": "wider-citizens-advice",
+      "status": "changes_found",
+      "summary": "Citizens Advice confirms the free England Adviceline, usual weekday hours, Relay UK and the local finder for England and Wales. Local coverage and opening hours vary.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://www.citizensadvice.org.uk/about-us/contact-us/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The contact page lists free calls, weekday hours, public holiday exceptions, local coverage gaps and a separate Welsh route. It offers advice across benefits, debt, work and housing."
+        },
+        {
+          "url": "https://www.citizensadvice.org.uk/about-us/contact-us/nearby/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The finder takes a postcode or town for local services in England and Wales."
+        }
+      ],
+      "findings": [
+        {
+          "field": "access",
+          "currentValue": "Call Adviceline or use the website to find a local adviser by postcode or town.",
+          "proposedValue": "Call the free England Adviceline, usually open Monday to Friday, 9am to 5pm, except public holidays. For local help in England or Wales, search by postcode or town on the website.",
+          "reason": "Distinguish the England telephone service from the wider local finder.",
+          "sourceUrl": "https://www.citizensadvice.org.uk/about-us/contact-us/",
+          "evidence": "The provider lists usual hours for England, excludes public holidays and directs people in both nations to the local search.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "e7383c46c264c4efb0a2bea804e6dc627b6eeb93bea6a0091fe5472bd76c636f"
+    },
+    {
+      "id": "wider-healthcare-travel-costs",
+      "status": "changes_found",
+      "summary": "The NHS confirms the financial and referral rules, a separate trip for the appointment, exclusions and advance help in some cases. NHSBSA lists the HC5(T) travel refund form for England.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://www.nhs.uk/nhs-services/help-with-health-costs/healthcare-travel-costs-scheme-htcs/",
+          "ownerType": "nhs",
+          "retrieval": "page",
+          "note": "The NHS lists three qualifying conditions, evidence for refunds, advance agreement for taxis, possible advance payments, exclusions and a postal alternative."
+        },
+        {
+          "url": "https://faq.nhsbsa.nhs.uk/knowledgebase/article/KA-03885/en-us",
+          "ownerType": "nhs",
+          "retrieval": "page",
+          "note": "The NHS Business Services Authority lists the England travel form and the usual three-month claim period."
+        }
+      ],
+      "findings": [
+        {
+          "field": "who",
+          "currentValue": "People in England who meet the scheme’s benefit or low-income rules and have a qualifying NHS appointment.",
+          "proposedValue": "In England, you or your partner must meet the qualifying benefit or low-income rules. You need a referral from a health professional for specialist NHS care or tests. The appointment must be on a separate visit from the referral.",
+          "reason": "Explain the separate-visit requirement and whose financial circumstances may qualify.",
+          "sourceUrl": "https://www.nhs.uk/nhs-services/help-with-health-costs/healthcare-travel-costs-scheme-htcs/",
+          "evidence": "The scheme lists three conditions: qualifying benefits or low income for the patient or partner, a specialist referral and a separate visit for treatment or tests.",
+          "priority": "normal"
+        },
+        {
+          "field": "access",
+          "currentValue": "Read the NHS eligibility guide and ask the hospital or clinic how to claim. Keep travel receipts and appointment information.",
+          "proposedValue": "Keep your travel receipts, appointment letter or card and proof of eligibility. Ask reception where to claim. If the hospital or clinic has no cashier, use form HC5(T) by post. Normally, claim within three months of your appointment.",
+          "reason": "Make the evidence, postal route and usual refund window clear.",
+          "sourceUrl": "https://www.nhs.uk/nhs-services/help-with-health-costs/healthcare-travel-costs-scheme-htcs/",
+          "evidence": "The NHS lists receipts, the appointment letter or card and proof of entitlement. It directs patients without cashier facilities to HC5(T) and gives a three-month postal claim period.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "13f3ea11a915c703ab32e86ac3bd56dc9dec2d4d3b3d27593bb9859de71f9aa3"
+    },
+    {
+      "id": "wider-help-through-hardship",
+      "status": "changes_found",
+      "summary": "Trussell confirms free advice for people in England and Wales, weekday hours, interpreting, BSL and Relay UK. The published Christmas break matches the listed days and times. Advisers can help people find where to get a food voucher.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://www.trussell.org.uk/help-and-advice/help-through-hardship-helpline",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Trussell lists weekday hours, holiday exceptions, benefits and grants advice, accessible contact routes and help finding a food voucher."
+        },
+        {
+          "url": "https://www.trussell.org.uk/help-and-advice/getting-help-over-christmas",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The seasonal guidance asks people to check local food bank and voucher provider hours."
+        },
+        {
+          "url": "https://www.trussell.org.uk/our-work/what-we-do/how-food-banks-work",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The food bank guide explains that community organisations can refer people for a voucher to exchange for food."
+        }
+      ],
+      "findings": [
+        {
+          "field": "access",
+          "currentValue": "Call the free helpline and explain what you need. An adviser can discuss support and, where appropriate, a foodbank referral.",
+          "proposedValue": "Call the free helpline Monday to Friday, 9am to 5pm, except public holidays. An adviser can discuss benefits and grants. If you need emergency food, they can help you find out where to get a food bank voucher.",
+          "reason": "Use the provider’s stated hours and describe voucher guidance without suggesting the helpline always issues referrals.",
+          "sourceUrl": "https://www.trussell.org.uk/help-and-advice/help-through-hardship-helpline",
+          "evidence": "Trussell gives the usual weekday opening times and says advisers can help callers find out where to obtain a voucher.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "fd254ea6bafb3f57459df7521b1a0c9556be6ff6e6c68bc6049ef984ae14d79b"
+    },
+    {
+      "id": "wider-help-to-claim",
+      "status": "no_change_found",
+      "summary": "Citizens Advice confirms free Help to Claim phone support, online chat, interpreters, Relay UK and BSL. Advisers can help with an application and check the first payment. England and Wales have separate phone routes.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://www.citizensadvice.org.uk/benefits/universal-credit/claiming/contact-us-about-universal-credit/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The England page confirms the number, early claim and first payment help, chat, interpreting and accessible contact options."
+        },
+        {
+          "url": "https://www.citizensadvice.org.uk/wales/benefits/universal-credit/claiming/contact-us-about-universal-credit/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The Wales page confirms a separate Welsh phone route and online chat."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "9cdea9dc6a38e2cbe22c1fa6a92354ec1d7e34f62a192eb08322329f8111542f"
     }
   ]
 }
