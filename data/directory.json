@@ -42221,6 +42221,59 @@
           "https://fsd.hounslow.gov.uk/SynergyWeb/Family_Hubs/S4LParentSupport_Domestic_Violence_and_Sexual_Abuse.aspx"
         ]
       }
+    },
+    {
+      "id": "hillingdon-sorted",
+      "directoryId": "hillingdon",
+      "name": "SORTED Hillingdon — drug and alcohol support for young people",
+      "category": "Alcohol and drug support",
+      "description": "You can talk in confidence with a counsellor about drugs or alcohol. Family and friends can get advice too.",
+      "who": "Young people in Hillingdon who are worried about their drug or alcohol use.",
+      "access": "Call 01895 277222 and ask for SORTED.",
+      "check": "Ask the team which support is available for your age and whether there is a charge.",
+      "coverage": "London Borough of Hillingdon.",
+      "url": "https://pre.hillingdon.gov.uk/health-wellbeing/substance-misuse",
+      "phone": "01895 277222",
+      "picture": "talk",
+      "tags": [
+        "drugs",
+        "alcohol",
+        "young people",
+        "young adults",
+        "teenagers",
+        "youth",
+        "substance misuse",
+        "one-to-one counselling",
+        "family support"
+      ],
+      "audiences": [
+        "young-adults",
+        "relationships"
+      ],
+      "lastChecked": "2026-12-17",
+      "nextReview": "2027-01-14",
+      "sourceUrl": "https://pre.hillingdon.gov.uk/health-wellbeing/substance-misuse",
+      "sourceOwner": "Hillingdon Council",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-12-17",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "phone",
+          "url",
+          "coverage"
+        ],
+        "notes": "Hillingdon Council lists ages 11–25 for SORTED and 11–19 for its targeted mentoring and counselling programme. The council’s substance misuse page gives 01895 277222. Ask the team about age eligibility, costs and current availability.",
+        "evidenceUrls": [
+          "https://pre.hillingdon.gov.uk/health-wellbeing/substance-misuse",
+          "https://pre.hillingdon.gov.uk/youth-offer/targeted-programmes"
+        ]
+      }
     }
   ],
   "areaDownloads": {
