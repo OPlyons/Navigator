@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "kind": "source_reviews",
+  "sourceDay": "2026-12-17",
+  "applied": [
+    {
+      "id": "surrey-citizens-advice-surrey-heath",
+      "checkedOn": "2026-12-17",
+      "fields": [
+        "access",
+        "check"
+      ],
+      "beforeFingerprint": "c9d75c6a90352bd5aa0dd5b88bbbadcc6bc3bd4c6fbacb6a1a14443b35ac38b6",
+      "afterFingerprint": "00fab7422e5a822d50d70aa065123f2835867e3e872587c6666b2e99d4970852"
+    },
+    {
+      "id": "surrey-citizens-advice-woking",
+      "checkedOn": "2026-12-17",
+      "fields": [
+        "access"
+      ],
+      "beforeFingerprint": "62782b45afa954962c34a768d98c8bac333d271d554458fda6e3ec253068676f",
+      "afterFingerprint": "b01b6b6009f318dd76b15845dd96edc589f22c1723214b028ff82f0bc3385905"
+    },
+    {
+      "id": "turn2us",
+      "checkedOn": "2026-12-17",
+      "fields": [],
+      "beforeFingerprint": "72d6e080f6419c45c57702533a02a52f9a0dedf57f20127b40c296cc80a6563b",
+      "afterFingerprint": "72d6e080f6419c45c57702533a02a52f9a0dedf57f20127b40c296cc80a6563b"
+    },
+    {
+      "id": "westminster-benefit-support",
+      "checkedOn": "2026-12-17",
+      "fields": [
+        "access"
+      ],
+      "beforeFingerprint": "3b6d9f0981f432e227b1c1ea0388ff14fd81b903f3322121fda9e97dec801a2a",
+      "afterFingerprint": "256b4759231595b752318dd5165cf37bcfbd49e6ef5f91f9c687106dba5b742c"
+    },
+    {
+      "id": "westminster-citizens-advice",
+      "checkedOn": "2026-12-17",
+      "fields": [
+        "access"
+      ],
+      "beforeFingerprint": "104d495d4590d3e63a50e69acfe5fc9bbeeb991604078399bec629de6960f34f",
+      "afterFingerprint": "0494cfa2b9c7080d5cabfaf31dac83ede31dd7f6135ae1ffec07dd289967812c"
+    },
+    {
+      "id": "westminster-clw-navigators",
+      "checkedOn": "2026-12-17",
+      "fields": [
+        "check",
+        "access"
+      ],
+      "beforeFingerprint": "a263f8dc30883345fc5894f17d0ea69c3697779cec7a376b098a44e48b8e494b",
+      "afterFingerprint": "114ab7e9a0b7e071b1ce845eba1e542f6d7365649df1f5b4b9560764883167db"
+    },
+    {
+      "id": "westminster-living-costs",
+      "checkedOn": "2026-12-17",
+      "fields": [
+        "access"
+      ],
+      "beforeFingerprint": "988cc1f8e5ced3ab513b53e7ab313e8f484753616fd6f90400275688cd476b41",
+      "afterFingerprint": "f645d96ccc7cd7b5586e40bb1aa8a7b77f1ee71bccb1b97ddc9c437f651b6d24"
+    },
+    {
+      "id": "wider-advicenow-pip-challenge",
+      "checkedOn": "2026-12-17",
+      "fields": [],
+      "beforeFingerprint": "9fb7b49c3c4f6b92ee1b26210b20fc102520601ead13f7c2277f98ea734d38e4",
+      "afterFingerprint": "9fb7b49c3c4f6b92ee1b26210b20fc102520601ead13f7c2277f98ea734d38e4"
+    }
+  ],
+  "skipped": []
+}
