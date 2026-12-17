@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "kind": "source_reviews",
+  "sourceDay": "2026-12-17",
+  "applied": [
+    {
+      "id": "wider-national-debtline",
+      "checkedOn": "2026-12-17",
+      "fields": [],
+      "beforeFingerprint": "8e915fc7531105fad06271ae17743764bb5d7f7cba4558830fbea8a3c2be2180",
+      "afterFingerprint": "8e915fc7531105fad06271ae17743764bb5d7f7cba4558830fbea8a3c2be2180"
+    },
+    {
+      "id": "wider-pension-credit-claim",
+      "checkedOn": "2026-12-17",
+      "fields": [
+        "access"
+      ],
+      "beforeFingerprint": "a979a7c1f04f310873940b738f8e42b0564f31e2cce7d8d53508dd4ac5693337",
+      "afterFingerprint": "36f56866fcc72f00583705203b7580668a92e4702f74d9a217d3745c5e2dd2df"
+    },
+    {
+      "id": "wider-pip-claim",
+      "checkedOn": "2026-12-17",
+      "fields": [],
+      "beforeFingerprint": "47a33f60e42fd7ad6b9dbb794c471c1a99af8bc0e3904801fd39d292a8ba1f67",
+      "afterFingerprint": "47a33f60e42fd7ad6b9dbb794c471c1a99af8bc0e3904801fd39d292a8ba1f67"
+    },
+    {
+      "id": "wider-priority-services-register",
+      "checkedOn": "2026-12-17",
+      "fields": [
+        "check"
+      ],
+      "beforeFingerprint": "34979ef01fae923cd624c4db96d72d7303fac4bf63621f1ffe8f871f4f117374",
+      "afterFingerprint": "5d0db79e52d5e8fde9336a503d36781f4d9b6b6599e8706c3aaf595131077ed7"
+    },
+    {
+      "id": "wider-universal-credit-claim",
+      "checkedOn": "2026-12-17",
+      "fields": [
+        "check"
+      ],
+      "beforeFingerprint": "3345b6d6f2667ea88a56c7f4c59df9b7cef90f53a49cd68ca010ec5b045ff4a8",
+      "afterFingerprint": "dd36a6fc0c83bb09f2d8324393c079cf5dea9cf4906f60356e757ae582c093a0"
+    },
+    {
+      "id": "barnet-discovered-8a0ac1893f2c",
+      "checkedOn": "2026-12-17",
+      "fields": [
+        "check"
+      ],
+      "beforeFingerprint": "a1240a8af3a44fc9a9ed2eebaec891434dd9adbb29a7929076c9bb62e287d29e",
+      "afterFingerprint": "9548cbb7de6eb1149cf3562517adf27544a81690aeefb48047b1adf04e56e6fe"
+    },
+    {
+      "id": "harrow-conversation-cafe",
+      "checkedOn": "2026-12-17",
+      "fields": [
+        "access",
+        "check"
+      ],
+      "beforeFingerprint": "dbc3bdf4d6b74ade2c9a6deba6fdef0ecfd50410813a269eac07d5174bfc6178",
+      "afterFingerprint": "047c75bed03690cf747e3f932c20278a17c4508b077220280e7ead00171d6207"
+    },
+    {
+      "id": "harrow-law-centre",
+      "checkedOn": "2026-12-17",
+      "fields": [],
+      "beforeFingerprint": "c943fb698f499f861834266618e85a1ce7b4165a1a2526af797aabf5b5973f6d",
+      "afterFingerprint": "c943fb698f499f861834266618e85a1ce7b4165a1a2526af797aabf5b5973f6d"
+    }
+  ],
+  "skipped": []
+}

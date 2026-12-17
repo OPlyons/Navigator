@@ -3894,8 +3894,8 @@
       "category": "Local service directories",
       "description": "Drop-in support with social care, caring, wellbeing and finding local community connections.",
       "who": "Harrow residents; proof of address is required.",
-      "access": "Choose a venue from the council timetable and come along.",
-      "check": "Weekly sessions cannot usually help with housing or Council Tax. Check the separate Bigger Conversation event and current arrangements.",
+      "access": "Choose a venue on the council timetable and bring proof of address. At St Peter’s Church on Tuesdays, register by noon even though the session runs until 1pm.",
+      "check": "Weekly sessions cannot help with homelessness, housing or Council Tax. For housing advice, check the council’s separate Bigger Conversation events. The café cannot provide translation.",
       "url": "https://www.harrow.gov.uk/adult-social-care/conversation-cafe",
       "phone": "020 4583 4088",
       "picture": "community",
@@ -3907,8 +3907,8 @@
         "digital help",
         "community"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-17",
+      "nextReview": "2027-01-14",
       "sourceUrl": "https://www.harrow.gov.uk/adult-social-care/conversation-cafe",
       "sourceOwner": "Harrow Council",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -3916,13 +3916,18 @@
         "carers"
       ],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-17",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "check",
+          "phone",
+          "url"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "Harrow Council confirms the residency and proof of address rules, the weekly café timetable and the Christmas break from 19 December until sessions resume on 5 January.",
         "evidenceUrls": [
           "https://www.harrow.gov.uk/adult-social-care/conversation-cafe"
         ]
@@ -4292,8 +4297,8 @@
         "education",
         "rights"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-17",
+      "nextReview": "2027-01-14",
       "sourceUrl": "https://harrowlawcentre.org.uk/",
       "sourceOwner": "Harrow Law Centre",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -4301,13 +4306,18 @@
         "culture-faith"
       ],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-17",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "check",
+          "phone",
+          "url"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "Harrow Law Centre confirms free specialist advice for people who live or work in Harrow. Contact the centre by phone or email to arrange an appointment.",
         "evidenceUrls": [
           "https://harrowlawcentre.org.uk/"
         ]
@@ -29227,7 +29237,7 @@
       "category": "Money and benefits",
       "description": "Official guidance on extra support with living costs for eligible people over State Pension age.",
       "who": "People over State Pension age on a low income; household and residence rules apply.",
-      "access": "Use the online service, call the claim line, or request a paper form. Age UK or Citizens Advice can help with forms.",
+      "access": "You can start a claim up to four months before you reach State Pension age. To apply online, you must have already applied for your State Pension. You can also call the claim line or request a paper form. Age UK or Citizens Advice can help with the form.",
       "check": "Check current eligibility, including any partner’s age and income. Applying does not guarantee an award.",
       "url": "https://www.gov.uk/pension-credit/how-to-claim",
       "phone": "0800 99 1234",
@@ -29240,8 +29250,8 @@
         "low income",
         "forms"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-17",
+      "nextReview": "2027-01-14",
       "sourceUrl": "https://www.gov.uk/pension-credit/how-to-claim",
       "sourceOwner": "Department for Work and Pensions",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -29249,15 +29259,22 @@
         "older"
       ],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-17",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "check",
+          "phone",
+          "url"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "GOV.UK confirms when you can start a claim, which online route to use and how to apply by phone or post.",
         "evidenceUrls": [
-          "https://www.gov.uk/pension-credit/how-to-claim"
+          "https://www.gov.uk/pension-credit/how-to-claim",
+          "https://www.gov.uk/pension-credit/eligibility",
+          "https://www.gov.uk/pension-credit"
         ]
       }
     },
@@ -29282,8 +29299,8 @@
         "neurodiversity",
         "claim forms"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-17",
+      "nextReview": "2027-01-14",
       "sourceUrl": "https://www.gov.uk/pip/how-to-claim",
       "sourceOwner": "Department for Work and Pensions",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -29292,20 +29309,21 @@
         "disabled"
       ],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-17",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
           "who",
           "access",
+          "check",
           "phone",
-          "coverage",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "GOV.UK confirms phone and postal claims, the postcode check for applying online, relay services and help with the form.",
         "evidenceUrls": [
-          "https://www.gov.uk/pip/how-to-claim"
+          "https://www.gov.uk/pip/how-to-claim",
+          "https://www.gov.uk/pip/eligibility"
         ]
       }
     },
@@ -31052,7 +31070,7 @@
       "description": "Official guidance on starting a Universal Credit claim and the information you will need.",
       "who": "People on a low income or needing help with living costs who meet the rules.",
       "access": "Read the GOV.UK guide. Apply online, or use the phone route if you cannot claim online. Help to Claim can support you.",
-      "check": "Check eligibility first. If you already receive benefits, ask an adviser before switching because a claim can affect them.",
+      "check": "Before you apply, check whether you’ll be better off. Some benefits may stop and you may not be able to claim them again, even if your Universal Credit claim is refused. Citizens Advice’s Help to Claim service can advise you for free.",
       "url": "https://www.gov.uk/universal-credit/how-to-claim",
       "phone": "",
       "picture": "community",
@@ -31064,22 +31082,27 @@
         "claim forms",
         "housing costs"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-17",
+      "nextReview": "2027-01-14",
       "sourceUrl": "https://www.gov.uk/universal-credit/how-to-claim",
       "sourceOwner": "Department for Work and Pensions",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-17",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "check",
+          "url"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "GOV.UK confirms the online and phone routes, free Help to Claim support and the risk to existing benefits.",
         "evidenceUrls": [
-          "https://www.gov.uk/universal-credit/how-to-claim"
+          "https://www.gov.uk/universal-credit/how-to-claim",
+          "https://www.gov.uk/universal-credit/who-can-get-universal-credit"
         ]
       },
       "serviceNotice": {
@@ -32650,8 +32673,8 @@
         "free debt advice"
       ],
       "audiences": [],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-17",
+      "nextReview": "2027-01-14",
       "sourceUrl": "https://nationaldebtline.org/get-help/call/",
       "sourceOwner": "National Debtline — Money Advice Trust",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -32663,14 +32686,19 @@
         "money"
       ],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-17",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
-          "url"
+          "who",
+          "access",
+          "check",
+          "phone",
+          "url",
+          "coverage"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "National Debtline confirms free, confidential advice in England, Wales and Scotland by phone, webchat and the My Money Steps online tool.",
         "evidenceUrls": [
           "https://nationaldebtline.org/get-help/call/"
         ]
@@ -37271,7 +37299,7 @@
       "description": "Extra help from energy suppliers and network operators, including accessible communication and support during disruption.",
       "who": "People in Great Britain who need extra support, including after hospital or because of a mental health condition, disability or other circumstances.",
       "access": "Contact your energy supplier or network operator and ask to join its Priority Services Register.",
-      "check": "Explain the support you need. Gas and electricity suppliers may need separate requests. Ask what help is available in your circumstances. This is extra support, not a grant towards energy bills.",
+      "check": "Explain what support you need. If your gas and electricity suppliers are different, contact each one separately. If you switch supplier, ask to join the new supplier’s register. This is extra support, not a grant towards energy bills.",
       "url": "https://www.ofgem.gov.uk/your-energy-supply/how-manage-your-energy-supply/join-your-suppliers-priority-services-register",
       "picture": "home",
       "tags": [
@@ -37294,20 +37322,23 @@
       "verificationStatus": "Automated source check; current availability not confirmed",
       "coverage": "England, Scotland and Wales",
       "nextStep": "Ask your energy supplier about extra support while you recover at home.",
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-17",
+      "nextReview": "2027-01-14",
       "national": true,
       "phone": "",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-17",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
+          "who",
+          "access",
+          "check",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "Ofgem confirms extra help during disruption, accessible bills and how to join. The page gives examples of who can ask for support but does not list the countries covered.",
         "evidenceUrls": [
           "https://www.ofgem.gov.uk/your-energy-supply/how-manage-your-energy-supply/join-your-suppliers-priority-services-register"
         ]
@@ -38729,7 +38760,7 @@
       "description": "A group for trying poetry and prose and sharing your writing with others. It meets on Monday mornings in term time in North Finchley.",
       "who": "People aged 55 and over who would like to write with others.",
       "access": "Choose a dated session on the project page, or contact the artsdepot box office to ask about a free taster.",
-      "check": "Check the next term dates, prices and concession rates with artsdepot before booking.",
+      "check": "For January to March 2027, sessions cost £10 each, or £7 if you’re experiencing financial difficulty. There’s an optional £15 supporter rate. If you book three or more sessions, the £10 and £15 rates drop to £9 and £14 respectively.",
       "coverage": "At artsdepot, 5 Nether Street, North Finchley, N12 0GA.",
       "url": "https://www.artsdepot.co.uk/project/creative-circle/",
       "sourceUrl": "https://www.artsdepot.co.uk/project/creative-circle/",
@@ -38748,19 +38779,24 @@
       "audiences": [
         "older"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-17",
+      "nextReview": "2027-01-14",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-17",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "check",
+          "url",
+          "coverage"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "artsdepot lists Monday sessions from 4 January to 22 March 2027, with a free taster through the box office. Check individual dates and availability.",
         "evidenceUrls": [
-          "https://www.artsdepot.co.uk/project/creative-opportunities-for-older-adults/"
+          "https://www.artsdepot.co.uk/project/creative-circle/"
         ]
       },
       "serviceNotice": {
