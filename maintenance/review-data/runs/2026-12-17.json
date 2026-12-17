@@ -1,0 +1,314 @@
+{
+  "schemaVersion": 1,
+  "day": "2026-12-17",
+  "catalogueCount": 995,
+  "results": [
+    {
+      "id": "milton-keynes-saass",
+      "status": "no_change_found",
+      "summary": "The council lists the Milton Keynes contact and support for recent and past abuse. The provider confirms counselling, weekly peer support and a confidential referral form. Its Christmas notice has no year. Check holiday arrangements directly.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.milton-keynes.gov.uk/adult-social-care/adult-social-care-directory/sexual-assault-and-abuse-support-service",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "The council lists both areas, the local number, provider website and support for non-recent and childhood abuse."
+        },
+        {
+          "url": "https://saassbmk.org.uk/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The provider describes counselling, information and its weekly Thrive2gether peer group."
+        },
+        {
+          "url": "https://saassbmk.org.uk/make-a-referral/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The provider directs people to the confidential form for self-referral and describes an initial information appointment. Its December and January dates do not specify a year."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "44a3249953e9ccf35485d72bf3778b7a0aa60a8fa61517f30de545b4cf441052"
+    },
+    {
+      "id": "camden-mary-ward",
+      "status": "changes_found",
+      "summary": "Mary Ward confirms the housing, debt and benefits routes and the Camden exception to Legal Help eligibility for housing advice. Its pro bono page describes one-off telephone advice by appointment. The page still mentions a November target for the form, so check availability.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.marywardlegal.org.uk/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The centre describes specialist advice for people on low incomes, Monday housing enquiries, phone alternatives, the debt form and benefits voicemail."
+        },
+        {
+          "url": "https://www.marywardlegal.org.uk/legal-advice/housing-advice/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The housing page confirms the Camden exception, Monday form, reduced capacity and five-day response guidance."
+        },
+        {
+          "url": "https://www.marywardlegal.org.uk/legal-advice/general-legal-advice/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The clinic offers one-off advice by telephone after assessment. It says there are no appointments but also gives an elapsed November target for the form. No reopening assumed."
+        }
+      ],
+      "findings": [
+        {
+          "field": "check",
+          "currentValue": "Housing capacity is limited. If you get no reply within five days, seek another adviser. As of 21 November 2026, no pro bono appointments are available; check the homepage before trying to book.",
+          "proposedValue": "Housing capacity is limited. If you get no reply within five days, seek another adviser. The pro bono clinic offers one-off advice by phone, by appointment only. Check the centre’s website for availability.",
+          "reason": "Replace the November snapshot with the confirmed clinic format. The old target for reopening the form does not establish availability.",
+          "sourceUrl": "https://www.marywardlegal.org.uk/legal-advice/general-legal-advice/",
+          "evidence": "The pro bono page describes telephone-only advice by appointment following assessment. It still mentions the week of 30 November. The housing page confirms the five-day guidance.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "264685f2f52efd86f7b9f894704bad865c6aea25b12e879aa566747942ef67a9"
+    },
+    {
+      "id": "camden-new-horizon",
+      "status": "changes_found",
+      "summary": "Camden and New Horizon confirm housing, health and skills support and the weekday drop-in for ages 16 to 24. New Horizon offers advice to 16 and 17 year olds. The separate Gateway page gives different ages in its introduction and form, so check before using it.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.camden.gov.uk/camden-advice-network",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "Camden lists the centre for housing, health and life skills advice for ages 16 to 24."
+        },
+        {
+          "url": "https://nhyouthcentre.org.uk/young-person/get-help/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The centre confirms weekday morning drop-in times, help getting ID and afternoon restrictions. It offers advocacy and advice for 16 and 17 year olds."
+        },
+        {
+          "url": "https://www.londonyouthgateway.org.uk/get-help/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The Gateway page addresses 16 to 25 year olds but the housing form says 18 to 25 only. That does not change who can visit New Horizon."
+        }
+      ],
+      "findings": [
+        {
+          "field": "access",
+          "currentValue": "If you’re 16 to 24 and facing homelessness in London, drop in Monday to Friday, 10am to 1.15pm. Bring ID if you have it. The centre can help if you don’t. Afternoons are for activities, workshops and appointments only. If you can’t visit, check the Get Help page for other options.",
+          "proposedValue": "If you’re 16 to 24 and facing homelessness in London, drop in Monday to Friday, 10am to 1.15pm. Bring ID if you have it. Staff can help you get ID. Afternoons are for activities, workshops and appointments only. If you’re 16 or 17, the centre can offer advice and advocacy. If you can’t visit, check the Get Help page for other options.",
+          "reason": "Make support for 16 and 17 year olds at the centre clear without extending that age range to the separate Gateway form.",
+          "sourceUrl": "https://nhyouthcentre.org.uk/young-person/get-help/",
+          "evidence": "New Horizon lists morning drop-ins for ages 16 to 24, help with ID and advice and advocacy specifically for ages 16 and 17. Afternoons are reserved for activities, workshops and appointments.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "cfab9f398a85ca4fa3e1846515eb526fe9229747a621b29efacce474ac9e89aa"
+    },
+    {
+      "id": "milton-keynes-unity",
+      "status": "no_change_found",
+      "summary": "UnityMK confirms its usual welfare drop-in hours, weekday breakfast service, practical help and seasonal shelters. The Christmas and New Year bank holiday notice gives no year. Check times before travelling.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.unitymk.org/need-help",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "UnityMK offers help before and during homelessness. The page lists the address, email route, weekday breakfast and welfare times."
+        },
+        {
+          "url": "https://www.unitymk.org/ups-welfare-centre",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The centre confirms housing support and washing facilities. The bank holiday note about limited crisis provision is undated."
+        },
+        {
+          "url": "https://www.unitymk.org/nightshelter",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The winter service works with the council’s rough sleeper team and supports guests towards settled housing. No bed availability confirmed."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "d3eec93eefa467f009221e277437ba355bcb7ceb0ca56b3a311f5dff6e16a356"
+    },
+    {
+      "id": "wider-centrepoint-helpline",
+      "status": "no_change_found",
+      "summary": "Centrepoint confirms free housing advice in England, phone and messaging options, weekday hours and the council referral requirement for accommodation. The Christmas notice on its website lists 28 December instead of 26 December but does not specify the year. Check holiday opening directly.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://centrepoint.org.uk/do-you-need-help/i-need-help-now/speak-someone",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The page confirms ages 16 to 25, help for family and friends, translator access, weekday calling and WhatsApp hours. The holiday dates differ from the separate Navigator notice and a year-specific timetable could not be confirmed."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "39b01990b08761dc5e2b7011c900951dea9786652a699f3f3e02089e102e6f84"
+    },
+    {
+      "id": "ealing-foodbank",
+      "status": "changes_found",
+      "summary": "Ealing Foodbank confirms the local criteria, limited hub vouchers and that Ealing Advice Service issues vouchers only to its clients. The locations page and first-visit guidance disagree. Call before travelling without a voucher and check holiday times for your centre.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://ealing.foodbank.org.uk/get-help/extra-help-and-foodbank-vouchers/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The provider describes emergency food for Ealing residents, limited vouchers from hubs and the client requirement for vouchers from Ealing Advice Service."
+        },
+        {
+          "url": "https://ealing.foodbank.org.uk/get-help/visiting-a-foodbank/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The visiting guide says a first-ever foodbank visit does not need a voucher."
+        },
+        {
+          "url": "https://ealing.foodbank.org.uk/locations/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The locations page says everyone needs a voucher and lists different holiday openings by centre. The first-visit exception remains uncertain."
+        }
+      ],
+      "findings": [
+        {
+          "field": "check",
+          "currentValue": "Most visitors need a voucher. If you’ve never used a foodbank before, call Ealing Foodbank before travelling without one, as its guidance differs between pages. Check your centre’s holiday times before setting out.",
+          "proposedValue": "Most visitors need a voucher. Community Hubs have limited vouchers and Ealing Advice Service only issues them to its clients. If you’ve never used a foodbank before, call Ealing Foodbank before travelling without a voucher, as its guidance differs between pages. Check your centre’s holiday times before setting out.",
+          "reason": "Explain the two agencies’ distinct voucher arrangements without promising a voucher or a first-visit exception.",
+          "sourceUrl": "https://ealing.foodbank.org.uk/get-help/extra-help-and-foodbank-vouchers/",
+          "evidence": "The provider says hubs have a limited voucher supply and Ealing Advice Service issues vouchers only to people using its service. The visiting and locations pages disagree about first visits, so the advice to call first remains.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "83fb8dc370cf04cbe1a37c3c9e77fd99a6ff7bf071cc91c316cf6b6ae040f116"
+    },
+    {
+      "id": "ealing-advice-service",
+      "status": "no_change_found",
+      "summary": "West London Mind confirms free advice for Ealing adults with mental health difficulties, the advice service route and option 1 on weekdays. Mind says “over 18”, so check eligibility at age 18. Indexed Ealing Mencap information mentions holiday closures without exact dates.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.wlmind.org.uk/get-support/ealing-advice-service/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Mind lists free welfare advice, the Ealing residency requirement, the ESAS route and option 1 from 10am to 4pm on weekdays. Mind does not accept direct referrals. Its wording does not resolve eligibility at age 18."
+        },
+        {
+          "url": "https://www.ealingmencap.org.uk/help-services/advice-and-support/advice-service/",
+          "ownerType": "provider",
+          "retrieval": "official_indexed",
+          "note": "Only indexed official text was readable. It describes usual weekday hours and closures on bank holidays and between Christmas and New Year, without dates for this winter."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "8af98bd1fa1929167f3e95c8d9a73f32cb03e58ca1931b98e716857202403638"
+    },
+    {
+      "id": "hillingdon-citizens-advice",
+      "status": "no_change_found",
+      "summary": "Citizens Advice confirms the Hillingdon residence requirement, free Adviceline and no public drop-in at Uxbridge. The network lists two phone days and the local contact page lists five. Check hours before calling.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.citizensadvice.org.uk/about-us/contact-us/local-citizens-advice/0014K000009EMMuQAO/",
+          "ownerType": "official_network",
+          "retrieval": "page",
+          "note": "The Uxbridge page confirms Hillingdon residency, phone number and no public access. It lists phone times for Wednesday and Thursday."
+        },
+        {
+          "url": "https://www.hillingdoncab.org.uk/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The local service describes free advice about benefits, debt and employment and a freephone assessor route."
+        },
+        {
+          "url": "https://www.hillingdoncab.org.uk/contact/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The local contact page lists Monday to Friday except holidays. It conflicts with the network listing, so no specific days were substituted."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "da05ccdda31df9b49fe7a15be7275ff93dcfe6ae9d47dca1f339eea52291100c"
+    }
+  ]
+}

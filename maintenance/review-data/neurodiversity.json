@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-12-16",
+  "updatedOn": "2026-12-17",
   "sourceSnapshot": {
     "url": "https://trello.com/b/qVjC7adv",
     "publisher": "Centre for ADHD & Autism Support (CAAS)",
@@ -10,7 +10,7 @@
     "publishedOutboundLinksReviewed": 375
   },
   "board": {
-    "lastComparedOn": "2026-12-16",
+    "lastComparedOn": "2026-12-17",
     "status": "active_cards_compared",
     "activePublishedCardIds": [
       "0IRkC4Om",
@@ -342,7 +342,7 @@
       }
     ],
     "archivedCards": [],
-    "evidence": "337 active cards across 30 open lists: 310 of 311 published IDs and 27 known navigation cards. No new resource cards or newly missing cards. The Royal Holloway card remains absent; archival and recruitment status are unconfirmed.",
+    "evidence": "337 active cards across 30 open lists: 310 of 311 published IDs and 27 known navigation cards. No new cards or newly missing cards. The Royal Holloway study card remains absent; neither archival nor recruitment status is confirmed.",
     "boardLastActivity": "2026-12-14T10:19:30.395Z",
     "activeCardCount": 337,
     "ignoredNavigationCardIds": [
@@ -471,6 +471,17 @@
       },
       {
         "day": "2026-12-16",
+        "activeCards": 337,
+        "publishedCards": 311,
+        "unseenCards": 27,
+        "ignoredNavigationCards": 27,
+        "newResourceCards": [],
+        "missingPublishedCards": [
+          "8XkMEmWG"
+        ]
+      },
+      {
+        "day": "2026-12-17",
         "activeCards": 337,
         "publishedCards": 311,
         "unseenCards": 27,
@@ -1832,7 +1843,7 @@
       ]
     },
     "6jObmKr7": {
-      "title": "ADHD Kingston",
+      "title": "ADHD Kingston – Fastminds Adult ADHD Support Group",
       "topics": [
         "adhd"
       ],
@@ -1845,13 +1856,40 @@
       "sourceUrls": [
         "https://adhdkingston.org.uk/"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-17",
+      "nextEligibleCheck": "2027-01-07",
+      "dueOn": "2027-01-14",
+      "lastAttempt": "2026-12-17",
+      "lastOutcome": "source_confirmed",
+      "evidence": "ADHD Kingston identifies its service as Fastminds Adult ADHD Support Group. It describes adult peer support in Kingston and nearby areas with or without a formal diagnosis, in person and online. No meeting availability assumed.",
+      "attempts": [
+        {
+          "day": "2026-12-17",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://adhdkingston.org.uk/"
+          ],
+          "evidence": "ADHD Kingston identifies its service as Fastminds Adult ADHD Support Group. It describes adult peer support in Kingston and nearby areas with or without a formal diagnosis, in person and online. No meeting availability assumed.",
+          "findings": [
+            {
+              "field": "title",
+              "currentValue": "ADHD Kingston",
+              "proposedValue": "ADHD Kingston – Fastminds Adult ADHD Support Group",
+              "sourceUrls": [
+                "https://adhdkingston.org.uk/"
+              ]
+            },
+            {
+              "field": "description",
+              "currentValue": "A local group for people with ADHD. Check its meeting arrangements.",
+              "proposedValue": "Peer support for adults in Kingston and nearby areas, with or without a formal ADHD diagnosis. The group meets in person and online. Check arrangements before attending.",
+              "sourceUrls": [
+                "https://adhdkingston.org.uk/"
+              ]
+            }
+          ]
+        }
+      ]
     },
     "6u5qF073": {
       "title": "Shelter England housing advice",
@@ -1867,16 +1905,25 @@
       "sourceUrls": [
         "https://england.shelter.org.uk/"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-17",
+      "nextEligibleCheck": "2027-01-07",
+      "dueOn": "2027-01-14",
+      "lastAttempt": "2026-12-17",
+      "lastOutcome": "source_confirmed",
+      "evidence": "Shelter England links to housing rights advice on homelessness, eviction, repairs and housing conditions. The published link reaches the England site.",
+      "attempts": [
+        {
+          "day": "2026-12-17",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://england.shelter.org.uk/"
+          ],
+          "evidence": "Shelter England links to housing rights advice on homelessness, eviction, repairs and housing conditions. The published link reaches the England site."
+        }
+      ]
     },
     "71G49TuE": {
-      "title": "Citizens Advice letter templates",
+      "title": "Citizens Advice consumer letter templates",
       "topics": [
         "legal"
       ],
@@ -1889,13 +1936,40 @@
       "sourceUrls": [
         "https://www.citizensadvice.org.uk/consumer/template-letters/letters/"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-17",
+      "nextEligibleCheck": "2027-01-07",
+      "dueOn": "2027-01-14",
+      "lastAttempt": "2026-12-17",
+      "lastOutcome": "source_confirmed",
+      "evidence": "The Citizens Advice destination is specifically for consumer letters, including faulty goods, service complaints and delivery problems.",
+      "attempts": [
+        {
+          "day": "2026-12-17",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://www.citizensadvice.org.uk/consumer/template-letters/letters/"
+          ],
+          "evidence": "The Citizens Advice destination is specifically for consumer letters, including faulty goods, service complaints and delivery problems.",
+          "findings": [
+            {
+              "field": "title",
+              "currentValue": "Citizens Advice letter templates",
+              "proposedValue": "Citizens Advice consumer letter templates",
+              "sourceUrls": [
+                "https://www.citizensadvice.org.uk/consumer/template-letters/letters/"
+              ]
+            },
+            {
+              "field": "description",
+              "currentValue": "Examples of letters you can adapt when dealing with a problem or asking for help.",
+              "proposedValue": "Adapt a letter to complain about faulty goods, a problem with a service or a delivery that hasn’t arrived.",
+              "sourceUrls": [
+                "https://www.citizensadvice.org.uk/consumer/template-letters/letters/"
+              ]
+            }
+          ]
+        }
+      ]
     },
     "7XIzB4LZ": {
       "title": "Diversity Jobs Group",
@@ -7647,15 +7721,15 @@
     }
   },
   "summary": {
-    "asOf": "2026-12-16",
+    "asOf": "2026-12-17",
     "total": 293,
     "sourceChecksOverdue": 0,
-    "eligibleRemaining": 257,
+    "eligibleRemaining": 254,
     "firstDueOn": "2026-12-22",
-    "remainingDueByFirstDeadline": 258,
-    "remainingCapacityByFirstDeadline": 108,
+    "remainingDueByFirstDeadline": 255,
+    "remainingCapacityByFirstDeadline": 105,
     "minimumShortfallByFirstDeadline": 150,
     "capacitySufficient": false,
-    "note": "292 resources shared the 24 November baseline. Of 36 attempts since 15 December, 34 were confirmed. The unverified Ealing group is due for retry on 19 December. Further failures may reduce coverage."
+    "note": "292 resources shared the 24 November baseline. Of 39 attempts since 15 December, 37 were confirmed. The unverified Ealing group is due for retry on 19 December. Further failures may reduce coverage."
   }
 }
