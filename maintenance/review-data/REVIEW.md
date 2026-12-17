@@ -36,31 +36,13 @@ Field: **access** · **Priority review**
 - Source: <https://ealing.foodbank.org.uk/get-help/extra-help-and-foodbank-vouchers/>
 - First found: 2026-12-15; last seen: 2026-12-15.
 
-### Attendance Allowance — how to apply — wider-support
-Field: **access**
-- Current: Apply through GOV.UK online or by post. Call the helpline if you need a paper form.
-- Suggested: Apply online through GOV.UK or by post. You can print the form or call the helpline to request one. In Scotland, apply for Pension Age Disability Payment instead. Northern Ireland has a separate claim route.
-- Why: The general instructions did not distinguish the different application routes.
-- Evidence summary: The claim guide links to the Northern Ireland process and tells Scottish residents to claim Pension Age Disability Payment. It lists printing the form or requesting one by phone.
-- Source: <https://www.gov.uk/attendance-allowance/how-to-claim>
-- First found: 2026-12-17; last seen: 2026-12-17.
-
-### Benefits after a hospital stay — report your discharge — wider-support
-Field: **access**
-- Current: Use the GOV.UK guide to contact the office that pays each benefit and report when you left hospital.
-- Suggested: Check the GOV.UK instructions for each benefit as soon as possible. You may need to tell more than one organisation. Give the dates you went into and left hospital, and say where you went afterwards. A friend or relative can call for you.
-- Why: The guide asks for admission and discharge details and describes help with calls. Reporting requirements differ between benefits.
-- Evidence summary: GOV.UK asks for the exact dates and discharge destination, permits a call from a friend or relative and lists different contacts for each benefit.
-- Source: <https://www.gov.uk/going-to-hospital-benefits>
-- First found: 2026-12-17; last seen: 2026-12-17.
-
-### Citizens Advice — find advice near you — wider-support
-Field: **access**
-- Current: Call Adviceline or use the website to find a local adviser by postcode or town.
-- Suggested: Call the free England Adviceline, usually open Monday to Friday, 9am to 5pm, except public holidays. For local help in England or Wales, search by postcode or town on the website.
-- Why: Distinguish the England telephone service from the wider local finder.
-- Evidence summary: The provider lists usual hours for England, excludes public holidays and directs people in both nations to the local search.
-- Source: <https://www.citizensadvice.org.uk/about-us/contact-us/>
+### artsdepot Creative Circle — writing group for people aged 55+ — barnet
+Field: **check**
+- Current: Check the next term dates, prices and concession rates with artsdepot before booking.
+- Suggested: For January to March 2027, sessions cost £10 each, or £7 if you’re experiencing financial difficulty. There’s an optional £15 supporter rate. If you book three or more sessions, the £10 and £15 rates drop to £9 and £14 respectively.
+- Why: The provider now lists the spring term and prices, including a lower rate for financial difficulty.
+- Evidence summary: The 4 January to 22 March programme lists £10 base, £7 subsidised for financial difficulty and £15 supporter rates per session. Base and supporter discounts start at three sessions. The discounted rates are £9 and £14 respectively.
+- Source: <https://www.artsdepot.co.uk/project/creative-circle/>
 - First found: 2026-12-17; last seen: 2026-12-17.
 
 ### Citizens Advice Westminster — westminster
@@ -81,22 +63,22 @@ Field: **who**
 - Source: <https://www.wlmind.org.uk/get-support/ealing-advice-service/>
 - First found: 2026-12-16; last seen: 2026-12-16.
 
-### GOV.UK — appeal a benefit decision — wider-support
-Field: **check**
-- Current: Appealing is free, but time limits and procedural rules apply. Usually a reconsideration decision is needed first; the guide explains exceptions. Ask an adviser if you are unsure.
-- Suggested: Appealing is free. You usually need a mandatory reconsideration first. Check your decision letter for exceptions. Normally, appeal within one month of receiving the reconsideration decision. If you’re late, explain why. The tribunal may not accept a late appeal.
-- Why: State the usual time limit and what happens if it is missed without ruling out a late appeal.
-- Evidence summary: GOV.UK specifies one month from receipt of the reconsideration decision, requires reasons for a late appeal and says that acceptance is not assured. The decision letter explains exceptions to reconsideration.
-- Source: <https://www.gov.uk/appeal-benefit-decision>
+### Harrow Conversation Café — harrow
+Field: **access**
+- Current: Choose a venue from the council timetable and come along.
+- Suggested: Choose a venue on the council timetable and bring proof of address. At St Peter’s Church on Tuesdays, register by noon even though the session runs until 1pm.
+- Why: Visitors arriving near the listed finish time may be too late to register.
+- Evidence summary: Harrow gives a Tuesday session from 10am to 1pm at St Peter’s, with final registration at noon. Proof of address is needed at all venues.
+- Source: <https://www.harrow.gov.uk/adult-social-care/conversation-cafe>
 - First found: 2026-12-17; last seen: 2026-12-17.
 
-### Help through Hardship — money and emergency food advice — wider-support
-Field: **access**
-- Current: Call the free helpline and explain what you need. An adviser can discuss support and, where appropriate, a foodbank referral.
-- Suggested: Call the free helpline Monday to Friday, 9am to 5pm, except public holidays. An adviser can discuss benefits and grants. If you need emergency food, they can help you find out where to get a food bank voucher.
-- Why: Use the provider’s stated hours and describe voucher guidance without suggesting the helpline always issues referrals.
-- Evidence summary: Trussell gives the usual weekday opening times and says advisers can help callers find out where to obtain a voucher.
-- Source: <https://www.trussell.org.uk/help-and-advice/help-through-hardship-helpline>
+### Harrow Conversation Café — harrow
+Field: **check**
+- Current: Weekly sessions cannot usually help with housing or Council Tax. Check the separate Bigger Conversation event and current arrangements.
+- Suggested: Weekly sessions cannot help with homelessness, housing or Council Tax. For housing advice, check the council’s separate Bigger Conversation events. The café cannot provide translation.
+- Why: The current note suggests weekly exceptions and omits the translation limitation.
+- Evidence summary: The council expressly excludes these issues at weekly cafés, says it cannot translate and identifies housing support at the separate Bigger Conversation.
+- Source: <https://www.harrow.gov.uk/adult-social-care/conversation-cafe>
 - First found: 2026-12-17; last seen: 2026-12-17.
 
 ### Hillingdon Citizens Advice — hillingdon
@@ -117,22 +99,22 @@ Field: **check**
 - Source: <https://nhyouthcentre.org.uk/young-person/get-help/>
 - First found: 2026-12-14; last seen: 2026-12-16.
 
-### NHS Healthcare Travel Costs Scheme — wider-support
-Field: **who**
-- Current: People in England who meet the scheme’s benefit or low-income rules and have a qualifying NHS appointment.
-- Suggested: In England, you or your partner must meet the qualifying benefit or low-income rules. You need a referral from a health professional for specialist NHS care or tests. The appointment must be on a separate visit from the referral.
-- Why: Explain the separate-visit requirement and whose financial circumstances may qualify.
-- Evidence summary: The scheme lists three conditions: qualifying benefits or low income for the patient or partner, a specialist referral and a separate visit for treatment or tests.
-- Source: <https://www.nhs.uk/nhs-services/help-with-health-costs/healthcare-travel-costs-scheme-htcs/>
+### Pension Credit — how to apply — wider-support
+Field: **access**
+- Current: Use the online service, call the claim line, or request a paper form. Age UK or Citizens Advice can help with forms.
+- Suggested: You can start a claim up to four months before you reach State Pension age. To apply online, you must have already applied for your State Pension. You can also call the claim line or request a paper form. Age UK or Citizens Advice can help with the form.
+- Why: The existing wording omits when to start and who can use the online service.
+- Evidence summary: GOV.UK allows applications four months in advance and limits online claims to people who have already applied for State Pension. It lists phone and postal options separately.
+- Source: <https://www.gov.uk/pension-credit/how-to-claim>
 - First found: 2026-12-17; last seen: 2026-12-17.
 
-### NHS Healthcare Travel Costs Scheme — wider-support
-Field: **access**
-- Current: Read the NHS eligibility guide and ask the hospital or clinic how to claim. Keep travel receipts and appointment information.
-- Suggested: Keep your travel receipts, appointment letter or card and proof of eligibility. Ask reception where to claim. If the hospital or clinic has no cashier, use form HC5(T) by post. Normally, claim within three months of your appointment.
-- Why: Make the evidence, postal route and usual refund window clear.
-- Evidence summary: The NHS lists receipts, the appointment letter or card and proof of entitlement. It directs patients without cashier facilities to HC5(T) and gives a three-month postal claim period.
-- Source: <https://www.nhs.uk/nhs-services/help-with-health-costs/healthcare-travel-costs-scheme-htcs/>
+### Priority Services Register — extra help with energy — wider-support
+Field: **check**
+- Current: Explain the support you need. Gas and electricity suppliers may need separate requests. Ask what help is available in your circumstances. This is extra support, not a grant towards energy bills.
+- Suggested: Explain what support you need. If your gas and electricity suppliers are different, contact each one separately. If you switch supplier, ask to join the new supplier’s register. This is extra support, not a grant towards energy bills.
+- Why: The existing advice makes a necessary step sound optional for people with two different suppliers.
+- Evidence summary: Ofgem says people with different gas and electricity suppliers need to contact them separately and must ask to join again when switching.
+- Source: <https://www.ofgem.gov.uk/your-energy-supply/how-manage-your-energy-supply/join-your-suppliers-priority-services-register>
 - First found: 2026-12-17; last seen: 2026-12-17.
 
 ### Sexual Assault and Abuse Support Service — milton-keynes
@@ -152,6 +134,15 @@ Field: **check**
 - Evidence summary: The centre page lists crisis support for people sleeping rough or homeless from 8am to 10.30am on Christmas and New Year bank holidays without specifying a year. Do not assume these times apply this winter.
 - Source: <https://www.unitymk.org/ups-welfare-centre>
 - First found: 2026-12-14; last seen: 2026-12-14.
+
+### Universal Credit — how to apply — wider-support
+Field: **check**
+- Current: Check eligibility first. If you already receive benefits, ask an adviser before switching because a claim can affect them.
+- Suggested: Before you apply, check whether you’ll be better off. Some benefits may stop and you may not be able to claim them again, even if your Universal Credit claim is refused. Citizens Advice’s Help to Claim service can advise you for free.
+- Why: The current note does not explain that a claim can affect existing benefits even if it is unsuccessful.
+- Evidence summary: GOV.UK warns that existing benefits can end without the option to reapply even when a claim is not approved. It points to free Help to Claim advice before applying.
+- Source: <https://www.gov.uk/universal-credit/how-to-claim>
+- First found: 2026-12-17; last seen: 2026-12-17.
 
 
 ## Could not verify

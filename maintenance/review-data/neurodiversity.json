@@ -2226,13 +2226,22 @@
       "sourceUrls": [
         "https://www.hra.nhs.uk/planning-and-improving-research/application-summaries/research-summaries/cognitive-functioning-in-autistic-older-adults/"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-17",
+      "nextEligibleCheck": "2027-01-07",
+      "dueOn": "2027-01-14",
+      "lastAttempt": "2026-12-17",
+      "lastOutcome": "source_confirmed",
+      "evidence": "The HRA summary identifies the Royal Holloway cognition study and records an ethics opinion dated 1 July 2025, not a current invitation. The 17 December board comparison still shows the card absent. Recruitment remains unconfirmed.",
+      "attempts": [
+        {
+          "day": "2026-12-17",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://www.hra.nhs.uk/planning-and-improving-research/application-summaries/research-summaries/cognitive-functioning-in-autistic-older-adults/"
+          ],
+          "evidence": "The HRA summary identifies the Royal Holloway cognition study and records an ethics opinion dated 1 July 2025, not a current invitation. The 17 December board comparison still shows the card absent. Recruitment remains unconfirmed."
+        }
+      ]
     },
     "8aJo8vPs": {
       "title": "Kelly Mahler’s book on interoception",
@@ -2253,13 +2262,30 @@
       "sourceUrls": [
         "https://www.kelly-mahler.com/product-category/publications/"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-17",
+      "nextEligibleCheck": "2027-01-07",
+      "dueOn": "2027-01-14",
+      "lastAttempt": "2026-12-17",
+      "lastOutcome": "source_confirmed",
+      "evidence": "The provider catalogue was readable through its indexed result at the listed URL after a direct fetch failed. It lists Noticing My Body Signals, other interoception books and prices in US dollars. Direct access varied.",
+      "attempts": [
+        {
+          "day": "2026-12-17",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://www.kelly-mahler.com/product-category/publications/"
+          ],
+          "evidence": "The provider catalogue was readable through its indexed result at the listed URL after a direct fetch failed. It lists Noticing My Body Signals, other interoception books and prices in US dollars. Direct access varied.",
+          "finding": {
+            "field": "note",
+            "currentValue": "The provider appears in search results. Direct access to the page could not be confirmed.",
+            "proposedValue": "The publications page lists prices in US dollars. The link may not open for everyone.",
+            "sourceUrls": [
+              "https://www.kelly-mahler.com/product-category/publications/"
+            ]
+          }
+        }
+      ]
     },
     "8fk0XjVJ": {
       "title": "Employment support for neurodivergent people",
@@ -2276,13 +2302,32 @@
         "https://www.getsetuk.co.uk/for-you/support-into-work/",
         "https://geniuswithin.org/"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-17",
+      "nextEligibleCheck": "2027-01-07",
+      "dueOn": "2027-01-14",
+      "lastAttempt": "2026-12-17",
+      "lastOutcome": "source_confirmed",
+      "evidence": "Both destinations read. Get Set UK describes help returning to work, including for people with health conditions or disabilities. Genius Within describes specialist workplace coaching and employment support for neurodivergent people.",
+      "attempts": [
+        {
+          "day": "2026-12-17",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://www.getsetuk.co.uk/for-you/support-into-work/",
+            "https://geniuswithin.org/"
+          ],
+          "evidence": "Both destinations read. Get Set UK describes help returning to work, including for people with health conditions or disabilities. Genius Within describes specialist workplace coaching and employment support for neurodivergent people.",
+          "finding": {
+            "field": "description",
+            "currentValue": "The board links to Get Set UK and Genius Within for help with skills, work and career development.",
+            "proposedValue": "Get Set UK helps people return to work and find a job. Genius Within offers specialist coaching and workplace support for neurodivergent people.",
+            "sourceUrls": [
+              "https://www.getsetuk.co.uk/for-you/support-into-work/",
+              "https://geniuswithin.org/"
+            ]
+          }
+        }
+      ]
     },
     "8mU1kK1S": {
       "title": "ADDISS",
@@ -7832,12 +7877,12 @@
     "asOf": "2026-12-17",
     "total": 293,
     "sourceChecksOverdue": 0,
-    "eligibleRemaining": 248,
+    "eligibleRemaining": 245,
     "firstDueOn": "2026-12-22",
-    "remainingDueByFirstDeadline": 250,
-    "remainingCapacityByFirstDeadline": 99,
+    "remainingDueByFirstDeadline": 247,
+    "remainingCapacityByFirstDeadline": 96,
     "minimumShortfallByFirstDeadline": 151,
     "capacitySufficient": false,
-    "note": "292 resources shared the 24 November baseline. Of 45 attempts since 15 December, 42 were confirmed. Autism Links is due for retry on 18 December and the Ealing group on 19 December. Further failures may reduce coverage."
+    "note": "292 resources shared the 24 November baseline. Of 48 attempts since 15 December, 45 were confirmed. Autism Links is due for retry on 18 December and the Ealing group on 19 December. Further failures may reduce coverage."
   }
 }

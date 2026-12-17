@@ -991,6 +991,288 @@
       "findings": [],
       "kind": "regular",
       "fingerprint": "9cdea9dc6a38e2cbe22c1fa6a92354ec1d7e34f62a192eb08322329f8111542f"
+    },
+    {
+      "id": "wider-national-debtline",
+      "status": "no_change_found",
+      "summary": "National Debtline confirms free, confidential advice in England, Wales and Scotland by phone, webchat and the My Money Steps online tool.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://nationaldebtline.org/get-help/call/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The advice line number matches. The page points to help with creditors, bailiffs and court action and asks readers to select their country."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "8e915fc7531105fad06271ae17743764bb5d7f7cba4558830fbea8a3c2be2180"
+    },
+    {
+      "id": "wider-pension-credit-claim",
+      "status": "changes_found",
+      "summary": "GOV.UK confirms when you can start a claim, which online route to use and how to apply by phone or post.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.gov.uk/pension-credit/how-to-claim",
+          "ownerType": "official_network",
+          "retrieval": "page",
+          "note": "The claim line matches. The guide sets out advance applications, the online condition, postal forms and help from Age UK or Citizens Advice."
+        },
+        {
+          "url": "https://www.gov.uk/pension-credit/eligibility",
+          "ownerType": "official_network",
+          "retrieval": "page",
+          "note": "Residence, State Pension age, partner and income rules apply."
+        },
+        {
+          "url": "https://www.gov.uk/pension-credit",
+          "ownerType": "official_network",
+          "retrieval": "page",
+          "note": "Pension Credit helps with living costs for people on a low income over State Pension age."
+        }
+      ],
+      "findings": [
+        {
+          "field": "access",
+          "currentValue": "Use the online service, call the claim line, or request a paper form. Age UK or Citizens Advice can help with forms.",
+          "proposedValue": "You can start a claim up to four months before you reach State Pension age. To apply online, you must have already applied for your State Pension. You can also call the claim line or request a paper form. Age UK or Citizens Advice can help with the form.",
+          "reason": "The existing wording omits when to start and who can use the online service.",
+          "sourceUrl": "https://www.gov.uk/pension-credit/how-to-claim",
+          "evidence": "GOV.UK allows applications four months in advance and limits online claims to people who have already applied for State Pension. It lists phone and postal options separately.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "a979a7c1f04f310873940b738f8e42b0564f31e2cce7d8d53508dd4ac5693337"
+    },
+    {
+      "id": "wider-pip-claim",
+      "status": "no_change_found",
+      "summary": "GOV.UK confirms phone and postal claims, the postcode check for applying online, relay services and help with the form.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.gov.uk/pip/how-to-claim",
+          "ownerType": "official_network",
+          "retrieval": "page",
+          "note": "The new claims number matches. The guide explains call support, BSL video and text relay, postal forms and the Citizens Advice link."
+        },
+        {
+          "url": "https://www.gov.uk/pip/eligibility",
+          "ownerType": "official_network",
+          "retrieval": "page",
+          "note": "The guide describes age, residence and daily living or mobility criteria for new claims in England and Wales."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "47a33f60e42fd7ad6b9dbb794c471c1a99af8bc0e3904801fd39d292a8ba1f67"
+    },
+    {
+      "id": "wider-priority-services-register",
+      "status": "changes_found",
+      "summary": "Ofgem confirms extra help during disruption, accessible bills and how to join. The page gives examples of who can ask for support but does not list the countries covered.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.ofgem.gov.uk/your-energy-supply/how-manage-your-energy-supply/join-your-suppliers-priority-services-register",
+          "ownerType": "official_network",
+          "retrieval": "page",
+          "note": "Ofgem describes temporary support after hospital, disability and mental health needs, direct contact with the supplier or network and what to do if suppliers differ or change. National coverage was not independently established."
+        }
+      ],
+      "findings": [
+        {
+          "field": "check",
+          "currentValue": "Explain the support you need. Gas and electricity suppliers may need separate requests. Ask what help is available in your circumstances. This is extra support, not a grant towards energy bills.",
+          "proposedValue": "Explain what support you need. If your gas and electricity suppliers are different, contact each one separately. If you switch supplier, ask to join the new supplier’s register. This is extra support, not a grant towards energy bills.",
+          "reason": "The existing advice makes a necessary step sound optional for people with two different suppliers.",
+          "sourceUrl": "https://www.ofgem.gov.uk/your-energy-supply/how-manage-your-energy-supply/join-your-suppliers-priority-services-register",
+          "evidence": "Ofgem says people with different gas and electricity suppliers need to contact them separately and must ask to join again when switching.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "34979ef01fae923cd624c4db96d72d7303fac4bf63621f1ffe8f871f4f117374"
+    },
+    {
+      "id": "wider-universal-credit-claim",
+      "status": "changes_found",
+      "summary": "GOV.UK confirms the online and phone routes, free Help to Claim support and the risk to existing benefits.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.gov.uk/universal-credit/how-to-claim",
+          "ownerType": "official_network",
+          "retrieval": "page",
+          "note": "The guide confirms what to provide, how to claim by phone if unable to apply online, the holiday hours link and the warning about existing benefits."
+        },
+        {
+          "url": "https://www.gov.uk/universal-credit/who-can-get-universal-credit",
+          "ownerType": "official_network",
+          "retrieval": "page",
+          "note": "The eligibility page describes low income or help with living costs, household and residence rules."
+        }
+      ],
+      "findings": [
+        {
+          "field": "check",
+          "currentValue": "Check eligibility first. If you already receive benefits, ask an adviser before switching because a claim can affect them.",
+          "proposedValue": "Before you apply, check whether you’ll be better off. Some benefits may stop and you may not be able to claim them again, even if your Universal Credit claim is refused. Citizens Advice’s Help to Claim service can advise you for free.",
+          "reason": "The current note does not explain that a claim can affect existing benefits even if it is unsuccessful.",
+          "sourceUrl": "https://www.gov.uk/universal-credit/how-to-claim",
+          "evidence": "GOV.UK warns that existing benefits can end without the option to reapply even when a claim is not approved. It points to free Help to Claim advice before applying.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "3345b6d6f2667ea88a56c7f4c59df9b7cef90f53a49cd68ca010ec5b045ff4a8"
+    },
+    {
+      "id": "barnet-discovered-8a0ac1893f2c",
+      "status": "changes_found",
+      "summary": "artsdepot lists Monday sessions from 4 January to 22 March 2027, with a free taster through the box office. Check individual dates and availability.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://www.artsdepot.co.uk/project/creative-circle/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The North Finchley project page confirms poetry and prose for ages 55+, the Monday timetable, three price bands and the box office taster route. Booking labels do not confirm places."
+        }
+      ],
+      "findings": [
+        {
+          "field": "check",
+          "currentValue": "Check the next term dates, prices and concession rates with artsdepot before booking.",
+          "proposedValue": "For January to March 2027, sessions cost £10 each, or £7 if you’re experiencing financial difficulty. There’s an optional £15 supporter rate. If you book three or more sessions, the £10 and £15 rates drop to £9 and £14 respectively.",
+          "reason": "The provider now lists the spring term and prices, including a lower rate for financial difficulty.",
+          "sourceUrl": "https://www.artsdepot.co.uk/project/creative-circle/",
+          "evidence": "The 4 January to 22 March programme lists £10 base, £7 subsidised for financial difficulty and £15 supporter rates per session. Base and supporter discounts start at three sessions. The discounted rates are £9 and £14 respectively.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "a1240a8af3a44fc9a9ed2eebaec891434dd9adbb29a7929076c9bb62e287d29e"
+    },
+    {
+      "id": "harrow-conversation-cafe",
+      "status": "changes_found",
+      "summary": "Harrow Council confirms the residency and proof of address rules, the weekly café timetable and the Christmas break from 19 December until sessions resume on 5 January.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.harrow.gov.uk/adult-social-care/conversation-cafe",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "The café phone matches. St Peter’s registration ends at noon. The council distinguishes weekly support from the Bigger Conversation. The new Northolt Road weekday and date conflict, so no launch date is proposed."
+        }
+      ],
+      "findings": [
+        {
+          "field": "access",
+          "currentValue": "Choose a venue from the council timetable and come along.",
+          "proposedValue": "Choose a venue on the council timetable and bring proof of address. At St Peter’s Church on Tuesdays, register by noon even though the session runs until 1pm.",
+          "reason": "Visitors arriving near the listed finish time may be too late to register.",
+          "sourceUrl": "https://www.harrow.gov.uk/adult-social-care/conversation-cafe",
+          "evidence": "Harrow gives a Tuesday session from 10am to 1pm at St Peter’s, with final registration at noon. Proof of address is needed at all venues.",
+          "priority": "normal"
+        },
+        {
+          "field": "check",
+          "currentValue": "Weekly sessions cannot usually help with housing or Council Tax. Check the separate Bigger Conversation event and current arrangements.",
+          "proposedValue": "Weekly sessions cannot help with homelessness, housing or Council Tax. For housing advice, check the council’s separate Bigger Conversation events. The café cannot provide translation.",
+          "reason": "The current note suggests weekly exceptions and omits the translation limitation.",
+          "sourceUrl": "https://www.harrow.gov.uk/adult-social-care/conversation-cafe",
+          "evidence": "The council expressly excludes these issues at weekly cafés, says it cannot translate and identifies housing support at the separate Bigger Conversation.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "dbc3bdf4d6b74ade2c9a6deba6fdef0ecfd50410813a269eac07d5174bfc6178"
+    },
+    {
+      "id": "harrow-law-centre",
+      "status": "no_change_found",
+      "summary": "Harrow Law Centre confirms free specialist advice for people who live or work in Harrow. Contact the centre by phone or email to arrange an appointment.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://harrowlawcentre.org.uk/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The appointment requirement, phone number, independent advice, specialist case priorities and legal areas match. The provider also confirms closure between Christmas and New Year."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "c943fb698f499f861834266618e85a1ce7b4165a1a2526af797aabf5b5973f6d"
     }
   ]
 }
