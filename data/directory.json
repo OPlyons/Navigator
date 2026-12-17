@@ -4336,8 +4336,8 @@
       "category": "Social connection and activities",
       "description": "Books, computers, learning resources and community activities.",
       "who": "People using Harrow libraries; some services require membership.",
-      "access": "Find a library or book a computer through the council page.",
-      "check": "Check opening times, access and any booking or service charges.",
+      "access": "Find your nearest library or join online or in person. Bring your library card and use your card number and PIN to book a computer. Log in within 10 minutes of the start time or your booking will be cancelled.",
+      "check": "You can book up to two free computer sessions a day, each lasting up to an hour. Check branch opening times, access and any charges for other services.",
       "url": "https://www.harrow.gov.uk/libraries",
       "phone": "",
       "picture": "community",
@@ -4349,23 +4349,28 @@
         "activities",
         "learning"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-17",
+      "nextReview": "2027-01-14",
       "sourceUrl": "https://www.harrow.gov.uk/libraries",
       "sourceOwner": "Harrow Council",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-17",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
+          "who",
+          "access",
+          "check",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "Harrow Council confirms free membership, how to book a computer and the temporary closure of Roxeth Library for refurbishment. Spring 2027 is the target for reopening.",
         "evidenceUrls": [
-          "https://www.harrow.gov.uk/libraries"
+          "https://www.harrow.gov.uk/libraries",
+          "https://www.harrow.gov.uk/libraries/public-computers-harrow-libraries",
+          "https://www.harrow.gov.uk/libraries/join-library"
         ]
       },
       "serviceNotice": {
@@ -6207,7 +6212,7 @@
       "description": "Gym and group exercise at Chelsea Sports Centre.",
       "who": "Adults looking for exercise near Chelsea Manor Street.",
       "access": "Contact the centre or use its Better timetable to choose and book an activity.",
-      "check": "There is a charge to take part. Check whether the pool has reopened after refurbishment before travelling to swim. Ask about concessions.",
+      "check": "Better lists the pool as temporarily closed for the week beginning 14 December 2026. Check the latest pool opening times before travelling to swim. There is a charge to take part. Ask about concessions.",
       "url": "https://www.better.org.uk/leisure-centre/london/kensington-and-chelsea/chelsea-sports-centre/facilities",
       "phone": "",
       "picture": "community",
@@ -6218,14 +6223,14 @@
         "swimming",
         "concessions"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-17",
+      "nextReview": "2027-01-14",
       "sourceUrl": "https://www.better.org.uk/leisure-centre/london/kensington-and-chelsea/chelsea-sports-centre/facilities",
       "sourceOwner": "Better / GLL",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-17",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -6234,10 +6239,11 @@
           "check",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "Better lists gym and studio activities at Chelsea Manor Street. Its opening hours for the week of 14 December 2026 show a temporary pool closure. No reopening date was confirmed.",
         "evidenceUrls": [
+          "https://www.better.org.uk/leisure-centre/london/kensington-and-chelsea/chelsea-sports-centre/facilities",
           "https://www.better.org.uk/leisure-centre/london/kensington-and-chelsea/chelsea-sports-centre",
-          "https://www.better.org.uk/leisure-centre/london/kensington-and-chelsea/chelsea-sports-centre/news/swimming-pool-refurbishment-2026-06-24-13-33-00-0100"
+          "https://www.better.org.uk/leisure-centre/london/kensington-and-chelsea/chelsea-sports-centre/4014d80a-694f-44d9-af22-d08bdaa69bc8"
         ]
       },
       "serviceNotice": {
@@ -9407,20 +9413,20 @@
         "indoor sports",
         "Little Venice"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-17",
+      "nextReview": "2027-01-14",
       "sourceUrl": "https://www.everyoneactive.com/centre/little-venice-sports-centre/",
       "sourceOwner": "Everyone Active",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-17",
         "method": "automated",
         "checkedFields": [
           "name",
           "description"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "ActiveWestminster’s indexed council listing confirms a gym and large sports hall at Little Venice. The provider page could not be read. Studio classes, holiday opening, phone, prices and booking details were not independently confirmed.",
         "evidenceUrls": [
           "https://active.westminster.gov.uk/leisure-centres/"
         ]
@@ -9535,20 +9541,20 @@
         "badminton",
         "basketball"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-17",
+      "nextReview": "2027-01-14",
       "sourceUrl": "https://www.everyoneactive.com/centre/moberly-sports-centre/",
       "sourceOwner": "Everyone Active",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-17",
         "method": "automated",
         "checkedFields": [
           "name",
           "description"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "ActiveWestminster’s indexed council listing confirms a gym, fitness studios, two pools and sports hall at Moberly on Chamberlayne Road. The provider page could not be read. Phone, holiday opening, prices and booking details were not independently confirmed.",
         "evidenceUrls": [
           "https://active.westminster.gov.uk/leisure-centres/"
         ]
@@ -10095,7 +10101,7 @@
       "description": "Swimming, gym and group fitness in Queensway.",
       "who": "Adults looking for individual exercise or group activities.",
       "access": "Check the Everyone Active timetable or call the centre to ask about a first session.",
-      "check": "There is a charge to take part. Ask about pay-as-you-go access, concessions, suitable sessions and any access support.",
+      "check": "Last entry is 30 minutes before the centre closes. For the spa, it’s two hours before closing. There is a charge to take part. Ask the centre about concession rates, pay-as-you-go options and access support.",
       "url": "https://www.everyoneactive.com/centre/porchester-centre/",
       "phone": "020 7221 6118",
       "picture": "community",
@@ -10105,22 +10111,28 @@
         "fitness",
         "Queensway"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-17",
+      "nextReview": "2027-01-14",
       "sourceUrl": "https://www.everyoneactive.com/centre/porchester-centre/",
       "sourceOwner": "Everyone Active",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-17",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "check",
+          "phone",
+          "url"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "Everyone Active confirms swimming, gym and group fitness at Porchester, as well as last entry times and concessions. Check the activity timetable for individual sessions.",
         "evidenceUrls": [
-          "https://www.everyoneactive.com/centre/porchester-centre/"
+          "https://www.everyoneactive.com/centre/porchester-centre/",
+          "https://active.westminster.gov.uk/leisure-centres/"
         ]
       },
       "serviceNotice": {
@@ -14997,9 +15009,9 @@
       "name": "Hillingdon libraries",
       "category": "Social connection and activities",
       "description": "Local places to borrow books, use computers and find events and activities.",
-      "who": "People looking for library services in Hillingdon.",
-      "access": "Find your nearest branch, join online, or check events and computer booking information.",
-      "check": "Check branch opening hours, booking rules, accessibility and any charges for particular services.",
+      "who": "Anyone who lives, works or studies in Hillingdon can join the library for free.",
+      "access": "Joining online gives you access to some digital resources. For full membership, visit a branch with your HillingdonFirst card or official ID and proof of address. Bring your temporary number if you joined online. Under-16s need a parent or guardian with them.",
+      "check": "Guests can book up to two one-hour computer sessions a day. Members can book up to two two-hour sessions. Computers shut down 15 minutes before closing, including lunch closures. Check branch hours and access before visiting.",
       "url": "https://pre.hillingdon.gov.uk/libraries",
       "phone": "",
       "picture": "book",
@@ -15010,22 +15022,28 @@
         "reading",
         "activities"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-17",
+      "nextReview": "2027-01-14",
       "sourceUrl": "https://pre.hillingdon.gov.uk/libraries",
       "sourceOwner": "London Borough of Hillingdon",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-17",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "check",
+          "url"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "Hillingdon Council distinguishes online registration from full membership. Guests can also book computers without becoming members.",
         "evidenceUrls": [
-          "https://pre.hillingdon.gov.uk/libraries"
+          "https://pre.hillingdon.gov.uk/libraries",
+          "https://pre.hillingdon.gov.uk/libraries/library-membership",
+          "https://pre.hillingdon.gov.uk/libraries/booking-library-computer"
         ]
       },
       "serviceNotice": {
@@ -35316,8 +35334,8 @@
         "mixed ability",
         "concessions"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-17",
+      "nextReview": "2027-01-14",
       "sourceUrl": "https://guildfordyoga.co.uk/guildfordyoga-weekly-class-timetable/",
       "sourceOwner": "GuildfordYoga",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -35327,16 +35345,22 @@
         "wellbeing"
       ],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-17",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
+          "who",
+          "access",
+          "check",
+          "phone",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "The published timetable lists mixed-ability classes in Guildford, Bramley and online. The autumn term ended on 10 December. Check the new term dates and prices before booking.",
         "evidenceUrls": [
-          "https://guildfordyoga.co.uk/guildfordyoga-weekly-class-timetable/"
+          "https://guildfordyoga.co.uk/guildfordyoga-weekly-class-timetable/",
+          "https://guildfordyoga.co.uk/studio-yoga-classes/",
+          "https://guildfordyoga.co.uk/yoga-classes/online-yoga-classes-in-guildford/"
         ]
       },
       "serviceNotice": {
@@ -38281,20 +38305,25 @@
         "drop in"
       ],
       "audiences": [],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-17",
+      "nextReview": "2027-01-14",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-17",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
-          "url"
+          "who",
+          "access",
+          "check",
+          "url",
+          "coverage"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "Hounslow Council confirms that residents can drop in for help with online services, activities and local support. Holiday hours vary by location.",
         "evidenceUrls": [
-          "https://www.hounslow.gov.uk/hub"
+          "https://www.hounslow.gov.uk/hub",
+          "https://www.hounslow.gov.uk/libraries/christmas-new-year-opening-hours-community-hub-and-libraries"
         ]
       },
       "serviceNotice": {
