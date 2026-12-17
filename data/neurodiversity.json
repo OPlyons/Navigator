@@ -1245,7 +1245,7 @@
     },
     {
       "title": "Hillingdon NHS Talking Therapies",
-      "description": "Check the Hillingdon service’s support options and how to get in touch.",
+      "description": "If you live, work or study in Hillingdon, or have a GP there, you can refer yourself online for help with anxiety or depression.",
       "links": [
         {
           "label": "Hillingdon NHS Talking Therapies",
@@ -1936,12 +1936,16 @@
       ]
     },
     {
-      "title": "Information and advocacy at Mind in Harrow",
-      "description": "Find support with getting information, understanding options and making your views heard.",
+      "title": "Finding information and advocacy support in Harrow",
+      "description": "Mind in Harrow links to local support. Its SWiSH service offers free information to adults who live or work in Harrow. It can help you find an advocate but does not provide advocacy itself.",
       "links": [
         {
-          "label": "Mind in Harrow information and advocacy",
+          "label": "Mind in Harrow’s information services",
           "url": "https://www.mindinharrow.org.uk/our-services/information-services/"
+        },
+        {
+          "label": "Find out what SWiSH can help with",
+          "url": "https://www.mindinharrow.org.uk/our-services/information-services/swish/"
         }
       ],
       "sources": [
