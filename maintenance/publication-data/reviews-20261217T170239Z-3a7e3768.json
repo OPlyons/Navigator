@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "kind": "source_reviews",
+  "sourceDay": "2026-12-17",
+  "applied": [
+    {
+      "id": "harrow-libraries",
+      "checkedOn": "2026-12-17",
+      "fields": [
+        "access",
+        "check"
+      ],
+      "beforeFingerprint": "85d901550f942137876aa8ceaa8ffefb99a2ade177fc616debcd539a510b1524",
+      "afterFingerprint": "10de98b6e5e799e2e580bd213ac1c9abd671937f4b6a4408cc2d8c8e127fdadc"
+    },
+    {
+      "id": "hillingdon-libraries",
+      "checkedOn": "2026-12-17",
+      "fields": [
+        "who",
+        "access",
+        "check"
+      ],
+      "beforeFingerprint": "1d24449d14c5fa1c27cc1b645db3bd1a8392ccbb36fab034552d7624ba3e646a",
+      "afterFingerprint": "4476f96a26159193924b7909365378fea60c6dda28a6f45a0fb4a5d815dc28ce"
+    },
+    {
+      "id": "hounslow-community-hubs",
+      "checkedOn": "2026-12-17",
+      "fields": [],
+      "beforeFingerprint": "a6f21607ab70f33a0f02f7284c326b3a7502d22aaf60eb02a3294a715bc1f222",
+      "afterFingerprint": "a6f21607ab70f33a0f02f7284c326b3a7502d22aaf60eb02a3294a715bc1f222"
+    },
+    {
+      "id": "kensington-chelsea-chelsea-sports",
+      "checkedOn": "2026-12-17",
+      "fields": [
+        "check"
+      ],
+      "beforeFingerprint": "366b70660bbbb665f6790869f1014fec622385b80e1d62982f87870cee020543",
+      "afterFingerprint": "1303da10cdd8a7f60035d1d4d466fb393942e9cc38a0760610ab188c2d5ca8a7"
+    },
+    {
+      "id": "surrey-guildford-yoga",
+      "checkedOn": "2026-12-17",
+      "fields": [],
+      "beforeFingerprint": "2fd1ff343a753f0724d017abb20ab9192d27839cd98d0b6cc32d752268886430",
+      "afterFingerprint": "2fd1ff343a753f0724d017abb20ab9192d27839cd98d0b6cc32d752268886430"
+    },
+    {
+      "id": "westminster-little-venice-sports",
+      "checkedOn": "2026-12-17",
+      "fields": [],
+      "beforeFingerprint": "88ed61026fb9785b0d3b7745f800a357258e02638105008f7e11772e4cab1da8",
+      "afterFingerprint": "88ed61026fb9785b0d3b7745f800a357258e02638105008f7e11772e4cab1da8"
+    },
+    {
+      "id": "westminster-moberly-sports",
+      "checkedOn": "2026-12-17",
+      "fields": [],
+      "beforeFingerprint": "f7c808195d7d5a1650b40ebd49af5bfc87a464698b262b76f833d3da91c4b71e",
+      "afterFingerprint": "f7c808195d7d5a1650b40ebd49af5bfc87a464698b262b76f833d3da91c4b71e"
+    },
+    {
+      "id": "westminster-porchester-centre",
+      "checkedOn": "2026-12-17",
+      "fields": [
+        "check"
+      ],
+      "beforeFingerprint": "d95b75df429771732c373fdd44dffd139a5aa3981832edcd8670b4822aab9ea3",
+      "afterFingerprint": "98f8bf0b31809972fd507a6fe77f2a1a7c7e176142b02dfbf88cdd44ee8bcd84"
+    }
+  ],
+  "skipped": []
+}
