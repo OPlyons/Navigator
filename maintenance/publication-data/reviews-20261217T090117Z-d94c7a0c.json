@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "kind": "source_reviews",
+  "sourceDay": "2026-12-17",
+  "applied": [
+    {
+      "id": "wider-attendance-allowance-claim",
+      "checkedOn": "2026-12-17",
+      "fields": [
+        "access"
+      ],
+      "beforeFingerprint": "4f623fd95b5d9547a681a1f92e8296a07567d0f0ee503603c7ebb639e69de06a",
+      "afterFingerprint": "75da17f4383ab8ccb56d64373f58ccd04f1e3ce6aa8f951d2d4cfd4aaf4b1899"
+    },
+    {
+      "id": "wider-benefit-appeal-guidance",
+      "checkedOn": "2026-12-17",
+      "fields": [
+        "check"
+      ],
+      "beforeFingerprint": "f3b607f833cba57921173589bd9f901f37d61d91645ee7ee3662334285737eb8",
+      "afterFingerprint": "5fcc779795420c3af2e83604b0622385cb4798d18c8ca9ab142077716f882e9c"
+    },
+    {
+      "id": "wider-benefits-after-hospital",
+      "checkedOn": "2026-12-17",
+      "fields": [
+        "access"
+      ],
+      "beforeFingerprint": "ab86c08b80b79f56057ec58dbbdf34f6e3e7e214063f560ab97cdf2d77cce28f",
+      "afterFingerprint": "028e6eb7fb9a9a1fc8d296a364d588c28887dd230e5592435a3c02d4cdfab84f"
+    },
+    {
+      "id": "wider-carers-allowance-claim",
+      "checkedOn": "2026-12-17",
+      "fields": [],
+      "beforeFingerprint": "0c481ef79ddf6ba1d770aff2a3985779e7887fa95dc59d8f8c8c68dc0088210d",
+      "afterFingerprint": "0c481ef79ddf6ba1d770aff2a3985779e7887fa95dc59d8f8c8c68dc0088210d"
+    },
+    {
+      "id": "wider-citizens-advice",
+      "checkedOn": "2026-12-17",
+      "fields": [
+        "access"
+      ],
+      "beforeFingerprint": "e7383c46c264c4efb0a2bea804e6dc627b6eeb93bea6a0091fe5472bd76c636f",
+      "afterFingerprint": "620acd3646d688249365c97ed33688675a4f1d318f697d0fb89b7baa80222ce7"
+    },
+    {
+      "id": "wider-healthcare-travel-costs",
+      "checkedOn": "2026-12-17",
+      "fields": [
+        "who",
+        "access"
+      ],
+      "beforeFingerprint": "13f3ea11a915c703ab32e86ac3bd56dc9dec2d4d3b3d27593bb9859de71f9aa3",
+      "afterFingerprint": "19efd0715b32dc5ea638462dc9b2d4f1b8e12bcfd1690543cdc2ba5135af4b75"
+    },
+    {
+      "id": "wider-help-through-hardship",
+      "checkedOn": "2026-12-17",
+      "fields": [
+        "access"
+      ],
+      "beforeFingerprint": "fd254ea6bafb3f57459df7521b1a0c9556be6ff6e6c68bc6049ef984ae14d79b",
+      "afterFingerprint": "6ddbd85981c5d59cd0abc403a1859746d0c862ad790e771615184bc5163c4501"
+    },
+    {
+      "id": "wider-help-to-claim",
+      "checkedOn": "2026-12-17",
+      "fields": [],
+      "beforeFingerprint": "9cdea9dc6a38e2cbe22c1fa6a92354ec1d7e34f62a192eb08322329f8111542f",
+      "afterFingerprint": "9cdea9dc6a38e2cbe22c1fa6a92354ec1d7e34f62a192eb08322329f8111542f"
+    }
+  ],
+  "skipped": []
+}
