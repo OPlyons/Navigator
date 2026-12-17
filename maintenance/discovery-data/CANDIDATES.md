@@ -1,7 +1,7 @@
 # New resource suggestions
 
-Last saved search: 2026-12-16. 126 of 300 area/category combinations attempted.
-27 resources await publication. Search coverage is limited, not exhaustive.
+Last saved search: 2026-12-17. 132 of 300 area/category combinations attempted.
+30 resources await publication. Search coverage is limited, not exhaustive.
 
 Candidates are public-source research only. They have not been added to the public directory. Eligible additions publish automatically after the normal quality checks; uncertain cases remain flagged. Existing listing reviews have their own progress and limits.
 
@@ -372,4 +372,46 @@ Category: Culture, identity and belonging
 - Evidence: Westminster Council's current page establishes an open community venue with a clear address, hours and drop-in route, plus regular creative, cultural and social activities intended to connect local residents.
 - Limitations: The current page does not state that every activity is free or publish complete booking, age and accessibility details for each session. People should check the latest programme before attending.
 - Source: <https://www.westminster.gov.uk/leisure-libraries-and-community/community-hubs/lilestone-street-community-hub> — The current council page describes the Church Street location, regular public opening hours, drop-in access, community café, free creative sessions, social groups, cultural events, family activity and current contact route.
+
+## Hounslow Connect — community service directory — hounslow
+Candidate: discovery-7a2929ac3b9c2dc2581f. Source checked: 2026-12-17.
+Category: Local service directories
+- What it offers: An online information, advice and guidance hub for finding local council, voluntary-sector, charity and health-partner services in Hounslow.
+- Who: People in Hounslow looking for local services and support.
+- Access: Open Hounslow Connect and search or browse the support listed on the public website.
+- Costs/checks: Open the individual service page and confirm current eligibility, cost, accessibility, contact details and availability with that provider before attending or referring.
+- Coverage: Local services and support for people in the London Borough of Hounslow.
+- Website: <https://hounslowconnect.com/>
+- Evidence: Current Hounslow Connect and council pages establish the public directory, its local coverage and its role in finding council, voluntary, charity and health-partner support.
+- Limitations: The accuracy, completeness, accessibility, cost and current availability of individual listings were not independently established. Users should check details with each provider.
+- Source: <https://hounslowconnect.com/about> — The current Hounslow Connect page describes a public information, advice and guidance hub for Hounslow, combining council, voluntary, charity and health-partner services.
+- Source: <https://www.hounslow.gov.uk/community-voluntary-sector-services/get-involved-community/4> — Hounslow Council links residents to Hounslow Connect and confirms that it contains support from hundreds of voluntary and community groups, charities and health partners.
+
+## Hounslow Adult Social Care — request support — hounslow
+Candidate: discovery-49c0606c7d5beafddcc3. Source checked: 2026-12-17.
+Category: Physical health and care
+- What it offers: Council information, advice and assessment for adults who may need help with everyday tasks, independent living, care, safety or support after illness or hospital discharge.
+- Who: Adults living in the London Borough of Hounslow who believe they may need care or support; someone can enquire on their behalf with consent.
+- Access: Complete the short public enquiry form. The First Contact Team reviews the information and may provide information, request more detail, pass the enquiry to a social-care team or arrange an assessment.
+- Costs/checks: An enquiry or assessment does not guarantee a particular service or funded support. Social care may involve charges, so ask what eligibility and costs apply before agreeing to services.
+- Coverage: Adults living in the London Borough of Hounslow who may have social-care needs.
+- Website: <https://www.hounslow.gov.uk/adult-social-care/guide-care-support-adults-hounslow/3>
+- Evidence: Current council pages establish the resident enquiry route, the range of adult social-care needs considered, the possible assessment pathway and the warning that care may involve charges.
+- Limitations: Eligibility, assessment time, current capacity, accessibility arrangements, charges and any support offered depend on individual circumstances and are not guaranteed.
+- Source: <https://www.hounslow.gov.uk/adult-social-care/guide-care-support-adults-hounslow/3> — The current council page confirms Hounslow residence, the public enquiry form, contact by someone acting with consent and the possible next steps after review.
+- Source: <https://www.hounslow.gov.uk/adult-social-care/guide-care-support-adults-hounslow> — The council describes the adult social-care needs it may address, including everyday tasks, disability, hospital discharge, independent living, mental health, isolation, safety and caring responsibilities, and states that care may be charged for.
+
+## Hounslow Domestic and Sexual Violence Outreach Service — hounslow
+Candidate: discovery-3c592764eb07f08a3666. Source checked: 2026-12-17.
+Category: Safety and abuse support
+- What it offers: Free and confidential advice and support for people affected by domestic or sexual violence and abuse, including forced marriage, honour-based abuse, stalking and harassment.
+- Who: People living in Hounslow who are affected by domestic or sexual violence or abuse.
+- Access: Use the council email or telephone route published on the service page, or attend the weekly Hounslow One Stop Shop during its stated opening time without an appointment.
+- Costs/checks: Use a safe device and contact method where possible. Check the current opening times, eligibility and the safest way for the service to respond before sharing sensitive information.
+- Coverage: People affected by domestic or sexual violence or abuse who live in the London Borough of Hounslow.
+- Website: <https://www.hounslow.gov.uk/violence-women-girls/help-women-girls-experiencing-violence>
+- Evidence: Two current council pages establish a Hounslow-specific domestic and sexual violence service, its free and confidential support, direct public access and a weekly drop-in option.
+- Limitations: Current capacity, response time, accessibility arrangements and the support offered after contact are not published. The One Stop Shop venue and hours should be checked before travelling.
+- Source: <https://www.hounslow.gov.uk/violence-women-girls/help-women-girls-experiencing-violence> — The current council page confirms free and confidential local advice and support, the abuse types covered, weekday contact routes and a weekly no-appointment One Stop Shop.
+- Source: <https://fsd.hounslow.gov.uk/SynergyWeb/Family_Hubs/S4LParentSupport_Domestic_Violence_and_Sexual_Abuse.aspx> — Hounslow's Family Hubs directory lists the borough Domestic Abuse and Sexual Outreach Service as a free, confidential targeted service and repeats its public contact route.
 

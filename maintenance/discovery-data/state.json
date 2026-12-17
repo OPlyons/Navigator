@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-12-16",
+  "updatedOn": "2026-12-17",
   "cells": {
     "[\"brent\",\"Legal advice and rights\"]": {
       "directoryId": "brent",
@@ -757,6 +757,42 @@
       "category": "Safety and abuse support",
       "lastAttempt": "2026-12-16",
       "outcome": "completed"
+    },
+    "[\"hounslow\",\"Local service directories\"]": {
+      "directoryId": "hounslow",
+      "category": "Local service directories",
+      "lastAttempt": "2026-12-17",
+      "outcome": "completed"
+    },
+    "[\"hounslow\",\"Physical health and care\"]": {
+      "directoryId": "hounslow",
+      "category": "Physical health and care",
+      "lastAttempt": "2026-12-17",
+      "outcome": "completed"
+    },
+    "[\"hounslow\",\"Safety and abuse support\"]": {
+      "directoryId": "hounslow",
+      "category": "Safety and abuse support",
+      "lastAttempt": "2026-12-17",
+      "outcome": "completed"
+    },
+    "[\"brent\",\"Nature and outdoors\"]": {
+      "directoryId": "brent",
+      "category": "Nature and outdoors",
+      "lastAttempt": "2026-12-17",
+      "outcome": "completed"
+    },
+    "[\"brent\",\"Safety and abuse support\"]": {
+      "directoryId": "brent",
+      "category": "Safety and abuse support",
+      "lastAttempt": "2026-12-17",
+      "outcome": "completed"
+    },
+    "[\"brent\",\"Learning, work and volunteering\"]": {
+      "directoryId": "brent",
+      "category": "Learning, work and volunteering",
+      "lastAttempt": "2026-12-17",
+      "outcome": "completed"
     }
   },
   "days": {
@@ -1089,6 +1125,21 @@
         "discovery-28063659d1829455b8c7",
         "discovery-1f9fcc5e56f19879d384",
         "discovery-9f7e58c762405b41d963"
+      ]
+    },
+    "2026-12-17": {
+      "cells": [
+        "[\"hounslow\",\"Local service directories\"]",
+        "[\"hounslow\",\"Physical health and care\"]",
+        "[\"hounslow\",\"Safety and abuse support\"]",
+        "[\"brent\",\"Nature and outdoors\"]",
+        "[\"brent\",\"Safety and abuse support\"]",
+        "[\"brent\",\"Learning, work and volunteering\"]"
+      ],
+      "candidateIds": [
+        "discovery-7a2929ac3b9c2dc2581f",
+        "discovery-49c0606c7d5beafddcc3",
+        "discovery-3c592764eb07f08a3666"
       ]
     }
   },
@@ -5442,6 +5493,138 @@
       "publishedResourceId": "hammersmith-fulham-discovered-c232a4bc9382",
       "publishedCommit": "f3490b8e428ad1d3b1b8c11ec6baba5c640b3fd4",
       "publishedOn": "2026-12-16"
+    },
+    {
+      "id": "discovery-7a2929ac3b9c2dc2581f",
+      "status": "proposed",
+      "firstSeen": "2026-12-17",
+      "sourceCheckedOn": "2026-12-17",
+      "resource": {
+        "name": "Hounslow Connect — community service directory",
+        "directoryId": "hounslow",
+        "category": "Local service directories",
+        "description": "An online information, advice and guidance hub for finding local council, voluntary-sector, charity and health-partner services in Hounslow.",
+        "who": "People in Hounslow looking for local services and support.",
+        "access": "Open Hounslow Connect and search or browse the support listed on the public website.",
+        "check": "Open the individual service page and confirm current eligibility, cost, accessibility, contact details and availability with that provider before attending or referring.",
+        "url": "https://hounslowconnect.com/",
+        "sourceUrl": "https://hounslowconnect.com/about",
+        "sourceOwner": "Hounslow Connect",
+        "coverage": "Local services and support for people in the London Borough of Hounslow."
+      },
+      "sources": [
+        {
+          "url": "https://hounslowconnect.com/about",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "The current Hounslow Connect page describes a public information, advice and guidance hub for Hounslow, combining council, voluntary, charity and health-partner services."
+        },
+        {
+          "url": "https://www.hounslow.gov.uk/community-voluntary-sector-services/get-involved-community/4",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "Hounslow Council links residents to Hounslow Connect and confirms that it contains support from hundreds of voluntary and community groups, charities and health partners."
+        }
+      ],
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "coverage"
+      ],
+      "evidence": "Current Hounslow Connect and council pages establish the public directory, its local coverage and its role in finding council, voluntary, charity and health-partner support.",
+      "limitations": "The accuracy, completeness, accessibility, cost and current availability of individual listings were not independently established. Users should check details with each provider."
+    },
+    {
+      "id": "discovery-49c0606c7d5beafddcc3",
+      "status": "proposed",
+      "firstSeen": "2026-12-17",
+      "sourceCheckedOn": "2026-12-17",
+      "resource": {
+        "name": "Hounslow Adult Social Care — request support",
+        "directoryId": "hounslow",
+        "category": "Physical health and care",
+        "description": "Council information, advice and assessment for adults who may need help with everyday tasks, independent living, care, safety or support after illness or hospital discharge.",
+        "who": "Adults living in the London Borough of Hounslow who believe they may need care or support; someone can enquire on their behalf with consent.",
+        "access": "Complete the short public enquiry form. The First Contact Team reviews the information and may provide information, request more detail, pass the enquiry to a social-care team or arrange an assessment.",
+        "check": "An enquiry or assessment does not guarantee a particular service or funded support. Social care may involve charges, so ask what eligibility and costs apply before agreeing to services.",
+        "url": "https://www.hounslow.gov.uk/adult-social-care/guide-care-support-adults-hounslow/3",
+        "sourceUrl": "https://www.hounslow.gov.uk/adult-social-care/guide-care-support-adults-hounslow/3",
+        "sourceOwner": "London Borough of Hounslow",
+        "coverage": "Adults living in the London Borough of Hounslow who may have social-care needs."
+      },
+      "sources": [
+        {
+          "url": "https://www.hounslow.gov.uk/adult-social-care/guide-care-support-adults-hounslow/3",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "The current council page confirms Hounslow residence, the public enquiry form, contact by someone acting with consent and the possible next steps after review."
+        },
+        {
+          "url": "https://www.hounslow.gov.uk/adult-social-care/guide-care-support-adults-hounslow",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "The council describes the adult social-care needs it may address, including everyday tasks, disability, hospital discharge, independent living, mental health, isolation, safety and caring responsibilities, and states that care may be charged for."
+        }
+      ],
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "coverage"
+      ],
+      "evidence": "Current council pages establish the resident enquiry route, the range of adult social-care needs considered, the possible assessment pathway and the warning that care may involve charges.",
+      "limitations": "Eligibility, assessment time, current capacity, accessibility arrangements, charges and any support offered depend on individual circumstances and are not guaranteed."
+    },
+    {
+      "id": "discovery-3c592764eb07f08a3666",
+      "status": "proposed",
+      "firstSeen": "2026-12-17",
+      "sourceCheckedOn": "2026-12-17",
+      "resource": {
+        "name": "Hounslow Domestic and Sexual Violence Outreach Service",
+        "directoryId": "hounslow",
+        "category": "Safety and abuse support",
+        "description": "Free and confidential advice and support for people affected by domestic or sexual violence and abuse, including forced marriage, honour-based abuse, stalking and harassment.",
+        "who": "People living in Hounslow who are affected by domestic or sexual violence or abuse.",
+        "access": "Use the council email or telephone route published on the service page, or attend the weekly Hounslow One Stop Shop during its stated opening time without an appointment.",
+        "check": "Use a safe device and contact method where possible. Check the current opening times, eligibility and the safest way for the service to respond before sharing sensitive information.",
+        "url": "https://www.hounslow.gov.uk/violence-women-girls/help-women-girls-experiencing-violence",
+        "sourceUrl": "https://www.hounslow.gov.uk/violence-women-girls/help-women-girls-experiencing-violence",
+        "sourceOwner": "London Borough of Hounslow",
+        "coverage": "People affected by domestic or sexual violence or abuse who live in the London Borough of Hounslow."
+      },
+      "sources": [
+        {
+          "url": "https://www.hounslow.gov.uk/violence-women-girls/help-women-girls-experiencing-violence",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "The current council page confirms free and confidential local advice and support, the abuse types covered, weekday contact routes and a weekly no-appointment One Stop Shop."
+        },
+        {
+          "url": "https://fsd.hounslow.gov.uk/SynergyWeb/Family_Hubs/S4LParentSupport_Domestic_Violence_and_Sexual_Abuse.aspx",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "Hounslow's Family Hubs directory lists the borough Domestic Abuse and Sexual Outreach Service as a free, confidential targeted service and repeats its public contact route."
+        }
+      ],
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "coverage"
+      ],
+      "evidence": "Two current council pages establish a Hounslow-specific domestic and sexual violence service, its free and confidential support, direct public access and a weekly drop-in option.",
+      "limitations": "Current capacity, response time, accessibility arrangements and the support offered after contact are not published. The One Stop Shop venue and hours should be checked before travelling."
     }
   ]
 }
