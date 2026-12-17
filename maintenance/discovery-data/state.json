@@ -5496,7 +5496,7 @@
     },
     {
       "id": "discovery-7a2929ac3b9c2dc2581f",
-      "status": "proposed",
+      "status": "added",
       "firstSeen": "2026-12-17",
       "sourceCheckedOn": "2026-12-17",
       "resource": {
@@ -5536,11 +5536,14 @@
         "coverage"
       ],
       "evidence": "Current Hounslow Connect and council pages establish the public directory, its local coverage and its role in finding council, voluntary, charity and health-partner support.",
-      "limitations": "The accuracy, completeness, accessibility, cost and current availability of individual listings were not independently established. Users should check details with each provider."
+      "limitations": "The accuracy, completeness, accessibility, cost and current availability of individual listings were not independently established. Users should check details with each provider.",
+      "publishedResourceId": "hounslow-discovered-ed20748ec7b3",
+      "publishedCommit": "0abe6f1a1ee6b19a856fbd617cdf82c14d3024e5",
+      "publishedOn": "2026-12-17"
     },
     {
       "id": "discovery-49c0606c7d5beafddcc3",
-      "status": "proposed",
+      "status": "added",
       "firstSeen": "2026-12-17",
       "sourceCheckedOn": "2026-12-17",
       "resource": {
@@ -5580,11 +5583,14 @@
         "coverage"
       ],
       "evidence": "Current council pages establish the resident enquiry route, the range of adult social-care needs considered, the possible assessment pathway and the warning that care may involve charges.",
-      "limitations": "Eligibility, assessment time, current capacity, accessibility arrangements, charges and any support offered depend on individual circumstances and are not guaranteed."
+      "limitations": "Eligibility, assessment time, current capacity, accessibility arrangements, charges and any support offered depend on individual circumstances and are not guaranteed.",
+      "publishedResourceId": "hounslow-discovered-83403fbf67d8",
+      "publishedCommit": "0abe6f1a1ee6b19a856fbd617cdf82c14d3024e5",
+      "publishedOn": "2026-12-17"
     },
     {
       "id": "discovery-3c592764eb07f08a3666",
-      "status": "proposed",
+      "status": "added",
       "firstSeen": "2026-12-17",
       "sourceCheckedOn": "2026-12-17",
       "resource": {
@@ -5624,7 +5630,10 @@
         "coverage"
       ],
       "evidence": "Two current council pages establish a Hounslow-specific domestic and sexual violence service, its free and confidential support, direct public access and a weekly drop-in option.",
-      "limitations": "Current capacity, response time, accessibility arrangements and the support offered after contact are not published. The One Stop Shop venue and hours should be checked before travelling."
+      "limitations": "Current capacity, response time, accessibility arrangements and the support offered after contact are not published. The One Stop Shop venue and hours should be checked before travelling.",
+      "publishedResourceId": "hounslow-discovered-f3980c8a94b6",
+      "publishedCommit": "0abe6f1a1ee6b19a856fbd617cdf82c14d3024e5",
+      "publishedOn": "2026-12-17"
     }
   ]
 }
