@@ -8762,7 +8762,7 @@
       "category": "Money and benefits",
       "description": "Advice on debt, benefits, housing, immigration and family matters.",
       "who": "Westminster residents; also some people placed out of borough or experiencing homelessness.",
-      "access": "Phone, send an online enquiry or find an advice hub.",
+      "access": "Call and choose option 4, send an online enquiry or check the events calendar for a local information hub. Drop-in assessments are first come, first served.",
       "check": "Free and confidential. Check the hub’s opening times and eligibility.",
       "url": "https://www.westminstercab.org.uk/",
       "phone": "0808 278 7834",
@@ -8773,23 +8773,28 @@
         "housing",
         "immigration"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-17",
+      "nextReview": "2027-01-14",
       "sourceUrl": "https://www.westminstercab.org.uk/",
       "sourceOwner": "Citizens Advice Westminster",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-17",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
+          "who",
+          "access",
+          "check",
+          "phone",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "Citizens Advice Westminster confirms free confidential advice, phone option 4, online enquiries and in-person assessments. Check availability before calling or visiting. A staff-training notice does not give a calendar date.",
         "evidenceUrls": [
-          "https://www.westminstercab.org.uk/"
+          "https://www.westminstercab.org.uk/",
+          "https://www.westminstercab.org.uk/events/"
         ]
       }
     },
@@ -8842,8 +8847,8 @@
       "category": "Money and benefits",
       "description": "Help to work through benefits, debt, housing and finding local support.",
       "who": "People over 16 with mental health needs under GP care, and carers; eligible GP catchment applies.",
-      "access": "Use the self-referral form or ask your GP.",
-      "check": "Check your GP is in the service catchment.",
+      "access": "Choose “Navigators” on the Community Living Well self-referral form, or ask your GP to refer you. The form asks which GP practice you are registered with.",
+      "check": "Check your GP practice on Community Living Well’s list for Kensington and Chelsea, Queen’s Park and Paddington. Support is usually up to six sessions.",
       "url": "https://communitylivingwell.co.uk/how-we-can-help-mental-health/navigators-kensington-chelsea-westminster/",
       "phone": "",
       "picture": "money",
@@ -8854,8 +8859,8 @@
         "carers",
         "navigation"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-17",
+      "nextReview": "2027-01-14",
       "sourceUrl": "https://communitylivingwell.co.uk/how-we-can-help-mental-health/navigators-kensington-chelsea-westminster/",
       "sourceOwner": "Community Living Well",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -8863,16 +8868,21 @@
         "carers"
       ],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-17",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
+          "who",
+          "access",
+          "check",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "Community Living Well describes practical help for people over 16 under GP care for mental health needs and their carers. It lists eligible practices and offers self-referral or referral through a GP. Support is usually up to six sessions.",
         "evidenceUrls": [
-          "https://communitylivingwell.co.uk/how-we-can-help-mental-health/navigators-kensington-chelsea-westminster/"
+          "https://communitylivingwell.co.uk/how-we-can-help-mental-health/navigators-kensington-chelsea-westminster/",
+          "https://communitylivingwell.co.uk/eligible-gp-surgeries/",
+          "https://communitylivingwell.co.uk/wellbeing-services-referral-form/"
         ]
       }
     },
@@ -10880,7 +10890,7 @@
       "category": "Money and benefits",
       "description": "Find help with energy, food, clothing and money pressures.",
       "who": "Westminster residents; individual schemes have their own rules.",
-      "access": "Choose the type of help you need on the council page.",
+      "access": "Choose the type of help you need on the council page. For food support, you can check services by day of the week or use the map. Check whether you need a referral or an application before travelling.",
       "check": "Check current applications and eligibility for each scheme.",
       "url": "https://www.westminster.gov.uk/cost-of-living-support",
       "phone": "",
@@ -10892,22 +10902,28 @@
         "money",
         "essentials"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-17",
+      "nextReview": "2027-01-14",
       "sourceUrl": "https://www.westminster.gov.uk/cost-of-living-support",
       "sourceOwner": "Westminster City Council",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-17",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "check",
+          "url"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "Westminster’s hub links to support with bills, energy, food and clothing. The council lists food services by day, with different access rules, and describes its Crisis and Resilience Fund for residents in financial hardship.",
         "evidenceUrls": [
-          "https://www.westminster.gov.uk/cost-of-living-support"
+          "https://www.westminster.gov.uk/cost-of-living-support",
+          "https://www.westminster.gov.uk/cost-of-living-support/the-crisis-and-resilience-fund",
+          "https://www.westminster.gov.uk/cost-of-living-support/food-support-services"
         ]
       }
     },
@@ -10918,7 +10934,7 @@
       "category": "Money and benefits",
       "description": "Help with questions, applications and changes to housing-related benefits.",
       "who": "Westminster residents seeking Housing Benefit or Council Tax Support.",
-      "access": "Call or follow the online application links.",
+      "access": "Call free, including from a mobile, Monday to Friday, 8am to 6pm. You can ask for language support or a home visit. Online, you can apply for Housing Benefit or Council Tax Support, report a change and upload evidence.",
       "check": "Eligibility varies; ask which benefit applies to your circumstances.",
       "url": "https://www.westminster.gov.uk/benefits/contact-us-about-housing-benefit-and-council-tax-support",
       "phone": "0800 072 0042",
@@ -10929,20 +10945,25 @@
         "council tax",
         "money"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-17",
+      "nextReview": "2027-01-14",
       "sourceUrl": "https://www.westminster.gov.uk/benefits/contact-us-about-housing-benefit-and-council-tax-support",
       "sourceOwner": "Westminster City Council",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-17",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "check",
+          "phone",
+          "url"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "Westminster City Council confirms its freephone service, language support and home visit enquiries. Residents can apply, report changes and upload evidence online. Individual benefit entitlement was not assessed.",
         "evidenceUrls": [
           "https://www.westminster.gov.uk/benefits/contact-us-about-housing-benefit-and-council-tax-support"
         ]
@@ -19677,8 +19698,8 @@
       "category": "Money and benefits",
       "description": "Free, independent advice about benefits, bills, debt, housing and employment problems.",
       "who": "People in Surrey Heath seeking advice; check postcode eligibility when contacting the service.",
-      "access": "Call or follow the website advice routes to arrange the appropriate support.",
-      "check": "Face-to-face advice is normally arranged in advance. Check current opening times and urgent drop-in arrangements.",
+      "access": "Call the advice line Monday to Friday, 9am to 5pm, or use the advice request form on the website. You can ask for a phone or face-to-face appointment.",
+      "check": "Camberley drop-ins are for emergencies and urgent enquiries only, and depend on an adviser being available. The office is closed on bank holidays.",
       "url": "https://www.citizensadvicesurreyheath.org.uk/",
       "phone": "0808 278 7936",
       "picture": "money",
@@ -19690,22 +19711,29 @@
         "bills",
         "forms"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-17",
+      "nextReview": "2027-01-14",
       "sourceUrl": "https://www.citizensadvicesurreyheath.org.uk/",
       "sourceOwner": "Citizens Advice Surrey Heath",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-17",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "check",
+          "phone",
+          "url"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "Citizens Advice Surrey Heath confirms free advice, its weekday advice line and online request form. Camberley drop-ins are limited to urgent cases and depend on adviser availability. No specific postcode list was confirmed.",
         "evidenceUrls": [
-          "https://www.citizensadvicesurreyheath.org.uk/"
+          "https://www.citizensadvicesurreyheath.org.uk/",
+          "https://www.citizensadvicesurreyheath.org.uk/get-advice/",
+          "https://www.citizensadvicesurreyheath.org.uk/contact-us/"
         ]
       }
     },
@@ -19716,7 +19744,7 @@
       "category": "Money and benefits",
       "description": "Free advice on money, benefits, housing, work and other practical problems.",
       "who": "People who live or work in the borough of Woking.",
-      "access": "Call Adviceline or check the website for local assessment and appointment options.",
+      "access": "Call the free Adviceline Monday to Friday, 10am to 3.30pm. You can also drop in at Provincial House, 26 Commercial Way, Woking GU21 6EN, Tuesday to Thursday, 10am to 1pm. The website lists other local sessions.",
       "check": "Free. Check the current drop-in timetable before travelling; more detailed help may need an appointment.",
       "url": "https://citizensadvicewoking.org/get-in-touch/",
       "phone": "0800 144 8848",
@@ -19730,23 +19758,28 @@
         "forms",
         "advice"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-17",
+      "nextReview": "2027-01-14",
       "sourceUrl": "https://citizensadvicewoking.org/get-in-touch/",
       "sourceOwner": "Citizens Advice Woking",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-17",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
+          "access",
+          "check",
+          "phone",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "Citizens Advice Woking confirms free advice, weekday Adviceline hours, the Provincial House drop-in and local outreach sessions. The pages checked do not define the precise residence or workplace rule.",
         "evidenceUrls": [
-          "https://citizensadvicewoking.org/get-in-touch/"
+          "https://citizensadvicewoking.org/get-in-touch/",
+          "https://citizensadvicewoking.org/get-advice/",
+          "https://citizensadvicewoking.org/"
         ]
       }
     },
@@ -30702,8 +30735,8 @@
         "financial support",
         "calculator"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-17",
+      "nextReview": "2027-01-14",
       "sourceUrl": "https://www.turn2us.org.uk/",
       "sourceOwner": "Turn2us",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -30715,14 +30748,18 @@
       ],
       "national": true,
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-17",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
-          "url"
+          "who",
+          "access",
+          "check",
+          "url",
+          "coverage"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "Turn2us describes UK financial support, its free Benefits Calculator and its Grants Search. The individual tools showed loading screens only. No personal calculation, grant conditions or award were checked.",
         "evidenceUrls": [
           "https://www.turn2us.org.uk/"
         ]
@@ -32469,8 +32506,8 @@
       "audiences": [
         "disabled"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-17",
+      "nextReview": "2027-01-14",
       "sourceUrl": "https://www.advicenow.org.uk/get-help/benefits/personal-independence-payment-pip/pip-mandatory-reconsideration-letter-tool",
       "sourceOwner": "Advicenow",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -32483,16 +32520,21 @@
         "money"
       ],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-17",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
-          "url"
+          "who",
+          "access",
+          "check",
+          "url",
+          "coverage"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "Advicenow confirms the free PIP reconsideration letter tool, the account step and its guidance for England and Wales, with relevance to Northern Ireland. The form was not submitted and no personal deadline was assessed.",
         "evidenceUrls": [
-          "https://www.advicenow.org.uk/get-help/benefits/personal-independence-payment-pip/pip-mandatory-reconsideration-letter-tool"
+          "https://www.advicenow.org.uk/get-help/benefits/personal-independence-payment-pip/pip-mandatory-reconsideration-letter-tool",
+          "https://www.advicenow.org.uk/user/register"
         ]
       }
     },
