@@ -1985,13 +1985,22 @@
       "sourceUrls": [
         "https://diversityjobsgroup.com/"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-17",
+      "nextEligibleCheck": "2027-01-07",
+      "dueOn": "2027-01-14",
+      "lastAttempt": "2026-12-17",
+      "lastOutcome": "source_confirmed",
+      "evidence": "The provider site describes its group of job boards and shows a search by keyword and location. No individual vacancy or deadline was checked.",
+      "attempts": [
+        {
+          "day": "2026-12-17",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://diversityjobsgroup.com/"
+          ],
+          "evidence": "The provider site describes its group of job boards and shows a search by keyword and location. No individual vacancy or deadline was checked."
+        }
+      ]
     },
     "7fysxzQQ": {
       "title": "Police autism alert cards and passports",
@@ -2005,15 +2014,35 @@
         }
       ],
       "sourceUrls": [
-        "https://www.npaa.org.uk/launch-of-tri-force-autism-alert-card-scheme/"
+        "https://www.npaa.org.uk/launch-of-tri-force-autism-alert-card-scheme/",
+        "https://www.npaa.org.uk/alert-card-schemes/"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-17",
+      "nextEligibleCheck": "2027-01-07",
+      "dueOn": "2027-01-14",
+      "lastAttempt": "2026-12-17",
+      "lastOutcome": "source_confirmed",
+      "evidence": "The National Police Autism Association’s London listing points to its 13 July 2019 launch report for the Metropolitan, City of London and British Transport Police scheme. It describes communication cards and passports. Current issue arrangements are not confirmed.",
+      "attempts": [
+        {
+          "day": "2026-12-17",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://www.npaa.org.uk/launch-of-tri-force-autism-alert-card-scheme/",
+            "https://www.npaa.org.uk/alert-card-schemes/"
+          ],
+          "evidence": "The National Police Autism Association’s London listing points to its 13 July 2019 launch report for the Metropolitan, City of London and British Transport Police scheme. It describes communication cards and passports. Current issue arrangements are not confirmed.",
+          "finding": {
+            "field": "description",
+            "currentValue": "Read about the London police scheme for sharing communication needs during contact with officers.",
+            "proposedValue": "Read about the London scheme launched in 2019 to help autistic people share communication needs with police officers. This is a launch report. Check with local police about getting a card or passport now.",
+            "sourceUrls": [
+              "https://www.npaa.org.uk/launch-of-tri-force-autism-alert-card-scheme/",
+              "https://www.npaa.org.uk/alert-card-schemes/"
+            ]
+          }
+        }
+      ]
     },
     "7i0Rh74h": {
       "title": "The Autistic Advocate",
@@ -2027,15 +2056,26 @@
         }
       ],
       "sourceUrls": [
-        "https://www.youtube.com/channel/UCPdoD7sz2r6Qe3CsD97CSCw"
+        "https://www.youtube.com/channel/UCPdoD7sz2r6Qe3CsD97CSCw",
+        "https://theautisticadvocate.com/"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-17",
+      "nextEligibleCheck": "2027-01-07",
+      "dueOn": "2027-01-14",
+      "lastAttempt": "2026-12-17",
+      "lastOutcome": "source_confirmed",
+      "evidence": "The direct YouTube page showed the channel title only. Indexed content for the same channel ID lists videos about autistic experiences and anxiety. The provider’s own site confirms its advocacy and lived experience focus. Playback was not verified.",
+      "attempts": [
+        {
+          "day": "2026-12-17",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://www.youtube.com/channel/UCPdoD7sz2r6Qe3CsD97CSCw",
+            "https://theautisticadvocate.com/"
+          ],
+          "evidence": "The direct YouTube page showed the channel title only. Indexed content for the same channel ID lists videos about autistic experiences and anxiety. The provider’s own site confirms its advocacy and lived experience focus. Playback was not verified."
+        }
+      ]
     },
     "7kXuv0Pd": {
       "title": "NeuroTribes",
@@ -7724,12 +7764,12 @@
     "asOf": "2026-12-17",
     "total": 293,
     "sourceChecksOverdue": 0,
-    "eligibleRemaining": 254,
+    "eligibleRemaining": 251,
     "firstDueOn": "2026-12-22",
-    "remainingDueByFirstDeadline": 255,
-    "remainingCapacityByFirstDeadline": 105,
+    "remainingDueByFirstDeadline": 252,
+    "remainingCapacityByFirstDeadline": 102,
     "minimumShortfallByFirstDeadline": 150,
     "capacitySufficient": false,
-    "note": "292 resources shared the 24 November baseline. Of 39 attempts since 15 December, 37 were confirmed. The unverified Ealing group is due for retry on 19 December. Further failures may reduce coverage."
+    "note": "292 resources shared the 24 November baseline. Of 42 attempts since 15 December, 40 were confirmed. The unverified Ealing group is due for retry on 19 December. Further failures may reduce coverage."
   }
 }

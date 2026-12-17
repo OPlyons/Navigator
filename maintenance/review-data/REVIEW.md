@@ -36,6 +36,69 @@ Field: **access** · **Priority review**
 - Source: <https://ealing.foodbank.org.uk/get-help/extra-help-and-foodbank-vouchers/>
 - First found: 2026-12-15; last seen: 2026-12-15.
 
+### Citizens Advice Surrey Heath — surrey
+Field: **access**
+- Current: Call or follow the website advice routes to arrange the appropriate support.
+- Suggested: Call the advice line Monday to Friday, 9am to 5pm, or use the advice request form on the website. You can ask for a phone or face-to-face appointment.
+- Why: Give the advice line hours and distinguish an advice request from a visit.
+- Evidence summary: The contact page gives weekday advice hours, a request form and phone or in-person appointments subject to availability.
+- Source: <https://www.citizensadvicesurreyheath.org.uk/contact-us/>
+- First found: 2026-12-17; last seen: 2026-12-17.
+
+### Citizens Advice Surrey Heath — surrey
+Field: **check**
+- Current: Face-to-face advice is normally arranged in advance. Check current opening times and urgent drop-in arrangements.
+- Suggested: Camberley drop-ins are for emergencies and urgent enquiries only, and depend on an adviser being available. The office is closed on bank holidays.
+- Why: Make the restriction clear before people travel.
+- Evidence summary: The provider limits walk-in appointments to urgent enquiries and emergencies and states that the office closes on bank holidays.
+- Source: <https://www.citizensadvicesurreyheath.org.uk/contact-us/>
+- First found: 2026-12-17; last seen: 2026-12-17.
+
+### Citizens Advice Westminster — westminster
+Field: **access**
+- Current: Phone, send an online enquiry or find an advice hub.
+- Suggested: Call and choose option 4, send an online enquiry or check the events calendar for a local information hub. Drop-in assessments are first come, first served.
+- Why: Provide the confirmed phone menu and explain how to find in-person assessments.
+- Evidence summary: The homepage specifies option 4 and an online enquiry route. Its December hub listings state that drop-in assessments are offered in order of arrival.
+- Source: <https://www.westminstercab.org.uk/>
+- First found: 2026-12-17; last seen: 2026-12-17.
+
+### Citizens Advice Westminster — westminster
+Field: **check**
+- Current: Free and confidential. Check the hub’s opening times and eligibility.
+- Suggested: Free and confidential. Check phone availability and the hub’s opening times and eligibility before you visit.
+- Why: Hold for review. A temporary training banner gives no date. Do not treat it as a confirmed closure on 17 December or a recurring timetable.
+- Evidence summary: The homepage says the helpline will be unavailable from 12.30pm for staff training but uses a relative day only. No date was established.
+- Source: <https://www.westminstercab.org.uk/>
+- First found: 2026-12-17; last seen: 2026-12-17.
+
+### Citizens Advice Woking — surrey
+Field: **access**
+- Current: Call Adviceline or check the website for local assessment and appointment options.
+- Suggested: Call the free Adviceline Monday to Friday, 10am to 3.30pm. You can also drop in at Provincial House, 26 Commercial Way, Woking GU21 6EN, Tuesday to Thursday, 10am to 1pm. The website lists other local sessions.
+- Why: Distinguish phone hours from the shorter main drop-in timetable.
+- Evidence summary: The contact page lists the weekday phone service separately from the Tuesday to Thursday drop-in at Provincial House and community outreach sessions.
+- Source: <https://citizensadvicewoking.org/get-in-touch/>
+- First found: 2026-12-17; last seen: 2026-12-17.
+
+### Community Living Well — practical support navigators — westminster
+Field: **check**
+- Current: Check your GP is in the service catchment.
+- Suggested: Check your GP practice on Community Living Well’s list for Kensington and Chelsea, Queen’s Park and Paddington. Support is usually up to six sessions.
+- Why: Help people check the GP catchment and understand the usual duration without implying a guaranteed number of sessions.
+- Evidence summary: The Navigators page links to the eligible practice list and states that support is normally up to six sessions. The linked list names these areas.
+- Source: <https://communitylivingwell.co.uk/how-we-can-help-mental-health/navigators-kensington-chelsea-westminster/>
+- First found: 2026-12-17; last seen: 2026-12-17.
+
+### Community Living Well — practical support navigators — westminster
+Field: **access**
+- Current: Use the self-referral form or ask your GP.
+- Suggested: Choose “Navigators” on the Community Living Well self-referral form, or ask your GP to refer you. The form asks which GP practice you are registered with.
+- Why: Distinguish the practical support option from the other services on the form.
+- Evidence summary: The provider’s wellbeing form lists Navigators and asks for the registered GP practice. The service page also confirms the GP route.
+- Source: <https://communitylivingwell.co.uk/wellbeing-services-referral-form/>
+- First found: 2026-12-17; last seen: 2026-12-17.
+
 ### Ealing Advice Service: mental health advice route — ealing
 Field: **who**
 - Current: Adults aged 18+ in Ealing experiencing mental health difficulties.
@@ -44,15 +107,6 @@ Field: **who**
 - Evidence summary: Mind says “Over 18”, while Navigator says “18+”. The general advice service covers Ealing residents but does not settle this specialist criterion.
 - Source: <https://www.wlmind.org.uk/get-support/ealing-advice-service/>
 - First found: 2026-12-16; last seen: 2026-12-16.
-
-### Ealing Foodbank — ealing
-Field: **check**
-- Current: Most visitors need a voucher. If you’ve never used a foodbank before, call Ealing Foodbank before travelling without one, as its guidance differs between pages. Check your centre’s holiday times before setting out.
-- Suggested: Most visitors need a voucher. Community Hubs have limited vouchers and Ealing Advice Service only issues them to its clients. If you’ve never used a foodbank before, call Ealing Foodbank before travelling without a voucher, as its guidance differs between pages. Check your centre’s holiday times before setting out.
-- Why: Explain the two agencies’ distinct voucher arrangements without promising a voucher or a first-visit exception.
-- Evidence summary: The provider says hubs have a limited voucher supply and Ealing Advice Service issues vouchers only to people using its service. The visiting and locations pages disagree about first visits, so the advice to call first remains.
-- Source: <https://ealing.foodbank.org.uk/get-help/extra-help-and-foodbank-vouchers/>
-- First found: 2026-12-17; last seen: 2026-12-17.
 
 ### Hillingdon Citizens Advice — hillingdon
 Field: **check**
@@ -63,24 +117,6 @@ Field: **check**
 - Source: <https://www.citizensadvice.org.uk/about-us/contact-us/local-citizens-advice/0014K000009EMMuQAO/>
 - First found: 2026-12-16; last seen: 2026-12-16.
 
-### Mary Ward Legal Centre — camden
-Field: **check**
-- Current: Housing capacity is limited. If you get no reply within five days, seek another adviser. As of 21 November 2026, no pro bono appointments are available; check the homepage before trying to book.
-- Suggested: Housing capacity is limited. If you get no reply within five days, seek another adviser. Check directly with the centre whether pro bono appointments are available.
-- Why: Manual review only: the previous appointment notice is dated and the target week for the form has passed. Do not assume bookings reopened.
-- Evidence summary: The pro bono page still says no appointments are available alongside a target of the week starting 30 November for the form to return. It gives no subsequent status.
-- Source: <https://www.marywardlegal.org.uk/legal-advice/general-legal-advice/>
-- First found: 2026-12-14; last seen: 2026-12-16.
-
-### Mary Ward Legal Centre — camden
-Field: **check**
-- Current: Housing capacity is limited. If you get no reply within five days, seek another adviser. As of 21 November 2026, no pro bono appointments are available; check the homepage before trying to book.
-- Suggested: Housing capacity is limited. If you get no reply within five days, seek another adviser. The pro bono clinic offers one-off advice by phone, by appointment only. Check the centre’s website for availability.
-- Why: Replace the November snapshot with the confirmed clinic format. The old target for reopening the form does not establish availability.
-- Evidence summary: The pro bono page describes telephone-only advice by appointment following assessment. It still mentions the week of 30 November. The housing page confirms the five-day guidance.
-- Source: <https://www.marywardlegal.org.uk/legal-advice/general-legal-advice/>
-- First found: 2026-12-17; last seen: 2026-12-17.
-
 ### New Horizon Youth Centre — camden
 Field: **check**
 - Current: Check the current access route and service availability with the centre.
@@ -89,15 +125,6 @@ Field: **check**
 - Evidence summary: New Horizon welcomes ages 16 to 24 and offers advice for 16 and 17 year olds. It describes the Gateway as 18 to 25, whereas the Gateway help page addresses ages 16 to 25. No exclusion inferred.
 - Source: <https://nhyouthcentre.org.uk/young-person/get-help/>
 - First found: 2026-12-14; last seen: 2026-12-16.
-
-### New Horizon Youth Centre — camden
-Field: **access**
-- Current: If you’re 16 to 24 and facing homelessness in London, drop in Monday to Friday, 10am to 1.15pm. Bring ID if you have it. The centre can help if you don’t. Afternoons are for activities, workshops and appointments only. If you can’t visit, check the Get Help page for other options.
-- Suggested: If you’re 16 to 24 and facing homelessness in London, drop in Monday to Friday, 10am to 1.15pm. Bring ID if you have it. Staff can help you get ID. Afternoons are for activities, workshops and appointments only. If you’re 16 or 17, the centre can offer advice and advocacy. If you can’t visit, check the Get Help page for other options.
-- Why: Make support for 16 and 17 year olds at the centre clear without extending that age range to the separate Gateway form.
-- Evidence summary: New Horizon lists morning drop-ins for ages 16 to 24, help with ID and advice and advocacy specifically for ages 16 and 17. Afternoons are reserved for activities, workshops and appointments.
-- Source: <https://nhyouthcentre.org.uk/young-person/get-help/>
-- First found: 2026-12-17; last seen: 2026-12-17.
 
 ### Sexual Assault and Abuse Support Service — milton-keynes
 Field: **check**
@@ -116,6 +143,24 @@ Field: **check**
 - Evidence summary: The centre page lists crisis support for people sleeping rough or homeless from 8am to 10.30am on Christmas and New Year bank holidays without specifying a year. Do not assume these times apply this winter.
 - Source: <https://www.unitymk.org/ups-welfare-centre>
 - First found: 2026-12-14; last seen: 2026-12-14.
+
+### Westminster — cost of living support hub — westminster
+Field: **access**
+- Current: Choose the type of help you need on the council page.
+- Suggested: Choose the type of help you need on the council page. For food support, you can check services by day of the week or use the map. Check whether you need a referral or an application before travelling.
+- Why: Point people to the food timetable and service-specific access requirements.
+- Evidence summary: The council lists services by day, links to an interactive map and distinguishes referral-only services from those requiring an application.
+- Source: <https://www.westminster.gov.uk/cost-of-living-support/food-support-services>
+- First found: 2026-12-17; last seen: 2026-12-17.
+
+### Westminster — Housing Benefit and Council Tax Support — westminster
+Field: **access**
+- Current: Call or follow the online application links.
+- Suggested: Call free, including from a mobile, Monday to Friday, 8am to 6pm. You can ask for language support or a home visit. Online, you can apply for Housing Benefit or Council Tax Support, report a change and upload evidence.
+- Why: Explain options for residents who need help using the online service and those reporting a change.
+- Evidence summary: The council lists the freephone number and hours, language line, home visits on request and online options for applications, changes and supporting documents.
+- Source: <https://www.westminster.gov.uk/benefits/contact-us-about-housing-benefit-and-council-tax-support>
+- First found: 2026-12-17; last seen: 2026-12-17.
 
 
 ## Could not verify
