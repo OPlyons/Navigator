@@ -42066,6 +42066,132 @@
           "https://www.advancecharity.org.uk/what-we-do/domestic-abuse-services/where-we-work/"
         ]
       }
+    },
+    {
+      "id": "hounslow-discovered-ed20748ec7b3",
+      "directoryId": "hounslow",
+      "name": "Hounslow Connect — community service directory",
+      "category": "Local service directories",
+      "description": "An online information, advice and guidance hub for finding local council, voluntary-sector, charity and health-partner services in Hounslow.",
+      "who": "People in Hounslow looking for local services and support.",
+      "access": "Open Hounslow Connect and search or browse the support listed on the public website.",
+      "check": "Open the individual service page and confirm current eligibility, cost, accessibility, contact details and availability with that provider before attending or referring.",
+      "coverage": "Local services and support for people in the London Borough of Hounslow.",
+      "url": "https://hounslowconnect.com/",
+      "sourceUrl": "https://hounslowconnect.com/about",
+      "sourceOwner": "Hounslow Connect",
+      "phone": "",
+      "picture": "community",
+      "tags": [
+        "Hounslow Connect — community service directory",
+        "Local service directories"
+      ],
+      "audiences": [],
+      "lastChecked": "2026-12-17",
+      "nextReview": "2027-01-14",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-12-17",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "url",
+          "coverage"
+        ],
+        "notes": "The accuracy, completeness, accessibility, cost and current availability of individual listings were not independently established. Users should check details with each provider.",
+        "evidenceUrls": [
+          "https://hounslowconnect.com/about",
+          "https://www.hounslow.gov.uk/community-voluntary-sector-services/get-involved-community/4"
+        ]
+      }
+    },
+    {
+      "id": "hounslow-discovered-83403fbf67d8",
+      "directoryId": "hounslow",
+      "name": "Hounslow Adult Social Care — request support",
+      "category": "Physical health and care",
+      "description": "Council information, advice and assessment for adults who may need help with everyday tasks, independent living, care, safety or support after illness or hospital discharge.",
+      "who": "Adults living in the London Borough of Hounslow who believe they may need care or support; someone can enquire on their behalf with consent.",
+      "access": "Complete the short public enquiry form. The First Contact Team reviews the information and may provide information, request more detail, pass the enquiry to a social-care team or arrange an assessment.",
+      "check": "An enquiry or assessment does not guarantee a particular service or funded support. Social care may involve charges, so ask what eligibility and costs apply before agreeing to services.",
+      "coverage": "Adults living in the London Borough of Hounslow who may have social-care needs.",
+      "url": "https://www.hounslow.gov.uk/adult-social-care/guide-care-support-adults-hounslow/3",
+      "sourceUrl": "https://www.hounslow.gov.uk/adult-social-care/guide-care-support-adults-hounslow/3",
+      "sourceOwner": "London Borough of Hounslow",
+      "phone": "",
+      "picture": "hospital",
+      "tags": [
+        "Hounslow Adult Social Care — request support",
+        "Physical health and care"
+      ],
+      "audiences": [],
+      "lastChecked": "2026-12-17",
+      "nextReview": "2027-01-14",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-12-17",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "url",
+          "coverage"
+        ],
+        "notes": "Eligibility, assessment time, current capacity, accessibility arrangements, charges and any support offered depend on individual circumstances and are not guaranteed.",
+        "evidenceUrls": [
+          "https://www.hounslow.gov.uk/adult-social-care/guide-care-support-adults-hounslow/3",
+          "https://www.hounslow.gov.uk/adult-social-care/guide-care-support-adults-hounslow"
+        ]
+      }
+    },
+    {
+      "id": "hounslow-discovered-f3980c8a94b6",
+      "directoryId": "hounslow",
+      "name": "Hounslow Domestic and Sexual Violence Outreach Service",
+      "category": "Safety and abuse support",
+      "description": "Free and confidential advice and support for people affected by domestic or sexual violence and abuse, including forced marriage, honour-based abuse, stalking and harassment.",
+      "who": "People living in Hounslow who are affected by domestic or sexual violence or abuse.",
+      "access": "Use the council email or telephone route published on the service page, or attend the weekly Hounslow One Stop Shop during its stated opening time without an appointment.",
+      "check": "Use a safe device and contact method where possible. Check the current opening times, eligibility and the safest way for the service to respond before sharing sensitive information.",
+      "coverage": "People affected by domestic or sexual violence or abuse who live in the London Borough of Hounslow.",
+      "url": "https://www.hounslow.gov.uk/violence-women-girls/help-women-girls-experiencing-violence",
+      "sourceUrl": "https://www.hounslow.gov.uk/violence-women-girls/help-women-girls-experiencing-violence",
+      "sourceOwner": "London Borough of Hounslow",
+      "phone": "",
+      "picture": "help",
+      "tags": [
+        "Hounslow Domestic and Sexual Violence Outreach Service",
+        "Safety and abuse support"
+      ],
+      "audiences": [],
+      "lastChecked": "2026-12-17",
+      "nextReview": "2027-01-14",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-12-17",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "url",
+          "coverage"
+        ],
+        "notes": "Current capacity, response time, accessibility arrangements and the support offered after contact are not published. The One Stop Shop venue and hours should be checked before travelling.",
+        "evidenceUrls": [
+          "https://www.hounslow.gov.uk/violence-women-girls/help-women-girls-experiencing-violence",
+          "https://fsd.hounslow.gov.uk/SynergyWeb/Family_Hubs/S4LParentSupport_Domestic_Violence_and_Sexual_Abuse.aspx"
+        ]
+      }
     }
   ],
   "areaDownloads": {
