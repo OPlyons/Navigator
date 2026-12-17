@@ -2456,15 +2456,35 @@
         }
       ],
       "sourceUrls": [
-        "https://talkingtherapies.cnwl.nhs.uk/hillingdon"
+        "https://talkingtherapies.cnwl.nhs.uk/hillingdon",
+        "https://talkingtherapies.cnwl.nhs.uk/how-we-can-help"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-17",
+      "nextEligibleCheck": "2027-01-07",
+      "dueOn": "2027-01-14",
+      "lastAttempt": "2026-12-17",
+      "lastOutcome": "source_confirmed",
+      "evidence": "CNWL confirms talking therapies for anxiety and depression with online self-referral for people who live, work or study in Hillingdon or have a GP there. This is not an emergency service.",
+      "attempts": [
+        {
+          "day": "2026-12-17",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://talkingtherapies.cnwl.nhs.uk/hillingdon",
+            "https://talkingtherapies.cnwl.nhs.uk/how-we-can-help"
+          ],
+          "evidence": "CNWL confirms talking therapies for anxiety and depression with online self-referral for people who live, work or study in Hillingdon or have a GP there. This is not an emergency service.",
+          "finding": {
+            "field": "description",
+            "currentValue": "Check the Hillingdon service’s support options and how to get in touch.",
+            "proposedValue": "If you live, work or study in Hillingdon, or have a GP there, you can refer yourself online for help with anxiety or depression.",
+            "sourceUrls": [
+              "https://talkingtherapies.cnwl.nhs.uk/hillingdon",
+              "https://talkingtherapies.cnwl.nhs.uk/how-we-can-help"
+            ]
+          }
+        }
+      ]
     },
     "9Zodbd5c": {
       "title": "Harrow NHS Talking Therapies",
@@ -2478,18 +2498,30 @@
         }
       ],
       "sourceUrls": [
-        "https://talkingtherapies.cnwl.nhs.uk/harrow/refer-yourself-harrow"
+        "https://talkingtherapies.cnwl.nhs.uk/harrow/refer-yourself-harrow",
+        "https://talkingtherapies.cnwl.nhs.uk/harrow"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-17",
+      "nextEligibleCheck": "2027-01-07",
+      "dueOn": "2027-01-14",
+      "lastAttempt": "2026-12-17",
+      "lastOutcome": "source_confirmed",
+      "evidence": "Both CNWL pages confirm online self-referral. Eligibility needs review: the self-referral page requires a Harrow GP, but the service homepage also lists living, working or studying in Harrow. No eligibility restriction added.",
+      "attempts": [
+        {
+          "day": "2026-12-17",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://talkingtherapies.cnwl.nhs.uk/harrow/refer-yourself-harrow",
+            "https://talkingtherapies.cnwl.nhs.uk/harrow"
+          ],
+          "evidence": "Both CNWL pages confirm online self-referral. Eligibility needs review: the self-referral page requires a Harrow GP, but the service homepage also lists living, working or studying in Harrow. No eligibility restriction added.",
+          "reviewFlag": "Confirm Harrow GP requirement before publishing eligibility wording. The two current CNWL pages disagree."
+        }
+      ]
     },
     "9c4e6slJ": {
-      "title": "Information and advocacy at Mind in Harrow",
+      "title": "Finding information and advocacy support in Harrow",
       "topics": [
         "advocacy"
       ],
@@ -2500,15 +2532,74 @@
         }
       ],
       "sourceUrls": [
-        "https://www.mindinharrow.org.uk/our-services/information-services/"
+        "https://www.mindinharrow.org.uk/our-services/information-services/",
+        "https://www.mindinharrow.org.uk/our-services/information-services/swish/",
+        "https://www.mindinharrow.org.uk/our-services/information-services/helplines-online-support-2/"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-17",
+      "nextEligibleCheck": "2027-01-07",
+      "dueOn": "2027-01-14",
+      "lastAttempt": "2026-12-17",
+      "lastOutcome": "source_confirmed",
+      "evidence": "Mind in Harrow links to its directory, helplines and SWiSH. SWiSH gives free information to people aged 18+ who live or work in Harrow. It can help people find advocacy but does not provide advocacy itself.",
+      "attempts": [
+        {
+          "day": "2026-12-17",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://www.mindinharrow.org.uk/our-services/information-services/",
+            "https://www.mindinharrow.org.uk/our-services/information-services/swish/",
+            "https://www.mindinharrow.org.uk/our-services/information-services/helplines-online-support-2/"
+          ],
+          "evidence": "Mind in Harrow links to its directory, helplines and SWiSH. SWiSH gives free information to people aged 18+ who live or work in Harrow. It can help people find advocacy but does not provide advocacy itself.",
+          "findings": [
+            {
+              "field": "title",
+              "currentValue": "Information and advocacy at Mind in Harrow",
+              "proposedValue": "Finding information and advocacy support in Harrow",
+              "sourceUrls": [
+                "https://www.mindinharrow.org.uk/our-services/information-services/",
+                "https://www.mindinharrow.org.uk/our-services/information-services/swish/",
+                "https://www.mindinharrow.org.uk/our-services/information-services/helplines-online-support-2/"
+              ]
+            },
+            {
+              "field": "description",
+              "currentValue": "Find support with getting information, understanding options and making your views heard.",
+              "proposedValue": "Mind in Harrow links to local support. Its SWiSH service offers free information to adults who live or work in Harrow. It can help you find an advocate but does not provide advocacy itself.",
+              "sourceUrls": [
+                "https://www.mindinharrow.org.uk/our-services/information-services/",
+                "https://www.mindinharrow.org.uk/our-services/information-services/swish/",
+                "https://www.mindinharrow.org.uk/our-services/information-services/helplines-online-support-2/"
+              ]
+            },
+            {
+              "field": "links",
+              "currentValue": [
+                {
+                  "label": "Mind in Harrow information and advocacy",
+                  "url": "https://www.mindinharrow.org.uk/our-services/information-services/"
+                }
+              ],
+              "proposedValue": [
+                {
+                  "label": "Mind in Harrow’s information services",
+                  "url": "https://www.mindinharrow.org.uk/our-services/information-services/"
+                },
+                {
+                  "label": "Find out what SWiSH can help with",
+                  "url": "https://www.mindinharrow.org.uk/our-services/information-services/swish/"
+                }
+              ],
+              "sourceUrls": [
+                "https://www.mindinharrow.org.uk/our-services/information-services/",
+                "https://www.mindinharrow.org.uk/our-services/information-services/swish/",
+                "https://www.mindinharrow.org.uk/our-services/information-services/helplines-online-support-2/"
+              ]
+            }
+          ]
+        }
+      ]
     },
     "9hvkEAjN": {
       "title": "Scottish Women’s Autism Network (SWAN)",
@@ -7926,12 +8017,12 @@
     "asOf": "2026-12-17",
     "total": 293,
     "sourceChecksOverdue": 0,
-    "eligibleRemaining": 242,
+    "eligibleRemaining": 239,
     "firstDueOn": "2026-12-22",
-    "remainingDueByFirstDeadline": 244,
-    "remainingCapacityByFirstDeadline": 93,
+    "remainingDueByFirstDeadline": 241,
+    "remainingCapacityByFirstDeadline": 90,
     "minimumShortfallByFirstDeadline": 151,
     "capacitySufficient": false,
-    "note": "292 resources shared the 24 November baseline. Of 51 attempts since 15 December, 48 were confirmed. Autism Links is due for retry on 18 December and the Ealing group on 19 December. Further failures may reduce coverage."
+    "note": "292 resources shared the 24 November baseline. Of 54 attempts since 15 December, 51 were confirmed. Autism Links is due for retry on 18 December and the Ealing group on 19 December. Further failures may reduce coverage. Harrow Talking Therapies: self-referral confirmed, GP eligibility wording held for review because CNWL pages disagree."
   }
 }

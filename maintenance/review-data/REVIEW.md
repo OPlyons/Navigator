@@ -1,7 +1,7 @@
 # Directory review queue
 
-Updated: 2026-12-17. 998 of 998 listings attempted in the last 28 days.
-996 listings had provider or official source content read in that period.
+Updated: 2026-12-17. 999 of 999 listings attempted in the last 28 days.
+997 listings had provider or official source content read in that period.
 Last recorded run: 2026-12-17.
 2 listings are overdue for a source check. Routine capacity: 1344 per 28 days.
 
@@ -17,15 +17,6 @@ Field: **check** · **Priority review**
 - Evidence summary: Centrepoint gives normal weekday hours and council referrals for housing. Its phone and WhatsApp sections both include a Christmas closure on 28 December without specifying the year.
 - Source: <https://centrepoint.org.uk/do-you-need-help/i-need-help-now/speak-someone>
 - First found: 2026-12-15; last seen: 2026-12-16.
-
-### Chelsea Sports Centre — kensington-chelsea
-Field: **check** · **Priority review**
-- Current: There is a charge to take part. Check whether the pool has reopened after refurbishment before travelling to swim. Ask about concessions.
-- Suggested: Better lists the pool as temporarily closed for the week beginning 14 December 2026. Check the latest pool opening times before travelling to swim. There is a charge to take part. Ask about concessions.
-- Why: The earlier reopening estimate is not confirmation that swimming has resumed. The dated hours distinguish the pool from the rest of the centre.
-- Evidence summary: The centre’s opening hours for the week of 14 December show the pool as temporarily closed and list separate gym opening hours.
-- Source: <https://www.better.org.uk/leisure-centre/london/kensington-and-chelsea/chelsea-sports-centre>
-- First found: 2026-12-17; last seen: 2026-12-17.
 
 ### Ealing Advice Service: mental health advice route — ealing
 Field: **check** · **Priority review**
@@ -45,6 +36,33 @@ Field: **access** · **Priority review**
 - Source: <https://ealing.foodbank.org.uk/get-help/extra-help-and-foodbank-vouchers/>
 - First found: 2026-12-15; last seen: 2026-12-15.
 
+### Acas employment advice — wider-support
+Field: **check**
+- Current: Helpline: Monday–Friday, 8am–6pm. Advice is free; normal call charges can apply.
+- Suggested: Advice is free, but your phone provider may charge for the call. Usual hours are Monday to Friday, 8am to 6pm. Over Christmas 2026, the helpline closes at 5pm on 23, 29 and 30 December and 4pm on 24 and 31 December. It’s closed 25–28 December and 1–3 January. Usual hours resume on 4 January 2027.
+- Why: The standard weekday hours would suggest the helpline is open on days when Acas has announced closures or an earlier finish.
+- Evidence summary: Acas lists 8am starts and 5pm finishes on 23, 29 and 30 December, 4pm finishes on 24 and 31 December, closures from 25 to 28 December and 1 to 3 January and normal hours from 4 January.
+- Source: <https://www.acas.org.uk/contact/get-advice>
+- First found: 2026-12-17; last seen: 2026-12-17.
+
+### ADHD UK — wider-support
+Field: **check**
+- Current: Support group tickets are free, with optional donations. Separate marketplace services may charge.
+- Suggested: Support group tickets are free. If you see a payment prompt, choose “Can’t pay at the moment?” on the session page. Donations are optional. Separate marketplace services may charge.
+- Why: Make the free booking route clear for people who see a request for payment.
+- Evidence summary: ADHD UK identifies the no-payment option on each session page and asks for donations only if possible.
+- Source: <https://events.adhduk.co.uk/events/>
+- First found: 2026-12-17; last seen: 2026-12-17.
+
+### Barnet Carers — Adult Carers Team — barnet
+Field: **check**
+- Current: Arrange an appointment before visiting the office.
+- Suggested: For this assessment, Barnet Carers says you must be an unpaid carer aged 18 or over caring for someone over 18. Parent carers looking after someone under 18 can still ask for support. Arrange an appointment before visiting the office.
+- Why: The assessment has specific age criteria that do not apply to every form of support from Barnet Carers.
+- Evidence summary: The assessment page specifies an unpaid carer aged at least 18 caring for someone over 18. It separately confirms support for parent carers looking after someone under 18.
+- Source: <https://barnetcarers.org/carers-assessments/>
+- First found: 2026-12-17; last seen: 2026-12-17.
+
 ### Citizens Advice Westminster — westminster
 Field: **check**
 - Current: Free and confidential. Check the hub’s opening times and eligibility.
@@ -63,24 +81,6 @@ Field: **who**
 - Source: <https://www.wlmind.org.uk/get-support/ealing-advice-service/>
 - First found: 2026-12-16; last seen: 2026-12-16.
 
-### Harrow libraries — harrow
-Field: **access**
-- Current: Find a library or book a computer through the council page.
-- Suggested: Find your nearest library or join online or in person. Bring your library card and use your card number and PIN to book a computer. Log in within 10 minutes of the start time or your booking will be cancelled.
-- Why: People need to know what to bring and when a reservation lapses.
-- Evidence summary: Harrow asks for the card, card number and PIN. It cancels a session if the user has not logged in within 10 minutes.
-- Source: <https://www.harrow.gov.uk/libraries/public-computers-harrow-libraries>
-- First found: 2026-12-17; last seen: 2026-12-17.
-
-### Harrow libraries — harrow
-Field: **check**
-- Current: Check opening times, access and any booking or service charges.
-- Suggested: You can book up to two free computer sessions a day, each lasting up to an hour. Check branch opening times, access and any charges for other services.
-- Why: The council sets a daily booking limit. It also lists fees after two hours, but does not explain when extra time is possible. Check with the library before relying on extra time.
-- Evidence summary: The computer page allows two bookings per day of up to 60 minutes each and confirms two free hours per day. No additional time is assumed.
-- Source: <https://www.harrow.gov.uk/libraries/public-computers-harrow-libraries>
-- First found: 2026-12-17; last seen: 2026-12-17.
-
 ### Hillingdon Citizens Advice — hillingdon
 Field: **check**
 - Current: There is no drop-in service and the office is not open to the public. Check current telephone opening hours.
@@ -90,31 +90,22 @@ Field: **check**
 - Source: <https://www.citizensadvice.org.uk/about-us/contact-us/local-citizens-advice/0014K000009EMMuQAO/>
 - First found: 2026-12-16; last seen: 2026-12-16.
 
-### Hillingdon libraries — hillingdon
+### London LGBTQ+ Community Centre — meetups and activities — wider-support
 Field: **who**
-- Current: People looking for library services in Hillingdon.
-- Suggested: Anyone who lives, works or studies in Hillingdon can join the library for free.
-- Why: The published membership criteria clarify who can join without restricting who can visit.
-- Evidence summary: The membership page lists living, working or studying in the borough and confirms there is no joining fee.
-- Source: <https://pre.hillingdon.gov.uk/libraries/library-membership>
+- Current: LGBTQ+ people in London. Some events are for particular communities or age groups.
+- Suggested: LGBTQ+ people of all ages are welcome. Anyone under 16 must visit with a parent, guardian or responsible adult. Some events are for specific age groups or communities.
+- Why: The existing note about individual events omits the centre-wide accompaniment rule.
+- Evidence summary: The centre welcomes all ages but requires a parent, guardian or responsible adult for visitors under 16. It gives separate age guidance for events.
+- Source: <https://londonlgbtqcentre.org/faqs/>
 - First found: 2026-12-17; last seen: 2026-12-17.
 
-### Hillingdon libraries — hillingdon
+### London LGBTQ+ Community Centre — meetups and activities — wider-support
 Field: **access**
-- Current: Find your nearest branch, join online, or check events and computer booking information.
-- Suggested: Joining online gives you access to some digital resources. For full membership, visit a branch with your HillingdonFirst card or official ID and proof of address. Bring your temporary number if you joined online. Under-16s need a parent or guardian with them.
-- Why: Online registration alone does not give full borrowing access.
-- Evidence summary: Full membership requires a visit with identification, proof of current address and any temporary membership number. The council requires a parent or guardian for under-16s.
-- Source: <https://pre.hillingdon.gov.uk/libraries/library-membership>
-- First found: 2026-12-17; last seen: 2026-12-17.
-
-### Hillingdon libraries — hillingdon
-Field: **check**
-- Current: Check branch opening hours, booking rules, accessibility and any charges for particular services.
-- Suggested: Guests can book up to two one-hour computer sessions a day. Members can book up to two two-hour sessions. Computers shut down 15 minutes before closing, including lunch closures. Check branch hours and access before visiting.
-- Why: The page distinguishes guest access from membership and specifies when computers stop working.
-- Evidence summary: The council allows two bookings per day, each lasting up to 60 minutes for guests or 120 minutes for members. Computers shut down 15 minutes before lunch and final closing.
-- Source: <https://pre.hillingdon.gov.uk/libraries/booking-library-computer>
+- Current: Check What’s on and follow the event’s booking details. Use the linked Eventbrite page if the calendar is not working.
+- Suggested: Choose an event in What’s on and follow its booking link. Most use Eventbrite. You need a ticket unless the event page says otherwise, for example for a drop-in.
+- Why: A calendar listing does not mean people can turn up without booking.
+- Evidence summary: What’s on says events require a ticket unless marked otherwise and gives drop-ins as an example. The linked FAQs confirm that most bookings use Eventbrite and some organisers handle bookings themselves.
+- Source: <https://londonlgbtqcentre.org/whats-on/>
 - First found: 2026-12-17; last seen: 2026-12-17.
 
 ### New Horizon Youth Centre — camden
@@ -126,13 +117,13 @@ Field: **check**
 - Source: <https://nhyouthcentre.org.uk/young-person/get-help/>
 - First found: 2026-12-14; last seen: 2026-12-16.
 
-### Porchester Centre — westminster
+### Queen Mother Sports Centre — westminster
 Field: **check**
 - Current: There is a charge to take part. Ask about pay-as-you-go access, concessions, suitable sessions and any access support.
-- Suggested: Last entry is 30 minutes before the centre closes. For the spa, it’s two hours before closing. There is a charge to take part. Ask the centre about concession rates, pay-as-you-go options and access support.
-- Why: The opening time alone does not say when visitors can last get in.
-- Evidence summary: Everyone Active gives separate cut-offs of 30 minutes for the centre and two hours for the spa, and directs visitors to staff for concession eligibility.
-- Source: <https://www.everyoneactive.com/centre/porchester-centre/>
+- Suggested: Check the price for your session. Westminster residents can get a free ActiveWestminster card for pay-as-you-go discounts. Take original proof of address to a local leisure centre to register. Ask the centre about membership rates and access support.
+- Why: Clarify the difference between a free discount card and the cost of an activity.
+- Evidence summary: Westminster offers residents a free card for casual use, requests original proof of residence at a leisure centre and directs regular membership enquiries to the centre.
+- Source: <https://active.westminster.gov.uk/card/>
 - First found: 2026-12-17; last seen: 2026-12-17.
 
 ### Sexual Assault and Abuse Support Service — milton-keynes

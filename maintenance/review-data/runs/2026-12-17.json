@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "day": "2026-12-17",
-  "catalogueCount": 998,
+  "catalogueCount": 999,
   "results": [
     {
       "id": "milton-keynes-saass",
@@ -1598,6 +1598,339 @@
       ],
       "kind": "regular",
       "fingerprint": "d95b75df429771732c373fdd44dffd139a5aa3981832edcd8670b4822aab9ea3"
+    },
+    {
+      "id": "westminster-queen-mother-sports",
+      "status": "changes_found",
+      "summary": "Everyone Active confirms the Victoria location, gym, swimming, fitness classes, holiday hours and access facilities. Westminster lists discounts for casual use.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.everyoneactive.com/centre/queen-mother-sports-centre/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The number matches. The centre lists adult swimming, timetables, bookings, ramp and lift access and concessions through ActiveWestminster."
+        },
+        {
+          "url": "https://active.westminster.gov.uk/card/",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "The free resident card offers discounts on casual activities. The council sets out what proof is required and treats regular memberships separately."
+        }
+      ],
+      "findings": [
+        {
+          "field": "check",
+          "currentValue": "There is a charge to take part. Ask about pay-as-you-go access, concessions, suitable sessions and any access support.",
+          "proposedValue": "Check the price for your session. Westminster residents can get a free ActiveWestminster card for pay-as-you-go discounts. Take original proof of address to a local leisure centre to register. Ask the centre about membership rates and access support.",
+          "reason": "Clarify the difference between a free discount card and the cost of an activity.",
+          "sourceUrl": "https://active.westminster.gov.uk/card/",
+          "evidence": "Westminster offers residents a free card for casual use, requests original proof of residence at a leisure centre and directs regular membership enquiries to the centre.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "546ba5253511261a085fc80a808926d88df0b20457f1f5cb8dd957ad60fa297a"
+    },
+    {
+      "id": "wider-london-lgbtq-centre",
+      "status": "changes_found",
+      "summary": "The centre confirms community activities, ticket arrangements and the winter break from 25 December 2026, with reopening planned for 7 January 2027.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://londonlgbtqcentre.org/whats-on/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The calendar includes workshops and community and age-specific events. Its ticket guidance distinguishes drop-ins. The winter break notice matches."
+        },
+        {
+          "url": "https://londonlgbtqcentre.org/visit/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The centre confirms the Southwark location, accessible visiting information and that the building can close for private bookings."
+        },
+        {
+          "url": "https://londonlgbtqcentre.org/faqs/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The centre explains its under-16 accompaniment rule, entrances, prices and booking arrangements, including events booked outside Eventbrite."
+        }
+      ],
+      "findings": [
+        {
+          "field": "who",
+          "currentValue": "LGBTQ+ people in London. Some events are for particular communities or age groups.",
+          "proposedValue": "LGBTQ+ people of all ages are welcome. Anyone under 16 must visit with a parent, guardian or responsible adult. Some events are for specific age groups or communities.",
+          "reason": "The existing note about individual events omits the centre-wide accompaniment rule.",
+          "sourceUrl": "https://londonlgbtqcentre.org/faqs/",
+          "evidence": "The centre welcomes all ages but requires a parent, guardian or responsible adult for visitors under 16. It gives separate age guidance for events.",
+          "priority": "normal"
+        },
+        {
+          "field": "access",
+          "currentValue": "Check What’s on and follow the event’s booking details. Use the linked Eventbrite page if the calendar is not working.",
+          "proposedValue": "Choose an event in What’s on and follow its booking link. Most use Eventbrite. You need a ticket unless the event page says otherwise, for example for a drop-in.",
+          "reason": "A calendar listing does not mean people can turn up without booking.",
+          "sourceUrl": "https://londonlgbtqcentre.org/whats-on/",
+          "evidence": "What’s on says events require a ticket unless marked otherwise and gives drop-ins as an example. The linked FAQs confirm that most bookings use Eventbrite and some organisers handle bookings themselves.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "bc15276948e5797cb32ca622f1b52f3777fef25bbd6ff92f372ed3f187faad14"
+    },
+    {
+      "id": "wider-mens-sheds",
+      "status": "no_change_found",
+      "summary": "The UK Men’s Sheds Association confirms the finder and practical activities. Its indexed FAQs advise checking visits and membership with the individual shed.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://menssheds.org.uk/find-a-shed/",
+          "ownerType": "official_network",
+          "retrieval": "page",
+          "note": "The finder accepts a town or postcode and distinguishes open sheds from those in development. The holiday closure is for the national office."
+        },
+        {
+          "url": "https://menssheds.org.uk/sheds/",
+          "ownerType": "official_network",
+          "retrieval": "page",
+          "note": "The association describes varied local workshops, practical skills and opportunities to meet other people."
+        },
+        {
+          "url": "https://menssheds.org.uk/FAQ/",
+          "ownerType": "official_network",
+          "retrieval": "official_indexed",
+          "note": "Indexed FAQ text supports direct local enquiries and differing membership arrangements. Local fees, opening times and available places were not confirmed."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "edcf7587eb3083b0f62efde0fcef7463666ccf65400815039a7045b39194baf3"
+    },
+    {
+      "id": "acas",
+      "status": "changes_found",
+      "summary": "Acas confirms its free advice, possible call charges and accessible ways to call. Check the holiday timetable for shorter hours and closures.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.acas.org.uk/contact/get-advice",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The number matches. Acas covers workers and employers, interpreters, Relay UK and BSL. It reported reduced service on 17 December, with normal service expected on 18 December, and separate festive hours."
+        }
+      ],
+      "findings": [
+        {
+          "field": "check",
+          "currentValue": "Helpline: Monday–Friday, 8am–6pm. Advice is free; normal call charges can apply.",
+          "proposedValue": "Advice is free, but your phone provider may charge for the call. Usual hours are Monday to Friday, 8am to 6pm. Over Christmas 2026, the helpline closes at 5pm on 23, 29 and 30 December and 4pm on 24 and 31 December. It’s closed 25–28 December and 1–3 January. Usual hours resume on 4 January 2027.",
+          "reason": "The standard weekday hours would suggest the helpline is open on days when Acas has announced closures or an earlier finish.",
+          "sourceUrl": "https://www.acas.org.uk/contact/get-advice",
+          "evidence": "Acas lists 8am starts and 5pm finishes on 23, 29 and 30 December, 4pm finishes on 24 and 31 December, closures from 25 to 28 December and 1 to 3 January and normal hours from 4 January.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "dcad2dfbe8a21acf13ccc1e7727915d5a2c2c59897f127d6c4d46c85f2738928"
+    },
+    {
+      "id": "adhd-uk",
+      "status": "changes_found",
+      "summary": "ADHD UK confirms peer support groups, online booking and free tickets with optional donations. Separate marketplace services were not priced in this check.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://adhduk.co.uk/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The charity offers information for people exploring ADHD, group dates and links to a separate marketplace."
+        },
+        {
+          "url": "https://adhduk.co.uk/support/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The support page describes online peer groups and expert sessions."
+        },
+        {
+          "url": "https://events.adhduk.co.uk/events/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The events site confirms free attendance and explains how to choose a free ticket. No session availability assumed."
+        }
+      ],
+      "findings": [
+        {
+          "field": "check",
+          "currentValue": "Support group tickets are free, with optional donations. Separate marketplace services may charge.",
+          "proposedValue": "Support group tickets are free. If you see a payment prompt, choose “Can’t pay at the moment?” on the session page. Donations are optional. Separate marketplace services may charge.",
+          "reason": "Make the free booking route clear for people who see a request for payment.",
+          "sourceUrl": "https://events.adhduk.co.uk/events/",
+          "evidence": "ADHD UK identifies the no-payment option on each session page and asks for donations only if possible.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "210f985582d006e08f43a5d2ce22913acf41daab8d6eda1ed124204811e19816"
+    },
+    {
+      "id": "barnet-adult-carers",
+      "status": "changes_found",
+      "summary": "Barnet Carers confirms individual support, local events, telephone assessments and the appointment requirement for office visits.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://barnetcarers.org/adult-carers/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The adult team’s phone and email match. Coordinators help carers of a relative, friend or neighbour in Barnet, with appointments for office visits."
+        },
+        {
+          "url": "https://barnetcarers.org/carers-assessments/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The provider sets out the adult assessment criteria, separate support for parent carers and options for completing the assessment."
+        },
+        {
+          "url": "https://www.barnet.gov.uk/adult-social-care/carers/advice-and-support-carers/request-carers-assessment",
+          "ownerType": "council",
+          "retrieval": "official_indexed",
+          "note": "Indexed council guidance describes an unpaid carer’s assessment and the role of Barnet Carers. It was not used for eligibility changes."
+        }
+      ],
+      "findings": [
+        {
+          "field": "check",
+          "currentValue": "Arrange an appointment before visiting the office.",
+          "proposedValue": "For this assessment, Barnet Carers says you must be an unpaid carer aged 18 or over caring for someone over 18. Parent carers looking after someone under 18 can still ask for support. Arrange an appointment before visiting the office.",
+          "reason": "The assessment has specific age criteria that do not apply to every form of support from Barnet Carers.",
+          "sourceUrl": "https://barnetcarers.org/carers-assessments/",
+          "evidence": "The assessment page specifies an unpaid carer aged at least 18 caring for someone over 18. It separately confirms support for parent carers looking after someone under 18.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "b162ded1746f2e0163f1e0d1f0191878d23751017913032247f1756c4353f3ff"
+    },
+    {
+      "id": "barnet-discovered-175b4aa7c290",
+      "status": "no_change_found",
+      "summary": "Change Grow Live confirms how to ask for alcohol or drug support in Barnet. Under-25s are directed to the young people’s form. The phone number, group formats and arrangements for bringing someone were not confirmed.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://www.changegrowlive.org/service/barnet-drug-alcohol/referrals",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The self-referral page directs people under 25 to another route. It says the team contacts the person after the questions to arrange an appointment."
+        },
+        {
+          "url": "https://www.changegrowlive.org/service/barnet-drug-alcohol",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The Barnet service describes support for drug and alcohol difficulties across the borough and distinct adult and young people’s routes."
+        },
+        {
+          "url": "https://www.changegrowlive.org/service/barnet-drug-alcohol/young-people/referrals",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The young people’s page displays a self-referral link separate from the professional route. No form was completed."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "a90d5af82a03f678e6a9fad1ceee45daa7dc0dbe26c73b2b1c52abf4c41a80ef"
+    },
+    {
+      "id": "barnet-discovered-22e8292ad0aa",
+      "status": "no_change_found",
+      "summary": "GoodGym confirms walking, running or cycling to help Barnet projects. Indexed GoodGym information confirms free participation. The age threshold and current sessions were not verified.",
+      "checkedFields": [
+        "name",
+        "description",
+        "access",
+        "check",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://www.goodgym.org/v3/areas/barnet",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "GoodGym Barnet describes local volunteering, routes to join and a group contact for questions."
+        },
+        {
+          "url": "https://www.goodgym.org/v3/areas/barnet/sessions",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The Barnet sessions page showed filters but the calendar was still loading. No inference about availability."
+        },
+        {
+          "url": "https://www.goodgym.org/community-missions",
+          "ownerType": "provider",
+          "retrieval": "official_indexed",
+          "note": "Indexed GoodGym content confirms community missions are free and donations are optional. It did not establish a minimum age."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "76ba50e366d623802a4546406c0983da61a10ac4d2cc920b0d294158bddf335c"
     }
   ]
 }
