@@ -10150,7 +10150,7 @@
       "description": "Swimming, gym and group exercise near Victoria.",
       "who": "Adults looking for individual exercise or group activities.",
       "access": "Check the Everyone Active timetable or call the centre to ask about a first session.",
-      "check": "There is a charge to take part. Ask about pay-as-you-go access, concessions, suitable sessions and any access support.",
+      "check": "Check the price for your session. Westminster residents can get a free ActiveWestminster card for pay-as-you-go discounts. Take original proof of address to a local leisure centre to register. Ask the centre about membership rates and access support.",
       "url": "https://www.everyoneactive.com/centre/queen-mother-sports-centre/",
       "phone": "020 7798 2040",
       "picture": "community",
@@ -10160,22 +10160,28 @@
         "fitness",
         "Victoria"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-17",
+      "nextReview": "2027-01-14",
       "sourceUrl": "https://www.everyoneactive.com/centre/queen-mother-sports-centre/",
       "sourceOwner": "Everyone Active",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-17",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "check",
+          "phone",
+          "url"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "Everyone Active confirms the Victoria location, gym, swimming, fitness classes, holiday hours and access facilities. Westminster lists discounts for casual use.",
         "evidenceUrls": [
-          "https://www.everyoneactive.com/centre/queen-mother-sports-centre/"
+          "https://www.everyoneactive.com/centre/queen-mother-sports-centre/",
+          "https://active.westminster.gov.uk/card/"
         ]
       },
       "serviceNotice": {
@@ -26211,7 +26217,7 @@
       "description": "Free advice about work, employment rights and problems at work.",
       "who": "Workers and employers who need employment advice.",
       "access": "Call the helpline or browse the online guidance. Interpreter, BSL and relay options are explained on the website.",
-      "check": "Helpline: Monday–Friday, 8am–6pm. Advice is free; normal call charges can apply.",
+      "check": "Advice is free, but your phone provider may charge for the call. Usual hours are Monday to Friday, 8am to 6pm. Over Christmas 2026, the helpline closes at 5pm on 23, 29 and 30 December and 4pm on 24 and 31 December. It’s closed 25–28 December and 1–3 January. Usual hours resume on 4 January 2027.",
       "url": "https://www.acas.org.uk/contact/get-advice",
       "phone": "0300 1231100",
       "picture": "book",
@@ -26222,21 +26228,25 @@
         "reasonable adjustments",
         "return to work"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-17",
+      "nextReview": "2027-01-14",
       "sourceUrl": "https://www.acas.org.uk/contact/get-advice",
       "sourceOwner": "Acas",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-17",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
+          "who",
+          "access",
+          "check",
+          "phone",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "Acas confirms its free advice, possible call charges and accessible ways to call. Check the holiday timetable for shorter hours and closures.",
         "evidenceUrls": [
           "https://www.acas.org.uk/contact/get-advice"
         ]
@@ -26338,7 +26348,7 @@
       "description": "Information and peer support groups to help people understand ADHD and share practical approaches.",
       "who": "People with ADHD, people exploring ADHD, and those supporting them.",
       "access": "Browse the information and book an online support group through the website.",
-      "check": "Support group tickets are free, with optional donations. Separate marketplace services may charge.",
+      "check": "Support group tickets are free. If you see a payment prompt, choose “Can’t pay at the moment?” on the session page. Donations are optional. Separate marketplace services may charge.",
       "url": "https://adhduk.co.uk/",
       "phone": "",
       "picture": "access",
@@ -26349,8 +26359,8 @@
         "work",
         "daily living"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-17",
+      "nextReview": "2027-01-14",
       "sourceUrl": "https://adhduk.co.uk/",
       "sourceOwner": "ADHD UK",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -26358,18 +26368,20 @@
         "neurodivergent"
       ],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-17",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
           "who",
           "access",
+          "check",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "ADHD UK confirms peer support groups, online booking and free tickets with optional donations. Separate marketplace services were not priced in this check.",
         "evidenceUrls": [
           "https://adhduk.co.uk/",
+          "https://adhduk.co.uk/support/",
           "https://events.adhduk.co.uk/events/"
         ]
       }
@@ -28467,8 +28479,8 @@
       "name": "London LGBTQ+ Community Centre — meetups and activities",
       "category": "Culture, identity and belonging",
       "description": "Community meetups, workshops and wellbeing activities in an LGBTQ+ space.",
-      "who": "LGBTQ+ people in London. Some events are for particular communities or age groups.",
-      "access": "Check What’s on and follow the event’s booking details. Use the linked Eventbrite page if the calendar is not working.",
+      "who": "LGBTQ+ people of all ages are welcome. Anyone under 16 must visit with a parent, guardian or responsible adult. Some events are for specific age groups or communities.",
+      "access": "Choose an event in What’s on and follow its booking link. Most use Eventbrite. You need a ticket unless the event page says otherwise, for example for a drop-in.",
       "check": "The centre is in Bankside, Southwark. Check event cost, booking, accessibility and whether it is open to your community before travelling.",
       "url": "https://londonlgbtqcentre.org/whats-on/",
       "phone": "",
@@ -28485,21 +28497,27 @@
       "audiences": [
         "lgbtq"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-17",
+      "nextReview": "2027-01-14",
       "sourceUrl": "https://londonlgbtqcentre.org/whats-on/",
       "sourceOwner": "London LGBTQ+ Community Centre",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-17",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "check",
+          "url"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "The centre confirms community activities, ticket arrangements and the winter break from 25 December 2026, with reopening planned for 7 January 2027.",
         "evidenceUrls": [
-          "https://londonlgbtqcentre.org/whats-on/"
+          "https://londonlgbtqcentre.org/whats-on/",
+          "https://londonlgbtqcentre.org/visit/",
+          "https://londonlgbtqcentre.org/faqs/"
         ]
       },
       "serviceNotice": {
@@ -31014,8 +31032,8 @@
         "practical hobbies",
         "community"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-17",
+      "nextReview": "2027-01-14",
       "sourceUrl": "https://menssheds.org.uk/find-a-shed/",
       "sourceOwner": "UK Men’s Sheds Association",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -31023,15 +31041,21 @@
         "men"
       ],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-17",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "check",
+          "url"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "The UK Men’s Sheds Association confirms the finder and practical activities. Its indexed FAQs advise checking visits and membership with the individual shed.",
         "evidenceUrls": [
-          "https://menssheds.org.uk/find-a-shed/"
+          "https://menssheds.org.uk/find-a-shed/",
+          "https://menssheds.org.uk/sheds/",
+          "https://menssheds.org.uk/FAQ/"
         ]
       },
       "serviceNotice": {
@@ -37944,7 +37968,7 @@
       "description": "A coordinator can help you work out what support you need as a carer. You can ask about a carer’s assessment, individual support and local carers’ events.",
       "who": "Adults giving unpaid support to a relative, neighbour or friend in Barnet.",
       "access": "Call the team or email adultcarers@barnetcarers.org. You can also book a phone assessment through the service page.",
-      "check": "Arrange an appointment before visiting the office.",
+      "check": "For this assessment, Barnet Carers says you must be an unpaid carer aged 18 or over caring for someone over 18. Parent carers looking after someone under 18 can still ask for support. Arrange an appointment before visiting the office.",
       "coverage": "Barnet.",
       "url": "https://barnetcarers.org/adult-carers/",
       "sourceOwner": "Barnet Carers",
@@ -37961,20 +37985,27 @@
         "carers"
       ],
       "sourceUrl": "https://barnetcarers.org/adult-carers/",
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-17",
+      "nextReview": "2027-01-14",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-17",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
-          "url"
+          "who",
+          "access",
+          "check",
+          "phone",
+          "url",
+          "coverage"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "Barnet Carers confirms individual support, local events, telephone assessments and the appointment requirement for office visits.",
         "evidenceUrls": [
-          "https://barnetcarers.org/adult-carers/"
+          "https://barnetcarers.org/adult-carers/",
+          "https://barnetcarers.org/carers-assessments/",
+          "https://www.barnet.gov.uk/adult-social-care/carers/advice-and-support-carers/request-carers-assessment"
         ]
       }
     },
@@ -38764,20 +38795,25 @@
         "meet people"
       ],
       "audiences": [],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-17",
+      "nextReview": "2027-01-14",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-17",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
-          "url"
+          "access",
+          "check",
+          "url",
+          "coverage"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "GoodGym confirms walking, running or cycling to help Barnet projects. Indexed GoodGym information confirms free participation. The age threshold and current sessions were not verified.",
         "evidenceUrls": [
-          "https://www.goodgym.org/v3/areas/barnet"
+          "https://www.goodgym.org/v3/areas/barnet",
+          "https://www.goodgym.org/v3/areas/barnet/sessions",
+          "https://www.goodgym.org/community-missions"
         ]
       }
     },
@@ -40185,19 +40221,25 @@
         "self-referral"
       ],
       "audiences": [],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-17",
+      "nextReview": "2027-01-14",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-17",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "url",
+          "coverage"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "Change Grow Live confirms how to ask for alcohol or drug support in Barnet. Under-25s are directed to the young people’s form. The phone number, group formats and arrangements for bringing someone were not confirmed.",
         "evidenceUrls": [
-          "https://www.changegrowlive.org/service/barnet-drug-alcohol/info"
+          "https://www.changegrowlive.org/service/barnet-drug-alcohol/referrals",
+          "https://www.changegrowlive.org/service/barnet-drug-alcohol",
+          "https://www.changegrowlive.org/service/barnet-drug-alcohol/young-people/referrals"
         ]
       }
     },
