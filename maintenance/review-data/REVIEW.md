@@ -1,7 +1,7 @@
 # Directory review queue
 
-Updated: 2026-12-17. 995 of 995 listings attempted in the last 28 days.
-993 listings had provider or official source content read in that period.
+Updated: 2026-12-17. 998 of 998 listings attempted in the last 28 days.
+996 listings had provider or official source content read in that period.
 Last recorded run: 2026-12-17.
 2 listings are overdue for a source check. Routine capacity: 1344 per 28 days.
 
@@ -17,6 +17,15 @@ Field: **check** · **Priority review**
 - Evidence summary: Centrepoint gives normal weekday hours and council referrals for housing. Its phone and WhatsApp sections both include a Christmas closure on 28 December without specifying the year.
 - Source: <https://centrepoint.org.uk/do-you-need-help/i-need-help-now/speak-someone>
 - First found: 2026-12-15; last seen: 2026-12-16.
+
+### Chelsea Sports Centre — kensington-chelsea
+Field: **check** · **Priority review**
+- Current: There is a charge to take part. Check whether the pool has reopened after refurbishment before travelling to swim. Ask about concessions.
+- Suggested: Better lists the pool as temporarily closed for the week beginning 14 December 2026. Check the latest pool opening times before travelling to swim. There is a charge to take part. Ask about concessions.
+- Why: The earlier reopening estimate is not confirmation that swimming has resumed. The dated hours distinguish the pool from the rest of the centre.
+- Evidence summary: The centre’s opening hours for the week of 14 December show the pool as temporarily closed and list separate gym opening hours.
+- Source: <https://www.better.org.uk/leisure-centre/london/kensington-and-chelsea/chelsea-sports-centre>
+- First found: 2026-12-17; last seen: 2026-12-17.
 
 ### Ealing Advice Service: mental health advice route — ealing
 Field: **check** · **Priority review**
@@ -36,15 +45,6 @@ Field: **access** · **Priority review**
 - Source: <https://ealing.foodbank.org.uk/get-help/extra-help-and-foodbank-vouchers/>
 - First found: 2026-12-15; last seen: 2026-12-15.
 
-### artsdepot Creative Circle — writing group for people aged 55+ — barnet
-Field: **check**
-- Current: Check the next term dates, prices and concession rates with artsdepot before booking.
-- Suggested: For January to March 2027, sessions cost £10 each, or £7 if you’re experiencing financial difficulty. There’s an optional £15 supporter rate. If you book three or more sessions, the £10 and £15 rates drop to £9 and £14 respectively.
-- Why: The provider now lists the spring term and prices, including a lower rate for financial difficulty.
-- Evidence summary: The 4 January to 22 March programme lists £10 base, £7 subsidised for financial difficulty and £15 supporter rates per session. Base and supporter discounts start at three sessions. The discounted rates are £9 and £14 respectively.
-- Source: <https://www.artsdepot.co.uk/project/creative-circle/>
-- First found: 2026-12-17; last seen: 2026-12-17.
-
 ### Citizens Advice Westminster — westminster
 Field: **check**
 - Current: Free and confidential. Check the hub’s opening times and eligibility.
@@ -63,22 +63,22 @@ Field: **who**
 - Source: <https://www.wlmind.org.uk/get-support/ealing-advice-service/>
 - First found: 2026-12-16; last seen: 2026-12-16.
 
-### Harrow Conversation Café — harrow
+### Harrow libraries — harrow
 Field: **access**
-- Current: Choose a venue from the council timetable and come along.
-- Suggested: Choose a venue on the council timetable and bring proof of address. At St Peter’s Church on Tuesdays, register by noon even though the session runs until 1pm.
-- Why: Visitors arriving near the listed finish time may be too late to register.
-- Evidence summary: Harrow gives a Tuesday session from 10am to 1pm at St Peter’s, with final registration at noon. Proof of address is needed at all venues.
-- Source: <https://www.harrow.gov.uk/adult-social-care/conversation-cafe>
+- Current: Find a library or book a computer through the council page.
+- Suggested: Find your nearest library or join online or in person. Bring your library card and use your card number and PIN to book a computer. Log in within 10 minutes of the start time or your booking will be cancelled.
+- Why: People need to know what to bring and when a reservation lapses.
+- Evidence summary: Harrow asks for the card, card number and PIN. It cancels a session if the user has not logged in within 10 minutes.
+- Source: <https://www.harrow.gov.uk/libraries/public-computers-harrow-libraries>
 - First found: 2026-12-17; last seen: 2026-12-17.
 
-### Harrow Conversation Café — harrow
+### Harrow libraries — harrow
 Field: **check**
-- Current: Weekly sessions cannot usually help with housing or Council Tax. Check the separate Bigger Conversation event and current arrangements.
-- Suggested: Weekly sessions cannot help with homelessness, housing or Council Tax. For housing advice, check the council’s separate Bigger Conversation events. The café cannot provide translation.
-- Why: The current note suggests weekly exceptions and omits the translation limitation.
-- Evidence summary: The council expressly excludes these issues at weekly cafés, says it cannot translate and identifies housing support at the separate Bigger Conversation.
-- Source: <https://www.harrow.gov.uk/adult-social-care/conversation-cafe>
+- Current: Check opening times, access and any booking or service charges.
+- Suggested: You can book up to two free computer sessions a day, each lasting up to an hour. Check branch opening times, access and any charges for other services.
+- Why: The council sets a daily booking limit. It also lists fees after two hours, but does not explain when extra time is possible. Check with the library before relying on extra time.
+- Evidence summary: The computer page allows two bookings per day of up to 60 minutes each and confirms two free hours per day. No additional time is assumed.
+- Source: <https://www.harrow.gov.uk/libraries/public-computers-harrow-libraries>
 - First found: 2026-12-17; last seen: 2026-12-17.
 
 ### Hillingdon Citizens Advice — hillingdon
@@ -90,6 +90,33 @@ Field: **check**
 - Source: <https://www.citizensadvice.org.uk/about-us/contact-us/local-citizens-advice/0014K000009EMMuQAO/>
 - First found: 2026-12-16; last seen: 2026-12-16.
 
+### Hillingdon libraries — hillingdon
+Field: **who**
+- Current: People looking for library services in Hillingdon.
+- Suggested: Anyone who lives, works or studies in Hillingdon can join the library for free.
+- Why: The published membership criteria clarify who can join without restricting who can visit.
+- Evidence summary: The membership page lists living, working or studying in the borough and confirms there is no joining fee.
+- Source: <https://pre.hillingdon.gov.uk/libraries/library-membership>
+- First found: 2026-12-17; last seen: 2026-12-17.
+
+### Hillingdon libraries — hillingdon
+Field: **access**
+- Current: Find your nearest branch, join online, or check events and computer booking information.
+- Suggested: Joining online gives you access to some digital resources. For full membership, visit a branch with your HillingdonFirst card or official ID and proof of address. Bring your temporary number if you joined online. Under-16s need a parent or guardian with them.
+- Why: Online registration alone does not give full borrowing access.
+- Evidence summary: Full membership requires a visit with identification, proof of current address and any temporary membership number. The council requires a parent or guardian for under-16s.
+- Source: <https://pre.hillingdon.gov.uk/libraries/library-membership>
+- First found: 2026-12-17; last seen: 2026-12-17.
+
+### Hillingdon libraries — hillingdon
+Field: **check**
+- Current: Check branch opening hours, booking rules, accessibility and any charges for particular services.
+- Suggested: Guests can book up to two one-hour computer sessions a day. Members can book up to two two-hour sessions. Computers shut down 15 minutes before closing, including lunch closures. Check branch hours and access before visiting.
+- Why: The page distinguishes guest access from membership and specifies when computers stop working.
+- Evidence summary: The council allows two bookings per day, each lasting up to 60 minutes for guests or 120 minutes for members. Computers shut down 15 minutes before lunch and final closing.
+- Source: <https://pre.hillingdon.gov.uk/libraries/booking-library-computer>
+- First found: 2026-12-17; last seen: 2026-12-17.
+
 ### New Horizon Youth Centre — camden
 Field: **check**
 - Current: Check the current access route and service availability with the centre.
@@ -99,22 +126,13 @@ Field: **check**
 - Source: <https://nhyouthcentre.org.uk/young-person/get-help/>
 - First found: 2026-12-14; last seen: 2026-12-16.
 
-### Pension Credit — how to apply — wider-support
-Field: **access**
-- Current: Use the online service, call the claim line, or request a paper form. Age UK or Citizens Advice can help with forms.
-- Suggested: You can start a claim up to four months before you reach State Pension age. To apply online, you must have already applied for your State Pension. You can also call the claim line or request a paper form. Age UK or Citizens Advice can help with the form.
-- Why: The existing wording omits when to start and who can use the online service.
-- Evidence summary: GOV.UK allows applications four months in advance and limits online claims to people who have already applied for State Pension. It lists phone and postal options separately.
-- Source: <https://www.gov.uk/pension-credit/how-to-claim>
-- First found: 2026-12-17; last seen: 2026-12-17.
-
-### Priority Services Register — extra help with energy — wider-support
+### Porchester Centre — westminster
 Field: **check**
-- Current: Explain the support you need. Gas and electricity suppliers may need separate requests. Ask what help is available in your circumstances. This is extra support, not a grant towards energy bills.
-- Suggested: Explain what support you need. If your gas and electricity suppliers are different, contact each one separately. If you switch supplier, ask to join the new supplier’s register. This is extra support, not a grant towards energy bills.
-- Why: The existing advice makes a necessary step sound optional for people with two different suppliers.
-- Evidence summary: Ofgem says people with different gas and electricity suppliers need to contact them separately and must ask to join again when switching.
-- Source: <https://www.ofgem.gov.uk/your-energy-supply/how-manage-your-energy-supply/join-your-suppliers-priority-services-register>
+- Current: There is a charge to take part. Ask about pay-as-you-go access, concessions, suitable sessions and any access support.
+- Suggested: Last entry is 30 minutes before the centre closes. For the spa, it’s two hours before closing. There is a charge to take part. Ask the centre about concession rates, pay-as-you-go options and access support.
+- Why: The opening time alone does not say when visitors can last get in.
+- Evidence summary: Everyone Active gives separate cut-offs of 30 minutes for the centre and two hours for the spa, and directs visitors to staff for concession eligibility.
+- Source: <https://www.everyoneactive.com/centre/porchester-centre/>
 - First found: 2026-12-17; last seen: 2026-12-17.
 
 ### Sexual Assault and Abuse Support Service — milton-keynes
@@ -134,15 +152,6 @@ Field: **check**
 - Evidence summary: The centre page lists crisis support for people sleeping rough or homeless from 8am to 10.30am on Christmas and New Year bank holidays without specifying a year. Do not assume these times apply this winter.
 - Source: <https://www.unitymk.org/ups-welfare-centre>
 - First found: 2026-12-14; last seen: 2026-12-14.
-
-### Universal Credit — how to apply — wider-support
-Field: **check**
-- Current: Check eligibility first. If you already receive benefits, ask an adviser before switching because a claim can affect them.
-- Suggested: Before you apply, check whether you’ll be better off. Some benefits may stop and you may not be able to claim them again, even if your Universal Credit claim is refused. Citizens Advice’s Help to Claim service can advise you for free.
-- Why: The current note does not explain that a claim can affect existing benefits even if it is unsuccessful.
-- Evidence summary: GOV.UK warns that existing benefits can end without the option to reapply even when a claim is not approved. It points to free Help to Claim advice before applying.
-- Source: <https://www.gov.uk/universal-credit/how-to-claim>
-- First found: 2026-12-17; last seen: 2026-12-17.
 
 
 ## Could not verify

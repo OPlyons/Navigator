@@ -2343,13 +2343,22 @@
       "sourceUrls": [
         "https://www.addiss.co.uk/"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-17",
+      "nextEligibleCheck": "2027-01-07",
+      "dueOn": "2027-01-14",
+      "lastAttempt": "2026-12-17",
+      "lastOutcome": "source_confirmed",
+      "evidence": "The ADDISS homepage describes ADHD information and resources for people with ADHD, parents, teachers and health professionals, with links to learning and support.",
+      "attempts": [
+        {
+          "day": "2026-12-17",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://www.addiss.co.uk/"
+          ],
+          "evidence": "The ADDISS homepage describes ADHD information and resources for people with ADHD, parents, teachers and health professionals, with links to learning and support."
+        }
+      ]
     },
     "8mdzjHX1": {
       "title": "ADHD UK",
@@ -2365,16 +2374,25 @@
       "sourceUrls": [
         "https://adhduk.co.uk/"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-17",
+      "nextEligibleCheck": "2027-01-07",
+      "dueOn": "2027-01-14",
+      "lastAttempt": "2026-12-17",
+      "lastOutcome": "source_confirmed",
+      "evidence": "The ADHD UK homepage links to its ADHD information, video support groups, event dates and tickets. No places or individual event dates assumed.",
+      "attempts": [
+        {
+          "day": "2026-12-17",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://adhduk.co.uk/"
+          ],
+          "evidence": "The ADHD UK homepage links to its ADHD information, video support groups, event dates and tickets. No places or individual event dates assumed."
+        }
+      ]
     },
     "9CGIrYOU": {
-      "title": "Neurodiverse Self Advocacy’s workplace adjustments guide",
+      "title": "Neuro Diverse Self Advocacy’s guide to reasonable adjustments at work",
       "topics": [
         "research"
       ],
@@ -2385,15 +2403,46 @@
         }
       ],
       "sourceUrls": [
-        "https://ndsa.uk/content/reasonable-adjustments/"
+        "https://ndsa.uk/content/reasonable-adjustments/",
+        "https://ndsa.uk/content/about-us/?section=ww"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-17",
+      "nextEligibleCheck": "2027-01-07",
+      "dueOn": "2027-01-14",
+      "lastAttempt": "2026-12-17",
+      "lastOutcome": "source_confirmed",
+      "evidence": "The Neuro Diverse Self Advocacy site provides a guide to identifying and discussing workplace adjustments using the DARE toolkit. Its About Us page confirms that the organisation is led by neurodivergent people.",
+      "attempts": [
+        {
+          "day": "2026-12-17",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://ndsa.uk/content/reasonable-adjustments/",
+            "https://ndsa.uk/content/about-us/?section=ww"
+          ],
+          "evidence": "The Neuro Diverse Self Advocacy site provides a guide to identifying and discussing workplace adjustments using the DARE toolkit. Its About Us page confirms that the organisation is led by neurodivergent people.",
+          "findings": [
+            {
+              "field": "title",
+              "currentValue": "Neurodiverse Self Advocacy’s workplace adjustments guide",
+              "proposedValue": "Neuro Diverse Self Advocacy’s guide to reasonable adjustments at work",
+              "sourceUrls": [
+                "https://ndsa.uk/content/reasonable-adjustments/",
+                "https://ndsa.uk/content/about-us/?section=ww"
+              ]
+            },
+            {
+              "field": "description",
+              "currentValue": "Ideas for discussing adjustments at work from a neurodivergent-led organisation.",
+              "proposedValue": "A neurodivergent-led guide to working out what could help you at work and discussing adjustments with your manager.",
+              "sourceUrls": [
+                "https://ndsa.uk/content/reasonable-adjustments/",
+                "https://ndsa.uk/content/about-us/?section=ww"
+              ]
+            }
+          ]
+        }
+      ]
     },
     "9NAu6wIW": {
       "title": "Hillingdon NHS Talking Therapies",
@@ -7877,12 +7926,12 @@
     "asOf": "2026-12-17",
     "total": 293,
     "sourceChecksOverdue": 0,
-    "eligibleRemaining": 245,
+    "eligibleRemaining": 242,
     "firstDueOn": "2026-12-22",
-    "remainingDueByFirstDeadline": 247,
-    "remainingCapacityByFirstDeadline": 96,
+    "remainingDueByFirstDeadline": 244,
+    "remainingCapacityByFirstDeadline": 93,
     "minimumShortfallByFirstDeadline": 151,
     "capacitySufficient": false,
-    "note": "292 resources shared the 24 November baseline. Of 48 attempts since 15 December, 45 were confirmed. Autism Links is due for retry on 18 December and the Ealing group on 19 December. Further failures may reduce coverage."
+    "note": "292 resources shared the 24 November baseline. Of 51 attempts since 15 December, 48 were confirmed. Autism Links is due for retry on 18 December and the Ealing group on 19 December. Further failures may reduce coverage."
   }
 }
