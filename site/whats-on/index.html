@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="Find local groups, activities and events, then make a plan for your week.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>What’s On | Community Navigator</title>
+  <link rel="icon" href="/assets/favicon-64.png">
+  <link rel="stylesheet" href="./calendar.css">
+  <script defer src="/assets/reading-navigation.js"></script>
+  <script type="module" src="./app.js"></script>
+</head>
+<body class="events">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <!-- masthead -->
+  <main id="main" tabindex="-1">
+    <div class="intro">
+      <div class="wordmark">
+        <svg class="artwork" aria-hidden="true" viewBox="0 0 98 84" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+          <g transform="rotate(-9 45 45)">
+            <path fill="currentColor" d="M11 19h68v58H11z"/>
+            <path fill="var(--white)" d="M7 15h68v58H7z"/>
+            <path fill="var(--pink)" d="M7 15h68v17H7z"/>
+            <path d="M23 9v12M57 9v12M19 44h5m11 0h5m11 0h5M19 57h5m11 0h5"/>
+          </g>
+          <path fill="var(--acid)" d="m68 37 6 12 15-4-5 13 11 7-14 4-1 13-11-9-11 7 1-14-12-6 14-5z"/>
+          <path d="m65 61 4 4 8-10M80 25l8-7m-4 15 9-2M73 13l2-8"/>
+        </svg>
+        <div><h1>What’s <span>On</span></h1><p>Find something to try or plan your week.</p></div>
+      </div>
+      <div class="actions">
+        <button class="plain" id="suggest" data-suggest-resource aria-haspopup="dialog" aria-expanded="false" disabled>+ Suggest an event</button>
+        <button id="guide">Find something for me</button>
+        <button id="mine" class="accent" aria-pressed="false">My activities <span id="saved-count">0</span></button>
+      </div>
+    </div>
+    <noscript><p>Turn on JavaScript to use the calendar. You can also <a href="/#resources">download local support directories</a>.</p></noscript>
+    <div id="notice" role="status" aria-live="polite"></div>
+    <div class="workspace" id="workspace">
+      <form id="filters" autocomplete="off">
+        <div class="row"><h2>Find an activity</h2><button class="plain" type="reset">Clear all</button></div>
+        <label for="q">In your own words</label>
+        <div class="query"><input type="search" id="q" placeholder="Free in Harrow tomorrow" maxlength="180"><button type="submit" class="accent">Go</button></div>
+        <p class="fine">Your search stays in this tab.</p>
+        <div id="basics"></div>
+        <details id="more-filters">
+          <summary>More filters <span id="filter-count"></span></summary>
+          <div class="more">
+            <label>Specific date<input type="date" id="date" name="date"></label>
+            <div id="extra"></div>
+            <div class="pair"><label>Min £<input type="number" step="0.01" min="0" name="min" inputmode="decimal"></label><label>Max £<input type="number" step="0.01" min="0" name="max" inputmode="decimal"></label></div>
+            <label class="check"><input type="checkbox" name="confirmed"> Published dates only</label>
+            <p class="fine">Access, costs and who can join are shown only when the source gives details.</p>
+            <button type="button" id="apply">Show results</button>
+          </div>
+        </details>
+        <div class="quick">
+          <button type="button" id="small" aria-pressed="false">Start small</button>
+          <button type="button" id="surprise">Surprise me</button>
+        </div>
+        <p class="fine" id="small-help">Start small shows drop-ins and activities that welcome beginners, people coming alone or people who just want to watch.</p>
+        <button id="soon" type="button" class="plain" aria-pressed="false">Something to do now</button>
+      </form>
+      <div class="board">
+        <div id="views" role="group" aria-label="Calendar views"></div>
+        <div id="context"></div>
+        <div id="map-panel" hidden>
+          <div id="support"><!-- map --></div>
+          <div><h2>Pick an area</h2><p>The numbers show matching activities. Pick the area again to see them all.</p><p>Use Directions on an activity for the venue. The map shows boroughs.</p></div>
+        </div>
+        <div id="grid"></div>
+        <div id="criteria"></div>
+        <div class="result-header"><h2 tabindex="-1" id="heading">Upcoming</h2><span id="total" role="status"></span></div>
+        <p id="checks" class="fine">Times are UK local time. <strong>Check first</strong> means a usual meeting day. Ask the organiser before making plans. A published date doesn’t guarantee a place.</p>
+        <div id="results"><p>Loading activities…</p></div>
+        <button type="button" id="more" hidden>Show more activities</button>
+      </div>
+    </div>
+    <p class="privacy">Saved dates stay in this browser. Anyone using it can see them. You can remove them in My activities. Saving doesn’t book a place.</p>
+  </main>
+  <footer class="foot"><span>Made by Oscar Patton-Lyons</span><a href="/#support">Find support</a><a href="/#privacy">Your information and privacy</a><a href="/#contact">Contact and help</a><button id="print-page" class="plain">Print this page</button></footer>
+  <dialog id="finder" aria-labelledby="find-title">
+    <form method="dialog" id="guided">
+      <div class="row"><h2 id="find-title">Find something for me</h2><button class="plain" value="cancel">Close</button></div>
+      <p>Skip any question. These choices replace your current filters.</p>
+      <div id="questions"></div>
+      <label>How far would you like to travel?
+        <select name="travel"><option value="">Any area</option><option value="home">Stay at home, online</option><option value="choose">Only to areas I choose</option></select>
+      </label>
+      <fieldset id="destinations" hidden><legend>Where could you get to?</legend></fieldset>
+      <button class="accent" value="go">Show my matches</button>
+    </form>
+  </dialog>
+  <dialog id="delete-plan" aria-labelledby="delete-heading"><form method="dialog"><h2 id="delete-heading">Remove all saved dates from this browser?</h2><p>Downloaded files and entries in your own calendar will stay there.</p><div class="actions"><button value="cancel">Keep my plan</button><button value="yes">Delete all dates</button></div></form></dialog>
+  <!-- dialog -->
+  <script type="application/json" id="catalogue"><!-- events --></script>
+</body>
+</html>

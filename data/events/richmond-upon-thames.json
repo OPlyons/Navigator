@@ -1,0 +1,1921 @@
+[
+  {
+    "org": "Richmond Libraries",
+    "url": "https://www.richmond.gov.uk/reading_groups",
+    "checked": "2026-12-18",
+    "resourceId": "richmond-upon-thames-library-book-groups",
+    "category": "books",
+    "events": [
+      {
+        "id": "richmond-upon-thames-castelnau-books-morning",
+        "name": "Castelnau morning book group",
+        "venue": "Castelnau Library, 75 Castelnau, London, SW13 9RT",
+        "description": "Meet local readers in Castelnau and share what you thought of the book.",
+        "start": "11:00",
+        "rule": {
+          "days": [
+            2
+          ],
+          "nth": 3
+        },
+        "price": 0,
+        "join": "Contact the library before joining and ask which book the group is reading.",
+        "contact": "020 8734 3350"
+      },
+      {
+        "id": "richmond-upon-thames-castelnau-books-afternoon",
+        "name": "Castelnau afternoon book group",
+        "venue": "Castelnau Library, 75 Castelnau, London, SW13 9RT",
+        "description": "Meet local readers in Castelnau and share what you thought of the book.",
+        "start": "16:30",
+        "rule": {
+          "days": [
+            2
+          ],
+          "nth": 1
+        },
+        "price": 0,
+        "join": "Contact the library before joining and ask which book the group is reading.",
+        "contact": "020 8734 3350"
+      },
+      {
+        "id": "richmond-upon-thames-east-sheen-books-afternoon",
+        "name": "East Sheen afternoon book group",
+        "venue": "East Sheen Library, Sheen Lane, London, SW14 8LP",
+        "description": "Meet local readers in East Sheen and share what you thought of the book.",
+        "start": "16:30",
+        "rule": {
+          "days": [
+            1
+          ],
+          "nth": 2
+        },
+        "price": 0,
+        "join": "Contact the library before joining and ask which book the group is reading.",
+        "contact": "020 8734 3337"
+      },
+      {
+        "id": "richmond-upon-thames-ham-books-afternoon",
+        "name": "Ham afternoon book group",
+        "venue": "Ham Library, Ham Street, TW10 7HR",
+        "description": "Meet local readers in Ham and share what you thought of the book.",
+        "start": "14:30",
+        "rule": {
+          "days": [
+            1
+          ],
+          "nth": 2
+        },
+        "price": 0,
+        "join": "Contact the library before joining and ask which book the group is reading.",
+        "contact": "020 8734 3354"
+      },
+      {
+        "id": "richmond-upon-thames-hampton-books-afternoon",
+        "name": "Hampton afternoon book group",
+        "venue": "Hampton Library, Rosehill, Hampton, TW12 2AB",
+        "description": "Meet local readers in Hampton and share what you thought of the book.",
+        "start": "15:00",
+        "rule": {
+          "days": [
+            2
+          ],
+          "nth": 1
+        },
+        "price": 0,
+        "join": "Contact the library before joining and ask which book the group is reading.",
+        "contact": "020 8734 3347"
+      },
+      {
+        "id": "richmond-upon-thames-hampton-hill-books-evening",
+        "name": "Hampton Hill evening book group",
+        "venue": "Hampton Hill Library, 68 High Street, Hampton Hill, TW12 1NY",
+        "description": "Meet local readers in Hampton Hill and share what you thought of the book.",
+        "start": "17:30",
+        "rule": {
+          "days": [
+            3
+          ],
+          "nth": -1
+        },
+        "price": 0,
+        "join": "Contact the library before joining and ask which book the group is reading.",
+        "contact": "020 8734 3320"
+      },
+      {
+        "id": "richmond-upon-thames-hampton-wick-books-evening",
+        "name": "Hampton Wick evening book group",
+        "venue": "Hampton Wick Library, Bennet Close, Hampton Wick, KT1 4AT",
+        "description": "Meet local readers in Hampton Wick and share what you thought of the book.",
+        "start": "17:00",
+        "rule": {
+          "days": [
+            3
+          ],
+          "nth": -1
+        },
+        "price": 0,
+        "join": "Contact the library before joining and ask which book the group is reading.",
+        "contact": "020 8734 3358"
+      },
+      {
+        "id": "richmond-upon-thames-kew-books-afternoon",
+        "name": "Kew afternoon book group",
+        "venue": "Kew Library, 106 North Road, Kew, TW9 4HJ",
+        "description": "Meet local readers in Kew and share what you thought of the book.",
+        "start": "16:30",
+        "rule": {
+          "days": [
+            4
+          ],
+          "nth": -1
+        },
+        "price": 0,
+        "join": "Contact the library before joining and ask which book the group is reading.",
+        "contact": "020 8734 3352"
+      },
+      {
+        "id": "richmond-upon-thames-richmond-books-evening-wednesday",
+        "name": "Wednesday evening book group in Richmond",
+        "venue": "Richmond Library, Little Green, Richmond, TW9 1QL",
+        "description": "Meet local readers in Richmond and share what you thought of the book.",
+        "start": "18:00",
+        "rule": {
+          "days": [
+            3
+          ],
+          "nth": 3
+        },
+        "price": 0,
+        "join": "Contact the library before joining and ask which book the group is reading.",
+        "contact": "020 8734 3330"
+      },
+      {
+        "id": "richmond-upon-thames-richmond-books-evening-monday",
+        "name": "Monday evening book group in Richmond",
+        "venue": "Richmond Library, Little Green, Richmond, TW9 1QL",
+        "description": "Meet local readers in Richmond and share what you thought of the book.",
+        "start": "17:30",
+        "rule": {
+          "days": [
+            1
+          ],
+          "nth": -1
+        },
+        "price": 0,
+        "join": "Contact the library before joining and ask which book the group is reading.",
+        "contact": "020 8734 3330"
+      },
+      {
+        "id": "richmond-upon-thames-teddington-books-evening",
+        "name": "Teddington evening book group",
+        "venue": "Teddington Library, Waldegrave Road, Teddington, TW11 8NY",
+        "description": "Meet local readers in Teddington and share what you thought of the book.",
+        "start": "17:30",
+        "rule": {
+          "days": [
+            1
+          ],
+          "nth": -1
+        },
+        "price": 0,
+        "join": "Contact the library before joining and ask which book the group is reading.",
+        "contact": "020 8734 3304"
+      },
+      {
+        "id": "richmond-upon-thames-teddington-books-afternoon",
+        "name": "Teddington afternoon book group",
+        "venue": "Teddington Library, Waldegrave Road, Teddington, TW11 8NY",
+        "description": "Meet local readers in Teddington and share what you thought of the book.",
+        "start": "16:00",
+        "rule": {
+          "days": [
+            4
+          ],
+          "nth": -1
+        },
+        "price": 0,
+        "join": "Contact the library before joining and ask which book the group is reading.",
+        "contact": "020 8734 3304"
+      },
+      {
+        "id": "richmond-upon-thames-twickenham-books-evening",
+        "name": "Twickenham evening book group",
+        "venue": "Twickenham Library, Garfield Road, Twickenham, TW1 3JT",
+        "description": "Meet local readers in Twickenham and share what you thought of the book.",
+        "start": "18:00",
+        "rule": {
+          "days": [
+            3
+          ],
+          "nth": 4
+        },
+        "price": 0,
+        "join": "Contact the library before joining and ask which book the group is reading.",
+        "contact": "020 8734 3340"
+      },
+      {
+        "id": "richmond-upon-thames-whitton-books-evening",
+        "name": "Whitton evening book group",
+        "venue": "Whitton Library, 141 Nelson Road, Whitton, TW2 7BB",
+        "description": "Meet local readers in Whitton and share what you thought of the book.",
+        "start": "18:00",
+        "rule": {
+          "days": [
+            3
+          ],
+          "nth": -1
+        },
+        "price": 0,
+        "join": "Contact the library before joining and ask which book the group is reading.",
+        "contact": "020 8734 3343"
+      },
+      {
+        "id": "richmond-upon-thames-real-reads-launch",
+        "name": "Real Reads • first non-fiction meeting",
+        "venue": "Richmond • check the meeting room with the library",
+        "description": "Talk about Susan Hill’s Jacob’s Room is Full of Books at the first meeting of a new non-fiction group.",
+        "start": "17:30",
+        "end": "18:30",
+        "dates": [
+          "2027-01-27"
+        ],
+        "expect": "You can get the book from the Information and Reference Library, Old Town Hall, Whittaker Avenue, TW9 1TP. Email the team to check where to meet.",
+        "contact": "promotions@richmond.gov.uk",
+        "tags": [
+          "beginner"
+        ]
+      }
+    ]
+  },
+  {
+    "org": "Richmond Libraries",
+    "url": "https://www.richmond.gov.uk/services/libraries/libraries_whats_on/community_activities_in_libraries",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "richmond-upon-thames-pride-pages-january",
+        "name": "Pride & Pages • LGBTQ+ book group",
+        "venue": "East Sheen Library, Sheen Lane, London, SW14 8LP",
+        "description": "Meet other readers in East Sheen. The group returns on 29 January to discuss The House of Doors by Tan Twan Eng.",
+        "category": "books",
+        "start": "17:00",
+        "end": "17:45",
+        "dates": [
+          "2027-01-29"
+        ],
+        "price": 0,
+        "join": "Speak to the library about joining and getting a copy of the book.",
+        "contact": "020 8734 3337",
+        "who": "Adults aged 18 and over.",
+        "tags": [
+          "adults",
+          "lgbtq"
+        ],
+        "notes": "The group usually meets on the last Friday of each month.",
+        "resourceId": "richmond-upon-thames-library-book-groups",
+        "rule": {
+          "days": [
+            5
+          ],
+          "nth": -1,
+          "from": "2027-01-29"
+        }
+      },
+      {
+        "id": "richmond-upon-thames-novel-steps-barnes",
+        "name": "Novel Steps • January walk and book group",
+        "venue": "Barnes Station, Station Road, Barnes, London SW13 0HT",
+        "description": "Walk about three miles around Barnes Common and Barnes Green while discussing The Mysterious Case of the Alperton Angels by Janice Hallett.",
+        "category": "walk",
+        "start": "10:20",
+        "dates": [
+          "2027-01-28"
+        ],
+        "price": 0,
+        "booking": "book",
+        "expect": "Meet at 10.20am to set off at 10.30am. The library provides books in advance.",
+        "join": "Each walker needs their own booking.",
+        "link": "https://www2.richmond.gov.uk/richmondbookings/Details.aspx?Id=55279",
+        "contact": "libraries@richmond.gov.uk"
+      },
+      {
+        "id": "richmond-upon-thames-richmond-belle-parole",
+        "name": "Belle Parole! Italian conversation",
+        "venue": "Richmond Library, Little Green, Richmond, TW9 1QL",
+        "description": "Practise speaking Italian with other learners and a native speaker.",
+        "category": "learn",
+        "start": "17:00",
+        "end": "18:00",
+        "rule": {
+          "days": [
+            3
+          ],
+          "nth": [
+            2,
+            4
+          ]
+        },
+        "contact": "020 8734 3330",
+        "price": 0,
+        "booking": "drop",
+        "who": "Elementary and intermediate learners (A2 to B1). You need some Italian already."
+      },
+      {
+        "id": "richmond-upon-thames-italian-zoom-1",
+        "name": "Club di Conversazione • Beginner Italian",
+        "venue": "Online",
+        "description": "Practise speaking Italian in a small Zoom group led by native speakers.",
+        "category": "learn",
+        "start": "18:00",
+        "end": "19:00",
+        "rule": {
+          "days": [
+            3
+          ],
+          "nth": [
+            1,
+            3
+          ]
+        },
+        "price": 0,
+        "booking": "book",
+        "join": "Email to book a place.",
+        "who": "Beginner learners. You need some knowledge of Italian already.",
+        "contact": "libraryvolunteer@richmond.gov.uk",
+        "mode": "online",
+        "tags": [
+          "beginner"
+        ]
+      },
+      {
+        "id": "richmond-upon-thames-italian-zoom-2",
+        "name": "Club di Conversazione • Intermediate and advanced Italian",
+        "venue": "Online",
+        "description": "Practise speaking Italian in a small Zoom group led by native speakers.",
+        "category": "learn",
+        "start": "18:00",
+        "end": "19:00",
+        "rule": {
+          "days": [
+            3
+          ],
+          "nth": [
+            2,
+            4
+          ]
+        },
+        "price": 0,
+        "booking": "book",
+        "join": "Email to book a place.",
+        "who": "Intermediate and advanced learners. You need some knowledge of Italian already.",
+        "contact": "libraryvolunteer@richmond.gov.uk",
+        "mode": "online"
+      },
+      {
+        "id": "richmond-upon-thames-twickenham-curtains-up",
+        "name": "Curtains up! Play reading group",
+        "venue": "Twickenham Library, Garfield Road, Twickenham, TW1 3JT",
+        "description": "Hear a play read aloud or join in and read a part.",
+        "category": "books",
+        "start": "14:00",
+        "end": "16:00",
+        "rule": {
+          "days": [
+            4
+          ],
+          "nth": 3
+        },
+        "contact": "020 8734 3340",
+        "booking": "drop",
+        "who": "All ages.",
+        "expect": "You can come just to listen. You don’t need to prepare anything.",
+        "tags": [
+          "observe"
+        ]
+      },
+      {
+        "id": "richmond-upon-thames-teddington-french",
+        "name": "French conversation in Teddington",
+        "venue": "Teddington Library, Waldegrave Road, Teddington, TW11 8NY",
+        "description": "Try speaking French in a small group with a native speaker.",
+        "category": "learn",
+        "start": "10:45",
+        "end": "11:45",
+        "rule": {
+          "days": [
+            1
+          ],
+          "nth": [
+            1,
+            3
+          ]
+        },
+        "contact": "020 8734 3304",
+        "who": "Intermediate and advanced French speakers."
+      },
+      {
+        "id": "richmond-upon-thames-twickenham-french",
+        "name": "French conversation in Twickenham",
+        "venue": "Twickenham Library, Garfield Road, Twickenham, TW1 3JT",
+        "description": "Try speaking French in a small group with a native speaker.",
+        "category": "learn",
+        "start": "14:00",
+        "end": "15:00",
+        "rule": {
+          "days": [
+            4
+          ],
+          "nth": [
+            2,
+            4
+          ]
+        },
+        "contact": "020 8734 3340",
+        "who": "All levels. Some knowledge of French will help."
+      },
+      {
+        "id": "richmond-upon-thames-whitton-french",
+        "name": "French conversation in Whitton",
+        "venue": "Whitton Library, 141 Nelson Road, Whitton, TW2 7BB",
+        "description": "Try speaking French in a small group with a native speaker.",
+        "category": "learn",
+        "start": "10:30",
+        "end": "11:30",
+        "rule": {
+          "days": [
+            2
+          ]
+        },
+        "contact": "020 8734 3343",
+        "who": "All levels. Some knowledge of French will help."
+      },
+      {
+        "id": "richmond-upon-thames-richmond-reference-spanish-3",
+        "name": "¡Hola! Spanish conversation for beginners",
+        "venue": "Information and Reference Library, Old Town Hall, Whittaker Avenue, Richmond TW9 1TP",
+        "description": "Practise speaking Spanish in an informal group at the Old Town Hall.",
+        "category": "learn",
+        "start": "14:00",
+        "end": "15:00",
+        "rule": {
+          "days": [
+            3
+          ],
+          "nth": [
+            1,
+            3
+          ]
+        },
+        "contact": "020 8734 3308",
+        "price": 0,
+        "booking": "drop",
+        "tags": [
+          "beginner"
+        ]
+      },
+      {
+        "id": "richmond-upon-thames-richmond-reference-spanish-2",
+        "name": "¡Hola! Spanish conversation for intermediate learners",
+        "venue": "Information and Reference Library, Old Town Hall, Whittaker Avenue, Richmond TW9 1TP",
+        "description": "Practise speaking Spanish in an informal group at the Old Town Hall.",
+        "category": "learn",
+        "start": "10:30",
+        "end": "11:30",
+        "rule": {
+          "days": [
+            2
+          ],
+          "nth": [
+            1,
+            3
+          ]
+        },
+        "contact": "020 8734 3308",
+        "price": 0,
+        "booking": "drop"
+      },
+      {
+        "id": "richmond-upon-thames-ham-knit",
+        "name": "Knit and natter at Ham",
+        "venue": "Ham Library, Ham Street, TW10 7HR",
+        "description": "Meet other makers and swap tips on knitting, crochet or cross stitch.",
+        "category": "art",
+        "start": "10:00",
+        "end": "12:00",
+        "rule": {
+          "days": [
+            5
+          ],
+          "nth": 1
+        },
+        "contact": "020 8734 3354",
+        "expect": "Bring your current project and some yarn if you have it.",
+        "tags": [
+          "beginner"
+        ],
+        "who": "All experience levels welcome."
+      },
+      {
+        "id": "richmond-upon-thames-east-sheen-knit",
+        "name": "Knit and natter at East Sheen",
+        "venue": "East Sheen Library, Sheen Lane, London, SW14 8LP",
+        "description": "Meet other makers and swap tips on knitting, crochet or cross stitch.",
+        "category": "art",
+        "start": "10:00",
+        "end": "12:00",
+        "rule": {
+          "days": [
+            5
+          ],
+          "nth": 1
+        },
+        "contact": "020 8734 3337",
+        "expect": "Bring your current project and some yarn if you have it.",
+        "tags": [
+          "beginner"
+        ],
+        "who": "All experience levels welcome."
+      },
+      {
+        "id": "richmond-upon-thames-teddington-knit",
+        "name": "Knit and natter at Teddington",
+        "venue": "Teddington Library, Waldegrave Road, Teddington, TW11 8NY",
+        "description": "Meet other makers and swap tips on knitting, crochet or cross stitch.",
+        "category": "art",
+        "start": "10:00",
+        "end": "12:00",
+        "rule": {
+          "days": [
+            6
+          ],
+          "nth": 1
+        },
+        "contact": "020 8734 3304",
+        "expect": "Bring your current project and some yarn if you have it.",
+        "tags": [
+          "beginner"
+        ],
+        "who": "All experience levels welcome."
+      },
+      {
+        "id": "richmond-upon-thames-twickenham-knit",
+        "name": "Knit and natter at Twickenham",
+        "venue": "Twickenham Library, Garfield Road, Twickenham, TW1 3JT",
+        "description": "Meet other makers and swap tips on knitting, crochet or cross stitch.",
+        "category": "art",
+        "start": "10:00",
+        "end": "12:00",
+        "rule": {
+          "days": [
+            1
+          ],
+          "nth": 2
+        },
+        "contact": "020 8734 3340",
+        "expect": "Bring your current project and some yarn if you have it.",
+        "tags": [
+          "beginner"
+        ],
+        "who": "All experience levels welcome."
+      },
+      {
+        "id": "richmond-upon-thames-ham-mend",
+        "name": "Mend, Make and Craft at Ham",
+        "venue": "Ham Library, Ham Street, TW10 7HR",
+        "description": "Spend the morning working on crafts and repairs with the library group.",
+        "category": "art",
+        "start": "10:00",
+        "end": "12:00",
+        "rule": {
+          "days": [
+            2,
+            6
+          ]
+        },
+        "contact": "mendmakeandcraft@outlook.com",
+        "cost": "There may be a charge. Ask the group organiser for details."
+      },
+      {
+        "id": "richmond-upon-thames-twickenham-mend",
+        "name": "Mend, Make and Craft at Twickenham",
+        "venue": "Twickenham Library, Garfield Road, Twickenham, TW1 3JT",
+        "description": "Spend the morning working on crafts and repairs with the library group.",
+        "category": "art",
+        "start": "10:00",
+        "end": "12:00",
+        "rule": {
+          "days": [
+            2
+          ]
+        },
+        "contact": "mendmakeandcraft@outlook.com",
+        "cost": "There may be a charge. Ask the group organiser for details."
+      },
+      {
+        "id": "richmond-upon-thames-whitton-mend",
+        "name": "Mend, Make and Craft at Whitton",
+        "venue": "Whitton Library, 141 Nelson Road, Whitton, TW2 7BB",
+        "description": "Spend the morning working on crafts and repairs with the library group.",
+        "category": "art",
+        "start": "10:00",
+        "end": "12:00",
+        "rule": {
+          "days": [
+            4,
+            6
+          ]
+        },
+        "contact": "mendmakeandcraft@outlook.com",
+        "cost": "There may be a charge. Ask the group organiser for details."
+      },
+      {
+        "id": "richmond-upon-thames-whitton-games",
+        "name": "Open gaming meetup • Whitton",
+        "venue": "Whitton Library, 141 Nelson Road, Whitton, TW2 7BB",
+        "description": "Try a new board game or bring a favourite along to play with others.",
+        "category": "games",
+        "start": "10:00",
+        "end": "16:00",
+        "rule": {
+          "days": [
+            6
+          ],
+          "nth": 1
+        },
+        "contact": "libraryvolunteer@richmond.gov.uk",
+        "price": 0,
+        "booking": "drop",
+        "tags": [
+          "beginner"
+        ],
+        "who": "New and experienced players."
+      },
+      {
+        "id": "richmond-upon-thames-twickenham-games",
+        "name": "Open gaming meetup • Twickenham",
+        "venue": "Twickenham Library, Garfield Road, Twickenham, TW1 3JT",
+        "description": "Try a new board game or bring a favourite along to play with others.",
+        "category": "games",
+        "start": "10:00",
+        "end": "16:00",
+        "rule": {
+          "days": [
+            6
+          ],
+          "nth": 2
+        },
+        "contact": "libraryvolunteer@richmond.gov.uk",
+        "price": 0,
+        "booking": "drop",
+        "tags": [
+          "beginner"
+        ],
+        "who": "New and experienced players."
+      },
+      {
+        "id": "richmond-upon-thames-richmond-reference-games",
+        "name": "Open gaming meetup • Old Town Hall",
+        "venue": "Whittaker Ellis Suite, Old Town Hall, Whittaker Avenue, Richmond TW9 1TP",
+        "description": "Try a new board game or bring a favourite along to play with others.",
+        "category": "games",
+        "start": "10:00",
+        "end": "16:00",
+        "rule": {
+          "days": [
+            6
+          ],
+          "nth": 3
+        },
+        "contact": "libraryvolunteer@richmond.gov.uk",
+        "price": 0,
+        "booking": "drop",
+        "tags": [
+          "beginner"
+        ],
+        "who": "New and experienced players."
+      },
+      {
+        "id": "richmond-upon-thames-richmond-reference-poetry",
+        "name": "Riverside Poetry Group",
+        "venue": "Information and Reference Library, Old Town Hall, Whittaker Avenue, Richmond TW9 1TP",
+        "description": "Explore other writers’ poems with local poet Babs Lee, then try writing your own.",
+        "category": "art",
+        "start": "11:00",
+        "end": "13:00",
+        "rule": {
+          "days": [
+            4
+          ],
+          "nth": 4
+        },
+        "contact": "020 8734 3308"
+      },
+      {
+        "id": "richmond-upon-thames-ham-scrabble",
+        "name": "Scrabble at Ham",
+        "venue": "Ham Library, Ham Street, TW10 7HR",
+        "description": "Join other players for a game of Scrabble at the library.",
+        "category": "games",
+        "start": "11:00",
+        "end": "13:00",
+        "rule": {
+          "days": [
+            5
+          ]
+        },
+        "contact": "020 8734 3354",
+        "price": 0,
+        "booking": "drop"
+      },
+      {
+        "id": "richmond-upon-thames-twickenham-scrabble",
+        "name": "Scrabble at Twickenham",
+        "venue": "Twickenham Library, Garfield Road, Twickenham, TW1 3JT",
+        "description": "Join other players for a game of Scrabble at the library.",
+        "category": "games",
+        "start": "14:00",
+        "end": "16:00",
+        "rule": {
+          "days": [
+            5
+          ]
+        },
+        "contact": "020 8734 3340",
+        "price": 0,
+        "booking": "drop"
+      }
+    ]
+  },
+  {
+    "org": "Age UK Richmond and Richmond Libraries",
+    "url": "https://www.richmond.gov.uk/services/libraries/libraries_whats_on/talks_and_events_in_libraries",
+    "checked": "2026-12-18",
+    "who": "For older people.",
+    "tags": [
+      "older"
+    ],
+    "events": [
+      {
+        "id": "richmond-upon-thames-age-uk-hampton-2027",
+        "name": "Money and benefits clinic • Hampton",
+        "venue": "Hampton Library, Rosehill, Hampton, TW12 2AB",
+        "description": "Find out what help you can get with benefits and money matters.",
+        "category": "community",
+        "start": "10:00",
+        "end": "16:00",
+        "dates": [
+          "2027-01-26"
+        ],
+        "contact": "020 8734 3347"
+      },
+      {
+        "id": "richmond-upon-thames-age-uk-whitton-2027",
+        "name": "Digital technology clinic • Whitton",
+        "venue": "Whitton Library, 141 Nelson Road, Whitton, TW2 7BB",
+        "description": "Get help with using digital technology in daily life.",
+        "category": "skills",
+        "start": "10:00",
+        "end": "16:00",
+        "dates": [
+          "2027-03-23"
+        ],
+        "contact": "020 8734 3343"
+      },
+      {
+        "id": "richmond-upon-thames-age-uk-richmond-2027",
+        "name": "Wellbeing activities and dementia clinic • Richmond",
+        "venue": "Richmond Library, Little Green, Richmond, TW9 1QL",
+        "description": "See a demonstration of wellbeing activities and find out about dementia support.",
+        "category": "wellbeing",
+        "start": "10:00",
+        "end": "16:00",
+        "dates": [
+          "2027-02-23"
+        ],
+        "contact": "020 8734 3330"
+      },
+      {
+        "id": "richmond-upon-thames-age-uk-twickenham-2027",
+        "name": "Wellbeing activities and dementia clinic • Twickenham",
+        "venue": "Twickenham Library, Garfield Road, Twickenham, TW1 3JT",
+        "description": "Explore local wellbeing activities and ask Age UK about dementia.",
+        "category": "wellbeing",
+        "start": "10:00",
+        "end": "16:00",
+        "dates": [
+          "2027-03-09"
+        ],
+        "contact": "020 8734 3340"
+      },
+      {
+        "id": "richmond-upon-thames-age-uk-teddington-2027",
+        "name": "Wellbeing activities and digital technology • Teddington",
+        "venue": "Teddington Library, Waldegrave Road, Teddington, TW11 8NY",
+        "description": "Try a wellbeing demonstration and find out about help with digital technology.",
+        "category": "skills",
+        "start": "10:00",
+        "end": "16:00",
+        "dates": [
+          "2027-02-09"
+        ],
+        "contact": "020 8734 3304"
+      }
+    ]
+  },
+  {
+    "org": "Richmond Libraries and The Reader",
+    "url": "https://www.richmond.gov.uk/services/libraries/libraries_whats_on/community_activities_in_libraries",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "richmond-upon-thames-twickenham-page-turners",
+        "name": "Page Turners • shared reading",
+        "venue": "Twickenham Library, Garfield Road, Twickenham, TW1 3JT",
+        "description": "Enjoy a short story, poem or extract together and talk about it as you go.",
+        "category": "books",
+        "start": "10:30",
+        "end": "12:00",
+        "dates": [
+          "2026-12-21"
+        ],
+        "contact": "020 8734 3340",
+        "price": 0,
+        "booking": "drop",
+        "expect": "Go to the Arthur Burrell Room. You don’t need to read anything beforehand.",
+        "notes": "On 21 December the readings are by John le Carré and Rudyard Kipling.",
+        "resourceId": "richmond-upon-thames-library-book-groups",
+        "rule": {
+          "days": [
+            1
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "org": "Richmond Libraries",
+    "url": "https://www.richmond.gov.uk/services/libraries/libraries_whats_on/it_taster_sessions",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "richmond-upon-thames-richmond-reference-it-help",
+        "name": "Digital drop-in at the Old Town Hall",
+        "venue": "Information and Reference Library, Old Town Hall, Whittaker Avenue, Richmond TW9 1TP",
+        "description": "Bring a quick question about using technology to a member of library staff.",
+        "category": "skills",
+        "start": "11:00",
+        "end": "12:00",
+        "rule": {
+          "days": [
+            6
+          ],
+          "nth": [
+            1,
+            4
+          ]
+        },
+        "contact": "020 8734 3308",
+        "price": 0,
+        "booking": "drop"
+      }
+    ]
+  },
+  {
+    "org": "Richmond Soup Kitchen",
+    "url": "https://www.richmond.gov.uk/news/news_november_2026/richmond_soup_kitchen_carols",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "richmond-upon-thames-soup-kitchen-carols-2026",
+        "name": "Christmas Eve carols",
+        "venue": "St John the Divine, Kew Road, Richmond TW9 2NA",
+        "description": "Sing carols and hear the Christmas story by candlelight at a community church service.",
+        "category": "music",
+        "start": "15:00",
+        "end": "16:00",
+        "dates": [
+          "2026-12-24"
+        ],
+        "price": 0,
+        "cost": "Optional donations support Richmond Soup Kitchen and Shepherd’s Star.",
+        "expect": "Bring family or a neighbour if you like. Stay for a hot drink and mince pies afterwards.",
+        "who": "All ages welcome.",
+        "tags": [
+          "family",
+          "together",
+          "faith"
+        ],
+        "link": "https://www.richmondsoupkitchen.org/"
+      }
+    ]
+  },
+  {
+    "org": "The Real Junk Food Project Twickenham",
+    "url": "https://etnacentre.org/centre/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "richmond-upon-thames-etna-trjfp-cafe",
+        "name": "Pay-as-you-feel lunch café",
+        "venue": "Community Kitchen, ETNA Community Centre, 13 Rosslyn Road, Twickenham TW1 2AR",
+        "description": "Share a lunch made by volunteers from surplus food.",
+        "category": "food",
+        "start": "11:30",
+        "end": "13:30",
+        "rule": {
+          "days": [
+            1,
+            3,
+            5
+          ]
+        },
+        "join": "Come to the Community Kitchen. Everyone is welcome.",
+        "contact": "trjfp.twickenham@gmail.com",
+        "access": "ETNA describes the Community Kitchen as fully accessible. Contact the centre about your access needs.",
+        "link": "https://etnacentre.org/trjfp-cafe/",
+        "cost": "Pay what you feel.",
+        "booking": "drop",
+        "expect": "Sit indoors or outside, or take food away."
+      }
+    ]
+  },
+  {
+    "org": "ETNA Community Centre",
+    "url": "https://etnacentre.org/centre/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "richmond-upon-thames-etna-the-hub",
+        "name": "The Hub • games and refreshments",
+        "venue": "Community Kitchen, ETNA Community Centre, 13 Rosslyn Road, Twickenham TW1 2AR",
+        "description": "Stop for a hot drink, a snack or a board game. There’s free Wi-Fi and space to charge your phone.",
+        "category": "social",
+        "start": "15:30",
+        "end": "17:30",
+        "rule": {
+          "days": [
+            1,
+            4
+          ]
+        },
+        "join": "Drop in during opening hours.",
+        "contact": "020 8892 3676 • info@etnacentre.org",
+        "access": "ETNA describes the Community Kitchen as fully accessible. Contact the centre about your access needs.",
+        "link": "https://etnacentre.org/the-hub/",
+        "price": 0,
+        "booking": "drop",
+        "expect": "Come on your own or catch up with friends. You can sit indoors or out.",
+        "who": "Open to everyone.",
+        "tags": [
+          "alone",
+          "together"
+        ]
+      }
+    ]
+  },
+  {
+    "org": "space2grieve",
+    "url": "https://etnacentre.org/centre/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "richmond-upon-thames-etna-compassionate-cuppa",
+        "name": "Compassionate Cuppa",
+        "venue": "Community Kitchen, ETNA Community Centre, 13 Rosslyn Road, Twickenham TW1 2AR",
+        "description": "Meet others who have experienced bereavement at a monthly grief café.",
+        "category": "peer",
+        "start": "10:00",
+        "end": "11:30",
+        "rule": {
+          "days": [
+            2
+          ],
+          "nth": 3
+        },
+        "join": "Drop in at ETNA’s Community Kitchen.",
+        "contact": "07519 376363 • community@space2grieve.org.uk",
+        "access": "ETNA describes the Community Kitchen as fully accessible. Contact the centre about your access needs.",
+        "link": "https://etnacentre.org/compassionate-cuppa/",
+        "price": 0,
+        "booking": "drop",
+        "who": "Bereaved residents of Richmond upon Thames.",
+        "tags": [
+          "bereavement"
+        ]
+      }
+    ]
+  },
+  {
+    "org": "Richmond Mencap",
+    "url": "https://etnacentre.org/centre/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "richmond-upon-thames-etna-mencap-meeting-place",
+        "name": "The Meeting Place",
+        "venue": "Community Kitchen, ETNA Community Centre, 13 Rosslyn Road, Twickenham TW1 2AR",
+        "description": "A social club where people meet up to catch up, cook for one another or go to a local pub.",
+        "category": "social",
+        "start": "16:00",
+        "end": "20:00",
+        "rule": {
+          "days": [
+            3
+          ]
+        },
+        "join": "Ask Richmond Mencap about joining. Some meetings are at a pub, so check the venue first.",
+        "contact": "020 8744 1923 • office@richmondmencap.org.uk",
+        "access": "ETNA describes the Community Kitchen as fully accessible. Contact the centre about your access needs.",
+        "link": "https://etnacentre.org/mencap-meeting-place/",
+        "who": "People living independently in Richmond upon Thames."
+      }
+    ]
+  },
+  {
+    "org": "Connect to Work",
+    "url": "https://etnacentre.org/centre/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "richmond-upon-thames-etna-connect-to-work",
+        "name": "Connect to Work drop-in",
+        "venue": "Woolf Room, ETNA Community Centre, 13 Rosslyn Road, Twickenham TW1 2AR",
+        "description": "Get support with your CV, interview practice or a problem that makes it hard to keep working.",
+        "category": "skills",
+        "start": "12:00",
+        "end": "14:00",
+        "rule": {
+          "days": [
+            3
+          ],
+          "nth": [
+            1,
+            3
+          ]
+        },
+        "join": "ETNA lists a drop-in. Check the session with the centre before travelling.",
+        "contact": "ETNA reception 020 8892 3676",
+        "link": "https://etnacentre.org/connect-to-work/",
+        "price": 0,
+        "booking": "drop",
+        "who": "Richmond residents aged 18+ out of work or finding it hard to stay in work because of personal or health challenges.",
+        "access": "First floor. Ask ETNA about access.",
+        "expect": "Start with a short conversation. The adviser may arrange a longer appointment.",
+        "tags": [
+          "adults"
+        ]
+      }
+    ]
+  },
+  {
+    "org": "The People Hive",
+    "url": "https://etnacentre.org/centre/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "richmond-upon-thames-etna-the-people-hive",
+        "name": "Healthy and delicious cooking club",
+        "venue": "Community Kitchen, ETNA Community Centre, 13 Rosslyn Road, Twickenham TW1 2AR",
+        "description": "Spend two hours cooking with The People Hive in the community kitchen.",
+        "category": "food",
+        "start": "10:30",
+        "end": "12:30",
+        "rule": {
+          "days": [
+            2
+          ],
+          "nth": 4
+        },
+        "join": "Email the organiser about eligibility and booking.",
+        "contact": "kathleen.farren@thepeoplehive.org",
+        "access": "ETNA describes the Community Kitchen as fully accessible. Contact the centre about your access needs.",
+        "link": "https://etnacentre.org/the-people-hive/",
+        "booking": "book"
+      }
+    ]
+  },
+  {
+    "org": "Rutzler Pilates",
+    "url": "https://etnacentre.org/centre/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "richmond-upon-thames-etna-rutzler-pilates",
+        "name": "Rutzler Pilates",
+        "venue": "Turner Room, ETNA Community Centre, 13 Rosslyn Road, Twickenham TW1 2AR",
+        "description": "Work on strength in a Pilates class with individual guidance.",
+        "category": "move",
+        "start": "09:30",
+        "end": "10:30",
+        "rule": {
+          "days": [
+            1
+          ]
+        },
+        "join": "Contact the teacher to arrange a place. A second class runs from 10.30am to 11.30am.",
+        "contact": "rutzlerpilates@gmail.com",
+        "access": "ETNA describes the Turner Room as fully accessible. Contact the centre about your access needs.",
+        "link": "https://etnacentre.org/rutzler-pilates/"
+      }
+    ]
+  },
+  {
+    "org": "Age UK Richmond",
+    "url": "https://etnacentre.org/centre/",
+    "checked": "2026-12-18",
+    "contact": "020 8744 1965 • wellbeing@ageukrichmond.org.uk",
+    "cost": "Age UK Richmond advises that community activities carry a small charge.",
+    "booking": "book",
+    "join": "Book with Age UK Richmond before coming. Ask about membership.",
+    "events": [
+      {
+        "id": "richmond-upon-thames-etna-strength-training",
+        "name": "Strength training with Ash",
+        "venue": "Attenborough Hall, ETNA Community Centre, 13 Rosslyn Road, Twickenham TW1 2AR",
+        "description": "Exercise with weights in a group led by Ash.",
+        "category": "move",
+        "start": "13:30",
+        "end": "14:30",
+        "rule": {
+          "days": [
+            1
+          ]
+        },
+        "access": "ETNA describes the Attenborough Hall as fully accessible. Contact the centre about your access needs.",
+        "link": "https://etnacentre.org/strength-training/",
+        "tags": [
+          "older"
+        ]
+      },
+      {
+        "id": "richmond-upon-thames-etna-zumba-gold-age-uk",
+        "name": "Zumba Gold",
+        "venue": "Attenborough Hall, ETNA Community Centre, 13 Rosslyn Road, Twickenham TW1 2AR",
+        "description": "Try Latin-inspired dance exercise in a social group.",
+        "category": "move",
+        "start": "14:30",
+        "end": "15:30",
+        "rule": {
+          "days": [
+            2
+          ]
+        },
+        "access": "ETNA describes the Attenborough Hall as fully accessible. Contact the centre about your access needs.",
+        "link": "https://etnacentre.org/zumba-gold-age-uk/",
+        "tags": [
+          "older"
+        ],
+        "who": "Age UK members over 50."
+      },
+      {
+        "id": "richmond-upon-thames-etna-man-with-a-pan",
+        "name": "Man with a Pan",
+        "venue": "Community Kitchen, ETNA Community Centre, 13 Rosslyn Road, Twickenham TW1 2AR",
+        "description": "Prepare a meal and eat it together at this monthly cooking club.",
+        "category": "food",
+        "start": "12:00",
+        "end": "14:00",
+        "rule": {
+          "days": [
+            4
+          ],
+          "nth": 4
+        },
+        "access": "ETNA describes the Community Kitchen as fully accessible. Contact the centre about your access needs.",
+        "link": "https://etnacentre.org/man-with-a-pan/",
+        "tags": [
+          "men",
+          "older"
+        ],
+        "who": "Retired men over 55."
+      }
+    ]
+  },
+  {
+    "org": "Richmond u3a",
+    "url": "https://etnacentre.org/centre/",
+    "checked": "2026-12-18",
+    "contact": "ETNA reception 020 8892 3676",
+    "join": "Contact Richmond u3a to check membership, the room and whether there is space.",
+    "link": "https://etnacentre.org/university-third-age/",
+    "events": [
+      {
+        "id": "richmond-upon-thames-etna-u3a-history",
+        "name": "History behind the Headlines",
+        "venue": "ETNA Community Centre, 13 Rosslyn Road, Twickenham TW1 2AR",
+        "description": "Explore the history behind current news stories in a monthly group.",
+        "category": "learn",
+        "start": "14:30",
+        "end": "16:30",
+        "rule": {
+          "days": [
+            1
+          ],
+          "nth": 1
+        }
+      },
+      {
+        "id": "richmond-upon-thames-etna-u3a-scrabble",
+        "name": "Scrabble with Richmond u3a",
+        "venue": "Turner Room, ETNA Community Centre, 13 Rosslyn Road, Twickenham TW1 2AR",
+        "description": "Play Scrabble with other Richmond u3a members.",
+        "category": "games",
+        "start": "14:30",
+        "end": "16:30",
+        "rule": {
+          "days": [
+            1
+          ],
+          "nth": [
+            2,
+            4
+          ]
+        },
+        "access": "ETNA describes the Turner Room as fully accessible. Contact the centre about your access needs."
+      },
+      {
+        "id": "richmond-upon-thames-etna-u3a-future",
+        "name": "Tomorrow’s World",
+        "venue": "Turner Room, ETNA Community Centre, 13 Rosslyn Road, Twickenham TW1 2AR",
+        "description": "Join Richmond u3a for their monthly Tomorrow’s World group.",
+        "category": "learn",
+        "start": "14:30",
+        "end": "16:30",
+        "rule": {
+          "days": [
+            1
+          ],
+          "nth": 3
+        },
+        "access": "ETNA describes the Turner Room as fully accessible. Contact the centre about your access needs."
+      },
+      {
+        "id": "richmond-upon-thames-etna-u3a-politics",
+        "name": "Politics and current affairs",
+        "venue": "Turner Room, ETNA Community Centre, 13 Rosslyn Road, Twickenham TW1 2AR",
+        "description": "Discuss politics and the week’s news with a Richmond u3a group.",
+        "category": "learn",
+        "start": "10:00",
+        "end": "12:30",
+        "rule": {
+          "days": [
+            2
+          ]
+        },
+        "access": "ETNA describes the Turner Room as fully accessible. Contact the centre about your access needs."
+      },
+      {
+        "id": "richmond-upon-thames-etna-u3a-drama",
+        "name": "Drama with Richmond u3a",
+        "venue": "Turner Room, ETNA Community Centre, 13 Rosslyn Road, Twickenham TW1 2AR",
+        "description": "Spend Wednesday afternoon with the Richmond u3a drama group.",
+        "category": "art",
+        "start": "14:00",
+        "end": "16:00",
+        "rule": {
+          "days": [
+            3
+          ]
+        },
+        "access": "ETNA describes the Turner Room as fully accessible. Contact the centre about your access needs."
+      }
+    ]
+  },
+  {
+    "org": "ETNA Community Centre (host)",
+    "url": "https://etnacentre.org/centre/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "richmond-upon-thames-etna-table-tennis",
+        "name": "Social table tennis for over-50s",
+        "venue": "Attenborough Hall, ETNA Community Centre, 13 Rosslyn Road, Twickenham TW1 2AR",
+        "description": "Play table tennis with other local people and take a break for refreshments.",
+        "category": "move",
+        "start": "15:30",
+        "end": "18:30",
+        "rule": {
+          "days": [
+            4
+          ]
+        },
+        "join": "Contact the organiser before going.",
+        "contact": "020 3662 8206",
+        "access": "ETNA describes the Attenborough Hall as fully accessible. Contact the centre about your access needs.",
+        "link": "https://etnacentre.org/table-tennis/",
+        "who": "People over 50.",
+        "tags": [
+          "older"
+        ]
+      },
+      {
+        "id": "richmond-upon-thames-etna-table-tennis-beginners",
+        "name": "Beginner table tennis for over-55s",
+        "venue": "Attenborough Hall, ETNA Community Centre, 13 Rosslyn Road, Twickenham TW1 2AR",
+        "description": "Learn table tennis with a coach. Refreshments are provided.",
+        "category": "move",
+        "start": "13:30",
+        "end": "15:30",
+        "rule": {
+          "days": [
+            4
+          ]
+        },
+        "join": "Email the coach to arrange a place.",
+        "contact": "manon75001@gmail.com",
+        "access": "ETNA describes the Attenborough Hall as fully accessible. Contact the centre about your access needs.",
+        "link": "https://etnacentre.org/table-tennis-beginners/",
+        "price": 5,
+        "who": "Beginners over 55.",
+        "tags": [
+          "older",
+          "beginner"
+        ]
+      },
+      {
+        "id": "richmond-upon-thames-etna-duplicate-bridge",
+        "name": "Duplicate bridge",
+        "venue": "Community Kitchen, ETNA Community Centre, 13 Rosslyn Road, Twickenham TW1 2AR",
+        "description": "Play a few hours of friendly competitive bridge without joining a club.",
+        "category": "games",
+        "start": "19:30",
+        "end": "22:30",
+        "rule": {
+          "days": [
+            2
+          ]
+        },
+        "join": "Contact the organiser before going.",
+        "contact": "020 8894 6786",
+        "access": "ETNA describes the Community Kitchen as fully accessible. Contact the centre about your access needs.",
+        "link": "https://etnacentre.org/duplicate-bridge/",
+        "expect": "Arrange a partner beforehand or ask the organiser whether another player needs one.",
+        "cost": "A small fee includes tea, coffee and biscuits."
+      }
+    ]
+  },
+  {
+    "org": "Yoga Flow",
+    "url": "https://etnacentre.org/centre/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "richmond-upon-thames-etna-yoga-flow",
+        "name": "Yoga Flow with Karen",
+        "venue": "Attenborough Hall, ETNA Community Centre, 13 Rosslyn Road, Twickenham TW1 2AR",
+        "description": "Explore flowing yoga movements and breathing.",
+        "category": "move",
+        "start": "18:00",
+        "end": "19:00",
+        "rule": {
+          "days": [
+            1
+          ]
+        },
+        "join": "Contact the organiser before going.",
+        "contact": "07984 850466",
+        "access": "ETNA describes the Attenborough Hall as fully accessible. Contact the centre about your access needs.",
+        "link": "https://etnacentre.org/yoga-flow/",
+        "expect": "Start with a gentle warm-up and finish with time to relax."
+      }
+    ]
+  },
+  {
+    "org": "Richard Chipping",
+    "url": "https://etnacentre.org/centre/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "richmond-upon-thames-etna-tai-chi-chuan",
+        "name": "Tai Chi Chuan",
+        "venue": "Attenborough Hall, ETNA Community Centre, 13 Rosslyn Road, Twickenham TW1 2AR",
+        "description": "Join a mixed-level group for tai chi practice.",
+        "category": "move",
+        "start": "19:30",
+        "end": "21:00",
+        "rule": {
+          "days": [
+            1
+          ]
+        },
+        "join": "Contact the organiser before going.",
+        "contact": "07513 273104",
+        "access": "ETNA describes the Attenborough Hall as fully accessible. Contact the centre about your access needs.",
+        "link": "https://etnacentre.org/tai-chi-chuan/",
+        "expect": "Start with warm-up movements, followed by qigong and a Yang-style tai chi sequence."
+      }
+    ]
+  },
+  {
+    "org": "Flamenco with Yarenis",
+    "url": "https://etnacentre.org/centre/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "richmond-upon-thames-etna-flamenco",
+        "name": "Flamenco for children",
+        "venue": "Attenborough Hall, ETNA Community Centre, 13 Rosslyn Road, Twickenham TW1 2AR",
+        "description": "Learn the first steps of flamenco dance with Yarenis.",
+        "category": "move",
+        "start": "16:05",
+        "end": "16:50",
+        "rule": {
+          "days": [
+            2
+          ]
+        },
+        "join": "Contact the organiser before going.",
+        "contact": "07743 174307",
+        "access": "ETNA describes the Attenborough Hall as fully accessible. Contact the centre about your access needs.",
+        "link": "https://etnacentre.org/flamenco/",
+        "who": "Girls aged 5 to 9.",
+        "tags": [
+          "children",
+          "beginner"
+        ]
+      }
+    ]
+  },
+  {
+    "org": "PRATTS",
+    "url": "https://etnacentre.org/centre/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "richmond-upon-thames-etna-pratts-life-art-group",
+        "name": "Life drawing with PRATTS",
+        "venue": "Attenborough Hall, ETNA Community Centre, 13 Rosslyn Road, Twickenham TW1 2AR",
+        "description": "Draw or paint a professional life model in a group without a tutor.",
+        "category": "art",
+        "start": "19:00",
+        "end": "21:30",
+        "rule": {
+          "days": [
+            2
+          ]
+        },
+        "join": "Contact the organiser before going.",
+        "contact": "07986 821448",
+        "access": "ETNA describes the Attenborough Hall as fully accessible. Contact the centre about your access needs.",
+        "link": "https://etnacentre.org/pratts-life-art-group/",
+        "who": "Over 18s, all levels of experience.",
+        "cost": "£10 for each of your first three sessions, then £15 a session. Subscriptions are available.",
+        "tags": [
+          "adults",
+          "beginner"
+        ]
+      }
+    ]
+  },
+  {
+    "org": "Just Enjoy Yoga",
+    "url": "https://etnacentre.org/centre/",
+    "checked": "2026-12-18",
+    "contact": "caroline@justenjoyyoga.com",
+    "venue": "Attenborough Hall, ETNA Community Centre, 13 Rosslyn Road, Twickenham TW1 2AR",
+    "access": "ETNA describes the Attenborough Hall as fully accessible. Contact the centre about your access needs.",
+    "category": "move",
+    "events": [
+      {
+        "id": "richmond-upon-thames-etna-chair-yoga",
+        "name": "Chair yoga with Caroline",
+        "description": "Try chair-based yoga with a focus on flexibility and balance.",
+        "start": "16:30",
+        "end": "17:15",
+        "rule": {
+          "days": [
+            3
+          ]
+        },
+        "join": "Contact the organiser before going.",
+        "link": "https://etnacentre.org/chair-yoga/"
+      },
+      {
+        "id": "richmond-upon-thames-etna-just-enjoy-yoga",
+        "name": "Just Enjoy Yoga",
+        "description": "Take time out for a midweek flow yoga class with Caroline.",
+        "start": "18:30",
+        "end": "20:00",
+        "rule": {
+          "days": [
+            3
+          ]
+        },
+        "join": "Contact Caroline to book a place.",
+        "link": "https://etnacentre.org/just-enjoy-yoga/",
+        "booking": "book"
+      }
+    ]
+  },
+  {
+    "org": "Richmond Samatha",
+    "url": "https://etnacentre.org/centre/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "richmond-upon-thames-etna-samatha-meditation",
+        "name": "Samatha meditation for beginners",
+        "venue": "Johnson Room, ETNA Community Centre, 13 Rosslyn Road, Twickenham TW1 2AR",
+        "description": "Explore a breathing meditation practice with Buddhist roots. Everyone is welcome.",
+        "category": "wellbeing",
+        "start": "20:00",
+        "end": "21:00",
+        "rule": {
+          "days": [
+            4
+          ]
+        },
+        "join": "Email to register.",
+        "contact": "richmondsamathabeginners@gmail.com",
+        "link": "https://etnacentre.org/samatha-meditation/",
+        "price": 0,
+        "cost": "Optional cash donations towards room hire.",
+        "booking": "book",
+        "tags": [
+          "beginner"
+        ],
+        "access": "First floor. Contact ETNA for access details."
+      }
+    ]
+  },
+  {
+    "org": "Willow and Wild Yoga",
+    "url": "https://etnacentre.org/centre/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "richmond-upon-thames-etna-mindful-yoga-with-dawn",
+        "name": "Mindful Flow Fridays",
+        "venue": "Turner Room, ETNA Community Centre, 13 Rosslyn Road, Twickenham TW1 2AR",
+        "description": "Start Friday with yoga, meditation and breathing exercises. Beginners are welcome.",
+        "category": "move",
+        "start": "09:45",
+        "end": "10:45",
+        "rule": {
+          "days": [
+            5
+          ]
+        },
+        "join": "Contact the organiser before going.",
+        "contact": "willowandwildyoga@outlook.com",
+        "access": "ETNA describes the Turner Room as fully accessible. Contact the centre about your access needs.",
+        "link": "https://etnacentre.org/mindful-yoga-with-dawn/",
+        "cost": "Ask about single sessions and concession prices.",
+        "tags": [
+          "beginner"
+        ]
+      }
+    ]
+  },
+  {
+    "org": "After Hours Writers",
+    "url": "https://etnacentre.org/centre/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "richmond-upon-thames-etna-after-hours-writers",
+        "name": "After Hours Writers",
+        "venue": "Pope Room, ETNA Community Centre, 13 Rosslyn Road, Twickenham TW1 2AR",
+        "description": "Write alongside others in a calm space using prompts and themes.",
+        "category": "art",
+        "start": "18:00",
+        "end": "19:00",
+        "rule": {
+          "days": [
+            5
+          ],
+          "nth": [
+            1,
+            3
+          ]
+        },
+        "join": "Use the link on ETNA’s group page to register and book.",
+        "contact": "ETNA reception 020 8892 3676",
+        "link": "https://etnacentre.org/after-hours-writers/",
+        "price": 0,
+        "cost": "Donations welcome.",
+        "booking": "book",
+        "who": "Adults.",
+        "tags": [
+          "adults"
+        ]
+      }
+    ]
+  },
+  {
+    "org": "MamaHugz Yoga",
+    "url": "https://etnacentre.org/centre/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "richmond-upon-thames-etna-pregnancy-yoga",
+        "name": "Pregnancy yoga",
+        "venue": "Turner Room, ETNA Community Centre, 13 Rosslyn Road, Twickenham TW1 2AR",
+        "description": "Try a Sunday morning pregnancy yoga class with Triona.",
+        "category": "move",
+        "start": "09:00",
+        "end": "10:00",
+        "rule": {
+          "days": [
+            7
+          ]
+        },
+        "join": "Contact the teacher to book.",
+        "contact": "triona@mamahugzyoga.co.uk",
+        "access": "ETNA describes the Turner Room as fully accessible. Contact the centre about your access needs.",
+        "link": "https://etnacentre.org/pregnancy-yoga/",
+        "booking": "book",
+        "who": "For people who are pregnant."
+      }
+    ]
+  },
+  {
+    "org": "Alcoholics Anonymous",
+    "url": "https://etnacentre.org/centre/",
+    "checked": "2026-12-18",
+    "contact": "ETNA reception 020 8892 3676",
+    "join": "Check the meeting details with the organiser before attending.",
+    "tags": [
+      "recovery"
+    ],
+    "link": "https://etnacentre.org/self-help/",
+    "category": "peer",
+    "events": [
+      {
+        "id": "richmond-upon-thames-etna-aa-monday",
+        "name": "Alcoholics Anonymous",
+        "venue": "Turner Room, ETNA Community Centre, 13 Rosslyn Road, Twickenham TW1 2AR",
+        "description": "Meet with others for support around recovery from alcohol use.",
+        "start": "20:00",
+        "end": "21:15",
+        "rule": {
+          "days": [
+            1
+          ]
+        },
+        "access": "Ground floor. Contact ETNA about access."
+      },
+      {
+        "id": "richmond-upon-thames-etna-aa-step",
+        "name": "Alcoholics Anonymous step meeting",
+        "venue": "Garrick Room, ETNA Community Centre, 13 Rosslyn Road, Twickenham TW1 2AR",
+        "description": "Meet with others for support around recovery from alcohol use.",
+        "start": "17:00",
+        "end": "18:00",
+        "rule": {
+          "days": [
+            6
+          ]
+        },
+        "access": "Lower ground floor. Contact ETNA about access."
+      }
+    ]
+  },
+  {
+    "org": "Al-Anon Family Groups",
+    "url": "https://etnacentre.org/centre/",
+    "checked": "2026-12-18",
+    "contact": "ETNA reception 020 8892 3676",
+    "venue": "Johnson Room, ETNA Community Centre, 13 Rosslyn Road, Twickenham TW1 2AR",
+    "access": "First floor. Contact ETNA about access.",
+    "join": "Check the meeting details with the organiser before attending.",
+    "who": "Relatives and friends affected by someone else’s drinking. Newcomers are welcome.",
+    "tags": [
+      "recovery"
+    ],
+    "link": "https://etnacentre.org/self-help/",
+    "category": "peer",
+    "events": [
+      {
+        "id": "richmond-upon-thames-etna-alanon-morning",
+        "name": "Al-Anon morning group",
+        "description": "Share experiences with people affected by a friend or relative’s drinking.",
+        "start": "10:00",
+        "end": "11:15",
+        "rule": {
+          "days": [
+            3
+          ]
+        }
+      },
+      {
+        "id": "richmond-upon-thames-etna-alanon-evening",
+        "name": "Al-Anon evening group",
+        "description": "Share experiences with people affected by a friend or relative’s drinking.",
+        "start": "19:45",
+        "end": "21:00",
+        "rule": {
+          "days": [
+            5
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "org": "Richmond Health Walks",
+    "url": "https://www.richmond.gov.uk/health_walks",
+    "checked": "2026-12-18",
+    "resourceId": "richmond-upon-thames-discovered-f4c233d4eb6d",
+    "contact": "parks@richmond.gov.uk",
+    "price": 0,
+    "booking": "drop",
+    "access": "Assistance dogs only. Some paths may be uneven. The council advises against taking pushchairs or wheelchairs.",
+    "join": "Meet the walk leader 10 minutes early. Walks take a break on public holidays.",
+    "expect": "On your first visit you’ll fill in a short health questionnaire. Wear comfortable, sturdy shoes and bring water.",
+    "link": "https://www.richmond.gov.uk/media/27434/health_walks_timetable.pdf",
+    "category": "walk",
+    "events": [
+      {
+        "id": "richmond-upon-thames-health-walk-gentle",
+        "name": "Richmond riverside short walk",
+        "venue": "Concourse in front of Richmond railway station, Richmond",
+        "description": "Take a gentle half-hour walk to Tide Tables Café by the river.",
+        "start": "11:00",
+        "end": "11:30",
+        "rule": {
+          "days": [
+            1
+          ]
+        },
+        "who": "Open to all ages.",
+        "tags": [
+          "beginner"
+        ]
+      },
+      {
+        "id": "richmond-upon-thames-health-walk-park",
+        "name": "Richmond Park to Pembroke Lodge",
+        "venue": "On the grass inside Richmond Gate, Richmond Hill, Richmond Park TW10 5HU",
+        "description": "Allow 60 to 70 minutes for this intermediate to advanced walk. It finishes at Pembroke Lodge.",
+        "start": "10:30",
+        "rule": {
+          "days": [
+            2
+          ]
+        },
+        "who": "Open to all ages. For experienced walkers."
+      },
+      {
+        "id": "richmond-upon-thames-health-walk-ham",
+        "name": "Ham group walk",
+        "venue": "Tesco Express, Ashburnham Road, Ham TW10 7NR",
+        "description": "Walk for 40 to 60 minutes, with a shorter option of around half an hour.",
+        "start": "10:30",
+        "rule": {
+          "days": [
+            3
+          ]
+        },
+        "who": "Open to all ages."
+      },
+      {
+        "id": "richmond-upon-thames-health-walk-mortlake",
+        "name": "Mortlake riverside walk",
+        "venue": "Outside the Ship Inn, Ship Lane, Mortlake SW14 7QR",
+        "description": "Follow a flat route along the river for around 50 to 60 minutes.",
+        "start": "10:30",
+        "rule": {
+          "days": [
+            4
+          ]
+        },
+        "who": "Open to all ages."
+      },
+      {
+        "id": "richmond-upon-thames-health-walk-bushy-friday",
+        "name": "Friday walk in Bushy Park",
+        "venue": "Laurel Road Gate, Bushy Park TW12 1JH",
+        "description": "Choose between two walking groups including a beginner option. Allow 55 to 70 minutes and finish at Hampton Hill Gate.",
+        "start": "10:30",
+        "rule": {
+          "days": [
+            5
+          ]
+        },
+        "who": "Open to all ages.",
+        "tags": [
+          "beginner"
+        ]
+      },
+      {
+        "id": "richmond-upon-thames-health-walk-bushy-sunday",
+        "name": "Sunday walk from the Pheasantry",
+        "venue": "Pheasantry car park, Bushy Park TW11 0EW",
+        "description": "Take one of several routes from Bushy Park for around 50 to 60 minutes.",
+        "start": "10:15",
+        "rule": {
+          "days": [
+            7
+          ]
+        },
+        "who": "Open to all ages."
+      },
+      {
+        "id": "richmond-upon-thames-health-walk-towpath",
+        "name": "Thames towpath from Richmond",
+        "venue": "White Cross Hotel, Water Lane, Richmond TW9 1TH",
+        "description": "A challenging one-way walk of 60 to 90 minutes. Ask the leader whether it finishes in Kingston or Mortlake.",
+        "start": "10:30",
+        "rule": {
+          "days": [
+            1
+          ],
+          "nth": 1
+        },
+        "who": "Open to all ages. For experienced walkers."
+      },
+      {
+        "id": "richmond-upon-thames-health-walk-ham-park",
+        "name": "Ham to Pembroke Lodge",
+        "venue": "Tesco Express, Ashburnham Road, Ham TW10 7NR",
+        "description": "Walk through Ham and Richmond Park on a challenging one-way route to Pembroke Lodge.",
+        "start": "10:30",
+        "end": "12:00",
+        "rule": {
+          "days": [
+            1
+          ],
+          "nth": 2
+        },
+        "who": "Open to all ages. For experienced walkers."
+      },
+      {
+        "id": "richmond-upon-thames-health-walk-bushy-long",
+        "name": "Bushy Park to Hampton Court or East Molesey",
+        "venue": "Laurel Road Gate, Bushy Park TW12 1JH",
+        "description": "Walk for 60 to 90 minutes on a one-way route. Ask the leader which finish point the group will use.",
+        "start": "10:30",
+        "rule": {
+          "days": [
+            1
+          ],
+          "nth": 3
+        },
+        "who": "Open to all ages. For experienced walkers."
+      },
+      {
+        "id": "richmond-upon-thames-health-walk-crane",
+        "name": "Crane Park nature reserve walk",
+        "venue": "North-west corner of Twickenham Green TW2 5QA",
+        "description": "Follow the River Crane through the park and a nature reserve on a challenging 90-minute walk.",
+        "start": "10:30",
+        "end": "12:00",
+        "rule": {
+          "days": [
+            1
+          ],
+          "nth": 4
+        },
+        "who": "Open to all ages. For experienced walkers."
+      }
+    ]
+  },
+  {
+    "org": "Richmond Soup Kitchen",
+    "url": "https://www.richmondsoupkitchen.org/",
+    "checked": "2026-12-18",
+    "venue": "Front car park, St John the Divine, Kew Road, Richmond TW9 2NA",
+    "price": 0,
+    "booking": "drop",
+    "expect": "Volunteers serve takeaway food from the car park. The menu changes weekly and you do not need to explain your circumstances.",
+    "notes": "Check the winter timetable for holiday changes.",
+    "who": "Anyone who needs food.",
+    "tags": [
+      "no-referral"
+    ],
+    "category": "food",
+    "events": [
+      {
+        "id": "richmond-upon-thames-soup-kitchen-winter-evening",
+        "name": "Richmond Soup Kitchen • evening takeaway",
+        "description": "Pick up a free hot takeaway meal near Richmond station on Wednesday or Thursday evening.",
+        "start": "17:00",
+        "end": "18:00",
+        "rule": {
+          "days": [
+            3,
+            4
+          ],
+          "from": "2026-11-11",
+          "until": "2027-04-29"
+        }
+      },
+      {
+        "id": "richmond-upon-thames-soup-kitchen-winter-morning",
+        "name": "Richmond Soup Kitchen • morning takeaway",
+        "description": "Collect hot food from local volunteers on Saturday morning during the winter.",
+        "start": "09:00",
+        "end": "10:00",
+        "rule": {
+          "days": [
+            6
+          ],
+          "from": "2026-11-11",
+          "until": "2027-04-29"
+        }
+      }
+    ]
+  }
+]

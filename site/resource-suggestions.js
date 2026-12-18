@@ -2,7 +2,7 @@
 (()=>{'use strict';
  const dialog=document.getElementById('resource-suggestion-dialog'),form=document.getElementById('resource-suggestion-form'),status=document.getElementById('resource-suggestion-status'),success=document.getElementById('resource-suggestion-success'),send=document.getElementById('resource-suggestion-send'),area=document.getElementById('resource-suggestion-area');
  if(!dialog||!form)return;
- for(const [id,label] of Object.entries(window.CNWLNavigatorCore.AREAS))area.append(new Option(id==='wider-support'?'National / UK or England-wide':label,id));
+ for(const [id,label] of Object.entries(window.CNWLNavigatorCore.AREAS))area.append(new Option(id==='wider-support' && !document.getElementById('suggest-kind')?'National / UK or England-wide':label,id));
  let opener=null,busy=false;
  for(const button of document.querySelectorAll('[data-suggest-resource]')){
   button.disabled=false;
@@ -24,6 +24,12 @@
  form.addEventListener('submit',async event=>{
   event.preventDefault();if(busy||!form.reportValidity())return;
   const body={name:form.elements.resourceName.value.trim(),website:form.elements.resourceWebsite.value.trim(),description:form.elements.resourceDescription.value.trim(),area:area.value,websiteTrap:form.elements.websiteTrap.value,agreed:form.elements.publicDetails.checked};
+  const kind=document.getElementById('suggest-kind');
+  if(kind){
+    const date=document.getElementById('event-report-date').value;
+    const prefix='[Event: '+kind.value+'] '+(date?date+' ':'');
+    body.name=prefix+body.name.slice(0,120-prefix.length);
+  }
   const core=window.CNWLNavigatorCore;
   if(core.sensitiveInput(body.name+' '+body.description)){status.textContent=errors.personal_information;status.focus();return;}
   busy=true;send.disabled=true;send.textContent='Sending suggestion…';form.setAttribute('aria-busy','true');status.textContent='Saving your suggestion and sorting it for review…';

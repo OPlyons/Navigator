@@ -1,0 +1,1074 @@
+[
+  {
+    "org": "Irish Cultural Centre",
+    "url": "https://irishculturalcentre.co.uk/community/",
+    "checked": "2026-12-18",
+    "venue": "Irish Cultural Centre, 5 Black’s Road, Hammersmith W6 9DT",
+    "events": [
+      {
+        "id": "hammersmith-fulham-icc-walk",
+        "name": "Riverside wellbeing walk",
+        "contact": "020 8563 8232",
+        "start": "12:00",
+        "end": "13:00",
+        "category": "walk",
+        "description": "Meet at the centre for a volunteer-led walk along the river.",
+        "rule": {
+          "days": [
+            5
+          ]
+        },
+        "price": 0,
+        "join": "Call before setting out to make sure the walk is going ahead.",
+        "expect": "The group returns to the centre for tea and coffee."
+      },
+      {
+        "id": "hammersmith-fulham-icc-songs",
+        "name": "Singing and reminiscing",
+        "contact": "020 8563 8232",
+        "start": "13:00",
+        "end": "15:00",
+        "category": "music",
+        "description": "Share a memory and sing some familiar songs.",
+        "rule": {
+          "days": [
+            2
+          ]
+        },
+        "price": 0,
+        "booking": "drop"
+      },
+      {
+        "id": "hammersmith-fulham-icc-knit",
+        "name": "Knit and sit",
+        "contact": "020 8563 8232",
+        "start": "13:00",
+        "end": "15:00",
+        "category": "art",
+        "description": "Bring your knitting or crochet and swap tips over tea.",
+        "rule": {
+          "days": [
+            2
+          ]
+        },
+        "price": 0,
+        "who": "Everyone is welcome."
+      },
+      {
+        "id": "hammersmith-fulham-icc-yoga",
+        "name": "Yoga Flow",
+        "contact": "020 8563 8232",
+        "start": "10:00",
+        "end": "11:00",
+        "category": "move",
+        "description": "Join a guided morning yoga session with a chair option.",
+        "rule": {
+          "days": [
+            2
+          ]
+        },
+        "price": 5,
+        "cost": "£3 concession.",
+        "who": "All ages and levels.",
+        "tags": [
+          "beginner"
+        ],
+        "expect": "Wear comfortable clothes. Bring a mat if you have one or use one provided. Stay for tea or coffee afterwards."
+      },
+      {
+        "id": "hammersmith-fulham-icc-poetry",
+        "name": "Poetry, reading and reminiscing",
+        "contact": "020 8563 8232",
+        "start": "10:30",
+        "end": "12:30",
+        "category": "books",
+        "description": "Read a favourite piece, write something new or talk about a memory.",
+        "rule": {
+          "days": [
+            2
+          ]
+        },
+        "price": 0,
+        "expect": "Tea and biscuits are provided."
+      },
+      {
+        "id": "hammersmith-fulham-icc-get-moving",
+        "name": "Get moving",
+        "contact": "020 8563 8232",
+        "start": "13:00",
+        "category": "move",
+        "description": "Work on strength and mobility with the group.",
+        "rule": {
+          "days": [
+            1
+          ]
+        },
+        "price": 3,
+        "expect": "Stay for a cup of tea or coffee afterwards."
+      },
+      {
+        "id": "hammersmith-fulham-icc-dance",
+        "name": "Monthly tea dance",
+        "contact": "020 8563 8232",
+        "start": "13:00",
+        "end": "16:00",
+        "category": "music",
+        "description": "Dance to a live band in the afternoon.",
+        "rule": {
+          "days": [
+            4
+          ],
+          "nth": 3
+        },
+        "price": 8,
+        "expect": "The centre serves tea, coffee and cake."
+      },
+      {
+        "id": "hammersmith-fulham-icc-cards",
+        "name": "Card club",
+        "contact": "community@irishculturalcentre.co.uk",
+        "start": "12:00",
+        "end": "14:00",
+        "category": "games",
+        "description": "Try the Irish game 25s or play other card games in the foyer.",
+        "rule": {
+          "days": [
+            5
+          ]
+        },
+        "price": 0
+      },
+      {
+        "id": "hammersmith-fulham-icc-trad",
+        "name": "Friday traditional Irish music session",
+        "contact": "020 8563 8232",
+        "start": "17:30",
+        "end": "20:00",
+        "category": "music",
+        "description": "Listen to live traditional Irish music or join the musicians.",
+        "rule": {
+          "days": [
+            5
+          ]
+        },
+        "price": 0,
+        "who": "Open to the public, including children.",
+        "tags": [
+          "observe",
+          "family",
+          "children"
+        ],
+        "expect": "You can listen, sing or bring an instrument to play along."
+      }
+    ]
+  },
+  {
+    "org": "Irish Cultural Centre",
+    "url": "https://irishculturalcentre.co.uk/event/uk-preiview-spilt-milk-followed-by-qa-with-director-brian-durnin/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "hammersmith-fulham-film-spilt-milk",
+        "name": "Spilt Milk screening and director Q&A",
+        "venue": "Irish Cultural Centre, 5 Black’s Road, Hammersmith W6 9DT",
+        "contact": "020 8563 8232",
+        "start": "20:00",
+        "category": "culture",
+        "description": "See a preview of the film and hear from director Brian Durnin.",
+        "dates": [
+          "2027-01-06"
+        ],
+        "price": 12,
+        "cost": "Tickets at £12 and £10.",
+        "booking": "book",
+        "expect": "Doors open at 7.30pm."
+      }
+    ]
+  },
+  {
+    "org": "Irish Cultural Centre",
+    "url": "https://irishculturalcentre.co.uk/event/the-boy-with-the-knapsack/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "hammersmith-fulham-book-dubs",
+        "name": "The Boy with the Knapsack",
+        "venue": "Irish Cultural Centre, 5 Black’s Road, Hammersmith W6 9DT",
+        "contact": "020 8563 8232",
+        "start": "20:00",
+        "category": "books",
+        "description": "Hear Lord Alf Dubs discuss his memoir and his experience of arriving in Britain as a child refugee.",
+        "dates": [
+          "2027-01-08"
+        ],
+        "price": 10,
+        "cost": "£10 entry or £32.50 with a pre-ordered book.",
+        "booking": "book",
+        "expect": "Doors open at 7.30pm."
+      }
+    ]
+  },
+  {
+    "org": "Irish Cultural Centre",
+    "url": "https://irishculturalcentre.co.uk/event/freddie-white/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "hammersmith-fulham-freddie-white",
+        "name": "Freddie White in concert",
+        "venue": "Irish Cultural Centre, 5 Black’s Road, Hammersmith W6 9DT",
+        "contact": "020 8563 8232",
+        "start": "20:00",
+        "category": "music",
+        "description": "Listen to a live performance by the Irish singer-songwriter and guitarist.",
+        "dates": [
+          "2027-01-09"
+        ],
+        "price": 20,
+        "cost": "Tickets at £20 and £18.",
+        "booking": "book",
+        "expect": "Doors open at 7.30pm."
+      }
+    ]
+  },
+  {
+    "org": "Irish Cultural Centre",
+    "url": "https://irishculturalcentre.co.uk/event/mnatra-meditation-course/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "hammersmith-fulham-mnatra",
+        "name": "Mnátra meditation course",
+        "venue": "Irish Cultural Centre, 5 Black’s Road, Hammersmith W6 9DT",
+        "contact": "020 8563 8232",
+        "start": "18:55",
+        "end": "20:15",
+        "category": "wellbeing",
+        "description": "Explore meditation using Irish words and sounds in a small group.",
+        "dates": [
+          "2027-01-07",
+          "2027-01-14",
+          "2027-01-21",
+          "2027-01-28",
+          "2027-02-04"
+        ],
+        "price": 95,
+        "cost": "For the full five-week course.",
+        "booking": "book",
+        "join": "Book the whole course before the first class on 7 January. Later dates are for participants already enrolled.",
+        "tags": [
+          "beginner"
+        ],
+        "expect": "Doors open at 6.45pm. Please arrive by 6.55pm."
+      }
+    ]
+  },
+  {
+    "org": "Narcotics Anonymous",
+    "url": "https://groveneighbours.org.uk/narcotics-anonymous/",
+    "checked": "2026-12-18",
+    "contact": "020 8741 3321",
+    "venue": "Grove Neighbourhood Centre, 7 Bradmore Park Road, Hammersmith W6 0DT",
+    "tags": [
+      "recovery"
+    ],
+    "category": "peer",
+    "events": [
+      {
+        "id": "hammersmith-fulham-na-tue",
+        "name": "Narcotics Anonymous",
+        "start": "18:30",
+        "end": "19:45",
+        "description": "A Tuesday peer group where people support one another in recovery from drug use.",
+        "rule": {
+          "days": [
+            2
+          ]
+        }
+      },
+      {
+        "id": "hammersmith-fulham-na-fri",
+        "name": "Narcotics Anonymous",
+        "start": "19:30",
+        "end": "21:00",
+        "description": "Meet others on Friday evenings to share experiences of recovery from drug use.",
+        "rule": {
+          "days": [
+            5
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "org": "Gamblers Anonymous",
+    "url": "https://groveneighbours.org.uk/gamblers-anonymous/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "hammersmith-fulham-gamblers",
+        "name": "Gamblers Anonymous",
+        "venue": "Grove Neighbourhood Centre, 7 Bradmore Park Road, Hammersmith W6 0DT",
+        "contact": "020 8741 3321",
+        "start": "19:00",
+        "end": "20:30",
+        "category": "peer",
+        "description": "Peer support for people who want to change their gambling.",
+        "rule": {
+          "days": [
+            3
+          ]
+        },
+        "tags": [
+          "recovery"
+        ]
+      }
+    ]
+  },
+  {
+    "org": "Alcoholics Anonymous",
+    "url": "https://groveneighbours.org.uk/alcoholics-anonymous/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "hammersmith-fulham-aa",
+        "name": "Alcoholics Anonymous",
+        "venue": "Grove Neighbourhood Centre, 7 Bradmore Park Road, Hammersmith W6 0DT",
+        "contact": "020 8741 3321",
+        "start": "08:00",
+        "end": "09:00",
+        "category": "peer",
+        "description": "Share experiences and support one another to stay sober.",
+        "rule": {
+          "days": [
+            2
+          ]
+        },
+        "tags": [
+          "recovery"
+        ],
+        "price": 0,
+        "who": "For people who want to stop drinking.",
+        "cost": "No membership fee. Members can contribute voluntarily."
+      }
+    ]
+  },
+  {
+    "org": "Grove Neighbourhood Centre",
+    "url": "https://groveneighbours.org.uk/monday-evening-yoga-7-9pm/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "hammersmith-fulham-mindful-yoga",
+        "name": "Monday evening yoga",
+        "venue": "Grove Neighbourhood Centre, 7 Bradmore Park Road, Hammersmith W6 0DT",
+        "contact": "nina@wigart.com",
+        "start": "19:00",
+        "end": "21:00",
+        "category": "move",
+        "description": "Take time to explore slow movement and body awareness in a small class.",
+        "rule": {
+          "days": [
+            1
+          ]
+        },
+        "who": "All ability levels.",
+        "tags": [
+          "beginner"
+        ],
+        "join": "Contact Caroline about joining the class.",
+        "expect": "The group usually has five to eight people."
+      }
+    ]
+  },
+  {
+    "org": "The Friends of the Walled Garden",
+    "url": "https://www.ravenscourtwalledgarden.com/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "hammersmith-fulham-ravenscourt-garden",
+        "name": "Volunteer gardening at Ravenscourt Park",
+        "venue": "Walled Garden, Ravenscourt Park, Paddenswick Road, London W6 0UA",
+        "start": "10:30",
+        "end": "12:30",
+        "category": "garden",
+        "description": "Help look after the scented garden in the north-east corner of the park.",
+        "dates": [
+          "2027-02-06"
+        ],
+        "expect": "People can show you what to do. Bring gloves and gardening tools if you have them.",
+        "join": "Contact the group through the Join Us page.",
+        "who": "Everyone is welcome.",
+        "tags": [
+          "beginner"
+        ]
+      }
+    ]
+  },
+  {
+    "org": "For Brian CIC",
+    "url": "https://hfcompass.org/services/inclusive-activity-for-brain-health",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "hammersmith-fulham-for-brian",
+        "name": "For Brian walking and cycling group",
+        "venue": "Old Oak Community Centre, 76 Braybrook Street, White City, London W12 0AP",
+        "start": "10:00",
+        "category": "walk",
+        "description": "Meet for a walk or try cycles designed for different abilities at Little Wormwood Scrubs.",
+        "rule": {
+          "days": [
+            5
+          ]
+        },
+        "price": 0,
+        "cost": "Optional donations.",
+        "who": "People living with dementia, their families and friends.",
+        "expect": "Meet at the community centre. Family members and friends are welcome to join in.",
+        "tags": [
+          "together"
+        ],
+        "booking": "drop",
+        "join": "For Brian recommends contacting the team ahead of a first visit, directly or through your healthcare team."
+      }
+    ]
+  },
+  {
+    "org": "FoodCycle",
+    "url": "https://foodcycle.org.uk/location/foodcycle-fulham-court/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "hammersmith-fulham-foodcycle",
+        "name": "FoodCycle community dinner",
+        "venue": "Family Hub, Tudor Rose Community Centre, Fulham Court, London SW6 5PG",
+        "start": "18:30",
+        "category": "food",
+        "description": "Share a hot, meat-free meal cooked by local volunteers.",
+        "rule": {
+          "days": [
+            1
+          ],
+          "from": "2027-01-04"
+        },
+        "price": 0,
+        "access": "Level access and accessible toilet. No accessible parking.",
+        "who": "Open to everyone, including families.",
+        "expect": "Choose a seat with friends or next to someone new. Volunteers look after the washing up.",
+        "booking": "drop",
+        "join": "No voucher or referral needed. Meals restart on 4 January.",
+        "tags": [
+          "family",
+          "together",
+          "no-referral"
+        ]
+      }
+    ]
+  },
+  {
+    "org": "Nourish Hub",
+    "url": "https://www.nourishhub.org.uk/community/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "hammersmith-fulham-nourish-lunch",
+        "name": "Community lunch at Nourish Hub",
+        "venue": "Nourish Hub, Unit A, Swanscombe House, 1 St Ann’s Road, London W11 4SS",
+        "contact": "020 7967 1302",
+        "start": "12:00",
+        "end": "15:00",
+        "category": "food",
+        "description": "Sit down to three courses prepared with surplus ingredients.",
+        "rule": {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "booking": "drop",
+        "who": "Everyone is welcome.",
+        "price": 3,
+        "cost": "From £3. Additional donations are optional.",
+        "expect": "The menu changes each day and includes vegetarian and vegan food.",
+        "resourceId": "hammersmith-fulham-nourish-hub"
+      }
+    ]
+  },
+  {
+    "org": "Fulham Pier",
+    "url": "https://www.fulhampier.com/event/fcbdc5c0-9f2a-4984-81b2-f92a8b176d43",
+    "checked": "2026-12-18",
+    "contact": "hi@fulhampier.com",
+    "venue": "Riverside Market, Fulham Pier, London SW6 6HH",
+    "price": 0,
+    "expect": "Head to the market by the river. You can reach the pier along the Thames Path from Stevenage Road.",
+    "category": "music",
+    "events": [
+      {
+        "id": "hammersmith-fulham-danny-rodeck",
+        "name": "Riverside music with Danny Rodeck",
+        "start": "12:00",
+        "end": "15:00",
+        "description": "Hear live piano and vocals from a singer who draws on pop, soul and jazz.",
+        "dates": [
+          "2026-12-20"
+        ]
+      },
+      {
+        "id": "hammersmith-fulham-sherry-jazz",
+        "name": "Sherry Jazz Sundays",
+        "start": "13:00",
+        "end": "15:30",
+        "description": "Listen to emerging jazz musicians play live by the river.",
+        "dates": [
+          "2026-12-27"
+        ]
+      }
+    ]
+  },
+  {
+    "org": "Sands End Arts & Community Centre",
+    "url": "https://www.seacc.uk/events/sherry-music-christmas-event-academy-concert/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "hammersmith-fulham-sands-christmas-concert",
+        "name": "Sherry Youth Chamber Orchestra Christmas concert",
+        "venue": "Sands End Arts & Community Centre, Peterborough Road, Fulham SW6 3EZ",
+        "contact": "020 3196 9431",
+        "start": "18:00",
+        "category": "music",
+        "description": "Listen to young orchestral musicians perform a festive concert.",
+        "dates": [
+          "2026-12-20"
+        ],
+        "price": 0,
+        "cost": "Donations welcome.",
+        "booking": "book",
+        "join": "Register through the music academy link."
+      }
+    ]
+  },
+  {
+    "org": "Sands End Arts & Community Centre",
+    "url": "https://www.seacc.uk/events/community-christmas-party/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "hammersmith-fulham-sands-christmas-party",
+        "name": "Family Christmas party",
+        "venue": "Sands End Arts & Community Centre, Peterborough Road, Fulham SW6 3EZ",
+        "contact": "020 3196 9431",
+        "start": "15:30",
+        "end": "18:00",
+        "category": "community",
+        "description": "Celebrate together with Wiggle Waggle entertainment and a bouncy castle.",
+        "dates": [
+          "2026-12-19"
+        ],
+        "who": "All ages. Bring your family or loved ones.",
+        "price": 1.5,
+        "cost": "Booking fees extra. Under-twos go free.",
+        "tags": [
+          "family",
+          "together"
+        ],
+        "expect": "A hot drink is included on arrival.",
+        "booking": "book",
+        "join": "Book on Eventbrite or at reception."
+      }
+    ]
+  },
+  {
+    "org": "Sands End Arts & Community Centre",
+    "url": "https://www.seacc.uk/events/community-christmas-meal-3/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "hammersmith-fulham-sands-christmas-meal",
+        "name": "Community Christmas meal",
+        "venue": "Sands End Arts & Community Centre, Peterborough Road, Fulham SW6 3EZ",
+        "contact": "020 3196 9431",
+        "start": "19:00",
+        "end": "21:00",
+        "category": "food",
+        "description": "Share a three-course Christmas dinner with the local community.",
+        "dates": [
+          "2026-12-18"
+        ],
+        "price": 3.5,
+        "cost": "Per person, excluding fees.",
+        "booking": "book",
+        "join": "Check tickets on Eventbrite or at reception."
+      }
+    ]
+  },
+  {
+    "org": "Sands End Arts & Community Centre",
+    "url": "https://www.seacc.uk/events/seacc-life-drawing/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "hammersmith-fulham-sands-life-drawing",
+        "name": "Untutored life drawing",
+        "venue": "Sands End Arts & Community Centre, Peterborough Road, Fulham SW6 3EZ",
+        "contact": "020 3196 9431",
+        "start": "18:30",
+        "end": "20:30",
+        "category": "art",
+        "description": "Draw from life and meet other local artists.",
+        "dates": [
+          "2027-01-21",
+          "2027-02-18",
+          "2027-03-18"
+        ],
+        "who": "Everyone is welcome.",
+        "price": 10,
+        "booking": "drop",
+        "expect": "Materials are provided. There is no tutor.",
+        "join": "Register online or come along on the night."
+      }
+    ]
+  },
+  {
+    "org": "Sands End Arts & Community Centre",
+    "url": "https://www.seacc.uk/events/burns-night-the-great-haggis-heist/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "hammersmith-fulham-sands-burns",
+        "name": "Burns Night mystery supper",
+        "venue": "Sands End Arts & Community Centre, Peterborough Road, Fulham SW6 3EZ",
+        "contact": "020 3196 9431",
+        "start": "19:00",
+        "end": "21:00",
+        "category": "food",
+        "description": "Help solve a mystery over a Scottish-inspired three-course supper.",
+        "dates": [
+          "2027-01-22"
+        ],
+        "price": 25,
+        "cost": "Includes a soft drink.",
+        "who": "Ages 18 and over.",
+        "tags": [
+          "adults"
+        ],
+        "booking": "book"
+      }
+    ]
+  },
+  {
+    "org": "Sands End Arts & Community Centre",
+    "url": "https://www.seacc.uk/events/south-london-jazz-orchestra/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "hammersmith-fulham-sands-jazz-band",
+        "name": "South London Jazz Orchestra",
+        "venue": "Sands End Arts & Community Centre, Peterborough Road, Fulham SW6 3EZ",
+        "contact": "020 3196 9431",
+        "start": "19:30",
+        "end": "21:30",
+        "category": "music",
+        "description": "Listen to two hours of live swing and big band jazz.",
+        "dates": [
+          "2027-01-23"
+        ]
+      }
+    ]
+  },
+  {
+    "org": "Sands End Arts & Community Centre",
+    "url": "https://www.seacc.uk/events/sunday-jazz-cafe-with-sherry-jazz-ensemble/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "hammersmith-fulham-sands-jazz-cafe",
+        "name": "Sunday Jazz Café",
+        "venue": "Sands End Arts & Community Centre, Peterborough Road, Fulham SW6 3EZ",
+        "contact": "020 3196 9431",
+        "start": "15:00",
+        "end": "16:30",
+        "category": "music",
+        "description": "Enjoy an afternoon of live music with Sherry Jazz Ensemble.",
+        "dates": [
+          "2027-01-31",
+          "2027-02-28",
+          "2027-03-28"
+        ],
+        "price": 0,
+        "booking": "drop",
+        "cost": "Donations to the musicians are welcome."
+      }
+    ]
+  },
+  {
+    "org": "Sands End Arts & Community Centre",
+    "url": "https://www.seacc.uk/events/disability-disco-6/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "hammersmith-fulham-sands-disco",
+        "name": "Disability disco",
+        "venue": "Sands End Arts & Community Centre, Peterborough Road, Fulham SW6 3EZ",
+        "contact": "020 3196 9431",
+        "start": "19:00",
+        "end": "21:00",
+        "category": "music",
+        "description": "Dance or simply enjoy the music and company.",
+        "dates": [
+          "2027-01-15",
+          "2027-02-05",
+          "2027-03-26"
+        ],
+        "price": 5,
+        "booking": "book",
+        "who": "Everyone is welcome. Carers can come for free.",
+        "cost": "Carers go free.",
+        "tags": [
+          "disability",
+          "observe",
+          "together",
+          "carers"
+        ],
+        "join": "Book through Eventbrite or at reception.",
+        "expect": "The team will be there to help. There is no pressure to dance."
+      }
+    ]
+  },
+  {
+    "org": "Sands End Arts & Community Centre",
+    "url": "https://www.seacc.uk/events/art-in-mind-creative-wellbeing-workshops/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "hammersmith-fulham-sands-art-in-mind",
+        "name": "Art in Mind",
+        "venue": "Sands End Arts & Community Centre, Peterborough Road, Fulham SW6 3EZ",
+        "contact": "020 3196 9431",
+        "start": "18:30",
+        "end": "20:00",
+        "category": "art",
+        "description": "Explore art at your own pace with artist Jessi Levy.",
+        "dates": [
+          "2027-01-11",
+          "2027-01-25",
+          "2027-02-08",
+          "2027-02-22",
+          "2027-03-08",
+          "2027-03-22"
+        ],
+        "price": 15,
+        "booking": "book"
+      }
+    ]
+  },
+  {
+    "org": "Sands End Arts & Community Centre",
+    "url": "https://www.seacc.uk/events/chop-chat/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "hammersmith-fulham-sands-chop",
+        "name": "Chop and chat",
+        "venue": "Sands End Arts & Community Centre, Peterborough Road, Fulham SW6 3EZ",
+        "contact": "020 3196 9431",
+        "start": "12:00",
+        "end": "14:00",
+        "category": "food",
+        "description": "Cook with a chef, share recipes and sit down for a meal together.",
+        "rule": {
+          "days": [
+            5
+          ],
+          "from": "2027-01-15",
+          "until": "2027-03-12"
+        },
+        "price": 0,
+        "tags": [
+          "beginner"
+        ],
+        "who": "Everyone is welcome, including complete beginners.",
+        "expect": "You can bring vegetables or other ingredients to share."
+      }
+    ]
+  },
+  {
+    "org": "Sands End Arts & Community Centre",
+    "url": "https://www.seacc.uk/events/mens-stretch-and-strengthen-7/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "hammersmith-fulham-sands-mens-stretch",
+        "name": "Men’s stretch and strengthen",
+        "venue": "Sands End Arts & Community Centre, Peterborough Road, Fulham SW6 3EZ",
+        "contact": "020 3196 9431",
+        "start": "11:30",
+        "end": "12:15",
+        "category": "move",
+        "description": "Try a guided class combining stretches and strength exercises.",
+        "rule": {
+          "days": [
+            1
+          ],
+          "from": "2027-01-04",
+          "until": "2027-03-31"
+        },
+        "who": "Men of all fitness levels.",
+        "price": 0,
+        "booking": "book",
+        "tags": [
+          "men",
+          "beginner"
+        ],
+        "join": "Register via the centre’s Eventbrite link. Check the January restart."
+      }
+    ]
+  },
+  {
+    "org": "Sands End Arts & Community Centre",
+    "url": "https://www.seacc.uk/events/sherry-music-academy-chinese-new-year-concert-celebration/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "hammersmith-fulham-sands-cny",
+        "name": "Chinese New Year celebration",
+        "venue": "Sands End Arts & Community Centre, Peterborough Road, Fulham SW6 3EZ",
+        "contact": "020 3196 9431",
+        "start": "13:00",
+        "end": "16:00",
+        "category": "culture",
+        "description": "Make and taste dumplings, then listen to a concert from Sherry Music Academy.",
+        "dates": [
+          "2027-02-06"
+        ],
+        "expect": "Dumpling making runs from 1pm to 3pm, followed by the concert at 3pm."
+      }
+    ]
+  },
+  {
+    "org": "Sands End Arts & Community Centre",
+    "url": "https://www.seacc.uk/events/pizza-programming/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "hammersmith-fulham-sands-pizza",
+        "name": "Pizza and programming",
+        "venue": "Sands End Arts & Community Centre, Peterborough Road, Fulham SW6 3EZ",
+        "contact": "020 3196 9431",
+        "start": "18:00",
+        "end": "19:30",
+        "category": "community",
+        "description": "Join the team for pizza and help choose what the centre puts on next.",
+        "dates": [
+          "2027-02-04"
+        ],
+        "booking": "drop",
+        "join": "Register online or drop in."
+      }
+    ]
+  },
+  {
+    "org": "Sands End Arts & Community Centre",
+    "url": "https://www.seacc.uk/events/sleep-workshop-with-hammersmith-fulham-talking-therapies/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "hammersmith-fulham-sands-sleep",
+        "name": "Sleep workshop",
+        "venue": "Sands End Arts & Community Centre, Peterborough Road, Fulham SW6 3EZ",
+        "contact": "020 3196 9431",
+        "start": "18:00",
+        "end": "19:00",
+        "category": "wellbeing",
+        "description": "Meet Hammersmith and Fulham Talking Therapies to discuss common sleep difficulties and where to find support.",
+        "dates": [
+          "2027-02-10"
+        ],
+        "price": 0
+      }
+    ]
+  },
+  {
+    "org": "Sands End Arts & Community Centre",
+    "url": "https://www.seacc.uk/events/break-time-a-social-space-for-learning-disabled-and-neurodivergent-adults-4/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "hammersmith-fulham-sands-break-time",
+        "name": "Break Time",
+        "venue": "Sands End Arts & Community Centre, Peterborough Road, Fulham SW6 3EZ",
+        "contact": "020 3196 9431",
+        "start": "18:00",
+        "end": "19:30",
+        "category": "social",
+        "description": "Meet other adults at a social group where you decide how much to take part.",
+        "rule": {
+          "days": [
+            2
+          ],
+          "from": "2027-02-01",
+          "until": "2027-03-31"
+        },
+        "price": 0,
+        "booking": "drop",
+        "expect": "Join a group discussion, chat to one person or keep your headphones on. You can choose what feels comfortable.",
+        "who": "Adults with learning disabilities and neurodivergent adults.",
+        "tags": [
+          "neurodivergent",
+          "disability",
+          "adults"
+        ]
+      }
+    ]
+  },
+  {
+    "org": "Sands End Arts & Community Centre",
+    "url": "https://www.seacc.uk/events/love-to-move-valentines-family-disco/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "hammersmith-fulham-sands-family-disco",
+        "name": "Valentine’s family disco",
+        "venue": "Sands End Arts & Community Centre, Peterborough Road, Fulham SW6 3EZ",
+        "contact": "020 3196 9431",
+        "start": "16:30",
+        "end": "18:30",
+        "category": "music",
+        "description": "Dance with your family at an afternoon disco hosted with DanceWest.",
+        "dates": [
+          "2027-02-14"
+        ],
+        "price": 5,
+        "who": "All ages. Bring the whole family.",
+        "tags": [
+          "family",
+          "together"
+        ]
+      }
+    ]
+  },
+  {
+    "org": "Sands End Arts & Community Centre",
+    "url": "https://www.seacc.uk/events/over-50s-cabaret/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "hammersmith-fulham-sands-cabaret",
+        "name": "Over-50s cabaret",
+        "venue": "Sands End Arts & Community Centre, Peterborough Road, Fulham SW6 3EZ",
+        "contact": "020 3196 9431",
+        "start": "13:30",
+        "end": "16:30",
+        "category": "music",
+        "description": "Meet others and enjoy an afternoon of live performances.",
+        "dates": [
+          "2027-02-23"
+        ],
+        "who": "People over 50.",
+        "tags": [
+          "older"
+        ]
+      }
+    ]
+  },
+  {
+    "org": "Sands End Arts & Community Centre",
+    "url": "https://www.seacc.uk/events/abba-night-live-tribute-band-2/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "hammersmith-fulham-sands-abba",
+        "name": "ABBA tribute night",
+        "venue": "Sands End Arts & Community Centre, Peterborough Road, Fulham SW6 3EZ",
+        "contact": "020 3196 9431",
+        "start": "19:30",
+        "end": "22:00",
+        "category": "music",
+        "description": "Hear Kiss the Teacher play ABBA songs live.",
+        "dates": [
+          "2027-03-05"
+        ],
+        "price": 15,
+        "who": "Recommended for ages 16 and over.",
+        "expect": "Bring friends or come on your own to meet other fans on the dance floor.",
+        "tags": [
+          "alone",
+          "together"
+        ]
+      }
+    ]
+  },
+  {
+    "org": "Sands End Arts & Community Centre",
+    "url": "https://www.seacc.uk/events/lively-ceilidh-at-seacc-2/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "hammersmith-fulham-sands-ceilidh",
+        "name": "Ceilidh with The Conquering Heroes",
+        "venue": "Sands End Arts & Community Centre, Peterborough Road, Fulham SW6 3EZ",
+        "contact": "020 3196 9431",
+        "start": "20:00",
+        "end": "22:00",
+        "category": "music",
+        "description": "Try folk dancing with a live five-piece band.",
+        "dates": [
+          "2027-03-19"
+        ],
+        "price": 15,
+        "cost": "Plus booking fees.",
+        "who": "Recommended for ages 16 and over. Friends and families are welcome.",
+        "expect": "Doors open at 7.30pm. A caller explains the steps as you go.",
+        "tags": [
+          "beginner",
+          "together"
+        ],
+        "booking": "book",
+        "join": "Advance booking through Eventbrite is essential."
+      }
+    ]
+  },
+  {
+    "org": "FoodCycle",
+    "url": "https://foodcycle.org.uk/location/foodcycle-white-city/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "hammersmith-fulham-foodcycle-white-city",
+        "name": "FoodCycle community meal in White City",
+        "description": "Sit down for a hot vegetarian meal prepared by volunteers and meet neighbours in White City.",
+        "category": "food",
+        "rule": {
+          "days": [
+            6
+          ],
+          "skip": [
+            "2026-12-26",
+            "2027-01-02"
+          ]
+        },
+        "start": "13:00",
+        "price": 0,
+        "booking": "drop",
+        "who": "Everyone is welcome, including families. No booking needed.",
+        "expect": "Volunteers serve the meal at shared tables. Tell them about allergies when you arrive. Alternative dishes may not be available.",
+        "venue": "Our Lady of Fatima Parish Centre, Commonwealth Avenue, London, W12 7QR",
+        "notes": "No meal on 26 Dec or 2 Jan.",
+        "join": "Face the church and turn right to reach the parish centre next door.",
+        "access": "FoodCycle lists a level venue. Accessible toilet available. No designated disabled parking.",
+        "tags": [
+          "family"
+        ],
+        "dates": [
+          "2027-01-09"
+        ]
+      }
+    ]
+  }
+]

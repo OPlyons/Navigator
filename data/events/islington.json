@@ -1,0 +1,2174 @@
+[
+  {
+    "org": "Islington Libraries",
+    "url": "https://www.islington.gov.uk/libraries-arts-and-heritage/libraries/reading-learning-and-outreach-services/read-with-us/join-a-reading-group",
+    "checked": "2026-12-18",
+    "category": "books",
+    "events": [
+      {
+        "id": "islington-read-archway",
+        "name": "Archway Library reading group",
+        "description": "Discuss the month’s book with other readers at Archway Library.",
+        "venue": "Archway Library, Hamlyn House, Highgate Hill, London N19 5PH",
+        "who": "Adults.",
+        "join": "Call the library for the next title and to confirm the date.",
+        "contact": "020 7527 7820",
+        "access": "Wheelchair access.",
+        "tags": [
+          "wheelchair",
+          "adults"
+        ],
+        "start": "18:30",
+        "rule": {
+          "days": [
+            3
+          ],
+          "nth": 2
+        }
+      },
+      {
+        "id": "islington-read-central",
+        "name": "Central Library reading group",
+        "description": "Discuss the month’s book with other readers at Central Library.",
+        "venue": "Central Library, 2 Fieldway Crescent, London N5 1PF",
+        "who": "Adults.",
+        "join": "Call the library for the next title and to confirm the date.",
+        "contact": "020 7527 6900",
+        "access": "Wheelchair access.",
+        "tags": [
+          "wheelchair",
+          "adults"
+        ],
+        "start": "18:00",
+        "end": "19:30",
+        "rule": {
+          "days": [
+            1
+          ],
+          "nth": 3
+        }
+      },
+      {
+        "id": "islington-read-finsbury",
+        "name": "Finsbury Library reading group",
+        "description": "Discuss the month’s book with other readers at Finsbury Library.",
+        "venue": "Finsbury Library, 245 St John Street, London EC1V 4NB",
+        "who": "Adults.",
+        "join": "Call the library for the next title and to confirm the date.",
+        "contact": "020 7527 7960",
+        "access": "Wheelchair access and adapted toilets.",
+        "tags": [
+          "wheelchair",
+          "adults"
+        ],
+        "start": "18:30",
+        "end": "19:30",
+        "rule": {
+          "days": [
+            1
+          ],
+          "nth": 1
+        }
+      },
+      {
+        "id": "islington-read-mildmay",
+        "name": "Mildmay Library reading group",
+        "description": "Discuss the month’s book with other readers at Mildmay Library.",
+        "venue": "Mildmay Library, 21–23 Mildmay Park, London N1 4NA",
+        "who": "Adults.",
+        "join": "Call the library for the next title and to confirm the date.",
+        "contact": "020 7527 7880",
+        "access": "Wheelchair access and adapted toilets.",
+        "tags": [
+          "wheelchair",
+          "adults"
+        ],
+        "start": "18:30",
+        "end": "19:30",
+        "rule": {
+          "days": [
+            4
+          ],
+          "nth": 3
+        }
+      },
+      {
+        "id": "islington-read-n4",
+        "name": "N4 Library reading group",
+        "description": "Discuss the month’s book with other readers at N4 Library.",
+        "venue": "N4 Library, 26 Blackstock Road, London N4 2DW",
+        "who": "Adults.",
+        "join": "Call the library for the next title and to confirm the date.",
+        "contact": "020 7527 7800",
+        "access": "Wheelchair access and adapted toilets.",
+        "tags": [
+          "wheelchair",
+          "adults"
+        ],
+        "start": "18:30",
+        "end": "19:30",
+        "rule": {
+          "days": [
+            1
+          ],
+          "nth": 1
+        }
+      },
+      {
+        "id": "islington-read-south",
+        "name": "South Library reading group",
+        "description": "Discuss the month’s book with other readers at South Library.",
+        "venue": "South Library, 115–117 Essex Road, London N1 2SL",
+        "who": "Adults.",
+        "join": "Call the library for the next title and to confirm the date.",
+        "contact": "020 7527 7860",
+        "access": "No wheelchair access. Three steps at the entrance and three more to the reading room.",
+        "tags": [
+          "adults"
+        ],
+        "start": "18:00",
+        "end": "19:00",
+        "rule": {
+          "days": [
+            1
+          ],
+          "nth": 2
+        }
+      },
+      {
+        "id": "islington-read-west",
+        "name": "West Library reading group",
+        "description": "Discuss the month’s book with other readers at West Library.",
+        "venue": "West Library, Bridgeman Road, London N1 1BD",
+        "who": "Adults.",
+        "join": "Call the library for the next title and to confirm the date.",
+        "contact": "020 7527 7920",
+        "access": "Lift for wheelchair users and adapted toilets.",
+        "tags": [
+          "wheelchair",
+          "adults"
+        ],
+        "start": "18:30",
+        "end": "19:45",
+        "rule": {
+          "days": [
+            4
+          ],
+          "nth": -1
+        }
+      },
+      {
+        "id": "islington-west-crime",
+        "name": "Crime and thriller group",
+        "description": "Meet readers who enjoy mysteries, crime novels and thrillers.",
+        "venue": "West Library, Bridgeman Road, London N1 1BD",
+        "contact": "020 7527 7920",
+        "access": "Lift for wheelchair users and adapted toilets.",
+        "tags": [
+          "wheelchair"
+        ],
+        "start": "16:00",
+        "end": "17:00",
+        "rule": {
+          "days": [
+            4
+          ],
+          "nth": 4
+        }
+      },
+      {
+        "id": "islington-mildmay-poems",
+        "name": "Mildmay poetry group",
+        "description": "Bring a poem you love to share with the group. It can be one you’ve written.",
+        "venue": "Mildmay Library, 21–23 Mildmay Park, London N1 4NA",
+        "contact": "020 7527 7880",
+        "access": "Wheelchair access and adapted toilets.",
+        "tags": [
+          "wheelchair"
+        ],
+        "start": "18:30",
+        "end": "19:30",
+        "rule": {
+          "days": [
+            4
+          ],
+          "nth": 1
+        }
+      }
+    ]
+  },
+  {
+    "org": "Islington Libraries",
+    "url": "https://islingtonlife.london/things-to-do/celebrate-winter-at-islington-libraries/",
+    "checked": "2026-12-18",
+    "category": "art",
+    "events": [
+      {
+        "id": "islington-winter-26-rudolfs",
+        "name": "Rocking Rudolfs",
+        "description": "Turn a bottle top and card into a reindeer that rocks.",
+        "venue": "Archway Library, Hamlyn House, Highgate Hill, London N19 5PH",
+        "contact": "020 7527 7820",
+        "access": "Wheelchair access.",
+        "tags": [
+          "wheelchair",
+          "family"
+        ],
+        "start": "14:30",
+        "end": "16:00",
+        "dates": [
+          "2026-12-21"
+        ]
+      },
+      {
+        "id": "islington-winter-26-wands",
+        "name": "Magical Star Wands",
+        "description": "Decorate a sparkling star wand at the library.",
+        "venue": "Archway Library, Hamlyn House, Highgate Hill, London N19 5PH",
+        "contact": "020 7527 7820",
+        "access": "Wheelchair access.",
+        "tags": [
+          "wheelchair",
+          "family"
+        ],
+        "start": "14:30",
+        "end": "16:00",
+        "dates": [
+          "2026-12-30"
+        ]
+      },
+      {
+        "id": "islington-winter-26-wreath",
+        "name": "Wreath making workshop",
+        "description": "Make a festive wreath with materials from the library.",
+        "venue": "Cat and Mouse Library, 277 Camden Road, London N7 0JN",
+        "contact": "020 7527 7900",
+        "access": "Ramp for wheelchair users and an accessible toilet.",
+        "tags": [
+          "wheelchair",
+          "family"
+        ],
+        "start": "14:30",
+        "end": "16:00",
+        "dates": [
+          "2026-12-22"
+        ]
+      },
+      {
+        "id": "islington-winter-26-planning",
+        "name": "Planning Ahead!",
+        "description": "Design a calendar ready for 2027.",
+        "venue": "Cat and Mouse Library, 277 Camden Road, London N7 0JN",
+        "contact": "020 7527 7900",
+        "access": "Ramp for wheelchair users and an accessible toilet.",
+        "tags": [
+          "wheelchair",
+          "family"
+        ],
+        "start": "14:30",
+        "end": "16:00",
+        "dates": [
+          "2026-12-29"
+        ]
+      },
+      {
+        "id": "islington-winter-26-hearts",
+        "name": "I Heart My Library",
+        "description": "Make a Danish heart basket or a decoration to give away.",
+        "venue": "Central Library, 2 Fieldway Crescent, London N5 1PF",
+        "contact": "020 7527 6900",
+        "access": "Wheelchair access.",
+        "tags": [
+          "wheelchair",
+          "family"
+        ],
+        "booking": "drop",
+        "who": "All ages.",
+        "join": "Up to 25 places.",
+        "start": "14:30",
+        "end": "16:00",
+        "dates": [
+          "2026-12-21"
+        ]
+      },
+      {
+        "id": "islington-winter-26-snowmen",
+        "name": "Rockin’ Snowmen",
+        "description": "Build a snowman that rocks using a paper plate.",
+        "venue": "Central Library, 2 Fieldway Crescent, London N5 1PF",
+        "contact": "020 7527 6900",
+        "access": "Wheelchair access.",
+        "tags": [
+          "wheelchair",
+          "family"
+        ],
+        "booking": "drop",
+        "who": "All ages.",
+        "join": "Up to 25 places.",
+        "start": "14:30",
+        "end": "16:00",
+        "dates": [
+          "2026-12-22"
+        ]
+      },
+      {
+        "id": "islington-winter-26-pop-up",
+        "name": "Christmas Card Surprise",
+        "description": "Make a pop-up card to send to someone this Christmas.",
+        "venue": "Finsbury Library, 245 St John Street, London EC1V 4NB",
+        "contact": "020 7527 7960",
+        "access": "Wheelchair access and adapted toilets.",
+        "tags": [
+          "wheelchair",
+          "family"
+        ],
+        "booking": "drop",
+        "who": "All ages.",
+        "start": "14:00",
+        "end": "15:30",
+        "dates": [
+          "2026-12-21"
+        ]
+      },
+      {
+        "id": "islington-winter-26-paper-penguin",
+        "name": "Pppppick Up A Penguin",
+        "description": "Craft a penguin using a paper plate and decorations.",
+        "venue": "Finsbury Library, 245 St John Street, London EC1V 4NB",
+        "contact": "020 7527 7960",
+        "access": "Wheelchair access and adapted toilets.",
+        "tags": [
+          "wheelchair",
+          "family"
+        ],
+        "booking": "drop",
+        "who": "All ages.",
+        "start": "14:00",
+        "end": "15:30",
+        "dates": [
+          "2026-12-30"
+        ]
+      },
+      {
+        "id": "islington-winter-26-robin",
+        "name": "Robin or reindeer?",
+        "description": "Choose a robin or reindeer to make from a cardboard tube.",
+        "venue": "Lewis Carroll Library, 166 Copenhagen Street, London N1 0ST",
+        "contact": "020 7527 7936",
+        "access": "Wheelchair access.",
+        "tags": [
+          "wheelchair",
+          "family"
+        ],
+        "start": "14:30",
+        "end": "16:00",
+        "dates": [
+          "2026-12-21"
+        ]
+      },
+      {
+        "id": "islington-winter-26-bears",
+        "name": "Paper Plate Polar Bears",
+        "description": "Make a polar bear from a paper plate and take it home.",
+        "venue": "Lewis Carroll Library, 166 Copenhagen Street, London N1 0ST",
+        "contact": "020 7527 7936",
+        "access": "Wheelchair access.",
+        "tags": [
+          "wheelchair",
+          "family"
+        ],
+        "booking": "drop",
+        "who": "All ages.",
+        "start": "14:30",
+        "end": "16:00",
+        "dates": [
+          "2026-12-23"
+        ]
+      },
+      {
+        "id": "islington-winter-26-penguin",
+        "name": "A Dashing Festive Penguin",
+        "description": "Pick out craft materials to make a Christmas penguin.",
+        "venue": "Mildmay Library, 21–23 Mildmay Park, London N1 4NA",
+        "contact": "020 7527 7880",
+        "access": "Wheelchair access and adapted toilets.",
+        "tags": [
+          "wheelchair",
+          "family"
+        ],
+        "start": "14:30",
+        "end": "16:00",
+        "dates": [
+          "2026-12-22"
+        ]
+      },
+      {
+        "id": "islington-winter-26-mole",
+        "name": "Festive Puppets Galore",
+        "description": "Make a pop-up mole puppet to keep or give away.",
+        "venue": "Mildmay Library, 21–23 Mildmay Park, London N1 4NA",
+        "contact": "020 7527 7880",
+        "access": "Wheelchair access and adapted toilets.",
+        "tags": [
+          "wheelchair",
+          "family"
+        ],
+        "start": "14:30",
+        "end": "16:00",
+        "dates": [
+          "2026-12-31"
+        ]
+      },
+      {
+        "id": "islington-winter-26-cocoa",
+        "name": "Mug-nificent Hot Cocoa Creations",
+        "description": "Use the library’s craft supplies to design a hot chocolate cup.",
+        "venue": "South Library, 115–117 Essex Road, London N1 2SL",
+        "contact": "020 7527 7860",
+        "access": "No wheelchair access. Three steps at the entrance and three more to the reading room.",
+        "tags": [
+          "family"
+        ],
+        "start": "14:00",
+        "end": "15:30",
+        "dates": [
+          "2026-12-21"
+        ]
+      },
+      {
+        "id": "islington-winter-26-collage",
+        "name": "Snow Much Fun",
+        "description": "Give old newspapers a new life in a polar bear collage.",
+        "venue": "South Library, 115–117 Essex Road, London N1 2SL",
+        "contact": "020 7527 7860",
+        "access": "No wheelchair access. Three steps at the entrance and three more to the reading room.",
+        "tags": [
+          "family"
+        ],
+        "start": "14:00",
+        "end": "15:30",
+        "dates": [
+          "2026-12-30"
+        ]
+      },
+      {
+        "id": "islington-winter-26-angels",
+        "name": "Festive Angels",
+        "description": "Craft an angel to hang on a Christmas tree.",
+        "venue": "West Library, Bridgeman Road, London N1 1BD",
+        "contact": "020 7527 7920",
+        "access": "Lift for wheelchair users and adapted toilets.",
+        "tags": [
+          "wheelchair",
+          "family"
+        ],
+        "booking": "drop",
+        "who": "All ages.",
+        "start": "11:00",
+        "end": "12:30",
+        "dates": [
+          "2026-12-19"
+        ]
+      },
+      {
+        "id": "islington-winter-26-led",
+        "name": "Light Up Someone’s Day!",
+        "description": "Make a winter card with glow stickers and an LED.",
+        "venue": "West Library, Bridgeman Road, London N1 1BD",
+        "contact": "020 7527 7920",
+        "access": "Lift for wheelchair users and adapted toilets.",
+        "tags": [
+          "wheelchair",
+          "family"
+        ],
+        "booking": "drop",
+        "who": "All ages.",
+        "start": "14:30",
+        "end": "16:00",
+        "dates": [
+          "2026-12-29"
+        ]
+      }
+    ]
+  },
+  {
+    "org": "St Luke’s Community Centre",
+    "url": "https://www.slpt.org.uk/st-lukes-events/",
+    "checked": "2026-12-18",
+    "contact": "020 7549 8181",
+    "venue": "St Luke’s Community Centre, 90 Central Street, South Islington, London EC1V 8AJ",
+    "events": [
+      {
+        "id": "islington-st-lukes-christmas-2026",
+        "name": "Christmas Day lunch at St Luke’s",
+        "category": "food",
+        "description": "Spend Christmas Day with neighbours over a three-course lunch and refreshments.",
+        "who": "Adults in south Islington who would otherwise spend Christmas Day alone. Members and non-members are welcome.",
+        "tags": [
+          "adults",
+          "alone"
+        ],
+        "booking": "book",
+        "join": "Speak to reception to confirm your place before travelling. Transport is unavailable.",
+        "cost": "£10 suggested donation.",
+        "expect": "There will be a visit from Father Christmas with gifts.",
+        "link": "https://www.slpt.org.uk/product/christmas-day-25-12-2026/",
+        "start": "11:00",
+        "end": "13:00",
+        "dates": [
+          "2026-12-25"
+        ]
+      },
+      {
+        "id": "islington-st-lukes-carers-dec-26",
+        "name": "Carers Coffee and Cake",
+        "category": "peer",
+        "description": "Talk with other local carers at this monthly coffee morning.",
+        "who": "Islington carers who are members of the centre.",
+        "tags": [
+          "carers"
+        ],
+        "link": "https://www.slpt.org.uk/product/carers-coffee-cake-22-12-2026/",
+        "start": "10:30",
+        "end": "12:00",
+        "dates": [
+          "2026-12-22"
+        ]
+      },
+      {
+        "id": "islington-st-lukes-junior-chef-jan-27",
+        "name": "Junior Chef cooking class",
+        "category": "food",
+        "description": "Children can practise cooking together after school during term time.",
+        "who": "Centre members aged eight or over.",
+        "tags": [
+          "children"
+        ],
+        "booking": "book",
+        "join": "Parents or carers must book each child separately for each session and complete the consent questions.",
+        "cost": "The listing shows £0 to £2. Deposits are refunded for attendance or cancellation at least 48 hours ahead.",
+        "link": "https://www.slpt.org.uk/product/junior-chef-cooking-class-11-01-2027/",
+        "start": "17:00",
+        "end": "19:00",
+        "dates": [
+          "2027-01-11"
+        ]
+      },
+      {
+        "id": "islington-st-lukes-esol-jan-27",
+        "name": "English for beginners (ESOL)",
+        "category": "learn",
+        "description": "Practise speaking, listening, reading and writing in English.",
+        "cost": "Free for members. £5 for non-members.",
+        "price": 5,
+        "tags": [
+          "adults",
+          "beginner"
+        ],
+        "link": "https://www.slpt.org.uk/product/esol-11-01-2027/",
+        "start": "10:00",
+        "end": "11:00",
+        "dates": [
+          "2027-01-11"
+        ]
+      },
+      {
+        "id": "islington-st-lukes-table-tennis-jan-27",
+        "name": "Family table tennis",
+        "category": "move",
+        "description": "Play table tennis as a family. Any level of experience is welcome.",
+        "booking": "book",
+        "price": 0,
+        "who": "Local families with children aged eight or over.",
+        "tags": [
+          "family",
+          "beginner",
+          "together"
+        ],
+        "expect": "Come together as a family. Reserve places in advance.",
+        "link": "https://www.slpt.org.uk/product/kids-dance-11-01-2027/",
+        "start": "16:00",
+        "end": "17:30",
+        "dates": [
+          "2027-01-11"
+        ]
+      },
+      {
+        "id": "islington-st-lukes-taichi-jan-27",
+        "name": "Tai chi in The Loft",
+        "category": "move",
+        "description": "Explore gentle movement and meditation in this evening class.",
+        "cost": "Free for members. £5 for non-members.",
+        "price": 5,
+        "tags": [
+          "adults"
+        ],
+        "booking": "book",
+        "join": "Non-members should register for a guest adult ticket.",
+        "link": "https://www.slpt.org.uk/product/tai-chi-12-01-2027/",
+        "start": "18:00",
+        "end": "19:00",
+        "dates": [
+          "2027-01-12"
+        ]
+      },
+      {
+        "id": "islington-st-lukes-line-dancing-jan-27",
+        "name": "Line dancing for beginners and improvers",
+        "category": "move",
+        "description": "Learn the steps and put them together in a dance routine.",
+        "cost": "Free for members. £5 for non-members.",
+        "price": 5,
+        "tags": [
+          "adults",
+          "beginner"
+        ],
+        "who": "Members and adult guests over 18.",
+        "booking": "book",
+        "join": "Reserve a ticket and arrive five minutes early. Late arrivals may miss out.",
+        "link": "https://www.slpt.org.uk/product/line-dancing-12-01-2027/",
+        "start": "14:00",
+        "end": "15:00",
+        "dates": [
+          "2027-01-12"
+        ]
+      }
+    ]
+  },
+  {
+    "org": "Nuffield Health at St Luke’s",
+    "url": "https://www.slpt.org.uk/st-lukes-events/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "islington-st-lukes-fitness-jan-27",
+        "name": "Feel Good Fitness",
+        "category": "move",
+        "description": "A low-impact studio session with cardio and resistance exercises.",
+        "venue": "St Luke’s Community Centre, 90 Central Street, South Islington, London EC1V 8AJ",
+        "contact": "020 7549 8181",
+        "who": "Adult centre members of all fitness levels.",
+        "tags": [
+          "adults",
+          "beginner"
+        ],
+        "join": "Places are first come, first served. Arrive five minutes early.",
+        "link": "https://www.slpt.org.uk/product/feel-good-fitness-12-01-2027/",
+        "start": "11:00",
+        "end": "12:00",
+        "dates": [
+          "2027-01-12"
+        ]
+      }
+    ]
+  },
+  {
+    "org": "LGBTQIA+ Peer Support Group at Manor Gardens",
+    "url": "https://www.ageuk.org.uk/islington/activities-and-events/whats-on-in-islington/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "islington-lgbtqia-peer-support",
+        "name": "LGBTQIA+ peer support group",
+        "category": "peer",
+        "description": "Connect with other LGBTQIA+ people in a weekly support group.",
+        "venue": "Manor Gardens Centre, 6–9 Manor Gardens, Islington, London N7 6LA",
+        "contact": "07783 149 042",
+        "join": "Contact the group to arrange an assessment before attending.",
+        "booking": "book",
+        "tags": [
+          "lgbtq"
+        ],
+        "start": "15:00",
+        "end": "17:00",
+        "rule": {
+          "days": [
+            2
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "org": "Grandma’s Soup",
+    "url": "https://www.ageuk.org.uk/islington/activities-and-events/whats-on-in-islington/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "islington-grandmas-soup",
+        "name": "Grandma’s Soup",
+        "category": "food",
+        "description": "Prepare and share soup with people from different generations.",
+        "venue": "Mildmay Community Centre, Woodville Road, London N16 8NA",
+        "contact": "07305 213 959",
+        "who": "Older residents and university students.",
+        "expect": "As well as cooking, there is time for games, music and conversation.",
+        "tags": [
+          "older"
+        ],
+        "start": "11:00",
+        "end": "13:00",
+        "rule": {
+          "days": [
+            4
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "org": "Ital Yoga",
+    "url": "https://www.ageuk.org.uk/islington/activities-and-events/whats-on-in-islington/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "islington-ital-yoga",
+        "name": "Ital Yoga Walks and Talks",
+        "category": "walk",
+        "description": "Join a gentle walk, try adapted yoga and chat over refreshments.",
+        "venue": "Brickworks Community Centre, 42 Crouch Hill, Finsbury Park, London N4 4BY",
+        "who": "People aged 60 and over.",
+        "tags": [
+          "older",
+          "beginner"
+        ],
+        "access": "The walk follows the slowest walker’s pace. Yoga is adapted for different levels of mobility.",
+        "price": 0,
+        "booking": "book",
+        "join": "Complete the registration form linked in the guide before your first visit.",
+        "start": "10:00",
+        "end": "12:00",
+        "rule": {
+          "days": [
+            3
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "org": "Highbury Fields parkrun",
+    "url": "https://www.ageuk.org.uk/islington/activities-and-events/whats-on-in-islington/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "islington-highbury-fields-parkrun",
+        "name": "Highbury Fields parkrun",
+        "category": "walk",
+        "description": "Walk or run a weekly five kilometres around Highbury Fields.",
+        "venue": "Highbury Fields, Highbury Crescent, London N5 1RR",
+        "price": 0,
+        "join": "Register with parkrun in advance and bring your barcode for a timed result.",
+        "start": "09:00",
+        "rule": {
+          "days": [
+            6
+          ]
+        },
+        "expect": "Take five laps at your own pace, mostly on tarmac paths.",
+        "tags": [
+          "beginner"
+        ]
+      }
+    ]
+  },
+  {
+    "org": "GoodGym Islington",
+    "url": "https://www.goodgym.org/happenings/volunteer-at-highbury-fields-parkrun-3e8bdf4b-8adf-4bd5-877d-2af1d5639b6a",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "islington-volunteer-highbury-jan",
+        "name": "Help at Highbury Fields parkrun",
+        "category": "volunteer",
+        "description": "Volunteer with GoodGym by marshalling, timing or handing out finish tokens.",
+        "venue": "By the playground at the lower end of Highbury Fields, Highbury Crescent, London N5 1RR",
+        "booking": "book",
+        "join": "Email the parkrun team and sign up on the GoodGym page. No experience is needed.",
+        "contact": "highburyfields@parkrun.com",
+        "tags": [
+          "beginner"
+        ],
+        "start": "08:45",
+        "end": "09:45",
+        "dates": [
+          "2027-01-09"
+        ]
+      }
+    ]
+  },
+  {
+    "org": "FoodCycle",
+    "url": "https://foodcycle.org.uk/location/foodcycle-islington/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "islington-foodcycle-islington",
+        "name": "FoodCycle community meal in Islington",
+        "category": "food",
+        "description": "Share a free vegetarian meal cooked by local volunteers and meet your neighbours.",
+        "venue": "New River Baptist Church, 80 Arran Walk, London N1 2TL",
+        "price": 0,
+        "booking": "drop",
+        "tags": [
+          "family",
+          "no-referral"
+        ],
+        "access": "Level access and an accessible toilet. No accessible parking.",
+        "expect": "Look for “The Bridge” above the door on the corner of Arran Walk and Ashby Grove.",
+        "who": "Everyone is welcome, including families.",
+        "contact": "020 7729 2775",
+        "start": "13:00",
+        "rule": {
+          "days": [
+            3
+          ],
+          "from": "2027-01-06"
+        }
+      }
+    ]
+  },
+  {
+    "org": "FoodCycle",
+    "url": "https://foodcycle.org.uk/location/foodcycle-finsbury-park/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "islington-foodcycle-finsbury",
+        "name": "FoodCycle community meal in Finsbury Park",
+        "category": "food",
+        "description": "Share a vegetarian lunch with neighbours at the Andover Estate Community Centre.",
+        "venue": "Andover Estate Community Centre, Corker Walk, London N7 7RY",
+        "resourceId": "islington-discovered-05f45a946bb5",
+        "price": 0,
+        "booking": "drop",
+        "contact": "020 7729 2775",
+        "who": "Everyone is welcome, including families.",
+        "access": "Level access and an accessible toilet. No accessible parking.",
+        "tags": [
+          "family",
+          "no-referral"
+        ],
+        "notes": "The group returns on 9 January after a break on 26 December and 2 January.",
+        "start": "13:00",
+        "rule": {
+          "days": [
+            6
+          ],
+          "skip": [
+            "2026-12-26",
+            "2027-01-02"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "org": "The Elfrida Society",
+    "url": "https://www.elfrida.com/Inclusive_sports.html",
+    "checked": "2026-12-18",
+    "resourceId": "islington-discovered-0b1c99e4c374",
+    "contact": "07841 033248",
+    "join": "Call or text the team to let them know you want to attend.",
+    "expect": "You can invite friends. Wear trainers and loose clothing, and bring water.",
+    "who": "Adults over 18 with learning disabilities and neurodivergent adults.",
+    "tags": [
+      "adults",
+      "disability",
+      "neurodivergent",
+      "together"
+    ],
+    "category": "move",
+    "events": [
+      {
+        "id": "islington-elfrida-cricket",
+        "name": "Inclusive indoor cricket",
+        "description": "Try winter cricket training with a coach and meet other players.",
+        "venue": "Caxton Community House, 129 St John’s Way, London N19 3RQ",
+        "notes": "This is the winter venue. Confirm the location with the team.",
+        "start": "13:00",
+        "end": "14:30",
+        "rule": {
+          "days": [
+            5
+          ]
+        }
+      },
+      {
+        "id": "islington-elfrida-tennis",
+        "name": "Inclusive tennis",
+        "description": "Practise ball and racket skills with a specialist coach.",
+        "venue": "Islington Tennis Centre and Gym, Market Road, Islington, London N7 9PL",
+        "start": "11:00",
+        "end": "12:00",
+        "rule": {
+          "days": [
+            3
+          ]
+        }
+      },
+      {
+        "id": "islington-elfrida-gym",
+        "name": "Fresh Start Gym",
+        "description": "Join a coached fitness session with activities such as boxercise and light weights.",
+        "venue": "Islington Tennis Centre and Gym, Market Road, Islington, London N7 9PL",
+        "start": "14:30",
+        "end": "15:30",
+        "rule": {
+          "days": [
+            1
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "org": "Islington Mind – Outcome",
+    "url": "https://www.islingtonmind.org.uk/our-services/outcome/",
+    "checked": "2026-12-18",
+    "resourceId": "islington-discovered-9cbdb1b4173c",
+    "contact": "020 3301 9850",
+    "venue": "Outcome, 35 Ashley Road, London N19 3AG",
+    "booking": "book",
+    "access": "Outcome specialises in supporting neurodivergent people and people with learning disabilities.",
+    "join": "Call and choose option 6. Speak to the team before travelling, even if you’ve already sent the referral form.",
+    "events": [
+      {
+        "id": "islington-outcome-drop-in",
+        "name": "Outcome • LGBTQI+ drop-in",
+        "category": "social",
+        "description": "Spend time with other members at the centre, with opportunities to get creative or talk.",
+        "who": "LGBTQI+ Londoners looking for mental health support.",
+        "tags": [
+          "lgbtq",
+          "mental-health",
+          "neurodivergent",
+          "disability"
+        ],
+        "start": "11:00",
+        "end": "16:00",
+        "rule": {
+          "days": [
+            2
+          ]
+        }
+      },
+      {
+        "id": "islington-outcome-walk",
+        "name": "Outcome • Gentle walking group",
+        "category": "walk",
+        "description": "Take a slow walk around the neighbourhood with the group. Wear comfortable shoes.",
+        "who": "LGBTQI+ Londoners looking for mental health support.",
+        "tags": [
+          "lgbtq",
+          "mental-health",
+          "neurodivergent",
+          "disability"
+        ],
+        "start": "11:30",
+        "end": "12:15",
+        "rule": {
+          "days": [
+            2
+          ]
+        }
+      },
+      {
+        "id": "islington-outcome-yoga",
+        "name": "Outcome • Gentle yoga",
+        "category": "move",
+        "description": "Move gently in a yoga session led by an Outcome member and supported by volunteers.",
+        "who": "LGBTQI+ Londoners looking for mental health support.",
+        "tags": [
+          "lgbtq",
+          "mental-health",
+          "neurodivergent",
+          "disability"
+        ],
+        "mode": "hybrid",
+        "start": "12:30",
+        "end": "13:00",
+        "rule": {
+          "days": [
+            2
+          ]
+        }
+      },
+      {
+        "id": "islington-outcome-lunch",
+        "name": "Outcome • Community lunch",
+        "category": "food",
+        "description": "Choose a halal meat or vegan meal cooked by an Outcome member.",
+        "who": "LGBTQI+ Londoners looking for mental health support.",
+        "tags": [
+          "lgbtq",
+          "mental-health",
+          "neurodivergent",
+          "disability"
+        ],
+        "price": 3.5,
+        "cost": "£3.50 for a main course or £4 including dessert.",
+        "start": "13:00",
+        "end": "14:00",
+        "rule": {
+          "days": [
+            2
+          ]
+        }
+      },
+      {
+        "id": "islington-outcome-women",
+        "name": "Outcome • Women’s Space",
+        "category": "peer",
+        "description": "Explore topics chosen by the group through discussion, art or guided meditation.",
+        "who": "LGBTQI+ Londoners looking for mental health support. For people who identify as women, including trans women. Non-binary people who relate to women’s experiences or misogyny are also welcome.",
+        "tags": [
+          "lgbtq",
+          "mental-health",
+          "neurodivergent",
+          "disability",
+          "women"
+        ],
+        "mode": "hybrid",
+        "start": "14:00",
+        "end": "14:45",
+        "rule": {
+          "days": [
+            2
+          ]
+        }
+      },
+      {
+        "id": "islington-outcome-men",
+        "name": "Outcome • Men’s Group",
+        "category": "peer",
+        "description": "Talk with others about topics chosen by the group.",
+        "who": "LGBTQI+ Londoners looking for mental health support. For people who identify as men, including trans men. Non-binary people who relate to these experiences are welcome too.",
+        "tags": [
+          "lgbtq",
+          "mental-health",
+          "neurodivergent",
+          "disability",
+          "men"
+        ],
+        "mode": "hybrid",
+        "start": "14:00",
+        "end": "14:45",
+        "rule": {
+          "days": [
+            2
+          ]
+        }
+      },
+      {
+        "id": "islington-outcome-trans",
+        "name": "Outcome • Trans, non-binary and gender-diverse peer group",
+        "category": "peer",
+        "description": "Share experiences, write or make art with other members of this peer-led group.",
+        "who": "LGBTQI+ Londoners looking for mental health support. For trans, non-binary, genderqueer and genderfluid people, including people exploring their gender.",
+        "tags": [
+          "lgbtq",
+          "mental-health",
+          "neurodivergent",
+          "disability"
+        ],
+        "mode": "hybrid",
+        "start": "15:00",
+        "end": "15:45",
+        "rule": {
+          "days": [
+            2
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "org": "Islington Mind – Outcome",
+    "url": "https://www.islingtonmind.org.uk/our-services/outcome/freedom-from-fear-to-love/",
+    "checked": "2026-12-18",
+    "resourceId": "islington-discovered-9cbdb1b4173c",
+    "contact": "020 3301 9850",
+    "venue": "Outcome, 35 Ashley Road, London N19 3AG",
+    "booking": "book",
+    "join": "Choose option 6. Speak to the team or use the referral form before attending for the first time.",
+    "notes": "People currently seeking asylum can ask about travel reimbursement. Keep your receipts.",
+    "who": "LGBTQI+ people seeking asylum or granted refugee status on the grounds of sexuality or gender.",
+    "tags": [
+      "lgbtq",
+      "mental-health"
+    ],
+    "events": [
+      {
+        "id": "islington-freedom-job",
+        "name": "Freedom From Fear to Love • CV writing and job skills",
+        "category": "skills",
+        "description": "Work on your CV, job skills and confidence with technology.",
+        "start": "12:00",
+        "end": "12:45",
+        "rule": {
+          "days": [
+            3
+          ]
+        }
+      },
+      {
+        "id": "islington-freedom-meal",
+        "name": "Freedom From Fear to Love • Vegan lunch",
+        "category": "food",
+        "description": "Have a vegan lunch with others in the Wednesday project.",
+        "price": 0,
+        "start": "13:00",
+        "end": "14:00",
+        "rule": {
+          "days": [
+            3
+          ]
+        }
+      },
+      {
+        "id": "islington-freedom-art",
+        "name": "Freedom From Fear to Love • Art and creative space",
+        "category": "art",
+        "description": "Make art with other members of the Wednesday project.",
+        "start": "14:00",
+        "end": "15:00",
+        "rule": {
+          "days": [
+            3
+          ]
+        }
+      },
+      {
+        "id": "islington-freedom-group",
+        "name": "Freedom From Fear to Love • Peer discussion group",
+        "category": "peer",
+        "description": "Share experiences with other people who understand the asylum process.",
+        "start": "15:00",
+        "end": "16:00",
+        "rule": {
+          "days": [
+            3
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "org": "Claremont Project",
+    "url": "https://www.claremont-project.org/timetable-download-page/",
+    "checked": "2026-12-18",
+    "resourceId": "islington-discovered-6b81bb7d4579",
+    "contact": "020 7837 3402",
+    "access": "Quiet spaces, a small lift to all floors and an accessible toilet on the ground floor. Ask for a large-print programme.",
+    "who": "Claremont members aged 55 or over. New members need to book and attend an induction first.",
+    "link": "https://www.claremont-project.org/membership-centre/",
+    "events": [
+      {
+        "id": "islington-claremont-digital",
+        "name": "Digital drop-in at Claremont",
+        "category": "skills",
+        "description": "Bring your questions about using digital technology.",
+        "venue": "Upper Hall, Claremont Project, 24–27 White Lion Street, London N1 9PD",
+        "join": "Book your free membership induction online or by phone. Members can ask at reception for a ticket. Check for available places.",
+        "tags": [
+          "older",
+          "quiet"
+        ],
+        "price": 0,
+        "start": "10:00",
+        "end": "13:00",
+        "rule": {
+          "days": [
+            2
+          ],
+          "from": "2027-01-01",
+          "until": "2027-03-31"
+        }
+      },
+      {
+        "id": "islington-claremont-balance",
+        "name": "Beginners’ strength and balance",
+        "category": "move",
+        "description": "Practise strength and balance exercises with other beginners.",
+        "venue": "Anya’s Hall, Claremont Project, 24–27 White Lion Street, London N1 9PD",
+        "join": "Book your free membership induction online or by phone. Members can ask at reception for a ticket. Check for available places.",
+        "tags": [
+          "older",
+          "quiet",
+          "beginner"
+        ],
+        "price": 4,
+        "notes": "A physical activity readiness form (PAR-Q) is required.",
+        "start": "10:00",
+        "end": "11:00",
+        "rule": {
+          "days": [
+            3
+          ],
+          "from": "2027-01-01",
+          "until": "2027-03-31"
+        }
+      },
+      {
+        "id": "islington-claremont-tai-chi",
+        "name": "Tai chi",
+        "category": "move",
+        "description": "Join a group tai chi session on Thursday mornings.",
+        "venue": "Garden Hall, Claremont Project, 24–27 White Lion Street, London N1 9PD",
+        "join": "Book your free membership induction online or by phone. Members can ask at reception for a ticket. Check for available places.",
+        "tags": [
+          "older",
+          "quiet"
+        ],
+        "price": 4,
+        "start": "10:45",
+        "end": "11:45",
+        "rule": {
+          "days": [
+            4
+          ],
+          "from": "2027-01-01",
+          "until": "2027-03-31"
+        }
+      },
+      {
+        "id": "islington-claremont-int-flamenco",
+        "name": "Intermediate flamenco",
+        "category": "move",
+        "description": "Practise flamenco with other dancers at intermediate level.",
+        "venue": "Anya’s Hall, Claremont Project, 24–27 White Lion Street, London N1 9PD",
+        "join": "Book your free membership induction online or by phone. Members can ask at reception for a ticket. Check for available places.",
+        "tags": [
+          "older",
+          "quiet"
+        ],
+        "price": 4,
+        "start": "10:15",
+        "end": "11:15",
+        "rule": {
+          "days": [
+            5
+          ],
+          "from": "2027-01-01",
+          "until": "2027-03-31"
+        }
+      },
+      {
+        "id": "islington-claremont-fusion",
+        "name": "Art Fusion",
+        "category": "art",
+        "description": "Spend two hours exploring art with other members.",
+        "venue": "Garden Hall, Claremont Project, 24–27 White Lion Street, London N1 9PD",
+        "join": "Book your free membership induction online or by phone. Members can ask at reception for a ticket. Check for available places.",
+        "tags": [
+          "older",
+          "quiet"
+        ],
+        "price": 4,
+        "start": "12:00",
+        "end": "14:00",
+        "rule": {
+          "days": [
+            1
+          ],
+          "from": "2027-01-01",
+          "until": "2027-03-31"
+        }
+      },
+      {
+        "id": "islington-claremont-craft",
+        "name": "Community crafting",
+        "category": "art",
+        "description": "Spend a Tuesday morning making crafts with others.",
+        "venue": "Garden Hall, Claremont Project, 24–27 White Lion Street, London N1 9PD",
+        "join": "Book your free membership induction online or by phone. Members can ask at reception for a ticket. Check for available places.",
+        "tags": [
+          "older",
+          "quiet"
+        ],
+        "price": 4,
+        "start": "10:30",
+        "end": "12:30",
+        "rule": {
+          "days": [
+            2
+          ],
+          "from": "2027-01-01",
+          "until": "2027-03-31"
+        }
+      },
+      {
+        "id": "islington-claremont-gospel",
+        "name": "Gospel choir",
+        "category": "music",
+        "description": "Sing gospel music together on Wednesday mornings.",
+        "venue": "Garden Hall, Claremont Project, 24–27 White Lion Street, London N1 9PD",
+        "join": "Book your free membership induction online or by phone. Members can ask at reception for a ticket. Check for available places.",
+        "tags": [
+          "older",
+          "quiet"
+        ],
+        "price": 4,
+        "start": "10:30",
+        "end": "12:00",
+        "rule": {
+          "days": [
+            3
+          ],
+          "from": "2027-01-01",
+          "until": "2027-03-31"
+        }
+      },
+      {
+        "id": "islington-claremont-ukulele-int",
+        "name": "Intermediate ukulele",
+        "category": "music",
+        "description": "Play ukulele with other musicians at intermediate level.",
+        "venue": "Upper Hall, Claremont Project, 24–27 White Lion Street, London N1 9PD",
+        "join": "Book your free membership induction online or by phone. Members can ask at reception for a ticket. Check for available places.",
+        "tags": [
+          "older",
+          "quiet"
+        ],
+        "price": 4,
+        "start": "11:00",
+        "end": "12:00",
+        "rule": {
+          "days": [
+            4
+          ],
+          "from": "2027-01-01",
+          "until": "2027-03-31"
+        }
+      },
+      {
+        "id": "islington-claremont-coffee",
+        "name": "Members’ coffee morning",
+        "category": "social",
+        "description": "Join a coffee morning run by members themselves.",
+        "venue": "Members’ area, Claremont Project, 24–27 White Lion Street, London N1 9PD",
+        "join": "Book your free membership induction online or by phone. Members can ask at reception for a ticket. Check for available places.",
+        "tags": [
+          "older",
+          "quiet"
+        ],
+        "price": 0,
+        "start": "10:30",
+        "end": "12:00",
+        "rule": {
+          "days": [
+            5
+          ],
+          "from": "2027-01-01",
+          "until": "2027-03-31"
+        }
+      },
+      {
+        "id": "islington-claremont-ballet-int",
+        "name": "Intermediate ballet",
+        "category": "move",
+        "description": "Practise ballet with others at intermediate level.",
+        "venue": "Upper Hall, Claremont Project, 24–27 White Lion Street, London N1 9PD",
+        "join": "Book your free membership induction online or by phone. Members can ask at reception for a ticket. Check for available places.",
+        "tags": [
+          "older",
+          "quiet"
+        ],
+        "price": 4,
+        "notes": "Up to 18 places.",
+        "start": "13:00",
+        "end": "14:15",
+        "rule": {
+          "days": [
+            1
+          ],
+          "from": "2027-01-01",
+          "until": "2027-03-31"
+        }
+      },
+      {
+        "id": "islington-claremont-singers",
+        "name": "Claremont Singers",
+        "category": "music",
+        "description": "Sing with the Claremont group on Tuesday mornings.",
+        "venue": "Anya’s Hall, Claremont Project, 24–27 White Lion Street, London N1 9PD",
+        "join": "Book your free membership induction online or by phone. Members can ask at reception for a ticket. Check for available places.",
+        "tags": [
+          "older",
+          "quiet"
+        ],
+        "price": 4,
+        "start": "11:00",
+        "end": "12:30",
+        "rule": {
+          "days": [
+            2
+          ],
+          "from": "2027-01-01",
+          "until": "2027-03-31"
+        }
+      },
+      {
+        "id": "islington-claremont-tap",
+        "name": "Tap dance",
+        "category": "move",
+        "description": "Explore rhythm through tap dance with other members.",
+        "venue": "Anya’s Hall, Claremont Project, 24–27 White Lion Street, London N1 9PD",
+        "join": "Book your free membership induction online or by phone. Members can ask at reception for a ticket. Check for available places.",
+        "tags": [
+          "older",
+          "quiet"
+        ],
+        "price": 4,
+        "start": "11:15",
+        "end": "12:15",
+        "rule": {
+          "days": [
+            3
+          ],
+          "from": "2027-01-01",
+          "until": "2027-03-31"
+        }
+      },
+      {
+        "id": "islington-claremont-ukulele",
+        "name": "Beginners’ ukulele",
+        "category": "music",
+        "description": "Learn to play the ukulele with other beginners.",
+        "venue": "Upper Hall, Claremont Project, 24–27 White Lion Street, London N1 9PD",
+        "join": "Book your free membership induction online or by phone. Members can ask at reception for a ticket. Check for available places.",
+        "tags": [
+          "older",
+          "quiet",
+          "beginner"
+        ],
+        "price": 4,
+        "start": "12:00",
+        "end": "13:00",
+        "rule": {
+          "days": [
+            4
+          ],
+          "from": "2027-01-01",
+          "until": "2027-03-31"
+        }
+      },
+      {
+        "id": "islington-claremont-writing",
+        "name": "Creative writing",
+        "category": "art",
+        "description": "Give yourself a morning to write with other members.",
+        "venue": "Upper Hall, Claremont Project, 24–27 White Lion Street, London N1 9PD",
+        "join": "Book your free membership induction online or by phone. Members can ask at reception for a ticket. Check for available places.",
+        "tags": [
+          "older",
+          "quiet"
+        ],
+        "price": 4,
+        "start": "10:30",
+        "end": "12:30",
+        "rule": {
+          "days": [
+            5
+          ],
+          "from": "2027-01-01",
+          "until": "2027-03-31"
+        }
+      },
+      {
+        "id": "islington-claremont-ballet",
+        "name": "Ballet",
+        "category": "move",
+        "description": "Join the afternoon ballet class at Claremont.",
+        "venue": "Upper Hall, Claremont Project, 24–27 White Lion Street, London N1 9PD",
+        "join": "Book your free membership induction online or by phone. Members can ask at reception for a ticket. Check for available places.",
+        "tags": [
+          "older",
+          "quiet"
+        ],
+        "price": 4,
+        "notes": "Up to 18 places.",
+        "start": "14:30",
+        "end": "15:45",
+        "rule": {
+          "days": [
+            1
+          ],
+          "from": "2027-01-01",
+          "until": "2027-03-31"
+        }
+      },
+      {
+        "id": "islington-claremont-salsa",
+        "name": "Salsa",
+        "category": "move",
+        "description": "Take part in a lunchtime salsa class.",
+        "venue": "Garden Hall, Claremont Project, 24–27 White Lion Street, London N1 9PD",
+        "join": "Book your free membership induction online or by phone. Members can ask at reception for a ticket. Check for available places.",
+        "tags": [
+          "older",
+          "quiet"
+        ],
+        "price": 4,
+        "start": "12:00",
+        "end": "13:00",
+        "rule": {
+          "days": [
+            4
+          ],
+          "from": "2027-01-01",
+          "until": "2027-03-31"
+        }
+      },
+      {
+        "id": "islington-claremont-castanets",
+        "name": "Intermediate castanets",
+        "category": "music",
+        "description": "Practise castanets with other intermediate players.",
+        "venue": "Anya’s Hall, Claremont Project, 24–27 White Lion Street, London N1 9PD",
+        "join": "Book your free membership induction online or by phone. Members can ask at reception for a ticket. Check for available places.",
+        "tags": [
+          "older",
+          "quiet"
+        ],
+        "price": 4,
+        "start": "11:15",
+        "end": "12:15",
+        "rule": {
+          "days": [
+            5
+          ],
+          "from": "2027-01-01",
+          "until": "2027-03-31"
+        }
+      },
+      {
+        "id": "islington-claremont-open-studio",
+        "name": "Open art studio",
+        "category": "art",
+        "description": "Use the group’s open studio time to make art.",
+        "venue": "Garden Hall, Claremont Project, 24–27 White Lion Street, London N1 9PD",
+        "join": "Book your free membership induction online or by phone. Members can ask at reception for a ticket. Check for available places.",
+        "tags": [
+          "older",
+          "quiet"
+        ],
+        "price": 0,
+        "start": "14:00",
+        "end": "16:00",
+        "rule": {
+          "days": [
+            1
+          ],
+          "from": "2027-01-01",
+          "until": "2027-03-31"
+        }
+      },
+      {
+        "id": "islington-claremont-line",
+        "name": "Intermediate line dancing",
+        "category": "move",
+        "description": "Practise line dancing at intermediate level.",
+        "venue": "Garden Hall, Claremont Project, 24–27 White Lion Street, London N1 9PD",
+        "join": "Book your free membership induction online or by phone. Members can ask at reception for a ticket. Check for available places.",
+        "tags": [
+          "older",
+          "quiet"
+        ],
+        "price": 4,
+        "start": "13:00",
+        "end": "14:00",
+        "rule": {
+          "days": [
+            3
+          ],
+          "from": "2027-01-01",
+          "until": "2027-03-31"
+        }
+      },
+      {
+        "id": "islington-claremont-kung-fu",
+        "name": "Beginners’ kung fu",
+        "category": "move",
+        "description": "Have a go at non-contact kung fu in a beginners’ session.",
+        "venue": "Anya’s Hall, Claremont Project, 24–27 White Lion Street, London N1 9PD",
+        "join": "Book your free membership induction online or by phone. Members can ask at reception for a ticket. Check for available places.",
+        "tags": [
+          "older",
+          "quiet",
+          "beginner"
+        ],
+        "price": 4,
+        "start": "13:00",
+        "end": "14:00",
+        "rule": {
+          "days": [
+            4
+          ],
+          "from": "2027-01-01",
+          "until": "2027-03-31"
+        }
+      },
+      {
+        "id": "islington-claremont-flamenco",
+        "name": "Beginners’ flamenco",
+        "category": "move",
+        "description": "Learn the basics of flamenco dance with others.",
+        "venue": "Anya’s Hall, Claremont Project, 24–27 White Lion Street, London N1 9PD",
+        "join": "Book your free membership induction online or by phone. Members can ask at reception for a ticket. Check for available places.",
+        "tags": [
+          "older",
+          "quiet",
+          "beginner"
+        ],
+        "price": 4,
+        "start": "12:15",
+        "end": "13:15",
+        "rule": {
+          "days": [
+            5
+          ],
+          "from": "2027-01-01",
+          "until": "2027-03-31"
+        }
+      },
+      {
+        "id": "islington-claremont-contemporary",
+        "name": "Contemporary dance",
+        "category": "move",
+        "description": "Take part in a group contemporary dance class.",
+        "venue": "Upper Hall, Claremont Project, 24–27 White Lion Street, London N1 9PD",
+        "join": "Book your free membership induction online or by phone. Members can ask at reception for a ticket. Check for available places.",
+        "tags": [
+          "older",
+          "quiet"
+        ],
+        "price": 4,
+        "start": "13:45",
+        "end": "15:15",
+        "rule": {
+          "days": [
+            3
+          ],
+          "from": "2027-01-01",
+          "until": "2027-03-31"
+        }
+      },
+      {
+        "id": "islington-claremont-ballroom",
+        "name": "Beginners’ ballroom",
+        "category": "move",
+        "description": "Try ballroom dance in a class for beginners.",
+        "venue": "Garden Hall, Claremont Project, 24–27 White Lion Street, London N1 9PD",
+        "join": "Book your free membership induction online or by phone. Members can ask at reception for a ticket. Check for available places.",
+        "tags": [
+          "older",
+          "quiet",
+          "beginner"
+        ],
+        "price": 4,
+        "start": "13:00",
+        "end": "14:00",
+        "rule": {
+          "days": [
+            4
+          ],
+          "from": "2027-01-01",
+          "until": "2027-03-31"
+        }
+      },
+      {
+        "id": "islington-claremont-life-drawing-27",
+        "name": "Life drawing",
+        "category": "art",
+        "description": "Practise drawing the human figure in a group.",
+        "venue": "Anya’s Hall, Claremont Project, 24–27 White Lion Street, London N1 9PD",
+        "join": "Book your free membership induction online or by phone. Members must sign up at the front desk in advance.",
+        "tags": [
+          "older",
+          "quiet"
+        ],
+        "price": 5,
+        "start": "14:30",
+        "end": "16:00",
+        "dates": [
+          "2027-01-04",
+          "2027-02-01",
+          "2027-03-01"
+        ],
+        "booking": "book"
+      },
+      {
+        "id": "islington-claremont-bingo-27",
+        "name": "New Year bingo",
+        "category": "games",
+        "description": "Start the year with a Friday afternoon bingo session.",
+        "venue": "Garden Hall, Claremont Project, 24–27 White Lion Street, London N1 9PD",
+        "join": "Book your free membership induction online or by phone. Members can ask at reception for a ticket. Check for available places.",
+        "tags": [
+          "older",
+          "quiet"
+        ],
+        "price": 0,
+        "start": "14:00",
+        "end": "15:30",
+        "dates": [
+          "2027-01-08"
+        ]
+      },
+      {
+        "id": "islington-claremont-death-cafe-27",
+        "name": "Death Café",
+        "category": "social",
+        "description": "Join a conversation about death with other members.",
+        "venue": "Barnsbury Room, second floor, Claremont Project, 24–27 White Lion Street, London N1 9PD",
+        "join": "Book your free membership induction online or by phone. Members must sign up at the front desk in advance.",
+        "tags": [
+          "older",
+          "quiet"
+        ],
+        "price": 0,
+        "start": "15:30",
+        "end": "16:30",
+        "dates": [
+          "2027-01-12",
+          "2027-02-09",
+          "2027-03-09"
+        ],
+        "booking": "book"
+      },
+      {
+        "id": "islington-claremont-steelpan-27",
+        "name": "Steelpan workshop",
+        "category": "music",
+        "description": "Explore the sound of steel pans with the Metronomes.",
+        "venue": "Garden Hall, Claremont Project, 24–27 White Lion Street, London N1 9PD",
+        "join": "Book your free membership induction online or by phone. Members must sign up at the front desk in advance.",
+        "tags": [
+          "older",
+          "quiet"
+        ],
+        "price": 0,
+        "start": "14:00",
+        "end": "15:30",
+        "dates": [
+          "2027-01-15"
+        ],
+        "booking": "book"
+      },
+      {
+        "id": "islington-claremont-clothes-27",
+        "name": "The Clothes Edit",
+        "category": "learn",
+        "description": "Join Laura Browne for a workshop about clothes.",
+        "venue": "Garden Hall, Claremont Project, 24–27 White Lion Street, London N1 9PD",
+        "join": "Book your free membership induction online or by phone. Members must sign up at the front desk in advance.",
+        "tags": [
+          "older",
+          "quiet"
+        ],
+        "price": 0,
+        "start": "14:00",
+        "end": "15:30",
+        "dates": [
+          "2027-01-22"
+        ],
+        "booking": "book"
+      },
+      {
+        "id": "islington-claremont-art-appreciation-27",
+        "name": "Art appreciation club",
+        "category": "culture",
+        "description": "Explore and discuss works of art with fellow members.",
+        "venue": "Upper Hall, Claremont Project, 24–27 White Lion Street, London N1 9PD",
+        "join": "Book your free membership induction online or by phone. Members can ask at reception for a ticket. Check for available places.",
+        "tags": [
+          "older",
+          "quiet"
+        ],
+        "price": 4,
+        "start": "10:30",
+        "end": "12:00",
+        "dates": [
+          "2027-01-27",
+          "2027-02-24",
+          "2027-03-31"
+        ]
+      },
+      {
+        "id": "islington-claremont-soup-27",
+        "name": "Soup and Slurp",
+        "category": "food",
+        "description": "Cook and chat with people from different generations.",
+        "venue": "Garden Hall, Claremont Project, 24–27 White Lion Street, London N1 9PD",
+        "join": "Book your free membership induction online or by phone. Members must sign up at the front desk in advance.",
+        "tags": [
+          "older",
+          "quiet"
+        ],
+        "price": 0,
+        "start": "12:00",
+        "end": "14:00",
+        "dates": [
+          "2027-01-29"
+        ],
+        "booking": "book"
+      },
+      {
+        "id": "islington-claremont-friend-27",
+        "name": "Speed friending",
+        "category": "social",
+        "description": "Meet other members through a series of short conversations.",
+        "venue": "Garden Hall, Claremont Project, 24–27 White Lion Street, London N1 9PD",
+        "join": "Book your free membership induction online or by phone. Members must sign up at the front desk in advance.",
+        "tags": [
+          "older",
+          "quiet"
+        ],
+        "price": 0,
+        "start": "14:00",
+        "end": "15:30",
+        "dates": [
+          "2027-02-05"
+        ],
+        "booking": "book"
+      },
+      {
+        "id": "islington-claremont-chinese-new-year-27",
+        "name": "Chinese New Year celebration",
+        "category": "culture",
+        "description": "Celebrate Chinese New Year with other members at Claremont.",
+        "venue": "Garden Hall, Claremont Project, 24–27 White Lion Street, London N1 9PD",
+        "join": "Book your free membership induction online or by phone. Members can ask at reception for a ticket. Check for available places.",
+        "tags": [
+          "older",
+          "quiet"
+        ],
+        "price": 0,
+        "start": "14:00",
+        "end": "15:30",
+        "dates": [
+          "2027-02-12"
+        ]
+      },
+      {
+        "id": "islington-claremont-hula-hoop-27",
+        "name": "Hula hoop workshop",
+        "category": "move",
+        "description": "Try hula hooping with Angie Mack.",
+        "venue": "Garden Hall, Claremont Project, 24–27 White Lion Street, London N1 9PD",
+        "join": "Book your free membership induction online or by phone. Members must sign up at the front desk in advance.",
+        "tags": [
+          "older",
+          "quiet"
+        ],
+        "price": 0,
+        "start": "14:00",
+        "end": "15:00",
+        "dates": [
+          "2027-02-19"
+        ],
+        "booking": "book"
+      },
+      {
+        "id": "islington-claremont-haiku-27",
+        "name": "Haiku workshop",
+        "category": "art",
+        "description": "Explore short poems with a fellow member.",
+        "venue": "Garden Hall, Claremont Project, 24–27 White Lion Street, London N1 9PD",
+        "join": "Book your free membership induction online or by phone. Members can ask at reception for a ticket. Check for available places.",
+        "tags": [
+          "older",
+          "quiet"
+        ],
+        "price": 0,
+        "start": "14:00",
+        "end": "16:00",
+        "dates": [
+          "2027-02-26"
+        ]
+      },
+      {
+        "id": "islington-claremont-magic-27",
+        "name": "Magic at Claremont",
+        "category": "culture",
+        "description": "Enjoy an hour with The Magic Company.",
+        "venue": "Garden Hall, Claremont Project, 24–27 White Lion Street, London N1 9PD",
+        "join": "Book your free membership induction online or by phone. Members can ask at reception for a ticket. Check for available places.",
+        "tags": [
+          "older",
+          "quiet"
+        ],
+        "price": 0,
+        "start": "14:00",
+        "end": "15:00",
+        "dates": [
+          "2027-03-05"
+        ]
+      },
+      {
+        "id": "islington-claremont-swing-27",
+        "name": "Swing dance workshop",
+        "category": "move",
+        "description": "Try swing dance with Swing Patrol.",
+        "venue": "Garden Hall, Claremont Project, 24–27 White Lion Street, London N1 9PD",
+        "join": "Book your free membership induction online or by phone. Members must sign up at the front desk in advance.",
+        "tags": [
+          "older",
+          "quiet"
+        ],
+        "price": 0,
+        "start": "14:00",
+        "end": "16:00",
+        "dates": [
+          "2027-03-12"
+        ],
+        "booking": "book"
+      },
+      {
+        "id": "islington-claremont-karaoke-27",
+        "name": "Karaoke",
+        "category": "music",
+        "description": "Get together for an afternoon of karaoke.",
+        "venue": "Garden Hall, Claremont Project, 24–27 White Lion Street, London N1 9PD",
+        "join": "Book your free membership induction online or by phone. Members can ask at reception for a ticket. Check for available places.",
+        "tags": [
+          "older",
+          "quiet"
+        ],
+        "price": 0,
+        "start": "14:00",
+        "end": "15:00",
+        "dates": [
+          "2027-03-19"
+        ]
+      },
+      {
+        "id": "islington-claremont-bowls-27",
+        "name": "Bowls with Arsenal",
+        "category": "move",
+        "description": "Play bowls with other members at a Friday drop-in.",
+        "venue": "Upper Hall, Claremont Project, 24–27 White Lion Street, London N1 9PD",
+        "join": "Book your free membership induction online or by phone. Members can ask at reception for a ticket. Check for available places.",
+        "tags": [
+          "older",
+          "quiet"
+        ],
+        "price": 0,
+        "start": "13:30",
+        "end": "15:30",
+        "dates": [
+          "2027-01-15",
+          "2027-01-29",
+          "2027-02-12",
+          "2027-02-26",
+          "2027-03-12"
+        ]
+      },
+      {
+        "id": "islington-claremont-creative-music-27",
+        "name": "Creative music workshops",
+        "category": "music",
+        "description": "Sing, play and create music with Tara Franks and students from the Guildhall School of Music.",
+        "venue": "Anya’s Hall, Claremont Project, 24–27 White Lion Street, London N1 9PD",
+        "join": "Book your free membership induction online or by phone. Members can ask at reception for a ticket. Check for available places.",
+        "tags": [
+          "older",
+          "quiet"
+        ],
+        "price": 0,
+        "start": "10:00",
+        "end": "11:00",
+        "dates": [
+          "2027-01-11",
+          "2027-01-18",
+          "2027-01-25",
+          "2027-02-08",
+          "2027-02-22"
+        ]
+      },
+      {
+        "id": "islington-claremont-vocal-recital-27",
+        "name": "Carolina Cespedes Paravicini in concert",
+        "category": "music",
+        "description": "Listen to a Tuesday afternoon vocal recital in the Garden Hall.",
+        "venue": "Garden Hall, Claremont Project, 24–27 White Lion Street, London N1 9PD",
+        "join": "Book your free membership induction online or by phone. Members can ask at reception for a ticket. Check for available places.",
+        "tags": [
+          "older",
+          "quiet"
+        ],
+        "price": 0,
+        "start": "14:00",
+        "end": "15:00",
+        "dates": [
+          "2027-01-05"
+        ]
+      },
+      {
+        "id": "islington-claremont-harp-27",
+        "name": "Harp concert",
+        "category": "music",
+        "description": "Listen to Elizabeth and Catherine Rajhans play the harp.",
+        "venue": "Garden Hall, Claremont Project, 24–27 White Lion Street, London N1 9PD",
+        "join": "Book your free membership induction online or by phone. Members can ask at reception for a ticket. Check for available places.",
+        "tags": [
+          "older",
+          "quiet"
+        ],
+        "price": 0,
+        "start": "14:00",
+        "end": "15:00",
+        "dates": [
+          "2027-01-12"
+        ]
+      },
+      {
+        "id": "islington-claremont-iljin-27",
+        "name": "Valerija Iljin in concert",
+        "category": "music",
+        "description": "Spend the afternoon listening to a vocal recital.",
+        "venue": "Garden Hall, Claremont Project, 24–27 White Lion Street, London N1 9PD",
+        "join": "Book your free membership induction online or by phone. Members can ask at reception for a ticket. Check for available places.",
+        "tags": [
+          "older",
+          "quiet"
+        ],
+        "price": 0,
+        "start": "14:00",
+        "end": "15:00",
+        "dates": [
+          "2027-01-19"
+        ]
+      },
+      {
+        "id": "islington-claremont-anstead-27",
+        "name": "Liberty Anstead in concert",
+        "category": "music",
+        "description": "Hear Liberty Anstead sing in the Tuesday concert series.",
+        "venue": "Garden Hall, Claremont Project, 24–27 White Lion Street, London N1 9PD",
+        "join": "Book your free membership induction online or by phone. Members can ask at reception for a ticket. Check for available places.",
+        "tags": [
+          "older",
+          "quiet"
+        ],
+        "price": 0,
+        "start": "14:00",
+        "end": "15:00",
+        "dates": [
+          "2027-01-26",
+          "2027-03-16"
+        ]
+      },
+      {
+        "id": "islington-claremont-guitar-27",
+        "name": "Guitar concert",
+        "category": "music",
+        "description": "Hear Harold Gordon Smith play guitar at Claremont.",
+        "venue": "Garden Hall, Claremont Project, 24–27 White Lion Street, London N1 9PD",
+        "join": "Book your free membership induction online or by phone. Members can ask at reception for a ticket. Check for available places.",
+        "tags": [
+          "older",
+          "quiet"
+        ],
+        "price": 0,
+        "start": "14:00",
+        "end": "15:00",
+        "dates": [
+          "2027-02-09"
+        ]
+      },
+      {
+        "id": "islington-claremont-violin-27",
+        "name": "Violin concert",
+        "category": "music",
+        "description": "Listen to Romana Szczepaniak play violin.",
+        "venue": "Garden Hall, Claremont Project, 24–27 White Lion Street, London N1 9PD",
+        "join": "Book your free membership induction online or by phone. Members can ask at reception for a ticket. Check for available places.",
+        "tags": [
+          "older",
+          "quiet"
+        ],
+        "price": 0,
+        "start": "14:00",
+        "end": "15:00",
+        "dates": [
+          "2027-02-16",
+          "2027-03-30"
+        ]
+      },
+      {
+        "id": "islington-claremont-trio-27",
+        "name": "Piano trio concert",
+        "category": "music",
+        "description": "Listen to a piano trio in Claremont’s Tuesday concert series.",
+        "venue": "Garden Hall, Claremont Project, 24–27 White Lion Street, London N1 9PD",
+        "join": "Book your free membership induction online or by phone. Members can ask at reception for a ticket. Check for available places.",
+        "tags": [
+          "older",
+          "quiet"
+        ],
+        "price": 0,
+        "start": "14:00",
+        "end": "15:00",
+        "dates": [
+          "2027-03-02"
+        ]
+      },
+      {
+        "id": "islington-claremont-piano-27",
+        "name": "Piano concert",
+        "category": "music",
+        "description": "Hear Maria Saakyan play piano in the Garden Hall.",
+        "venue": "Garden Hall, Claremont Project, 24–27 White Lion Street, London N1 9PD",
+        "join": "Book your free membership induction online or by phone. Members can ask at reception for a ticket. Check for available places.",
+        "tags": [
+          "older",
+          "quiet"
+        ],
+        "price": 0,
+        "start": "14:00",
+        "end": "15:00",
+        "dates": [
+          "2027-03-09"
+        ]
+      }
+    ]
+  },
+  {
+    "org": "FoodCycle",
+    "url": "https://foodcycle.org.uk/location/foodcycle-london-old-street/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "islington-foodcycle-london-old-street",
+        "name": "FoodCycle community meal in Old Street",
+        "description": "Sit down for a hot vegetarian meal prepared by volunteers and meet neighbours in Old Street.",
+        "category": "food",
+        "rule": {
+          "days": [
+            2
+          ],
+          "skip": [
+            "2026-12-29"
+          ]
+        },
+        "start": "19:00",
+        "price": 0,
+        "booking": "drop",
+        "who": "Everyone is welcome, including families. No booking needed.",
+        "expect": "Volunteers serve the meal at shared tables. Tell them about allergies when you arrive. Alternative dishes may not be available.",
+        "venue": "Vibast Community Centre 167 Old St, London EC1V 9NH",
+        "notes": "No meal on 29 Dec.",
+        "access": "FoodCycle lists a level venue. Accessible toilet available. No designated disabled parking.",
+        "tags": [
+          "family"
+        ],
+        "dates": [
+          "2027-01-05"
+        ]
+      }
+    ]
+  }
+]
