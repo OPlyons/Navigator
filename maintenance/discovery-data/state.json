@@ -5689,7 +5689,7 @@
     },
     {
       "id": "discovery-c1b054c2d59ee416eb6b",
-      "status": "proposed",
+      "status": "added",
       "firstSeen": "2026-12-18",
       "sourceCheckedOn": "2026-12-18",
       "resource": {
@@ -5731,11 +5731,14 @@
         "coverage"
       ],
       "evidence": "Richmond Council provides a direct public enquiry and self-referral route for adults with care and support needs. Its eligibility page confirms Richmond residence, age and needs criteria, free assessment, advice even where ongoing support is not eligible, and the later funding process.",
-      "limitations": "The sources do not establish what ongoing support an individual will receive or whether the council will fund it; these depend on assessment and financial circumstances."
+      "limitations": "The sources do not establish what ongoing support an individual will receive or whether the council will fund it; these depend on assessment and financial circumstances.",
+      "publishedResourceId": "richmond-upon-thames-discovered-12dd0935c9d3",
+      "publishedCommit": "9c7a6e3fef91cf02839d9f8c354b78940c66e09b",
+      "publishedOn": "2026-12-18"
     },
     {
       "id": "discovery-d2918967c2b680eead0c",
-      "status": "proposed",
+      "status": "added",
       "firstSeen": "2026-12-18",
       "sourceCheckedOn": "2026-12-18",
       "resource": {
@@ -5771,11 +5774,14 @@
         "coverage"
       ],
       "evidence": "Richmond Council's updated local support page identifies Refuge as the borough's independent domestic violence adviser service, describes who it supports, and provides a public referral route.",
-      "limitations": "The source does not state waiting times, physical accessibility or support availability outside the published weekday service. People should use a safe contact method and check current arrangements."
+      "limitations": "The source does not state waiting times, physical accessibility or support availability outside the published weekday service. People should use a safe contact method and check current arrangements.",
+      "publishedResourceId": "richmond-upon-thames-discovered-3f49f3480d46",
+      "publishedCommit": "9c7a6e3fef91cf02839d9f8c354b78940c66e09b",
+      "publishedOn": "2026-12-18"
     },
     {
       "id": "discovery-e7f0ea6687e1fc0a33f9",
-      "status": "proposed",
+      "status": "added",
       "firstSeen": "2026-12-18",
       "sourceCheckedOn": "2026-12-18",
       "resource": {
@@ -5817,11 +5823,14 @@
         "coverage"
       ],
       "evidence": "The provider and the local NHS mental-health trust both describe the Journey Recovery Hub as a free out-of-hours recovery café in Twickenham with drop-in and self-referral access for people in or close to mental-health crisis.",
-      "limitations": "The sources do not establish accessibility adjustments, capacity at a particular session or a guaranteed same-day response to remote contact. Opening times should be checked before travelling."
+      "limitations": "The sources do not establish accessibility adjustments, capacity at a particular session or a guaranteed same-day response to remote contact. Opening times should be checked before travelling.",
+      "publishedResourceId": "richmond-upon-thames-discovered-6d2c58f01952",
+      "publishedCommit": "9c7a6e3fef91cf02839d9f8c354b78940c66e09b",
+      "publishedOn": "2026-12-18"
     },
     {
       "id": "discovery-f88e610511ff53253d41",
-      "status": "proposed",
+      "status": "added",
       "firstSeen": "2026-12-18",
       "sourceCheckedOn": "2026-12-18",
       "resource": {
@@ -5863,7 +5872,10 @@
         "coverage"
       ],
       "evidence": "The forum's own site and Harrow Council's Local Offer both confirm a parent-led local service for Harrow families of children and young people with SEND, including information, support, events, coffee mornings and public contact routes.",
-      "limitations": "The sources do not establish a full current event timetable, accessibility at every venue or whether any individual activity has a cost. Check current arrangements before attending."
+      "limitations": "The sources do not establish a full current event timetable, accessibility at every venue or whether any individual activity has a cost. Check current arrangements before attending.",
+      "publishedResourceId": "harrow-discovered-726a4819ef46",
+      "publishedCommit": "9c7a6e3fef91cf02839d9f8c354b78940c66e09b",
+      "publishedOn": "2026-12-18"
     }
   ]
 }
