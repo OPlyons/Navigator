@@ -13,6 +13,8 @@ test('every area PDF is built from the current catalogue with all local listings
  const directory=JSON.parse(read('data/directory.json')),manifest=JSON.parse(read('dist/assets/directory-pdfs.json'));
  assert.equal(manifest.catalogueSha256,createHash('sha256').update(read('data/directory.json')).digest('hex'));
  assert.deepEqual(Object.keys(manifest.files),Object.keys(directory.areaDownloads));
+ assert.deepEqual(Object.keys(manifest.files).sort(),directory.directories.map(area=>area.id).sort());
+ assert.deepEqual(Object.values(manifest.files).flatMap(file=>file.ids).sort(),directory.resources.map(r=>r.id).sort());
  for(const [area,filename] of Object.entries(directory.areaDownloads)){
   const entry=manifest.files[area],pdf=read('dist/assets/'+filename);
   assert.equal(entry.filename,filename);
