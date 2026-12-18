@@ -780,21 +780,24 @@
         "Joy",
         "find support"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-18",
+      "nextReview": "2027-01-15",
       "sourceUrl": "https://www.brent.gov.uk/neighbourhoods-and-communities/community-directory",
       "sourceOwner": "Brent Council",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-18",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
+          "who",
+          "access",
+          "check",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "Brent Council still offers a directory searchable by area, service and age, and links to the new Joy directory. The linked search interface was readable. Individual services and availability were not checked.",
         "evidenceUrls": [
           "https://www.brent.gov.uk/neighbourhoods-and-communities/community-directory"
         ]
@@ -852,7 +855,7 @@
       "category": "Sport and movement",
       "description": "Local cycle rides, social events and support for cycling in Brent.",
       "who": "People interested in cycling and improving local cycling conditions.",
-      "access": "Use the council page to contact Brent Cycling Campaign.",
+      "access": "Use the email address on the council page to ask about rides or joining the group’s online meeting. The group meets online at 7pm on the first Tuesday of each month.",
       "check": "Check the distance, pace, meeting point and any equipment needs before joining a ride.",
       "url": "https://www.brent.gov.uk/parks-leisure-and-healthy-living/sports-clubs-and-activities/sport-activity-finder/brent-cycling-campaign-formerly-brent-cyclists",
       "phone": "",
@@ -863,22 +866,25 @@
         "social",
         "volunteering"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-18",
+      "nextReview": "2027-01-15",
       "sourceUrl": "https://www.brent.gov.uk/parks-leisure-and-healthy-living/sports-clubs-and-activities/sport-activity-finder/brent-cycling-campaign-formerly-brent-cyclists",
       "sourceOwner": "Brent Council",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-18",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "access",
+          "url"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "Brent Council lists the local cycling group, rides, social events, email contact and monthly online meeting. The club site was not readable, so individual ride details and costs are unconfirmed.",
         "evidenceUrls": [
-          "https://www.brent.gov.uk/parks-leisure-and-healthy-living/sports-clubs-and-activities/sport-activity-finder/brent-cycling-campaign-formerly-brent-cyclists"
+          "https://www.brent.gov.uk/parks-leisure-and-healthy-living/sports-clubs-and-activities/sport-activity-finder/brent-cycling-campaign-formerly-brent-cyclists",
+          "https://lcc.org.uk/groups/lcc-local-groups/"
         ]
       }
     },
@@ -901,22 +907,26 @@
         "Wembley",
         "Willesden"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-18",
+      "nextReview": "2027-01-15",
       "sourceUrl": "https://www.brent.gov.uk/parks-leisure-and-healthy-living/sports-clubs-and-activities/sport-activity-finder/brent-dolphins-swimming-club-at-vale-farm",
       "sourceOwner": "Brent Council",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-18",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "check",
+          "url"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "Brent Council confirms adult training, Masters sessions and the Willesden and Vale Farm pools. The linked club page could not be read. Adult trial arrangements, fees and places remain unconfirmed.",
         "evidenceUrls": [
-          "https://www.brent.gov.uk/parks-leisure-and-healthy-living/sports-clubs-and-activities/sport-activity-finder/brent-dolphins-swimming-club-at-vale-farm"
+          "https://www.brent.gov.uk/parks-leisure-and-healthy-living/sports-clubs-and-activities/sport-activity-finder/brent-dolphins-swimming-club-at-vale-farm",
+          "https://uk.gomotionapp.com/team/lrmbdsc/page/contact"
         ]
       }
     },
@@ -1787,7 +1797,7 @@
       "description": "A friendly group to share experiences, meet people and take part in wellbeing activities.",
       "who": "South Asian people in Harrow and Brent experiencing mental health challenges.",
       "access": "Contact Mind in Harrow using the service page to ask about joining.",
-      "check": "Free. Group meets in Harrow; check the next date and any access or language needs.",
+      "check": "The group is free and usually meets at Harrow Baptist Church in central Harrow. Ask the team to confirm the next date, venue and any language or access needs.",
       "url": "https://www.mindinharrow.org.uk/services/diya-south-asian-group/",
       "phone": "020 8426 0929",
       "picture": "community",
@@ -1798,8 +1808,8 @@
         "culture",
         "social connection"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-18",
+      "nextReview": "2027-01-15",
       "sourceUrl": "https://www.mindinharrow.org.uk/services/diya-south-asian-group/",
       "sourceOwner": "Mind in Harrow",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -1807,14 +1817,18 @@
         "culture-faith"
       ],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-18",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
+          "who",
+          "access",
+          "check",
+          "phone",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "Mind in Harrow confirms free peer support for South Asian community members in Harrow and Brent experiencing mental health challenges. The published list ends with a December session. Check the next date with the team.",
         "evidenceUrls": [
           "https://www.mindinharrow.org.uk/services/diya-south-asian-group/"
         ]
@@ -1827,8 +1841,8 @@
       "category": "Social connection and activities",
       "description": "Singing, art and gentle movement activities at the Wellbeing Centre.",
       "who": "Brent residents aged over 55; some activities have a higher age requirement.",
-      "access": "Phone the activities team to choose a session and check places.",
-      "check": "Prices vary: singing is listed as free, art £2 and movement classes £4. Confirm current costs.",
+      "access": "Call the activities team to choose a session. Book yoga and weight training in advance. If you want to go to the retirees’ drop-in, phone ahead.",
+      "check": "Singing is free and donations are welcome. Art costs £2 a session. Yoga, chair yoga, Zumba Gold and weight training cost £4 a session. The free drop-in for retirees is for people over 65.",
       "url": "https://www.eldersvoice.org.uk/what-we-do/wellbeing-centre/activities/",
       "phone": "020 8206 7502",
       "picture": "community",
@@ -1840,8 +1854,8 @@
         "social",
         "over 55"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-18",
+      "nextReview": "2027-01-15",
       "sourceUrl": "https://www.eldersvoice.org.uk/what-we-do/wellbeing-centre/activities/",
       "sourceOwner": "Elders Voice",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -1849,13 +1863,18 @@
         "older"
       ],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-18",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "check",
+          "phone",
+          "url"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "Elders Voice confirms the Brent age criteria, activities, class prices and phone number. It asks people to book yoga and weight training in advance and to call ahead for the retirees’ drop-in.",
         "evidenceUrls": [
           "https://www.eldersvoice.org.uk/what-we-do/wellbeing-centre/activities/"
         ]
@@ -1868,7 +1887,7 @@
       "category": "Sport and movement",
       "description": "A weekly five-kilometre community event where you can walk, jog, run or volunteer.",
       "who": "People who want to take part at their own pace or help as a volunteer.",
-      "access": "Follow the registration link on the council page and read the event information.",
+      "access": "Use the registration link on the council page before your first parkrun. You only need to register once. Bring a scannable copy of your barcode if you want a recorded time.",
       "check": "Free. Check the current meeting point and cancellations before travelling.",
       "url": "https://www.brent.gov.uk/events-in-brent/regular-events/park-run",
       "phone": "",
@@ -1881,20 +1900,24 @@
         "volunteering",
         "Gladstone Park"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-18",
+      "nextReview": "2027-01-15",
       "sourceUrl": "https://www.brent.gov.uk/events-in-brent/regular-events/park-run",
       "sourceOwner": "Brent Council",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-18",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "check",
+          "url"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "Brent Council confirms a free weekly 5k at Gladstone Park for walkers, runners, volunteers and spectators. It explains registration and timing. The event website and registration form were not readable here, so check for cancellations.",
         "evidenceUrls": [
           "https://www.brent.gov.uk/events-in-brent/regular-events/park-run"
         ]
@@ -33102,7 +33125,7 @@
       "category": "Mental health and wellbeing",
       "description": "The centre offers meditation courses, reflective activities and a low-noise room for reflection in Willesden Green.",
       "who": "People interested in the Brahma Kumaris approach to meditation and spiritual wellbeing.",
-      "access": "Browse the current programme or contact the centre about beginner courses and visiting.",
+      "access": "For the Quiet Room, ask at reception. It is open daily from 8am to 8pm and you do not need to book. For meditation courses, check the programme or contact the centre.",
       "check": "Activities are free, supported by donations. Check booking requirements for each event.",
       "url": "https://globalcooperationhouse.org/",
       "phone": "020 8727 3350",
@@ -33117,8 +33140,8 @@
         "free",
         "spiritual"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-18",
+      "nextReview": "2027-01-15",
       "sourceUrl": "https://gch.brahmakumaris.uk/meditation",
       "sourceOwner": "Brahma Kumaris / Global Co-operation House",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -33127,15 +33150,22 @@
         "wellbeing"
       ],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-18",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "check",
+          "phone",
+          "url"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "Global Co-operation House confirms Raja Yoga meditation, the Quiet Room in Willesden Green and the main phone. The provider says events and courses are free, with optional donations. Booking arrangements vary by activity.",
         "evidenceUrls": [
-          "https://gch.brahmakumaris.uk/meditation"
+          "https://gch.brahmakumaris.uk/meditation",
+          "https://globalcooperationhouse.org/",
+          "https://gch.brahmakumaris.uk/donations"
         ]
       }
     },
@@ -37584,20 +37614,24 @@
         "Legal advice and rights"
       ],
       "audiences": [],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-18",
+      "nextReview": "2027-01-15",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-18",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
-          "url"
+          "who",
+          "access",
+          "check",
+          "coverage"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "Limited check: the council lists free advice by appointment. LawWorks’ indexed entry supports the areas of law and Brent residence or work criteria. Its live page showed a verification screen, so confirm arrangements before attending.",
         "evidenceUrls": [
-          "https://www.lawworks.org.uk/find-legal-advice/individuals/john-fisher-free-legal-advice-clinic"
+          "https://www.lawworks.org.uk/find-legal-advice/individuals/john-fisher-free-legal-advice-clinic",
+          "https://www.brent.gov.uk/neighbourhoods-and-communities/community-directory/john-fisher-free-legal-advice-clinic"
         ]
       }
     },

@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "kind": "source_reviews",
+  "sourceDay": "2026-12-18",
+  "applied": [
+    {
+      "id": "brent-cycling-campaign",
+      "checkedOn": "2026-12-18",
+      "fields": [
+        "access"
+      ],
+      "beforeFingerprint": "05e94eaa68dd64c3ada7fdd5770b57426c1f76b8f284f15497a34da06b33ad22",
+      "afterFingerprint": "863d765eb84abbebda03e1bf6646a89530996829330321fabfa04546eab95174"
+    },
+    {
+      "id": "brent-directory",
+      "checkedOn": "2026-12-18",
+      "fields": [],
+      "beforeFingerprint": "8544deb2ed2b7508d327576cadf47da378fbf0f27b843e53738b9508de4258c0",
+      "afterFingerprint": "8544deb2ed2b7508d327576cadf47da378fbf0f27b843e53738b9508de4258c0"
+    },
+    {
+      "id": "brent-discovered-fc0494d78663",
+      "checkedOn": "2026-12-18",
+      "fields": [],
+      "beforeFingerprint": "8e72f03c5e3068fc262e8e00b8c9d087a6f5d8a1810e63cb583dbfab35691fff",
+      "afterFingerprint": "8e72f03c5e3068fc262e8e00b8c9d087a6f5d8a1810e63cb583dbfab35691fff"
+    },
+    {
+      "id": "brent-diya",
+      "checkedOn": "2026-12-18",
+      "fields": [
+        "check"
+      ],
+      "beforeFingerprint": "97c7980d7584d5ffde292a0f434d1b3837c5d2c60a48904a840c3b12ae6be41d",
+      "afterFingerprint": "6d67da8c2f10550dcec1752f946dfd6ca6c3e5c895e9fed59abbc81322c08399"
+    },
+    {
+      "id": "brent-dolphins-adult-swimming",
+      "checkedOn": "2026-12-18",
+      "fields": [],
+      "beforeFingerprint": "a63c3bf0f4fbbc95caf9d5c710476d5d71558466b826ab42aeaa74df9ab8e41e",
+      "afterFingerprint": "a63c3bf0f4fbbc95caf9d5c710476d5d71558466b826ab42aeaa74df9ab8e41e"
+    },
+    {
+      "id": "brent-elders-voice-activities",
+      "checkedOn": "2026-12-18",
+      "fields": [
+        "access",
+        "check"
+      ],
+      "beforeFingerprint": "29e0e869055c204f8d4621222bc28bad02f256440ec2610bd38cab23d991b68a",
+      "afterFingerprint": "128e35e425212a0ecc01db99b390f6b7e0d702f048853fa1cf5d0796e6c1753e"
+    },
+    {
+      "id": "brent-gladstone-parkrun",
+      "checkedOn": "2026-12-18",
+      "fields": [
+        "access"
+      ],
+      "beforeFingerprint": "65679f057009aa08386f4463e77069c104c89df3cbd13b05a8f5fd10dc770f31",
+      "afterFingerprint": "51f38b47a7e65e63964458f16cdb2afc082b5e8910308b61a6942adb2dc17836"
+    },
+    {
+      "id": "brent-global-cooperation-meditation",
+      "checkedOn": "2026-12-18",
+      "fields": [
+        "access"
+      ],
+      "beforeFingerprint": "2361d09706921ba8d353abf660a4da69c4b88b40b69519d7e141f7af8dbd66c6",
+      "afterFingerprint": "426158054551362a4543d990d3cee9e90a4412452601fd2e9d956d1eeadd741d"
+    }
+  ],
+  "skipped": []
+}
