@@ -6,3 +6,7 @@
 
 /assets/directory.json
   Access-Control-Allow-Origin: https://dtp.lxportal.space
+
+/whats-on/feeds/*
+  Content-Type: text/calendar; charset=utf-8
+  Cache-Control: public, max-age=0, must-revalidate

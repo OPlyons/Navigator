@@ -103,3 +103,132 @@ test('missing times never invent a scheduled duration or reserve an entire day',
   assert.doesNotMatch(calendarFile([timed],now),/DTEND|0 minute hold/);
   assert.equal(timed.finish,null);
 });
+
+import {eventFeeds} from '../../scripts/build-event-feeds.mjs';
+import {organiserFor} from '../../site/whats-on/organisers.js';
+
+const activity={
+  id:'willow-recovery',name:'Willow Circle',org:'Mind in Harrow',area:'harrow',category:'peer',
+  venue:'Willow Hall',description:'Peer support at Willow Hall',checked:'2026-12-18',
+  url:'https://example.org/willow',link:'https://booking.example.org/group',
+  join:'Ask for Jo',contact:'jo@example.org',notes:'Use the garden gate.',
+  start:'10:00',end:'11:00',dates:['2027-03-19','2027-04-02']
+};
+
+function feedFor(files,scope,neutral=false){
+  const variants=[...files].filter(([name])=>name.endsWith('-'+scope+'.ics'));
+  assert.equal(variants.length,2,'expected named and neutral feeds for '+scope);
+  const pair=variants.find(([,ics])=>ics.includes('Personal appointment')===neutral);
+  assert.ok(pair,'missing '+(neutral?'neutral':'named')+' feed for '+scope);
+  return pair;
+}
+
+function feedEntries(ics){
+  const unfolded=ics.replace(/\r\n[ \t]/g,'');
+  return [...unfolded.matchAll(/BEGIN:VEVENT\r\n([\s\S]*?)END:VEVENT/g)].map(([,block])=>
+    Object.fromEntries(block.trim().split('\r\n').map(line=>{
+      const i=line.indexOf(':');
+      return [line.slice(0,i),line.slice(i+1)];
+    })));
+}
+
+test('subscription feeds preserve UK wall times across BST and keep neutral URLs and entries free of activity details',()=>{
+  const files=new Map(eventFeeds(activity,now));
+  assert.equal(files.size,6);
+  for(const neutral of [false,true]){
+    const [,series]=feedFor(files,'all',neutral);
+    const rows=feedEntries(series);
+    assert.deepEqual(rows.map(e=>e.DTSTART),['20270319T100000Z','20270402T090000Z']);
+    assert.deepEqual(rows.map(e=>e.DTEND),['20270319T110000Z','20270402T100000Z']);
+    assert.notEqual(rows[0].UID,rows[1].UID);
+    for(const scope of ['all',...activity.dates]){
+      const [name,ics]=feedFor(files,scope,neutral);
+      assert.doesNotMatch(name,/willow|recovery|harrow|mind/i);
+      assert.ok(ics.split('\r\n').every(line=>Buffer.byteLength(line)<=75));
+      if(neutral){
+        assert.doesNotMatch(ics.replace(/\r\n[ \t]/g,''),/willow|recovery|peer support|harrow|mind in|garden gate|ask for jo|example\.org|^LOCATION:|^URL:/im);
+      }
+      const events=feedEntries(ics);
+      assert.equal(events.length,scope==='all'?2:1);
+      for(const e of events)assert.equal(e.SUMMARY,neutral?'Personal appointment':activity.name);
+    }
+  }
+});
+
+test('a revised time or cancellation updates the same subscription URL and UID with a later sequence',()=>{
+  const date=activity.dates[1];
+  const revised={...activity,changes:{[date]:{start:'12:00',end:'13:00'}}};
+  const original=new Map(eventFeeds(activity,now));
+  const edited=new Map(eventFeeds(revised,now+60000));
+  const cancelled=new Map(eventFeeds({...revised,dates:[activity.dates[0]],cancelled:[date]},now+120000));
+  const withdrawn=new Map(eventFeeds({...revised,status:'cancelled'},now+120000));
+  for(const neutral of [false,true]){
+    const [name,ics]=feedFor(original,date,neutral);
+    const [first]=feedEntries(ics);
+    assert.ok(first.UID);
+    assert.match(first.SEQUENCE,/^\d+$/);
+    assert.equal(first.STATUS,'CONFIRMED');
+    const [later]=feedEntries(edited.get(name));
+    assert.equal(later.UID,first.UID);
+    assert.equal(later.DTSTART,'20270402T110000Z');
+    assert.ok(+later.SEQUENCE>+first.SEQUENCE);
+    for(const feeds of [cancelled,withdrawn]){
+      const [last]=feedEntries(feeds.get(name));
+      assert.equal(last.UID,first.UID);
+      assert.equal(last.STATUS,'CANCELLED');
+      assert.equal(last.TRANSP,'TRANSPARENT');
+      assert.ok(+last.SEQUENCE>+later.SEQUENCE);
+      if(neutral)assert.doesNotMatch(feeds.get(name),/willow|harrow|example\.org/i);
+    }
+    const [seriesName]=feedFor(original,'all',neutral);
+    const [,initial]=feedEntries(original.get(seriesName));
+    const [kept,removed]=feedEntries(cancelled.get(seriesName));
+    assert.equal(kept.STATUS,'CONFIRMED');
+    assert.equal(removed.STATUS,'CANCELLED');
+    assert.equal(removed.UID,initial.UID);
+  }
+});
+
+test('booking closure preserves diary entries and a pause releases time without cancelling the date',()=>{
+  const e={...activity,dates:['2027-01-08'],deadline:'2026-12-17T18:00:00Z'};
+  assert.deepEqual(occurrences([e],now),[]);
+  const [name,ics]=feedFor(new Map(eventFeeds(e,now)),e.dates[0]);
+  const [booked]=feedEntries(ics);
+  assert.equal(booked.STATUS,'CONFIRMED');
+  const paused=new Map(eventFeeds({...e,status:'paused'},now));
+  const [hold]=feedEntries(paused.get(name));
+  assert.equal(hold.UID,booked.UID);
+  assert.equal(hold.STATUS,'TENTATIVE');
+  assert.equal(hold.TRANSP,'TRANSPARENT');
+});
+
+test('rule feeds honour skipped weeks, the holiday break and the six-week check window',()=>{
+  const e={...activity,dates:[],rule:{days:[5],from:'2026-12-19',skip:['2027-01-15']}};
+  const feeds=new Map(eventFeeds(e,now));
+  const [,ics]=feedFor(feeds,'all');
+  assert.doesNotMatch(ics,/^RRULE:/m);
+  const active=feedEntries(ics).filter(row=>row.STATUS!=='CANCELLED');
+  assert.deepEqual(active.map(row=>row.DTSTART),['20270108T100000Z','20270122T100000Z','20270129T100000Z']);
+  assert.ok(active.every(row=>row.STATUS==='TENTATIVE'));
+  const [,skipped]=feedFor(feeds,'2027-01-15');
+  assert.equal(feedEntries(skipped)[0].STATUS,'CANCELLED');
+});
+
+test('organiser filters use the credited organisation, including local Mind partners',()=>{
+  const selected={organisations:['Mind']};
+  for(const org of ['Mind BLMK','Islington Mind – Outcome','Voice Collective, Mind in Camden','Mind in Hillingdon & Hillingdon Libraries']){
+    const e={org,area:'harrow'};
+    const brand=organiserFor(e);
+    assert.equal(brand,'Mind');
+    assert.ok(matches({...e,brand},selected));
+    assert.ok(matches({...e,brand},{organisations:['NHS','Mind']}));
+    assert.ok(!matches({...e,brand},{...selected,area:'brent'}));
+  }
+  for(const org of ['Sport in Mind','Mindful Movement','Hillingdon Libraries','CNWL']){
+    const e={org,name:'Mind in Harrow',venue:'Mind in Harrow',resourceId:'harrow-mind',url:'https://www.mind.org.uk/'};
+    const brand=organiserFor(e);
+    assert.notEqual(brand,'Mind');
+    assert.ok(!matches({...e,brand},selected));
+    assert.ok(matches({...e,brand},{organisations:[]}));
+  }
+});

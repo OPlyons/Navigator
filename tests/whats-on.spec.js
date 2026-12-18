@@ -1,6 +1,7 @@
 import {test,expect} from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
 import {loadEvents} from '../scripts/build-whats-on.mjs';
+import {organiserFor} from '../site/whats-on/organisers.js';
 import {occurrences} from '../site/whats-on/dates.js';
 
 const events=await loadEvents(process.cwd());
@@ -81,6 +82,7 @@ test('add a single date to a personal calendar without saving a plan',async({pag
   const dialog=page.locator('#diary');
   await expect(dialog).toBeVisible();
   await expect(dialog.locator('#diary-name')).toHaveText(rows[0].name);
+  await dialog.locator('#diary-once').click();
   await expect(dialog.locator('#duration-label')).toBeVisible({visible:!!rows[0].at&&!rows[0].finish});
   await audit(page);await noOverflow(page);
   await dialog.locator('#diary-neutral').check();
@@ -123,4 +125,62 @@ test('returning browsers load the current calendar controls with their styles',a
   await page.locator('.card > .date-actions .diary').first().click();
   await expect(page.locator('#diary')).toBeVisible();
   expect(previous).toEqual([]);
+});
+
+test('browse by organisation across branches, combine filters and clear them',async({page})=>{
+  const mind=page.locator('#org-featured [data-org="Mind"]');
+  const mindRows=rows.filter(e=>organiserFor(e)==='Mind');
+  await mind.press('Enter');await expect(mind).toHaveAttribute('aria-pressed','true');
+  await expect(page.locator('#total')).toContainText(new Set(mindRows.map(e=>e.id)).size+' listings');
+  await expect(page.locator('.card .org-credit:not([data-by-org="Mind"])')).toHaveCount(0);
+  await page.locator('#basics [name=area]').selectOption(mindRows[0].area);
+  await expect(page.locator('.card').first()).toHaveAttribute('data-key',mindRows[0].key);
+  await page.locator('#org-browse').click();
+  await page.locator('#org-query').fill(mindRows[0].org);
+  await expect(page.locator('#org-list [data-org="Mind"]')).toHaveAttribute('aria-pressed','true');
+  await page.locator('#org-query').fill('FoodCycle');
+  await page.locator('#org-list [data-org="FoodCycle"]').click();
+  await noOverflow(page);await audit(page);
+  await page.locator('#org-apply').click();
+  await expect(page.locator('[data-remove-org]')).toHaveCount(2);
+  await page.locator('[data-remove-org="Mind"]').click();
+  await expect(mind).toHaveAttribute('aria-pressed','false');
+  await page.locator('#filters [type=reset]').click();
+  await expect(page.locator('[data-remove-org]')).toHaveCount(0);
+  const credit=page.locator('.card .org-credit').first(),name=await credit.getAttribute('data-by-org');
+  await credit.click();await expect(page.locator('[data-remove-org]')).toHaveAttribute('data-remove-org',name);
+  await page.locator('#org-browse').click();await page.locator('#org-reset').click();await page.keyboard.press('Escape');
+  await expect(page.locator('[data-remove-org]')).toHaveAttribute('data-remove-org',name);
+  await page.locator('#org-clear').click();await expect(page.locator('[data-remove-org]')).toHaveCount(0);
+});
+
+test('subscribe to the selected date or a whole group with a neutral option',async({page,request})=>{
+  await page.locator('[data-view=regular]').click();
+  const card=page.locator('.card:has(.routine)').first();
+  const [id,date]=(await card.getAttribute('data-key')).split('@');
+  await card.locator(':scope > .date-actions .diary').click();
+  await expect(page.locator('#diary-live')).toHaveAttribute('aria-pressed','true');
+  const link=page.locator('#feed-url');
+  const single=await link.inputValue();
+  expect(single).toContain('/whats-on/feeds/');expect(single.endsWith('-'+date+'.ics')).toBeTruthy();
+  await expect(page.locator('#feed-open')).toHaveAttribute('href',single.replace(/^https?:/,'webcal:'));
+  const response=await request.get(single);
+  expect(response.ok()).toBeTruthy();expect(response.headers()['content-type']).toContain('text/calendar');
+  const ics=(await response.text()).replaceAll('\r\n ','');
+  expect(ics.match(/BEGIN:VEVENT/g)).toHaveLength(1);expect(ics).toContain('UID:'+id+'-'+date+'@');
+  await page.locator('#diary-scope').selectOption('all');
+  const series=await link.inputValue();
+  expect(series.endsWith('-all.ics')).toBeTruthy();
+  expect((await (await request.get(series)).text()).match(/BEGIN:VEVENT/g).length).toBeGreaterThan(1);
+  await page.locator('#diary-neutral').check();
+  const neutral=await link.inputValue();expect(neutral).not.toBe(series);
+  const contents=await (await request.get(neutral)).text();
+  expect(contents).toContain('Personal appointment');expect(contents).not.toContain(id);
+  expect(contents).not.toMatch(/LOCATION:|URL:/);
+  await page.locator('#feed-copy').click();
+  await expect(page.locator('#feed-feedback')).toContainText(/copied|selected link/);
+  await audit(page);await noOverflow(page);
+  await page.keyboard.press('Escape');await expect(page.locator('#saved-count')).toHaveText('0');
+  await card.locator(':scope > .date-actions .diary').click();
+  await expect(link).toHaveValue(single);
 });

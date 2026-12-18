@@ -1,4 +1,5 @@
 import {dateText,frequency,calendarFile} from './dates.js';
+import {motif} from './motifs.js';
 import {categories,choices} from './search.js';
 
 export const esc=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -51,7 +52,9 @@ export function card(e,{areas,saved,open,other,clash}){
   return `<article class="card" data-key="${e.key}" aria-labelledby="title-${e.key}">
     <div class="when"><span>${esc(when.split(' ').slice(0,3).join(' '))}</span><strong>${timeLabel(e)}</strong><span class="state ${e.confirmed?'exact':''}">${tip}</span></div>
     <div class="about">
-      <div class="labels">${badge(e.category)}<span>${esc(where)}</span></div>
+      <div class="labels">${badge(e.category)}<span>${esc(where)}</span>
+        <button class="org-credit plain" data-by-org="${esc(e.brand)}">${motif(e.brand)}${esc(e.org)}<span class="visually-hidden"> · Filter by ${esc(e.brand)}</span></button>
+      </div>
       <h3 id="title-${e.key}">${esc(e.name)}</h3>
       <p>${esc(e.venue)}</p>
       <p class="meta">${esc(cost)} · ${booking} · ${esc(frequency(e))}</p>
