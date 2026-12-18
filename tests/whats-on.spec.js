@@ -18,6 +18,24 @@ test.beforeEach(async({page})=>{
   await page.clock.setFixedTime(fixed);await page.goto(path);
   await expect(page.locator('#results .card').first()).toBeVisible();
 });
+test('What’s On stays easy to find in the menu and with pictures hidden',async({page})=>{
+  const menu=page.locator('#menu-toggle'),nav=page.locator('#primary-nav');
+  if(await menu.isVisible())await menu.click();
+  const link=nav.getByRole('link',{name:'What’s On',exact:true});
+  await expect(link).toHaveAttribute('aria-current','page');
+  await expect(link.locator('svg')).toBeVisible();
+  await expect(link.locator('svg')).toHaveAttribute('aria-hidden','true');
+  await page.evaluate(()=>document.fonts.ready);
+  for(const width of [1150,1220,1280,1366,1440]){
+    await page.setViewportSize({width,height:800});
+    const tops=await nav.locator('a').evaluateAll(links=>links.map(a=>a.offsetTop));
+    expect(new Set(tops).size,'Menu rows at '+width+'px').toBe(1);
+  }
+  await page.locator('#reading-options summary').click();
+  await page.locator('#hide-pictures').click();await page.keyboard.press('Escape');
+  await expect(link.locator('svg')).toBeHidden();
+  await expect(link).toBeVisible();await noOverflow(page);
+});
 test('views, map, keyboard navigation, tablet and large text',async({page})=>{
   await audit(page);
   for(const view of ['today','tomorrow','week','weekend','month','regular','map']){
