@@ -37833,7 +37833,7 @@
       "category": "Social connection and activities",
       "description": "A volunteer helps you reconnect with other people, including after a hospital stay. You might practise getting out, find an activity or get help to stay in touch online.",
       "who": "Barnet residents aged 55 or over who feel isolated or are at risk of loneliness, want to reconnect, can consent and work with a volunteer, and manage their own personal care.",
-      "access": "Call Age UK Barnet or email enablingconnections@ageukbarnet.org.uk to discuss whether it suits you.",
+      "access": "Call Age UK Barnet or email enablingconnections@ageukbarnet.org.uk to discuss whether the service suits you. You can also use the referral form on the befriending page.",
       "check": "Free, for up to six months. Volunteers do not provide personal care or clinical support.",
       "coverage": "London Borough of Barnet.",
       "url": "https://www.ageuk.org.uk/barnet/our-services/befriending-94c1bc3e-a6fa-eb11-ba5e-00155d585af3/",
@@ -37852,18 +37852,23 @@
         "older"
       ],
       "sourceUrl": "https://www.ageuk.org.uk/barnet/our-services/befriending-94c1bc3e-a6fa-eb11-ba5e-00155d585af3/",
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-18",
+      "nextReview": "2027-01-15",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-18",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
-          "url"
+          "who",
+          "access",
+          "check",
+          "phone",
+          "url",
+          "coverage"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "Age UK Barnet confirms the free Enabling Connections service, eligibility, referral options and volunteer support for up to six months. New referrals go to Enabling Connections rather than the older befriending schemes. Volunteers do not provide personal care or clinical services.",
         "evidenceUrls": [
           "https://www.ageuk.org.uk/barnet/our-services/befriending-94c1bc3e-a6fa-eb11-ba5e-00155d585af3/"
         ]
@@ -37924,7 +37929,7 @@
       "category": "Mental health and wellbeing",
       "description": "Learn with others through courses such as gardening, art and ways to manage stress. Mind in Enfield and Barnet runs the college with Barnet and Southgate College.",
       "who": "Barnet residents interested in a wellbeing course.",
-      "access": "Email wellbeingactivities@mindeb.org.uk yourself. Mind will ask about your goals before you enrol.",
+      "access": "You can email wellbeingactivities@mindeb.org.uk yourself or use the Hub’s self-referral form on the Recovery College page. Mind will ask about your goals before you enrol.",
       "check": "Check which courses are running, whether there is a fee and when the next one starts.",
       "coverage": "Barnet.",
       "url": "https://www.barnetwellbeing.org.uk/the-recovery-college",
@@ -37941,20 +37946,25 @@
       ],
       "audiences": [],
       "sourceUrl": "https://www.barnetwellbeing.org.uk/the-recovery-college",
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-18",
+      "nextReview": "2027-01-15",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-18",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
-          "url"
+          "who",
+          "access",
+          "check",
+          "url",
+          "coverage"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "Barnet Wellbeing confirms the course examples, Barnet resident route, self-referral and short assessment. Mind offers an enquiry form. The pages give different callback numbers, so no number was added. Course fees and availability were not confirmed.",
         "evidenceUrls": [
-          "https://www.barnetwellbeing.org.uk/the-recovery-college"
+          "https://www.barnetwellbeing.org.uk/the-recovery-college",
+          "https://www.mindeb.org.uk/services-for-individuals/wellbeing/recovery-college-courses/"
         ]
       }
     },
@@ -38688,7 +38698,7 @@
       "url": "https://www.inclusionbarnet.org.uk/touchpoint-support/",
       "sourceUrl": "https://www.inclusionbarnet.org.uk/touchpoint-support/",
       "sourceOwner": "Inclusion Barnet",
-      "phone": "",
+      "phone": "020 3475 1306",
       "picture": "community",
       "tags": [
         "Inclusion Barnet — Touchpoint Peer Support",
@@ -38704,11 +38714,11 @@
         "disabled",
         "neurodivergent"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-18",
+      "nextReview": "2027-01-15",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-18",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -38716,10 +38726,11 @@
           "who",
           "access",
           "check",
-          "coverage",
-          "url"
+          "phone",
+          "url",
+          "coverage"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "Inclusion Barnet confirms free, individual peer support, the Barnet connection criteria, self-referral and help with the form. Waiting times vary and the provider accepts up to two referrals per person in 12 months.",
         "evidenceUrls": [
           "https://www.inclusionbarnet.org.uk/touchpoint-support/"
         ]
@@ -38732,13 +38743,13 @@
       "category": "Mental health and wellbeing",
       "description": "Talk with a wellbeing navigator about what you would like to change and which local groups or support might help.",
       "who": "People aged 17½ or over who live in Barnet and are registered with a Barnet GP.",
-      "access": "Use the self-referral link on the Hub page, or email info@barnetwellbeing.org.uk to arrange a conversation.",
+      "access": "Use the self-referral link on the Hub page, phone the team or email info@barnetwellbeing.org.uk to arrange a conversation.",
       "check": "Free. Appointments are available by contacting the team; the Hub is closed to walk-ins.",
       "coverage": "Barnet residents registered with a Barnet GP.",
       "url": "https://www.barnetwellbeing.org.uk/wellbeing-hub",
       "sourceUrl": "https://www.barnetwellbeing.org.uk/wellbeing-hub",
       "sourceOwner": "Barnet Wellbeing Service / Meridian Wellbeing",
-      "phone": "",
+      "phone": "03333 449 088",
       "picture": "talk",
       "tags": [
         "Barnet Wellbeing Hub",
@@ -38750,20 +38761,26 @@
         "mental health"
       ],
       "audiences": [],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-18",
+      "nextReview": "2027-01-15",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-18",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
-          "url"
+          "who",
+          "access",
+          "check",
+          "phone",
+          "url",
+          "coverage"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "The Hub confirms self-referral and appointments by email or phone, with no walk-ins. The service’s referral section says access is free for Barnet residents aged 17½ or over registered with a Barnet GP.",
         "evidenceUrls": [
-          "https://www.barnetwellbeing.org.uk/wellbeing-hub"
+          "https://www.barnetwellbeing.org.uk/wellbeing-hub",
+          "https://www.barnetwellbeing.org.uk/"
         ]
       }
     },
@@ -39972,7 +39989,7 @@
       "url": "https://www.meridianwellbeing.com/chinese-wellbeing-services",
       "sourceUrl": "https://www.meridianwellbeing.com/chinese-wellbeing-services",
       "sourceOwner": "Meridian Wellbeing",
-      "phone": "",
+      "phone": "020 7613 1008",
       "picture": "community",
       "tags": [
         "Meridian Wellbeing — Chinese Wellbeing Club",
@@ -39988,18 +40005,23 @@
       "audiences": [
         "culture-faith"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-18",
+      "nextReview": "2027-01-15",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-18",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
-          "url"
+          "who",
+          "access",
+          "check",
+          "phone",
+          "url",
+          "coverage"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "Meridian confirms the Monday club is open to everyone, runs mainly in Cantonese and includes tai chi, singing, dance and celebrations. The page lists a general contact number and the Hendon base. It does not confirm a fee or a place.",
         "evidenceUrls": [
           "https://www.meridianwellbeing.com/chinese-wellbeing-services"
         ]
@@ -40465,20 +40487,25 @@
         "Faith and belief communities"
       ],
       "audiences": [],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-18",
+      "nextReview": "2027-01-15",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-18",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
-          "url"
+          "who",
+          "access",
+          "url",
+          "coverage"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "The forum describes its work with Barnet faith communities and its social action projects. The enquiry form and mailing list are available. The published email address could not be independently matched; use the website contact route.",
         "evidenceUrls": [
-          "https://barnetmultifaithforum.org/"
+          "https://barnetmultifaithforum.org/",
+          "https://barnetmultifaithforum.org/about-us/",
+          "https://barnetmultifaithforum.org/contact-us/"
         ]
       }
     },
@@ -40489,33 +40516,39 @@
       "category": "Learning, work and volunteering",
       "description": "A local volunteer opportunity finder with help registering, applying for roles and discussing accessibility or other questions.",
       "who": "People looking for volunteering opportunities in and around Barnet.",
-      "access": "Register free on the opportunity database, then search by postcode and apply for suitable roles. Contact Volunteering Barnet if you need help.",
+      "access": "Register free with your email address, then search by postcode and apply for roles. For help, call Volunteering Barnet on weekdays from 10am to 4pm. You can also check its calendar for drop-ins.",
       "check": "An email address is needed for online registration. Check each role's requirements, location, expenses and accessibility before applying.",
       "coverage": "Barnet; individual role locations and eligibility vary.",
       "url": "https://volunteeringbarnet.org.uk/find-a-role/",
       "sourceUrl": "https://volunteeringbarnet.org.uk/find-a-role/",
       "sourceOwner": "Volunteering Barnet",
-      "phone": "",
+      "phone": "0300 365 9960",
       "picture": "book",
       "tags": [
         "Volunteering Barnet — find a volunteer role",
         "Learning, work and volunteering"
       ],
       "audiences": [],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-18",
+      "nextReview": "2027-01-15",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-18",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
-          "url"
+          "who",
+          "access",
+          "check",
+          "phone",
+          "url",
+          "coverage"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "Volunteering Barnet confirms free registration with an email address, postcode searches and help with applying or accessibility. The team offers phone support on weekdays. Check the requirements and expenses for each role.",
         "evidenceUrls": [
-          "https://volunteeringbarnet.org.uk/find-a-role/"
+          "https://volunteeringbarnet.org.uk/find-a-role/",
+          "https://volunteeringbarnet.org.uk/contact-us/"
         ]
       }
     },
@@ -40539,20 +40572,24 @@
         "Legal advice and rights"
       ],
       "audiences": [],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-18",
+      "nextReview": "2027-01-15",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-18",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
+          "who",
+          "access",
+          "check",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "Middlesex confirms free supervised advice for the local community and an appointment request with initial assessment. Indexed LawWorks information describes term-time appointments in Hendon. Confirm availability and area coverage directly; no precise catchment was established.",
         "evidenceUrls": [
-          "https://www.mdx.ac.uk/about-us/our-faculties/faculty-of-business-and-law/legal-advice-clinic/"
+          "https://www.mdx.ac.uk/about-us/our-faculties/faculty-of-business-and-law/legal-advice-clinic/",
+          "https://lawworks.org.uk/find-legal-advice/individuals/middlesex-legal-advice-clinic-mdx-lac"
         ]
       }
     },
