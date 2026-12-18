@@ -1,0 +1,339 @@
+{
+  "schemaVersion": 1,
+  "day": "2026-12-18",
+  "catalogueCount": 999,
+  "results": [
+    {
+      "id": "milton-keynes-saass",
+      "status": "changes_found",
+      "summary": "SAASS says it cannot take new referrals for adult counselling in Milton Keynes. Peer support, services for children and young people and adult counselling in Buckinghamshire remain open for referrals. Check the undated Christmas arrangements directly.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.milton-keynes.gov.uk/adult-social-care/adult-social-care-directory/sexual-assault-and-abuse-support-service",
+          "ownerType": "council",
+          "note": "Milton Keynes City Council confirms the local number and support for sexual assault and abuse, including childhood and non-recent abuse.",
+          "retrieval": "page"
+        },
+        {
+          "url": "https://saassbmk.org.uk/",
+          "ownerType": "provider",
+          "note": "SAASS describes information and guidance, counselling and its weekly Thrive2gether peer support group. The more specific referral page sets out current exceptions.",
+          "retrieval": "page"
+        },
+        {
+          "url": "https://saassbmk.org.uk/make-a-referral/",
+          "ownerType": "provider",
+          "note": "The referral page, updated 17 December 2026, distinguishes Milton Keynes adult counselling from other open routes and gives a confidential form. The holiday dates omit the year.",
+          "retrieval": "page"
+        }
+      ],
+      "findings": [
+        {
+          "field": "description",
+          "currentValue": "Specialist support after sexual assault or abuse, including childhood abuse. The service offers information, counselling and a weekly peer support group.",
+          "proposedValue": "Specialist help after sexual assault or abuse, including childhood abuse. SAASS offers information and weekly peer support. It is not taking new referrals for adult counselling in Milton Keynes. Adult counselling referrals remain open in Buckinghamshire.",
+          "reason": "The general description could lead someone in Milton Keynes to expect they can start adult counselling through this service.",
+          "sourceUrl": "https://saassbmk.org.uk/make-a-referral/",
+          "evidence": "The provider says funding prevents new Milton Keynes adult counselling referrals. It expressly keeps peer support and Buckinghamshire adult counselling open for referrals.",
+          "priority": "urgent"
+        },
+        {
+          "field": "access",
+          "currentValue": "Contact the Milton Keynes number or email support@saassbmk.org.uk. To refer yourself, use the confidential referral form on the provider’s website, not the general message box.",
+          "proposedValue": "For adult counselling in Milton Keynes, SAASS suggests asking your GP about alternatives. Peer support and services for children and young people are still taking referrals. Contact the Milton Keynes number or email support@saassbmk.org.uk. To refer yourself, use the confidential referral form on the provider’s website, not the general message box.",
+          "reason": "Give a practical alternative for the affected service and distinguish it from routes that are still open.",
+          "sourceUrl": "https://saassbmk.org.uk/make-a-referral/",
+          "evidence": "SAASS directs adults seeking counselling in Milton Keynes to their GP to explore alternatives. Its confidential referral route remains available for other services, including peer and young people’s support.",
+          "priority": "urgent"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "44a3249953e9ccf35485d72bf3778b7a0aa60a8fa61517f30de545b4cf441052"
+    },
+    {
+      "id": "camden-new-horizon",
+      "status": "no_change_found",
+      "summary": "Camden and New Horizon confirm help with housing, health and skills for 16 to 24 year olds. The London day centre has weekday morning drop-ins. Afternoon access is for workshops, activities or appointments. No separate gateway eligibility check was made.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.camden.gov.uk/camden-advice-network",
+          "ownerType": "council",
+          "note": "Camden lists the service, ages 16–24 and the areas of advice.",
+          "retrieval": "page"
+        },
+        {
+          "url": "https://nhyouthcentre.org.uk/young-person/get-help/",
+          "ownerType": "provider",
+          "note": "New Horizon confirms 10am to 1.15pm weekday drop-in, help getting ID and advice and advocacy for 16 and 17 year olds.",
+          "retrieval": "page"
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "36ed80c15c3e05f4262f4583af0523d0b36b5d998d648acd071f5aee28240434"
+    },
+    {
+      "id": "milton-keynes-unity",
+      "status": "no_change_found",
+      "summary": "UnityMK confirms its usual welfare and breakfast hours at Unity Park Station, practical help and seasonal night shelters. Check bank holiday arrangements with the team: its Christmas notice does not state a year. No shelter places were confirmed.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.unitymk.org/need-help",
+          "ownerType": "provider",
+          "note": "The help page confirms the Milton Keynes address and welfare contact route. It offers advice before homelessness as well as practical support for people who are homeless.",
+          "retrieval": "page"
+        },
+        {
+          "url": "https://www.unitymk.org/ups-welfare-centre",
+          "ownerType": "provider",
+          "note": "The welfare page confirms weekday breakfast and different Friday drop-in hours. Holiday arrangements are not dated by year.",
+          "retrieval": "page"
+        },
+        {
+          "url": "https://www.unitymk.org/nightshelter",
+          "ownerType": "provider",
+          "note": "The winter shelter works with the council and operates seasonally. Guests are invited; this does not establish access on arrival.",
+          "retrieval": "page"
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "d3eec93eefa467f009221e277437ba355bcb7ceb0ca56b3a311f5dff6e16a356"
+    },
+    {
+      "id": "wider-centrepoint-helpline",
+      "status": "changes_found",
+      "summary": "Centrepoint confirms free weekday housing advice, WhatsApp hours and council referrals for accommodation. Holiday dates need review: the provider lists 28 December where the Navigator notice lists 26 December. The provider does not state the year. Check directly before relying on holiday hours.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://centrepoint.org.uk/do-you-need-help/i-need-help-now/speak-someone",
+          "ownerType": "provider",
+          "note": "Phone, webchat, web messages, WhatsApp, interpretation, ages 16–25, family and friends and England coverage confirmed. Its two Christmas notices both list 25 and 28 December and 1 January without a year. The dated Navigator notice remains unverified.",
+          "retrieval": "page"
+        }
+      ],
+      "findings": [
+        {
+          "field": "check",
+          "currentValue": "The helpline normally opens Monday–Friday, 9am–5pm. Centrepoint accommodation needs a council referral and is not arranged directly through the helpline.",
+          "proposedValue": "The helpline normally opens Monday to Friday, 9am to 5pm. Check Christmas opening times on Centrepoint’s website before calling, especially for 28 December. Centrepoint accommodation needs a council referral and cannot be arranged through the helpline.",
+          "reason": "The provider lists a 28 December exception that is missing from Navigator’s separate holiday notice. Confirm the year before changing that dated notice.",
+          "sourceUrl": "https://centrepoint.org.uk/do-you-need-help/i-need-help-now/speak-someone",
+          "evidence": "Both the telephone and WhatsApp sections list a 28 December closure without a year. The ordinary telephone hours and accommodation referral requirements are confirmed. The reminder does not assert a closure for a particular year.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "39b01990b08761dc5e2b7011c900951dea9786652a699f3f3e02089e102e6f84"
+    },
+    {
+      "id": "ealing-foodbank",
+      "status": "changes_found",
+      "summary": "Ealing Foodbank confirms emergency food, the borough criteria and voucher routes. Its pages still disagree about first visits without a voucher. Check before travelling. The holiday rota changes the usual opening days at Southall and Acton.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://ealing.foodbank.org.uk/get-help/extra-help-and-foodbank-vouchers/",
+          "ownerType": "provider",
+          "note": "The foodbank confirms who it helps, the office phone, the limited hub vouchers and the Ealing Advice Service client requirement.",
+          "retrieval": "page"
+        },
+        {
+          "url": "https://ealing.foodbank.org.uk/get-help/visiting-a-foodbank/",
+          "ownerType": "provider",
+          "note": "The visit guide describes emergency food and says people visiting a foodbank for the first time do not need a voucher.",
+          "retrieval": "page"
+        },
+        {
+          "url": "https://ealing.foodbank.org.uk/locations/",
+          "ownerType": "provider",
+          "note": "Locations says all visitors need a voucher. It lists alternative opening days at St Anselm’s in Southall and the Acton centre.",
+          "retrieval": "page"
+        }
+      ],
+      "findings": [
+        {
+          "field": "check",
+          "currentValue": "Most visitors need a voucher. Community Hubs have limited vouchers and Ealing Advice Service only issues them to its clients. If you’ve never used a foodbank before, call Ealing Foodbank before travelling without a voucher, as its guidance differs between pages. Check your centre’s holiday times before setting out.",
+          "proposedValue": "Most visitors need a voucher. Community Hubs have limited vouchers and Ealing Advice Service only issues them to clients. First visit without a voucher? Call the foodbank before travelling as its pages disagree. St Anselm’s in Southall opens on 22 and 29 December instead of 24 and 31 December. Acton closes on 25 December and 1 January, with an extra opening on 30 December. Check your centre’s holiday times.",
+          "reason": "The usual Thursday and Friday rotas change over the holidays. Distinguish the two Southall venues.",
+          "sourceUrl": "https://ealing.foodbank.org.uk/locations/",
+          "evidence": "The holiday entries move Southall’s Thursday centre to the two Tuesdays and list a Wednesday opening in Acton between its two Friday closures.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "18ce236d9d7b3ddda1ffe42e32a0926566632911583ef1dd159f0e8dd7416e7b"
+    },
+    {
+      "id": "ealing-advice-service",
+      "status": "changes_found",
+      "summary": "West London Mind confirms free advice, the advice service referral route and option 1. Its age wording is “over 18”; check directly if aged 18. Ealing Mencap lists a phone service break between Christmas and New Year without exact dates.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.wlmind.org.uk/get-support/ealing-advice-service/",
+          "ownerType": "provider",
+          "note": "The mental health advice route is for Ealing adults. West London Mind gives the ESAS route, number, option and weekday hours. It cannot accept referrals directly.",
+          "retrieval": "page"
+        },
+        {
+          "url": "https://www.ealingmencap.org.uk/help-services/advice-and-support/advice-service/",
+          "ownerType": "provider",
+          "note": "The lead provider confirms free advice, weekday telephone hours, and closures at weekends, on bank holidays and between Christmas and New Year.",
+          "retrieval": "page"
+        }
+      ],
+      "findings": [
+        {
+          "field": "who",
+          "currentValue": "Adults aged 18+ in Ealing experiencing mental health difficulties.",
+          "proposedValue": "For adults living in Ealing who are experiencing mental health difficulties. West London Mind says “over 18”. If you’re 18, check with the advice service.",
+          "reason": "The existing wording guarantees eligibility at 18, which the mental health route does not expressly confirm.",
+          "sourceUrl": "https://www.wlmind.org.uk/get-support/ealing-advice-service/",
+          "evidence": "West London Mind uses “Over 18” for this route. The wider advice service has a broader remit; eligibility at exactly 18 is not assumed.",
+          "priority": "normal"
+        },
+        {
+          "field": "check",
+          "currentValue": "Referrals go through the advice service, not directly to Mind. The phone line is Monday to Friday, 10am to 4pm.",
+          "proposedValue": "Contact the advice service rather than Mind for a referral. Telephone advice is available Monday to Friday, 10am to 4pm, except on bank holidays and between Christmas and New Year.",
+          "reason": "The usual weekday hours omit the lead provider’s holiday exceptions.",
+          "sourceUrl": "https://www.ealingmencap.org.uk/help-services/advice-and-support/advice-service/",
+          "evidence": "Ealing Mencap’s telephone advice FAQ lists weekday hours and the holiday closures. It does not give specific reopening dates.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "8af98bd1fa1929167f3e95c8d9a73f32cb03e58ca1931b98e716857202403638"
+    },
+    {
+      "id": "hillingdon-citizens-advice",
+      "status": "no_change_found",
+      "summary": "The Uxbridge office is not open for drop-ins. The free Adviceline and Hillingdon residence requirement are confirmed. Telephone days differ: the national directory lists Wednesday and Thursday; the local contact page lists Monday to Friday. Check before calling.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.citizensadvice.org.uk/about-us/contact-us/local-citizens-advice/0014K000009EMMuQAO/",
+          "ownerType": "official_network",
+          "note": "The national Citizens Advice listing confirms the borough requirement, phone, local website and suspended drop-in service at Uxbridge.",
+          "retrieval": "page"
+        },
+        {
+          "url": "https://www.hillingdoncab.org.uk/",
+          "ownerType": "provider",
+          "note": "The local service lists free general and specialist advice for Hillingdon residents, including benefits, debt and work.",
+          "retrieval": "page"
+        },
+        {
+          "url": "https://www.hillingdoncab.org.uk/contact/",
+          "ownerType": "provider",
+          "note": "The local contact page confirms the free assessor line. It lists more telephone days than the network entry.",
+          "retrieval": "page"
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "da05ccdda31df9b49fe7a15be7275ff93dcfe6ae9d47dca1f339eea52291100c"
+    },
+    {
+      "id": "westminster-citizens-advice",
+      "status": "changes_found",
+      "summary": "Citizens Advice Westminster confirms free advice, option 4, online enquiries and first come, first served hub assessments. Its Christmas closure notice applies to the helpline. Check individual sessions on the calendar.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.westminstercab.org.uk/",
+          "ownerType": "provider",
+          "note": "The December 2026 page gives the phone number, option, enquiry routes, subjects and the Christmas and New Year telephone break.",
+          "retrieval": "page"
+        },
+        {
+          "url": "https://www.westminstercab.org.uk/events/",
+          "ownerType": "provider",
+          "note": "The events calendar confirms hub assessments for Westminster residents, people placed elsewhere by the council and people experiencing homelessness without a connection to another borough.",
+          "retrieval": "page"
+        }
+      ],
+      "findings": [
+        {
+          "field": "check",
+          "currentValue": "Free and confidential. Check the hub’s opening times and eligibility.",
+          "proposedValue": "Advice is free and confidential. The helpline closes at 12.30pm on 24 December and reopens at 9.15am on 4 January. Check the events calendar for each hub’s opening times and eligibility.",
+          "reason": "The provider has announced a break in telephone advice. In-person sessions have their own arrangements.",
+          "sourceUrl": "https://www.westminstercab.org.uk/",
+          "evidence": "The current homepage specifies the closing and reopening dates and times for the helpline and links separately to in-person support.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "0494cfa2b9c7080d5cabfaf31dac83ede31dd7f6135ae1ffec07dd289967812c"
+    }
+  ]
+}

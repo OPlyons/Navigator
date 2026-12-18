@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-12-17",
+  "updatedOn": "2026-12-18",
   "sourceSnapshot": {
     "url": "https://trello.com/b/qVjC7adv",
     "publisher": "Centre for ADHD & Autism Support (CAAS)",
@@ -10,7 +10,7 @@
     "publishedOutboundLinksReviewed": 375
   },
   "board": {
-    "lastComparedOn": "2026-12-17",
+    "lastComparedOn": "2026-12-18",
     "status": "active_cards_compared",
     "activePublishedCardIds": [
       "0IRkC4Om",
@@ -342,7 +342,7 @@
       }
     ],
     "archivedCards": [],
-    "evidence": "337 active cards across 30 open lists: 310 of 311 published IDs and 27 known navigation cards. No new cards or newly missing cards. The Royal Holloway study card remains absent; neither archival nor recruitment status is confirmed.",
+    "evidence": "On 18 December, 337 active cards on 30 open lists matched 310 published IDs and 27 known navigation cards. No additions or newly missing cards. The previously missing study card remains absent; neither archival nor recruitment is confirmed.",
     "boardLastActivity": "2026-12-14T10:19:30.395Z",
     "activeCardCount": 337,
     "ignoredNavigationCardIds": [
@@ -482,6 +482,17 @@
       },
       {
         "day": "2026-12-17",
+        "activeCards": 337,
+        "publishedCards": 311,
+        "unseenCards": 27,
+        "ignoredNavigationCards": 27,
+        "newResourceCards": [],
+        "missingPublishedCards": [
+          "8XkMEmWG"
+        ]
+      },
+      {
+        "day": "2026-12-18",
         "activeCards": 337,
         "publishedCards": 311,
         "unseenCards": 27,
@@ -2185,16 +2196,15 @@
         }
       ],
       "sourceUrls": [
-        "https://www.autism.org.uk/autism-services-directory",
-        "https://www.autism.org.uk/autism-services-directory/directory-user-guides",
-        "https://www.autismlinks.co.uk/support-groups"
+        "https://www.autismlinks.co.uk/support-groups",
+        "https://www.autism.org.uk/autism-services-directory"
       ],
       "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-18",
+      "nextEligibleCheck": "2026-12-21",
       "dueOn": "2026-12-22",
-      "lastAttempt": "2026-12-17",
+      "lastAttempt": "2026-12-18",
       "lastOutcome": "unable_to_verify",
-      "evidence": "The public source card points to Autism Links support groups. That page returned HTTP 403, so the named directory could not be verified. The displayed National Autistic Society alternative and its guide confirm a UK directory covering social groups. No closure inferred.",
+      "evidence": "Autism Links’ group directory still returned HTTP 403. The National Autistic Society’s alternative directory is readable, but it does not verify the original offer. Keep the labelled alternative; no closure inferred.",
       "attempts": [
         {
           "day": "2026-12-17",
@@ -2206,11 +2216,21 @@
           ],
           "evidence": "The public source card points to Autism Links support groups. That page returned HTTP 403, so the named directory could not be verified. The displayed National Autistic Society alternative and its guide confirm a UK directory covering social groups. No closure inferred.",
           "nextRetry": "2026-12-18"
+        },
+        {
+          "day": "2026-12-18",
+          "outcome": "unable_to_verify",
+          "sourceUrls": [
+            "https://www.autismlinks.co.uk/support-groups",
+            "https://www.autism.org.uk/autism-services-directory"
+          ],
+          "evidence": "Autism Links’ group directory still returned HTTP 403. The National Autistic Society’s alternative directory is readable, but it does not verify the original offer. Keep the labelled alternative; no closure inferred.",
+          "nextRetry": "2026-12-21"
         }
       ],
-      "nextRetry": "2026-12-18",
-      "retryCount": 0,
-      "consecutiveFailures": 1
+      "nextRetry": "2026-12-21",
+      "retryCount": 1,
+      "consecutiveFailures": 2
     },
     "8XkMEmWG": {
       "title": "Research on cognition in older autistic adults",
@@ -2618,15 +2638,60 @@
         }
       ],
       "sourceUrls": [
-        "https://swanscotland.org/about-us"
+        "https://swanscotland.org/about-us",
+        "https://swanscotland.org/services-and-events"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-18",
+      "nextEligibleCheck": "2027-01-08",
+      "dueOn": "2027-01-15",
+      "lastAttempt": "2026-12-18",
+      "lastOutcome": "source_confirmed",
+      "evidence": "SWAN describes its work with autistic women, girls and non-binary people across Scotland. Its events page lists local social meet-ups and online groups. Participation rules differ by event.",
+      "attempts": [
+        {
+          "day": "2026-12-18",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://swanscotland.org/about-us",
+            "https://swanscotland.org/services-and-events"
+          ],
+          "evidence": "SWAN describes its work with autistic women, girls and non-binary people across Scotland. Its events page lists local social meet-ups and online groups. Participation rules differ by event.",
+          "findings": [
+            {
+              "field": "description",
+              "currentValue": "A Scottish network offering community and information for autistic women.",
+              "proposedValue": "SWAN is an autistic-led charity in Scotland for autistic women, girls and non-binary people. It offers information, local meet-ups and online groups. Check each event for who can join.",
+              "sourceUrls": [
+                "https://swanscotland.org/about-us",
+                "https://swanscotland.org/services-and-events"
+              ]
+            },
+            {
+              "field": "links",
+              "currentValue": [
+                {
+                  "label": "About SWAN",
+                  "url": "https://swanscotland.org/about-us"
+                }
+              ],
+              "proposedValue": [
+                {
+                  "label": "About SWAN",
+                  "url": "https://swanscotland.org/about-us"
+                },
+                {
+                  "label": "SWAN services and events",
+                  "url": "https://swanscotland.org/services-and-events"
+                }
+              ],
+              "sourceUrls": [
+                "https://swanscotland.org/about-us",
+                "https://swanscotland.org/services-and-events"
+              ]
+            }
+          ]
+        }
+      ]
     },
     "9kzrHGfg": {
       "title": "Equality Act guidance",
@@ -2642,13 +2707,30 @@
       "sourceUrls": [
         "https://www.gov.uk/guidance/equality-act-2010-guidance"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-18",
+      "nextEligibleCheck": "2027-01-08",
+      "dueOn": "2027-01-15",
+      "lastAttempt": "2026-12-18",
+      "lastOutcome": "source_confirmed",
+      "evidence": "GOV.UK explicitly identifies England, Scotland and Wales as the scope of this guidance on protection from discrimination at work and in wider society.",
+      "attempts": [
+        {
+          "day": "2026-12-18",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://www.gov.uk/guidance/equality-act-2010-guidance"
+          ],
+          "evidence": "GOV.UK explicitly identifies England, Scotland and Wales as the scope of this guidance on protection from discrimination at work and in wider society.",
+          "finding": {
+            "field": "description",
+            "currentValue": "Official information about the Equality Act 2010 and protection from discrimination.",
+            "proposedValue": "GOV.UK explains how the Equality Act 2010 protects people from discrimination at work and in wider society. This guidance covers England, Scotland and Wales.",
+            "sourceUrls": [
+              "https://www.gov.uk/guidance/equality-act-2010-guidance"
+            ]
+          }
+        }
+      ]
     },
     "9sOuKfaM": {
       "title": "Study of LGBTQ+ neurodivergent adults and sexual health",
@@ -8014,15 +8096,15 @@
     }
   },
   "summary": {
-    "asOf": "2026-12-17",
+    "asOf": "2026-12-18",
     "total": 293,
     "sourceChecksOverdue": 0,
-    "eligibleRemaining": 239,
+    "eligibleRemaining": 237,
     "firstDueOn": "2026-12-22",
-    "remainingDueByFirstDeadline": 241,
-    "remainingCapacityByFirstDeadline": 90,
-    "minimumShortfallByFirstDeadline": 151,
+    "remainingDueByFirstDeadline": 239,
+    "remainingCapacityByFirstDeadline": 87,
+    "minimumShortfallByFirstDeadline": 152,
     "capacitySufficient": false,
-    "note": "292 resources shared the 24 November baseline. Of 54 attempts since 15 December, 51 were confirmed. Autism Links is due for retry on 18 December and the Ealing group on 19 December. Further failures may reduce coverage. Harrow Talking Therapies: self-referral confirmed, GP eligibility wording held for review because CNWL pages disagree."
+    "note": "292 resources shared the 24 November baseline. Of 57 attempts since 15 December, 53 were confirmed. The Ealing group is due for retry on 19 December and Autism Links on 21 December. Further failures may reduce coverage. Harrow Talking Therapies GP eligibility wording is held for review because CNWL pages disagree."
   }
 }

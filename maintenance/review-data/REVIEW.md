@@ -1,8 +1,8 @@
 # Directory review queue
 
-Updated: 2026-12-17. 999 of 999 listings attempted in the last 28 days.
+Updated: 2026-12-18. 999 of 999 listings attempted in the last 28 days.
 997 listings had provider or official source content read in that period.
-Last recorded run: 2026-12-17.
+Last recorded run: 2026-12-18.
 2 listings are overdue for a source check. Routine capacity: 1344 per 28 days.
 
 Automated source checks do not confirm availability. Evidence-backed factual updates and actual source-check dates are published through the normal quality checks; ambiguous findings stay here.
@@ -36,32 +36,32 @@ Field: **access** · **Priority review**
 - Source: <https://ealing.foodbank.org.uk/get-help/extra-help-and-foodbank-vouchers/>
 - First found: 2026-12-15; last seen: 2026-12-15.
 
-### Acas employment advice — wider-support
-Field: **check**
-- Current: Helpline: Monday–Friday, 8am–6pm. Advice is free; normal call charges can apply.
-- Suggested: Advice is free, but your phone provider may charge for the call. Usual hours are Monday to Friday, 8am to 6pm. Over Christmas 2026, the helpline closes at 5pm on 23, 29 and 30 December and 4pm on 24 and 31 December. It’s closed 25–28 December and 1–3 January. Usual hours resume on 4 January 2027.
-- Why: The standard weekday hours would suggest the helpline is open on days when Acas has announced closures or an earlier finish.
-- Evidence summary: Acas lists 8am starts and 5pm finishes on 23, 29 and 30 December, 4pm finishes on 24 and 31 December, closures from 25 to 28 December and 1 to 3 January and normal hours from 4 January.
-- Source: <https://www.acas.org.uk/contact/get-advice>
-- First found: 2026-12-17; last seen: 2026-12-17.
+### Sexual Assault and Abuse Support Service — milton-keynes
+Field: **description** · **Priority review**
+- Current: Specialist support after sexual assault or abuse, including childhood abuse. The service offers information, counselling and a weekly peer support group.
+- Suggested: Specialist help after sexual assault or abuse, including childhood abuse. SAASS offers information and weekly peer support. It is not taking new referrals for adult counselling in Milton Keynes. Adult counselling referrals remain open in Buckinghamshire.
+- Why: The general description could lead someone in Milton Keynes to expect they can start adult counselling through this service.
+- Evidence summary: The provider says funding prevents new Milton Keynes adult counselling referrals. It expressly keeps peer support and Buckinghamshire adult counselling open for referrals.
+- Source: <https://saassbmk.org.uk/make-a-referral/>
+- First found: 2026-12-18; last seen: 2026-12-18.
 
-### ADHD UK — wider-support
-Field: **check**
-- Current: Support group tickets are free, with optional donations. Separate marketplace services may charge.
-- Suggested: Support group tickets are free. If you see a payment prompt, choose “Can’t pay at the moment?” on the session page. Donations are optional. Separate marketplace services may charge.
-- Why: Make the free booking route clear for people who see a request for payment.
-- Evidence summary: ADHD UK identifies the no-payment option on each session page and asks for donations only if possible.
-- Source: <https://events.adhduk.co.uk/events/>
-- First found: 2026-12-17; last seen: 2026-12-17.
+### Sexual Assault and Abuse Support Service — milton-keynes
+Field: **access** · **Priority review**
+- Current: Contact the Milton Keynes number or email support@saassbmk.org.uk. To refer yourself, use the confidential referral form on the provider’s website, not the general message box.
+- Suggested: For adult counselling in Milton Keynes, SAASS suggests asking your GP about alternatives. Peer support and services for children and young people are still taking referrals. Contact the Milton Keynes number or email support@saassbmk.org.uk. To refer yourself, use the confidential referral form on the provider’s website, not the general message box.
+- Why: Give a practical alternative for the affected service and distinguish it from routes that are still open.
+- Evidence summary: SAASS directs adults seeking counselling in Milton Keynes to their GP to explore alternatives. Its confidential referral route remains available for other services, including peer and young people’s support.
+- Source: <https://saassbmk.org.uk/make-a-referral/>
+- First found: 2026-12-18; last seen: 2026-12-18.
 
-### Barnet Carers — Adult Carers Team — barnet
+### Centrepoint — housing help for ages 16–25 — wider-support
 Field: **check**
-- Current: Arrange an appointment before visiting the office.
-- Suggested: For this assessment, Barnet Carers says you must be an unpaid carer aged 18 or over caring for someone over 18. Parent carers looking after someone under 18 can still ask for support. Arrange an appointment before visiting the office.
-- Why: The assessment has specific age criteria that do not apply to every form of support from Barnet Carers.
-- Evidence summary: The assessment page specifies an unpaid carer aged at least 18 caring for someone over 18. It separately confirms support for parent carers looking after someone under 18.
-- Source: <https://barnetcarers.org/carers-assessments/>
-- First found: 2026-12-17; last seen: 2026-12-17.
+- Current: The helpline normally opens Monday–Friday, 9am–5pm. Centrepoint accommodation needs a council referral and is not arranged directly through the helpline.
+- Suggested: The helpline normally opens Monday to Friday, 9am to 5pm. Check Christmas opening times on Centrepoint’s website before calling, especially for 28 December. Centrepoint accommodation needs a council referral and cannot be arranged through the helpline.
+- Why: The provider lists a 28 December exception that is missing from Navigator’s separate holiday notice. Confirm the year before changing that dated notice.
+- Evidence summary: Both the telephone and WhatsApp sections list a 28 December closure without a year. The ordinary telephone hours and accommodation referral requirements are confirmed. The reminder does not assert a closure for a particular year.
+- Source: <https://centrepoint.org.uk/do-you-need-help/i-need-help-now/speak-someone>
+- First found: 2026-12-18; last seen: 2026-12-18.
 
 ### Citizens Advice Westminster — westminster
 Field: **check**
@@ -72,6 +72,15 @@ Field: **check**
 - Source: <https://www.westminstercab.org.uk/>
 - First found: 2026-12-17; last seen: 2026-12-17.
 
+### Citizens Advice Westminster — westminster
+Field: **check**
+- Current: Free and confidential. Check the hub’s opening times and eligibility.
+- Suggested: Advice is free and confidential. The helpline closes at 12.30pm on 24 December and reopens at 9.15am on 4 January. Check the events calendar for each hub’s opening times and eligibility.
+- Why: The provider has announced a break in telephone advice. In-person sessions have their own arrangements.
+- Evidence summary: The current homepage specifies the closing and reopening dates and times for the helpline and links separately to in-person support.
+- Source: <https://www.westminstercab.org.uk/>
+- First found: 2026-12-18; last seen: 2026-12-18.
+
 ### Ealing Advice Service: mental health advice route — ealing
 Field: **who**
 - Current: Adults aged 18+ in Ealing experiencing mental health difficulties.
@@ -80,6 +89,33 @@ Field: **who**
 - Evidence summary: Mind says “Over 18”, while Navigator says “18+”. The general advice service covers Ealing residents but does not settle this specialist criterion.
 - Source: <https://www.wlmind.org.uk/get-support/ealing-advice-service/>
 - First found: 2026-12-16; last seen: 2026-12-16.
+
+### Ealing Advice Service: mental health advice route — ealing
+Field: **who**
+- Current: Adults aged 18+ in Ealing experiencing mental health difficulties.
+- Suggested: For adults living in Ealing who are experiencing mental health difficulties. West London Mind says “over 18”. If you’re 18, check with the advice service.
+- Why: The existing wording guarantees eligibility at 18, which the mental health route does not expressly confirm.
+- Evidence summary: West London Mind uses “Over 18” for this route. The wider advice service has a broader remit; eligibility at exactly 18 is not assumed.
+- Source: <https://www.wlmind.org.uk/get-support/ealing-advice-service/>
+- First found: 2026-12-18; last seen: 2026-12-18.
+
+### Ealing Advice Service: mental health advice route — ealing
+Field: **check**
+- Current: Referrals go through the advice service, not directly to Mind. The phone line is Monday to Friday, 10am to 4pm.
+- Suggested: Contact the advice service rather than Mind for a referral. Telephone advice is available Monday to Friday, 10am to 4pm, except on bank holidays and between Christmas and New Year.
+- Why: The usual weekday hours omit the lead provider’s holiday exceptions.
+- Evidence summary: Ealing Mencap’s telephone advice FAQ lists weekday hours and the holiday closures. It does not give specific reopening dates.
+- Source: <https://www.ealingmencap.org.uk/help-services/advice-and-support/advice-service/>
+- First found: 2026-12-18; last seen: 2026-12-18.
+
+### Ealing Foodbank — ealing
+Field: **check**
+- Current: Most visitors need a voucher. Community Hubs have limited vouchers and Ealing Advice Service only issues them to its clients. If you’ve never used a foodbank before, call Ealing Foodbank before travelling without a voucher, as its guidance differs between pages. Check your centre’s holiday times before setting out.
+- Suggested: Most visitors need a voucher. Community Hubs have limited vouchers and Ealing Advice Service only issues them to clients. First visit without a voucher? Call the foodbank before travelling as its pages disagree. St Anselm’s in Southall opens on 22 and 29 December instead of 24 and 31 December. Acton closes on 25 December and 1 January, with an extra opening on 30 December. Check your centre’s holiday times.
+- Why: The usual Thursday and Friday rotas change over the holidays. Distinguish the two Southall venues.
+- Evidence summary: The holiday entries move Southall’s Thursday centre to the two Tuesdays and list a Wednesday opening in Acton between its two Friday closures.
+- Source: <https://ealing.foodbank.org.uk/locations/>
+- First found: 2026-12-18; last seen: 2026-12-18.
 
 ### Hillingdon Citizens Advice — hillingdon
 Field: **check**
@@ -90,24 +126,6 @@ Field: **check**
 - Source: <https://www.citizensadvice.org.uk/about-us/contact-us/local-citizens-advice/0014K000009EMMuQAO/>
 - First found: 2026-12-16; last seen: 2026-12-16.
 
-### London LGBTQ+ Community Centre — meetups and activities — wider-support
-Field: **who**
-- Current: LGBTQ+ people in London. Some events are for particular communities or age groups.
-- Suggested: LGBTQ+ people of all ages are welcome. Anyone under 16 must visit with a parent, guardian or responsible adult. Some events are for specific age groups or communities.
-- Why: The existing note about individual events omits the centre-wide accompaniment rule.
-- Evidence summary: The centre welcomes all ages but requires a parent, guardian or responsible adult for visitors under 16. It gives separate age guidance for events.
-- Source: <https://londonlgbtqcentre.org/faqs/>
-- First found: 2026-12-17; last seen: 2026-12-17.
-
-### London LGBTQ+ Community Centre — meetups and activities — wider-support
-Field: **access**
-- Current: Check What’s on and follow the event’s booking details. Use the linked Eventbrite page if the calendar is not working.
-- Suggested: Choose an event in What’s on and follow its booking link. Most use Eventbrite. You need a ticket unless the event page says otherwise, for example for a drop-in.
-- Why: A calendar listing does not mean people can turn up without booking.
-- Evidence summary: What’s on says events require a ticket unless marked otherwise and gives drop-ins as an example. The linked FAQs confirm that most bookings use Eventbrite and some organisers handle bookings themselves.
-- Source: <https://londonlgbtqcentre.org/whats-on/>
-- First found: 2026-12-17; last seen: 2026-12-17.
-
 ### New Horizon Youth Centre — camden
 Field: **check**
 - Current: Check the current access route and service availability with the centre.
@@ -116,15 +134,6 @@ Field: **check**
 - Evidence summary: New Horizon welcomes ages 16 to 24 and offers advice for 16 and 17 year olds. It describes the Gateway as 18 to 25, whereas the Gateway help page addresses ages 16 to 25. No exclusion inferred.
 - Source: <https://nhyouthcentre.org.uk/young-person/get-help/>
 - First found: 2026-12-14; last seen: 2026-12-16.
-
-### Queen Mother Sports Centre — westminster
-Field: **check**
-- Current: There is a charge to take part. Ask about pay-as-you-go access, concessions, suitable sessions and any access support.
-- Suggested: Check the price for your session. Westminster residents can get a free ActiveWestminster card for pay-as-you-go discounts. Take original proof of address to a local leisure centre to register. Ask the centre about membership rates and access support.
-- Why: Clarify the difference between a free discount card and the cost of an activity.
-- Evidence summary: Westminster offers residents a free card for casual use, requests original proof of residence at a leisure centre and directs regular membership enquiries to the centre.
-- Source: <https://active.westminster.gov.uk/card/>
-- First found: 2026-12-17; last seen: 2026-12-17.
 
 ### Sexual Assault and Abuse Support Service — milton-keynes
 Field: **check**
