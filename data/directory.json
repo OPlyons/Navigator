@@ -495,7 +495,7 @@
       "description": "Group running with a focus on connection and representation for Black women.",
       "who": "Black women aged 18 and over, including people new to running.",
       "access": "Use the provider’s Join Our Next Run link and choose the North West London session.",
-      "check": "Free. Check the meeting point and current session; Brent Council lists a local group.",
+      "check": "Runs are free and take place on Tuesdays in term time. Meet at 6.50pm for a 7pm start. Check Heylo for the next date and meeting point. There is no bag drop.",
       "url": "https://www.blackgirlsdorun.co.uk/north-west-london",
       "phone": "",
       "picture": "community",
@@ -507,8 +507,8 @@
         "beginner",
         "social"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-18",
+      "nextReview": "2027-01-15",
       "sourceUrl": "https://www.blackgirlsdorun.co.uk/",
       "sourceOwner": "Black Girls Do Run UK",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -517,15 +517,19 @@
         "culture-faith"
       ],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-18",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
+          "who",
+          "access",
+          "check",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "The club confirms free North West London runs for Black women aged 18 and over, including beginners. The local page specifies term time only and directs runners to Heylo for dates.",
         "evidenceUrls": [
+          "https://www.blackgirlsdorun.co.uk/",
           "https://www.blackgirlsdorun.co.uk/north-west-london"
         ]
       }
@@ -671,7 +675,7 @@
       "category": "Carers and family",
       "description": "Practical and emotional support, advice, activities and help with caring responsibilities.",
       "who": "Unpaid adult and young carers in Brent.",
-      "access": "Contact the centre to register and discuss the support you want.",
+      "access": "Contact the centre to register and discuss the support you want. The office is open Monday to Friday, 9am to 5pm.",
       "check": "Ask about carers assessments, benefits advice, breaks and mental health carer support.",
       "url": "https://brentcarerscentre.org.uk/",
       "phone": "020 3802 7070",
@@ -683,8 +687,8 @@
         "benefits",
         "support groups"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-18",
+      "nextReview": "2027-01-15",
       "sourceUrl": "https://brentcarerscentre.org.uk/",
       "sourceOwner": "Brent Carers Centre",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -693,15 +697,22 @@
         "carers"
       ],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-18",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "check",
+          "phone",
+          "url"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "Brent Carers Centre confirms support for unpaid adult and young carers. The centre lists weekday office hours, registration, assessments, help with benefit forms and support for carers of people with mental health conditions or dementia.",
         "evidenceUrls": [
-          "https://brentcarerscentre.org.uk/"
+          "https://brentcarerscentre.org.uk/",
+          "https://brentcarerscentre.org.uk/contact-us/",
+          "https://brentcarerscentre.org.uk/what-we-do/hub-services-carers/"
         ]
       }
     },
@@ -713,7 +724,7 @@
       "description": "A lived experience group offering connection, wellbeing sessions and a voice in local mental health change.",
       "who": "People interested in mental wellbeing and lived experience involvement in Brent.",
       "access": "Contact the team to ask about membership and joining Wellbeing Thursdays.",
-      "check": "Wellbeing Thursdays are for members. Confirm the next session and any access needs before attending.",
+      "check": "Wellbeing Thursdays are for members and run from 11am to 1pm at Ashford Place. Check the next date and discuss any access needs before attending.",
       "url": "https://www.ashfordplace.org.uk/our-work/supporting-health-wellbeing/brent-changing-mindsets",
       "phone": "020 8208 8591",
       "picture": "community",
@@ -726,20 +737,25 @@
         "co-production",
         "formerly Brent Thrive"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-18",
+      "nextReview": "2027-01-15",
       "sourceUrl": "https://www.ashfordplace.org.uk/our-work/supporting-health-wellbeing/brent-changing-mindsets",
       "sourceOwner": "Ashford Place",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-18",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "check",
+          "phone",
+          "url"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "Ashford Place describes the Brent mental health group and confirms its members-only Thursday sessions. Contact the team about joining and check the next date. No charge or availability assumed.",
         "evidenceUrls": [
           "https://www.ashfordplace.org.uk/our-work/supporting-health-wellbeing/brent-changing-mindsets"
         ]
@@ -1161,9 +1177,9 @@
       "category": "Culture, identity and belonging",
       "description": "Social and cultural activities alongside support for the local Irish community.",
       "who": "Irish people in Brent, including older people and Irish Travellers.",
-      "access": "Contact BIAS to ask about the Active Ageing programme and lunch clubs.",
-      "check": "Check membership, current activities, costs and any transport needs.",
-      "url": "https://www.brent.gov.uk/neighbourhoods-and-communities/community-directory/brent-irish-advisory-service",
+      "access": "You can attend a lunch club week by week without becoming a member. Check the Active Ageing page for venues and times, or call BIAS to confirm the next session.",
+      "check": "Entry costs £5. Refreshments are provided. Ask BIAS about transport or any access needs before you go.",
+      "url": "https://biasbrent.co.uk/get-support/active-ageing/",
       "phone": "020 8459 6655",
       "picture": "community",
       "tags": [
@@ -1173,8 +1189,8 @@
         "culture",
         "social"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-18",
+      "nextReview": "2027-01-15",
       "sourceUrl": "https://www.brent.gov.uk/neighbourhoods-and-communities/community-directory/brent-irish-advisory-service",
       "sourceOwner": "Brent Council",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -1183,15 +1199,21 @@
         "older"
       ],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-18",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "check",
+          "phone",
+          "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "Brent Council describes the wider advice service. BIAS lists four Active Ageing lunch clubs, £5 entry and no membership requirement. Confirm the next date with the provider.",
         "evidenceUrls": [
-          "https://biasbrent.co.uk/"
+          "https://www.brent.gov.uk/neighbourhoods-and-communities/community-directory/brent-irish-advisory-service",
+          "https://biasbrent.co.uk/get-support/active-ageing/"
         ]
       }
     },
@@ -1549,8 +1571,8 @@
         "community",
         "Brondesbury Park"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-18",
+      "nextReview": "2027-01-15",
       "sourceUrl": "https://www.brent.gov.uk/neighbourhoods-and-communities/community-directory/brondesbury-park-united-synagogue",
       "sourceOwner": "Brent Council — Brondesbury Park United Synagogue listing",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -1558,15 +1580,18 @@
         "culture-faith"
       ],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-18",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "phone",
+          "url"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "Brent Council confirms the Modern Orthodox community, Brondesbury Park address and office phone. The synagogue website was not readable directly. Visiting arrangements, membership fees and current events remain unconfirmed.",
         "evidenceUrls": [
-          "https://www.brent.gov.uk/neighbourhoods-and-communities/community-directory/brondesbury-park-united-synagogue"
+          "https://www.brent.gov.uk/neighbourhoods-and-communities/community-directory/brondesbury-park-united-synagogue",
+          "https://theus.org.uk/our-communities/"
         ]
       }
     },
@@ -1578,7 +1603,7 @@
       "description": "A Bosnian community café with conversation, games and cultural connection in Willesden.",
       "who": "People aged 50 and over; the provider says the space is open to all backgrounds.",
       "access": "Email info@bhcac.org.uk to ask about the next café session at the BHCAC centre, or check the current social-activities page.",
-      "check": "A £2 suggested donation is advertised on a pay-what-you-feel basis. The café has summer and December breaks; check the next date and access.",
+      "check": "The café usually runs on Wednesdays from 2pm to 4pm. It takes a break in July and August and from mid to late December. The suggested donation is £2, but you can give what you feel able to. Confirm the next date before travelling.",
       "url": "https://bhcac.org.uk/what-we-do/social-activities/",
       "phone": "",
       "picture": "people",
@@ -1592,8 +1617,8 @@
         "older people",
         "50+"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-18",
+      "nextReview": "2027-01-15",
       "sourceUrl": "https://bhcac.org.uk/what-we-do/social-activities/",
       "sourceOwner": "Bosnia and Herzegovina Community Advice Centre",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -1602,16 +1627,20 @@
         "culture-faith"
       ],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-18",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
+          "who",
+          "access",
+          "check",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "BHCAC confirms the Willesden café for people aged 50+, with games and conversation, a suggested £2 donation and seasonal breaks. Check the next session before visiting.",
         "evidenceUrls": [
-          "https://bhcac.org.uk/what-we-do/social-activities/"
+          "https://bhcac.org.uk/what-we-do/social-activities/",
+          "https://bhcac.org.uk/assets/documents/privacy-notice#page=1"
         ]
       }
     },
@@ -1668,8 +1697,8 @@
       "category": "Sport and movement",
       "description": "Volunteer-led bicycle maintenance workshops and community bike repair.",
       "who": "Adults wanting to learn basic bike maintenance or volunteer.",
-      "access": "Email info@cycletastic.org.uk to book a learn-to-fix session or check the next open shed.",
-      "check": "Seasonal sessions at Our Yard, Clitterhouse Farm in nearby Cricklewood. Learn-to-fix sessions are free; ask about repairs, parts, access and current dates.",
+      "access": "You need to book Learn to Fix in advance. Email info@cycletastic.org.uk to ask for the next workshop. For a drop-in repair session, check the latest shed opening dates before travelling.",
+      "check": "Learn to Fix workshops at Clitterhouse Farm are free. The bike shed closes during the cold winter months. Ask about reopening dates, repair costs and access. Bike parts are sold separately.",
       "url": "https://cycletastic.org.uk/",
       "phone": "07773 865917",
       "picture": "community",
@@ -1680,21 +1709,24 @@
         "volunteering",
         "Kilburn"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-18",
+      "nextReview": "2027-01-15",
       "sourceUrl": "https://cycletastic.org.uk/",
       "sourceOwner": "Cycletastic",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-18",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
+          "who",
+          "access",
+          "check",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "Cycletastic confirms free Learn to Fix workshops at Clitterhouse Farm with advance booking. The shed closes during the cold winter months. No future date or phone number could be confirmed from the pages read.",
         "evidenceUrls": [
           "https://cycletastic.org.uk/"
         ]
@@ -1708,7 +1740,7 @@
       "description": "Adapted games and multi-sport sessions at Willesden Sports Centre.",
       "who": "Disabled people aged eight and over, including adults; carers can be involved.",
       "access": "Use the provider booking link or ask the team about support needs.",
-      "check": "Listed at £4 per session, in term time. Confirm the current session before booking.",
+      "check": "Sessions cost £4 per person and run on Saturdays from 2pm to 4pm in term time. Check the next date before booking.",
       "url": "https://disabilitysportscoach.org.uk/get-active/community-clubs/club-brent/",
       "phone": "",
       "picture": "community",
@@ -1720,8 +1752,8 @@
         "basketball",
         "inclusive"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-18",
+      "nextReview": "2027-01-15",
       "sourceUrl": "https://disabilitysportscoach.org.uk/get-active/community-clubs/club-brent/",
       "sourceOwner": "Disability Sports Coach",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -1730,16 +1762,20 @@
         "carers"
       ],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-18",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
+          "who",
+          "access",
+          "check",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "Club Brent and its booking page list adapted sports at Willesden Sports Centre for £4 per person. Both specify ages 8+ in the age field despite broader introductory wording. No places confirmed.",
         "evidenceUrls": [
-          "https://disabilitysportscoach.org.uk/get-active/community-clubs/club-brent/"
+          "https://disabilitysportscoach.org.uk/get-active/community-clubs/club-brent/",
+          "https://book.plinth.org.uk/e/bXkXEL9EqT8p06frQGPN"
         ]
       }
     },
