@@ -32,11 +32,9 @@ export function download(rows,name){
   link.href=URL.createObjectURL(new Blob([calendarFile(rows)],{type:'text/calendar;charset=utf-8'}));
   link.download=name+'.ics';link.click();setTimeout(()=>URL.revokeObjectURL(link.href),30000);
 }
-function google(e){
-  if(!e.at || !e.finish)return '';
-  const iso=n=>new Date(n).toISOString().replace(/[-:]/g,'').replace('.000','');
-  const params=new URLSearchParams({action:'TEMPLATE',text:(e.confirmed?'':'Check first — ')+e.name,dates:iso(e.at)+'/'+iso(e.finish),location:e.venue,details:(e.confirmed?'Check availability. ':'Check date before travel. ')+e.url});
-  return outside('https://calendar.google.com/calendar/render?'+params,'Google Calendar');
+function diaryButton(e){
+  const label=esc(e.name+' on '+dateText(e.date)+' '+timeLabel(e));
+  return `<button class="diary" data-export="${e.key}" aria-haspopup="dialog" aria-label="Add to calendar, ${label}"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 2v6m10-6v6M3 10h18m-9 2v7m-3.5-3.5h7"/></svg> Add to calendar</button>`;
 }
 const pair=(key,value)=>value?'<dt>'+key+'</dt><dd>'+esc(value)+'</dd>':'';
 export const timeLabel=e=>e.start?e.start+(e.end?'–'+e.end:''):'Check time';
@@ -68,18 +66,19 @@ export function card(e,{areas,saved,open,other,clash}){
         ${pair('Access',e.access||'Ask the organiser about access before you go.')}${pair('More details',tags.join(' · '))}
         ${pair('Contact',e.contact)}${pair('Before you go',e.notes)}${pair('Source checked',dateText(e.checked))}
         </dl>
-        ${!e.confirmed?'<p><strong>Check first.</strong> This date follows the usual timetable. The organiser hasn’t confirmed this individual session.</p>':''}
+        ${e.status==='check'?'<p><strong>Check first.</strong> Confirm the date and time with the organiser before you go.</p>':!e.confirmed?'<p><strong>Check first.</strong> This date follows the usual timetable. The organiser hasn’t confirmed this individual session.</p>':''}
         <div class="links">${source} ${directions} ${e.service?outside(e.service.url,e.service.name):''}</div>
-        ${other.length?'<details class="routine"><summary>More dates · build a routine</summary>'+other.map(r=>'<div class="routine-row"><span>'+esc(dateText(r.date))+' · '+timeLabel(r)+' · '+(r.confirmed?'Published':'Check first')+'</span><button data-save="'+r.key+'" aria-pressed="'+saved.has(r.key)+'" aria-label="'+(saved.has(r.key)?'Saved ✓':'Save')+' '+esc(r.name+' '+dateText(r.date))+'">'+(saved.has(r.key)?'Saved ✓':'Save')+'</button></div>').join('')+'</details>':''}
+        ${other.length?'<details class="routine"><summary>More dates · build a routine</summary>'+other.map(r=>'<div class="routine-row"><span>'+esc(dateText(r.date))+' · '+timeLabel(r)+' · '+(r.confirmed?'Published':'Check first')+'</span><div class="date-actions">'+diaryButton(r)+'<button data-save="'+r.key+'" aria-pressed="'+saved.has(r.key)+'" aria-label="'+(saved.has(r.key)?'Saved ✓':'Save')+' '+esc(r.name+' '+dateText(r.date))+'">'+(saved.has(r.key)?'Saved ✓':'Save')+'</button></div></div>').join('')+'</details>':''}
         <div class="links tools"><a href="${permalink(e)}">Link to this date</a>
           <button class="plain" data-copy="${e.key}">Copy link</button>
-          <button class="plain" data-export="${e.key}">Add to calendar (.ics)</button> ${google(e)}
           <button class="plain" data-correct="${e.key}">Report a change</button>
         </div>
-        <p class="fine">Open the .ics file in Apple Calendar or Outlook, or import it into Google Calendar. Check for changes before travelling.</p>
       </details>
       <div class="print-only">${esc([e.join,e.contact,e.url].filter(Boolean).join(' · '))}</div>
     </div>
+    <div class="date-actions">
     <button class="save" data-save="${e.key}" aria-pressed="${saved.has(e.key)}" aria-label="${saved.has(e.key)?'Saved ✓':'+ Save'} ${label}">${saved.has(e.key)?'Saved ✓':'+ Save'}</button>
+    ${diaryButton(e)}
+    </div>
   </article>`;
 }

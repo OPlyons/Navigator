@@ -316,11 +316,10 @@
         "tags": [
           "older"
         ],
-        "price": 45,
-        "cost": "Per day, including refreshments and lunch.",
+        "cost": "Age UK lists both £40 and £45 per day. Ask about the current fee, the £40 trial day and £15 annual membership before booking.",
         "who": "Hounslow residents aged 60 and over, including people living with mild dementia.",
         "booking": "book",
-        "join": "Apply to Age UK for an assessment before your first visit.",
+        "join": "Contact Age UK for an assessment and a trial day before joining.",
         "expect": "The day includes tea and toast, a hot lunch and afternoon tea.",
         "access": "Ask about the minibus for people near the centre."
       }
@@ -386,7 +385,9 @@
         ],
         "price": 0,
         "booking": "drop",
-        "join": "Register in advance or on arrival. The team will send an enrolment form by email."
+        "join": "Register in advance or on arrival. The team will send an enrolment form by email.",
+        "status": "paused",
+        "notes": "The organiser lists two different Monday times. Call to confirm the next session before travelling."
       }
     ]
   },
@@ -512,7 +513,8 @@
         "who": "Ages 60 and over.",
         "booking": "drop",
         "join": "Drop in or ask library staff about registering in advance.",
-        "resourceId": "hounslow-community-hubs"
+        "resourceId": "hounslow-community-hubs",
+        "url": "https://hounslowconnect.com/events/chair-yoga-at-hounslow-community-hub-and-library-10-7"
       }
     ]
   },
@@ -1162,6 +1164,345 @@
         "booking": "book",
         "join": "Follow the Sunday programme sign-up link and check the dates with the team.",
         "expect": "A free hot lunch is available."
+      }
+    ]
+  },
+  {
+    "org": "Hounslow Council",
+    "url": "https://hounslowconnect.com/events/writing-from-the-heart-adult-writing-group-at-heston-community-hub-and-library",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "hounslow-heston-heart",
+        "name": "Writing from the Heart",
+        "venue": "Heston Community Hub and Library, New Heston Road, Heston TW5 0LW",
+        "description": "Bring a notebook and spend the morning writing with other adults.",
+        "category": "art",
+        "start": "11:00",
+        "end": "12:30",
+        "dates": [
+          "2027-01-11"
+        ],
+        "price": 0,
+        "contact": "020 8583 5557",
+        "join": "Contact Heston Library to join.",
+        "who": "Adults over 18.",
+        "tags": [
+          "wheelchair",
+          "adults"
+        ],
+        "access": "Wheelchair access and an accessible toilet."
+      }
+    ]
+  },
+  {
+    "org": "Hounslow Council and Alzheimer’s Society",
+    "url": "https://hounslowconnect.com/services/dementia-friends-information-sessions",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "hounslow-chiswick-dementia-friends",
+        "name": "Dementia Friends information session",
+        "venue": "Chiswick Community Hub and Library, Duke’s Avenue, Chiswick W4 2AB",
+        "description": "Learn about everyday experiences of dementia and ways to support someone in your community.",
+        "category": "learn",
+        "start": "11:00",
+        "end": "13:00",
+        "dates": [
+          "2027-01-14"
+        ],
+        "price": 0,
+        "expect": "An interactive session with the Alzheimer’s Society."
+      }
+    ]
+  },
+  {
+    "org": "Hounslow Council",
+    "url": "https://hounslowconnect.com/events/book-club-at-osterley-community-hub-and-library-6",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "hounslow-osterley-books",
+        "name": "Osterley book club",
+        "venue": "Osterley Community Hub and Library, 1 St Mary’s Crescent, Isleworth TW7 4NB",
+        "description": "Talk about books with other readers at the library’s monthly Thursday group.",
+        "category": "books",
+        "start": "14:15",
+        "end": "15:45",
+        "dates": [
+          "2027-01-14"
+        ],
+        "price": 0,
+        "who": "Adults aged 18 and over.",
+        "contact": "020 8583 5566",
+        "join": "Contact Osterley Library to join.",
+        "access": "Wheelchair access and an accessible toilet.",
+        "tags": [
+          "wheelchair",
+          "adults"
+        ]
+      }
+    ]
+  },
+  {
+    "org": "Starplayer 4:13 CIC",
+    "url": "https://hounslowconnect.com/events/community-football-sessions-bringing-people-together-through-sport",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "hounslow-spring-west-football",
+        "name": "Community football in Feltham",
+        "venue": "Spring West Academy, Browell’s Lane, Feltham TW13 7EF",
+        "description": "Play football in small teams and meet other local people over music and refreshments.",
+        "category": "move",
+        "start": "15:00",
+        "end": "16:00",
+        "dates": [
+          "2026-12-20",
+          "2027-01-24",
+          "2027-02-28",
+          "2027-03-21",
+          "2027-04-25"
+        ],
+        "price": 0,
+        "contact": "07801 260286",
+        "who": "All abilities welcome.",
+        "tags": [
+          "beginner"
+        ],
+        "booking": "book",
+        "join": "Complete the booking form on Hounslow Connect.",
+        "access": "An accessible toilet is available."
+      }
+    ]
+  },
+  {
+    "org": "Hounslow Council",
+    "url": "https://hounslowconnect.com/events/first-day-of-the-soft-toy-sleep-over-at-brentford-community-hub-and-library",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "hounslow-brentford-toy-sleepover",
+        "name": "Soft toy sleepover and craft session",
+        "venue": "Brentford Community Hub and Library, 11F Boston Manor Road, Brentford TW8 8DW",
+        "description": "Try a craft activity and leave a soft toy for two nights of adventures at the library.",
+        "category": "art",
+        "start": "10:30",
+        "end": "11:30",
+        "dates": [
+          "2027-02-18"
+        ],
+        "price": 0.5,
+        "cost": "50p per child.",
+        "contact": "020 8583 5550",
+        "booking": "book",
+        "join": "Book with Brentford Library. You must be able to collect the toy on Saturday 20 February between 11am and 4pm.",
+        "who": "Children aged 4 and over.",
+        "notes": "Bring one toy per child. Choose one they can sleep without and that could be replaced.",
+        "tags": [
+          "children",
+          "family",
+          "wheelchair"
+        ],
+        "access": "Wheelchair access and an accessible toilet."
+      }
+    ]
+  },
+  {
+    "org": "Hounslow Council",
+    "url": "https://hounslowconnect.com/events/lego-for-families-at-heston-community-hub-and-library-1",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "hounslow-heston-lego",
+        "name": "Family LEGO building",
+        "venue": "Heston Community Hub and Library, New Heston Road, Heston TW5 0LW",
+        "description": "Build a LEGO creation together as a family at Heston Library.",
+        "category": "games",
+        "start": "10:00",
+        "end": "11:30",
+        "dates": [
+          "2027-02-18"
+        ],
+        "price": 0.5,
+        "cost": "50p per child. Adults attend free.",
+        "contact": "020 8583 5557",
+        "booking": "book",
+        "join": "Call Heston Library to check when booking opens and reserve a place.",
+        "who": "Families with up to three children.",
+        "tags": [
+          "children",
+          "family",
+          "wheelchair"
+        ],
+        "access": "Wheelchair access and an accessible toilet."
+      }
+    ]
+  },
+  {
+    "org": "Hounslow Council and partners",
+    "url": "https://www.eventbrite.co.uk/e/lgbtq-history-month-2027-tickets-2005076521852?aff=ebdssbdestsearch",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "hounslow-lgbtq-history-sport",
+        "name": "LGBTQ+ History Month – sport and movement",
+        "venue": "Hounslow House, 7 Bath Road, Hounslow TW3 3EB",
+        "description": "Meet local groups, hear about LGBTQ+ people in sport and watch the short film Play On.",
+        "category": "culture",
+        "start": "14:00",
+        "end": "16:00",
+        "dates": [
+          "2027-02-04"
+        ],
+        "tags": [
+          "lgbtq"
+        ],
+        "booking": "book",
+        "join": "Reserve a ticket through Eventbrite.",
+        "contact": "Equalities@hounslow.gov.uk",
+        "access": "Email the council in advance to discuss access needs."
+      }
+    ]
+  },
+  {
+    "org": "Creative Mile",
+    "url": "https://www.creativemile.org/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "hounslow-brentford-love-art",
+        "name": "LOVE Art Trail",
+        "venue": "Various venues in Brentford",
+        "description": "Explore Brentford’s art venues and discover work by local artists over the weekend.",
+        "category": "culture",
+        "start": "11:00",
+        "end": "17:00",
+        "dates": [
+          "2027-02-13",
+          "2027-02-14"
+        ],
+        "price": 0,
+        "cost": "Donations welcome.",
+        "notes": "Check the Creative Mile programme for participating venues before travelling."
+      }
+    ]
+  },
+  {
+    "org": "Boston Manor House",
+    "url": "https://www.inhounslow.com/events/event/206/community-walks-to-osterley",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "hounslow-boston-osterley-walk",
+        "name": "Canal walk to Osterley Park",
+        "venue": "Front entrance portico, Boston Manor House, Boston Manor Road, Brentford TW8 9JX",
+        "description": "Follow the Grand Union Canal from Boston Manor Park and cross the River Brent on the way to Osterley Park.",
+        "category": "walk",
+        "start": "11:00",
+        "end": "12:30",
+        "dates": [
+          "2027-01-02",
+          "2027-02-06"
+        ],
+        "contact": "bostonmanorhouse@hounslow.gov.uk",
+        "price": 0,
+        "join": "Email Boston Manor House to join. Arrive at 10.50am.",
+        "who": "Open to all abilities, in groups of up to 15.",
+        "notes": "Bring a drink and wear walking shoes and clothes for the weather.",
+        "changes": {
+          "2027-02-06": {
+            "link": "https://bostonmanorhouse.org/event/community-walk-to-osterley-park-2/"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "org": "Boston Manor House",
+    "url": "https://bostonmanorhouse.org/event/boston-manor-house-community-walk-copy/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "hounslow-boston-community-walk",
+        "name": "Boston Manor Park community walk",
+        "venue": "Manor Kitchen Café terrace, behind Boston Manor House, Boston Manor Road, Brentford TW8 9JX",
+        "description": "Explore the park and nearby green spaces with a small group and share ideas for local walks.",
+        "category": "walk",
+        "start": "11:00",
+        "end": "12:00",
+        "dates": [
+          "2027-01-15",
+          "2027-01-29"
+        ],
+        "contact": "bostonmanorhouse@hounslow.gov.uk",
+        "price": 0,
+        "join": "Email Boston Manor House to join. Arrive at 10.50am.",
+        "who": "Open to all abilities, in groups of up to 15.",
+        "notes": "Bring a drink and wear walking shoes and clothes for the weather.",
+        "changes": {
+          "2027-01-29": {
+            "link": "https://bostonmanorhouse.org/event/boston-manor-house-community-walk-copy-copy-copy/"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "org": "Boston Manor House",
+    "url": "https://bostonmanorhouse.org/event/christmas-goblin-trail/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "hounslow-boston-goblin",
+        "name": "Christmas Goblin Trail",
+        "venue": "Boston Manor House, Boston Manor Road, Brentford TW8 9JX",
+        "description": "Find five hidden goblins on the first floor and solve a word puzzle for a festive sticker.",
+        "category": "games",
+        "start": "12:00",
+        "end": "17:00",
+        "dates": [
+          "2026-12-19",
+          "2026-12-20",
+          "2026-12-22",
+          "2026-12-23",
+          "2026-12-24"
+        ],
+        "tags": [
+          "family"
+        ],
+        "booking": "drop",
+        "join": "Ask for a trail sheet at reception.",
+        "price": 0,
+        "changes": {
+          "2026-12-24": {
+            "end": "16:00",
+            "notes": "The house closes early on Christmas Eve."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "org": "Gunnersbury Park & Museum",
+    "url": "https://visitgunnersbury.org/events/wassailing-afternoon-at-gunnersbury",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "hounslow-gunnersbury-wassail",
+        "name": "Wassailing at Gunnersbury Park",
+        "venue": "Gunnersbury Park Museum, Gunnersbury Park House, Popes Lane, London W5 4NH",
+        "description": "Join in with crafts, stories and traditional music, then head to the orchard to wish the trees a good harvest.",
+        "category": "culture",
+        "start": "14:00",
+        "end": "16:00",
+        "dates": [
+          "2027-01-17"
+        ],
+        "cost": "Ticket prices vary. Check Eventbrite for current prices.",
+        "booking": "book",
+        "link": "https://www.eventbrite.co.uk/e/wassailing-afternoon-at-gunnersbury-park-tickets-2005687306726?aff=oddtdtcreator",
+        "expect": "The orchard celebration includes making plenty of noise."
       }
     ]
   }

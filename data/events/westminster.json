@@ -867,6 +867,7 @@
         "category": "games",
         "dates": [
           "2026-12-19",
+          "2027-01-02",
           "2027-01-09",
           "2027-01-16",
           "2027-01-23",
@@ -904,6 +905,7 @@
         "category": "art",
         "dates": [
           "2026-12-19",
+          "2027-01-02",
           "2027-01-16",
           "2027-01-30",
           "2027-02-13",
@@ -937,6 +939,7 @@
         "category": "art",
         "dates": [
           "2026-12-19",
+          "2027-01-02",
           "2027-01-09",
           "2027-01-16",
           "2027-01-23",
@@ -973,6 +976,8 @@
         "name": "Getting online at St John’s Wood",
         "category": "skills",
         "dates": [
+          "2026-12-23",
+          "2026-12-30",
           "2027-01-06",
           "2027-01-13",
           "2027-01-20",
@@ -1008,6 +1013,8 @@
         "name": "Tuesday IT help at Paddington",
         "category": "skills",
         "dates": [
+          "2026-12-22",
+          "2026-12-29",
           "2027-01-05",
           "2027-01-12",
           "2027-01-19",
@@ -1019,7 +1026,8 @@
           "2027-03-02",
           "2027-03-09",
           "2027-03-16",
-          "2027-03-23"
+          "2027-03-23",
+          "2027-03-30"
         ],
         "start": "14:00",
         "end": "18:00",
@@ -1045,6 +1053,8 @@
         "name": "Monday IT group at Church Street Library",
         "category": "skills",
         "dates": [
+          "2026-12-21",
+          "2027-01-04",
           "2027-01-11",
           "2027-01-18",
           "2027-01-25",
@@ -1082,6 +1092,8 @@
         "name": "One-to-one IT help at Victoria",
         "category": "skills",
         "dates": [
+          "2026-12-21",
+          "2027-01-04",
           "2027-01-11",
           "2027-01-18",
           "2027-01-25",
@@ -1182,7 +1194,511 @@
         "join": "Book a ticket through Guildhall Library’s Eventbrite page.",
         "price": 10,
         "link": "https://www.eventbrite.co.uk/e/walk-westminster-women-tickets-2005784676963",
-        "cost": "£10 plus a booking fee."
+        "cost": "£10 plus a booking fee.",
+        "url": "https://newsite.cityoflondon.gov.uk/assets/Things-to-do/guildhall-library-events-exhibitions-january-april-2027.pdf"
+      }
+    ]
+  },
+  {
+    "org": "Westminster Writers Group",
+    "url": "https://www.westminster.gov.uk/event/writing-group-mayfair-library",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "westminster-mayfair-writers",
+        "name": "Mayfair creative writing group",
+        "venue": "Mayfair Library, 25 South Audley Street, London W1K 2PB",
+        "description": "Bring a draft to read aloud or hear what other writers are working on. The group welcomes poetry, fiction and creative non-fiction.",
+        "category": "art",
+        "start": "17:30",
+        "end": "18:50",
+        "dates": [
+          "2027-01-04",
+          "2027-02-01",
+          "2027-03-01"
+        ],
+        "price": 0,
+        "resourceId": "westminster-libraries",
+        "tags": [
+          "adults"
+        ],
+        "who": "For adults.",
+        "booking": "book",
+        "join": "Reserve a space through Westminster Writers Group on Meetup."
+      }
+    ]
+  },
+  {
+    "org": "Westminster Libraries",
+    "url": "https://www.westminster.gov.uk/event/evening-book-club-victoria-library",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "westminster-victoria-evening-books",
+        "name": "Victoria evening book club",
+        "venue": "Victoria Library, 160 Buckingham Palace Road, London SW1W 9UD",
+        "description": "Meet other readers at the library after work and find a new book to try.",
+        "category": "books",
+        "start": "18:00",
+        "end": "19:00",
+        "dates": [
+          "2027-01-25",
+          "2027-02-22"
+        ],
+        "price": 0,
+        "resourceId": "westminster-libraries",
+        "tags": [
+          "adults"
+        ],
+        "who": "For adults.",
+        "booking": "drop"
+      }
+    ]
+  },
+  {
+    "org": "Westminster Libraries",
+    "url": "https://www.westminster.gov.uk/event/new-mayfair-book-club",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "westminster-mayfair-book-club",
+        "name": "Mayfair afternoon book club",
+        "venue": "Mayfair Library, 25 South Audley Street, London W1K 2PB",
+        "description": "Get to know other readers at a new monthly group starting in January.",
+        "category": "books",
+        "start": "15:00",
+        "end": "16:00",
+        "dates": [
+          "2027-01-08",
+          "2027-02-12",
+          "2027-03-12"
+        ],
+        "price": 0,
+        "resourceId": "westminster-libraries",
+        "tags": [
+          "adults"
+        ],
+        "who": "For people aged 18 and over.",
+        "booking": "book",
+        "join": "Book through the Eventbrite link on the council page."
+      }
+    ]
+  },
+  {
+    "org": "Westminster Libraries",
+    "url": "https://www.westminster.gov.uk/event/st-johns-wood-library-book-club-person",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "westminster-wood-book-club",
+        "name": "St John’s Wood book club",
+        "venue": "St John’s Wood Library, 20 Circus Road, London NW8 6PD",
+        "description": "Join other readers for a relaxed monthly book discussion in the library.",
+        "category": "books",
+        "start": "18:00",
+        "end": "19:00",
+        "dates": [
+          "2027-01-06",
+          "2027-02-03",
+          "2027-03-03"
+        ],
+        "price": 0,
+        "resourceId": "westminster-libraries",
+        "tags": [
+          "adults"
+        ],
+        "who": "For adults.",
+        "booking": "drop",
+        "join": "Drop in or ask the library in advance what the group is reading."
+      }
+    ]
+  },
+  {
+    "org": "Westminster Libraries",
+    "url": "https://www.westminster.gov.uk/event/coffee-connects-victoria-library",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "westminster-victoria-coffee-connects",
+        "name": "Coffee Connects at Victoria Library",
+        "venue": "Victoria Library, 160 Buckingham Palace Road, London SW1W 9UD",
+        "description": "Join other people for a Saturday coffee and chat about books or whatever interests you.",
+        "category": "social",
+        "start": "11:00",
+        "end": "12:00",
+        "dates": [
+          "2027-01-09",
+          "2027-01-23",
+          "2027-02-06",
+          "2027-02-20",
+          "2027-03-06",
+          "2027-03-20"
+        ],
+        "price": 0,
+        "resourceId": "westminster-libraries",
+        "tags": [
+          "adults"
+        ],
+        "who": "For adults.",
+        "booking": "drop"
+      }
+    ]
+  },
+  {
+    "org": "Westminster Libraries",
+    "url": "https://www.westminster.gov.uk/event/lego-workshop-st-johns-wood-library",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "westminster-wood-lego",
+        "name": "Lego workshop at St John’s Wood",
+        "venue": "St John’s Wood Library, 20 Circus Road, London NW8 6PD",
+        "description": "Build your own Lego creation using bricks provided by the library.",
+        "category": "games",
+        "start": "16:00",
+        "end": "17:00",
+        "dates": [
+          "2026-12-22",
+          "2026-12-29",
+          "2027-01-05",
+          "2027-01-12",
+          "2027-01-19",
+          "2027-01-26",
+          "2027-02-02",
+          "2027-02-09",
+          "2027-02-16",
+          "2027-02-23",
+          "2027-03-02",
+          "2027-03-09",
+          "2027-03-16",
+          "2027-03-23",
+          "2027-03-30"
+        ],
+        "price": 0,
+        "resourceId": "westminster-libraries",
+        "tags": [
+          "children"
+        ],
+        "who": "For children and young people.",
+        "booking": "book",
+        "join": "Contact St John’s Wood Library in advance to reserve a place."
+      }
+    ]
+  },
+  {
+    "org": "Westminster Libraries",
+    "url": "https://www.westminster.gov.uk/event/games-and-puzzles-marylebone-library",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "westminster-marylebone-games",
+        "name": "Games and puzzles at Marylebone Library",
+        "venue": "Marylebone Library, 9–11 New Cavendish Street, London W1G 9UQ",
+        "description": "Children can get together to play games and solve puzzles on Wednesday afternoons.",
+        "category": "games",
+        "start": "15:00",
+        "end": "17:00",
+        "dates": [
+          "2026-12-23",
+          "2026-12-30",
+          "2027-01-06",
+          "2027-01-13",
+          "2027-01-20",
+          "2027-01-27",
+          "2027-02-03",
+          "2027-02-10",
+          "2027-02-17",
+          "2027-02-24",
+          "2027-03-03",
+          "2027-03-10",
+          "2027-03-17",
+          "2027-03-24"
+        ],
+        "price": 0,
+        "resourceId": "westminster-libraries",
+        "tags": [
+          "children"
+        ],
+        "who": "For children.",
+        "booking": "drop"
+      }
+    ]
+  },
+  {
+    "org": "Westminster Libraries",
+    "url": "https://www.westminster.gov.uk/event/sensory-stay-and-play-maida-vale-library",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "westminster-maida-sensory-play",
+        "name": "Sensory stay and play at Maida Vale",
+        "venue": "Maida Vale Library, Sutherland Avenue, London W9 2QT",
+        "description": "Explore sensory play with your little one at the library’s monthly Saturday session.",
+        "category": "community",
+        "start": "12:00",
+        "end": "13:00",
+        "dates": [
+          "2026-12-19",
+          "2027-01-16",
+          "2027-02-20",
+          "2027-03-20"
+        ],
+        "price": 0,
+        "resourceId": "westminster-libraries",
+        "tags": [
+          "family",
+          "children"
+        ],
+        "who": "For children under five.",
+        "booking": "drop"
+      }
+    ]
+  },
+  {
+    "org": "Westminster Libraries",
+    "url": "https://www.westminster.gov.uk/event/rhyme-time-church-street-library",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "westminster-church-rhyme-time",
+        "name": "Rhyme time at Church Street Library",
+        "venue": "Church Street Library, 67 Church Street, London NW8 8EU",
+        "description": "Join in with songs and listen to stories at this weekly children’s session.",
+        "category": "music",
+        "start": "10:30",
+        "end": "11:00",
+        "dates": [
+          "2026-12-22",
+          "2026-12-29",
+          "2027-01-05",
+          "2027-01-12",
+          "2027-01-19",
+          "2027-01-26",
+          "2027-02-02",
+          "2027-02-09",
+          "2027-02-16",
+          "2027-02-23",
+          "2027-03-02",
+          "2027-03-09",
+          "2027-03-16",
+          "2027-03-23",
+          "2027-03-30"
+        ],
+        "price": 0,
+        "resourceId": "westminster-libraries",
+        "tags": [
+          "children"
+        ],
+        "who": "For children and young people.",
+        "booking": "drop"
+      }
+    ]
+  },
+  {
+    "org": "Westminster Libraries",
+    "url": "https://www.westminster.gov.uk/event/story-and-craft-sessions-victoria-library",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "westminster-victoria-story-crafts",
+        "name": "Stories and crafts at Victoria Library",
+        "venue": "Victoria Library, 160 Buckingham Palace Road, London SW1W 9UD",
+        "description": "Listen to a story and make something linked to the theme of the week.",
+        "category": "art",
+        "start": "16:00",
+        "end": "17:00",
+        "dates": [
+          "2026-12-22",
+          "2026-12-29",
+          "2027-01-05",
+          "2027-01-12",
+          "2027-01-19",
+          "2027-01-26",
+          "2027-02-02",
+          "2027-02-09",
+          "2027-02-16",
+          "2027-02-23",
+          "2027-03-02",
+          "2027-03-09",
+          "2027-03-16",
+          "2027-03-23",
+          "2027-03-30"
+        ],
+        "price": 0,
+        "resourceId": "westminster-libraries",
+        "tags": [
+          "family",
+          "children"
+        ],
+        "who": "For children under five.",
+        "booking": "drop"
+      }
+    ]
+  },
+  {
+    "org": "The National Gallery",
+    "url": "https://www.nationalgallery.org.uk/events/audio-art-utterly-in-the-picture-monets-bathers-at-la-grenouillere-11-01-2027",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "westminster-gallery-monet-audio",
+        "name": "Monet through sound and music",
+        "venue": "Room 41, The National Gallery, Trafalgar Square, London WC2N 5DN",
+        "description": "Hear a live musical response to Monet’s riverside painting Bathers at La Grenouillère, alongside a spoken description of the scene.",
+        "category": "music",
+        "start": "14:00",
+        "end": "15:00",
+        "dates": [
+          "2027-01-11"
+        ],
+        "price": 0,
+        "booking": "drop",
+        "who": "Everyone is welcome. Blind and partially sighted visitors have priority.",
+        "access": "Audio description. Guide and assistance dogs are welcome.",
+        "join": "Places are allocated on arrival."
+      }
+    ]
+  },
+  {
+    "org": "The National Gallery",
+    "url": "https://www.nationalgallery.org.uk/events/curators-introduction-van-eyck-the-portraits-08-02-2027",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "westminster-gallery-van-eyck-talk",
+        "name": "Van Eyck’s portraits with curator Emma Capron",
+        "venue": "Pigott Theatre, The National Gallery, Trafalgar Square, London WC2N 5DN",
+        "description": "See how tiny details in faces and clothing help tell the stories of the people Van Eyck painted.",
+        "category": "culture",
+        "start": "13:00",
+        "end": "14:00",
+        "dates": [
+          "2027-02-08"
+        ],
+        "price": 0,
+        "booking": "drop",
+        "join": "Arrive early. The free talk has limited places.",
+        "notes": "The free event is the introductory talk. Check separately if you want to visit the exhibition."
+      }
+    ]
+  },
+  {
+    "org": "The National Gallery",
+    "url": "https://www.nationalgallery.org.uk/events/home-education-sketchbook-surgery-develop-your-sketchbook-portfolio-and-creative-ideas",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "westminster-gallery-sketchbook",
+        "name": "Sketchbook workshop for home-educated young people",
+        "venue": "Clore Art Studio, Roden Centre for Creative Learning, The National Gallery, Trafalgar Square, London WC2N 5DN",
+        "description": "Bring your sketchbook or portfolio for individual feedback from artists and try materials that could help with your next project.",
+        "category": "art",
+        "start": "13:00",
+        "end": "15:00",
+        "dates": [
+          "2027-01-14",
+          "2027-03-10",
+          "2027-04-22",
+          "2027-06-09"
+        ],
+        "price": 0,
+        "booking": "book",
+        "join": "Book for participating children only. Accompanying adults and siblings under five do not need tickets.",
+        "who": "For home-educated children over 12 working towards an art qualification. An adult must stay with the child.",
+        "tags": [
+          "young",
+          "family"
+        ]
+      }
+    ]
+  },
+  {
+    "org": "The National Gallery",
+    "url": "https://www.nationalgallery.org.uk/events/february-half-term-art-studio-step-into-the-painting-and-become-part-of-our-art-february-2027",
+    "checked": "2026-12-18",
+    "venue": "Clore Art Studio, Roden Centre for Creative Learning, The National Gallery, Trafalgar Square, London WC2N 5DN",
+    "category": "art",
+    "booking": "drop",
+    "price": 0,
+    "who": "Families of all ages. Adults and children take part together.",
+    "tags": [
+      "children",
+      "family"
+    ],
+    "join": "Enter from Orange Street or Room 18. You may need to wait if the studio is busy.",
+    "dates": [
+      "2027-02-16",
+      "2027-02-17",
+      "2027-02-18"
+    ],
+    "events": [
+      {
+        "id": "westminster-gallery-family-studio-am",
+        "name": "Half-term family portrait studio",
+        "description": "Dress up, pose with props and try drawing faces in ink, inspired by Van Eyck’s portraits.",
+        "start": "11:00",
+        "end": "13:00"
+      },
+      {
+        "id": "westminster-gallery-family-studio-pm",
+        "name": "Half-term family portrait studio",
+        "description": "Dress up, pose with props and try drawing faces in ink, inspired by Van Eyck’s portraits.",
+        "start": "14:00",
+        "end": "16:00"
+      }
+    ]
+  },
+  {
+    "org": "The National Gallery",
+    "url": "https://www.nationalgallery.org.uk/events/british-sign-language-bsl-talk-yinka-shonibare-and-thomas-gainsborough-a-conversation-29-01-2027",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "westminster-gallery-shonibare-bsl",
+        "name": "Shonibare and Gainsborough – talk in BSL",
+        "venue": "Room 1, Central Hall, The National Gallery, Trafalgar Square, London WC2N 5DN",
+        "description": "Join artist Rubbena Aurangzeb-Tariq to explore how Yinka Shonibare uses sculpture and colourful cloth to rethink an 18th-century portrait.",
+        "category": "culture",
+        "start": "18:30",
+        "end": "19:30",
+        "dates": [
+          "2027-01-29"
+        ],
+        "price": 0,
+        "booking": "drop",
+        "who": "Open to everyone, with priority for British Sign Language users.",
+        "join": "Arrive early as places are limited.",
+        "access": "A Deaf lecturer gives the talk in British Sign Language with spoken English interpretation.",
+        "tags": [
+          "hearing"
+        ]
+      }
+    ]
+  },
+  {
+    "org": "The National Gallery",
+    "url": "https://www.nationalgallery.org.uk/events/the-story-of-painting-taster-session-tintoretto-07-01-2027-0",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "westminster-gallery-tintoretto",
+        "name": "The Story of Painting – Tintoretto taster",
+        "venue": "Online",
+        "description": "Join art historian Siân Walters on Zoom to discover how the people who commissioned Tintoretto’s paintings shaped his work in Venice.",
+        "category": "learn",
+        "start": "17:00",
+        "end": "18:00",
+        "dates": [
+          "2027-01-07"
+        ],
+        "price": 0,
+        "booking": "book",
+        "join": "Book one ticket per National Gallery account. Your e-ticket explains how to join.",
+        "who": "For people aged 18 and over.",
+        "tags": [
+          "adults"
+        ],
+        "mode": "online"
       }
     ]
   }

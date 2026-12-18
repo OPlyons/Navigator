@@ -550,7 +550,9 @@
         "price": 0,
         "cost": "Donations welcome.",
         "booking": "book",
-        "join": "Register through the music academy link."
+        "join": "Register through the music academy link.",
+        "end": "19:00",
+        "link": "https://www.sherrymusicacademy.org/events-1/christmas-concert-youth-chamber-orchestra-20th-december"
       }
     ]
   },
@@ -580,7 +582,9 @@
         ],
         "expect": "A hot drink is included on arrival.",
         "booking": "book",
-        "join": "Book on Eventbrite or at reception."
+        "join": "Tickets are sold out. Contact the centre to ask about returns.",
+        "status": "paused",
+        "link": "https://www.eventbrite.co.uk/e/family-christmas-party-tickets-2002727488831?aff=oddtdtcreator"
       }
     ]
   },
@@ -826,7 +830,7 @@
           "men",
           "beginner"
         ],
-        "join": "Register via the centre’s Eventbrite link. Check the January restart."
+        "join": "Call reception to check the January start date and how to register. The previous online booking page has closed."
       }
     ]
   },
@@ -869,7 +873,9 @@
           "2027-02-04"
         ],
         "booking": "drop",
-        "join": "Register online or drop in."
+        "join": "Use the 4 February booking link or drop in. Booking includes pizza and a soft drink.",
+        "link": "https://www.eventbrite.co.uk/e/pizza-programming-we-want-to-hear-from-our-community-tickets-2005291120723?aff=ebdssbdestsearch",
+        "price": 0
       }
     ]
   },
@@ -1030,7 +1036,7 @@
           "together"
         ],
         "booking": "book",
-        "join": "Advance booking through Eventbrite is essential."
+        "join": "Advance booking is essential. Contact reception for the 19 March booking link. The link on the centre’s page goes to a past event."
       }
     ]
   },
@@ -1068,6 +1074,366 @@
         "dates": [
           "2027-01-09"
         ]
+      }
+    ]
+  },
+  {
+    "org": "Fulham Pier",
+    "url": "https://www.fulhampier.com/whats-on/event?category_no=5075&event_no=108344",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "hammersmith-fulham-pier-christmas-eve",
+        "name": "Christmas Eve at Fulham Pier",
+        "venue": "Riverside Market, Fulham Pier, London SW6 6HH",
+        "description": "Hear live jazz from Sherry Jazz and the Mimi Rose Trio, followed by traditional Irish music from Cumha.",
+        "category": "music",
+        "start": "11:00",
+        "end": "20:00",
+        "dates": [
+          "2026-12-24"
+        ],
+        "price": 0,
+        "expect": "Come on your own, with friends or as a family. The live sets start at 11am, 2.15pm and 5.45pm.",
+        "notes": "Use the Thames Path from Stevenage Road. The Bishops Park gate to the pier closes at 6.30pm.",
+        "tags": [
+          "alone",
+          "together",
+          "family"
+        ]
+      }
+    ]
+  },
+  {
+    "org": "Fulham Pier",
+    "url": "https://www.fulhampier.com/whats-on/event?category_no=1933&event_no=110852",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "hammersmith-fulham-pier-brew",
+        "name": "The Brew Club coffee morning",
+        "venue": "Riverside Market, Fulham Pier, London SW6 6HH",
+        "description": "Meet people over a hot drink, chat or play a game by the river with Fulham FC Foundation and local charities.",
+        "category": "social",
+        "start": "10:00",
+        "end": "12:00",
+        "dates": [
+          "2027-01-05"
+        ],
+        "price": 0,
+        "who": "Everyone is welcome.",
+        "cost": "Tea and coffee are included. Other drinks and food cost extra."
+      }
+    ]
+  },
+  {
+    "org": "Fulham Pier",
+    "url": "https://www.fulhampier.com/whats-on/event?category_no=3370&event_no=110983",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "hammersmith-fulham-pier-chair",
+        "name": "Chair and mat yoga with LUMI Foundation",
+        "venue": "Riverside Market, Fulham Pier, London SW6 6HH",
+        "description": "Choose a chair or a mat for gentle movement, breathing exercises and relaxation.",
+        "category": "move",
+        "start": "10:00",
+        "end": "10:45",
+        "dates": [
+          "2027-01-07",
+          "2027-01-14",
+          "2027-01-21"
+        ],
+        "price": 3,
+        "who": "Ages 50 and over. Beginners welcome.",
+        "expect": "Mats are available or you can bring your own.",
+        "tags": [
+          "older",
+          "beginner"
+        ],
+        "booking": "book",
+        "join": "Book the session for your chosen date through Fulham Pier.",
+        "changes": {
+          "2027-01-14": {
+            "link": "https://www.fulhampier.com/whats-on/event?category_no=3370&event_no=110984"
+          },
+          "2027-01-21": {
+            "link": "https://www.fulhampier.com/whats-on/event?category_no=3370&event_no=110985"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "org": "Fulham Pier",
+    "url": "https://www.fulhampier.com/whats-on/event?category_no=1933&event_no=107513",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "hammersmith-fulham-pier-open-mic",
+        "name": "LiveBox open mic showcase",
+        "venue": "Riverside Market, Fulham Pier, London SW6 6HH",
+        "description": "Listen to a selection of performers from the open mic scene in a riverside setting.",
+        "category": "music",
+        "start": "18:30",
+        "end": "20:30",
+        "dates": [
+          "2027-01-27"
+        ],
+        "price": 0,
+        "notes": "Use the Thames Path from Stevenage Road. The Bishops Park gate to the pier closes at 6.30pm. Market food stalls close at 6pm."
+      }
+    ]
+  },
+  {
+    "org": "Fulham Pier",
+    "url": "https://www.fulhampier.com/whats-on/event?category_no=1933&event_no=110981",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "hammersmith-fulham-pier-young-market",
+        "name": "Young Business Showcase and Market",
+        "venue": "Riverside Market, Fulham Pier, London SW6 6HH",
+        "description": "Browse crafts, gifts and treats made by young business owners aged 7 to 17 and hear live music from Powerjam.",
+        "category": "community",
+        "start": "11:00",
+        "end": "16:00",
+        "dates": [
+          "2027-01-31"
+        ],
+        "price": 0,
+        "cost": "Free entry. Items are available to buy.",
+        "tags": [
+          "family"
+        ]
+      }
+    ]
+  },
+  {
+    "org": "Hammersmith Quaker Meeting",
+    "url": "https://hammersmithquakers.org.uk/calendar/",
+    "checked": "2026-12-18",
+    "venue": "Hammersmith Quaker Meeting House, 30–32 Bradmore Park Road, London W6 0DT",
+    "events": [
+      {
+        "id": "hammersmith-fulham-quaker-worship",
+        "name": "Quaker meeting for worship",
+        "description": "Sit quietly with others in a meeting for worship. Stay afterwards for tea or coffee if you like.",
+        "category": "community",
+        "start": "11:00",
+        "end": "12:00",
+        "dates": [
+          "2026-12-20",
+          "2026-12-25",
+          "2026-12-27",
+          "2027-01-03",
+          "2027-01-10",
+          "2027-01-17",
+          "2027-01-24",
+          "2027-01-31",
+          "2027-02-07",
+          "2027-02-14",
+          "2027-02-21",
+          "2027-02-28",
+          "2027-03-07",
+          "2027-03-14",
+          "2027-03-21",
+          "2027-03-28"
+        ],
+        "who": "Everyone is welcome.",
+        "tags": [
+          "quiet",
+          "faith"
+        ],
+        "expect": "People may speak briefly during the silence. There is no expectation to speak.",
+        "changes": {
+          "2026-12-25": {
+            "end": "11:30",
+            "notes": "The Christmas Day meeting lasts half an hour."
+          }
+        }
+      },
+      {
+        "id": "hammersmith-fulham-winter-conversation",
+        "name": "English conversation and winter lunch",
+        "description": "Practise speaking English with others over crafts, board games and hot drinks.",
+        "category": "learn",
+        "start": "11:00",
+        "end": "14:30",
+        "dates": [
+          "2026-12-21",
+          "2026-12-23"
+        ],
+        "cost": "Lunch is free."
+      },
+      {
+        "id": "hammersmith-fulham-ukrainian-open-house",
+        "name": "Ukrainian Open House",
+        "description": "Meet other Ukrainians and local residents, share food and get practical advice about life in London.",
+        "category": "community",
+        "start": "15:30",
+        "end": "18:30",
+        "dates": [
+          "2027-01-08",
+          "2027-02-12",
+          "2027-03-12"
+        ],
+        "expect": "Come on your own, with a friend or with your children. Local organisations also attend to offer advice.",
+        "tags": [
+          "alone",
+          "together",
+          "family"
+        ]
+      },
+      {
+        "id": "hammersmith-fulham-quaker-lunch",
+        "name": "Hammersmith shared lunch",
+        "description": "Bring food to share and get to know people over lunch at the meeting house.",
+        "category": "food",
+        "start": "12:30",
+        "dates": [
+          "2027-02-07"
+        ],
+        "who": "People from outside the Quaker meeting are welcome too.",
+        "notes": "Check the calendar before travelling in case the date changes."
+      }
+    ]
+  },
+  {
+    "org": "GoodGym Hammersmith and Fulham",
+    "url": "https://www.goodgym.org/happenings/power-hour-at-h-f-foodbank-monday-crew-cbca44a5-2631-4a32-b8f5-dd8d6472d764",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "hammersmith-fulham-simon-foodbank",
+        "name": "Set up the food bank at St Simon’s",
+        "venue": "St Simon’s Church, Rockley Road, Shepherd’s Bush W14 0DA",
+        "description": "Help unload crates, sort food and arrange tables and chairs with guidance from food bank staff.",
+        "category": "volunteer",
+        "start": "11:45",
+        "end": "12:45",
+        "dates": [
+          "2026-12-21",
+          "2027-01-18",
+          "2027-01-25"
+        ],
+        "price": 0,
+        "booking": "book",
+        "join": "Sign up with GoodGym and make your own way to the church.",
+        "who": "Ages 18 and over. Beginners welcome.",
+        "tags": [
+          "adults",
+          "beginner"
+        ],
+        "contact": "volunteer@hammersmithfulham.foodbank.org.uk",
+        "changes": {
+          "2027-01-25": {
+            "link": "https://www.goodgym.org/happenings/power-hour-at-h-f-foodbank-monday-crew-8a91bd1a-b010-4854-825d-b0957631a0aa"
+          },
+          "2026-12-21": {
+            "link": "https://www.goodgym.org/happenings/power-hour-at-h-f-foodbank-monday-crew-15d66869-cfd6-4111-91af-094845c8f99e",
+            "start": "12:00",
+            "end": "13:00",
+            "notes": "This session starts at noon."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "org": "GoodGym Hammersmith and Fulham",
+    "url": "https://www.goodgym.org/happenings/friday-afternoon-pack-down-at-st-matthew-s-church-foodbank-1f3a1c91-17cb-4d0a-a26d-a506522e9266",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "hammersmith-fulham-matthew-foodbank",
+        "name": "Help tidy up the food bank at St Matthew’s",
+        "venue": "St Matthew’s Church, Wandsworth Bridge Road, Fulham SW6 2TX",
+        "description": "Work with a small team to pack away surplus food, move crates and put the furniture back after the Friday session.",
+        "category": "volunteer",
+        "start": "16:15",
+        "end": "17:00",
+        "dates": [
+          "2026-12-18",
+          "2027-01-08",
+          "2027-01-15",
+          "2027-01-22",
+          "2027-01-29"
+        ],
+        "price": 0,
+        "booking": "book",
+        "join": "Sign up with GoodGym and make your own way to the church.",
+        "who": "Ages 18 and over. Beginners welcome.",
+        "tags": [
+          "adults",
+          "beginner"
+        ],
+        "contact": "volunteer@hammersmithfulham.foodbank.org.uk",
+        "notes": "Use the main entrance and ask for Sian or Frank.",
+        "changes": {
+          "2026-12-18": {
+            "link": "https://www.goodgym.org/happenings/friday-afternoon-pack-down-at-st-matthew-s-church-foodbank-b650cd00-688c-4ba1-bb2a-0a0bbc8ed2b7"
+          },
+          "2027-01-08": {
+            "link": "https://www.goodgym.org/happenings/friday-afternoon-pack-down-at-st-matthew-s-church-foodbank-e369a09d-558d-45ef-aeb5-9f622df149b3"
+          },
+          "2027-01-22": {
+            "link": "https://www.goodgym.org/happenings/friday-afternoon-pack-down-at-st-matthew-s-church-foodbank-68b1a2f0-4c4c-4c54-b426-250034857eaf"
+          },
+          "2027-01-29": {
+            "link": "https://www.goodgym.org/happenings/friday-afternoon-pack-down-at-st-matthew-s-church-foodbank-8c3fd888-f756-4a73-9d4a-dfbca74fa27f"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "org": "GoodGym Hammersmith and Fulham",
+    "url": "https://www.goodgym.org/happenings/pack-down-the-foodbank-st-kats-ad3080ba-483e-4151-bc44-bcf865c3810f",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "hammersmith-fulham-katherine-foodbank",
+        "name": "Pack away the food bank at St Katherine’s",
+        "venue": "St Katherine’s Church, Westway at the corner of Primula Street, London W12 0SD",
+        "description": "Help clear the hall after the Wednesday food bank by packing food away, moving tables and stacking chairs.",
+        "category": "volunteer",
+        "start": "11:45",
+        "end": "12:30",
+        "dates": [
+          "2026-12-23",
+          "2026-12-30",
+          "2027-01-06",
+          "2027-01-13",
+          "2027-01-20",
+          "2027-01-27"
+        ],
+        "price": 0,
+        "booking": "book",
+        "join": "Sign up with GoodGym and make your own way to the church.",
+        "who": "Ages 18 and over. Beginners welcome.",
+        "tags": [
+          "adults",
+          "beginner"
+        ],
+        "notes": "Ask for Hilary when you arrive. Wear shoes and clothing suitable for lifting and moving equipment.",
+        "changes": {
+          "2026-12-23": {
+            "link": "https://www.goodgym.org/happenings/pack-down-the-foodbank-st-kats-19d4c541-747a-4ceb-83d6-b20bec724b30"
+          },
+          "2026-12-30": {
+            "link": "https://www.goodgym.org/happenings/pack-down-the-foodbank-st-kats-b6a17ed3-7e54-4a43-bd23-14b93f0e953d"
+          },
+          "2027-01-06": {
+            "link": "https://www.goodgym.org/happenings/pack-down-the-foodbank-st-kats-137aa333-c4d0-416d-b6ba-d3cabcd68c50"
+          },
+          "2027-01-13": {
+            "link": "https://www.goodgym.org/happenings/pack-down-the-foodbank-st-kats-1c5b0941-0937-4106-8fe7-cfe768511fc9"
+          },
+          "2027-01-20": {
+            "link": "https://www.goodgym.org/happenings/pack-down-the-foodbank-st-kats-b65923e0-38db-4a1a-9fd3-b80ab8db508b"
+          }
+        }
       }
     ]
   }

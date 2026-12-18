@@ -26,7 +26,10 @@
             5
           ],
           "from": "2027-01-08"
-        }
+        },
+        "dates": [
+          "2027-01-08"
+        ]
       }
     ]
   },
@@ -57,7 +60,10 @@
             4
           ],
           "from": "2027-01-07"
-        }
+        },
+        "dates": [
+          "2027-01-07"
+        ]
       }
     ]
   },
@@ -386,8 +392,13 @@
         "rule": {
           "days": [
             5
+          ],
+          "skip": [
+            "2027-01-08",
+            "2027-01-15"
           ]
-        }
+        },
+        "notes": "Woburn Sands Library closes for maintenance from 5pm on 22 December 2026 until 10am on 21 January 2027."
       },
       {
         "id": "milton-keynes-wolverton-knitting",
@@ -777,8 +788,12 @@
           "days": [
             2
           ],
-          "nth": 2
-        }
+          "nth": 2,
+          "skip": [
+            "2027-01-12"
+          ]
+        },
+        "notes": "Woburn Sands Library closes for maintenance from 5pm on 22 December 2026 until 10am on 21 January 2027."
       }
     ]
   },
@@ -1251,13 +1266,14 @@
         ],
         "who": "Families, club members and non-members.",
         "booking": "book",
-        "join": "Check with Redway Runners for remaining tickets before leaving.",
+        "join": "Book before the event day. Redway Runners does not accept entries on 19 December. Check ticket availability before travelling.",
         "cost": "£14 for adults, £7 for under 16s. Parking charges apply.",
         "price": 14,
         "start": "10:00",
         "dates": [
           "2026-12-19"
-        ]
+        ],
+        "deadline": "2026-12-19T00:00:00+00:00"
       }
     ]
   },
@@ -1496,6 +1512,60 @@
             5
           ]
         }
+      }
+    ]
+  },
+  {
+    "org": "MK Gallery",
+    "url": "https://mkgallery.org/event/audio-described-tour-l-s-lowry-the-theatre-of-life/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "category": "culture",
+        "booking": "book",
+        "tags": [
+          "disability",
+          "together"
+        ],
+        "join": "Choose the January date on the gallery’s booking page.",
+        "id": "mk-lowry-audio",
+        "name": "Audio-described tour of L.S. Lowry’s work",
+        "venue": "MK Gallery, 900 Midsummer Boulevard, Milton Keynes MK9 3QA",
+        "description": "Explore Lowry’s paintings with a guide who describes the works in detail and brings objects you can touch.",
+        "who": "Blind and partially sighted visitors and their companions.",
+        "dates": [
+          "2027-01-27"
+        ],
+        "start": "11:00",
+        "cost": "Free to £14.50. Check which ticket applies to you.",
+        "access": "Audio description and objects to handle."
+      }
+    ]
+  },
+  {
+    "org": "MK Gallery",
+    "url": "https://mkgallery.org/event/send-exhibition-tour-l-s-lowry-the-theatre-of-life/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "category": "culture",
+        "booking": "book",
+        "tags": [
+          "disability",
+          "together"
+        ],
+        "join": "Choose the January date on the gallery’s booking page.",
+        "id": "mk-lowry-send",
+        "name": "Sensory tour of L.S. Lowry’s work",
+        "venue": "Learning Studio, MK Gallery, 900 Midsummer Boulevard, Milton Keynes MK9 3QA",
+        "description": "Join Julia Collar to explore paintings through touch, sound, play and movement.",
+        "who": "People of all ages with additional or complex needs, with their families, friends or companions.",
+        "dates": [
+          "2027-01-30"
+        ],
+        "start": "12:00",
+        "price": 7,
+        "access": "The team uses Makaton throughout the tour. There is space to take a break in the Learning Studio."
       }
     ]
   }

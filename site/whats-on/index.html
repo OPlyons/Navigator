@@ -73,7 +73,7 @@
         <div id="grid"></div>
         <div id="criteria"></div>
         <div class="result-header"><h2 tabindex="-1" id="heading">Upcoming</h2><span id="total" role="status"></span></div>
-        <p id="checks" class="fine">Times are UK local time. <strong>Check first</strong> means a usual meeting day. Ask the organiser before making plans. A published date doesn’t guarantee a place.</p>
+        <p id="checks" class="fine">Times are UK local time. <strong>Check first</strong> means you should confirm the date or time with the organiser. A published date doesn’t guarantee a place.</p>
         <div id="results"><p>Loading activities…</p></div>
         <button type="button" id="more" hidden>Show more activities</button>
       </div>
@@ -81,6 +81,27 @@
     <p class="privacy">Saved dates stay in this browser. Anyone using it can see them. You can remove them in My activities. Saving doesn’t book a place.</p>
   </main>
   <footer class="foot"><span>Made by Oscar Patton-Lyons</span><a href="/#support">Find support</a><a href="/#privacy">Your information and privacy</a><a href="/#contact">Contact and help</a><button id="print-page" class="plain">Print this page</button></footer>
+  <dialog id="diary" aria-labelledby="diary-heading" aria-describedby="diary-when diary-status">
+    <div class="row"><h2 id="diary-heading">Add to calendar</h2><button class="plain" id="diary-close" autofocus>Close</button></div>
+    <div class="diary-summary">
+      <h3 id="diary-name"></h3>
+      <p id="diary-when"></p>
+      <p id="diary-where"></p>
+    </div>
+    <p id="diary-status"></p>
+    <p id="diary-notes" class="fine"></p>
+    <label id="duration-label" hidden>Finish time unknown. How long should your diary hold last?
+      <select id="duration"><option value="30">30 minutes</option><option value="60" selected>1 hour</option><option value="90">1 hour 30 minutes</option><option value="120">2 hours</option></select>
+    </label>
+    <label class="check"><input type="checkbox" id="diary-neutral">Use “Personal appointment” and hide activity details</label>
+    <div class="diary-options">
+      <button id="diary-ics" class="accent">Download calendar file (.ics)</button>
+      <button data-provider="outlook">Outlook on the web <span aria-hidden="true">↗</span></button>
+      <button data-provider="google">Google Calendar <span aria-hidden="true">↗</span></button>
+    </div>
+    <p class="fine">Open the file in Outlook, Apple Calendar or another calendar app and save it. <span id="diary-web-help">Web options send the entry to the calendar you choose. Review it there and select Save.</span></p>
+    <p class="fine">A diary hold doesn’t book a place or update if the event changes.</p>
+  </dialog>
   <dialog id="finder" aria-labelledby="find-title">
     <form method="dialog" id="guided">
       <div class="row"><h2 id="find-title">Find something for me</h2><button class="plain" value="cancel">Close</button></div>

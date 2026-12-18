@@ -551,8 +551,46 @@
         "start": "17:00",
         "end": "19:00",
         "dates": [
-          "2027-01-11"
-        ]
+          "2027-01-11",
+          "2027-01-18",
+          "2027-01-25",
+          "2027-02-01",
+          "2027-02-08",
+          "2027-02-22",
+          "2027-03-01",
+          "2027-03-08",
+          "2027-03-15",
+          "2027-03-22"
+        ],
+        "changes": {
+          "2027-01-18": {
+            "link": "https://www.slpt.org.uk/product/junior-chef-cooking-class-18-01-2027/"
+          },
+          "2027-01-25": {
+            "link": "https://www.slpt.org.uk/product/junior-chef-cooking-class-25-01-2027/"
+          },
+          "2027-02-01": {
+            "link": "https://www.slpt.org.uk/product/junior-chef-cooking-class-01-02-2027/"
+          },
+          "2027-02-08": {
+            "link": "https://www.slpt.org.uk/product/junior-chef-cooking-class-08-02-2027/"
+          },
+          "2027-02-22": {
+            "link": "https://www.slpt.org.uk/product/junior-chef-cooking-class-22-02-2027/"
+          },
+          "2027-03-01": {
+            "link": "https://www.slpt.org.uk/product/junior-chef-cooking-class-01-03-2027/"
+          },
+          "2027-03-08": {
+            "link": "https://www.slpt.org.uk/product/junior-chef-cooking-class-08-03-2027/"
+          },
+          "2027-03-15": {
+            "link": "https://www.slpt.org.uk/product/junior-chef-cooking-class-15-03-2027/"
+          },
+          "2027-03-22": {
+            "link": "https://www.slpt.org.uk/product/junior-chef-cooking-class-22-03-2027/"
+          }
+        }
       },
       {
         "id": "islington-st-lukes-esol-jan-27",
@@ -569,8 +607,18 @@
         "start": "10:00",
         "end": "11:00",
         "dates": [
-          "2027-01-11"
-        ]
+          "2027-01-11",
+          "2027-01-18",
+          "2027-01-25"
+        ],
+        "changes": {
+          "2027-01-18": {
+            "link": "https://www.slpt.org.uk/product/esol-18-01-2027/"
+          },
+          "2027-01-25": {
+            "link": "https://www.slpt.org.uk/product/esol-25-01-2027/"
+          }
+        }
       },
       {
         "id": "islington-st-lukes-table-tennis-jan-27",
@@ -590,8 +638,18 @@
         "start": "16:00",
         "end": "17:30",
         "dates": [
-          "2027-01-11"
-        ]
+          "2027-01-11",
+          "2027-01-18",
+          "2027-01-25"
+        ],
+        "changes": {
+          "2027-01-18": {
+            "link": "https://www.slpt.org.uk/product/kids-dance-18-01-2027/"
+          },
+          "2027-01-25": {
+            "link": "https://www.slpt.org.uk/product/kids-dance-25-01-2027/"
+          }
+        }
       },
       {
         "id": "islington-st-lukes-taichi-jan-27",
@@ -609,8 +667,18 @@
         "start": "18:00",
         "end": "19:00",
         "dates": [
-          "2027-01-12"
-        ]
+          "2027-01-12",
+          "2027-01-19",
+          "2027-01-26"
+        ],
+        "changes": {
+          "2027-01-19": {
+            "link": "https://www.slpt.org.uk/product/tai-chi-19-01-2027/"
+          },
+          "2027-01-26": {
+            "link": "https://www.slpt.org.uk/product/tai-chi-26-01-2027/"
+          }
+        }
       },
       {
         "id": "islington-st-lukes-line-dancing-jan-27",
@@ -630,8 +698,18 @@
         "start": "14:00",
         "end": "15:00",
         "dates": [
-          "2027-01-12"
-        ]
+          "2027-01-12",
+          "2027-01-19",
+          "2027-01-26"
+        ],
+        "changes": {
+          "2027-01-19": {
+            "link": "https://www.slpt.org.uk/product/line-dancing-19-01-2027/"
+          },
+          "2027-01-26": {
+            "link": "https://www.slpt.org.uk/product/line-dancing-26-01-2027/"
+          }
+        }
       }
     ]
   },
@@ -657,8 +735,18 @@
         "start": "11:00",
         "end": "12:00",
         "dates": [
-          "2027-01-12"
-        ]
+          "2027-01-12",
+          "2027-01-19",
+          "2027-01-26"
+        ],
+        "changes": {
+          "2027-01-19": {
+            "link": "https://www.slpt.org.uk/product/feel-good-fitness-19-01-2027/"
+          },
+          "2027-01-26": {
+            "link": "https://www.slpt.org.uk/product/feel-good-fitness-26-01-2027/"
+          }
+        }
       }
     ]
   },
@@ -768,7 +856,19 @@
         "expect": "Take five laps at your own pace, mostly on tarmac paths.",
         "tags": [
           "beginner"
-        ]
+        ],
+        "dates": [
+          "2026-12-26",
+          "2027-01-02"
+        ],
+        "changes": {
+          "2026-12-26": {
+            "notes": "GoodGym lists this Saturday’s run alongside its volunteer session. The run starts at 9am. Check with parkrun for any late changes."
+          },
+          "2027-01-02": {
+            "notes": "GoodGym lists this Saturday’s run alongside its volunteer session. The run starts at 9am. Check with parkrun for any late changes."
+          }
+        }
       }
     ]
   },
@@ -787,13 +887,46 @@
         "join": "Email the parkrun team and sign up on the GoodGym page. No experience is needed.",
         "contact": "highburyfields@parkrun.com",
         "tags": [
+          "adults",
           "beginner"
         ],
         "start": "08:45",
         "end": "09:45",
         "dates": [
-          "2027-01-09"
-        ]
+          "2026-12-25",
+          "2026-12-26",
+          "2027-01-01",
+          "2027-01-02",
+          "2027-01-09",
+          "2027-01-16",
+          "2027-01-23",
+          "2027-01-30"
+        ],
+        "changes": {
+          "2026-12-25": {
+            "link": "https://www.goodgym.org/happenings/volunteer-at-highbury-fields-parkrun-xmas-day"
+          },
+          "2026-12-26": {
+            "link": "https://www.goodgym.org/happenings/volunteer-at-highbury-fields-parkrun-xmas-day-6a977eee-aebe-4989-9103-054622b861ea"
+          },
+          "2027-01-01": {
+            "link": "https://www.goodgym.org/happenings/volunteer-at-highbury-fields-parkrun-xmas-day-2b702c88-ff45-46ff-8de1-4162fd119f34"
+          },
+          "2027-01-02": {
+            "link": "https://www.goodgym.org/happenings/volunteer-at-highbury-fields-parkrun-a6ab756c-ff00-4665-b031-64d164602eb9"
+          },
+          "2027-01-16": {
+            "link": "https://www.goodgym.org/happenings/volunteer-at-highbury-fields-parkrun-d397da57-1364-461c-a94c-b18da2ef9774"
+          },
+          "2027-01-23": {
+            "link": "https://www.goodgym.org/happenings/volunteer-at-highbury-fields-parkrun-6fd0d406-4226-4aae-9d31-2d750b4a9e2c"
+          },
+          "2027-01-30": {
+            "link": "https://www.goodgym.org/happenings/volunteer-at-highbury-fields-parkrun-bdae6ecc-67b9-4d36-b7be-6a8dddbec338"
+          }
+        },
+        "who": "GoodGym volunteers must be 18 or over.",
+        "price": 0
       }
     ]
   },
@@ -2167,6 +2300,212 @@
         ],
         "dates": [
           "2027-01-05"
+        ]
+      }
+    ]
+  },
+  {
+    "org": "London Symphony Orchestra",
+    "url": "https://www.lso.co.uk/whats-on/free-friday-lunchtime-concert-8-jan-27/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "islington-lso-scholars",
+        "name": "Lunchtime concert with the LSO Conservatoire Scholars",
+        "venue": "Jerwood Hall, LSO St Luke’s, 161 Old Street, London EC1V 9NG",
+        "description": "Hear short pieces by Stravinsky, Nadia Boulanger and Fauré, ending with Saint-Saëns’ Danse macabre.",
+        "category": "music",
+        "start": "12:30",
+        "end": "13:15",
+        "dates": [
+          "2027-01-08"
+        ],
+        "price": 0,
+        "booking": "drop",
+        "join": "No ticket needed. Arrive early for a seat. Groups of eight or more can email rebecca.ranson@lso.co.uk at least a week ahead.",
+        "who": "Suitable for ages five and over.",
+        "notes": "The hall opens at noon. The finish time is approximate.",
+        "access": "Level access to the hall and wheelchair spaces. Call ahead to request a hearing receiver.",
+        "contact": "020 7490 3939",
+        "tags": [
+          "wheelchair",
+          "hearing"
+        ],
+        "expect": "Rachel Leach introduces the instruments and you can ask the musicians questions."
+      }
+    ]
+  },
+  {
+    "org": "London Symphony Orchestra",
+    "url": "https://www.lso.co.uk/whats-on/free-friday-lunchtime-concert-29-jan-27/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "islington-lso-percussion",
+        "name": "LSO Percussion Ensemble at lunchtime",
+        "venue": "Jerwood Hall, LSO St Luke’s, 161 Old Street, London EC1V 9NG",
+        "description": "Explore rhythm with music by Ayanna Witter-Johnson and Steve Reich, including a piece played on wood.",
+        "category": "music",
+        "start": "12:30",
+        "end": "13:15",
+        "dates": [
+          "2027-01-29"
+        ],
+        "price": 0,
+        "booking": "drop",
+        "join": "No ticket needed. Arrive early for a seat. Groups of eight or more can email rebecca.ranson@lso.co.uk at least a week ahead.",
+        "who": "Suitable for ages five and over.",
+        "notes": "The hall opens at noon. The finish time is approximate.",
+        "access": "Level access to the hall and wheelchair spaces. Call ahead to request a hearing receiver.",
+        "contact": "020 7490 3939",
+        "tags": [
+          "wheelchair",
+          "hearing"
+        ],
+        "expect": "Rachel Leach introduces the instruments and you can ask the musicians questions."
+      }
+    ]
+  },
+  {
+    "org": "London Symphony Orchestra",
+    "url": "https://www.lso.co.uk/whats-on/free-friday-lunchtime-concert-19-feb-27/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "islington-lso-saxophones",
+        "name": "Guildhall Saxophone Ensemble plays Moondog",
+        "venue": "Jerwood Hall, LSO St Luke’s, 161 Old Street, London EC1V 9NG",
+        "description": "Take a lunchtime break to hear saxophonists play music by Moondog, including Bird’s Lament and New Amsterdam.",
+        "category": "music",
+        "start": "12:30",
+        "end": "13:15",
+        "dates": [
+          "2027-02-19"
+        ],
+        "price": 0,
+        "booking": "drop",
+        "join": "No ticket needed. Arrive early for a seat. Groups of eight or more can email rebecca.ranson@lso.co.uk at least a week ahead.",
+        "who": "Suitable for ages five and over.",
+        "notes": "The hall opens at noon. The finish time is approximate.",
+        "access": "Level access to the hall and wheelchair spaces. Call ahead to request a hearing receiver.",
+        "contact": "020 7490 3939",
+        "tags": [
+          "wheelchair",
+          "hearing"
+        ],
+        "expect": "Rachel Leach introduces the instruments and you can ask the musicians questions."
+      }
+    ]
+  },
+  {
+    "org": "London Symphony Orchestra",
+    "url": "https://www.lso.co.uk/whats-on/free-friday-lunchtime-concert-relaxed-concert-19-mar-27/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "islington-lso-create",
+        "name": "Relaxed lunchtime concert with LSO Create",
+        "venue": "Jerwood Hall, LSO St Luke’s, 161 Old Street, London EC1V 9NG",
+        "description": "Hear pieces written and played by members of LSO Create Perform alongside London Symphony Orchestra musicians.",
+        "category": "music",
+        "start": "12:30",
+        "end": "13:15",
+        "dates": [
+          "2027-03-19"
+        ],
+        "price": 0,
+        "booking": "drop",
+        "join": "No ticket needed. Arrive early or contact the team about reserving a seat for access needs.",
+        "who": "Open to everyone over five, including neurodivergent people and people with learning disabilities.",
+        "notes": "The hall opens at noon. The finish time is approximate.",
+        "access": "Adapted BSL interpretation, large print, wheelchair spaces and an accessible toilet with a hoist. Bring your own sling if needed.",
+        "contact": "community@lso.co.uk",
+        "tags": [
+          "hearing",
+          "wheelchair",
+          "neurodivergent",
+          "disability",
+          "quiet"
+        ],
+        "expect": "You can make noise, move around, leave and come back. There is a separate space for a break."
+      }
+    ]
+  },
+  {
+    "org": "GoodGym Islington",
+    "url": "https://www.goodgym.org/happenings/gardening-at-thornhill-square",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "islington-goodgym-thornhill",
+        "name": "Volunteer in Thornhill Square gardens",
+        "venue": "Thornhill Square, London N1 1BE",
+        "description": "Spend an hour helping other volunteers with small gardening jobs in the square.",
+        "category": "volunteer",
+        "start": "19:00",
+        "end": "20:00",
+        "dates": [
+          "2027-01-11"
+        ],
+        "price": 0,
+        "booking": "book",
+        "join": "Sign up on GoodGym and meet in the square at 7pm.",
+        "expect": "Bring gloves and a head torch. You can walk to the session.",
+        "tags": [
+          "beginner"
+        ]
+      }
+    ]
+  },
+  {
+    "org": "GoodGym Islington",
+    "url": "https://www.goodgym.org/happenings/sweeping-at-rose-bowl-bdd76195-305d-4e1e-93ab-3b7dc720cd6d",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "islington-goodgym-rose-bowl",
+        "name": "Help tidy the Rose Bowl youth centre garden",
+        "venue": "Rose Bowl, St Paul’s Park, Ramsey Walk, London N1 2PT",
+        "description": "Join a group in Canonbury to sweep up leaves and help with garden jobs at the local youth centre.",
+        "category": "volunteer",
+        "start": "19:00",
+        "end": "20:00",
+        "dates": [
+          "2027-01-25"
+        ],
+        "price": 0,
+        "booking": "book",
+        "join": "Sign up on GoodGym and meet at the youth centre at 7pm.",
+        "expect": "Bring gloves and a head torch if possible. You can walk to the session.",
+        "tags": [
+          "beginner"
+        ]
+      }
+    ]
+  },
+  {
+    "org": "Union Chapel Church",
+    "url": "https://unionchapel.org.uk/projects/events/sunday-jam",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "islington-chapel-sunday-jam",
+        "name": "Sunday Jam open mic at Union Chapel",
+        "venue": "Union Chapel Bar, 19b Compton Terrace, London N1 2UN",
+        "description": "Play a song solo or with friends at an afternoon led by the chapel’s house band. You can also come along to listen.",
+        "category": "music",
+        "start": "14:00",
+        "end": "16:30",
+        "dates": [
+          "2027-01-10"
+        ],
+        "cost": "Performing is free. Donations are welcome.",
+        "who": "Anyone under 16 must come with an adult aged 18 or over.",
+        "join": "Performance slots are limited. To reserve one, email your song details through the event page at least 48 hours ahead.",
+        "expect": "Play with friends or bring a song for the house band to accompany from its published list.",
+        "tags": [
+          "observe",
+          "together"
         ]
       }
     ]

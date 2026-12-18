@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {add,validDay,today,instant,expected,occurrences,calendarFile,soon} from '../../site/whats-on/dates.js';
+import {add,validDay,today,instant,expected,occurrences,calendarFile,calendarHold,diaryLink,soon} from '../../site/whats-on/dates.js';
 import {matches,parse} from '../../site/whats-on/search.js';
 import {namedLocalAreas} from '../../navigator/shared.mjs';
 import {validate,loadEvents} from '../../scripts/build-whats-on.mjs';
@@ -62,4 +62,44 @@ test('published catalogue passes validation and contains no duplicate sessions o
   const rows=occurrences(records,Date.parse(records.map(e=>e.checked).sort().at(-1)+'T00:00Z'));
   assert.equal(new Set(rows.map(e=>e.key)).size,rows.length);
   assert.ok(rows.every(e=>!e.confirmed||e.dates.includes(e.date)));
+});
+
+test('diary links, private holds and downloads use the selected occurrence and its UK clock',()=>{
+  const source={id:'evening-arts',name:'Art & music',start:'19:30',end:'20:45',venue:'Town Hall',url:'https://example.org/group',
+    dates:['2027-03-19','2027-04-02'],changes:{'2027-04-02':{start:'17:15',end:'19:00',venue:'New Hall'}}};
+  const [march,april]=occurrences([source],now);
+  assert.match(calendarFile([calendarHold(march)],now),/DTSTART:20270319T193000Z/);
+  const hold=calendarHold(april);
+  const google=new URL(diaryLink(hold,'google')).searchParams;
+  assert.equal(google.get('dates'),'20270402T161500Z/20270402T180000Z');
+  assert.equal(google.get('location'),'New Hall');
+  assert.equal(google.get('text'),'Art & music');
+  const outlook=new URL(diaryLink(hold,'outlook')).searchParams;
+  assert.equal(outlook.get('startdt'),'2027-04-02T16:15:00.000Z');
+  assert.equal(outlook.get('enddt'),'2027-04-02T18:00:00.000Z');
+  const anonymous=calendarHold(april,60,true);
+  const privateFile=calendarFile([anonymous],now);
+  assert.match(privateFile,/SUMMARY:Personal appointment/);
+  assert.match(privateFile,/TRANSP:OPAQUE/);
+  for(const output of [privateFile,diaryLink(anonymous,'google'),diaryLink(anonymous,'outlook')]){
+    assert.doesNotMatch(output,/evening-arts|Hall|example\.org|music/);
+  }
+  assert.equal(april.name,source.name);
+});
+
+test('missing times never invent a scheduled duration or reserve an entire day',()=>{
+  const rec={id:'example',name:'Gathering',venue:'Hall',url:'https://example.org',dates:['2027-01-07']};
+  const [day]=occurrences([rec],now);
+  const reminder=calendarHold(day);
+  assert.match(calendarFile([reminder],now),/DTSTART;VALUE=DATE:20270107/);
+  assert.match(calendarFile([reminder],now),/TRANSP:TRANSPARENT/);
+  assert.equal(diaryLink(reminder,'outlook'),'');
+  const [timed]=occurrences([{...rec,start:'17:30',status:'check'}],now);
+  const file=calendarFile([calendarHold(timed,90)],now);
+  assert.match(file,/DTEND:20270107T190000Z/);
+  assert.match(file,/STATUS:TENTATIVE/);
+  assert.match(file,/Check first/);
+  assert.match(file.replace(/\r\n /g,''),/90 minute hold/);
+  assert.doesNotMatch(calendarFile([timed],now),/DTEND|0 minute hold/);
+  assert.equal(timed.finish,null);
 });

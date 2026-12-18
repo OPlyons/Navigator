@@ -76,6 +76,32 @@ export function soon(e,now,travel=30){
     e.at>=now+margin*60000 && e.at<=now+180*60000 && (!e.deadline || now<Date.parse(e.deadline));
 }
 const stamp = n => new Date(n).toISOString().replace(/[-:]/g,'').replace(/\.\d+Z/,'Z');
+// A diary hold is a copy of one occurrence. A chosen duration must never
+// change the public timetable or be mistaken for a published finish time.
+export function calendarHold(row,minutes=60,neutral=false){
+  const timed=Number.isFinite(row.at);
+  const estimate=timed && !Number.isFinite(row.finish);
+  const finish=estimate && minutes?row.at+minutes*60000:row.finish;
+  const duration=minutes?'This is a '+minutes+' minute hold. ':'';
+  const when=!timed?'Check the start time.':estimate?duration+'Check the finish time.':'';
+  const check=row.confirmed?'':'Check the date with the organiser first.';
+  const title=(row.confirmed?'':'Check first — ')+(neutral?'Personal appointment':row.name);
+  const details=[check,when,...(neutral?[]:['Check availability. This entry does not reserve a place.',row.notes,row.join,row.contact,row.link,row.url])].filter(Boolean).join('\n');
+  return {...row,finish,estimate,neutral,title,details,venue:neutral?'':row.venue};
+}
+export function diaryLink(hold,provider){
+  if(!Number.isFinite(hold.at)||!Number.isFinite(hold.finish))return '';
+  const {at,finish,title,venue,details}=hold;
+  if(provider==='outlook'){
+    const params=new URLSearchParams({path:'/calendar/action/compose',rru:'addevent',subject:title,
+      startdt:new Date(at).toISOString(),enddt:new Date(finish).toISOString(),location:venue,body:details});
+    return 'https://outlook.office.com/calendar/0/deeplink/compose?'+params;
+  }
+  if(provider!=='google')return '';
+  const params=new URLSearchParams({action:'TEMPLATE',text:title,dates:stamp(at)+'/'+stamp(finish),
+    stz:timezone,etz:timezone,location:venue,details});
+  return 'https://calendar.google.com/calendar/r/eventedit?'+params;
+}
 const clean = s => String(s).replace(/\\/g,'\\\\').replace(/\r?\n/g,'\\n').replace(/[,;]/g,'\\$&');
 function foldLine(s){
   let line='',bytes=0;
@@ -88,13 +114,19 @@ function foldLine(s){
 }
 export function calendarFile(rows,now=Date.now()){
   const lines=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Community Navigator//Whats On//EN','CALSCALE:GREGORIAN'];
-  for(const e of rows){
-    const title=(e.confirmed?'':'Check date: ')+e.name;
-    const details=[!e.start?'Check the time before travelling.':'',e.confirmed?'Date published. Check availability.':'Expected date. Confirm with the organiser first.',e.join,e.contact,e.url].filter(Boolean).join('\n');
-    lines.push('BEGIN:VEVENT','UID:'+e.id+'-'+e.date+'@navigator.lxportal.space','DTSTAMP:'+stamp(now),
-      e.at?'DTSTART:'+stamp(e.at):'DTSTART;VALUE=DATE:'+e.date.replaceAll('-',''));
-    if(e.finish)lines.push('DTEND:'+stamp(e.finish));
-    lines.push('SUMMARY:'+clean(title),'STATUS:'+(e.confirmed?'CONFIRMED':'TENTATIVE'),'LOCATION:'+clean(e.venue),'DESCRIPTION:'+clean(details),'URL:'+e.url,'END:VEVENT');
+  for(const row of rows){
+    // Weekly exports leave unknown finish times open.
+    const e=row.title?row:calendarHold(row,0);
+    const timed=Number.isFinite(e.at);
+    const uid=e.neutral?crypto.randomUUID():e.id+'-'+e.date+'@navigator.lxportal.space';
+    lines.push('BEGIN:VEVENT','UID:'+uid,'DTSTAMP:'+stamp(now),
+      timed?'DTSTART:'+stamp(e.at):'DTSTART;VALUE=DATE:'+e.date.replaceAll('-',''));
+    if(timed && e.finish>e.at)lines.push('DTEND:'+stamp(e.finish));
+    lines.push('SUMMARY:'+clean(e.title),'CLASS:PRIVATE','TRANSP:'+(timed?'OPAQUE':'TRANSPARENT'),
+      'STATUS:'+(e.confirmed && timed && !e.estimate?'CONFIRMED':'TENTATIVE'));
+    if(!e.neutral)lines.push('LOCATION:'+clean(e.venue),'URL:'+e.url);
+    if(e.details)lines.push('DESCRIPTION:'+clean(e.details));
+    lines.push('END:VEVENT');
   }
   return [...lines,'END:VCALENDAR',''].map(foldLine).join('\r\n');
 }
