@@ -2743,14 +2743,25 @@
           "topic": "research"
         }
       ],
-      "sourceUrls": [],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "sourceUrls": [
+        "https://trello.com/c/9sOuKfaM"
+      ],
+      "lastSuccessfulCheck": "2026-12-18",
+      "nextEligibleCheck": "2027-01-08",
+      "dueOn": "2027-01-15",
+      "lastAttempt": "2026-12-18",
+      "lastOutcome": "source_confirmed",
+      "evidence": "The public study notice on the source card identifies this LGBTQ+ neurodivergent adults and sexual health survey and gives 1 April 2026 as the closing date. Keep as historical, without a participation link.",
+      "attempts": [
+        {
+          "day": "2026-12-18",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://trello.com/c/9sOuKfaM"
+          ],
+          "evidence": "The public study notice on the source card identifies this LGBTQ+ neurodivergent adults and sexual health survey and gives 1 April 2026 as the closing date. Keep as historical, without a participation link."
+        }
+      ]
     },
     "9v6QDTBK": {
       "title": "Via, formerly Westminster Drug Project",
@@ -2764,15 +2775,35 @@
         }
       ],
       "sourceUrls": [
-        "https://www.viaorg.uk/"
+        "https://www.viaorg.uk/",
+        "https://www.viaorg.uk/health-and-wellbeing-charity-wdp-changes-its-name-to-via/"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-18",
+      "nextEligibleCheck": "2027-01-08",
+      "dueOn": "2027-01-15",
+      "lastAttempt": "2026-12-18",
+      "lastOutcome": "source_confirmed",
+      "evidence": "Via confirms its previous name, Westminster Drug Project, and describes free, confidential alcohol and drug support for adults and young people. Its Find help tool locates services. Local eligibility and availability were not checked.",
+      "attempts": [
+        {
+          "day": "2026-12-18",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://www.viaorg.uk/",
+            "https://www.viaorg.uk/health-and-wellbeing-charity-wdp-changes-its-name-to-via/"
+          ],
+          "evidence": "Via confirms its previous name, Westminster Drug Project, and describes free, confidential alcohol and drug support for adults and young people. Its Find help tool locates services. Local eligibility and availability were not checked.",
+          "finding": {
+            "field": "description",
+            "currentValue": "Find Via’s local services for people affected by alcohol or drug use.",
+            "proposedValue": "Via offers free, confidential support for adults and young people affected by alcohol or drug use. Use Find help to look for a local service.",
+            "sourceUrls": [
+              "https://www.viaorg.uk/",
+              "https://www.viaorg.uk/health-and-wellbeing-charity-wdp-changes-its-name-to-via/"
+            ]
+          }
+        }
+      ]
     },
     "9ym1pnFD": {
       "title": "Being Autistic",
@@ -2786,15 +2817,56 @@
         }
       ],
       "sourceUrls": [
-        "https://autangel.org.uk/"
+        "https://autangel.org.uk/",
+        "https://autangel.org.uk/resources/other-resources/"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-18",
+      "nextEligibleCheck": "2027-01-08",
+      "dueOn": "2027-01-15",
+      "lastAttempt": "2026-12-18",
+      "lastOutcome": "source_confirmed",
+      "evidence": "AutAngel’s homepage describes its autistic-led community but does not give book details. Its Other Resources page identifies Being Autistic, offers a PDF with optional donation and explains how to request a print copy.",
+      "attempts": [
+        {
+          "day": "2026-12-18",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://autangel.org.uk/",
+            "https://autangel.org.uk/resources/other-resources/"
+          ],
+          "evidence": "AutAngel’s homepage describes its autistic-led community but does not give book details. Its Other Resources page identifies Being Autistic, offers a PDF with optional donation and explains how to request a print copy.",
+          "findings": [
+            {
+              "field": "description",
+              "currentValue": "AutAngel shares resources developed by autistic adults for autistic adults.",
+              "proposedValue": "AutAngel offers its book Being Autistic as a PDF. Donations are optional. The same page explains how to request a printed copy for a charge.",
+              "sourceUrls": [
+                "https://autangel.org.uk/",
+                "https://autangel.org.uk/resources/other-resources/"
+              ]
+            },
+            {
+              "field": "links",
+              "currentValue": [
+                {
+                  "label": "Book details at autangel.org.uk",
+                  "url": "https://autangel.org.uk/"
+                }
+              ],
+              "proposedValue": [
+                {
+                  "label": "Find Being Autistic on AutAngel’s resources page",
+                  "url": "https://autangel.org.uk/resources/other-resources/"
+                }
+              ],
+              "sourceUrls": [
+                "https://autangel.org.uk/",
+                "https://autangel.org.uk/resources/other-resources/"
+              ]
+            }
+          ]
+        }
+      ]
     },
     "A3xQkh4o": {
       "title": "Sharon Worth Coaching",
@@ -8099,12 +8171,12 @@
     "asOf": "2026-12-18",
     "total": 293,
     "sourceChecksOverdue": 0,
-    "eligibleRemaining": 237,
+    "eligibleRemaining": 234,
     "firstDueOn": "2026-12-22",
-    "remainingDueByFirstDeadline": 239,
-    "remainingCapacityByFirstDeadline": 87,
+    "remainingDueByFirstDeadline": 236,
+    "remainingCapacityByFirstDeadline": 84,
     "minimumShortfallByFirstDeadline": 152,
     "capacitySufficient": false,
-    "note": "292 resources shared the 24 November baseline. Of 57 attempts since 15 December, 53 were confirmed. The Ealing group is due for retry on 19 December and Autism Links on 21 December. Further failures may reduce coverage. Harrow Talking Therapies GP eligibility wording is held for review because CNWL pages disagree."
+    "note": "292 resources shared the 24 November baseline. Of 60 attempts since 15 December, 56 were confirmed. The Ealing group is due for retry on 19 December and Autism Links on 21 December. Further failures may reduce coverage. Harrow Talking Therapies GP eligibility wording is held for review because CNWL pages disagree."
   }
 }

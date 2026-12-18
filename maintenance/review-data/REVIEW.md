@@ -9,24 +9,6 @@ Automated source checks do not confirm availability. Evidence-backed factual upd
 
 ## Findings
 
-### Centrepoint — housing help for ages 16–25 — wider-support
-Field: **check** · **Priority review**
-- Current: The helpline normally opens Monday–Friday, 9am–5pm. Centrepoint accommodation needs a council referral and is not arranged directly through the helpline.
-- Suggested: The helpline normally opens Monday–Friday, 9am–5pm. Check Centrepoint’s Christmas opening hours before calling over the holidays. Centrepoint accommodation needs a council referral and is not arranged directly through the helpline.
-- Why: Check the separate serviceNotice before publishing this reminder. Navigator says 25 and 26 December 2026 and 1 January 2027. The provider lists 25 and 28 December and 1 January with no year. Verify the year and dates before changing that notice.
-- Evidence summary: Centrepoint gives normal weekday hours and council referrals for housing. Its phone and WhatsApp sections both include a Christmas closure on 28 December without specifying the year.
-- Source: <https://centrepoint.org.uk/do-you-need-help/i-need-help-now/speak-someone>
-- First found: 2026-12-15; last seen: 2026-12-16.
-
-### Ealing Advice Service: mental health advice route — ealing
-Field: **check** · **Priority review**
-- Current: Referrals go through the advice service, not directly to Mind. The phone line is Monday to Friday, 10am to 4pm.
-- Suggested: Contact the advice service rather than Mind directly. Usual phone hours are Monday to Friday, 10am to 4pm. Check festive closures with Ealing Mencap before relying on these hours.
-- Why: Check holiday availability before Christmas. The lead provider’s indexed information does not specify dates for this year.
-- Evidence summary: Ealing Mencap’s indexed telephone advice section lists a closure between Christmas and New Year and on bank holidays. The full page could not be read directly.
-- Source: <https://www.ealingmencap.org.uk/help-services/advice-and-support/advice-service/>
-- First found: 2026-12-16; last seen: 2026-12-16.
-
 ### Ealing Foodbank — ealing
 Field: **access** · **Priority review**
 - Current: Contact an Ealing Community Hub or call Ealing Advice Service on 020 8579 8429 to discuss food support. The foodbank website lists organisations that can issue vouchers.
@@ -36,85 +18,40 @@ Field: **access** · **Priority review**
 - Source: <https://ealing.foodbank.org.uk/get-help/extra-help-and-foodbank-vouchers/>
 - First found: 2026-12-15; last seen: 2026-12-15.
 
-### Sexual Assault and Abuse Support Service — milton-keynes
-Field: **description** · **Priority review**
-- Current: Specialist support after sexual assault or abuse, including childhood abuse. The service offers information, counselling and a weekly peer support group.
-- Suggested: Specialist help after sexual assault or abuse, including childhood abuse. SAASS offers information and weekly peer support. It is not taking new referrals for adult counselling in Milton Keynes. Adult counselling referrals remain open in Buckinghamshire.
-- Why: The general description could lead someone in Milton Keynes to expect they can start adult counselling through this service.
-- Evidence summary: The provider says funding prevents new Milton Keynes adult counselling referrals. It expressly keeps peer support and Buckinghamshire adult counselling open for referrals.
-- Source: <https://saassbmk.org.uk/make-a-referral/>
+### Age UK Barnet — Enabling Connections — barnet
+Field: **access**
+- Current: Call Age UK Barnet or email enablingconnections@ageukbarnet.org.uk to discuss whether it suits you.
+- Suggested: Call Age UK Barnet or email enablingconnections@ageukbarnet.org.uk to discuss whether the service suits you. You can also use the referral form on the befriending page.
+- Why: The provider lists a referral form as another way to ask about support.
+- Evidence summary: The Making a referral section offers a form alongside the phone and email routes.
+- Source: <https://www.ageuk.org.uk/barnet/our-services/befriending-94c1bc3e-a6fa-eb11-ba5e-00155d585af3/>
 - First found: 2026-12-18; last seen: 2026-12-18.
 
-### Sexual Assault and Abuse Support Service — milton-keynes
-Field: **access** · **Priority review**
-- Current: Contact the Milton Keynes number or email support@saassbmk.org.uk. To refer yourself, use the confidential referral form on the provider’s website, not the general message box.
-- Suggested: For adult counselling in Milton Keynes, SAASS suggests asking your GP about alternatives. Peer support and services for children and young people are still taking referrals. Contact the Milton Keynes number or email support@saassbmk.org.uk. To refer yourself, use the confidential referral form on the provider’s website, not the general message box.
-- Why: Give a practical alternative for the affected service and distinguish it from routes that are still open.
-- Evidence summary: SAASS directs adults seeking counselling in Milton Keynes to their GP to explore alternatives. Its confidential referral route remains available for other services, including peer and young people’s support.
-- Source: <https://saassbmk.org.uk/make-a-referral/>
+### Barnet Recovery College — barnet
+Field: **access**
+- Current: Email wellbeingactivities@mindeb.org.uk yourself. Mind will ask about your goals before you enrol.
+- Suggested: You can email wellbeingactivities@mindeb.org.uk yourself or use the Hub’s self-referral form on the Recovery College page. Mind will ask about your goals before you enrol.
+- Why: The existing instructions omit the self-referral option through the Wellbeing Hub.
+- Evidence summary: The partnership page describes two routes: the Hub’s self-referral form and direct contact with Mind. It explains the assessment before enrolment.
+- Source: <https://www.barnetwellbeing.org.uk/the-recovery-college>
 - First found: 2026-12-18; last seen: 2026-12-18.
 
-### Centrepoint — housing help for ages 16–25 — wider-support
-Field: **check**
-- Current: The helpline normally opens Monday–Friday, 9am–5pm. Centrepoint accommodation needs a council referral and is not arranged directly through the helpline.
-- Suggested: The helpline normally opens Monday to Friday, 9am to 5pm. Check Christmas opening times on Centrepoint’s website before calling, especially for 28 December. Centrepoint accommodation needs a council referral and cannot be arranged through the helpline.
-- Why: The provider lists a 28 December exception that is missing from Navigator’s separate holiday notice. Confirm the year before changing that dated notice.
-- Evidence summary: Both the telephone and WhatsApp sections list a 28 December closure without a year. The ordinary telephone hours and accommodation referral requirements are confirmed. The reminder does not assert a closure for a particular year.
-- Source: <https://centrepoint.org.uk/do-you-need-help/i-need-help-now/speak-someone>
+### Barnet Wellbeing Hub — barnet
+Field: **phone**
+- Current: 
+- Suggested: 03333 449 088
+- Why: Include the number the Hub provides for arranging an appointment.
+- Evidence summary: The Wellbeing Hub contact section gives this phone number alongside the listed email address.
+- Source: <https://www.barnetwellbeing.org.uk/wellbeing-hub>
 - First found: 2026-12-18; last seen: 2026-12-18.
 
-### Citizens Advice Westminster — westminster
-Field: **check**
-- Current: Free and confidential. Check the hub’s opening times and eligibility.
-- Suggested: Free and confidential. Check phone availability and the hub’s opening times and eligibility before you visit.
-- Why: Hold for review. A temporary training banner gives no date. Do not treat it as a confirmed closure on 17 December or a recurring timetable.
-- Evidence summary: The homepage says the helpline will be unavailable from 12.30pm for staff training but uses a relative day only. No date was established.
-- Source: <https://www.westminstercab.org.uk/>
-- First found: 2026-12-17; last seen: 2026-12-17.
-
-### Citizens Advice Westminster — westminster
-Field: **check**
-- Current: Free and confidential. Check the hub’s opening times and eligibility.
-- Suggested: Advice is free and confidential. The helpline closes at 12.30pm on 24 December and reopens at 9.15am on 4 January. Check the events calendar for each hub’s opening times and eligibility.
-- Why: The provider has announced a break in telephone advice. In-person sessions have their own arrangements.
-- Evidence summary: The current homepage specifies the closing and reopening dates and times for the helpline and links separately to in-person support.
-- Source: <https://www.westminstercab.org.uk/>
-- First found: 2026-12-18; last seen: 2026-12-18.
-
-### Ealing Advice Service: mental health advice route — ealing
-Field: **who**
-- Current: Adults aged 18+ in Ealing experiencing mental health difficulties.
-- Suggested: Adults in Ealing experiencing mental health difficulties. If you’re 18, ask Ealing Mencap whether this route is available to you.
-- Why: Check the minimum age for this specialist route. Do not infer a new exclusion from the wording.
-- Evidence summary: Mind says “Over 18”, while Navigator says “18+”. The general advice service covers Ealing residents but does not settle this specialist criterion.
-- Source: <https://www.wlmind.org.uk/get-support/ealing-advice-service/>
-- First found: 2026-12-16; last seen: 2026-12-16.
-
-### Ealing Advice Service: mental health advice route — ealing
-Field: **who**
-- Current: Adults aged 18+ in Ealing experiencing mental health difficulties.
-- Suggested: For adults living in Ealing who are experiencing mental health difficulties. West London Mind says “over 18”. If you’re 18, check with the advice service.
-- Why: The existing wording guarantees eligibility at 18, which the mental health route does not expressly confirm.
-- Evidence summary: West London Mind uses “Over 18” for this route. The wider advice service has a broader remit; eligibility at exactly 18 is not assumed.
-- Source: <https://www.wlmind.org.uk/get-support/ealing-advice-service/>
-- First found: 2026-12-18; last seen: 2026-12-18.
-
-### Ealing Advice Service: mental health advice route — ealing
-Field: **check**
-- Current: Referrals go through the advice service, not directly to Mind. The phone line is Monday to Friday, 10am to 4pm.
-- Suggested: Contact the advice service rather than Mind for a referral. Telephone advice is available Monday to Friday, 10am to 4pm, except on bank holidays and between Christmas and New Year.
-- Why: The usual weekday hours omit the lead provider’s holiday exceptions.
-- Evidence summary: Ealing Mencap’s telephone advice FAQ lists weekday hours and the holiday closures. It does not give specific reopening dates.
-- Source: <https://www.ealingmencap.org.uk/help-services/advice-and-support/advice-service/>
-- First found: 2026-12-18; last seen: 2026-12-18.
-
-### Ealing Foodbank — ealing
-Field: **check**
-- Current: Most visitors need a voucher. Community Hubs have limited vouchers and Ealing Advice Service only issues them to its clients. If you’ve never used a foodbank before, call Ealing Foodbank before travelling without a voucher, as its guidance differs between pages. Check your centre’s holiday times before setting out.
-- Suggested: Most visitors need a voucher. Community Hubs have limited vouchers and Ealing Advice Service only issues them to clients. First visit without a voucher? Call the foodbank before travelling as its pages disagree. St Anselm’s in Southall opens on 22 and 29 December instead of 24 and 31 December. Acton closes on 25 December and 1 January, with an extra opening on 30 December. Check your centre’s holiday times.
-- Why: The usual Thursday and Friday rotas change over the holidays. Distinguish the two Southall venues.
-- Evidence summary: The holiday entries move Southall’s Thursday centre to the two Tuesdays and list a Wednesday opening in Acton between its two Friday closures.
-- Source: <https://ealing.foodbank.org.uk/locations/>
+### Barnet Wellbeing Hub — barnet
+Field: **access**
+- Current: Use the self-referral link on the Hub page, or email info@barnetwellbeing.org.uk to arrange a conversation.
+- Suggested: Use the self-referral link on the Hub page, phone the team or email info@barnetwellbeing.org.uk to arrange a conversation.
+- Why: The Hub also lets people book an appointment by phone.
+- Evidence summary: The Hub explicitly offers telephone and email booking as well as a self-referral link.
+- Source: <https://www.barnetwellbeing.org.uk/wellbeing-hub>
 - First found: 2026-12-18; last seen: 2026-12-18.
 
 ### Hillingdon Citizens Advice — hillingdon
@@ -125,6 +62,24 @@ Field: **check**
 - Evidence summary: The national Uxbridge entry lists phone hours for just two days and no public drop-in. The provider contact page lists five weekdays.
 - Source: <https://www.citizensadvice.org.uk/about-us/contact-us/local-citizens-advice/0014K000009EMMuQAO/>
 - First found: 2026-12-16; last seen: 2026-12-16.
+
+### Inclusion Barnet — Touchpoint Peer Support — barnet
+Field: **phone**
+- Current: 
+- Suggested: 020 3475 1306
+- Why: The listing says to call the team for help completing the form but omitted the number.
+- Evidence summary: Touchpoint publishes this number for questions about the service or completing the form.
+- Source: <https://www.inclusionbarnet.org.uk/touchpoint-support/>
+- First found: 2026-12-18; last seen: 2026-12-18.
+
+### Meridian Wellbeing — Chinese Wellbeing Club — barnet
+Field: **phone**
+- Current: 
+- Suggested: 020 7613 1008
+- Why: Provide the organisation’s telephone contact for questions about the club.
+- Evidence summary: The programme page lists this as Meridian Wellbeing’s general telephone number. It is not presented as a dedicated club line.
+- Source: <https://www.meridianwellbeing.com/chinese-wellbeing-services>
+- First found: 2026-12-18; last seen: 2026-12-18.
 
 ### New Horizon Youth Centre — camden
 Field: **check**
@@ -152,6 +107,24 @@ Field: **check**
 - Evidence summary: The centre page lists crisis support for people sleeping rough or homeless from 8am to 10.30am on Christmas and New Year bank holidays without specifying a year. Do not assume these times apply this winter.
 - Source: <https://www.unitymk.org/ups-welfare-centre>
 - First found: 2026-12-14; last seen: 2026-12-14.
+
+### Volunteering Barnet — find a volunteer role — barnet
+Field: **phone**
+- Current: 
+- Suggested: 0300 365 9960
+- Why: The listing tells people to contact the team but has no telephone number.
+- Evidence summary: Volunteering Barnet lists this number under Call on its contact page.
+- Source: <https://volunteeringbarnet.org.uk/contact-us/>
+- First found: 2026-12-18; last seen: 2026-12-18.
+
+### Volunteering Barnet — find a volunteer role — barnet
+Field: **access**
+- Current: Register free on the opportunity database, then search by postcode and apply for suitable roles. Contact Volunteering Barnet if you need help.
+- Suggested: Register free with your email address, then search by postcode and apply for roles. For help, call Volunteering Barnet on weekdays from 10am to 4pm. You can also check its calendar for drop-ins.
+- Why: People who need help registering can use the team’s weekday phone service.
+- Evidence summary: The provider gives 10am to 4pm weekday phone hours and one-to-one support. The linked role finder confirms registration and the drop-in calendar.
+- Source: <https://volunteeringbarnet.org.uk/contact-us/>
+- First found: 2026-12-18; last seen: 2026-12-18.
 
 
 ## Could not verify

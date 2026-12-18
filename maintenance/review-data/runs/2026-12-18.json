@@ -334,6 +334,323 @@
       ],
       "kind": "regular",
       "fingerprint": "0494cfa2b9c7080d5cabfaf31dac83ede31dd7f6135ae1ffec07dd289967812c"
+    },
+    {
+      "id": "barnet-discovered-591ab712c7e1",
+      "status": "changes_found",
+      "summary": "Volunteering Barnet confirms free registration with an email address, postcode searches and help with applying or accessibility. The team offers phone support on weekdays. Check the requirements and expenses for each role.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://volunteeringbarnet.org.uk/find-a-role/",
+          "ownerType": "provider",
+          "note": "The role finder describes free Team Kinetic registration, confirmation by email, postcode search, applications and drop-ins for questions about accessibility.",
+          "retrieval": "page"
+        },
+        {
+          "url": "https://volunteeringbarnet.org.uk/contact-us/",
+          "ownerType": "provider",
+          "note": "The contact page lists the team’s number and weekday hours and offers one-to-one and virtual help.",
+          "retrieval": "page"
+        }
+      ],
+      "findings": [
+        {
+          "field": "phone",
+          "currentValue": "",
+          "proposedValue": "0300 365 9960",
+          "reason": "The listing tells people to contact the team but has no telephone number.",
+          "sourceUrl": "https://volunteeringbarnet.org.uk/contact-us/",
+          "evidence": "Volunteering Barnet lists this number under Call on its contact page.",
+          "priority": "normal"
+        },
+        {
+          "field": "access",
+          "currentValue": "Register free on the opportunity database, then search by postcode and apply for suitable roles. Contact Volunteering Barnet if you need help.",
+          "proposedValue": "Register free with your email address, then search by postcode and apply for roles. For help, call Volunteering Barnet on weekdays from 10am to 4pm. You can also check its calendar for drop-ins.",
+          "reason": "People who need help registering can use the team’s weekday phone service.",
+          "sourceUrl": "https://volunteeringbarnet.org.uk/contact-us/",
+          "evidence": "The provider gives 10am to 4pm weekday phone hours and one-to-one support. The linked role finder confirms registration and the drop-in calendar.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "d6aafd8d2a80383c8f2618aab1fbd5eb5e5412a6d7d2fb91498e8cde6eb137b4"
+    },
+    {
+      "id": "barnet-discovered-7cd490d269ab",
+      "status": "no_change_found",
+      "summary": "The forum describes its work with Barnet faith communities and its social action projects. The enquiry form and mailing list are available. The published email address could not be independently matched; use the website contact route.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://barnetmultifaithforum.org/",
+          "ownerType": "provider",
+          "note": "The forum welcomes people in Barnet, lists community events and links to its contact form and mailing list.",
+          "retrieval": "page"
+        },
+        {
+          "url": "https://barnetmultifaithforum.org/about-us/",
+          "ownerType": "provider",
+          "note": "The forum explains how local faith groups work together, invites involvement and describes its social action projects. Formal membership conditions were not established.",
+          "retrieval": "page"
+        },
+        {
+          "url": "https://barnetmultifaithforum.org/contact-us/",
+          "ownerType": "provider",
+          "note": "The provider offers a public contact form for enquiries. No message was sent.",
+          "retrieval": "page"
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "04904f624fc57d7b6aa29a8547a1cdef669ecc5375dfc15a6a5e17a31ce6d8ab"
+    },
+    {
+      "id": "barnet-discovered-83d776b02ee9",
+      "status": "changes_found",
+      "summary": "Meridian confirms the Monday club is open to everyone, runs mainly in Cantonese and includes tai chi, singing, dance and celebrations. The page lists a general contact number and the Hendon base. It does not confirm a fee or a place.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://www.meridianwellbeing.com/chinese-wellbeing-services",
+          "ownerType": "provider",
+          "note": "Meridian distinguishes its Monday wellbeing club from other activities, gives a Contact Us route and lists its telephone number and Meritage Centre address in Hendon.",
+          "retrieval": "page"
+        }
+      ],
+      "findings": [
+        {
+          "field": "phone",
+          "currentValue": "",
+          "proposedValue": "020 7613 1008",
+          "reason": "Provide the organisation’s telephone contact for questions about the club.",
+          "sourceUrl": "https://www.meridianwellbeing.com/chinese-wellbeing-services",
+          "evidence": "The programme page lists this as Meridian Wellbeing’s general telephone number. It is not presented as a dedicated club line.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "80d94898f4230972d068953d4a4bf57b6cfe31c555543d912edc3c249c354f32"
+    },
+    {
+      "id": "barnet-discovered-b3f8d7031e91",
+      "status": "changes_found",
+      "summary": "The Hub confirms self-referral and appointments by email or phone, with no walk-ins. The service’s referral section says access is free for Barnet residents aged 17½ or over registered with a Barnet GP.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://www.barnetwellbeing.org.uk/wellbeing-hub",
+          "ownerType": "provider",
+          "note": "The Hub lists a telephone contact, the published email and a self-referral link. Its navigators discuss goals and local support. Walk-ins are closed.",
+          "retrieval": "page"
+        },
+        {
+          "url": "https://www.barnetwellbeing.org.uk/",
+          "ownerType": "provider",
+          "note": "The specific referral section confirms free access, the minimum age, Barnet residence and Barnet GP registration. The broader service overview is not a substitute for those criteria.",
+          "retrieval": "page"
+        }
+      ],
+      "findings": [
+        {
+          "field": "phone",
+          "currentValue": "",
+          "proposedValue": "03333 449 088",
+          "reason": "Include the number the Hub provides for arranging an appointment.",
+          "sourceUrl": "https://www.barnetwellbeing.org.uk/wellbeing-hub",
+          "evidence": "The Wellbeing Hub contact section gives this phone number alongside the listed email address.",
+          "priority": "normal"
+        },
+        {
+          "field": "access",
+          "currentValue": "Use the self-referral link on the Hub page, or email info@barnetwellbeing.org.uk to arrange a conversation.",
+          "proposedValue": "Use the self-referral link on the Hub page, phone the team or email info@barnetwellbeing.org.uk to arrange a conversation.",
+          "reason": "The Hub also lets people book an appointment by phone.",
+          "sourceUrl": "https://www.barnetwellbeing.org.uk/wellbeing-hub",
+          "evidence": "The Hub explicitly offers telephone and email booking as well as a self-referral link.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "3caa6ba5b33a945915a3803959550a5560806100df195128dce193f47172e9b5"
+    },
+    {
+      "id": "barnet-discovered-bfded5e51953",
+      "status": "changes_found",
+      "summary": "Inclusion Barnet confirms free, individual peer support, the Barnet connection criteria, self-referral and help with the form. Waiting times vary and the provider accepts up to two referrals per person in 12 months.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://www.inclusionbarnet.org.uk/touchpoint-support/",
+          "ownerType": "provider",
+          "note": "The provider confirms disability self-identification, living, working or studying in Barnet, barriers accessing support, help from peers, the referral limit and a phone contact for form assistance.",
+          "retrieval": "page"
+        }
+      ],
+      "findings": [
+        {
+          "field": "phone",
+          "currentValue": "",
+          "proposedValue": "020 3475 1306",
+          "reason": "The listing says to call the team for help completing the form but omitted the number.",
+          "sourceUrl": "https://www.inclusionbarnet.org.uk/touchpoint-support/",
+          "evidence": "Touchpoint publishes this number for questions about the service or completing the form.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "734e517663c42f0b713ba32110d3f71b97f68b52cb10058da85e9ab09ae35027"
+    },
+    {
+      "id": "barnet-discovered-f4ca582b77fe",
+      "status": "no_change_found",
+      "summary": "Middlesex confirms free supervised advice for the local community and an appointment request with initial assessment. Indexed LawWorks information describes term-time appointments in Hendon. Confirm availability and area coverage directly; no precise catchment was established.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.mdx.ac.uk/about-us/our-faculties/faculty-of-business-and-law/legal-advice-clinic/",
+          "ownerType": "provider",
+          "note": "The university confirms the clinic’s three subject areas, supervised student advisers, the appointment enquiry and assessment process, and possible specialist signposting.",
+          "retrieval": "page"
+        },
+        {
+          "url": "https://lawworks.org.uk/find-legal-advice/individuals/middlesex-legal-advice-clinic-mdx-lac",
+          "ownerType": "official_network",
+          "note": "Indexed LawWorks listing identifies the Hendon clinic and term-time appointments. Its page could not be opened directly. No opening times or geographic restrictions added.",
+          "retrieval": "official_indexed"
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "f1c77aab5be8d36be259c7d79e1b07bfefaaea4589954dd5c10ded29aeac60dd"
+    },
+    {
+      "id": "barnet-enabling-connections",
+      "status": "changes_found",
+      "summary": "Age UK Barnet confirms the free Enabling Connections service, eligibility, referral options and volunteer support for up to six months. New referrals go to Enabling Connections rather than the older befriending schemes. Volunteers do not provide personal care or clinical services.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://www.ageuk.org.uk/barnet/our-services/befriending-94c1bc3e-a6fa-eb11-ba5e-00155d585af3/",
+          "ownerType": "provider",
+          "note": "The page confirms the Barnet and 55+ criteria, isolation, motivation, consent, personal care and engagement requirements, phone, email and a referral form. It distinguishes the new programme from legacy schemes.",
+          "retrieval": "page"
+        }
+      ],
+      "findings": [
+        {
+          "field": "access",
+          "currentValue": "Call Age UK Barnet or email enablingconnections@ageukbarnet.org.uk to discuss whether it suits you.",
+          "proposedValue": "Call Age UK Barnet or email enablingconnections@ageukbarnet.org.uk to discuss whether the service suits you. You can also use the referral form on the befriending page.",
+          "reason": "The provider lists a referral form as another way to ask about support.",
+          "sourceUrl": "https://www.ageuk.org.uk/barnet/our-services/befriending-94c1bc3e-a6fa-eb11-ba5e-00155d585af3/",
+          "evidence": "The Making a referral section offers a form alongside the phone and email routes.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "ae5ec9954506cfae659c6db6adb5187c2f026d3c7c46627cecf97246ae2d5a99"
+    },
+    {
+      "id": "barnet-recovery-college",
+      "status": "changes_found",
+      "summary": "Barnet Wellbeing confirms the course examples, Barnet resident route, self-referral and short assessment. Mind offers an enquiry form. The pages give different callback numbers, so no number was added. Course fees and availability were not confirmed.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://www.barnetwellbeing.org.uk/the-recovery-college",
+          "ownerType": "provider",
+          "note": "The college page identifies both partners, Barnet residents, course examples, a self-referral form via the Hub, direct contact with Mind and the goals assessment.",
+          "retrieval": "page"
+        },
+        {
+          "url": "https://www.mindeb.org.uk/services-for-individuals/wellbeing/recovery-college-courses/",
+          "ownerType": "provider",
+          "note": "Mind’s Recovery College page offers enquiries by form, email or phone. Its callback number differs from the one on the partnership page.",
+          "retrieval": "page"
+        }
+      ],
+      "findings": [
+        {
+          "field": "access",
+          "currentValue": "Email wellbeingactivities@mindeb.org.uk yourself. Mind will ask about your goals before you enrol.",
+          "proposedValue": "You can email wellbeingactivities@mindeb.org.uk yourself or use the Hub’s self-referral form on the Recovery College page. Mind will ask about your goals before you enrol.",
+          "reason": "The existing instructions omit the self-referral option through the Wellbeing Hub.",
+          "sourceUrl": "https://www.barnetwellbeing.org.uk/the-recovery-college",
+          "evidence": "The partnership page describes two routes: the Hub’s self-referral form and direct contact with Mind. It explains the assessment before enrolment.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "4b0384edb265eb691c4565bc73a7637f1a8183b27a099a1abd5206380258bde1"
     }
   ]
 }
