@@ -68,7 +68,15 @@ export async function loadEvents(root){
 }
 
 export function calendarNavigation(template){
-  return template.replace('<a data-nav="guides"', '<a data-nav="whats-on" href="/whats-on/">What’s On</a><a data-nav="guides"')
+  const calendar=`<svg aria-hidden="true" focusable="false" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+    <path fill="currentColor" d="M5 7h21v19H5z"/>
+    <path fill="var(--white)" d="M3 5h21v19H3z"/>
+    <path fill="var(--pink)" d="M3 5h21v6H3z"/>
+    <path d="M8 2v5m11-5v5m-10 10 3 3 6-6"/>
+  </svg>`;
+  const link=(attributes='')=>`<a ${attributes}href="/whats-on/" class="calendar-nav-link">${calendar}<span>What’s On</span></a>`;
+  return template.replace('<a data-nav="guides"',link('data-nav="whats-on" ')+'<a data-nav="guides"')
+    .replace('<a href="#pg-heading">Practical guides',link()+'<a href="#pg-heading">Practical guides')
     .replace(/(<h1 id="privacy-heading"[^>]*>[^<]*<\/h1>)/,'$1<p>What’s On searches stay in this tab. If you save a date, its activity ID and date stay in this browser. Other people using it can see your plan. Use Delete all in My activities to clear it. A one-off calendar entry is a separate copy. A subscription lets your calendar provider fetch a public activity link for updates. Remove subscriptions in your calendar app.</p>');
 }
 export async function buildWhatsOn({root,out,template,directory}){

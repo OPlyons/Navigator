@@ -238,6 +238,14 @@ main>.page:not(#support) p{font-size:1rem;line-height:1.48}
  #support .activity-choice .activity-icon{width:1.55rem;height:1.55rem;flex-basis:1.55rem}
  .navigator-foot{padding-block:.25rem}
 }
+@media(min-width:1150px) and (max-width:1439px){
+ .neo-bar{gap:clamp(.75rem,calc(9vw - 6.5rem),2rem)}
+ #primary-nav{column-gap:clamp(.75rem,calc(3vw - 1.5rem),1.25rem)}
+ .neo-utility{gap:.65rem}
+ .reading-name{width:min-content;white-space:normal;overflow-wrap:normal}
+}
+@media(min-width:1150px) and (max-width:1279px){.neo-bar{width:calc(100% - 2rem)}}
+@media(min-width:1150px) and (max-width:1219px){.reading-name{display:none}}
 @media(max-width:1149px){
  .neo-bar{gap:.9rem;min-height:3.85rem}.neo-utility{gap:.55rem}.reading-name{display:none}
  #support .support-dashboard{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr)}
@@ -355,6 +363,12 @@ html:not(.js) #menu-toggle{display:none}
 .nd-nav-link{position:relative}
 .nd-nav-link::after{content:"";position:absolute;left:0;right:0;bottom:.32rem;height:.23rem;background:linear-gradient(90deg,#ea827e 0 16.66%,#eaa660 16.66% 33.33%,#eece58 33.33% 50%,#80bc93 50% 66.66%,#7daee1 66.66% 83.33%,#b497db 83.33%)}
 .reduced-colours .nd-nav-link::after{background:var(--muted)}
+#primary-nav .calendar-nav-link,.mobile-jumps .calendar-nav-link{gap:.38em;font-weight:820;white-space:nowrap;color:var(--ink)}
+.calendar-nav-link svg{width:1.6em;height:1.6em;flex:none;transform:rotate(-7deg)}
+.calendar-nav-link span{position:relative;isolation:isolate}
+.calendar-nav-link span::before{content:"";position:absolute;z-index:-1;inset:35% -.16em 5%;background:var(--acid);transform:rotate(-3deg)}
+.calendar-nav-link:is(:hover,:focus-visible,[aria-current=page]) span::before{top:4%}
+.no-pictures .calendar-nav-link svg{display:none}
 #nd-selection-link{font-weight:700;text-underline-offset:.15em}
 #support .nd-context-link{margin:.55rem 0;font-weight:710}
 #support .source-unconfirmed{padding:.5rem .7rem;border:1px solid var(--ink);background:#f3eefa;font:.94rem/1.4 var(--body);color:var(--ink)}
@@ -393,6 +407,11 @@ html:not(.js) #menu-toggle{display:none}
   padding:.6rem .8rem;
  }
  #reading-options[open] .reading-controls button{padding:.35rem .7rem}
+}
+
+@media(min-width:1150px) and (max-width:1320px){
+ .neo-bar:has(#reading-options[open]){column-gap:.6rem}
+ .neo-bar:has(#reading-options[open]) #primary-nav{column-gap:.7rem}
 }
 
 /* Use common lists for directory entries, downloads and help pages. */
