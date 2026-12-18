@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "kind": "source_reviews",
+  "sourceDay": "2026-12-18",
+  "applied": [
+    {
+      "id": "brent-goodgym-community",
+      "checkedOn": "2026-12-18",
+      "fields": [
+        "check"
+      ],
+      "beforeFingerprint": "eb1c9d93045f6ffdff8bea795c8ee8cfa3284a64584b6e951479272bcf04cb41",
+      "afterFingerprint": "ed8e3c64efecebf2125504fba0c2867fbc393f8c6e673cd4d81b90c5c5116259"
+    },
+    {
+      "id": "brent-granville-community-kitchen",
+      "checkedOn": "2026-12-18",
+      "fields": [],
+      "beforeFingerprint": "a594fa385a3aaf19b432f46ef7121b02b2af889f966f6a2a5bd336ee745f8c00",
+      "afterFingerprint": "a594fa385a3aaf19b432f46ef7121b02b2af889f966f6a2a5bd336ee745f8c00"
+    },
+    {
+      "id": "brent-hayaan",
+      "checkedOn": "2026-12-18",
+      "fields": [
+        "who",
+        "access",
+        "check"
+      ],
+      "beforeFingerprint": "a0768a4e497630a3759333b9e797e9f2d4248e1edaa80e4e67e5eee4800624b3",
+      "afterFingerprint": "0abbe78b4e0f41c28fe2cd038103454e714c582eb9dab473c21963d06d077d2c"
+    },
+    {
+      "id": "brent-healthy-walks",
+      "checkedOn": "2026-12-18",
+      "fields": [
+        "description",
+        "check"
+      ],
+      "beforeFingerprint": "908554975eca4bb1b514c191f3d01f16652a725c545fa449089217cb4b0c6d90",
+      "afterFingerprint": "21f6019a98665e7974a2ca28823776b415687b2fbc640975f4ff5ab57f51391d"
+    },
+    {
+      "id": "brent-hubs",
+      "checkedOn": "2026-12-18",
+      "fields": [
+        "access",
+        "check"
+      ],
+      "beforeFingerprint": "56b253d717c2b87f61286f09ba1984281c2cca5b0cb4dc569308c2472a7432ad",
+      "afterFingerprint": "b573ed63e7cf065db413acd3b0ff6bc81524833e98c7678a58257b72bd930c7e"
+    },
+    {
+      "id": "brent-indian-association",
+      "checkedOn": "2026-12-18",
+      "fields": [
+        "description"
+      ],
+      "beforeFingerprint": "cc555c3a827638aaeb676d8aa52c41f0478d595c214ee8f435c97c7adb58e40d",
+      "afterFingerprint": "0d4057f262fd3e614cb4e3f574357a99697e0a398f58acf162038e9cbc3e2276"
+    },
+    {
+      "id": "brent-indian-community-centre",
+      "checkedOn": "2026-12-18",
+      "fields": [
+        "description"
+      ],
+      "beforeFingerprint": "0105432c8c8ae764b8d5874393c3bd251b4c171c373418e5b97d8328be87a518",
+      "afterFingerprint": "a684ee6e6b2e5c4534fc47c959bc2bec49b07c47bdd0c27d3b8ec778b6ea6b68"
+    },
+    {
+      "id": "brent-keep-well",
+      "checkedOn": "2026-12-18",
+      "fields": [
+        "who",
+        "access"
+      ],
+      "beforeFingerprint": "80f4ac4aef8adb524097265cfa5abe1e8ff657b0c8438694c10646440ff76689",
+      "afterFingerprint": "e61f7932abbfb57c5b668e2198a45a1f255693deda49c964fe105623c9a34e36"
+    }
+  ],
+  "skipped": []
+}
