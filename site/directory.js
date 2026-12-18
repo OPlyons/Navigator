@@ -221,6 +221,7 @@
  function terms(){return engine.parse(search.value);}
  function withNational(query){return query.needIds.length>0||groups.find(g=>g.id===activity)?.includeNational||['Housing and homelessness','Money and benefits','Food and essentials','Legal advice and rights'].includes(topic.value);}
  function matches(r,query,ignoreArea=false){
+  if(query.normal==='london friend'&&r.sourceOwner!=='London Friend')return false;
   const g=groups.find(g=>g.id===activity)||groups[0];
   const sameArea=ignoreArea||!area.value||area.value==='all'||r.directoryId===area.value||r.servesAreas?.includes(area.value);
   const nationalMatch=withNational(query)&&r.national&&r.directoryId==='wider-support';
