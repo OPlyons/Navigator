@@ -1,0 +1,1168 @@
+[
+  {
+    "org": "Age UK Hounslow",
+    "url": "https://www.ageuk.org.uk/hounslow/activities-and-events/social-groups/",
+    "checked": "2026-12-18",
+    "contact": "020 8560 6969",
+    "venue": "Southville Community Centre, Southville Road, Feltham TW14 8AP",
+    "events": [
+      {
+        "id": "hounslow-knit",
+        "name": "Knit and natter",
+        "start": "11:00",
+        "end": "12:00",
+        "category": "art",
+        "description": "Share knitting ideas and chat while you work on a project.",
+        "rule": {
+          "days": [
+            1
+          ]
+        },
+        "tags": [
+          "older",
+          "beginner"
+        ],
+        "price": 0,
+        "cost": "£1 donation suggested.",
+        "expect": "Wool is supplied and new knitters are welcome."
+      },
+      {
+        "id": "hounslow-saga",
+        "name": "Saga social group",
+        "start": "13:45",
+        "end": "15:45",
+        "category": "social",
+        "description": "Meet other Gujarati women for company on Monday afternoons.",
+        "rule": {
+          "days": [
+            1
+          ]
+        },
+        "tags": [
+          "older",
+          "women",
+          "ethnicity"
+        ],
+        "price": 4,
+        "cost": "Check the price for non-members with Age UK.",
+        "who": "Gujarati women."
+      },
+      {
+        "id": "hounslow-games",
+        "name": "Games club",
+        "start": "13:00",
+        "end": "15:00",
+        "category": "games",
+        "description": "Get to know people over a game at Southville.",
+        "rule": {
+          "days": [
+            2
+          ]
+        },
+        "tags": [
+          "older"
+        ],
+        "price": 0,
+        "cost": "£1 donation suggested."
+      },
+      {
+        "id": "hounslow-nepalese",
+        "name": "Nepalese group",
+        "start": "13:30",
+        "end": "15:00",
+        "category": "social",
+        "description": "Practise English through conversation and meet other people from the Nepalese community.",
+        "rule": {
+          "days": [
+            2
+          ]
+        },
+        "tags": [
+          "older",
+          "ethnicity"
+        ],
+        "price": 0,
+        "cost": "£1 donation suggested.",
+        "expect": "There are activities and refreshments.",
+        "who": "For the Nepalese community."
+      },
+      {
+        "id": "hounslow-mens-club",
+        "name": "Men’s group",
+        "start": "13:15",
+        "end": "15:15",
+        "category": "social",
+        "description": "Get together for a chat and a game with other men.",
+        "rule": {
+          "days": [
+            3
+          ]
+        },
+        "tags": [
+          "older",
+          "men"
+        ],
+        "price": 0,
+        "cost": "£1 donation suggested.",
+        "who": "Men."
+      },
+      {
+        "id": "hounslow-women-united",
+        "name": "Women United",
+        "start": "13:30",
+        "end": "15:30",
+        "category": "social",
+        "description": "Join other women for dancing, singing and conversations about wellbeing.",
+        "rule": {
+          "days": [
+            3
+          ]
+        },
+        "tags": [
+          "older",
+          "women"
+        ],
+        "price": 4,
+        "cost": "Check the price for non-members with Age UK.",
+        "who": "Women."
+      },
+      {
+        "id": "hounslow-sing",
+        "name": "Singing club",
+        "start": "13:45",
+        "end": "14:30",
+        "category": "music",
+        "description": "Sing favourite songs with help from members of Feltham Community Choir.",
+        "rule": {
+          "days": [
+            2
+          ],
+          "nth": 2
+        },
+        "tags": [
+          "older"
+        ],
+        "price": 0,
+        "cost": "£1 donation suggested."
+      }
+    ]
+  },
+  {
+    "org": "Age UK Hounslow",
+    "url": "https://www.ageuk.org.uk/hounslow/activities-and-events/seated-exercise-classes/",
+    "checked": "2026-12-18",
+    "contact": "020 8560 6969",
+    "venue": "Southville Community Centre, Southville Road, Feltham TW14 8AP",
+    "price": 5,
+    "cost": "Check the price for non-members with Age UK.",
+    "tags": [
+      "older"
+    ],
+    "category": "move",
+    "events": [
+      {
+        "id": "hounslow-tone",
+        "name": "Stretch and tone",
+        "start": "11:45",
+        "end": "12:30",
+        "description": "Try gentle exercises from a chair to work on flexibility and strength.",
+        "rule": {
+          "days": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "hounslow-chair-tai-chi",
+        "name": "Seated tai chi",
+        "start": "11:15",
+        "end": "12:00",
+        "description": "Follow tai chi movements from your chair at a pace that suits you.",
+        "rule": {
+          "days": [
+            3
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "org": "Age UK Hounslow",
+    "url": "https://www.ageuk.org.uk/hounslow/activities-and-events/dance-classes/",
+    "checked": "2026-12-18",
+    "contact": "020 8560 6969",
+    "venue": "Southville Community Centre, Southville Road, Feltham TW14 8AP",
+    "price": 5,
+    "cost": "Check the price for non-members with Age UK.",
+    "who": "All ability levels.",
+    "tags": [
+      "older",
+      "beginner"
+    ],
+    "category": "move",
+    "events": [
+      {
+        "id": "hounslow-country",
+        "name": "Country and western dance",
+        "start": "09:45",
+        "end": "10:40",
+        "description": "Learn a mix of simple and more challenging western dance steps.",
+        "rule": {
+          "days": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "hounslow-salsa",
+        "name": "Salsa and Zumba",
+        "start": "10:45",
+        "end": "11:40",
+        "description": "Try an energetic mix of salsa steps and Zumba.",
+        "rule": {
+          "days": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "hounslow-line",
+        "name": "Line dancing",
+        "start": "12:15",
+        "end": "13:15",
+        "description": "Practise your steps to contemporary songs and country music.",
+        "rule": {
+          "days": [
+            3
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "org": "Age UK Hounslow",
+    "url": "https://www.ageuk.org.uk/hounslow/activities-and-events/exercise-classes/",
+    "checked": "2026-12-18",
+    "contact": "020 8560 6969",
+    "venue": "Southville Community Centre, Southville Road, Feltham TW14 8AP",
+    "price": 5,
+    "cost": "Check the price for non-members with Age UK.",
+    "who": "All ability levels.",
+    "tags": [
+      "older",
+      "beginner"
+    ],
+    "category": "move",
+    "events": [
+      {
+        "id": "hounslow-pilates",
+        "name": "Pilates",
+        "start": "13:00",
+        "end": "13:45",
+        "description": "Work on strength and flexibility in a gentle Pilates class.",
+        "rule": {
+          "days": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "hounslow-yoga",
+        "name": "Yoga",
+        "start": "09:45",
+        "end": "10:45",
+        "description": "Combine gentle movement with breathing and meditation.",
+        "rule": {
+          "days": [
+            2
+          ]
+        }
+      },
+      {
+        "id": "hounslow-tai-chi",
+        "name": "Tai chi",
+        "start": "10:00",
+        "end": "11:00",
+        "description": "Practise slow movements and work on your balance.",
+        "rule": {
+          "days": [
+            3
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "org": "Age UK Hounslow",
+    "url": "https://www.ageuk.org.uk/hounslow/our-services/southville/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "hounslow-vintage",
+        "name": "Vintage Day Club",
+        "venue": "Southville Community Centre, Southville Road, Feltham TW14 8AP",
+        "contact": "020 8560 6969",
+        "start": "10:00",
+        "end": "16:00",
+        "category": "social",
+        "description": "Spend a day with others and choose from activities such as quizzes, music and gardening.",
+        "rule": {
+          "days": [
+            1,
+            2,
+            3
+          ]
+        },
+        "tags": [
+          "older"
+        ],
+        "price": 45,
+        "cost": "Per day, including refreshments and lunch.",
+        "who": "Hounslow residents aged 60 and over, including people living with mild dementia.",
+        "booking": "book",
+        "join": "Apply to Age UK for an assessment before your first visit.",
+        "expect": "The day includes tea and toast, a hot lunch and afternoon tea.",
+        "access": "Ask about the minibus for people near the centre."
+      }
+    ]
+  },
+  {
+    "org": "Hounslow Council",
+    "url": "https://hounslowconnect.com/services/needle-and-natter-at-chiswick-community-hub-and-library",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "hounslow-chiswick-needle",
+        "name": "Needle and natter",
+        "venue": "Chiswick Community Hub and Library, Duke’s Avenue, Chiswick W4 2AB",
+        "contact": "020 8583 5551",
+        "start": "15:00",
+        "end": "16:00",
+        "category": "art",
+        "description": "Meet others who enjoy knitting, sewing, crochet or tapestry.",
+        "rule": {
+          "days": [
+            1
+          ]
+        },
+        "expect": "Bring your own project and materials. You can swap tips as you work.",
+        "who": "Adults aged 18 and over.",
+        "tags": [
+          "adults"
+        ],
+        "booking": "drop",
+        "price": 0,
+        "resourceId": "hounslow-community-hubs"
+      }
+    ]
+  },
+  {
+    "org": "Inclusive Joyful Activities",
+    "url": "https://hounslowconnect.com/services/inclusive-joyful-activities",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "hounslow-inclusive-joyful",
+        "name": "Inclusive Joyful Activities",
+        "venue": "St Leonard’s Church, Heston Road, Heston TW5 0RD",
+        "contact": "07493 090962",
+        "start": "13:30",
+        "end": "14:45",
+        "category": "community",
+        "description": "Try movement, games and creative activities with time to get to know others.",
+        "rule": {
+          "days": [
+            1
+          ]
+        },
+        "access": "Wheelchair access, accessible toilet and free parking.",
+        "who": "Adults aged 18 and over with disabilities.",
+        "expect": "Look for the team in the main hall. You can bring a friend, carer or personal assistant for support.",
+        "tags": [
+          "together",
+          "disability",
+          "wheelchair",
+          "adults"
+        ],
+        "price": 0,
+        "booking": "drop",
+        "join": "Register in advance or on arrival. The team will send an enrolment form by email."
+      }
+    ]
+  },
+  {
+    "org": "Hounslow Council",
+    "url": "https://hounslowconnect.com/services/games-time-for-grown-ups-at-heston-community-hub-and-library",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "hounslow-heston-games",
+        "name": "Games time for grown-ups",
+        "venue": "Heston Community Hub and Library, New Heston Road, Heston TW5 0LW",
+        "contact": "020 8583 5557",
+        "start": "18:00",
+        "end": "19:30",
+        "category": "games",
+        "description": "Choose a board game and chat with other adults in Heston.",
+        "rule": {
+          "days": [
+            4
+          ]
+        },
+        "price": 0,
+        "who": "Adults aged 18 and over.",
+        "tags": [
+          "adults",
+          "wheelchair"
+        ],
+        "booking": "drop",
+        "access": "Wheelchair access and accessible toilet.",
+        "resourceId": "hounslow-community-hubs"
+      }
+    ]
+  },
+  {
+    "org": "Hounslow Council",
+    "url": "https://hounslowconnect.com/events/rhymetime-at-chiswick-community-hub-and-library-11",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "hounslow-chiswick-rhymes",
+        "name": "Rhymetime",
+        "venue": "Chiswick Community Hub and Library, Duke’s Avenue, Chiswick W4 2AB",
+        "contact": "020 8583 5551",
+        "start": "11:00",
+        "end": "11:30",
+        "category": "music",
+        "description": "Sing and share rhymes with your child at the library.",
+        "rule": {
+          "days": [
+            5
+          ],
+          "from": "2027-01-04",
+          "until": "2027-02-12"
+        },
+        "price": 0,
+        "who": "Children aged 0–5 with a grown-up.",
+        "tags": [
+          "children",
+          "family"
+        ],
+        "booking": "drop",
+        "notes": "Term time only. Check the January restart with the library.",
+        "resourceId": "hounslow-community-hubs"
+      }
+    ]
+  },
+  {
+    "org": "Hounslow Council",
+    "url": "https://hounslowconnect.com/events/mindful-colouring-at-hounslow-community-hub-and-library-10-7",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "hounslow-colouring",
+        "name": "Mindful colouring",
+        "venue": "Hounslow Community Hub and Library, first floor, Hounslow House, 7 Bath Road, Hounslow TW3 3EB",
+        "contact": "020 8583 5558",
+        "start": "09:30",
+        "end": "17:30",
+        "category": "art",
+        "description": "Take a break with a colouring activity in the children’s library.",
+        "rule": {
+          "days": [
+            4
+          ]
+        },
+        "price": 0,
+        "access": "Wheelchair access and accessible toilet.",
+        "tags": [
+          "wheelchair"
+        ],
+        "expect": "Colouring materials are provided.",
+        "who": "All ages.",
+        "resourceId": "hounslow-community-hubs"
+      }
+    ]
+  },
+  {
+    "org": "Hounslow Council",
+    "url": "https://hounslowconnect.com/events/chair-yoga-at-hounslow-community-hub-and-library-10-5",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "hounslow-chair-yoga",
+        "name": "Chair yoga at Hounslow Library",
+        "venue": "Hounslow Community Hub and Library, first floor, Hounslow House, 7 Bath Road, Hounslow TW3 3EB",
+        "contact": "020 8583 5558",
+        "start": "11:00",
+        "end": "11:45",
+        "category": "move",
+        "description": "Try a gentle seated yoga session in a group of up to ten.",
+        "rule": {
+          "days": [
+            4
+          ]
+        },
+        "price": 0,
+        "access": "Wheelchair access and accessible toilet.",
+        "tags": [
+          "wheelchair",
+          "older"
+        ],
+        "who": "Ages 60 and over.",
+        "booking": "drop",
+        "join": "Drop in or ask library staff about registering in advance.",
+        "resourceId": "hounslow-community-hubs"
+      }
+    ]
+  },
+  {
+    "org": "Hounslow Council parks team",
+    "url": "https://talk.hounslow.gov.uk/volunteering-in-hounslow-parks",
+    "checked": "2026-12-18",
+    "contact": "parks@hounslow.gov.uk",
+    "join": "Check the meeting point and how to join with the parks team before travelling.",
+    "category": "volunteer",
+    "events": [
+      {
+        "id": "hounslow-vip-bridge",
+        "name": "Volunteering at Bridge House Pond",
+        "venue": "Bridge House Pond, Hanworth Road, Feltham TW13 4AH",
+        "start": "14:00",
+        "end": "16:00",
+        "description": "Help take care of the green space around the pond in Feltham.",
+        "rule": {
+          "days": [
+            3
+          ],
+          "nth": 1
+        }
+      },
+      {
+        "id": "hounslow-vip-inwood",
+        "name": "Volunteering at Inwood Park",
+        "venue": "Inwood Park, 103 Inwood Road, Hounslow TW3 1XA",
+        "start": "14:00",
+        "end": "16:00",
+        "description": "Meet local volunteers for an afternoon looking after Inwood Park.",
+        "rule": {
+          "days": [
+            3
+          ],
+          "nth": 2
+        }
+      },
+      {
+        "id": "hounslow-vip-crane",
+        "name": "Volunteering at Cranebank",
+        "venue": "Cranebank, Great South West Road, Cranford TW4 7NF",
+        "start": "14:00",
+        "end": "16:00",
+        "description": "Join the parks team for an outdoor volunteering afternoon in Cranford.",
+        "rule": {
+          "days": [
+            3
+          ],
+          "nth": 3
+        }
+      },
+      {
+        "id": "hounslow-vip-mill-plat",
+        "name": "Volunteering at Mill Plat Open Space",
+        "venue": "Mill Plat Open Space, Mill Plat, Isleworth",
+        "start": "14:00",
+        "end": "16:00",
+        "description": "Give a couple of hours to help care for Mill Plat with other volunteers.",
+        "rule": {
+          "days": [
+            3
+          ],
+          "nth": 4
+        }
+      },
+      {
+        "id": "hounslow-vip-jersey",
+        "name": "Volunteering at Jersey Gardens",
+        "venue": "Jersey Gardens, St Mary’s Crescent, Osterley TW7 4NA",
+        "start": "10:00",
+        "end": "12:00",
+        "description": "Join the parks team to help maintain a local garden in Osterley.",
+        "rule": {
+          "days": [
+            4
+          ]
+        }
+      },
+      {
+        "id": "hounslow-vip-lampton",
+        "name": "Volunteering at Lampton Park",
+        "venue": "Lampton Park, 40 Harte Road, Hounslow TW3 4LD",
+        "start": "14:00",
+        "end": "16:00",
+        "description": "Spend a Thursday afternoon caring for Lampton Park with others.",
+        "rule": {
+          "days": [
+            4
+          ]
+        }
+      },
+      {
+        "id": "hounslow-vip-arenas",
+        "name": "Volunteering at Feltham Arenas",
+        "venue": "Feltham Arenas, Shakespeare Avenue, Feltham TW14 9HX",
+        "start": "10:00",
+        "end": "12:00",
+        "description": "Help improve the parkland in Feltham on a Friday morning.",
+        "rule": {
+          "days": [
+            5
+          ],
+          "nth": 3
+        }
+      },
+      {
+        "id": "hounslow-vip-ludlow",
+        "name": "Volunteering at Ludlow Road Open Space",
+        "venue": "Ludlow Road Open Space, Ludlow Road, Feltham TW13 7JF",
+        "start": "10:00",
+        "end": "12:00",
+        "description": "Meet other volunteers for a morning looking after this local green space.",
+        "rule": {
+          "days": [
+            6
+          ],
+          "nth": 2
+        }
+      },
+      {
+        "id": "hounslow-vip-northcote",
+        "name": "Volunteering at Northcote Nature Reserve",
+        "venue": "Northcote Nature Reserve, Northcote Avenue, Isleworth",
+        "start": "10:00",
+        "end": "12:00",
+        "description": "Help the parks team care for the nature reserve in Isleworth.",
+        "rule": {
+          "days": [
+            7
+          ],
+          "nth": 2
+        }
+      },
+      {
+        "id": "hounslow-vip-hanworth",
+        "name": "Volunteering at Hanworth Air Park",
+        "venue": "Hanworth Air Park, Uxbridge Road, Hanworth TW13 5EG",
+        "start": "10:00",
+        "end": "12:00",
+        "description": "Join others in looking after Hanworth Air Park on a Sunday morning.",
+        "rule": {
+          "days": [
+            7
+          ],
+          "nth": 4
+        }
+      }
+    ]
+  },
+  {
+    "org": "Lampton Greenspace Countryside Rangers",
+    "url": "https://talk.hounslow.gov.uk/volunteering-in-hounslow-parks",
+    "checked": "2026-12-18",
+    "contact": "countryside@hounslow.gov.uk",
+    "join": "Check the arrangements with the countryside team before your first visit.",
+    "expect": "The session includes a lunch break.",
+    "category": "volunteer",
+    "events": [
+      {
+        "id": "hounslow-ranger-pevensey",
+        "name": "Pevensey Road countryside volunteering",
+        "venue": "Main gate, Pevensey Road Local Nature Reserve, Hanworth Road, Hanworth TW13 5HA",
+        "start": "10:45",
+        "end": "15:00",
+        "description": "Help the countryside rangers look after the nature reserve.",
+        "rule": {
+          "days": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "hounslow-ranger-heath-tue",
+        "name": "Hounslow Heath countryside volunteering",
+        "venue": "Hounslow Heath visitor centre, main entrance car park, Frampton Road, Hounslow TW4 5AB",
+        "start": "10:45",
+        "end": "14:00",
+        "description": "Volunteer outdoors with the rangers at Hounslow Heath.",
+        "rule": {
+          "days": [
+            2
+          ]
+        }
+      },
+      {
+        "id": "hounslow-ranger-heath-wed",
+        "name": "Hounslow Heath countryside volunteering",
+        "venue": "Hounslow Heath visitor centre, main entrance car park, Frampton Road, Hounslow TW4 5AB",
+        "start": "10:00",
+        "end": "14:00",
+        "description": "Spend a Wednesday with the rangers helping to care for Hounslow Heath.",
+        "rule": {
+          "days": [
+            3
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "org": "Boston Manor Park",
+    "url": "https://www.hounslow.gov.uk/downloads/file/14660/boston-manor-park-events-december-january-february-2026-27",
+    "checked": "2026-12-18",
+    "contact": "bostonmanorpark@hounslow.gov.uk",
+    "events": [
+      {
+        "id": "hounslow-boston-festival",
+        "name": "Boston Manor Park Nature Festival",
+        "venue": "Boston Manor Park, Boston Manor Road, Brentford TW8 9JU",
+        "start": "12:00",
+        "end": "16:00",
+        "category": "community",
+        "description": "A community festival celebrating nature in Boston Manor Park.",
+        "dates": [
+          "2027-05-15"
+        ],
+        "notes": "The park has published the date and time. Check for the full programme before travelling."
+      },
+      {
+        "id": "hounslow-boston-dementia-cafe",
+        "name": "Nature and wellbeing dementia café",
+        "venue": "Boston Manor House café, Boston Manor Park, Boston Manor Road, Brentford TW8 9JU",
+        "start": "14:30",
+        "end": "16:00",
+        "category": "social",
+        "description": "Share cake and a hot drink over gentle activities at the house café.",
+        "dates": [
+          "2027-01-11",
+          "2027-01-25",
+          "2027-02-08",
+          "2027-02-22"
+        ],
+        "price": 0,
+        "booking": "drop",
+        "tags": [
+          "carers",
+          "together"
+        ],
+        "who": "Open to all, including carers with the people they support.",
+        "access": "The organisers describe the park and house as dementia friendly.",
+        "join": "Drop in or book through the park programme."
+      },
+      {
+        "id": "hounslow-boston-birds",
+        "name": "Bird walk and count",
+        "venue": "Lake platform, Boston Manor Park, Boston Manor Road, Brentford TW8 9JU",
+        "start": "08:30",
+        "end": "10:00",
+        "category": "walk",
+        "description": "Take a gentle walk around the park and help count the birds you see.",
+        "dates": [
+          "2027-01-30"
+        ],
+        "price": 0,
+        "booking": "drop",
+        "tags": [
+          "beginner"
+        ],
+        "expect": "No experience needed. Bring binoculars if you have them."
+      },
+      {
+        "id": "hounslow-boston-writing",
+        "name": "Creative writing workshop",
+        "venue": "Service Yard workshop, Boston Manor Park, Boston Manor Road, Brentford TW8 9JU",
+        "start": "13:30",
+        "end": "15:30",
+        "category": "art",
+        "description": "Try writing prompts and freewriting with local author Juliana Holzhauer-Barrie.",
+        "dates": [
+          "2027-01-16",
+          "2027-02-06"
+        ],
+        "booking": "book",
+        "who": "Adults of all experience levels.",
+        "tags": [
+          "adults",
+          "beginner"
+        ],
+        "expect": "Materials are provided. Come to one or both workshops.",
+        "cost": "Check the ticket price. There is a discount for attending both dates.",
+        "join": "Find the Eventbrite booking link in the park programme."
+      },
+      {
+        "id": "hounslow-boston-tai-chi",
+        "name": "Tai chi taster with Shia",
+        "venue": "By the Service Yard and walled garden, Boston Manor Park, Boston Manor Road, Brentford TW8 9JU",
+        "start": "14:00",
+        "end": "14:45",
+        "category": "move",
+        "description": "Try some basic tai chi movements and qigong exercises.",
+        "dates": [
+          "2027-01-30",
+          "2027-02-27"
+        ],
+        "tags": [
+          "beginner"
+        ],
+        "price": 0,
+        "expect": "Wear warm clothing and comfortable footwear."
+      },
+      {
+        "id": "hounslow-boston-cycling-beginners",
+        "name": "Cycle training for beginners",
+        "venue": "Green cycle hub near the lake, Boston Manor Park, Boston Manor Road, Brentford TW8 9JU",
+        "start": "09:30",
+        "category": "move",
+        "description": "Learn to ride a bike at a session for adults.",
+        "rule": {
+          "days": [
+            4
+          ],
+          "until": "2027-02-28",
+          "skip": [
+            "2026-12-24",
+            "2026-12-31"
+          ]
+        },
+        "price": 0,
+        "who": "Adults who live, work or study in Hounslow.",
+        "tags": [
+          "adults",
+          "beginner"
+        ],
+        "expect": "Bikes and helmets are provided.",
+        "join": "Follow the adult cycle training link in the programme for details of how to join."
+      },
+      {
+        "id": "hounslow-boston-cycling-improvers",
+        "name": "Cycle training for improvers",
+        "venue": "Green cycle hub near the lake, Boston Manor Park, Boston Manor Road, Brentford TW8 9JU",
+        "start": "10:30",
+        "category": "move",
+        "description": "Practise cycling skills at the park’s improvers session.",
+        "rule": {
+          "days": [
+            4
+          ],
+          "until": "2027-02-28",
+          "skip": [
+            "2026-12-24",
+            "2026-12-31"
+          ]
+        },
+        "price": 0,
+        "who": "Adults who live, work or study in Hounslow.",
+        "tags": [
+          "adults"
+        ],
+        "expect": "Bikes and helmets are provided.",
+        "join": "Follow the adult cycle training link in the programme for details of how to join."
+      },
+      {
+        "id": "hounslow-boston-dr-bike",
+        "name": "Dr Bike",
+        "venue": "By the playground and Park Hub, Boston Manor Park, Boston Manor Road, Brentford TW8 9JU",
+        "start": "13:00",
+        "end": "15:00",
+        "category": "community",
+        "description": "Bring your bike to the park for help with repairs and maintenance.",
+        "dates": [
+          "2027-01-16",
+          "2027-02-20"
+        ],
+        "price": 0
+      },
+      {
+        "id": "hounslow-boston-fitness",
+        "name": "Friday fitness with Jenny",
+        "venue": "Activities Room, Park Hub, Boston Manor Park, Boston Manor Road, Brentford TW8 9JU",
+        "start": "11:00",
+        "end": "11:45",
+        "category": "move",
+        "description": "Join a gentle exercise group for older adults.",
+        "rule": {
+          "days": [
+            5
+          ],
+          "until": "2027-02-28",
+          "skip": [
+            "2026-12-25",
+            "2027-01-01"
+          ]
+        },
+        "price": 3,
+        "booking": "drop",
+        "tags": [
+          "older",
+          "beginner"
+        ],
+        "who": "Older adults of all abilities."
+      },
+      {
+        "id": "hounslow-boston-conservation",
+        "name": "Park conservation with Vanessa",
+        "venue": "Outside the Service Yard by the walled garden, Boston Manor Park, Boston Manor Road, Brentford TW8 9JU",
+        "start": "10:00",
+        "end": "12:30",
+        "category": "volunteer",
+        "description": "Help with gardening and conservation jobs around the park.",
+        "rule": {
+          "days": [
+            2
+          ],
+          "skip": [
+            "2026-12-29",
+            "2027-02-23"
+          ],
+          "until": "2027-02-28"
+        },
+        "expect": "The team will show you what to do. This is the more physically active of the two weekly gardening sessions.",
+        "tags": [
+          "beginner"
+        ],
+        "booking": "drop",
+        "access": "Some work areas can be hard to reach. Ask about the route in advance."
+      },
+      {
+        "id": "hounslow-boston-growing",
+        "name": "Gentle gardening with Vanessa",
+        "venue": "Outside the Service Yard by the walled garden, Boston Manor Park, Boston Manor Road, Brentford TW8 9JU",
+        "start": "13:30",
+        "end": "15:30",
+        "category": "garden",
+        "description": "Help tend garden beds and grow vegetables with the park team.",
+        "rule": {
+          "days": [
+            4
+          ],
+          "skip": [
+            "2026-12-24",
+            "2026-12-31"
+          ],
+          "until": "2027-02-28"
+        },
+        "tags": [
+          "beginner"
+        ],
+        "booking": "drop",
+        "expect": "You can come when you are free. The team explains each task and works near the walled garden."
+      },
+      {
+        "id": "hounslow-boston-families",
+        "name": "Family volunteering in the park",
+        "venue": "Service Yard, Boston Manor Park, Boston Manor Road, Brentford TW8 9JU",
+        "start": "10:30",
+        "end": "12:30",
+        "category": "volunteer",
+        "description": "Join the park team for seasonal outdoor jobs on Saturday mornings.",
+        "dates": [
+          "2027-01-30",
+          "2027-02-06",
+          "2027-02-27"
+        ],
+        "who": "Open to the public, including families.",
+        "tags": [
+          "family",
+          "together"
+        ],
+        "expect": "You can bring your family. Meet by the Service Yard."
+      }
+    ]
+  },
+  {
+    "org": "Brentford Community Boathouse and Boston Manor Park",
+    "url": "https://www.hounslow.gov.uk/downloads/file/14660/boston-manor-park-events-december-january-february-2026-27",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "hounslow-boston-canoe",
+        "name": "Canoe taster and optional litter pick",
+        "venue": "Boston Manor Park, Boston Manor Road, Brentford TW8 9JU",
+        "contact": "bostonmanorpark@hounslow.gov.uk",
+        "start": "10:30",
+        "end": "12:30",
+        "category": "move",
+        "description": "Try paddling with Brentford Community Boathouse and help clear litter from the water if you like.",
+        "dates": [
+          "2027-01-16"
+        ],
+        "who": "Adults and families with children aged 10 or over.",
+        "tags": [
+          "beginner",
+          "family",
+          "together"
+        ],
+        "expect": "Ask whether a four-person canoe is available for family or friends.",
+        "price": 20,
+        "cost": "Per person. Ask about two-for-one tickets.",
+        "booking": "book",
+        "join": "Book on Eventbrite through the park programme. Confirm the meeting point when booking."
+      }
+    ]
+  },
+  {
+    "org": "Cultivate London",
+    "url": "https://cultivatelondon.org/get-involved/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "hounslow-garden-salopian",
+        "name": "Gardening at Salopian Garden",
+        "venue": "Salopian Garden, 689a London Road, Isleworth TW7 4ES",
+        "contact": "communitygardens@cultivatelondon.org",
+        "start": "10:00",
+        "end": "16:00",
+        "category": "garden",
+        "description": "Work alongside other volunteers to help a community garden grow.",
+        "rule": {
+          "days": [
+            3
+          ]
+        },
+        "resourceId": "hounslow-discovered-e6909c9df54c",
+        "tags": [
+          "beginner"
+        ],
+        "who": "No previous experience needed.",
+        "booking": "drop"
+      }
+    ]
+  },
+  {
+    "org": "Hounslow Council",
+    "url": "https://www.hounslow.gov.uk/transport-traffic/free-cycle-training/2",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "hounslow-adapted-cycling",
+        "name": "All-ability cycling at Inwood Park",
+        "venue": "Inwood Park Cycling Hub, Inwood Road entrance, Hounslow TW3 1XG",
+        "contact": "cycling@hounslow.gov.uk",
+        "start": "09:30",
+        "end": "14:00",
+        "category": "move",
+        "description": "Try adapted cycles, including handcycles and side-by-side bikes, with an instructor.",
+        "rule": {
+          "days": [
+            6
+          ]
+        },
+        "resourceId": "hounslow-discovered-380e2c2592d3",
+        "tags": [
+          "disability",
+          "children",
+          "adults"
+        ],
+        "who": "Hounslow children and adults with learning or physical disabilities.",
+        "booking": "book",
+        "join": "Book a place through the council’s cycling page.",
+        "expect": "The team provides helmets, high-visibility tabards and support straps.",
+        "access": "Enclosed cycling space, accessible toilet and accessible parking bays on Inwood Road."
+      }
+    ]
+  },
+  {
+    "org": "C-Change West London",
+    "url": "https://ccwl.org.uk/our-projects",
+    "checked": "2026-12-18",
+    "resourceId": "hounslow-discovered-7f5575ee35e0",
+    "venue": "Cranford Community College, High Street, Hounslow TW5 9PD",
+    "events": [
+      {
+        "id": "hounslow-cranford-boccia",
+        "name": "Disability multi-sports and boccia club",
+        "contact": "taz@ccwl.org.uk",
+        "start": "11:00",
+        "end": "12:30",
+        "category": "move",
+        "description": "Try boccia and other sports adapted to the needs of the group.",
+        "rule": {
+          "days": [
+            6
+          ]
+        },
+        "tags": [
+          "disability",
+          "children",
+          "young",
+          "adults"
+        ],
+        "who": "Disabled children, young people and adults."
+      },
+      {
+        "id": "hounslow-cranford-arts",
+        "name": "Creative arts wellbeing club",
+        "contact": "07840 047771",
+        "start": "11:00",
+        "end": "13:00",
+        "category": "art",
+        "description": "Spend Sunday morning making art in a group with Creative Spaces London.",
+        "rule": {
+          "days": [
+            7
+          ]
+        },
+        "price": 0,
+        "who": "Adults.",
+        "tags": [
+          "adults"
+        ],
+        "booking": "book",
+        "join": "Follow the Sunday programme sign-up link and check the dates with the team.",
+        "expect": "A free hot lunch is available."
+      },
+      {
+        "id": "hounslow-cranford-sports",
+        "name": "Children’s multi-sports club",
+        "contact": "07840 047771",
+        "start": "11:00",
+        "end": "13:00",
+        "category": "move",
+        "description": "Try different sports with other children on Sunday mornings.",
+        "rule": {
+          "days": [
+            7
+          ]
+        },
+        "price": 0,
+        "who": "Children aged 5 to 11.",
+        "tags": [
+          "children"
+        ],
+        "booking": "book",
+        "join": "Follow the Sunday programme sign-up link and check the dates with the team.",
+        "expect": "A free hot lunch is available."
+      },
+      {
+        "id": "hounslow-cranford-youth",
+        "name": "Youth drama, filmmaking and social action club",
+        "contact": "07840 047771",
+        "start": "11:00",
+        "end": "15:00",
+        "category": "art",
+        "description": "Explore drama and filmmaking with other young people.",
+        "rule": {
+          "days": [
+            7
+          ]
+        },
+        "price": 0,
+        "who": "Young people aged 10 to 16.",
+        "tags": [
+          "young"
+        ],
+        "booking": "book",
+        "join": "Follow the Sunday programme sign-up link and check the dates with the team.",
+        "expect": "A free hot lunch is available."
+      }
+    ]
+  }
+]

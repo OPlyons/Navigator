@@ -1,0 +1,1477 @@
+[
+  {
+    "org": "MS Society",
+    "url": "https://www.ageuk.org.uk/westminster/activities-and-events/activities-timetable/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "contact": "020 4568 6640",
+        "id": "camden-ms-group",
+        "name": "MS Society monthly meeting",
+        "category": "peer",
+        "rule": {
+          "days": [
+            4
+          ],
+          "nth": -1
+        },
+        "start": "13:00",
+        "end": "15:00",
+        "description": "Get together with the local multiple sclerosis group in Kentish Town.",
+        "venue": "The Greenwood Centre, 37 Greenwood Place, London NW5 1LB",
+        "join": "Get in touch with the group before coming.",
+        "who": "Contact the MS Society to check whether this meeting is right for you."
+      }
+    ]
+  },
+  {
+    "org": "Holly Lodge Community Centre",
+    "url": "https://hollylodgecc.co.uk/activities-and-events/",
+    "checked": "2026-12-18",
+    "venue": "Holly Lodge Community Centre, 30 Makepeace Avenue, Highgate, London N6 6HL",
+    "events": [
+      {
+        "contact": "hollylodge.manager@gmail.com",
+        "id": "camden-lodge-lunch",
+        "name": "Monday lunch club",
+        "category": "food",
+        "rule": {
+          "days": [
+            1
+          ]
+        },
+        "start": "12:15",
+        "end": "13:30",
+        "description": "Share a home-cooked meal with neighbours at the community centre.",
+        "link": "https://hollylodgecc.co.uk/monday-lunch-club/",
+        "who": "Everyone is welcome, including first-time visitors.",
+        "price": 4,
+        "expect": "Choose a meat or vegetarian meal followed by dessert.",
+        "notes": "No lunches in August or on bank holidays."
+      },
+      {
+        "contact": "hollylodge.manager@gmail.com",
+        "id": "camden-lodge-cafe",
+        "name": "Holly Lodge community café",
+        "category": "social",
+        "rule": {
+          "days": [
+            4
+          ]
+        },
+        "start": "14:00",
+        "end": "16:00",
+        "description": "Chat over tea or coffee and find out how to get involved locally."
+      },
+      {
+        "contact": "hollylodge.manager@gmail.com",
+        "id": "camden-holly-babies",
+        "name": "Holly Babies",
+        "category": "peer",
+        "rule": {
+          "days": [
+            2
+          ]
+        },
+        "start": "15:00",
+        "end": "17:00",
+        "description": "Share your experience of parenting while the children play together.",
+        "join": "Email the centre to ask how to join and what it costs.",
+        "tags": [
+          "family",
+          "children"
+        ],
+        "who": "Parents with their children."
+      },
+      {
+        "contact": "hollylodge.manager@gmail.com",
+        "id": "camden-lodge-books",
+        "name": "Holly Lodge reading group",
+        "category": "books",
+        "rule": {
+          "days": [
+            3
+          ],
+          "nth": 1
+        },
+        "start": "19:30",
+        "description": "Meet on the first Wednesday evening of the month and choose reading themes together.",
+        "booking": "drop"
+      },
+      {
+        "contact": "07827 275821",
+        "id": "camden-lodge-taichi",
+        "name": "Tai chi at Holly Lodge",
+        "category": "move",
+        "rule": {
+          "days": [
+            1
+          ]
+        },
+        "start": "19:00",
+        "end": "20:00",
+        "description": "Meet for an hour of tai chi on Monday evenings in Highgate."
+      }
+    ]
+  },
+  {
+    "org": "Abbey Community Centre",
+    "url": "https://abbeycc-kilburn.org.uk/warm-space",
+    "checked": "2026-12-18",
+    "contact": "020 7624 8378",
+    "venue": "Abbey Community Centre, 172 Belsize Road, London NW6 4BJ",
+    "price": 0,
+    "booking": "drop",
+    "join": "The centre welcomes everyone.",
+    "expect": "Help yourself to tea or coffee. There are newspapers, seats and free Wi-Fi.",
+    "who": "Open to all.",
+    "link": "https://abbeycc-kilburn.org.uk/programme-guide",
+    "category": "social",
+    "events": [
+      {
+        "id": "camden-abbey-warm-week",
+        "name": "Abbey warm space",
+        "rule": {
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "from": "2027-01-04"
+        },
+        "start": "09:30",
+        "end": "16:30",
+        "description": "Find a warm place to sit, read or meet other local people."
+      },
+      {
+        "id": "camden-abbey-warm-fri",
+        "name": "Abbey warm space",
+        "rule": {
+          "days": [
+            5
+          ],
+          "from": "2027-01-04"
+        },
+        "start": "09:30",
+        "end": "16:00",
+        "description": "Find a warm place to sit, read or meet other local people."
+      }
+    ]
+  },
+  {
+    "org": "Third Age Project",
+    "url": "https://www.camden.gov.uk/walking-groups-for-older-people",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "venue": "Outside the Third Age Project, between Mosedale and Grisedale, Regent’s Park Estate, Cumberland Market, London NW1 3RH",
+        "contact": "020 7383 4922",
+        "tags": [
+          "women",
+          "ethnicity",
+          "older",
+          "beginner"
+        ],
+        "who": "Bangladeshi women aged 60 and over. All abilities welcome.",
+        "booking": "drop",
+        "id": "camden-bangladeshi-walk",
+        "name": "Bangladeshi women’s walking group",
+        "category": "walk",
+        "rule": {
+          "days": [
+            4
+          ]
+        },
+        "start": "10:30",
+        "description": "Walk at a gentle pace in Regent’s Park with two volunteer leaders.",
+        "cost": "No session charge for members. Annual membership is £15.",
+        "expect": "Wear shoes suitable for walking."
+      }
+    ]
+  },
+  {
+    "org": "Third Age Project",
+    "url": "https://www.camden.gov.uk/dance-classes-for-older-people",
+    "checked": "2026-12-18",
+    "contact": "020 7383 4922",
+    "venue": "Third Age Project, Cumberland Market, London NW1 3RH",
+    "booking": "drop",
+    "who": "People aged 60 and over.",
+    "tags": [
+      "older",
+      "beginner"
+    ],
+    "category": "move",
+    "events": [
+      {
+        "id": "camden-dance-well",
+        "name": "Dance Well",
+        "rule": {
+          "days": [
+            2
+          ]
+        },
+        "start": "14:00",
+        "end": "15:30",
+        "description": "Explore South Asian dance styles and their origins while moving to Bollywood music.",
+        "cost": "No session charge for members. Annual membership is £15.",
+        "access": "Take part sitting or standing."
+      },
+      {
+        "id": "camden-country-dancing",
+        "name": "British country dancing",
+        "rule": {
+          "days": [
+            5
+          ]
+        },
+        "start": "14:00",
+        "end": "16:00",
+        "description": "Try English country dances, ceilidh steps and other social folk dances.",
+        "price": 0,
+        "join": "You’ll need to fill in a Camden Adult Community Learning enrolment form. Non-members can attend.",
+        "expect": "Wear shoes suitable for dancing."
+      }
+    ]
+  },
+  {
+    "org": "Third Age Project",
+    "url": "https://www.camden.gov.uk/yoga-pilates-and-tai-chi-for-older-people",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "venue": "Third Age Project, Cumberland Market, London NW1 3RH",
+        "contact": "020 7383 4922",
+        "tags": [
+          "older",
+          "beginner"
+        ],
+        "who": "People aged 60 and over.",
+        "booking": "drop",
+        "id": "camden-tap-tai-chi",
+        "name": "Tai chi at the Third Age Project",
+        "category": "move",
+        "rule": {
+          "days": [
+            4
+          ]
+        },
+        "start": "10:00",
+        "end": "11:00",
+        "description": "Practise moving slowly and paying attention to each movement in a group.",
+        "price": 0,
+        "join": "No advance booking. Complete the Camden Adult Community Learning enrolment form and course diary."
+      }
+    ]
+  },
+  {
+    "org": "Third Age Project",
+    "url": "https://www.camden.gov.uk/seated-exercise-for-older-people",
+    "checked": "2026-12-18",
+    "contact": "020 7383 4922",
+    "venue": "Third Age Project, Cumberland Market, London NW1 3RH",
+    "booking": "drop",
+    "who": "People aged 60 and over.",
+    "tags": [
+      "older",
+      "beginner"
+    ],
+    "category": "move",
+    "events": [
+      {
+        "id": "camden-tap-chair-exercise",
+        "name": "Chair exercise at the Third Age Project",
+        "rule": {
+          "days": [
+            2
+          ]
+        },
+        "start": "12:00",
+        "end": "13:00",
+        "description": "Try gentle seated exercises with other people looking to get moving again.",
+        "cost": "No session charge for members. Annual membership is £15.",
+        "expect": "The instructor may ask about your health when you first join."
+      },
+      {
+        "id": "camden-tap-chair-yoga",
+        "name": "Chair yoga at the Third Age Project",
+        "rule": {
+          "days": [
+            3
+          ]
+        },
+        "start": "10:00",
+        "end": "11:00",
+        "description": "Join a gentle yoga class that you can do from a chair.",
+        "price": 0,
+        "join": "No advance booking. Complete the Camden Adult Community Learning enrolment form and course diary."
+      }
+    ]
+  },
+  {
+    "org": "Covent Garden Dragon Hall Trust",
+    "url": "https://www.camden.gov.uk/dance-classes-for-older-people",
+    "checked": "2026-12-18",
+    "contact": "020 7404 7274",
+    "booking": "book",
+    "join": "Use the council page to book online or phone Dragon Hall for help.",
+    "category": "move",
+    "events": [
+      {
+        "venue": "Dragon Hall, 17 Stukeley Street, London WC2B 5LT",
+        "tags": [
+          "older",
+          "beginner"
+        ],
+        "who": "People aged 60 and over.",
+        "id": "camden-flamenco",
+        "name": "Flamenco at Dragon Hall",
+        "rule": {
+          "days": [
+            5
+          ]
+        },
+        "start": "12:00",
+        "end": "13:00",
+        "description": "Explore flamenco in a lunchtime dance class for all levels.",
+        "price": 5,
+        "expect": "Wear comfortable clothes that let you move freely."
+      },
+      {
+        "venue": "Online",
+        "tags": [
+          "older"
+        ],
+        "who": "For intermediate or advanced dancers. Listed for people aged 60 and over.",
+        "id": "camden-line-dance-online",
+        "name": "Online line dancing",
+        "rule": {
+          "days": [
+            1
+          ]
+        },
+        "start": "09:00",
+        "end": "10:00",
+        "description": "Start the week with a line dance class from home.",
+        "price": 0,
+        "mode": "online"
+      },
+      {
+        "venue": "Dragon Hall, 17 Stukeley Street, London WC2B 5LT",
+        "tags": [
+          "older",
+          "beginner"
+        ],
+        "who": "People aged 60 and over.",
+        "id": "camden-dragon-zumba-am",
+        "name": "Zumba at Dragon Hall",
+        "rule": {
+          "days": [
+            2
+          ]
+        },
+        "start": "11:00",
+        "end": "12:00",
+        "description": "Dance along with the group and try some exercises using weights.",
+        "price": 0
+      },
+      {
+        "venue": "Dragon Hall, 17 Stukeley Street, London WC2B 5LT",
+        "tags": [
+          "older",
+          "beginner"
+        ],
+        "who": "People aged 60 and over.",
+        "id": "camden-dragon-zumba-pm",
+        "name": "Zumba at Dragon Hall",
+        "rule": {
+          "days": [
+            2
+          ]
+        },
+        "start": "13:30",
+        "end": "14:30",
+        "description": "Dance along with the group and try some exercises using weights.",
+        "price": 0
+      }
+    ]
+  },
+  {
+    "org": "Covent Garden Dragon Hall Trust",
+    "url": "https://www.camden.gov.uk/fitness-classes-for-older-people",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "contact": "020 7404 7274",
+        "venue": "Dragon Hall, 17 Stukeley Street, London WC2B 5LT",
+        "booking": "book",
+        "tags": [
+          "older"
+        ],
+        "who": "People aged 60 and over.",
+        "join": "Use the council page to book online or phone Dragon Hall for help.",
+        "id": "camden-stronger-longer",
+        "name": "Stronger for Longer",
+        "category": "move",
+        "rule": {
+          "days": [
+            5
+          ]
+        },
+        "start": "10:45",
+        "end": "12:00",
+        "description": "Try a circuit training class that includes weights.",
+        "price": 0
+      }
+    ]
+  },
+  {
+    "org": "Castlehaven Community Association",
+    "url": "https://www.camden.gov.uk/dance-classes-for-older-people",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "contact": "020 7692 2238",
+        "tags": [
+          "older"
+        ],
+        "who": "People aged 60 and over.",
+        "venue": "Clarence Hall, Bradfield Court, Hawley Road, Camden Town, London NW1 8RN",
+        "cost": "Ageactivity membership costs £30 a year. Ask about trying the class before joining.",
+        "id": "camden-castlehaven-line-dancing",
+        "name": "Line dancing at Clarence Hall",
+        "category": "move",
+        "rule": {
+          "days": [
+            5
+          ]
+        },
+        "start": "11:00",
+        "end": "12:00",
+        "description": "Learn a short sequence of steps to dance along with the group."
+      }
+    ]
+  },
+  {
+    "org": "Castlehaven Community Association",
+    "url": "https://www.camden.gov.uk/yoga-pilates-and-tai-chi-for-older-people",
+    "checked": "2026-12-18",
+    "contact": "020 7692 2238",
+    "cost": "Ageactivity membership costs £30 a year. Ask about trying the class before joining.",
+    "who": "People aged 60 and over.",
+    "category": "move",
+    "events": [
+      {
+        "tags": [
+          "older",
+          "beginner"
+        ],
+        "venue": "Clarence Hall, Bradfield Court, Hawley Road, Camden Town, London NW1 8RN",
+        "id": "camden-castlehaven-chi-kung",
+        "name": "Chi kung at Clarence Hall",
+        "rule": {
+          "days": [
+            2
+          ]
+        },
+        "start": "11:00",
+        "end": "12:00",
+        "description": "Repeat gentle movements while focusing on your breath.",
+        "expect": "Wear comfortable clothing and bring water. You can take part barefoot or in suitable shoes."
+      },
+      {
+        "tags": [
+          "older"
+        ],
+        "venue": "Community Hub, Devas Garden Room, 21 Castlehaven Road, Camden Town, London NW1 8RU",
+        "id": "camden-castlehaven-tai-chi",
+        "name": "Castlehaven tai chi",
+        "rule": {
+          "days": [
+            2
+          ]
+        },
+        "start": "14:00",
+        "end": "15:00",
+        "description": "Follow a tutor through meditation and tai chi movements."
+      },
+      {
+        "tags": [
+          "older",
+          "beginner"
+        ],
+        "venue": "Castlehaven Community Association, 23 Castlehaven Road, Camden Town, London NW1 8RU",
+        "id": "camden-castlehaven-easy-yoga",
+        "name": "Easy yoga at Castlehaven",
+        "rule": {
+          "days": [
+            4
+          ]
+        },
+        "start": "10:30",
+        "end": "11:30",
+        "description": "Try a yoga class for new and experienced participants."
+      }
+    ]
+  },
+  {
+    "org": "Better",
+    "url": "https://www.better.org.uk/leisure-centre/london/camden/swiss-cottage-leisure-centre/senior-activities",
+    "checked": "2026-12-18",
+    "contact": "Swiss.Cottage@gll.org",
+    "venue": "Swiss Cottage Leisure Centre, Adelaide Road, London NW3 3NF",
+    "link": "https://www.better.org.uk/leisure-centre/london/camden/swiss-cottage-leisure-centre",
+    "events": [
+      {
+        "access": "The centre has wheelchair adaptations, accessible parking, an accessible toilet and changing facilities. Poolside hoist.",
+        "join": "Check session times and membership with the centre before travelling.",
+        "tags": [
+          "older",
+          "wheelchair"
+        ],
+        "id": "camden-swiss-swim",
+        "name": "Morning swim at Swiss Cottage",
+        "category": "move",
+        "rule": {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "start": "07:00",
+        "end": "12:00",
+        "description": "Use the weekday morning swimming offer for older Camden residents.",
+        "price": 0,
+        "who": "Camden residents over 60 with concessionary membership.",
+        "cost": "The swim is included for eligible members. Check membership costs before attending."
+      },
+      {
+        "access": "The centre has wheelchair adaptations, accessible parking, an accessible toilet and changing facilities.",
+        "booking": "book",
+        "join": "Book the Seniors’ Club Session on the Better app, website or at reception.",
+        "tags": [
+          "older",
+          "wheelchair"
+        ],
+        "id": "camden-swiss-social-mon",
+        "name": "Seniors’ club at Swiss Cottage",
+        "category": "social",
+        "rule": {
+          "days": [
+            1
+          ]
+        },
+        "start": "13:00",
+        "end": "15:00",
+        "description": "Choose badminton, short tennis, pickleball or table tennis. There are board games too.",
+        "who": "People over 60.",
+        "expect": "Staff can help you get started. Refreshments are available."
+      },
+      {
+        "access": "The centre has wheelchair adaptations, accessible parking, an accessible toilet and changing facilities.",
+        "booking": "book",
+        "join": "Book the Seniors’ Club Session on the Better app, website or at reception.",
+        "tags": [
+          "older",
+          "wheelchair"
+        ],
+        "id": "camden-swiss-social-thu",
+        "name": "Seniors’ club at Swiss Cottage",
+        "category": "social",
+        "rule": {
+          "days": [
+            4
+          ]
+        },
+        "start": "12:00",
+        "end": "14:00",
+        "description": "Choose badminton, short tennis, pickleball or table tennis. There are board games too.",
+        "who": "People over 60.",
+        "expect": "Staff can help you get started. Refreshments are available."
+      },
+      {
+        "access": "The centre has wheelchair adaptations, accessible parking, an accessible toilet and changing facilities.",
+        "booking": "book",
+        "join": "Check the timetable and book through Better.",
+        "tags": [
+          "beginner",
+          "older"
+        ],
+        "id": "camden-swiss-walking-football",
+        "name": "Swiss Cottage walking football",
+        "category": "move",
+        "rule": {
+          "days": [
+            7
+          ]
+        },
+        "start": "11:00",
+        "end": "13:00",
+        "description": "Play a game on the outdoor pitch and chat over tea or coffee.",
+        "who": "People aged 50 and over, including new players."
+      },
+      {
+        "access": "The centre has wheelchair adaptations, accessible parking, an accessible toilet and changing facilities.",
+        "booking": "book",
+        "join": "Check the timetable and book through Better.",
+        "tags": [
+          "women"
+        ],
+        "id": "camden-swiss-menopause",
+        "name": "Menopause strength class",
+        "category": "move",
+        "rule": {
+          "days": [
+            1
+          ]
+        },
+        "start": "15:15",
+        "end": "16:15",
+        "description": "Join a group for strength training and balance exercises.",
+        "who": "Women going through or beyond menopause."
+      },
+      {
+        "access": "The centre has wheelchair adaptations, accessible parking, an accessible toilet and changing facilities.",
+        "booking": "book",
+        "join": "Check the timetable and book through Better.",
+        "tags": [
+          "older",
+          "wheelchair"
+        ],
+        "id": "camden-swiss-pilates",
+        "name": "Pilates at Swiss Cottage",
+        "category": "move",
+        "rule": {
+          "days": [
+            2
+          ]
+        },
+        "start": "14:00",
+        "end": "15:00",
+        "description": "Spend an hour doing Pilates with others in Studio 2.",
+        "who": "Listed on the centre’s programme for older adults. Check eligibility with the centre."
+      },
+      {
+        "access": "The centre has wheelchair adaptations, accessible parking, an accessible toilet and changing facilities.",
+        "booking": "book",
+        "join": "Check the timetable and book through Better.",
+        "tags": [
+          "older",
+          "wheelchair"
+        ],
+        "id": "camden-swiss-circuits",
+        "name": "Evening circuits at Swiss Cottage",
+        "category": "move",
+        "rule": {
+          "days": [
+            2
+          ]
+        },
+        "start": "19:30",
+        "end": "20:30",
+        "description": "Join a group circuit session after work in Studio 1.",
+        "who": "Listed on the centre’s programme for older adults. Check eligibility with the centre."
+      },
+      {
+        "access": "The centre has wheelchair adaptations, accessible parking, an accessible toilet and changing facilities.",
+        "booking": "book",
+        "join": "Check the timetable and book through Better.",
+        "tags": [
+          "older",
+          "wheelchair"
+        ],
+        "id": "camden-swiss-aqua",
+        "name": "Aqua aerobics at Swiss Cottage",
+        "category": "move",
+        "rule": {
+          "days": [
+            3
+          ]
+        },
+        "start": "12:30",
+        "end": "13:15",
+        "description": "Try a lunchtime exercise class in the teaching pool.",
+        "who": "Listed on the centre’s programme for older adults. Check eligibility with the centre."
+      },
+      {
+        "access": "The centre has wheelchair adaptations, accessible parking, an accessible toilet and changing facilities.",
+        "booking": "book",
+        "join": "Check the timetable and book through Better.",
+        "tags": [
+          "older",
+          "wheelchair"
+        ],
+        "id": "camden-swiss-tai-chi",
+        "name": "Tai chi at Swiss Cottage",
+        "category": "move",
+        "rule": {
+          "days": [
+            4
+          ]
+        },
+        "start": "14:30",
+        "end": "15:30",
+        "description": "Practise tai chi with a group in Studio 1.",
+        "who": "Listed on the centre’s programme for older adults. Check eligibility with the centre."
+      },
+      {
+        "access": "The centre has wheelchair adaptations, accessible parking, an accessible toilet and changing facilities.",
+        "booking": "book",
+        "join": "Check the timetable and book through Better.",
+        "tags": [
+          "older",
+          "wheelchair"
+        ],
+        "id": "camden-swiss-strength",
+        "name": "Strength at Swiss Cottage",
+        "category": "move",
+        "rule": {
+          "days": [
+            5
+          ]
+        },
+        "start": "09:30",
+        "end": "10:30",
+        "description": "Meet for a morning strength class in Studio 1.",
+        "who": "Listed on the centre’s programme for older adults. Check eligibility with the centre."
+      }
+    ]
+  },
+  {
+    "org": "Better",
+    "url": "https://www.better.org.uk/leisure-centre/london/camden/oasis-sports-centre/senior-activities",
+    "checked": "2026-12-18",
+    "contact": "Oasis@gll.org",
+    "venue": "Oasis Sports Centre, 32 Endell Street, Covent Garden, London WC2H 9AG",
+    "tags": [
+      "older"
+    ],
+    "link": "https://www.better.org.uk/leisure-centre/london/camden/oasis-sports-centre",
+    "category": "move",
+    "events": [
+      {
+        "access": "Accessible toilet and changing facilities. The main entrance is on High Holborn. Poolside hoist.",
+        "join": "Check session times and membership with the centre before travelling.",
+        "id": "camden-oasis-swim",
+        "name": "Morning swim at Oasis",
+        "rule": {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "start": "06:30",
+        "end": "12:00",
+        "description": "Use the weekday morning swimming offer for older Camden residents.",
+        "price": 0,
+        "who": "Camden residents over 60 with senior membership.",
+        "cost": "The swim is included for eligible members. Check membership costs before attending."
+      },
+      {
+        "access": "Accessible toilet and changing facilities. The main entrance is on High Holborn.",
+        "booking": "book",
+        "join": "Check the timetable and book through Better.",
+        "id": "camden-oasis-yoga",
+        "name": "Evening yoga at Oasis",
+        "rule": {
+          "days": [
+            1
+          ]
+        },
+        "start": "19:00",
+        "end": "20:00",
+        "description": "Join the Monday evening yoga class in Covent Garden.",
+        "who": "Listed on the centre’s programme for older adults. Check eligibility with the centre."
+      },
+      {
+        "access": "Accessible toilet and changing facilities. The main entrance is on High Holborn.",
+        "booking": "book",
+        "join": "Check the timetable and book through Better.",
+        "id": "camden-oasis-pilates",
+        "name": "Pilates at Oasis",
+        "rule": {
+          "days": [
+            4
+          ]
+        },
+        "start": "17:30",
+        "end": "18:30",
+        "description": "Join an early evening Pilates session in Covent Garden.",
+        "who": "Listed on the centre’s programme for older adults. Check eligibility with the centre."
+      },
+      {
+        "access": "Accessible toilet and changing facilities. The main entrance is on High Holborn.",
+        "booking": "book",
+        "join": "Check the timetable and book through Better.",
+        "id": "camden-oasis-aqua",
+        "name": "Aqua aerobics at Oasis",
+        "rule": {
+          "days": [
+            5
+          ]
+        },
+        "start": "12:00",
+        "end": "12:55",
+        "description": "Get moving in the water in a Friday lunchtime class.",
+        "who": "Listed on the centre’s programme for older adults. Check eligibility with the centre."
+      }
+    ]
+  },
+  {
+    "org": "Better",
+    "url": "https://www.better.org.uk/leisure-centre/london/camden/kentish-town-sports-centre/senior-activities",
+    "checked": "2026-12-18",
+    "contact": "KentishTown@gll.org",
+    "venue": "Kentish Town Sports Centre, Grafton Road, London NW5 3DU",
+    "tags": [
+      "older",
+      "wheelchair"
+    ],
+    "link": "https://www.better.org.uk/leisure-centre/london/camden/kentish-town-sports-centre",
+    "category": "move",
+    "events": [
+      {
+        "access": "The centre has wheelchair adaptations, a lift and accessible changing facilities. Pool hoists in the Willes and Grafton pools, plus a Poolpod lift in Grafton.",
+        "join": "Check session times and membership with the centre before travelling.",
+        "id": "camden-kentish-swim",
+        "name": "Morning swim at Kentish Town",
+        "rule": {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "start": "06:30",
+        "end": "12:00",
+        "description": "Use the weekday morning swimming offer for older Camden residents.",
+        "price": 0,
+        "who": "Camden residents aged 60 and over with pay-as-you-go membership.",
+        "cost": "The swim is included for eligible members. Check membership costs before attending."
+      },
+      {
+        "access": "The centre has wheelchair adaptations, a lift and accessible changing facilities.",
+        "booking": "book",
+        "join": "Check the timetable and book through Better.",
+        "id": "camden-kentish-pilates",
+        "name": "Pilates at Kentish Town",
+        "rule": {
+          "days": [
+            2
+          ]
+        },
+        "start": "18:15",
+        "end": "19:15",
+        "description": "Take an evening Pilates class with Arvin.",
+        "who": "Listed on the centre’s programme for older adults. Check eligibility with the centre."
+      },
+      {
+        "access": "The centre has wheelchair adaptations, a lift and accessible changing facilities.",
+        "booking": "book",
+        "join": "Check the timetable and book through Better.",
+        "id": "camden-kentish-aerobics",
+        "name": "Aerobics at Kentish Town",
+        "rule": {
+          "days": [
+            2
+          ]
+        },
+        "start": "10:15",
+        "end": "11:15",
+        "description": "Join Arvin for a morning group exercise session.",
+        "who": "Listed on the centre’s programme for older adults. Check eligibility with the centre."
+      },
+      {
+        "access": "The centre has wheelchair adaptations, a lift and accessible changing facilities.",
+        "booking": "book",
+        "join": "Check the timetable and book through Better.",
+        "id": "camden-kentish-tai-chi",
+        "name": "Tai chi at Kentish Town",
+        "rule": {
+          "days": [
+            3
+          ]
+        },
+        "start": "09:15",
+        "end": "10:15",
+        "description": "Practise tai chi in a group with Sean.",
+        "who": "Listed on the centre’s programme for older adults. Check eligibility with the centre."
+      },
+      {
+        "access": "The centre has wheelchair adaptations, a lift and accessible changing facilities.",
+        "booking": "book",
+        "join": "Check the timetable and book through Better.",
+        "id": "camden-kentish-aqua",
+        "name": "Aqua aerobics at Kentish Town",
+        "rule": {
+          "days": [
+            6
+          ]
+        },
+        "start": "16:15",
+        "end": "17:00",
+        "description": "Join Rhian for a Saturday exercise class in the pool.",
+        "who": "Listed on the centre’s programme for older adults. Check eligibility with the centre."
+      },
+      {
+        "access": "The centre has wheelchair adaptations, a lift and accessible changing facilities.",
+        "booking": "book",
+        "join": "Check the timetable and book through Better.",
+        "id": "camden-kentish-yoga",
+        "name": "Sunday yoga at Kentish Town",
+        "rule": {
+          "days": [
+            7
+          ]
+        },
+        "start": "09:00",
+        "end": "10:00",
+        "description": "Start Sunday with a yoga session led by Susann.",
+        "who": "Listed on the centre’s programme for older adults. Check eligibility with the centre."
+      }
+    ]
+  },
+  {
+    "org": "Better",
+    "url": "https://www.better.org.uk/leisure-centre/london/camden/pancras-square/senior-activities",
+    "checked": "2026-12-18",
+    "contact": "Pancras.Square@gll.org",
+    "venue": "Pancras Square Leisure, 5 Pancras Square, London N1C 4AG",
+    "tags": [
+      "older",
+      "wheelchair"
+    ],
+    "link": "https://www.better.org.uk/leisure-centre/london/camden/pancras-square",
+    "category": "move",
+    "events": [
+      {
+        "access": "The centre has wheelchair adaptations, a lift and accessible changing facilities. The main pool has a hoist.",
+        "join": "Check session times and membership with the centre before travelling.",
+        "id": "camden-pancras-swim",
+        "name": "Morning swim at Pancras Square",
+        "rule": {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "start": "06:30",
+        "end": "12:00",
+        "description": "Use the weekday morning swimming offer for older Camden residents.",
+        "price": 0,
+        "who": "Camden residents aged 60 and over with pay-as-you-go membership.",
+        "cost": "The swim is included for eligible members. Check membership costs before attending."
+      },
+      {
+        "access": "The centre has wheelchair adaptations, a lift and accessible changing facilities.",
+        "booking": "book",
+        "join": "Check the timetable and book through Better.",
+        "id": "camden-pancras-seated",
+        "name": "Seated exercise at Pancras Square",
+        "rule": {
+          "days": [
+            5
+          ]
+        },
+        "start": "14:15",
+        "end": "15:00",
+        "description": "Take part in a chair-based group exercise class in Studio 1.",
+        "who": "Listed on the centre’s programme for older adults. Check eligibility with the centre."
+      },
+      {
+        "access": "The centre has wheelchair adaptations, a lift and accessible changing facilities.",
+        "booking": "book",
+        "join": "Check the timetable and book through Better.",
+        "id": "camden-pancras-yoga",
+        "name": "Weekend yoga at Pancras Square",
+        "rule": {
+          "days": [
+            6
+          ]
+        },
+        "start": "11:00",
+        "end": "12:00",
+        "description": "Join a Saturday yoga class in Studio 2 near King’s Cross.",
+        "who": "Listed on the centre’s programme for older adults. Check eligibility with the centre."
+      },
+      {
+        "access": "The centre has wheelchair adaptations, a lift and accessible changing facilities.",
+        "booking": "book",
+        "join": "Check the timetable and book through Better.",
+        "id": "camden-pancras-tai-chi",
+        "name": "Tai chi for over-55s at Pancras Square",
+        "rule": {
+          "days": [
+            3
+          ]
+        },
+        "start": "11:15",
+        "end": "12:10",
+        "description": "Try a group tai chi class in Studio 2.",
+        "who": "Adults aged 55 and over."
+      },
+      {
+        "access": "The centre has wheelchair adaptations, a lift and accessible changing facilities.",
+        "booking": "book",
+        "join": "Check the timetable and book through Better.",
+        "id": "camden-pancras-pilates",
+        "name": "Weekend Pilates at Pancras Square",
+        "rule": {
+          "days": [
+            7
+          ]
+        },
+        "start": "13:00",
+        "end": "13:55",
+        "description": "Join the group in Studio 1 on Sunday afternoons.",
+        "who": "Listed on the centre’s programme for older adults. Check eligibility with the centre."
+      }
+    ]
+  },
+  {
+    "org": "Better",
+    "url": "https://www.better.org.uk/leisure-centre/london/camden/talacre-community-sports-centre/senior-activities",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "link": "https://www.better.org.uk/leisure-centre/london/camden/talacre-community-sports-centre",
+        "venue": "Talacre Community Sports Centre, Dalby Street, Kentish Town, London NW5 3AF",
+        "contact": "020 3343 6020",
+        "access": "The centre has a lift, accessible parking and changing facilities.",
+        "booking": "book",
+        "join": "Choose Adult Group Sessions when booking through Better.",
+        "tags": [
+          "older"
+        ],
+        "id": "camden-talacre-pickleball",
+        "name": "Senior pickleball at Talacre",
+        "category": "move",
+        "rule": {
+          "days": [
+            3
+          ]
+        },
+        "start": "12:00",
+        "end": "14:00",
+        "description": "Meet other pickleball players for a game in the sports hall.",
+        "who": "People aged 60 and over.",
+        "expect": "The centre provides equipment."
+      }
+    ]
+  },
+  {
+    "org": "Mind in Camden",
+    "url": "https://www.mindincamden.org.uk/services/free-support-groups",
+    "checked": "2026-12-18",
+    "resourceId": "camden-mind-free-peer-groups",
+    "contact": "phoenix@mindincamden.org.uk",
+    "venue": "Barnes House, 9–15 Camden Road, London NW1 9LQ",
+    "price": 0,
+    "join": "Complete the referral form yourself and wait for an email before coming. After that, no weekly booking is needed.",
+    "expect": "Up to ten people can join each session. The group suggests arriving ten minutes early.",
+    "category": "peer",
+    "events": [
+      {
+        "tags": [
+          "referral",
+          "adults",
+          "mental-health"
+        ],
+        "who": "Adults from any borough, with or without a diagnosis.",
+        "id": "camden-mind-in-camden-anxiety",
+        "name": "Anxiety and mood peer support",
+        "rule": {
+          "days": [
+            5
+          ]
+        },
+        "start": "11:00",
+        "end": "12:00",
+        "description": "Share how anxiety affects you and hear what has helped other people."
+      },
+      {
+        "tags": [
+          "referral",
+          "adults",
+          "mental-health"
+        ],
+        "who": "Adults from any borough, with or without a diagnosis.",
+        "id": "camden-mind-in-camden-hearing-voices",
+        "name": "Hearing voices peer support",
+        "rule": {
+          "days": [
+            2
+          ]
+        },
+        "start": "12:00",
+        "end": "13:00",
+        "description": "Talk with others who hear, see or sense things that other people don’t. Different ways of understanding those experiences are welcome."
+      },
+      {
+        "tags": [
+          "referral",
+          "adults",
+          "mental-health",
+          "women"
+        ],
+        "who": "Adult women from any borough. No diagnosis needed.",
+        "id": "camden-mind-in-camden-women-voices",
+        "name": "Women’s hearing voices group",
+        "rule": {
+          "days": [
+            5
+          ]
+        },
+        "start": "14:30",
+        "end": "15:30",
+        "description": "Meet other women who hear voices, see visions or have other sensory experiences."
+      }
+    ]
+  },
+  {
+    "org": "Voice Collective, Mind in Camden",
+    "url": "https://www.voicecollective.co.uk/peer-support-groups/",
+    "checked": "2026-12-18",
+    "contact": "info@voicecollective.co.uk",
+    "venue": "Online",
+    "booking": "book",
+    "mode": "online",
+    "category": "peer",
+    "events": [
+      {
+        "join": "Complete the form on the Voice Collective website.",
+        "tags": [
+          "young",
+          "mental-health"
+        ],
+        "id": "camden-voice-collective-11-15",
+        "name": "Voice Collective for 11 to 15-year-olds",
+        "rule": {
+          "days": [
+            1
+          ],
+          "nth": -1
+        },
+        "start": "17:00",
+        "end": "18:00",
+        "description": "Meet other young people on Zoom to talk about experiences like hearing voices or seeing visions.",
+        "who": "Young people aged 11 to 15 with these or similar experiences, wherever they live."
+      },
+      {
+        "join": "Email Voice Collective to join.",
+        "tags": [
+          "carers",
+          "mental-health",
+          "adults"
+        ],
+        "id": "camden-voice-collective-parents-1",
+        "name": "Voice Collective parent group – up to age 25",
+        "rule": {
+          "days": [
+            4
+          ],
+          "nth": -1
+        },
+        "start": "17:00",
+        "end": "18:30",
+        "description": "Share experiences with other parents in a monthly Zoom group.",
+        "who": "Parents of people aged 25 or younger who hear voices or have other sensory experiences."
+      },
+      {
+        "join": "Email Voice Collective to join.",
+        "tags": [
+          "carers",
+          "mental-health",
+          "adults"
+        ],
+        "id": "camden-voice-collective-parents-2",
+        "name": "Voice Collective parent group – age 19 and over",
+        "rule": {
+          "days": [
+            4
+          ],
+          "nth": 1
+        },
+        "start": "18:00",
+        "end": "19:30",
+        "description": "Talk to other parents of adults who hear voices in a monthly Zoom group.",
+        "who": "Parents of people aged 19 and over who hear voices or have other sensory experiences."
+      }
+    ]
+  },
+  {
+    "org": "Castlehaven Community Association",
+    "url": "https://www.castlehaven.org.uk/events/bengali-womens-social-club/?occurrence=2027-01-13",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "venue": "Devas Garden Room, Community Hub, 21 Castlehaven Road, London NW1 8RU",
+        "contact": "healthhaven@castlehaven.org.uk",
+        "tags": [
+          "adults",
+          "ethnicity",
+          "women",
+          "faith"
+        ],
+        "id": "camden-castlehaven-bengali",
+        "name": "Bengali women’s social club",
+        "category": "social",
+        "dates": [
+          "2027-01-13"
+        ],
+        "start": "10:00",
+        "end": "12:00",
+        "description": "Meet other Bengali women in your community to talk about health, faith and friendship.",
+        "who": "Local Bengali women aged 18 and over.",
+        "join": "Contact Health Haven to get involved."
+      }
+    ]
+  },
+  {
+    "org": "Heath Hands",
+    "url": "https://www.heath-hands.org.uk/whatson/litter-pick-09012027",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "venue": "Heath Info Hut near the Parliament Hill tennis courts, Highgate Road, London NW5 1QY",
+        "booking": "drop",
+        "id": "camden-heath-litter-pick",
+        "name": "Hampstead Heath litter pick",
+        "category": "volunteer",
+        "dates": [
+          "2027-01-09"
+        ],
+        "start": "11:00",
+        "end": "12:00",
+        "description": "Spend an hour with neighbours looking after Hampstead Heath.",
+        "expect": "All equipment is provided. Meet at the former tennis bookings hut.",
+        "contact": "bookings@heath-hands.org.uk",
+        "who": "Everyone welcome."
+      }
+    ]
+  },
+  {
+    "org": "Heath Hands",
+    "url": "https://www.heath-hands.org.uk/whatson/heath-info-hut-jan2027",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "venue": "Heath Info Hut near the Parliament Hill tennis courts, Highgate Road, London NW5 1QY",
+        "booking": "drop",
+        "id": "camden-heath-info-day",
+        "name": "Heath Info Hut open day",
+        "category": "community",
+        "dates": [
+          "2027-01-09"
+        ],
+        "start": "10:00",
+        "end": "14:00",
+        "description": "Pick up a free nature sheet or map, ask the team about the Heath and find out what’s coming up.",
+        "tags": [
+          "family",
+          "young"
+        ]
+      }
+    ]
+  },
+  {
+    "org": "London Natural History Society",
+    "url": "https://www.heath-hands.org.uk/whatson/lnhs-planthunt",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "venue": "Hampstead Heath Overground station, London",
+        "id": "camden-heath-plant-hunt",
+        "name": "New Year Plant Hunt",
+        "category": "walk",
+        "dates": [
+          "2027-01-03"
+        ],
+        "start": "11:00",
+        "end": "14:00",
+        "description": "Join a nature walk to look for plants on Hampstead Heath.",
+        "expect": "Meet at the station and bring lunch. Toilets are available on the Heath.",
+        "who": "All welcome.",
+        "price": 0,
+        "join": "Check the society link on the event page for the exact meeting point."
+      }
+    ]
+  },
+  {
+    "org": "FoodCycle",
+    "url": "https://foodcycle.org.uk/location/foodcycle-kilburn/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "camden-foodcycle-kilburn",
+        "name": "FoodCycle community meal in Kilburn",
+        "description": "Sit down for a hot vegetarian meal prepared by volunteers and meet neighbours in Kilburn.",
+        "category": "food",
+        "rule": {
+          "days": [
+            6
+          ],
+          "skip": [
+            "2026-12-26",
+            "2027-01-02"
+          ]
+        },
+        "start": "13:00",
+        "price": 0,
+        "booking": "drop",
+        "who": "Everyone is welcome, including families. No booking needed.",
+        "expect": "Volunteers serve the meal at shared tables. Tell them about allergies when you arrive. Alternative dishes may not be available.",
+        "venue": "St. Cuthbert's Parish Church, Fordwych Road, London, NW2 3TN",
+        "notes": "No meal on 26 Dec or 2 Jan.",
+        "join": "For directions, FoodCycle suggests looking up the house next door at 56 Fordwych Road.",
+        "access": "FoodCycle lists a level venue. No accessible toilet. No designated disabled parking.",
+        "tags": [
+          "family"
+        ],
+        "dates": [
+          "2027-01-09"
+        ]
+      }
+    ]
+  },
+  {
+    "org": "British Library",
+    "url": "https://events.bl.uk/events/what-is-a-trade-mark-and-how-to-search-for-one",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "camden-bl-trade-marks",
+        "name": "How to look up a trade mark",
+        "description": "See a live search for a trade mark and learn what registration means for a new business.",
+        "category": "skills",
+        "dates": [
+          "2027-01-11"
+        ],
+        "start": "11:00",
+        "end": "13:00",
+        "booking": "book",
+        "join": "Book in advance. Choose a place at the library or join online.",
+        "price": 0,
+        "tags": [
+          "hearing",
+          "adults"
+        ],
+        "access": "Live captions available online.",
+        "who": "Adults aged 18 and over.",
+        "mode": "hybrid",
+        "venue": "Business & IP Centre, British Library, 96 Euston Road, London NW1 2DB",
+        "contact": "bipcbookings@bl.uk"
+      }
+    ]
+  },
+  {
+    "org": "British Library",
+    "url": "https://events.bl.uk/events/introduction-to-self-publishing",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "camden-bl-self-publishing",
+        "name": "Introduction to self-publishing",
+        "description": "Find out how an author goes about publishing their own book.",
+        "category": "skills",
+        "dates": [
+          "2027-01-12"
+        ],
+        "start": "10:00",
+        "end": "11:00",
+        "booking": "book",
+        "join": "Book in advance. Choose a place at the library or join online.",
+        "price": 0,
+        "tags": [
+          "hearing",
+          "adults"
+        ],
+        "access": "Live captions available online.",
+        "who": "Adults aged 18 and over.",
+        "mode": "hybrid",
+        "venue": "Business & IP Centre, British Library, 96 Euston Road, London NW1 2DB",
+        "contact": "bipcbookings@bl.uk"
+      }
+    ]
+  },
+  {
+    "org": "British Library",
+    "url": "https://events.bl.uk/events/introduction-to-copyright-for-business",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "camden-bl-copyright",
+        "name": "Copyright for small businesses",
+        "description": "Learn the basics of using and protecting creative work such as music and publicity materials.",
+        "category": "skills",
+        "dates": [
+          "2027-01-14"
+        ],
+        "start": "12:00",
+        "end": "13:30",
+        "booking": "book",
+        "join": "Book in advance. Choose a place at the library or join online.",
+        "price": 0,
+        "tags": [
+          "hearing",
+          "adults"
+        ],
+        "access": "Live captions available online.",
+        "who": "Adults aged 18 and over.",
+        "mode": "hybrid",
+        "venue": "Business & IP Centre, British Library, 96 Euston Road, London NW1 2DB",
+        "contact": "bipcbookings@bl.uk"
+      }
+    ]
+  },
+  {
+    "org": "FoodCycle",
+    "url": "https://foodcycle.org.uk/location/foodcycle-camden/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "camden-foodcycle-camden",
+        "name": "FoodCycle community meal in Camden",
+        "description": "Sit down for a hot vegetarian meal prepared by volunteers and meet neighbours in Camden.",
+        "category": "food",
+        "rule": {
+          "days": [
+            2
+          ],
+          "skip": [
+            "2026-12-22",
+            "2026-12-29",
+            "2027-01-05"
+          ]
+        },
+        "start": "17:00",
+        "price": 0,
+        "booking": "drop",
+        "who": "Everyone is welcome, including families. No booking needed.",
+        "expect": "The community kitchen opens at 4.30pm. FoodCycle lists the meal at 5pm. There are activities for children in the cafeteria.",
+        "venue": "St Pancras Community Centre, 67 Plender Street, London NW1 0LB",
+        "notes": "No meal on 22 Dec or 29 Dec or 5 Jan.",
+        "access": "Accessible toilet available. Ask the centre about the entrance before travelling. No designated disabled parking.",
+        "tags": [
+          "family"
+        ],
+        "dates": [
+          "2027-01-12"
+        ],
+        "link": "https://www.spca.org.uk/community-kitchen-warm-space"
+      }
+    ]
+  }
+]

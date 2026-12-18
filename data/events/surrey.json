@@ -1,0 +1,2002 @@
+[
+  {
+    "org": "YMCA East Surrey",
+    "url": "https://www.ymcaeastsurrey.org.uk/services/health-wellbeing/walk-timetable/",
+    "checked": "2026-12-18",
+    "resourceId": "surrey-ymca-wellbeing-walks",
+    "contact": "01737 779979 • health@ymcaeastsurrey.org.uk",
+    "price": 0,
+    "booking": "drop",
+    "join": "Register online with Ramblers once using the link on the YMCA timetable. You don’t need to book each walk.",
+    "expect": "Arrive 10 minutes before the start. A trained volunteer leads the walk.",
+    "category": "walk",
+    "events": [
+      {
+        "id": "surrey-ymca-lingfield",
+        "name": "Lingfield Byways",
+        "venue": "Lingfield & Dormansland Community Centre, High Street, Lingfield RH7 6AB",
+        "description": "Choose a shorter walk of 45 to 60 minutes or a longer route of one to one and a half hours.",
+        "start": "10:15",
+        "rule": {
+          "days": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "surrey-ymca-townhill",
+        "name": "Townhill Green Lane",
+        "venue": "Townhill Medical Practice, 1 Guards Avenue, Caterham CR3 5XL",
+        "description": "Walk with a group from Caterham for about 75 minutes.",
+        "start": "10:30",
+        "end": "11:45",
+        "rule": {
+          "days": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "surrey-ymca-tadworth",
+        "name": "Tadworth Woods",
+        "venue": "KT20 Bakehouse, 9 High Street, Tadworth KT20 5SD",
+        "description": "Meet at the bakehouse for a woodland walk lasting 45 minutes to an hour.",
+        "start": "10:00",
+        "rule": {
+          "days": [
+            1
+          ],
+          "nth": [
+            1,
+            3
+          ]
+        }
+      },
+      {
+        "id": "surrey-ymca-langshott",
+        "name": "Langshott Lanes",
+        "venue": "The Farmhouse Pub, Ladbroke Road, Langshott, Horley RH6 8PB",
+        "description": "Join a group for a 75-minute walk from the Farmhouse pub in Horley.",
+        "start": "10:30",
+        "end": "11:45",
+        "rule": {
+          "days": [
+            1
+          ],
+          "nth": [
+            2,
+            4
+          ]
+        }
+      },
+      {
+        "id": "surrey-ymca-redhill-waythrough",
+        "name": "Waythrough wellbeing walk",
+        "venue": "Home Cottage, Redstone Hill, Redhill RH1 4AW",
+        "description": "Get out for a 90-minute afternoon walk with others in Redhill.",
+        "start": "13:00",
+        "end": "14:30",
+        "rule": {
+          "days": [
+            1
+          ],
+          "nth": [
+            2,
+            4
+          ]
+        },
+        "notes": "No walks on bank holidays."
+      },
+      {
+        "id": "surrey-ymca-merstham",
+        "name": "Merstham Moors and Marshes",
+        "venue": "Merstham Community Hub, 2A–2B Portland Drive, Merstham RH1 3HY",
+        "description": "Join a 90-minute group walk starting at Merstham Community Hub.",
+        "start": "11:00",
+        "end": "12:30",
+        "rule": {
+          "days": [
+            2
+          ],
+          "nth": [
+            1,
+            3
+          ]
+        },
+        "notes": "You can also meet the group at 11.30am where Nutfield Road meets Holmesdale Avenue, by the roundabout."
+      },
+      {
+        "id": "surrey-ymca-caterham",
+        "name": "de Stafford Sports Centre walk",
+        "venue": "Reception, de Stafford Sports Centre, Burntwood Lane, Caterham CR3 5YX",
+        "description": "Meet at the sports centre reception for a 90-minute walk with the group.",
+        "start": "10:30",
+        "end": "12:00",
+        "rule": {
+          "days": [
+            3
+          ]
+        }
+      },
+      {
+        "id": "surrey-ymca-bletchingley-west",
+        "name": "Bletchingley Way West",
+        "venue": "Village Hall car park, 82 High Street, Bletchingley RH1 4PA",
+        "description": "Follow the western Bletchingley route for around an hour and a half.",
+        "start": "10:30",
+        "end": "12:00",
+        "rule": {
+          "days": [
+            3
+          ],
+          "nth": 1
+        }
+      },
+      {
+        "id": "surrey-ymca-godstone",
+        "name": "Godstone Way",
+        "venue": "The White Hart, 71 High Street, Godstone RH9 8DU",
+        "description": "Set off from the White Hart for a walk of 75 to 90 minutes.",
+        "start": "10:30",
+        "rule": {
+          "days": [
+            3
+          ],
+          "nth": [
+            2,
+            4
+          ]
+        }
+      },
+      {
+        "id": "surrey-ymca-bletchingley-east",
+        "name": "Bletchingley Way East",
+        "venue": "Village Hall car park, 82 High Street, Bletchingley RH1 4PA",
+        "description": "Take the eastern Bletchingley route with the group for around 75 minutes.",
+        "start": "10:30",
+        "end": "11:45",
+        "rule": {
+          "days": [
+            3
+          ],
+          "nth": 3
+        }
+      },
+      {
+        "id": "surrey-ymca-burgh-heath",
+        "name": "Burgh Heath Woods and Ponds",
+        "venue": "Tadworth Leisure and Community Centre, Preston Manor Road, Tadworth KT20 5FB",
+        "description": "Meet in Tadworth for a walk lasting 45 minutes to an hour.",
+        "start": "11:00",
+        "rule": {
+          "days": [
+            3
+          ]
+        }
+      },
+      {
+        "id": "surrey-ymca-limpsfield",
+        "name": "Limpsfield Chart",
+        "venue": "The Carpenters Arms, 12 Tally Road, Limpsfield Chart RH8 0TG",
+        "description": "Join a 75-minute walk with a slower option if you would prefer it.",
+        "start": "11:00",
+        "end": "12:15",
+        "rule": {
+          "days": [
+            4
+          ]
+        }
+      },
+      {
+        "id": "surrey-ymca-earlswood",
+        "name": "Earlswood Common and Lakes",
+        "venue": "Woodhatch Community Centre, Whitebeam Drive, Reigate RH2 7LS",
+        "description": "Take a walk around the common and lakes with a group from Reigate.",
+        "start": "11:00",
+        "end": "12:15",
+        "rule": {
+          "days": [
+            4
+          ]
+        },
+        "notes": "You can also join at Earlswood Lakes car park, Woodhatch Road RH2 7QH, at 11.15am."
+      },
+      {
+        "id": "surrey-ymca-birchwood",
+        "name": "Birchwood Acres",
+        "venue": "The Farmhouse Pub, Ladbroke Road, Langshott, Horley RH6 8PB",
+        "description": "Take a 50-minute group walk from the Farmhouse pub. The number 20 bus stops nearby.",
+        "start": "14:00",
+        "end": "14:50",
+        "rule": {
+          "days": [
+            4
+          ],
+          "nth": 4
+        }
+      },
+      {
+        "id": "surrey-ymca-priory",
+        "name": "Reigate Priory Park",
+        "venue": "Morrisons Arches, Priory Park end, Reigate RH2 7BA",
+        "description": "Try a shorter group walk in the park that takes around half an hour.",
+        "start": "10:30",
+        "end": "11:00",
+        "rule": {
+          "days": [
+            5
+          ]
+        }
+      },
+      {
+        "id": "surrey-ymca-banstead",
+        "name": "Banstead Trail",
+        "venue": "Behind Park Life café, Avenue Road, Banstead SM7 2PA",
+        "description": "Meet behind the café for a group walk lasting about 90 minutes.",
+        "start": "11:00",
+        "end": "12:30",
+        "rule": {
+          "days": [
+            5
+          ]
+        }
+      },
+      {
+        "id": "surrey-ymca-salfords",
+        "name": "Salfords Stroll",
+        "venue": "Salfords Village Hall, Honeycrock Lane, Salfords, Redhill RH1 5DG",
+        "description": "Walk for an hour from the village hall or choose a shorter option.",
+        "start": "10:00",
+        "end": "11:00",
+        "rule": {
+          "days": [
+            5
+          ],
+          "nth": 1
+        }
+      },
+      {
+        "id": "surrey-ymca-felland",
+        "name": "Felland Copse or View Point",
+        "venue": "Earlswood Lakes car park, Woodhatch Road, Reigate RH2 7QH",
+        "description": "Join the group for one of two routes taking around an hour to 90 minutes.",
+        "start": "10:30",
+        "rule": {
+          "days": [
+            5
+          ],
+          "nth": [
+            1,
+            3
+          ]
+        },
+        "access": "The route includes an uphill section."
+      },
+      {
+        "id": "surrey-ymca-macmillan",
+        "name": "Macmillan walk in Redhill",
+        "venue": "Macmillan Cancer Support Centre, East Surrey Hospital, Redhill RH1 5BF",
+        "description": "Spend 45 minutes walking with other people affected by cancer.",
+        "start": "14:00",
+        "end": "14:45",
+        "rule": {
+          "days": [
+            5
+          ],
+          "nth": [
+            2,
+            4
+          ]
+        },
+        "who": "People affected by cancer, including carers, friends and family members.",
+        "tags": [
+          "carers",
+          "together"
+        ]
+      },
+      {
+        "id": "surrey-ymca-whitebushes",
+        "name": "Whitebushes wellbeing walk",
+        "venue": "Whitebushes Common Playground, Bushfield Drive, Redhill RH1 5LT",
+        "description": "Start the weekend with an hour’s walk from Whitebushes Common.",
+        "start": "10:00",
+        "end": "11:00",
+        "rule": {
+          "days": [
+            6
+          ],
+          "nth": 3
+        }
+      },
+      {
+        "id": "surrey-ymca-roaming",
+        "name": "Roaming Reigate",
+        "venue": "Bench between Reigate Priory and the sunken garden, Reigate RH2 7RL",
+        "description": "Walk for an hour in Reigate. You can go along to a local café afterwards if you like.",
+        "start": "10:30",
+        "end": "11:30",
+        "rule": {
+          "days": [
+            6
+          ]
+        },
+        "cost": "The walk is free. Café refreshments are optional."
+      }
+    ]
+  },
+  {
+    "org": "Mary Frances Trust",
+    "url": "https://www.maryfrancestrust.org.uk/community-connections/",
+    "checked": "2026-12-18",
+    "contact": "01372 375400 • info@maryfrancestrust.org.uk",
+    "price": 0,
+    "events": [
+      {
+        "id": "surrey-mft-women-online",
+        "name": "Women’s peer support on Zoom",
+        "venue": "Online",
+        "description": "Meet other women to share experiences in a group led by a peer support practitioner.",
+        "category": "peer",
+        "start": "10:00",
+        "end": "11:30",
+        "rule": {
+          "days": [
+            2
+          ]
+        },
+        "booking": "book",
+        "who": "Surrey residents aged 16+ looking for mental health or wellbeing support. You don’t need a diagnosis.",
+        "join": "Register with Mary Frances Trust and have an initial appointment. Then contact the team to book.",
+        "notes": "No sessions on bank holidays.",
+        "mode": "online",
+        "expect": "The team emails you a private Zoom link. You can leave your camera off.",
+        "tags": [
+          "mental-health",
+          "no-referral",
+          "women"
+        ],
+        "resourceId": "surrey-mft-connections",
+        "dates": [
+          "2026-12-22",
+          "2026-12-29"
+        ],
+        "link": "https://www.maryfrancestrust.org.uk/calendar/"
+      },
+      {
+        "id": "surrey-mft-neurodivergence",
+        "name": "Neurodivergence social group",
+        "venue": "Online",
+        "description": "Meet other neurodivergent people to share what life is like for you and learn from each other.",
+        "category": "social",
+        "start": "19:00",
+        "end": "20:30",
+        "rule": {
+          "days": [
+            1
+          ],
+          "skip": [
+            "2026-12-28"
+          ]
+        },
+        "booking": "book",
+        "who": "Surrey residents aged 16+ looking for mental health or wellbeing support. You don’t need a diagnosis. This group is for neurodivergent adults who live independently.",
+        "join": "Register with Mary Frances Trust and have an initial appointment. Then contact the team to book.",
+        "notes": "No sessions on bank holidays.",
+        "mode": "online",
+        "expect": "The team emails you a private Zoom link. You can leave your camera off.",
+        "tags": [
+          "mental-health",
+          "no-referral",
+          "adults",
+          "neurodivergent"
+        ],
+        "resourceId": "surrey-mft-neurodiversity",
+        "dates": [
+          "2026-12-21"
+        ],
+        "link": "https://www.maryfrancestrust.org.uk/calendar/"
+      },
+      {
+        "id": "surrey-mft-men-social",
+        "name": "Men’s social group",
+        "venue": "Online",
+        "description": "Join other men for an evening chat and a chance to support each other.",
+        "category": "social",
+        "start": "19:00",
+        "end": "20:30",
+        "rule": {
+          "days": [
+            2
+          ],
+          "nth": 1,
+          "skip": [
+            "2026-12-22",
+            "2026-12-29"
+          ]
+        },
+        "booking": "book",
+        "who": "Surrey residents aged 16+ looking for mental health or wellbeing support. You don’t need a diagnosis.",
+        "join": "Register with Mary Frances Trust and have an initial appointment. Then contact the team to book.",
+        "notes": "No sessions on bank holidays.",
+        "mode": "online",
+        "expect": "The team emails you a private Zoom link. You can leave your camera off.",
+        "tags": [
+          "mental-health",
+          "no-referral",
+          "men"
+        ],
+        "resourceId": "surrey-mft-connections"
+      },
+      {
+        "id": "surrey-mft-carers",
+        "name": "Carers’ peer support",
+        "venue": "Online",
+        "description": "Explore ways of looking after your own wellbeing while caring for someone.",
+        "category": "peer",
+        "start": "19:30",
+        "end": "20:30",
+        "rule": {
+          "days": [
+            2
+          ],
+          "nth": 1,
+          "skip": [
+            "2026-12-22",
+            "2026-12-29"
+          ]
+        },
+        "booking": "book",
+        "who": "Surrey residents aged 16+ looking for mental health or wellbeing support. You don’t need a diagnosis. For unpaid carers of someone with a long-term physical or mental health condition.",
+        "join": "Register with Mary Frances Trust and have an initial appointment. Then contact the team to book.",
+        "notes": "No sessions on bank holidays.",
+        "mode": "online",
+        "expect": "The team emails you a private Zoom link. You can leave your camera off.",
+        "tags": [
+          "mental-health",
+          "no-referral",
+          "carers"
+        ],
+        "resourceId": "surrey-mft-connections"
+      },
+      {
+        "id": "surrey-mft-hersham-peer",
+        "name": "Peer support in Hersham",
+        "venue": "Hersham, Surrey",
+        "description": "Support each other and explore a topic that comes up in the group.",
+        "category": "peer",
+        "start": "11:15",
+        "end": "13:15",
+        "rule": {
+          "days": [
+            5
+          ],
+          "skip": [
+            "2026-12-25"
+          ]
+        },
+        "booking": "book",
+        "who": "Surrey residents aged 16+ looking for mental health or wellbeing support. You don’t need a diagnosis.",
+        "join": "Register with Mary Frances Trust and have an initial appointment. Then contact the team to book and check the meeting point.",
+        "notes": "No sessions on bank holidays.",
+        "expect": "A trained psychotherapist guides this informal meeting.",
+        "tags": [
+          "mental-health",
+          "no-referral"
+        ],
+        "resourceId": "surrey-mft-connections"
+      },
+      {
+        "id": "surrey-mft-molesey",
+        "name": "West Molesey coffee morning",
+        "venue": "West Molesey, Surrey",
+        "description": "Start the week with a chat over tea or coffee in West Molesey.",
+        "category": "social",
+        "start": "10:30",
+        "end": "12:00",
+        "rule": {
+          "days": [
+            1
+          ],
+          "skip": [
+            "2026-12-28"
+          ]
+        },
+        "booking": "book",
+        "who": "Surrey residents aged 16+ looking for mental health or wellbeing support. You don’t need a diagnosis.",
+        "join": "Register with Mary Frances Trust and have an initial appointment. Then contact the team to book and check the meeting point.",
+        "notes": "No sessions on bank holidays.",
+        "tags": [
+          "mental-health",
+          "no-referral"
+        ],
+        "resourceId": "surrey-mft-connections",
+        "dates": [
+          "2026-12-21"
+        ],
+        "link": "https://www.maryfrancestrust.org.uk/calendar/"
+      },
+      {
+        "id": "surrey-mft-epsom-women",
+        "name": "Women’s wellbeing group in Epsom",
+        "venue": "Epsom, Surrey",
+        "description": "Share experiences over coffee. The group talks about topics such as menopause, confidence and self-compassion.",
+        "category": "peer",
+        "start": "11:00",
+        "end": "13:00",
+        "rule": {
+          "days": [
+            4
+          ],
+          "skip": [
+            "2026-12-24",
+            "2026-12-31"
+          ]
+        },
+        "booking": "book",
+        "who": "Surrey residents aged 16+ looking for mental health or wellbeing support. You don’t need a diagnosis.",
+        "join": "Register with Mary Frances Trust and have an initial appointment. Then contact the team to book and check the meeting point.",
+        "notes": "No sessions on bank holidays.",
+        "tags": [
+          "mental-health",
+          "no-referral",
+          "women"
+        ],
+        "resourceId": "surrey-mft-connections"
+      },
+      {
+        "id": "surrey-mft-epsom-coffee",
+        "name": "Coffee and social in Epsom",
+        "venue": "Epsom, Surrey",
+        "description": "Take time out to get to know others over a cup of tea or coffee.",
+        "category": "social",
+        "start": "11:00",
+        "end": "13:00",
+        "rule": {
+          "days": [
+            5
+          ],
+          "skip": [
+            "2026-12-25"
+          ]
+        },
+        "booking": "book",
+        "who": "Surrey residents aged 16+ looking for mental health or wellbeing support. You don’t need a diagnosis.",
+        "join": "Register with Mary Frances Trust and have an initial appointment. Then contact the team to book and check the meeting point.",
+        "notes": "No sessions on bank holidays.",
+        "tags": [
+          "mental-health",
+          "no-referral"
+        ],
+        "resourceId": "surrey-mft-connections"
+      },
+      {
+        "id": "surrey-mft-epsom-autism",
+        "name": "Coffee and social for autistic adults",
+        "venue": "Epsom, Surrey",
+        "description": "Meet other autistic adults in an informal coffee group in Epsom.",
+        "category": "social",
+        "start": "10:30",
+        "end": "12:00",
+        "rule": {
+          "days": [
+            2
+          ],
+          "nth": [
+            1,
+            3
+          ],
+          "skip": [
+            "2026-12-22",
+            "2026-12-29"
+          ]
+        },
+        "booking": "book",
+        "who": "Surrey residents aged 16+ looking for mental health or wellbeing support. You don’t need a diagnosis. For autistic adults.",
+        "join": "Register with Mary Frances Trust and have an initial appointment. Then contact the team to book and check the meeting point.",
+        "notes": "No sessions on bank holidays.",
+        "tags": [
+          "mental-health",
+          "no-referral",
+          "adults",
+          "autism",
+          "neurodivergent",
+          "observe"
+        ],
+        "expect": "You can just listen if you don’t feel like talking.",
+        "resourceId": "surrey-mft-connections"
+      },
+      {
+        "id": "surrey-mft-bookham-send",
+        "name": "SEND families coffee and play",
+        "venue": "Bookham, Surrey",
+        "description": "Share experiences of supporting a child with additional needs over a warm drink and a snack.",
+        "category": "peer",
+        "start": "10:30",
+        "end": "12:00",
+        "rule": {
+          "days": [
+            4
+          ],
+          "nth": [
+            2,
+            4
+          ],
+          "skip": [
+            "2026-12-24",
+            "2026-12-31"
+          ]
+        },
+        "booking": "book",
+        "who": "Surrey residents aged 16+ looking for mental health or wellbeing support. You don’t need a diagnosis. For parents and carers of children with additional needs. You can bring your children.",
+        "join": "Register with Mary Frances Trust and have an initial appointment. Then contact the team to book and check the meeting point.",
+        "notes": "The usual Thursdays can change. Check dates with the team.",
+        "tags": [
+          "mental-health",
+          "no-referral",
+          "family",
+          "carers",
+          "together"
+        ],
+        "resourceId": "surrey-mft-connections"
+      },
+      {
+        "id": "surrey-mft-ashtead-peer",
+        "name": "Ashtead peer support group",
+        "venue": "Ashtead, Surrey",
+        "description": "Talk about what you’re going through and listen to others with similar experiences.",
+        "category": "peer",
+        "start": "10:00",
+        "end": "11:30",
+        "rule": {
+          "days": [
+            1
+          ],
+          "skip": [
+            "2026-12-28"
+          ]
+        },
+        "booking": "book",
+        "who": "Surrey residents aged 16+ looking for mental health or wellbeing support. You don’t need a diagnosis.",
+        "join": "Register with Mary Frances Trust and have an initial appointment. Then contact the team to book and check the meeting point.",
+        "notes": "No sessions on bank holidays.",
+        "tags": [
+          "mental-health",
+          "no-referral"
+        ],
+        "resourceId": "surrey-mft-connections",
+        "dates": [
+          "2026-12-21"
+        ],
+        "link": "https://www.maryfrancestrust.org.uk/calendar/"
+      },
+      {
+        "id": "surrey-mft-leatherhead-men",
+        "name": "Men’s Pitstop in Leatherhead",
+        "venue": "Leatherhead, Surrey",
+        "description": "A confidential evening group for men who want to talk or listen.",
+        "category": "peer",
+        "start": "19:30",
+        "end": "20:30",
+        "rule": {
+          "days": [
+            4
+          ],
+          "skip": [
+            "2026-12-24",
+            "2026-12-31"
+          ]
+        },
+        "booking": "book",
+        "who": "Surrey residents aged 16+ looking for mental health or wellbeing support. You don’t need a diagnosis.",
+        "join": "Register with Mary Frances Trust and have an initial appointment. Then contact the team to book and check the meeting point.",
+        "notes": "No sessions on bank holidays.",
+        "tags": [
+          "mental-health",
+          "no-referral",
+          "men",
+          "observe"
+        ],
+        "expect": "It’s fine to listen without saying anything. Check with the team about registration before coming.",
+        "resourceId": "surrey-mft-connections"
+      },
+      {
+        "id": "surrey-mft-ashtead-coffee",
+        "name": "Saturday coffee and social",
+        "venue": "Ashtead, Surrey",
+        "description": "Spend a Saturday morning meeting people in Ashtead and trying group activities.",
+        "category": "social",
+        "start": "10:00",
+        "end": "11:30",
+        "rule": {
+          "days": [
+            6
+          ],
+          "skip": [
+            "2026-12-26"
+          ]
+        },
+        "booking": "book",
+        "who": "Surrey residents aged 16+ looking for mental health or wellbeing support. You don’t need a diagnosis.",
+        "join": "Register with Mary Frances Trust and have an initial appointment. Then contact the team to book and check the meeting point.",
+        "notes": "No sessions on bank holidays.",
+        "tags": [
+          "mental-health",
+          "no-referral"
+        ],
+        "resourceId": "surrey-mft-connections"
+      },
+      {
+        "id": "surrey-mft-online-yoga",
+        "name": "Yoga at home",
+        "venue": "Online",
+        "description": "Move and breathe with an online yoga group for all levels of experience.",
+        "category": "move",
+        "start": "13:00",
+        "end": "14:00",
+        "rule": {
+          "days": [
+            4
+          ],
+          "skip": [
+            "2026-12-24",
+            "2026-12-31"
+          ]
+        },
+        "booking": "book",
+        "who": "Surrey residents aged 16+ looking for mental health or wellbeing support. You don’t need a diagnosis.",
+        "join": "Register with Mary Frances Trust and have an initial appointment. Then contact the team to book.",
+        "notes": "No sessions on bank holidays.",
+        "mode": "online",
+        "expect": "The team emails you a private Zoom link. You can leave your camera off.",
+        "tags": [
+          "mental-health",
+          "no-referral",
+          "beginner"
+        ],
+        "resourceId": "surrey-mft-connections"
+      },
+      {
+        "id": "surrey-mft-zumba",
+        "name": "Zumba at home",
+        "venue": "Online",
+        "description": "Follow simple dance steps with a qualified Zumba instructor.",
+        "category": "move",
+        "start": "18:00",
+        "rule": {
+          "days": [
+            4
+          ],
+          "nth": [
+            1,
+            3
+          ],
+          "skip": [
+            "2026-12-24",
+            "2026-12-31"
+          ]
+        },
+        "booking": "book",
+        "who": "Surrey residents aged 16+ looking for mental health or wellbeing support. You don’t need a diagnosis.",
+        "join": "Register with Mary Frances Trust and have an initial appointment. Then contact the team to book.",
+        "notes": "The poster describes 45 minutes of dancing. The timetable allows an hour. Check the finish time when you book.",
+        "mode": "online",
+        "expect": "The team emails you a private Zoom link. You can leave your camera off.",
+        "tags": [
+          "mental-health",
+          "no-referral",
+          "beginner"
+        ],
+        "resourceId": "surrey-mft-connections",
+        "dates": [
+          "2026-12-23"
+        ],
+        "link": "https://www.maryfrancestrust.org.uk/calendar/",
+        "changes": {
+          "2026-12-23": {
+            "start": "17:30",
+            "notes": "Christmas session on Wednesday at 5.30pm. Confirm the finish time with the team."
+          }
+        }
+      },
+      {
+        "id": "surrey-mft-qigong",
+        "name": "Evening qigong on Zoom",
+        "venue": "Online",
+        "description": "Join an hour of qigong with others from home.",
+        "category": "move",
+        "start": "19:00",
+        "end": "20:00",
+        "rule": {
+          "days": [
+            1
+          ],
+          "skip": [
+            "2026-12-21",
+            "2026-12-28"
+          ]
+        },
+        "booking": "book",
+        "who": "Surrey residents aged 16+ looking for mental health or wellbeing support. You don’t need a diagnosis.",
+        "join": "Register with Mary Frances Trust and have an initial appointment. Then contact the team to book.",
+        "notes": "No sessions on bank holidays.",
+        "mode": "online",
+        "expect": "The team emails you a private Zoom link. You can leave your camera off.",
+        "tags": [
+          "mental-health",
+          "no-referral"
+        ],
+        "resourceId": "surrey-mft-connections"
+      },
+      {
+        "id": "surrey-mft-walk-walton",
+        "name": "Walton group walk",
+        "venue": "Walton-on-Thames, Surrey",
+        "description": "Head out with the group for an hour in Walton. The walk goes ahead in wet weather too.",
+        "category": "walk",
+        "start": "13:00",
+        "end": "14:00",
+        "rule": {
+          "days": [
+            4
+          ],
+          "interval": 2,
+          "from": "2026-12-24",
+          "skip": [
+            "2026-12-24",
+            "2026-12-31"
+          ]
+        },
+        "booking": "book",
+        "who": "Surrey residents aged 16+ looking for mental health or wellbeing support. You don’t need a diagnosis.",
+        "join": "Register with Mary Frances Trust and have an initial appointment. Then contact the team to book and check the meeting point.",
+        "notes": "The Trust’s Christmas timetable omits the usual Walton walk. Check the next date and meeting point before setting off.",
+        "tags": [
+          "mental-health",
+          "no-referral"
+        ],
+        "resourceId": "surrey-mft-connections",
+        "link": "https://www.maryfrancestrust.org.uk/calendar/"
+      },
+      {
+        "id": "surrey-mft-yoga-walton",
+        "name": "Yoga and meditation in Walton",
+        "venue": "Walton-on-Thames, Surrey",
+        "description": "Try gentle movement, breathing and mindfulness with a yoga teacher. No experience needed.",
+        "category": "move",
+        "start": "15:00",
+        "end": "16:00",
+        "rule": {
+          "days": [
+            4
+          ],
+          "skip": [
+            "2026-12-24",
+            "2026-12-31"
+          ]
+        },
+        "booking": "book",
+        "who": "Surrey residents aged 16+ looking for mental health or wellbeing support. You don’t need a diagnosis.",
+        "join": "Register with Mary Frances Trust and have an initial appointment. Then contact the team to book and check the meeting point.",
+        "notes": "No sessions on bank holidays.",
+        "tags": [
+          "mental-health",
+          "no-referral",
+          "beginner"
+        ],
+        "resourceId": "surrey-mft-connections"
+      },
+      {
+        "id": "surrey-mft-hersham-football",
+        "name": "Evening football in Hersham",
+        "venue": "Hersham, Surrey",
+        "description": "Have a game of football with a qualified coach on hand. Players of all experience levels are welcome.",
+        "category": "move",
+        "start": "18:00",
+        "end": "19:00",
+        "rule": {
+          "days": [
+            3
+          ],
+          "skip": [
+            "2026-12-23",
+            "2026-12-30"
+          ]
+        },
+        "booking": "book",
+        "who": "Surrey residents aged 16+ looking for mental health or wellbeing support. You don’t need a diagnosis.",
+        "join": "Register with Mary Frances Trust and have an initial appointment. Then contact the team to book and check the meeting point.",
+        "notes": "No sessions on bank holidays.",
+        "tags": [
+          "mental-health",
+          "no-referral",
+          "beginner"
+        ],
+        "resourceId": "surrey-mft-connections"
+      },
+      {
+        "id": "surrey-mft-tennis",
+        "name": "Cardio tennis in Weybridge",
+        "venue": "Weybridge, Surrey",
+        "description": "Get moving outdoors with a tennis coach. You can start with no experience.",
+        "category": "move",
+        "start": "10:00",
+        "end": "11:00",
+        "rule": {
+          "days": [
+            1
+          ],
+          "skip": [
+            "2026-12-21",
+            "2026-12-28"
+          ]
+        },
+        "booking": "book",
+        "who": "Surrey residents aged 16+ looking for mental health or wellbeing support. You don’t need a diagnosis.",
+        "join": "Register with Mary Frances Trust and have an initial appointment. Then contact the team to book and check the meeting point.",
+        "notes": "No sessions on bank holidays.",
+        "tags": [
+          "mental-health",
+          "no-referral",
+          "beginner"
+        ],
+        "expect": "Bring water and trainers. The group provides tennis equipment.",
+        "resourceId": "surrey-mft-connections"
+      },
+      {
+        "id": "surrey-mft-epsom-downs",
+        "name": "Epsom Downs wellbeing walk",
+        "venue": "The Tattenham Corner Pub, Tattenham Crescent, Epsom KT18 5NY",
+        "description": "Take a gentle walk on Epsom Downs for an hour. The group welcomes walkers of all abilities.",
+        "category": "walk",
+        "start": "11:00",
+        "end": "12:00",
+        "rule": {
+          "days": [
+            4
+          ],
+          "skip": [
+            "2026-12-31"
+          ]
+        },
+        "who": "Surrey residents aged 16+ looking for mental health or wellbeing support. You don’t need a diagnosis.",
+        "join": "Register with Mary Frances Trust first. Members can then join the walk on the day. Confirm the meeting point with the team.",
+        "notes": "The YMCA East Surrey walk timetable gives this meeting point. No walks on bank holidays.",
+        "tags": [
+          "mental-health",
+          "no-referral"
+        ],
+        "resourceId": "surrey-mft-connections",
+        "dates": [
+          "2026-12-24"
+        ],
+        "link": "https://www.maryfrancestrust.org.uk/calendar/"
+      },
+      {
+        "id": "surrey-mft-circuits",
+        "name": "All-abilities circuit training",
+        "venue": "Leatherhead, Surrey",
+        "description": "Work through a series of exercises in a group in Leatherhead.",
+        "category": "move",
+        "start": "10:30",
+        "end": "11:30",
+        "rule": {
+          "days": [
+            3
+          ],
+          "skip": [
+            "2026-12-30"
+          ]
+        },
+        "booking": "book",
+        "who": "Surrey residents aged 16+ looking for mental health or wellbeing support. You don’t need a diagnosis.",
+        "join": "Register with Mary Frances Trust and have an initial appointment. Then contact the team to book and check the meeting point.",
+        "notes": "No sessions on bank holidays.",
+        "tags": [
+          "mental-health",
+          "no-referral"
+        ],
+        "resourceId": "surrey-mft-connections",
+        "dates": [
+          "2026-12-23"
+        ],
+        "link": "https://www.maryfrancestrust.org.uk/calendar/"
+      },
+      {
+        "id": "surrey-mft-leatherhead-football",
+        "name": "Friday football in Leatherhead",
+        "venue": "Leatherhead, Surrey",
+        "description": "Meet others for a friendly hour of football. New and experienced players are welcome.",
+        "category": "move",
+        "start": "13:00",
+        "end": "14:00",
+        "rule": {
+          "days": [
+            5
+          ],
+          "skip": [
+            "2026-12-25"
+          ]
+        },
+        "booking": "book",
+        "who": "Surrey residents aged 16+ looking for mental health or wellbeing support. You don’t need a diagnosis.",
+        "join": "Register with Mary Frances Trust and have an initial appointment. Then contact the team to book and check the meeting point.",
+        "notes": "No sessions on bank holidays.",
+        "tags": [
+          "mental-health",
+          "no-referral",
+          "beginner"
+        ],
+        "resourceId": "surrey-mft-connections"
+      },
+      {
+        "id": "surrey-mft-mindfulness",
+        "name": "Coffee and mindfulness",
+        "venue": "Online",
+        "description": "Make a drink and join others online for a chat and some mindfulness activities.",
+        "category": "wellbeing",
+        "start": "09:30",
+        "end": "10:30",
+        "rule": {
+          "days": [
+            5
+          ],
+          "skip": [
+            "2026-12-25"
+          ]
+        },
+        "booking": "book",
+        "who": "Surrey residents aged 16+ looking for mental health or wellbeing support. You don’t need a diagnosis.",
+        "join": "Register with Mary Frances Trust and have an initial appointment. Then contact the team to book.",
+        "notes": "No sessions on bank holidays.",
+        "mode": "online",
+        "expect": "The team emails you a private Zoom link. You can leave your camera off.",
+        "tags": [
+          "mental-health",
+          "no-referral"
+        ],
+        "resourceId": "surrey-mft-connections",
+        "dates": [
+          "2026-12-24",
+          "2026-12-31"
+        ],
+        "link": "https://www.maryfrancestrust.org.uk/calendar/",
+        "changes": {
+          "2026-12-24": {
+            "end": "",
+            "notes": "On Thursday during the Christmas break. Check the finish time with the team."
+          },
+          "2026-12-31": {
+            "end": "",
+            "notes": "On Thursday during the Christmas break. Check the finish time with the team."
+          }
+        }
+      },
+      {
+        "id": "surrey-mft-meditation",
+        "name": "Guided evening meditation",
+        "venue": "Online",
+        "description": "Try breathing exercises and guided imagery with a meditation teacher.",
+        "category": "wellbeing",
+        "start": "19:15",
+        "end": "20:00",
+        "rule": {
+          "days": [
+            3
+          ]
+        },
+        "booking": "book",
+        "who": "Surrey residents aged 16+ looking for mental health or wellbeing support. You don’t need a diagnosis.",
+        "join": "Register with Mary Frances Trust and have an initial appointment. Then contact the team to book.",
+        "notes": "No sessions on bank holidays.",
+        "mode": "online",
+        "expect": "The team emails you a private Zoom link. You can leave your camera off.",
+        "tags": [
+          "mental-health",
+          "no-referral"
+        ],
+        "resourceId": "surrey-mft-connections",
+        "dates": [
+          "2026-12-23",
+          "2026-12-30"
+        ],
+        "link": "https://www.maryfrancestrust.org.uk/calendar/"
+      },
+      {
+        "id": "surrey-mft-writing",
+        "name": "Creative writing group",
+        "venue": "Online",
+        "description": "Take time to write alongside others. You can join even if you’ve never written creatively before.",
+        "category": "art",
+        "start": "14:00",
+        "end": "15:30",
+        "rule": {
+          "days": [
+            2
+          ],
+          "skip": [
+            "2026-12-22",
+            "2026-12-29"
+          ]
+        },
+        "booking": "book",
+        "who": "Surrey residents aged 16+ looking for mental health or wellbeing support. You don’t need a diagnosis.",
+        "join": "Register with Mary Frances Trust and have an initial appointment. Then contact the team to book.",
+        "notes": "No sessions on bank holidays.",
+        "mode": "online",
+        "expect": "The team emails you a private Zoom link. You can leave your camera off.",
+        "tags": [
+          "mental-health",
+          "no-referral",
+          "beginner"
+        ],
+        "resourceId": "surrey-mft-connections"
+      },
+      {
+        "id": "surrey-mft-art-tadworth",
+        "name": "Art in Tadworth",
+        "venue": "Tadworth, Surrey",
+        "description": "Try making art with techniques such as collage, printing or charcoal drawing. No experience needed.",
+        "category": "art",
+        "start": "13:30",
+        "end": "15:00",
+        "rule": {
+          "days": [
+            2
+          ],
+          "skip": [
+            "2026-12-22",
+            "2026-12-29"
+          ]
+        },
+        "booking": "book",
+        "who": "Surrey residents aged 16+ looking for mental health or wellbeing support. You don’t need a diagnosis.",
+        "join": "Register with Mary Frances Trust and have an initial appointment. Then contact the team to book and check the meeting point.",
+        "notes": "No sessions on bank holidays.",
+        "tags": [
+          "mental-health",
+          "no-referral",
+          "beginner"
+        ],
+        "resourceId": "surrey-mft-connections"
+      },
+      {
+        "id": "surrey-mft-craft-leatherhead",
+        "name": "Arts and crafts in Leatherhead",
+        "venue": "Leatherhead, Surrey",
+        "description": "Meet other makers to try crafts such as origami or pottery. All levels are welcome.",
+        "category": "art",
+        "start": "11:00",
+        "end": "12:30",
+        "rule": {
+          "days": [
+            2
+          ],
+          "skip": [
+            "2026-12-29"
+          ]
+        },
+        "booking": "book",
+        "who": "Surrey residents aged 16+ looking for mental health or wellbeing support. You don’t need a diagnosis.",
+        "join": "Register with Mary Frances Trust and have an initial appointment. Then contact the team to book and check the meeting point.",
+        "notes": "No sessions on bank holidays.",
+        "tags": [
+          "mental-health",
+          "no-referral",
+          "beginner"
+        ],
+        "resourceId": "surrey-mft-connections",
+        "dates": [
+          "2026-12-22"
+        ],
+        "link": "https://www.maryfrancestrust.org.uk/calendar/"
+      },
+      {
+        "id": "surrey-mft-sing",
+        "name": "Singing in Mind",
+        "venue": "Online",
+        "description": "Join a choir session from home and sing along with the choir leader.",
+        "category": "music",
+        "start": "13:00",
+        "end": "14:00",
+        "rule": {
+          "days": [
+            2
+          ]
+        },
+        "booking": "book",
+        "who": "Surrey residents aged 16+ looking for mental health or wellbeing support. You don’t need a diagnosis.",
+        "join": "Register with Mary Frances Trust and have an initial appointment. Then contact the team to book.",
+        "notes": "No sessions on bank holidays.",
+        "mode": "online",
+        "expect": "You will hear the leader and nobody will hear your voice on its own. You can keep your camera off.",
+        "tags": [
+          "mental-health",
+          "no-referral"
+        ],
+        "resourceId": "surrey-mft-connections",
+        "dates": [
+          "2026-12-22",
+          "2026-12-29"
+        ],
+        "link": "https://www.maryfrancestrust.org.uk/calendar/",
+        "changes": {
+          "2026-12-22": {
+            "start": "12:00",
+            "end": "",
+            "notes": "Earlier Christmas session at noon. Check the finish time when booking."
+          }
+        }
+      },
+      {
+        "id": "surrey-mft-photo",
+        "name": "Photography group",
+        "venue": "Online",
+        "description": "Share photographs, stories and ideas with the group around a different theme each month.",
+        "category": "art",
+        "start": "12:00",
+        "end": "13:00",
+        "rule": {
+          "days": [
+            1
+          ],
+          "skip": [
+            "2026-12-28"
+          ]
+        },
+        "booking": "book",
+        "who": "Surrey residents aged 16+ looking for mental health or wellbeing support. You don’t need a diagnosis.",
+        "join": "Register with Mary Frances Trust and have an initial appointment. Then contact the team to book.",
+        "notes": "No sessions on bank holidays.",
+        "mode": "online",
+        "expect": "A camera phone is fine. Use the Zoom link emailed to you. You can keep your camera off.",
+        "tags": [
+          "mental-health",
+          "no-referral"
+        ],
+        "resourceId": "surrey-mft-connections",
+        "dates": [
+          "2026-12-21"
+        ],
+        "link": "https://www.maryfrancestrust.org.uk/calendar/"
+      },
+      {
+        "id": "surrey-mft-book",
+        "name": "Short story book club",
+        "venue": "Online",
+        "description": "Get to know other readers as you discuss a selection of short stories each week.",
+        "category": "books",
+        "start": "16:00",
+        "end": "16:45",
+        "rule": {
+          "days": [
+            3
+          ]
+        },
+        "booking": "book",
+        "who": "Surrey residents aged 16+ looking for mental health or wellbeing support. You don’t need a diagnosis.",
+        "join": "Register with Mary Frances Trust and have an initial appointment. Then contact the team to book.",
+        "notes": "No sessions on bank holidays.",
+        "mode": "online",
+        "expect": "The team emails you a private Zoom link. You can leave your camera off.",
+        "tags": [
+          "mental-health",
+          "no-referral"
+        ],
+        "resourceId": "surrey-mft-connections",
+        "dates": [
+          "2026-12-23",
+          "2026-12-30"
+        ],
+        "link": "https://www.maryfrancestrust.org.uk/calendar/"
+      },
+      {
+        "id": "surrey-mft-walton-garden",
+        "name": "Space to Grow",
+        "venue": "Walton-on-Thames, Surrey",
+        "description": "Garden alongside other people in Walton and help create a space for wildlife.",
+        "category": "garden",
+        "start": "10:00",
+        "end": "12:00",
+        "rule": {
+          "days": [
+            3
+          ],
+          "skip": [
+            "2026-12-23",
+            "2026-12-30"
+          ]
+        },
+        "booking": "book",
+        "who": "Surrey residents aged 16+ looking for mental health or wellbeing support. You don’t need a diagnosis.",
+        "join": "Register with Mary Frances Trust and have an initial appointment. Then contact the team to book and check the meeting point.",
+        "notes": "No sessions on bank holidays.",
+        "tags": [
+          "mental-health",
+          "no-referral"
+        ],
+        "resourceId": "surrey-mft-connections"
+      },
+      {
+        "id": "surrey-mft-epsom-garden",
+        "name": "Epsom gardening group",
+        "venue": "Epsom, Surrey",
+        "description": "Help look after the garden at the Trust’s Epsom office. You can join without any gardening experience.",
+        "category": "garden",
+        "start": "13:30",
+        "end": "15:00",
+        "rule": {
+          "days": [
+            2
+          ],
+          "skip": [
+            "2026-12-29"
+          ]
+        },
+        "booking": "book",
+        "who": "Surrey residents aged 16+ looking for mental health or wellbeing support. You don’t need a diagnosis.",
+        "join": "Register with Mary Frances Trust and have an initial appointment. Then contact the team to book and check the meeting point.",
+        "notes": "No sessions on bank holidays.",
+        "tags": [
+          "mental-health",
+          "no-referral",
+          "beginner"
+        ],
+        "resourceId": "surrey-mft-connections",
+        "dates": [
+          "2026-12-22"
+        ],
+        "link": "https://www.maryfrancestrust.org.uk/calendar/"
+      }
+    ]
+  },
+  {
+    "org": "Foodwise (TLC)",
+    "url": "https://www.foodwisetlc.care/christmas-lunch-2026",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "surrey-foodwise-woking-christmas-2026",
+        "name": "Christmas Day lunch in Woking",
+        "venue": "Parkview Community Centre, Blackmore Crescent, Sheerwater, Woking GU21 5NZ",
+        "description": "Share a Christmas meal with others, with games and carols. Lunch is around noon.",
+        "category": "food",
+        "start": "11:00",
+        "end": "15:00",
+        "dates": [
+          "2026-12-25"
+        ],
+        "price": 0,
+        "booking": "book",
+        "link": "https://www.zeffy.com/en-GB/ticketing/free-cristmas-dinner-25th-december--2026",
+        "contact": "martin@foodwisetlc.care",
+        "join": "Choose a guest ticket or email to request a paper form. Places and transport are limited. Wait for confirmation.",
+        "who": "For people who might otherwise spend Christmas alone.",
+        "expect": "You can come on your own if you can look after yourself. If you need help you must bring a carer, who can sit and eat with you.",
+        "tags": [
+          "alone",
+          "together",
+          "carers"
+        ]
+      }
+    ]
+  },
+  {
+    "org": "YMCA East Surrey",
+    "url": "https://www.ymcaeastsurrey.org.uk/services/health-wellbeing/disability-sports-activities/",
+    "checked": "2026-12-18",
+    "resourceId": "surrey-ymca-disability-sport",
+    "contact": "01737 779979 • Paris.Breeden-West@ymcaeastsurrey.org.uk",
+    "venue": "YMCA Sports & Community Centre, Princes Road, Redhill RH1 6JJ",
+    "category": "move",
+    "events": [
+      {
+        "id": "surrey-ymca-dance",
+        "name": "Inclusive dance in Redhill",
+        "description": "Try easy-to-follow dance routines with a group.",
+        "start": "13:30",
+        "end": "14:30",
+        "rule": {
+          "days": [
+            2
+          ]
+        },
+        "price": 4.7,
+        "who": "For people with disabilities or additional needs. The timetable says 18+ but the dance listing says 16+. Check before booking for anyone under 18.",
+        "expect": "You need a carer or support worker with you for the whole session.",
+        "tags": [
+          "adults",
+          "disability",
+          "together"
+        ]
+      },
+      {
+        "id": "surrey-ymca-boccia",
+        "name": "Boccia for all",
+        "description": "Try a social game similar to bowls, played sitting down.",
+        "start": "13:30",
+        "end": "14:30",
+        "rule": {
+          "days": [
+            3
+          ]
+        },
+        "price": 4.7,
+        "who": "The timetable says 18+ but the session listing says over 16. Ask the YMCA if you’re under 18.",
+        "expect": "A parent or carer needs to support you throughout the session.",
+        "access": "You can play from a wheelchair.",
+        "tags": [
+          "adults",
+          "disability",
+          "together",
+          "wheelchair",
+          "beginner"
+        ]
+      },
+      {
+        "id": "surrey-ymca-trampolining",
+        "name": "Inclusive trampolining",
+        "description": "Spend time on the trampoline with trained staff in a group of up to eight.",
+        "start": "14:45",
+        "end": "15:30",
+        "rule": {
+          "days": [
+            3
+          ]
+        },
+        "price": 5.5,
+        "who": "Disabled adults aged 18 and over.",
+        "tags": [
+          "adults",
+          "disability"
+        ]
+      },
+      {
+        "id": "surrey-ymca-multisport-wednesday",
+        "name": "Wednesday disability multi-sports",
+        "description": "Try a mix of sports with a coach, such as badminton, skittles or football.",
+        "start": "10:45",
+        "end": "11:45",
+        "rule": {
+          "days": [
+            3
+          ]
+        },
+        "price": 4.7,
+        "who": "Adults aged 18+ with physical or learning disabilities.",
+        "expect": "Wear sports clothes and trainers. A carer or support worker can join in for free.",
+        "tags": [
+          "adults",
+          "disability",
+          "together"
+        ]
+      },
+      {
+        "id": "surrey-ymca-multisport-friday",
+        "name": "Friday disability multi-sports",
+        "description": "Try a mix of sports with a coach, such as badminton, skittles or football.",
+        "start": "11:30",
+        "end": "12:30",
+        "rule": {
+          "days": [
+            5
+          ]
+        },
+        "price": 4.7,
+        "who": "Adults aged 18+ with physical or learning disabilities.",
+        "expect": "Wear sports clothes and trainers. A carer or support worker can join in for free.",
+        "tags": [
+          "adults",
+          "disability",
+          "together"
+        ]
+      }
+    ]
+  },
+  {
+    "org": "Holme Farm",
+    "url": "https://holmefarm.org.uk/community-garden/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "surrey-holme-garden",
+        "name": "Volunteer in the community garden",
+        "venue": "Holme Farm, Woodham Park Road, Addlestone, Surrey KT15 3TG",
+        "description": "Grow fruit and vegetables alongside other volunteers. Beginners are welcome.",
+        "category": "garden",
+        "start": "10:00",
+        "end": "13:00",
+        "rule": {
+          "days": [
+            1,
+            2,
+            4,
+            5
+          ]
+        },
+        "contact": "contact@holmefarm.org.uk • 01932 210404",
+        "access": "Some paths are uneven. Contact the team in advance to plan around any mobility needs.",
+        "who": "Volunteers aged 18 and over. You can bring someone to support you if you have mobility needs.",
+        "tags": [
+          "adults",
+          "together",
+          "beginner"
+        ],
+        "resourceId": "surrey-holme-farm-community-garden",
+        "join": "Use the volunteer sign-up page or go on a Grand Tour to get started.",
+        "link": "https://holmefarm.org.uk/volunteer-signup/",
+        "expect": "Activities change with the seasons and include preparing the ground, planting and harvesting."
+      }
+    ]
+  },
+  {
+    "org": "Holme Farm",
+    "url": "https://holmefarm.org.uk/join-in/volunteer-grand-tours/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "surrey-holme-tour",
+        "name": "Holme Farm volunteer tour",
+        "venue": "Holme Farm, Woodham Park Road, Addlestone, Surrey KT15 3TG",
+        "description": "Look round with a volunteer and see where you might like to help out. Stay for a cup of tea afterwards if you like.",
+        "category": "volunteer",
+        "start": "11:00",
+        "end": "12:00",
+        "rule": {
+          "days": [
+            2,
+            3
+          ]
+        },
+        "contact": "contact@holmefarm.org.uk • 01932 210404",
+        "access": "Some paths are uneven. Contact the team in advance to plan around any mobility needs.",
+        "who": "Volunteers aged 18 and over. You can bring someone to support you if you have mobility needs.",
+        "tags": [
+          "adults",
+          "together",
+          "beginner"
+        ],
+        "resourceId": "surrey-holme-farm-community-garden",
+        "expect": "Tuesday tours focus on gardens and allotments. Wednesday tours include the gardens, workshop and crafts."
+      }
+    ]
+  },
+  {
+    "org": "Blossom LGBT CIC",
+    "url": "https://www.eventbrite.co.uk/e/blossom-lgbt-guildford-hub-social-space-soft-skills-support-session-tickets-1996077228724",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "surrey-blossom-guildford-hub",
+        "name": "Blossom LGBT+ Guildford Hub",
+        "venue": "Guildford, Surrey • confirm the venue when signing up",
+        "description": "Meet other LGBT+ young adults over board games, hot drinks and workshops on skills for work.",
+        "category": "social",
+        "start": "12:00",
+        "end": "15:00",
+        "rule": {
+          "days": [
+            6
+          ],
+          "from": "2027-01-09"
+        },
+        "dates": [
+          "2027-01-09"
+        ],
+        "price": 0,
+        "booking": "book",
+        "who": "LGBT+ young adults aged 18 to 30.",
+        "expect": "You can come alone. Volunteers can introduce you to people or arrange for you to arrive early if you feel nervous.",
+        "access": "The event page lists a ground-floor café with wheelchair access, quiet rooms and sensory toys.",
+        "join": "Sign up with Blossom for the details. The team may put you on a waiting list.",
+        "link": "https://blossom.lgbt/community-hubs/",
+        "resourceId": "surrey-blossom-guildford",
+        "contact": "hello@blossom.lgbt",
+        "tags": [
+          "lgbtq",
+          "adults",
+          "alone",
+          "quiet",
+          "wheelchair"
+        ]
+      }
+    ]
+  },
+  {
+    "org": "Guildford Town Guides",
+    "url": "https://www.eventbrite.co.uk/e/history-of-guildford-class-2027-tickets-2003232532430",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "surrey-guildford-history-course",
+        "name": "History of Guildford course • first class",
+        "venue": "Guildford Museum, Castle Arch, Quarry Street, Guildford GU1 3SX",
+        "description": "Explore the town’s history from Saxon times in a 13-class course that includes visits to historic sites.",
+        "category": "learn",
+        "start": "10:00",
+        "end": "12:30",
+        "dates": [
+          "2027-01-07"
+        ],
+        "booking": "book",
+        "join": "Check price and book the course through the organiser. This listing shows the first session only.",
+        "access": "There are stairs with a handrail up to the first-floor classroom.",
+        "notes": "Thursday mornings until 22 April with breaks for half term and Easter. The cathedral session meets at the cathedral.",
+        "contact": "Guildford Museum 01483 444751"
+      }
+    ]
+  },
+  {
+    "org": "Guildford Museum",
+    "url": "https://www.guildford.gov.uk/heritage-events?ccp=true",
+    "checked": "2026-12-18",
+    "contact": "01483 444751 • heritageservices@guildford.gov.uk",
+    "venue": "Guildford Museum, Castle Arch, Quarry Street, Guildford GU1 3SX",
+    "price": 0,
+    "link": "https://www.guildford.gov.uk/article/21723/Visiting-Guildford-Museum?ccp=true",
+    "events": [
+      {
+        "id": "surrey-guildford-relaxed-panto",
+        "name": "Relaxed opening and pantomime crafts",
+        "description": "Visit before normal opening time and make a mask or wig inspired by pantomime.",
+        "category": "art",
+        "start": "10:00",
+        "end": "11:00",
+        "dates": [
+          "2026-12-19"
+        ],
+        "access": "Relaxed early opening for sensory needs. Steps at the entrance. Ask staff about the portable ramp. The toilet has limited space and cannot accommodate a wheelchair. Hearing loops at reception and in the temporary exhibition gallery.",
+        "cost": "Donations welcome.",
+        "who": "For autistic children and children with sensory needs aged 4 to 12.",
+        "booking": "drop",
+        "tags": [
+          "autism",
+          "quiet",
+          "children",
+          "family"
+        ]
+      },
+      {
+        "id": "surrey-guildford-family-panto",
+        "name": "Family pantomime crafts",
+        "description": "Make a pantomime wig or mask with your child at the museum.",
+        "category": "art",
+        "start": "11:00",
+        "end": "13:00",
+        "dates": [
+          "2026-12-19"
+        ],
+        "access": "Steps at the entrance. Ask staff about the portable ramp. The toilet has limited space and cannot accommodate a wheelchair. Hearing loops at reception and in the temporary exhibition gallery.",
+        "cost": "Donations welcome.",
+        "who": "For children aged four and up with an adult.",
+        "booking": "drop",
+        "tags": [
+          "children",
+          "family"
+        ]
+      },
+      {
+        "id": "surrey-guildford-theatre",
+        "name": "Encore! Guildford’s Theatre Stories",
+        "description": "Meet the people behind Guildford’s theatres through their stories. Children can follow a theatre cat through the displays and try dressing up.",
+        "category": "culture",
+        "start": "12:00",
+        "end": "16:30",
+        "rule": {
+          "days": [
+            3,
+            4,
+            5,
+            6
+          ],
+          "from": "2026-11-14",
+          "until": "2027-04-17"
+        },
+        "access": "Steps at the entrance. Ask staff about the portable ramp. The toilet has limited space and cannot accommodate a wheelchair. Hearing loops at reception and in the temporary exhibition gallery.",
+        "tags": [
+          "family"
+        ],
+        "dates": [
+          "2026-12-23",
+          "2026-12-24",
+          "2026-12-30",
+          "2027-01-02"
+        ],
+        "changes": {
+          "2026-12-24": {
+            "end": "15:00",
+            "notes": "The museum closes early on Christmas Eve."
+          }
+        },
+        "notes": "Last entry is normally 4pm."
+      }
+    ]
+  },
+  {
+    "org": "Guildford Museum and Friends of Guildford Museum",
+    "url": "https://www.guildford.gov.uk/heritage-events?ccp=true",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "surrey-guildford-discovery-lounge",
+        "name": "Longworth Discovery Lounge",
+        "venue": "Guildford Museum, Castle Arch, Quarry Street, Guildford GU1 3SX",
+        "description": "Explore local history with volunteers and search a digital archive of people who lived in the town centre.",
+        "category": "learn",
+        "start": "12:00",
+        "end": "16:00",
+        "rule": {
+          "days": [
+            5
+          ],
+          "nth": 2
+        },
+        "contact": "01483 444751 • heritageservices@guildford.gov.uk",
+        "price": 0,
+        "access": "Steps at the entrance. Ask staff about the portable ramp. The toilet has limited space and cannot accommodate a wheelchair. Hearing loops at reception and in the temporary exhibition gallery.",
+        "link": "https://www.guildford.gov.uk/article/21723/Visiting-Guildford-Museum?ccp=true",
+        "notes": "Last entry at 3.30pm."
+      }
+    ]
+  },
+  {
+    "org": "Guildford House Gallery",
+    "url": "https://www.guildford.gov.uk/heritage-events?ccp=true",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "surrey-guildford-house-open",
+        "name": "Guildford House Open exhibition",
+        "venue": "Guildford House Gallery, 155 High Street, Guildford GU1 3AJ",
+        "description": "Explore around 100 artworks selected from local and regional artists’ submissions.",
+        "category": "art",
+        "start": "10:00",
+        "end": "16:30",
+        "rule": {
+          "days": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "from": "2026-11-21",
+          "until": "2027-02-27"
+        },
+        "price": 0,
+        "contact": "01483 444333",
+        "link": "https://www.guildford.gov.uk/visitingguildfordhouse?ccp=true",
+        "dates": [
+          "2026-12-22",
+          "2026-12-23",
+          "2026-12-24",
+          "2026-12-29",
+          "2026-12-30",
+          "2027-01-02"
+        ],
+        "changes": {
+          "2026-12-24": {
+            "end": "15:00"
+          }
+        },
+        "notes": "Last entry is half an hour before closing."
+      }
+    ]
+  },
+  {
+    "org": "JG Kitchen and Lightbox Gallery",
+    "url": "https://www.thelightbox.org.uk/whats-on/festive-food-fair-2026",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "surrey-lightbox-festive-food-fair-2026",
+        "name": "Festive food fair",
+        "venue": "Lightbox Gallery, Chobham Road, Woking GU21 4AA",
+        "description": "Browse local food and crafts at the ground-floor café. There are live performances and food decorating activities.",
+        "category": "community",
+        "start": "10:00",
+        "dates": [
+          "2026-12-19"
+        ],
+        "contact": "01483 976049 • info@thelightbox.org.uk",
+        "access": "Step-free entrance on Chobham Road, lift to all floors and accessible toilets. Ask about hearing loops.",
+        "tags": [
+          "hearing",
+          "wheelchair"
+        ],
+        "link": "https://www.thelightbox.org.uk/access-and-facilities",
+        "price": 0,
+        "cost": "Entry to the fair is free. There is a separate charge for the museum and galleries upstairs."
+      }
+    ]
+  },
+  {
+    "org": "Lightbox Gallery",
+    "url": "https://www.thelightbox.org.uk/whats-on/studio-sundays",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "surrey-lightbox-studio-sundays",
+        "name": "Studio Sundays • family drawing",
+        "venue": "Lightbox Gallery, Chobham Road, Woking GU21 4AA",
+        "description": "Draw together at your own pace in the Education Studio. The gallery supplies the materials.",
+        "category": "art",
+        "start": "10:30",
+        "end": "16:00",
+        "dates": [
+          "2026-12-20"
+        ],
+        "contact": "01483 976049 • info@thelightbox.org.uk",
+        "access": "Step-free entrance on Chobham Road, lift to all floors and accessible toilets. Ask about hearing loops.",
+        "tags": [
+          "hearing",
+          "wheelchair",
+          "beginner",
+          "family"
+        ],
+        "link": "https://www.thelightbox.org.uk/visit",
+        "cost": "Included in a day pass. The gallery advertises a discounted December price of £7.25. Under-18s and members enter free.",
+        "booking": "drop",
+        "who": "Families of all ages and abilities."
+      }
+    ]
+  },
+  {
+    "org": "Lightbox Gallery",
+    "url": "https://www.thelightbox.org.uk/whats-on/christmas-family-day-2026",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "surrey-lightbox-christmas-family-day-2026",
+        "name": "Christmas family day",
+        "venue": "Lightbox Gallery, Chobham Road, Woking GU21 4AA",
+        "description": "Make Christmas crafts in the first-floor studio. Look for the art cart in the café and the play area upstairs.",
+        "category": "art",
+        "start": "10:30",
+        "end": "12:30",
+        "dates": [
+          "2026-12-23"
+        ],
+        "contact": "01483 976049 • info@thelightbox.org.uk",
+        "access": "Step-free entrance on Chobham Road, lift to all floors and accessible toilets. Ask about hearing loops.",
+        "tags": [
+          "hearing",
+          "wheelchair",
+          "family"
+        ],
+        "link": "https://www.thelightbox.org.uk/access-and-facilities",
+        "booking": "drop",
+        "cost": "Pay what you wish. Free for members.",
+        "expect": "Drop in between 10.30am and 12.30pm. There’s another craft session from 2pm to 4pm."
+      }
+    ]
+  },
+  {
+    "org": "Lightbox Gallery",
+    "url": "https://www.thelightbox.org.uk/whats-on/feb-half-term-family-day-2027",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "surrey-lightbox-feb-half-term-family-day-2027",
+        "name": "February half-term family day",
+        "venue": "Lightbox Gallery, Chobham Road, Woking GU21 4AA",
+        "description": "Make winter crafts in the first-floor studio. Look for the art cart in the café and the play area upstairs.",
+        "category": "art",
+        "start": "10:30",
+        "end": "12:30",
+        "dates": [
+          "2027-02-17"
+        ],
+        "contact": "01483 976049 • info@thelightbox.org.uk",
+        "access": "Step-free entrance on Chobham Road, lift to all floors and accessible toilets. Ask about hearing loops.",
+        "tags": [
+          "hearing",
+          "wheelchair",
+          "family"
+        ],
+        "link": "https://www.thelightbox.org.uk/access-and-facilities",
+        "booking": "drop",
+        "cost": "Pay what you wish. Free for members.",
+        "expect": "Drop in between 10.30am and 12.30pm. There’s another craft session from 2pm to 4pm."
+      }
+    ]
+  },
+  {
+    "org": "Lightbox Gallery",
+    "url": "https://www.thelightbox.org.uk/whats-on/printmaking-january-2027",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "surrey-lightbox-printmaking-january-2027",
+        "name": "Linocut printmaking with Jo Boddy",
+        "venue": "Lightbox Gallery, Chobham Road, Woking GU21 4AA",
+        "description": "Turn a drawing into a lino print and take home your carved plate and prints.",
+        "category": "art",
+        "start": "10:15",
+        "end": "14:15",
+        "dates": [
+          "2027-01-15",
+          "2027-02-06"
+        ],
+        "contact": "01483 976049 • info@thelightbox.org.uk",
+        "access": "Step-free entrance on Chobham Road, lift to all floors and accessible toilets. Ask about hearing loops.",
+        "tags": [
+          "hearing",
+          "wheelchair",
+          "adults"
+        ],
+        "link": "https://www.joboddy.co.uk/event",
+        "price": 65,
+        "booking": "book",
+        "who": "Over 18s.",
+        "expect": "The artist supplies all equipment. Bring an apron or old shirt to protect your clothes. There is a 30-minute lunch break.",
+        "join": "Book your chosen date with Jo Boddy."
+      }
+    ]
+  },
+  {
+    "org": "Lightbox Gallery",
+    "url": "https://www.thelightbox.org.uk/whats-on/printmaking-day-mar-2027",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "surrey-lightbox-printmaking-day-mar-2027",
+        "name": "Two-colour linocut workshop",
+        "venue": "Lightbox Gallery, Chobham Road, Woking GU21 4AA",
+        "description": "Spend a day carving lino with Jo Boddy and learn to line up two colours on one print.",
+        "category": "art",
+        "start": "10:15",
+        "end": "16:15",
+        "dates": [
+          "2027-03-13"
+        ],
+        "contact": "01483 976049 • info@thelightbox.org.uk",
+        "access": "Step-free entrance on Chobham Road, lift to all floors and accessible toilets. Ask about hearing loops.",
+        "tags": [
+          "hearing",
+          "wheelchair",
+          "adults"
+        ],
+        "link": "https://www.joboddy.co.uk/event",
+        "price": 85,
+        "booking": "book",
+        "who": "Over 18s.",
+        "expect": "Equipment is provided. Bring an apron or old shirt. There is a 30-minute break for lunch.",
+        "join": "Book the extended workshop with Jo Boddy."
+      }
+    ]
+  },
+  {
+    "org": "Lightbox Gallery",
+    "url": "https://www.thelightbox.org.uk/access-and-facilities",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "surrey-lightbox-relaxed",
+        "name": "Relaxed gallery opening",
+        "venue": "Lightbox Gallery, Chobham Road, Woking GU21 4AA",
+        "description": "Explore the galleries in a quieter setting for visitors with sensory or communication needs.",
+        "category": "culture",
+        "start": "10:00",
+        "end": "12:00",
+        "rule": {
+          "days": [
+            7
+          ],
+          "nth": -1
+        },
+        "contact": "01483 976049 • info@thelightbox.org.uk",
+        "access": "Step-free entrance on Chobham Road, lift to all floors and accessible toilets. Ask about hearing loops.",
+        "tags": [
+          "hearing",
+          "wheelchair",
+          "quiet",
+          "together",
+          "autism"
+        ],
+        "link": "https://www.thelightbox.org.uk/visit",
+        "cost": "Check admission for the rooms you want to visit. The ground floor is free.",
+        "expect": "You can come with a friend, family member or carer. Download the sensory guide and visual story from the gallery before you go."
+      }
+    ]
+  }
+]

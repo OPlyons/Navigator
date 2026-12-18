@@ -1,0 +1,1502 @@
+[
+  {
+    "org": "FoodCycle",
+    "url": "https://foodcycle.org.uk/location/foodcycle-milton-keynes-wolverton/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "milton-keynes-foodcycle-wolverton",
+        "name": "FoodCycle community meal in Wolverton",
+        "category": "food",
+        "description": "Share a free vegetarian meal cooked by local volunteers and meet your neighbours.",
+        "venue": "The Old Bath House, 205 Stratford Road, Milton Keynes MK12 5RL",
+        "price": 0,
+        "booking": "drop",
+        "tags": [
+          "family",
+          "no-referral"
+        ],
+        "access": "Level access, an accessible toilet and accessible parking.",
+        "expect": "Use the main doors under the shelter on the Tesco side of the building.",
+        "who": "Everyone is welcome, including families.",
+        "contact": "020 7729 2775",
+        "start": "12:30",
+        "rule": {
+          "days": [
+            5
+          ],
+          "from": "2027-01-08"
+        }
+      }
+    ]
+  },
+  {
+    "org": "FoodCycle",
+    "url": "https://foodcycle.org.uk/location/foodcycle-milton-keynes-fishermead/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "milton-keynes-foodcycle-fishermead",
+        "name": "FoodCycle community meal in Fishermead",
+        "category": "food",
+        "description": "Share a free vegetarian meal cooked by local volunteers and meet your neighbours.",
+        "venue": "Seventh Day Adventist Church, Veryan Place, Fishermead, Milton Keynes MK6 2SP",
+        "price": 0,
+        "booking": "drop",
+        "tags": [
+          "family",
+          "no-referral"
+        ],
+        "access": "Steps at the entrance. FoodCycle also lists level access, an accessible toilet and accessible parking. Ask about the step-free route.",
+        "expect": "Look for the double doors on the corner of Veryan Place.",
+        "who": "Everyone is welcome, including families.",
+        "contact": "020 7729 2775",
+        "start": "19:00",
+        "rule": {
+          "days": [
+            4
+          ],
+          "from": "2027-01-07"
+        }
+      }
+    ]
+  },
+  {
+    "org": "Milton Keynes City Council school admissions team",
+    "url": "https://www.milton-keynes.gov.uk/libraries/library-events/event-activity-info",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "milton-keynes-central-school-drop-in",
+        "name": "School admissions drop-in",
+        "category": "community",
+        "description": "Get help with an application for your child to start or change school.",
+        "venue": "Central Library, 555 Silbury Boulevard, Central Milton Keynes MK9 3HL",
+        "contact": "01908 254050",
+        "access": "Automatic entrance doors, a lift to the first floor and accessible parking. Assistance dogs welcome.",
+        "tags": [
+          "family"
+        ],
+        "booking": "drop",
+        "expect": "Find the team on the first floor.",
+        "who": "Families applying for Reception, Year 3 or Year 7.",
+        "notes": "The Year 7 deadline has passed. The Year 3 and Reception deadline is 15 January 2027.",
+        "start": "10:30",
+        "end": "14:30",
+        "dates": [
+          "2027-01-06",
+          "2027-01-13"
+        ],
+        "resourceId": "milton-keynes-libraries"
+      }
+    ]
+  },
+  {
+    "org": "Milton Keynes Libraries",
+    "url": "https://www.milton-keynes.gov.uk/libraries/library-events/event-activity-info",
+    "checked": "2026-12-18",
+    "resourceId": "milton-keynes-libraries",
+    "events": [
+      {
+        "id": "milton-keynes-newport-pagnell-games-club",
+        "name": "Newport Pagnell Library games club",
+        "category": "games",
+        "description": "Drop in to play games with other people at the library.",
+        "venue": "Newport Pagnell Library, St John Street, Newport Pagnell, Milton Keynes MK16 8HQ",
+        "contact": "01908 610933",
+        "access": "Ramp to the main entrance and automatic doors operated by a button. Assistance dogs welcome.",
+        "booking": "drop",
+        "who": "All ages.",
+        "tags": [
+          "family"
+        ],
+        "start": "14:30",
+        "end": "16:30",
+        "rule": {
+          "days": [
+            5
+          ]
+        }
+      },
+      {
+        "id": "milton-keynes-olney-games-club",
+        "name": "Olney Library games club",
+        "category": "games",
+        "description": "Drop in to play games with other people at the library.",
+        "venue": "Olney Library, The Olney Centre, High Street, Olney MK46 4EF",
+        "contact": "01234 711474",
+        "access": "Slight slope at the entrance. Staff can help with the doors. Assistance dogs welcome.",
+        "booking": "drop",
+        "who": "All ages.",
+        "tags": [
+          "family"
+        ],
+        "start": "14:30",
+        "end": "16:30",
+        "rule": {
+          "days": [
+            2
+          ]
+        }
+      },
+      {
+        "id": "milton-keynes-stony-stratford-games-club",
+        "name": "Stony Stratford Library games club",
+        "category": "games",
+        "description": "Drop in to play games with other people at the library.",
+        "venue": "Stony Stratford Library, 5–7 Church Street, Stony Stratford, Milton Keynes MK11 1BD",
+        "contact": "01908 562562",
+        "access": "Level entrance with automatic doors operated by a button. Lift to the adult library. Assistance dogs welcome.",
+        "booking": "drop",
+        "who": "All ages.",
+        "tags": [
+          "family"
+        ],
+        "start": "15:45",
+        "end": "16:45",
+        "rule": {
+          "days": [
+            4
+          ]
+        }
+      },
+      {
+        "id": "milton-keynes-westcroft-games-club",
+        "name": "Westcroft Library games club",
+        "category": "games",
+        "description": "Drop in to play games with other people at the library.",
+        "venue": "Westcroft Library, Wimborne Crescent, Westcroft, Milton Keynes MK4 4DE",
+        "contact": "01908 254901",
+        "access": "Level entrance with automatic doors operated by a button. Assistance dogs welcome.",
+        "booking": "drop",
+        "who": "Adults only.",
+        "tags": [
+          "adults"
+        ],
+        "start": "11:00",
+        "end": "13:00",
+        "rule": {
+          "days": [
+            4
+          ]
+        }
+      },
+      {
+        "id": "milton-keynes-bletchley-scrabble",
+        "name": "Social Scrabble",
+        "category": "games",
+        "description": "Meet other players for a game of Scrabble on Tuesday mornings.",
+        "venue": "Bletchley Library, Westfield Road, Bletchley, Milton Keynes MK2 2RA",
+        "contact": "01908 372797",
+        "access": "Level entrance with automatic doors operated by a button. Assistance dogs welcome.",
+        "start": "10:30",
+        "end": "11:30",
+        "rule": {
+          "days": [
+            2
+          ]
+        }
+      },
+      {
+        "id": "milton-keynes-central-english",
+        "name": "English conversation club",
+        "category": "learn",
+        "description": "Practise speaking English for everyday life, studying or work.",
+        "venue": "Central Library, 555 Silbury Boulevard, Central Milton Keynes MK9 3HL",
+        "contact": "01908 254050",
+        "access": "Automatic entrance doors, a lift to the first floor and accessible parking. Assistance dogs welcome.",
+        "booking": "drop",
+        "expect": "Go to the first floor. You can join without registering.",
+        "who": "People learning English as an additional language.",
+        "start": "11:00",
+        "end": "12:00",
+        "rule": {
+          "days": [
+            4
+          ]
+        }
+      },
+      {
+        "id": "milton-keynes-bletchley-family-history",
+        "name": "Family history help at Bletchley",
+        "category": "learn",
+        "description": "Ask a volunteer for help starting a family tree or following a line of research.",
+        "venue": "Bletchley Library, Westfield Road, Bletchley, Milton Keynes MK2 2RA",
+        "contact": "01908 372797",
+        "access": "Level entrance with automatic doors operated by a button. Assistance dogs welcome.",
+        "price": 0,
+        "booking": "book",
+        "join": "Book at the library or email library.enquiries@milton-keynes.gov.uk.",
+        "tags": [
+          "beginner"
+        ],
+        "start": "14:00",
+        "end": "16:00",
+        "rule": {
+          "days": [
+            3
+          ],
+          "nth": 1
+        }
+      },
+      {
+        "id": "milton-keynes-newport-pagnell-family-history",
+        "name": "Family history help at Newport Pagnell",
+        "category": "learn",
+        "description": "Ask a volunteer for help starting a family tree or following a line of research.",
+        "venue": "Newport Pagnell Library, St John Street, Newport Pagnell, Milton Keynes MK16 8HQ",
+        "contact": "01908 610933",
+        "access": "Ramp to the main entrance and automatic doors operated by a button. Assistance dogs welcome.",
+        "price": 0,
+        "booking": "book",
+        "join": "Book at the library or email library.enquiries@milton-keynes.gov.uk.",
+        "tags": [
+          "beginner"
+        ],
+        "start": "14:00",
+        "end": "16:00",
+        "rule": {
+          "days": [
+            2
+          ],
+          "nth": 1
+        }
+      },
+      {
+        "id": "milton-keynes-wolverton-family-history",
+        "name": "Family history help at Wolverton",
+        "category": "learn",
+        "description": "Ask a volunteer for help starting a family tree or following a line of research.",
+        "venue": "Wolverton Library, Town Hall, Creed Street, Wolverton, Milton Keynes MK12 5LY",
+        "contact": "01908 312812",
+        "access": "Ramped entrance with automatic doors. Register at the desk if using the Town Hall visitor car park. Assistance dogs welcome.",
+        "price": 0,
+        "booking": "book",
+        "join": "Book at the library or email library.enquiries@milton-keynes.gov.uk.",
+        "tags": [
+          "beginner"
+        ],
+        "start": "14:00",
+        "end": "16:00",
+        "rule": {
+          "days": [
+            3
+          ],
+          "nth": -1
+        }
+      }
+    ]
+  },
+  {
+    "org": "Milton Keynes Libraries",
+    "url": "https://www.milton-keynes.gov.uk/libraries/library-events/knit",
+    "checked": "2026-12-18",
+    "resourceId": "milton-keynes-libraries",
+    "price": 0,
+    "expect": "This is a social group without tuition. You can bring a carer or companion if they stay with you throughout.",
+    "category": "art",
+    "events": [
+      {
+        "id": "milton-keynes-bletchley-knitting",
+        "name": "Bletchley Knit and Natter",
+        "description": "Knit and chat with other people, whether you are starting out or have years of practice.",
+        "venue": "Bletchley Library, Westfield Road, Bletchley, Milton Keynes MK2 2RA",
+        "contact": "01908 372797",
+        "access": "Level entrance with automatic doors operated by a button. Assistance dogs welcome.",
+        "tags": [
+          "together"
+        ],
+        "start": "10:30",
+        "end": "12:00",
+        "rule": {
+          "days": [
+            3,
+            6
+          ]
+        }
+      },
+      {
+        "id": "milton-keynes-central-knitting",
+        "name": "Central Knit, Natter and Stitch",
+        "description": "Drop in to the foyer with knitting, crochet, cross stitch or another sewing project.",
+        "venue": "Central Library, 555 Silbury Boulevard, Central Milton Keynes MK9 3HL",
+        "contact": "01908 254050",
+        "access": "Automatic entrance doors, a lift to the first floor and accessible parking. Assistance dogs welcome.",
+        "tags": [
+          "together"
+        ],
+        "booking": "drop",
+        "start": "13:00",
+        "end": "15:00",
+        "rule": {
+          "days": [
+            2
+          ]
+        }
+      },
+      {
+        "id": "milton-keynes-kingston-knitting",
+        "name": "Kingston Knit and Natter",
+        "description": "Bring a knitting project to work on as you chat with others.",
+        "venue": "Kingston Library, Winchester Circle, Kingston, Milton Keynes MK10 0BA",
+        "contact": "01908 282720",
+        "access": "Level access. Accessible parking in Kingston Centre for up to four hours. Assistance dogs welcome.",
+        "tags": [
+          "together"
+        ],
+        "start": "13:00",
+        "end": "15:00",
+        "rule": {
+          "days": [
+            3
+          ]
+        }
+      },
+      {
+        "id": "milton-keynes-westcroft-knitting",
+        "name": "Westcroft Knitters",
+        "description": "Meet the Westcroft Knitters. New and experienced knitters are welcome.",
+        "venue": "Westcroft Library, Wimborne Crescent, Westcroft, Milton Keynes MK4 4DE",
+        "contact": "01908 254901",
+        "access": "Level entrance with automatic doors operated by a button. Assistance dogs welcome.",
+        "tags": [
+          "together"
+        ],
+        "start": "14:00",
+        "end": "15:30",
+        "rule": {
+          "days": [
+            3
+          ]
+        }
+      },
+      {
+        "id": "milton-keynes-woburn-sands-knitting",
+        "name": "Woburn Sands Knit and Natter",
+        "description": "Bring your knitting, crochet or cross stitch to this all-ages group.",
+        "venue": "Woburn Sands Library, The Institute, High Street, Woburn Sands MK17 8SD",
+        "contact": "01908 582033",
+        "access": "Level entrance with automatic doors operated by a button. Accessible toilet. Assistance dogs welcome.",
+        "tags": [
+          "family",
+          "together"
+        ],
+        "start": "14:00",
+        "end": "15:30",
+        "rule": {
+          "days": [
+            5
+          ]
+        }
+      },
+      {
+        "id": "milton-keynes-wolverton-knitting",
+        "name": "Wolverton Knit, Natter and Stitch",
+        "description": "Bring your stitching to this monthly session for beginners and experienced crafters.",
+        "venue": "Wolverton Library, Town Hall, Creed Street, Wolverton, Milton Keynes MK12 5LY",
+        "contact": "01908 312812",
+        "access": "Ramped entrance with automatic doors. Register at the desk if using the Town Hall visitor car park. Assistance dogs welcome.",
+        "tags": [
+          "together"
+        ],
+        "start": "13:00",
+        "end": "14:30",
+        "rule": {
+          "days": [
+            4
+          ],
+          "nth": 1
+        }
+      }
+    ]
+  },
+  {
+    "org": "BucksVision",
+    "url": "https://www.milton-keynes.gov.uk/libraries/read/reading-groups",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "milton-keynes-bucksvision",
+        "name": "BucksVision VIP reading group",
+        "category": "books",
+        "description": "Listen to books supplied by RNIB and meet once a month to talk about them.",
+        "venue": "SARC office, Gloucester House, Silbury Boulevard, Milton Keynes MK9 2AH",
+        "who": "Readers with sight loss.",
+        "tags": [
+          "disability"
+        ],
+        "contact": "01296 487556",
+        "join": "Contact BucksVision or Central Library about joining.",
+        "start": "14:00",
+        "end": "15:00",
+        "rule": {
+          "days": [
+            1
+          ],
+          "nth": 2
+        },
+        "resourceId": "milton-keynes-libraries"
+      }
+    ]
+  },
+  {
+    "org": "Calibre Audio",
+    "url": "https://www.milton-keynes.gov.uk/libraries/read/reading-groups",
+    "checked": "2026-12-18",
+    "resourceId": "milton-keynes-libraries",
+    "contact": "01296 432339",
+    "who": "People who find reading print difficult.",
+    "tags": [
+      "disability"
+    ],
+    "category": "books",
+    "events": [
+      {
+        "id": "milton-keynes-newport-pagnell-audio",
+        "name": "Calibre audiobook group in Newport Pagnell",
+        "description": "Get together once a month to chat about audiobooks.",
+        "venue": "Newport Pagnell Library, St John Street, Newport Pagnell, Milton Keynes MK16 8HQ",
+        "access": "Ramp to the main entrance and automatic doors operated by a button. Assistance dogs welcome.",
+        "start": "10:30",
+        "end": "12:00",
+        "rule": {
+          "days": [
+            3
+          ],
+          "nth": -1
+        }
+      },
+      {
+        "id": "milton-keynes-kingston-audio",
+        "name": "Calibre audiobook group in Kingston",
+        "description": "Get together once a month to chat about audiobooks.",
+        "venue": "Kingston Library, Winchester Circle, Kingston, Milton Keynes MK10 0BA",
+        "access": "Level access. Accessible parking in Kingston Centre for up to four hours. Assistance dogs welcome.",
+        "start": "10:30",
+        "end": "12:00",
+        "rule": {
+          "days": [
+            5
+          ],
+          "nth": -1
+        }
+      }
+    ]
+  },
+  {
+    "org": "MK Borrowers",
+    "url": "https://www.milton-keynes.gov.uk/libraries/read/reading-groups",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "milton-keynes-central-borrowers",
+        "name": "MK Borrowers",
+        "category": "books",
+        "description": "Meet other readers to discuss a book each month.",
+        "venue": "Central Library, 555 Silbury Boulevard, Central Milton Keynes MK9 3HL",
+        "contact": "mkborrowers@gmail.com",
+        "access": "Automatic entrance doors, a lift to the first floor and accessible parking. Assistance dogs welcome.",
+        "join": "Email the group to ask about joining and the next book.",
+        "start": "18:30",
+        "end": "19:30",
+        "rule": {
+          "days": [
+            4
+          ],
+          "nth": 1
+        },
+        "resourceId": "milton-keynes-libraries"
+      }
+    ]
+  },
+  {
+    "org": "Reading Supremes",
+    "url": "https://www.milton-keynes.gov.uk/libraries/read/reading-groups",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "milton-keynes-central-supremes",
+        "name": "Reading Supremes",
+        "category": "books",
+        "description": "Spend a Thursday evening sharing what you thought of this month’s book.",
+        "venue": "Central Library, 555 Silbury Boulevard, Central Milton Keynes MK9 3HL",
+        "contact": "readingsupremes@live.com",
+        "access": "Automatic entrance doors, a lift to the first floor and accessible parking. Assistance dogs welcome.",
+        "join": "Email the group to ask about joining and the next book.",
+        "start": "18:15",
+        "end": "19:30",
+        "rule": {
+          "days": [
+            4
+          ],
+          "nth": 2
+        },
+        "resourceId": "milton-keynes-libraries"
+      }
+    ]
+  },
+  {
+    "org": "MK Bookworms",
+    "url": "https://www.milton-keynes.gov.uk/libraries/read/reading-groups",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "milton-keynes-central-bookworms",
+        "name": "MK Bookworms",
+        "category": "books",
+        "description": "Read books suggested by group members, with occasional social outings.",
+        "venue": "Central Library, 555 Silbury Boulevard, Central Milton Keynes MK9 3HL",
+        "contact": "mkbookwormsgroup@gmail.com",
+        "access": "Automatic entrance doors, a lift to the first floor and accessible parking. Assistance dogs welcome.",
+        "join": "Email the group to ask about joining and the next book.",
+        "start": "18:15",
+        "end": "19:30",
+        "rule": {
+          "days": [
+            4
+          ],
+          "nth": 3
+        },
+        "resourceId": "milton-keynes-libraries"
+      }
+    ]
+  },
+  {
+    "org": "Milton Keynes Libraries",
+    "url": "https://www.milton-keynes.gov.uk/libraries/read/reading-groups",
+    "checked": "2026-12-18",
+    "resourceId": "milton-keynes-libraries",
+    "category": "books",
+    "events": [
+      {
+        "id": "milton-keynes-kingston-book-club",
+        "name": "Kingston Book Club",
+        "description": "Share your thoughts on a book at the library’s monthly get-together.",
+        "venue": "Kingston Library, Winchester Circle, Kingston, Milton Keynes MK10 0BA",
+        "contact": "01908 282720",
+        "access": "Level access. Accessible parking in Kingston Centre for up to four hours. Assistance dogs welcome.",
+        "booking": "drop",
+        "join": "New members can come on the day or ask the library for details.",
+        "start": "10:30",
+        "end": "12:00",
+        "rule": {
+          "days": [
+            3
+          ],
+          "nth": 3
+        }
+      },
+      {
+        "id": "milton-keynes-wolverton-book-group",
+        "name": "Wolverton Wednesday book group",
+        "description": "Talk about books with local readers on the last Wednesday of the month.",
+        "venue": "Wolverton Library, Town Hall, Creed Street, Wolverton, Milton Keynes MK12 5LY",
+        "contact": "01908 312812",
+        "access": "Ramped entrance with automatic doors. Register at the desk if using the Town Hall visitor car park. Assistance dogs welcome.",
+        "join": "Call the library for the latest book and details of joining.",
+        "start": "10:30",
+        "rule": {
+          "days": [
+            3
+          ],
+          "nth": -1
+        }
+      }
+    ]
+  },
+  {
+    "org": "Milton Keynes Libraries",
+    "url": "https://www.milton-keynes.gov.uk/libraries/learn-research/digital-help",
+    "checked": "2026-12-18",
+    "resourceId": "milton-keynes-libraries",
+    "price": 0,
+    "category": "skills",
+    "events": [
+      {
+        "id": "milton-keynes-bletchley-it-buddy",
+        "name": "IT Buddy at Bletchley Library",
+        "description": "A volunteer can help one-to-one with your device, the internet or library computers.",
+        "venue": "Bletchley Library, Westfield Road, Bletchley, Milton Keynes MK2 2RA",
+        "contact": "01908 372797",
+        "access": "Level entrance with automatic doors operated by a button. Assistance dogs welcome.",
+        "booking": "book",
+        "join": "Arrange an appointment with the library before coming.",
+        "start": "10:00",
+        "end": "12:00",
+        "rule": {
+          "days": [
+            2,
+            5
+          ]
+        }
+      },
+      {
+        "id": "milton-keynes-central-it-buddy-1",
+        "name": "IT Buddy at Central Library",
+        "description": "A volunteer can help one-to-one with your device, the internet or library computers.",
+        "venue": "Central Library, 555 Silbury Boulevard, Central Milton Keynes MK9 3HL",
+        "contact": "01908 254050",
+        "access": "Automatic entrance doors, a lift to the first floor and accessible parking. Assistance dogs welcome.",
+        "booking": "book",
+        "join": "Arrange an appointment with the library before coming.",
+        "start": "16:00",
+        "end": "17:45",
+        "rule": {
+          "days": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "milton-keynes-central-it-buddy-3",
+        "name": "IT Buddy at Central Library",
+        "description": "A volunteer can help one-to-one with your device, the internet or library computers.",
+        "venue": "Central Library, 555 Silbury Boulevard, Central Milton Keynes MK9 3HL",
+        "contact": "01908 254050",
+        "access": "Automatic entrance doors, a lift to the first floor and accessible parking. Assistance dogs welcome.",
+        "booking": "book",
+        "join": "Arrange an appointment with the library before coming.",
+        "start": "14:00",
+        "end": "16:00",
+        "rule": {
+          "days": [
+            3
+          ]
+        }
+      },
+      {
+        "id": "milton-keynes-central-it-buddy-4",
+        "name": "IT Buddy at Central Library",
+        "description": "A volunteer can help one-to-one with your device, the internet or library computers.",
+        "venue": "Central Library, 555 Silbury Boulevard, Central Milton Keynes MK9 3HL",
+        "contact": "01908 254050",
+        "access": "Automatic entrance doors, a lift to the first floor and accessible parking. Assistance dogs welcome.",
+        "booking": "book",
+        "join": "Arrange an appointment with the library before coming.",
+        "start": "12:00",
+        "end": "13:00",
+        "rule": {
+          "days": [
+            4
+          ]
+        }
+      },
+      {
+        "id": "milton-keynes-olney-it-buddy",
+        "name": "IT Buddy at Olney Library",
+        "description": "A volunteer can help one-to-one with your device, the internet or library computers.",
+        "venue": "Olney Library, The Olney Centre, High Street, Olney MK46 4EF",
+        "contact": "01234 711474",
+        "access": "Slight slope at the entrance. Staff can help with the doors. Assistance dogs welcome.",
+        "booking": "book",
+        "join": "Arrange an appointment with the library before coming.",
+        "start": "10:30",
+        "end": "12:30",
+        "rule": {
+          "days": [
+            4
+          ],
+          "nth": 1
+        }
+      },
+      {
+        "id": "milton-keynes-stony-stratford-it-buddy",
+        "name": "IT Buddy at Stony Stratford Library",
+        "description": "A volunteer can help one-to-one with your device, the internet or library computers.",
+        "venue": "Stony Stratford Library, 5–7 Church Street, Stony Stratford, Milton Keynes MK11 1BD",
+        "contact": "01908 562562",
+        "access": "Level entrance with automatic doors operated by a button. Lift to the adult library. Assistance dogs welcome.",
+        "booking": "drop",
+        "join": "You can drop in without an appointment.",
+        "start": "10:00",
+        "end": "12:00",
+        "rule": {
+          "days": [
+            5
+          ],
+          "nth": -1
+        }
+      },
+      {
+        "id": "milton-keynes-wolverton-it-buddy",
+        "name": "IT Buddy at Wolverton Library",
+        "description": "A volunteer can help one-to-one with your device, the internet or library computers.",
+        "venue": "Wolverton Library, Town Hall, Creed Street, Wolverton, Milton Keynes MK12 5LY",
+        "contact": "01908 312812",
+        "access": "Ramped entrance with automatic doors. Register at the desk if using the Town Hall visitor car park. Assistance dogs welcome.",
+        "booking": "book",
+        "join": "Reserve a slot. The library may also have spaces on the day.",
+        "start": "11:00",
+        "end": "13:00",
+        "rule": {
+          "days": [
+            5
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "org": "Home Instead Charities",
+    "url": "https://www.milton-keynes.gov.uk/libraries/learn-research/digital-help",
+    "checked": "2026-12-18",
+    "resourceId": "milton-keynes-libraries",
+    "booking": "drop",
+    "who": "Older adults.",
+    "tags": [
+      "older"
+    ],
+    "category": "skills",
+    "events": [
+      {
+        "id": "milton-keynes-newport-pagnell-tech-cafe",
+        "name": "Newport Pagnell Tech Café",
+        "description": "Drop in for support with digital skills and everyday technology.",
+        "venue": "Newport Pagnell Library, St John Street, Newport Pagnell, Milton Keynes MK16 8HQ",
+        "contact": "01908 610933",
+        "access": "Ramp to the main entrance and automatic doors operated by a button. Assistance dogs welcome.",
+        "start": "11:00",
+        "end": "12:30",
+        "rule": {
+          "days": [
+            3
+          ],
+          "nth": 2
+        }
+      },
+      {
+        "id": "milton-keynes-woburn-sands-tech-cafe",
+        "name": "Woburn Sands Tech Café",
+        "description": "Drop in for support with digital skills and everyday technology.",
+        "venue": "Woburn Sands Library, The Institute, High Street, Woburn Sands MK17 8SD",
+        "contact": "01908 582033",
+        "access": "Level entrance with automatic doors operated by a button. Accessible toilet. Assistance dogs welcome.",
+        "start": "12:30",
+        "end": "14:00",
+        "rule": {
+          "days": [
+            2
+          ],
+          "nth": 2
+        }
+      }
+    ]
+  },
+  {
+    "org": "The Parks Trust",
+    "url": "https://www.theparkstrust.com/activities/mk-health-walks/",
+    "checked": "2026-12-18",
+    "resourceId": "milton-keynes-health-walks",
+    "contact": "events@theparkstrust.com",
+    "price": 0,
+    "booking": "drop",
+    "expect": "Dress for the weather and listen to the volunteer leader’s briefing. Only assistance dogs can join, on a short lead at the back.",
+    "who": "Under 18s must come with an adult.",
+    "category": "walk",
+    "events": [
+      {
+        "id": "milton-keynes-shenley-2026-12-22-gentle",
+        "name": "Shenley Walks at Shenley Wood (gentle)",
+        "description": "Take the gentle route through Shenley Wood.",
+        "venue": "Church car park, Dudley Hill, Milton Keynes MK5 6LL",
+        "notes": "Coffee, carols and mince pies at St Mary’s Church afterwards.",
+        "start": "10:15",
+        "dates": [
+          "2026-12-22"
+        ]
+      },
+      {
+        "id": "milton-keynes-shenley-2026-12-22-moderate-or-brisk",
+        "name": "Shenley Walks at Shenley Wood (moderate or brisk)",
+        "description": "Choose a moderate or brisk walk through Shenley Wood.",
+        "venue": "Car park at the end of Aldwycks Close, Milton Keynes MK5 6HZ",
+        "notes": "Coffee, carols and mince pies at St Mary’s Church afterwards.",
+        "start": "10:15",
+        "dates": [
+          "2026-12-22"
+        ]
+      },
+      {
+        "id": "milton-keynes-shenley-2027-01-05",
+        "name": "Shenley Walks at Waterhall Park",
+        "description": "Choose a gentle, moderate or brisk route around Waterhall Park.",
+        "venue": "Far end of Manor Fields car park, opposite Dobbies Garden Centre, Fenny Stratford MK2 2HX",
+        "notes": "Coffee at Dobbies afterwards.",
+        "start": "10:15",
+        "dates": [
+          "2027-01-05"
+        ]
+      },
+      {
+        "id": "milton-keynes-shenley-2027-01-12-gentle",
+        "name": "Shenley Walks at Woughton on the Green (gentle)",
+        "description": "Take a gentle walk in Woughton on the Green.",
+        "venue": "Church car park via hotel entrance, Newport Road, Woughton on the Green MK6 3BS",
+        "notes": "Coffee at St Mary’s Church afterwards.",
+        "start": "10:15",
+        "dates": [
+          "2027-01-12"
+        ]
+      },
+      {
+        "id": "milton-keynes-shenley-2027-01-12-moderate-or-brisk",
+        "name": "Shenley Walks at Woughton on the Green (moderate or brisk)",
+        "description": "Choose a moderate or brisk walk at Woughton on the Green.",
+        "venue": "Ye Olde Swan, Newport Road, Woughton on the Green MK6 3BS",
+        "notes": "Coffee at St Mary’s Church afterwards.",
+        "start": "10:15",
+        "dates": [
+          "2027-01-12"
+        ]
+      },
+      {
+        "id": "milton-keynes-shenley-2027-01-19",
+        "name": "Shenley Walks at Stony Stratford",
+        "description": "Choose a gentle, moderate or brisk route in Stony Stratford.",
+        "venue": "Ostlers Lane car park, Stony Stratford MK11 1AR",
+        "notes": "Coffee at Stony Bowls Club afterwards.",
+        "start": "10:15",
+        "dates": [
+          "2027-01-19"
+        ]
+      },
+      {
+        "id": "milton-keynes-shenley-2027-01-26-gentle-or-moderate",
+        "name": "Shenley Walks at Milton Keynes Village (gentle or moderate)",
+        "description": "Choose a gentle or moderate walk around the village.",
+        "venue": "End of Willen Road, Milton Keynes Village MK10 9AF",
+        "notes": "Coffee at All Saints Church afterwards.",
+        "start": "10:15",
+        "dates": [
+          "2027-01-26"
+        ]
+      },
+      {
+        "id": "milton-keynes-shenley-2027-01-26-brisk",
+        "name": "Shenley Walks at Milton Keynes Village (brisk)",
+        "description": "Join the faster group for a brisk village walk.",
+        "venue": "Worrelle Avenue near Tanfield Lane, Milton Keynes MK10 9GZ",
+        "notes": "Coffee at All Saints Church afterwards.",
+        "start": "10:15",
+        "dates": [
+          "2027-01-26"
+        ]
+      },
+      {
+        "id": "milton-keynes-strollers-broughton-and-atterbury",
+        "name": "MK Strollers at Broughton and Atterbury",
+        "description": "Explore Broughton and Atterbury at a moderate pace with the Tuesday walking group.",
+        "venue": "Broughton Pavilion car park, off Tanfield Lane, Milton Keynes",
+        "start": "10:15",
+        "dates": [
+          "2026-12-22",
+          "2027-02-16"
+        ]
+      },
+      {
+        "id": "milton-keynes-strollers-bancroft",
+        "name": "MK Strollers at Bancroft",
+        "description": "Explore Bancroft at a moderate pace with the Tuesday walking group.",
+        "venue": "Constantine Way car park, Bancroft, Milton Keynes",
+        "start": "10:15",
+        "dates": [
+          "2026-12-29"
+        ]
+      },
+      {
+        "id": "milton-keynes-strollers-great-linford",
+        "name": "MK Strollers at Great Linford",
+        "description": "Explore Great Linford at a moderate pace with the Tuesday walking group.",
+        "venue": "The Black Horse car park, off Wolverton Road, Great Linford, Milton Keynes",
+        "notes": "This walk starts half an hour later than usual.",
+        "start": "10:45",
+        "dates": [
+          "2027-01-05"
+        ]
+      },
+      {
+        "id": "milton-keynes-strollers-willen-lake-south",
+        "name": "MK Strollers at Willen Lake South",
+        "description": "Explore Willen Lake South at a moderate pace with the Tuesday walking group.",
+        "venue": "Car park by The Barge Inn, off Newport Road, Woolstone MK15 0AE",
+        "start": "10:15",
+        "dates": [
+          "2027-01-12"
+        ]
+      },
+      {
+        "id": "milton-keynes-strollers-oakgrove",
+        "name": "MK Strollers at Oakgrove",
+        "description": "Explore Oakgrove at a moderate pace with the Tuesday walking group.",
+        "venue": "Middleton Pavilion, off Worrelle Avenue, Middleton, Milton Keynes",
+        "start": "10:15",
+        "dates": [
+          "2027-01-19"
+        ]
+      },
+      {
+        "id": "milton-keynes-strollers-linford-wood",
+        "name": "MK Strollers at Linford Wood",
+        "description": "Explore Linford Wood at a moderate pace with the Tuesday walking group.",
+        "venue": "Costa and McDonald’s car park, off Breckland, Milton Keynes",
+        "start": "10:15",
+        "dates": [
+          "2027-01-26"
+        ]
+      },
+      {
+        "id": "milton-keynes-strollers-caldecotte",
+        "name": "MK Strollers at Caldecotte",
+        "description": "Explore Caldecotte at a moderate pace with the Tuesday walking group.",
+        "venue": "Dobbies car park, off the A5, Fenny Stratford, Milton Keynes",
+        "start": "10:15",
+        "dates": [
+          "2027-02-02"
+        ]
+      },
+      {
+        "id": "milton-keynes-strollers-gyosei-trail",
+        "name": "MK Strollers at Gyosei Trail",
+        "description": "Explore Gyosei Trail at a moderate pace with the Tuesday walking group.",
+        "venue": "Small car park off Japonica Lane, between Camphill and Lovat Fields, Milton Keynes",
+        "start": "10:15",
+        "dates": [
+          "2027-02-09"
+        ]
+      },
+      {
+        "id": "milton-keynes-strollers-newlands",
+        "name": "MK Strollers at Newlands",
+        "description": "Explore Newlands at a moderate pace with the Tuesday walking group.",
+        "venue": "Canal car park below The Parks Trust office, off Overgate, Milton Keynes",
+        "start": "10:15",
+        "dates": [
+          "2027-02-23"
+        ]
+      },
+      {
+        "id": "milton-keynes-trotters-2027-01-01",
+        "name": "Friday Trotters at Woolstone",
+        "description": "A longer, brisk walk with other people exploring Woolstone.",
+        "venue": "Public car park by The Barge, Newport Road, Woolstone MK15 0AE",
+        "start": "10:15",
+        "dates": [
+          "2027-01-01"
+        ]
+      },
+      {
+        "id": "milton-keynes-trotters-2027-01-08",
+        "name": "Friday Trotters at Emerson Valley",
+        "description": "Choose a short, medium or long walk. Paces range from gentle to brisk.",
+        "venue": "Emerson Valley Sports Pavilion, Bowland Drive, Milton Keynes MK4 2DN",
+        "notes": "Coffee afterwards at MK Rugby Club.",
+        "start": "10:15",
+        "dates": [
+          "2027-01-08"
+        ]
+      },
+      {
+        "id": "milton-keynes-trotters-2027-01-15",
+        "name": "Friday Trotters at Bradwell Abbey",
+        "description": "A longer, brisk walk with other people exploring Bradwell Abbey.",
+        "venue": "City Discovery Centre car park, Alston Drive, Milton Keynes MK13 9AP",
+        "start": "10:15",
+        "dates": [
+          "2027-01-15"
+        ]
+      },
+      {
+        "id": "milton-keynes-trotters-2027-01-22",
+        "name": "Friday Trotters at Bancroft",
+        "description": "Choose a short, medium or long walk. Paces range from gentle to brisk.",
+        "venue": "Public car park off Constantine Way, near Millers Way, Milton Keynes MK13 0RA",
+        "notes": "Coffee at the Roman Crown afterwards.",
+        "start": "10:15",
+        "dates": [
+          "2027-01-22"
+        ]
+      },
+      {
+        "id": "milton-keynes-trotters-2027-01-29",
+        "name": "Friday Trotters at Stanton Low",
+        "description": "A longer, brisk walk with other people exploring Stanton Low.",
+        "venue": "Public car park near Asda, Newport Road, Oakridge Park, Milton Keynes MK14 6NW",
+        "start": "10:15",
+        "dates": [
+          "2027-01-29"
+        ]
+      },
+      {
+        "id": "milton-keynes-wagtails-2026-12-20",
+        "name": "Wagtails at MK Village and Ouzel Valley",
+        "description": "Join a volunteer-led Sunday walk at a moderate pace around MK Village and Ouzel Valley.",
+        "venue": "Village Hall car park by the church, Milton Keynes Village, Middleton, Milton Keynes",
+        "start": "11:00",
+        "dates": [
+          "2026-12-20"
+        ]
+      },
+      {
+        "id": "milton-keynes-wagtails-2027-01-10",
+        "name": "Wagtails at Caldecotte North",
+        "description": "Join a volunteer-led Sunday walk at a moderate pace around Caldecotte North.",
+        "venue": "Car park on Simpson Drive, off the H9 Groveway, Milton Keynes",
+        "start": "11:00",
+        "dates": [
+          "2027-01-10"
+        ]
+      },
+      {
+        "id": "milton-keynes-wagtails-2027-01-17",
+        "name": "Wagtails at Furzton Lake",
+        "description": "Join a volunteer-led Sunday walk at a moderate pace around Furzton Lake.",
+        "venue": "Furzton Lake car park off Watling Street, Milton Keynes",
+        "start": "11:00",
+        "dates": [
+          "2027-01-17"
+        ]
+      },
+      {
+        "id": "milton-keynes-wagtails-2027-01-24",
+        "name": "Wagtails at Stony Stratford",
+        "description": "Join a volunteer-led Sunday walk at a moderate pace around Stony Stratford.",
+        "venue": "Car park behind The Cock pub, Vicarage Road, Stony Stratford, Milton Keynes",
+        "start": "11:00",
+        "dates": [
+          "2027-01-24"
+        ]
+      },
+      {
+        "id": "milton-keynes-wagtails-2027-01-31",
+        "name": "Wagtails at Bradwell Abbey and Roman Villa",
+        "description": "Join a volunteer-led Sunday walk at a moderate pace around Bradwell Abbey and Roman Villa.",
+        "venue": "Bradwell Abbey car park, off H3 Monks Way, Milton Keynes",
+        "start": "11:00",
+        "dates": [
+          "2027-01-31"
+        ]
+      },
+      {
+        "id": "milton-keynes-wagtails-2027-02-07",
+        "name": "Wagtails at Grand Union Canal Art Trail",
+        "description": "Join a volunteer-led Sunday walk at a moderate pace around Grand Union Canal Art Trail.",
+        "venue": "Willen Local Centre by the Ship Ashore pub, Granville Square, Milton Keynes MK15 9JL",
+        "start": "11:00",
+        "dates": [
+          "2027-02-07"
+        ]
+      },
+      {
+        "id": "milton-keynes-wagtails-2027-02-14",
+        "name": "Wagtails at Great Linford",
+        "description": "Join a volunteer-led Sunday walk at a moderate pace around Great Linford.",
+        "venue": "Memorial Hall car park, Marsh Drive, Great Linford MK14 5AX",
+        "start": "11:00",
+        "dates": [
+          "2027-02-14"
+        ]
+      },
+      {
+        "id": "milton-keynes-walk-urban-city",
+        "name": "Urban City Walkers",
+        "description": "Join a local walking group at a moderate pace. The organiser links to the exact meeting point.",
+        "venue": "Civic Offices, Central Milton Keynes",
+        "start": "12:00",
+        "rule": {
+          "days": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "milton-keynes-walk-great-linford",
+        "name": "Great Linford Manor walk",
+        "description": "Join a local walking group at a moderate pace. The organiser links to the exact meeting point.",
+        "venue": "Memorial Hall car park, Marsh Drive, Great Linford MK14 5AX",
+        "start": "10:30",
+        "rule": {
+          "days": [
+            2
+          ]
+        }
+      },
+      {
+        "id": "milton-keynes-walk-willen",
+        "name": "Willen Walk",
+        "description": "Join a local walking group at a brisk pace. The organiser links to the exact meeting point.",
+        "venue": "Camphill car park, Milton Keynes",
+        "start": "10:00",
+        "rule": {
+          "days": [
+            4
+          ]
+        }
+      },
+      {
+        "id": "milton-keynes-walk-swans",
+        "name": "Saturday Swans",
+        "description": "Join a local walking group at a moderate pace. The organiser links to the exact meeting point.",
+        "venue": "David Lloyd reception, Milton Keynes",
+        "start": "14:00",
+        "rule": {
+          "days": [
+            6
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "org": "The Parks Trust",
+    "url": "https://www.theparkstrust.com/events/womens-walking-network-great-linford-manor-park/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "milton-keynes-great-linford-women-jan-27",
+        "name": "Women’s Walking Network at Great Linford",
+        "category": "walk",
+        "description": "Explore the manor park and Grand Union Canal on a brisk walk of just under four miles.",
+        "venue": "Memorial Hall car park, Marsh Drive, Great Linford MK14 5AX",
+        "price": 0,
+        "contact": "events@theparkstrust.com",
+        "who": "Adult women.",
+        "tags": [
+          "adults",
+          "women"
+        ],
+        "access": "Mostly hard paths with some possible grass and trails. No toilets. Assistance dogs only.",
+        "expect": "A volunteer will guide the walk. Check the weather before setting off.",
+        "start": "10:00",
+        "dates": [
+          "2027-01-07"
+        ],
+        "resourceId": "milton-keynes-parks-trust"
+      }
+    ]
+  },
+  {
+    "org": "The Parks Trust",
+    "url": "https://www.theparkstrust.com/events/parks-run-loughton-valley/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "milton-keynes-parks-run-loughton-valley-27",
+        "name": "Parks & Run at Loughton Valley",
+        "category": "move",
+        "description": "Walk or run 3, 5 or 9 km at your own pace on a marked route.",
+        "venue": "Bradwell Abbey, Alston Drive, Milton Keynes MK13 9AP",
+        "price": 0,
+        "contact": "events@theparkstrust.com",
+        "tags": [
+          "family",
+          "wheelchair",
+          "together"
+        ],
+        "booking": "drop",
+        "who": "All ages. Under 18s must come with an adult.",
+        "expect": "Come as a family or join other walkers and runners. Bring a drink and suitable shoes. Volunteers check people in at the start and finish.",
+        "access": "Most routes suit wheelchairs and pushchairs. Ask about grass and trails at the briefing. No toilets. Assistance dogs only.",
+        "start": "10:00",
+        "dates": [
+          "2027-01-03"
+        ],
+        "resourceId": "milton-keynes-parks-trust"
+      }
+    ]
+  },
+  {
+    "org": "The Parks Trust",
+    "url": "https://www.theparkstrust.com/events/parks-run-great-linford-manor-park/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "milton-keynes-parks-run-great-linford-manor-park-27",
+        "name": "Parks & Run at Great Linford Manor Park",
+        "category": "move",
+        "description": "Walk or run 2, 5 or 10 km at your own pace on a marked route.",
+        "venue": "Memorial Hall car park, Marsh Drive, Great Linford MK14 5AX",
+        "price": 0,
+        "contact": "events@theparkstrust.com",
+        "tags": [
+          "family",
+          "wheelchair",
+          "together"
+        ],
+        "booking": "drop",
+        "who": "All ages. Under 18s must come with an adult.",
+        "expect": "Come as a family or join other walkers and runners. Bring a drink and suitable shoes. Volunteers check people in at the start and finish.",
+        "access": "Most routes suit wheelchairs and pushchairs. Ask about grass and trails at the briefing. No toilets. Assistance dogs only.",
+        "start": "10:00",
+        "dates": [
+          "2027-02-07"
+        ],
+        "resourceId": "milton-keynes-parks-trust"
+      }
+    ]
+  },
+  {
+    "org": "Redway Runners",
+    "url": "https://www.redwayrunners.com/events/activities/santa-saunter/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "milton-keynes-santa-saunter-2026",
+        "name": "Santa Saunter",
+        "category": "move",
+        "description": "Dress up and walk or run one mile from Willen Lake towards Campbell Park for charity.",
+        "venue": "Near Splash ’n’ Play, Willen Lake, V10 Brickhill Street, Milton Keynes MK15 0DS",
+        "contact": "rr@redwayrunners.com",
+        "tags": [
+          "family"
+        ],
+        "who": "Families, club members and non-members.",
+        "booking": "book",
+        "join": "Check with Redway Runners for remaining tickets before leaving.",
+        "cost": "£14 for adults, £7 for under 16s. Parking charges apply.",
+        "price": 14,
+        "start": "10:00",
+        "dates": [
+          "2026-12-19"
+        ]
+      }
+    ]
+  },
+  {
+    "org": "Redway Runners",
+    "url": "https://www.redwayrunners.com/train/beginners/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "milton-keynes-beginners-course-jan-27",
+        "name": "First steps to 5K in Campbell Park",
+        "category": "move",
+        "description": "Start a ten-week course with a mix of walking and running at your own pace.",
+        "venue": "Campbell Park, Milton Keynes",
+        "contact": "rr@redwayrunners.com",
+        "price": 7,
+        "cost": "Membership costs £7. The course is included for members.",
+        "who": "New runners and people returning after a break.",
+        "tags": [
+          "beginner"
+        ],
+        "booking": "book",
+        "join": "Join Redway Runners and book the course through your membership account. Ask for the meeting point.",
+        "expect": "Bring running shoes and a drink. Sessions last about an hour. The club often takes photos and videos to share on social media.",
+        "start": "10:00",
+        "dates": [
+          "2027-01-09"
+        ],
+        "resourceId": "milton-keynes-redway-beginners"
+      }
+    ]
+  },
+  {
+    "org": "AS Meet Up",
+    "url": "https://www.milton-keynes.gov.uk/adult-social-care/adult-social-care-directory/meet",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "milton-keynes-as-meet-up",
+        "name": "AS Meet Up",
+        "category": "social",
+        "description": "Meet other autistic adults for an evening with pool and darts.",
+        "venue": "Sportsmen’s Rest, Shenley Leisure Centre, Burchard Crescent, Shenley Church End, Milton Keynes MK5 6HF",
+        "resourceId": "milton-keynes-as-meet-up",
+        "who": "Autistic adults over 18 from Milton Keynes and nearby areas.",
+        "tags": [
+          "adults",
+          "autism",
+          "neurodivergent"
+        ],
+        "contact": "jane.lynds@hotmail.co.uk",
+        "booking": "drop",
+        "access": "The bar is open to the public and can be noisy.",
+        "expect": "Email beforehand if you would like someone to greet you on your first visit.",
+        "start": "19:30",
+        "end": "21:30",
+        "rule": {
+          "days": [
+            3
+          ],
+          "nth": 3
+        }
+      }
+    ]
+  },
+  {
+    "org": "The Man Cave UK",
+    "url": "https://www.themancaveuk.co.uk/contact/",
+    "checked": "2026-12-18",
+    "resourceId": "milton-keynes-man-cave-peer",
+    "price": 0,
+    "booking": "drop",
+    "expect": "Arrive just before the meeting. Try to stay for the whole session, but you can leave early if you need to.",
+    "notes": "No meetings on bank holidays. Tell the local lead if you prefer to stay out of photos.",
+    "who": "People over 18 who identify as men.",
+    "tags": [
+      "men",
+      "adults",
+      "mental-health",
+      "no-referral"
+    ],
+    "category": "peer",
+    "events": [
+      {
+        "id": "milton-keynes-man-cave-central",
+        "name": "The Man Cave in Central Milton Keynes",
+        "description": "Join other men for a confidential conversation about mental health and everyday life.",
+        "venue": "Unity Place, 200 Grafton Gate, Milton Keynes MK9 1UP",
+        "contact": "irfan@themancaveuk.co.uk",
+        "start": "18:30",
+        "end": "20:30",
+        "rule": {
+          "days": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "milton-keynes-man-cave-newport",
+        "name": "The Man Cave in Newport Pagnell",
+        "description": "Join other men for a confidential conversation about mental health and everyday life.",
+        "venue": "The Mead Centre, 67A High Street, Newport Pagnell MK16 8AB",
+        "contact": "bill@themancaveuk.co.uk",
+        "start": "19:00",
+        "end": "21:00",
+        "rule": {
+          "days": [
+            3
+          ]
+        }
+      },
+      {
+        "id": "milton-keynes-man-cave-bletchley",
+        "name": "The Man Cave in Bletchley",
+        "description": "Join other men for a confidential conversation about mental health and everyday life.",
+        "venue": "Challenge House, Sherwood Drive, Bletchley MK3 6DP",
+        "contact": "jono@themancaveuk.co.uk",
+        "start": "18:15",
+        "end": "20:30",
+        "rule": {
+          "days": [
+            4
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "org": "Mind BLMK",
+    "url": "https://www.mind-blmk.org.uk/how-we-can-help/milton-keynes/milton-keynes-peer-support/",
+    "checked": "2026-12-18",
+    "resourceId": "milton-keynes-mind-peer-support",
+    "contact": "mkpeersupport@mind-blmk.org.uk",
+    "venue": "Online",
+    "booking": "book",
+    "join": "Use the referral form and speak to a recovery worker before joining. You can refer yourself.",
+    "expect": "The group meets on Zoom with a peer support worker who has lived experience.",
+    "mode": "online",
+    "category": "peer",
+    "events": [
+      {
+        "id": "milton-keynes-mind-mixed",
+        "name": "Mixed peer support on Zoom",
+        "description": "Talk about your experiences and share ideas about what helps with mental health.",
+        "tags": [
+          "mental-health",
+          "referral"
+        ],
+        "start": "10:00",
+        "end": "11:30",
+        "rule": {
+          "days": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "milton-keynes-mind-women",
+        "name": "Women’s peer support on Zoom",
+        "description": "Talk about your experiences and share ideas about what helps with mental health.",
+        "tags": [
+          "women",
+          "mental-health",
+          "referral"
+        ],
+        "start": "12:30",
+        "end": "14:00",
+        "rule": {
+          "days": [
+            1
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "org": "Mind BLMK",
+    "url": "https://www.mind-blmk.org.uk/how-we-can-help/milton-keynes/complex-emotional-needs-peer-support-group/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "milton-keynes-mind-cen-zoom",
+        "name": "Complex emotional needs peer group",
+        "category": "peer",
+        "description": "Meet people who know what it can feel like to live with intense or changing emotions.",
+        "venue": "Online",
+        "resourceId": "milton-keynes-mind-cen",
+        "mode": "online",
+        "contact": "mkpeersupport@mind-blmk.org.uk",
+        "booking": "book",
+        "join": "You can refer yourself. A peer support worker will meet you first for an assessment.",
+        "expect": "The group meets on Zoom. Members agree to shared principles and develop their own support and safety plans.",
+        "tags": [
+          "mental-health",
+          "referral",
+          "adults"
+        ],
+        "who": "Milton Keynes residents aged 18 or over with complex emotional needs. A diagnosis is not required.",
+        "start": "10:30",
+        "end": "12:00",
+        "rule": {
+          "days": [
+            3
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "org": "Men in Sheds Milton Keynes",
+    "url": "https://meninshedsmk.org.uk/contact",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "milton-keynes-men-in-sheds-visit",
+        "name": "Visit Men in Sheds Milton Keynes",
+        "category": "skills",
+        "description": "Look around a community workshop and learn about making, repairing and sharing skills.",
+        "venue": "Men in Sheds, 30 Burners Lane, Kiln Farm, Milton Keynes MK11 3HB",
+        "resourceId": "milton-keynes-men-in-sheds",
+        "contact": "01908 267126",
+        "tags": [
+          "adults",
+          "beginner",
+          "observe"
+        ],
+        "expect": "These are visiting hours. A first visit includes a tour and a chat about membership. Ask about safety footwear before you go.",
+        "who": "Open to men and women aged 18 and over.",
+        "cost": "If you join, the group lists annual membership of £20 and asks for £20 a month towards running costs. Speak to the team about affordability.",
+        "start": "10:00",
+        "end": "16:00",
+        "rule": {
+          "days": [
+            1,
+            3,
+            5
+          ]
+        }
+      }
+    ]
+  }
+]

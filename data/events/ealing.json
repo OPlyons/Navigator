@@ -1,0 +1,1219 @@
+[
+  {
+    "org": "Ealing Libraries",
+    "url": "https://ealingculture.org/series/spanish-workshop/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "ealing-acton-spanish",
+        "name": "Spanish workshop",
+        "venue": "Acton Town Hall Library, Everyone Active Acton Centre, High Street, Acton, London W3 6NE",
+        "contact": "020 8825 6501",
+        "start": "10:30",
+        "end": "11:30",
+        "category": "learn",
+        "description": "Spend an hour practising Spanish at the library.",
+        "rule": {
+          "days": [
+            6
+          ],
+          "skip": [
+            "2026-12-26"
+          ]
+        },
+        "price": 0,
+        "access": "There is a lift to the library on the first floor, a hearing loop and accessible toilets.",
+        "tags": [
+          "hearing"
+        ],
+        "resourceId": "ealing-libraries"
+      }
+    ]
+  },
+  {
+    "org": "Ealing Libraries",
+    "url": "https://ealingculture.org/series/code-club/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "ealing-acton-code",
+        "name": "Code Club",
+        "venue": "Acton Town Hall Library, Everyone Active Acton Centre, High Street, Acton, London W3 6NE",
+        "contact": "020 8825 6501",
+        "start": "16:00",
+        "end": "17:00",
+        "category": "skills",
+        "description": "Try computer coding with the Monday library club.",
+        "rule": {
+          "days": [
+            1
+          ],
+          "skip": [
+            "2026-12-28"
+          ]
+        },
+        "price": 0,
+        "access": "There is a lift to the library on the first floor, a hearing loop and accessible toilets.",
+        "tags": [
+          "hearing"
+        ],
+        "join": "Check which age groups can join before your visit.",
+        "resourceId": "ealing-libraries"
+      }
+    ]
+  },
+  {
+    "org": "Ealing Libraries",
+    "url": "https://ealingculture.org/series/coffee-morning/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "ealing-acton-coffee",
+        "name": "Coffee morning",
+        "venue": "Acton Town Hall Library, Everyone Active Acton Centre, High Street, Acton, London W3 6NE",
+        "contact": "020 8825 6501",
+        "start": "10:00",
+        "end": "15:00",
+        "category": "social",
+        "description": "Meet people over coffee at the library on Tuesdays.",
+        "rule": {
+          "days": [
+            2
+          ],
+          "skip": [
+            "2026-12-29"
+          ]
+        },
+        "price": 0,
+        "access": "There is a lift to the library on the first floor, a hearing loop and accessible toilets.",
+        "tags": [
+          "hearing"
+        ],
+        "resourceId": "ealing-libraries"
+      }
+    ]
+  },
+  {
+    "org": "Ealing Libraries",
+    "url": "https://ealingculture.org/series/knitting-club/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "ealing-acton-knitting",
+        "name": "Knitting club",
+        "venue": "Acton Town Hall Library, Everyone Active Acton Centre, High Street, Acton, London W3 6NE",
+        "contact": "020 8825 6501",
+        "start": "10:30",
+        "end": "11:15",
+        "category": "art",
+        "description": "Spend 45 minutes knitting with other local people.",
+        "rule": {
+          "days": [
+            2
+          ],
+          "skip": [
+            "2026-12-29"
+          ]
+        },
+        "price": 0,
+        "access": "There is a lift to the library on the first floor, a hearing loop and accessible toilets.",
+        "tags": [
+          "hearing"
+        ],
+        "resourceId": "ealing-libraries"
+      }
+    ]
+  },
+  {
+    "org": "Ealing Libraries",
+    "url": "https://ealingculture.org/series/smartphone-help-drop-in/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "ealing-acton-smartphone",
+        "name": "Smartphone help",
+        "venue": "Acton Town Hall Library, Everyone Active Acton Centre, High Street, Acton, London W3 6NE",
+        "contact": "020 8825 6501",
+        "start": "14:00",
+        "end": "15:00",
+        "category": "skills",
+        "description": "Drop in with a question about using your phone.",
+        "rule": {
+          "days": [
+            2
+          ],
+          "skip": [
+            "2026-12-29"
+          ]
+        },
+        "price": 0,
+        "access": "There is a lift to the library on the first floor, a hearing loop and accessible toilets.",
+        "tags": [
+          "hearing"
+        ],
+        "booking": "drop",
+        "resourceId": "ealing-libraries"
+      }
+    ]
+  },
+  {
+    "org": "Ealing Libraries",
+    "url": "https://ealingculture.org/series/acton-connect/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "ealing-acton-connect",
+        "name": "Acton Connect",
+        "venue": "Acton Town Hall Library, Everyone Active Acton Centre, High Street, Acton, London W3 6NE",
+        "contact": "020 8825 6501",
+        "start": "14:00",
+        "end": "16:00",
+        "category": "social",
+        "description": "A social club for older people who would like some company.",
+        "rule": {
+          "days": [
+            3
+          ],
+          "skip": [
+            "2026-12-30"
+          ]
+        },
+        "price": 0,
+        "access": "There is a lift to the library on the first floor, a hearing loop and accessible toilets.",
+        "tags": [
+          "hearing",
+          "older"
+        ],
+        "expect": "There are talks and games, plus tea and biscuits.",
+        "who": "Older people.",
+        "resourceId": "ealing-libraries"
+      }
+    ]
+  },
+  {
+    "org": "Ealing Libraries",
+    "url": "https://ealingculture.org/series/english-for-speakers-of-other-languages/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "ealing-acton-english",
+        "name": "English for speakers of other languages",
+        "venue": "Acton Town Hall Library, Everyone Active Acton Centre, High Street, Acton, London W3 6NE",
+        "contact": "020 8825 6501",
+        "start": "10:00",
+        "end": "14:30",
+        "category": "learn",
+        "description": "Practise English in a library class for people who speak another language.",
+        "rule": {
+          "days": [
+            4,
+            5
+          ],
+          "skip": [
+            "2026-12-24",
+            "2026-12-25",
+            "2026-12-31",
+            "2027-01-01"
+          ],
+          "until": "2027-01-22"
+        },
+        "price": 0,
+        "access": "There is a lift to the library on the first floor, a hearing loop and accessible toilets.",
+        "tags": [
+          "hearing"
+        ],
+        "resourceId": "ealing-libraries"
+      }
+    ]
+  },
+  {
+    "org": "Ealing Libraries",
+    "url": "https://ealingculture.org/series/sewing-club/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "ealing-acton-sewing",
+        "name": "Sewing club",
+        "venue": "Acton Town Hall Library, Everyone Active Acton Centre, High Street, Acton, London W3 6NE",
+        "contact": "020 8825 6501",
+        "start": "13:00",
+        "end": "14:30",
+        "category": "art",
+        "description": "Spend an afternoon sewing with others at the library.",
+        "rule": {
+          "days": [
+            4
+          ],
+          "skip": [
+            "2026-12-24",
+            "2026-12-31"
+          ]
+        },
+        "price": 0,
+        "access": "There is a lift to the library on the first floor, a hearing loop and accessible toilets.",
+        "tags": [
+          "hearing"
+        ],
+        "resourceId": "ealing-libraries"
+      }
+    ]
+  },
+  {
+    "org": "Ealing Libraries",
+    "url": "https://ealingculture.org/series/chess-club-5/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "ealing-central-chess-sunday",
+        "name": "Sunday chess club",
+        "venue": "Ealing Central Library, Ealing Broadway Centre, London W5 5JY",
+        "contact": "020 8825 6503",
+        "start": "13:00",
+        "end": "15:45",
+        "category": "games",
+        "description": "Challenge someone to a game of chess at this open session.",
+        "rule": {
+          "days": [
+            7
+          ],
+          "skip": [
+            "2026-12-27"
+          ]
+        },
+        "price": 0,
+        "access": "Lifts to the library and upper mezzanine, hearing loop, accessible toilet and baby changing facilities.",
+        "tags": [
+          "hearing"
+        ],
+        "who": "Open to everyone.",
+        "resourceId": "ealing-libraries"
+      }
+    ]
+  },
+  {
+    "org": "Ealing Libraries",
+    "url": "https://ealingculture.org/whatson/knit-and-natter-christmas-themed/2026-12-21/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "ealing-central-knit-christmas-2026",
+        "name": "Christmas knit and natter",
+        "venue": "Ealing Central Library, Ealing Broadway Centre, London W5 5JY",
+        "contact": "020 8825 6503",
+        "start": "11:00",
+        "end": "15:00",
+        "category": "art",
+        "description": "Work on festive knitting projects in the company of other knitters.",
+        "dates": [
+          "2026-12-21"
+        ],
+        "price": 0,
+        "access": "Lifts to the library and upper mezzanine, hearing loop, accessible toilet and baby changing facilities.",
+        "tags": [
+          "hearing"
+        ],
+        "resourceId": "ealing-libraries"
+      }
+    ]
+  },
+  {
+    "org": "Ealing Libraries",
+    "url": "https://ealingculture.org/series/lyrical-voices-choir-for-adults/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "ealing-central-choir",
+        "name": "Lyrical Voices Choir",
+        "venue": "Ealing Central Library, Ealing Broadway Centre, London W5 5JY",
+        "contact": "info@juwonogungbe.com",
+        "start": "17:30",
+        "end": "19:00",
+        "category": "music",
+        "description": "Sing with other adults at the library on Tuesday evenings.",
+        "rule": {
+          "days": [
+            2
+          ],
+          "skip": [
+            "2026-12-29"
+          ]
+        },
+        "price": 0,
+        "access": "Lifts to the library and upper mezzanine, hearing loop, accessible toilet and baby changing facilities.",
+        "tags": [
+          "hearing",
+          "adults"
+        ],
+        "who": "Adults.",
+        "resourceId": "ealing-libraries"
+      }
+    ]
+  },
+  {
+    "org": "Ealing Libraries",
+    "url": "https://ealingculture.org/series/bounce-and-rhyme-2/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "ealing-central-bounce",
+        "name": "Bounce and rhyme",
+        "venue": "Ealing Central Library, Ealing Broadway Centre, London W5 5JY",
+        "contact": "020 8825 6503",
+        "start": "11:00",
+        "end": "11:30",
+        "category": "music",
+        "description": "Join in with nursery rhymes with your toddler.",
+        "rule": {
+          "days": [
+            3
+          ],
+          "skip": [
+            "2026-12-30"
+          ]
+        },
+        "price": 0,
+        "access": "Lifts to the library and upper mezzanine, hearing loop, accessible toilet and baby changing facilities.",
+        "tags": [
+          "hearing",
+          "children",
+          "family"
+        ],
+        "who": "For toddlers with a grown-up.",
+        "resourceId": "ealing-libraries"
+      }
+    ]
+  },
+  {
+    "org": "Ealing Libraries",
+    "url": "https://ealingculture.org/series/chess-club/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "ealing-central-chess-wednesday",
+        "name": "Wednesday chess club",
+        "venue": "Ealing Central Library, Ealing Broadway Centre, London W5 5JY",
+        "contact": "020 8825 6503",
+        "start": "16:00",
+        "end": "18:00",
+        "category": "games",
+        "description": "Practise your chess strategy and share ideas with other players.",
+        "rule": {
+          "days": [
+            3
+          ],
+          "skip": [
+            "2026-12-30"
+          ]
+        },
+        "price": 0,
+        "access": "Lifts to the library and upper mezzanine, hearing loop, accessible toilet and baby changing facilities.",
+        "tags": [
+          "hearing",
+          "beginner"
+        ],
+        "who": "All skill levels.",
+        "resourceId": "ealing-libraries"
+      }
+    ]
+  },
+  {
+    "org": "Ealing Libraries",
+    "url": "https://ealingculture.org/series/art-group-for-adults/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "ealing-central-art",
+        "name": "Art group for adults",
+        "venue": "Ealing Central Library, Ealing Broadway Centre, London W5 5JY",
+        "contact": "BarttelotJ@ealing.gov.uk",
+        "start": "16:45",
+        "end": "18:45",
+        "category": "art",
+        "description": "Set aside time for making art with other adults.",
+        "rule": {
+          "days": [
+            3
+          ],
+          "skip": [
+            "2026-12-30"
+          ]
+        },
+        "price": 0,
+        "access": "Lifts to the library and upper mezzanine, hearing loop, accessible toilet and baby changing facilities.",
+        "tags": [
+          "hearing",
+          "adults"
+        ],
+        "who": "Adults.",
+        "resourceId": "ealing-libraries"
+      }
+    ]
+  },
+  {
+    "org": "Ealing Libraries",
+    "url": "https://ealingculture.org/series/knitting-and-natter/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "ealing-northolt-knit",
+        "name": "Knitting and natter",
+        "venue": "Northolt Library, Church Road, Northolt, London UB5 5AS",
+        "contact": "020 8825 6530",
+        "start": "14:00",
+        "end": "16:00",
+        "category": "art",
+        "description": "Meet other knitters for conversation while you work on your knitting.",
+        "rule": {
+          "days": [
+            2
+          ],
+          "skip": [
+            "2026-12-29"
+          ]
+        },
+        "price": 0,
+        "access": "Step-free public areas, hearing loop and accessible parking. The council says the accessible toilet is closed for refurbishment.",
+        "tags": [
+          "hearing"
+        ],
+        "resourceId": "ealing-libraries"
+      }
+    ]
+  },
+  {
+    "org": "Ealing Libraries",
+    "url": "https://ealingculture.org/series/mah-jong-club/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "ealing-northolt-mah-jong",
+        "name": "Mah Jong club",
+        "venue": "Northolt Library, Church Road, Northolt, London UB5 5AS",
+        "contact": "020 8825 6530",
+        "start": "13:00",
+        "end": "16:00",
+        "category": "games",
+        "description": "Play the Chinese tile game with other adults.",
+        "rule": {
+          "days": [
+            3
+          ],
+          "skip": [
+            "2026-12-30"
+          ]
+        },
+        "price": 0,
+        "access": "Step-free public areas, hearing loop and accessible parking. The council says the accessible toilet is closed for refurbishment.",
+        "tags": [
+          "hearing",
+          "adults"
+        ],
+        "who": "Adults.",
+        "resourceId": "ealing-libraries"
+      }
+    ]
+  },
+  {
+    "org": "Ealing Libraries",
+    "url": "https://ealingculture.org/series/storytime-for-the-under-5s/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "ealing-northolt-stories",
+        "name": "Storytime for under-fives",
+        "venue": "Northolt Library, Church Road, Northolt, London UB5 5AS",
+        "contact": "020 8825 6530",
+        "start": "11:00",
+        "end": "11:30",
+        "category": "books",
+        "description": "Share a short story session with your little one.",
+        "rule": {
+          "days": [
+            5
+          ],
+          "skip": [
+            "2026-12-25",
+            "2027-01-01"
+          ]
+        },
+        "price": 0,
+        "access": "Step-free public areas, hearing loop and accessible parking. The council says the accessible toilet is closed for refurbishment.",
+        "tags": [
+          "hearing",
+          "children",
+          "family"
+        ],
+        "who": "Children under five.",
+        "resourceId": "ealing-libraries"
+      }
+    ]
+  },
+  {
+    "org": "Ealing Libraries",
+    "url": "https://ealingculture.org/series/arts-and-craft/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "ealing-northolt-craft",
+        "name": "Storytime arts and crafts",
+        "venue": "Northolt Library, Church Road, Northolt, London UB5 5AS",
+        "contact": "020 8825 6530",
+        "start": "11:00",
+        "end": "12:00",
+        "category": "art",
+        "description": "Join the Saturday morning craft activity linked to storytime.",
+        "rule": {
+          "days": [
+            6
+          ],
+          "skip": [
+            "2026-12-26"
+          ]
+        },
+        "price": 0,
+        "access": "Step-free public areas, hearing loop and accessible parking. The council says the accessible toilet is closed for refurbishment.",
+        "tags": [
+          "hearing"
+        ],
+        "resourceId": "ealing-libraries"
+      }
+    ]
+  },
+  {
+    "org": "Ealing Libraries",
+    "url": "https://ealingculture.org/series/bounce-and-rhyme-session/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "ealing-northolt-bounce",
+        "name": "Bounce and rhyme",
+        "venue": "Northolt Library, Church Road, Northolt, London UB5 5AS",
+        "contact": "020 8825 6530",
+        "start": "11:00",
+        "end": "11:30",
+        "category": "music",
+        "description": "Join in with rhymes at Northolt Library on Monday mornings.",
+        "rule": {
+          "days": [
+            1
+          ],
+          "skip": [
+            "2026-12-28"
+          ]
+        },
+        "price": 0,
+        "access": "Step-free public areas, hearing loop and accessible parking. The council says the accessible toilet is closed for refurbishment.",
+        "tags": [
+          "hearing"
+        ],
+        "resourceId": "ealing-libraries"
+      }
+    ]
+  },
+  {
+    "org": "Ealing Libraries",
+    "url": "https://ealingculture.org/series/childrens-craft/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "ealing-northolt-leisure-children-craft",
+        "name": "Children’s craft club",
+        "venue": "Northolt Leisure Centre Library, Eastcote Lane North, Northolt, London UB5 4AB",
+        "contact": "020 8825 6523",
+        "start": "12:00",
+        "end": "13:00",
+        "category": "art",
+        "description": "Children can spend an hour making crafts at the library.",
+        "rule": {
+          "days": [
+            6
+          ],
+          "skip": [
+            "2026-12-26"
+          ]
+        },
+        "price": 0,
+        "access": "Step-free public areas, hearing loop and accessible toilets.",
+        "tags": [
+          "hearing",
+          "children"
+        ],
+        "who": "Children.",
+        "resourceId": "ealing-libraries"
+      }
+    ]
+  },
+  {
+    "org": "Ealing Libraries",
+    "url": "https://ealingculture.org/series/chess-club-4/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "ealing-northolt-leisure-chess",
+        "name": "Chess club",
+        "venue": "Northolt Leisure Centre Library, Eastcote Lane North, Northolt, London UB5 4AB",
+        "contact": "020 8825 6523",
+        "start": "14:00",
+        "end": "17:00",
+        "category": "games",
+        "description": "Find someone to play chess with on Saturday afternoons.",
+        "rule": {
+          "days": [
+            6
+          ],
+          "skip": [
+            "2026-12-26"
+          ]
+        },
+        "price": 0,
+        "access": "Step-free public areas, hearing loop and accessible toilets.",
+        "tags": [
+          "hearing"
+        ],
+        "who": "Open to everyone.",
+        "resourceId": "ealing-libraries"
+      }
+    ]
+  },
+  {
+    "org": "Ealing Libraries",
+    "url": "https://ealingculture.org/series/games-club-for-all/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "ealing-northolt-leisure-games",
+        "name": "Games club for all",
+        "venue": "Northolt Leisure Centre Library, Eastcote Lane North, Northolt, London UB5 4AB",
+        "contact": "020 8825 6523",
+        "start": "15:30",
+        "end": "16:30",
+        "category": "games",
+        "description": "Play games with other library visitors.",
+        "rule": {
+          "days": [
+            2
+          ],
+          "skip": [
+            "2026-12-29"
+          ]
+        },
+        "price": 0,
+        "access": "Step-free public areas, hearing loop and accessible toilets.",
+        "tags": [
+          "hearing"
+        ],
+        "who": "Open to everyone.",
+        "resourceId": "ealing-libraries"
+      }
+    ]
+  },
+  {
+    "org": "Ealing Libraries",
+    "url": "https://ealingculture.org/venue/jubilee-gardens-library/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "ealing-jubilee-knit",
+        "name": "Knit and natter",
+        "venue": "Jubilee Gardens Library, The Lodge, 2 Jubilee Gardens, Southall UB1 2TJ",
+        "contact": "020 8825 6515",
+        "start": "13:00",
+        "end": "14:00",
+        "category": "art",
+        "description": "Spend an hour knitting and getting to know other people in Southall.",
+        "rule": {
+          "days": [
+            1,
+            4
+          ],
+          "skip": [
+            "2026-12-24",
+            "2026-12-28",
+            "2026-12-31"
+          ]
+        },
+        "price": 0,
+        "access": "There are steps at the main entrance, automatic doors, a hearing loop and accessible toilets.",
+        "tags": [
+          "hearing"
+        ],
+        "resourceId": "ealing-libraries"
+      }
+    ]
+  },
+  {
+    "org": "Lets Go Southall and the Dominion Centre",
+    "url": "https://ealingculture.org/venue/southall-library-dominion/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "ealing-southall-art",
+        "name": "Lets Go Southall Art Club",
+        "venue": "Southall Library and Dominion Centre, 112 The Green, Southall UB2 4BQ",
+        "contact": "020 8825 6540",
+        "start": "11:00",
+        "end": "13:00",
+        "category": "art",
+        "description": "Join a weekly art class in the foyer.",
+        "rule": {
+          "days": [
+            5
+          ],
+          "skip": [
+            "2026-12-25",
+            "2027-01-01"
+          ]
+        },
+        "price": 0,
+        "access": "The centre has a lift, a hearing loop and an accessible toilet.",
+        "tags": [
+          "hearing"
+        ],
+        "expect": "Art materials are provided.",
+        "resourceId": "ealing-dominion-centre-groups"
+      }
+    ]
+  },
+  {
+    "org": "Dominion Centre",
+    "url": "https://ealingculture.org/venue/southall-library-dominion/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "ealing-southall-vinyl",
+        "name": "The Dominion Vinyl Club",
+        "venue": "Southall Library and Dominion Centre, 112 The Green, Southall UB2 4BQ",
+        "contact": "mnandha001@ealing.gov.uk",
+        "start": "13:00",
+        "end": "17:00",
+        "category": "music",
+        "description": "Listen to records with others on Friday afternoons.",
+        "rule": {
+          "days": [
+            5
+          ],
+          "skip": [
+            "2026-12-25",
+            "2027-01-01"
+          ]
+        },
+        "price": 0,
+        "access": "The centre has a lift, a hearing loop and an accessible toilet.",
+        "tags": [
+          "hearing",
+          "observe",
+          "family"
+        ],
+        "who": "All ages.",
+        "expect": "Bring a vinyl record for the group to play or just listen to the selection in the foyer.",
+        "resourceId": "ealing-dominion-centre-groups"
+      }
+    ]
+  },
+  {
+    "org": "Ealing Leisure and Parks Service",
+    "url": "https://dosomethinggood.ealing.gov.uk/project/volunteer-gardening-walpole-park/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "ealing-walpole",
+        "name": "Volunteer gardening at Walpole Park",
+        "venue": "Rickyard courtyard, Walpole Park, Mattock Lane, Ealing, London W5 5BS",
+        "contact": "parks@ealing.gov.uk",
+        "start": "10:00",
+        "end": "12:00",
+        "category": "garden",
+        "description": "Help with planting and weeding when it suits you. There is no weekly commitment.",
+        "rule": {
+          "days": [
+            3,
+            4
+          ]
+        },
+        "booking": "book",
+        "join": "New volunteers must book an induction with the parks team.",
+        "expect": "Enter the courtyard to the right of the public toilets. Tools and gloves are provided. Wear sturdy shoes and clothes for the weather.",
+        "access": "Raised beds are available for people who find it hard to bend or kneel."
+      }
+    ]
+  },
+  {
+    "org": "Pitzhanger Manor & Gallery",
+    "url": "https://www.pitzhanger.org.uk/whatson/introduction-to-art-history-course/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "ealing-art-history",
+        "name": "Introduction to art history",
+        "venue": "Soane’s Garden Room, Pitzhanger Manor & Gallery, Ealing Green, London W5 5EQ",
+        "contact": "foh@pitzhanger.org.uk",
+        "start": "10:00",
+        "end": "11:15",
+        "category": "learn",
+        "description": "Explore Western art from the Renaissance to the early days of modern art.",
+        "dates": [
+          "2027-01-13",
+          "2027-01-27",
+          "2027-02-10",
+          "2027-02-24"
+        ],
+        "booking": "book",
+        "tags": [
+          "beginner"
+        ],
+        "price": 75,
+        "cost": "£75 for four sessions.",
+        "join": "Book the full course before 13 January. Individual classes cannot be booked.",
+        "expect": "No previous knowledge of art history is needed."
+      }
+    ]
+  },
+  {
+    "org": "Pitzhanger Manor & Gallery",
+    "url": "https://www.pitzhanger.org.uk/whatson/assemblage-collage-workshop/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "ealing-pop-art",
+        "name": "Pop art collage workshop",
+        "venue": "Soane’s Garden Room, Pitzhanger Manor & Gallery, Ealing Green, London W5 5EQ",
+        "contact": "foh@pitzhanger.org.uk",
+        "start": "18:00",
+        "end": "19:45",
+        "category": "art",
+        "description": "Turn magazine images and packaging into a poster to take home.",
+        "dates": [
+          "2027-04-01"
+        ],
+        "booking": "book",
+        "tags": [
+          "beginner"
+        ],
+        "price": 15,
+        "cost": "£5 for under-30s with proof of age. Optional £2 donation on standard tickets.",
+        "expect": "Materials are provided. Bring pictures of your own if you like. No collage experience needed."
+      }
+    ]
+  },
+  {
+    "org": "Pitzhanger Manor & Gallery",
+    "url": "https://www.pitzhanger.org.uk/whatson/peter-blake-in-the-studio-curator-tour/",
+    "checked": "2026-12-18",
+    "contact": "foh@pitzhanger.org.uk",
+    "venue": "Pitzhanger Manor & Gallery, Ealing Green, London W5 5EQ",
+    "price": 15,
+    "cost": "£17 with optional donation. Same-day gallery and manor entry included.",
+    "booking": "book",
+    "access": "The gallery has level access and an accessible toilet. Lifts in the manor have size and weight limits for powered chairs and scooters.",
+    "tags": [
+      "wheelchair"
+    ],
+    "category": "culture",
+    "events": [
+      {
+        "id": "ealing-blake-18",
+        "name": "Peter Blake exhibition tour",
+        "start": "18:00",
+        "description": "Join curator Louise Shorr for a closer look at Peter Blake’s art and the objects he collects.",
+        "dates": [
+          "2027-01-07"
+        ]
+      },
+      {
+        "id": "ealing-blake-19",
+        "name": "Peter Blake exhibition tour",
+        "start": "19:00",
+        "description": "Join curator Louise Shorr for a closer look at Peter Blake’s art and the objects he collects.",
+        "dates": [
+          "2027-01-07"
+        ]
+      }
+    ]
+  },
+  {
+    "org": "Pitzhanger Manor & Gallery",
+    "url": "https://www.pitzhanger.org.uk/whatson/mini-makers-music-and-rhyme/",
+    "checked": "2026-12-18",
+    "contact": "foh@pitzhanger.org.uk",
+    "venue": "The Rickyard, Walpole Park, London W5 5BS",
+    "price": 12,
+    "cost": "One child and one adult. £1 concessions. Check family membership options.",
+    "booking": "book",
+    "expect": "Look behind Pitzhanger Pantry near the playground. Try to arrive five to ten minutes early.",
+    "tags": [
+      "family",
+      "children"
+    ],
+    "category": "music",
+    "events": [
+      {
+        "id": "ealing-rhyme-10",
+        "name": "Mini Makers music and rhyme for 6 to 24 months",
+        "start": "10:00",
+        "end": "10:40",
+        "description": "Join in with songs, dancing and instruments, ending with lullabies.",
+        "dates": [
+          "2027-01-22",
+          "2027-03-05",
+          "2027-03-19"
+        ],
+        "who": "Children aged 6 to 24 months with an adult."
+      },
+      {
+        "id": "ealing-rhyme-11",
+        "name": "Mini Makers music and rhyme for 2 to 5 years",
+        "start": "11:00",
+        "end": "11:40",
+        "description": "Join in with songs, dancing and instruments, ending with lullabies.",
+        "dates": [
+          "2027-01-22",
+          "2027-03-05",
+          "2027-03-19"
+        ],
+        "who": "Children aged 2 to 5 years with an adult."
+      }
+    ]
+  },
+  {
+    "org": "Pitzhanger Manor & Gallery",
+    "url": "https://www.pitzhanger.org.uk/whatson/february-half-term-at-pitzhanger-2027/",
+    "checked": "2026-12-18",
+    "contact": "foh@pitzhanger.org.uk",
+    "venue": "The Rickyard, Walpole Park, London W5 5BS",
+    "price": 8,
+    "cost": "£8 per adult. Under-16s free. Gallery entry is separate.",
+    "join": "Book ahead if possible. Find the Rickyard next to the playground.",
+    "who": "Families with children aged five and over. An adult must take part with up to three children.",
+    "tags": [
+      "family",
+      "children",
+      "beginner"
+    ],
+    "category": "art",
+    "events": [
+      {
+        "id": "ealing-collage-10",
+        "name": "Family collage workshop",
+        "start": "10:00",
+        "end": "12:00",
+        "description": "Make a collage together with coloured papers and pictures from old books.",
+        "dates": [
+          "2027-02-17"
+        ],
+        "expect": "Materials are provided. Wear clothes that can get messy. Take your artwork home afterwards."
+      },
+      {
+        "id": "ealing-stories-10",
+        "name": "Building Stories",
+        "start": "10:00",
+        "end": "12:00",
+        "description": "Create a miniature world together using your family memories.",
+        "dates": [
+          "2027-02-18"
+        ],
+        "expect": "Materials are provided. Wear clothes that can get messy. You can bring copies of photos or small objects with a story."
+      },
+      {
+        "id": "ealing-collage-12",
+        "name": "Family collage workshop",
+        "start": "12:30",
+        "end": "14:30",
+        "description": "Make a collage together with coloured papers and pictures from old books.",
+        "dates": [
+          "2027-02-17"
+        ],
+        "expect": "Materials are provided. Wear clothes that can get messy. Take your artwork home afterwards."
+      },
+      {
+        "id": "ealing-stories-12",
+        "name": "Building Stories",
+        "start": "12:30",
+        "end": "14:30",
+        "description": "Create a miniature world together using your family memories.",
+        "dates": [
+          "2027-02-18"
+        ],
+        "expect": "Materials are provided. Wear clothes that can get messy. You can bring copies of photos or small objects with a story."
+      }
+    ]
+  },
+  {
+    "org": "Build on Belief",
+    "url": "https://www.buildonbelief.org.uk/ealing-southall",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "ealing-bob-drop",
+        "name": "Build on Belief recovery drop-in",
+        "venue": "RISE, 1 High Street, Southall UB1 3HA",
+        "contact": "07745 740171",
+        "start": "10:00",
+        "end": "15:00",
+        "category": "peer",
+        "description": "Spend time with volunteers and others in recovery, or talk about help with drug or alcohol use.",
+        "rule": {
+          "days": [
+            1,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        "resourceId": "ealing-build-on-belief",
+        "tags": [
+          "recovery"
+        ],
+        "booking": "drop",
+        "expect": "Ask for a chat over tea. The programme includes crafts on Wednesdays, bingo on Thursdays and art on Fridays.",
+        "who": "People seeking support for themselves or someone they know."
+      }
+    ]
+  },
+  {
+    "org": "London Autism Group Charity",
+    "url": "https://www.londonautismgroupcharity.org/community-cafes",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "ealing-autism-cafe",
+        "name": "Ealing Community Café",
+        "venue": "St Andrew’s Church, Mount Park Road, London W5 2RS",
+        "start": "13:30",
+        "end": "15:30",
+        "category": "peer",
+        "description": "Meet other autistic people and carers over a hot drink.",
+        "rule": {
+          "days": [
+            6
+          ],
+          "nth": 1
+        },
+        "resourceId": "ealing-autistic-community-cafe",
+        "tags": [
+          "autism",
+          "carers",
+          "neurodivergent"
+        ],
+        "who": "Autistic people and carers. No formal diagnosis needed.",
+        "expect": "There are volunteers to talk to and an optional music therapy session.",
+        "join": "Read the community guidelines before coming. Confirm the January date with the charity before travelling.",
+        "booking": "drop",
+        "price": 0
+      }
+    ]
+  },
+  {
+    "org": "Audacity Performing Arts Academy",
+    "url": "https://www.audacityperformingartsacademy.com/ealingcommunitychoir",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "ealing-audacity-choir",
+        "name": "Ealing Community Choir",
+        "venue": "The Questors Theatre, Ealing W5 5BQ",
+        "contact": "audacityperformingartsacademy@gmail.com",
+        "start": "12:00",
+        "end": "13:30",
+        "category": "music",
+        "description": "Sing pop, rock and show tunes in a choir without auditions.",
+        "rule": {
+          "days": [
+            1
+          ]
+        },
+        "resourceId": "ealing-ealing-community-choir",
+        "price": 5,
+        "tags": [
+          "beginner",
+          "adults",
+          "wheelchair",
+          "together"
+        ],
+        "who": "Adults of all abilities. You can bring a baby or toddler.",
+        "access": "Wheelchair accessible. You can sit or move around as you sing.",
+        "expect": "Warm up, learn a song and chat over tea or coffee before singing again. Bring lunch if you like.",
+        "booking": "drop",
+        "join": "Online booking preferred. You can pay at the door and attend when you can."
+      }
+    ]
+  },
+  {
+    "org": "Southall Community Alliance",
+    "url": "https://southallcommunityalliance.com/event/community-open-day-7/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "ealing-urban-garden-dec-2026",
+        "name": "Community open day at Western Road Urban Garden",
+        "venue": "Western Road Urban Garden, entrance next to 217 Western Road, Southall UB2 5HR",
+        "start": "10:00",
+        "end": "13:00",
+        "category": "garden",
+        "description": "Get to know the community garden and help the team with planting and clearing up.",
+        "dates": [
+          "2026-12-19"
+        ],
+        "resourceId": "ealing-western-road-urban-garden",
+        "who": "New volunteers are welcome."
+      }
+    ]
+  },
+  {
+    "org": "Acton Badminton Club",
+    "url": "https://www.actonbc.co.uk/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "ealing-badminton",
+        "name": "Acton Badminton Club",
+        "venue": "Twyford Sports Centre, Uxbridge Road entrance, Acton, London W3 9PP",
+        "start": "20:00",
+        "end": "22:00",
+        "category": "move",
+        "description": "Play competitive badminton on Tuesday evenings.",
+        "rule": {
+          "days": [
+            2
+          ]
+        },
+        "resourceId": "ealing-acton-badminton",
+        "tags": [
+          "adults"
+        ],
+        "who": "Adults aged 18 or over at upper intermediate level or above.",
+        "join": "Use the club contact form before coming.",
+        "cost": "Ask about guest fees.",
+        "notes": "Use the Uxbridge Road entrance. The postcode points to Twyford Crescent."
+      }
+    ]
+  },
+  {
+    "org": "Cultivate London",
+    "url": "https://cultivatelondon.org/get-involved/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "ealing-garden-dig",
+        "name": "Gardening at DIG Hanwell",
+        "venue": "DIG Hanwell, 62 Green Lane, Hanwell, Ealing W7 2PB",
+        "contact": "communitygardens@cultivatelondon.org",
+        "start": "10:00",
+        "end": "15:00",
+        "category": "garden",
+        "description": "Work alongside other volunteers to help a community garden grow.",
+        "rule": {
+          "days": [
+            1
+          ]
+        },
+        "resourceId": "ealing-cultivate-dig-hanwell",
+        "tags": [
+          "beginner"
+        ],
+        "who": "No previous experience needed."
+      }
+    ]
+  }
+]

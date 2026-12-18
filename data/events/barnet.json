@@ -1,0 +1,792 @@
+[
+  {
+    "org": "Age UK Barnet",
+    "url": "https://www.ageuk.org.uk/barnet/activities-and-events/-activities/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "barnet-east-barnet-chair-yoga",
+        "name": "Chair yoga in East Barnet",
+        "category": "move",
+        "description": "Take a seated yoga class with time for refreshments afterwards.",
+        "venue": "East Barnet Health Centre, 149 East Barnet Road, Barnet EN4 8QZ",
+        "tags": [
+          "older"
+        ],
+        "who": "For people aged 55 and over.",
+        "contact": "07741 877 027",
+        "price": 6,
+        "booking": "book",
+        "join": "Call Age UK Barnet to reserve your place.",
+        "start": "10:30",
+        "end": "11:30",
+        "rule": {
+          "days": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "barnet-whetstone-pilates",
+        "name": "Pilates in Whetstone",
+        "category": "move",
+        "description": "Join the weekly Pilates class at Manor Drive.",
+        "venue": "Manor Drive Methodist Church, Manor Drive, Whetstone, London N20 0DZ",
+        "tags": [
+          "older"
+        ],
+        "who": "For people aged 55 and over.",
+        "contact": "07977 459 920",
+        "price": 3,
+        "start": "11:30",
+        "end": "12:30",
+        "rule": {
+          "days": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "barnet-vinyl-club",
+        "name": "Vinyl Club",
+        "category": "music",
+        "description": "Share a favourite record and hear what others have brought along.",
+        "venue": "Ann Owens Centre, Oak Lane, East Finchley, London N2 8LT",
+        "tags": [
+          "older"
+        ],
+        "who": "For people aged 55 and over.",
+        "contact": "activities@ageukbarnet.org.uk",
+        "price": 3,
+        "expect": "Bring records you enjoy. Refreshments are included.",
+        "start": "17:00",
+        "rule": {
+          "days": [
+            2
+          ]
+        }
+      },
+      {
+        "id": "barnet-edgware-coffee",
+        "name": "Edgware coffee morning",
+        "category": "social",
+        "description": "Stop at St Margaret’s for coffee and conversation.",
+        "venue": "St Margaret’s Church, 1 Station Road, Edgware HA8 7JE",
+        "tags": [
+          "older"
+        ],
+        "who": "For people aged 55 and over.",
+        "contact": "activities@ageukbarnet.org.uk",
+        "booking": "drop",
+        "start": "10:00",
+        "end": "12:00",
+        "rule": {
+          "days": [
+            3
+          ]
+        }
+      },
+      {
+        "id": "barnet-unitas-movement",
+        "name": "Strength and balance to music",
+        "category": "move",
+        "description": "Try a range of exercises to music. All levels are welcome.",
+        "venue": "UNITAS Barnet Youth Zone, 76 Montrose Avenue, Edgware HA8 0DT",
+        "tags": [
+          "older",
+          "beginner"
+        ],
+        "who": "For people aged 55 and over.",
+        "contact": "07741 877 027",
+        "price": 6,
+        "booking": "book",
+        "join": "Call Age UK Barnet to reserve your place.",
+        "start": "10:00",
+        "end": "11:00",
+        "rule": {
+          "days": [
+            3
+          ]
+        }
+      },
+      {
+        "id": "barnet-ann-owens-social",
+        "name": "Crafts and conversation",
+        "category": "art",
+        "description": "Have a go at knitting or crochet, or work on your own craft.",
+        "venue": "Ann Owens Centre, Oak Lane, East Finchley, London N2 8LT",
+        "tags": [
+          "older"
+        ],
+        "who": "For people aged 55 and over.",
+        "contact": "activities@ageukbarnet.org.uk",
+        "price": 2,
+        "booking": "drop",
+        "expect": "You can just have a cup of tea and a chat if you prefer.",
+        "start": "10:00",
+        "end": "12:00",
+        "rule": {
+          "days": [
+            3
+          ]
+        }
+      },
+      {
+        "id": "barnet-finchley-chair-yoga",
+        "name": "Chair yoga in Finchley",
+        "category": "move",
+        "description": "Join a seated yoga session with refreshments afterwards.",
+        "venue": "Finchley Memorial Hospital, Granville Road, London N12 0JE",
+        "tags": [
+          "older"
+        ],
+        "who": "For people aged 55 and over.",
+        "contact": "07741 877 027",
+        "price": 6,
+        "booking": "book",
+        "join": "Call Age UK Barnet to reserve your place.",
+        "start": "10:30",
+        "end": "11:30",
+        "rule": {
+          "days": [
+            3
+          ]
+        }
+      },
+      {
+        "id": "barnet-lane-end-coffee",
+        "name": "Lane End coffee morning",
+        "category": "social",
+        "description": "Meet people over a hot drink at this monthly social group.",
+        "venue": "Lane End Medical Centre, 2 Penshurst Gardens, Edgware HA8 9GJ",
+        "tags": [
+          "older"
+        ],
+        "who": "For people aged 55 and over.",
+        "contact": "activities@ageukbarnet.org.uk",
+        "start": "11:00",
+        "end": "12:30",
+        "rule": {
+          "days": [
+            3
+          ],
+          "nth": 3
+        }
+      },
+      {
+        "id": "barnet-kingsley-coffee",
+        "name": "Kingsley Court coffee morning",
+        "category": "social",
+        "description": "Meet people over a hot drink at this monthly social group.",
+        "venue": "Kingsley Court, Tayside Drive, Edgware HA8 8RE",
+        "tags": [
+          "older"
+        ],
+        "who": "For people aged 55 and over.",
+        "contact": "activities@ageukbarnet.org.uk",
+        "start": "10:30",
+        "end": "12:00",
+        "rule": {
+          "days": [
+            3
+          ],
+          "nth": -1
+        }
+      },
+      {
+        "id": "barnet-orchard-coffee",
+        "name": "The Orchard coffee morning",
+        "category": "social",
+        "description": "Meet people over a hot drink at this monthly social group.",
+        "venue": "The Orchard Housing Society, 1 The Orchard, Temple Fortune, London NW11 6YN",
+        "tags": [
+          "older"
+        ],
+        "who": "For people aged 55 and over.",
+        "contact": "activities@ageukbarnet.org.uk",
+        "start": "11:00",
+        "end": "12:30",
+        "rule": {
+          "days": [
+            4
+          ],
+          "nth": 2
+        }
+      },
+      {
+        "id": "barnet-whetstone-dance",
+        "name": "Bollywood dance in Whetstone",
+        "category": "move",
+        "description": "Learn Bollywood dance moves with other people over 55.",
+        "venue": "Manor Drive Methodist Church, Manor Drive, Whetstone, London N20 0DZ",
+        "tags": [
+          "older"
+        ],
+        "who": "For people aged 55 and over.",
+        "contact": "07977 459 920",
+        "cost": "Age UK lists both £3 and £4 for this class. Call to confirm the current price.",
+        "start": "11:00",
+        "end": "12:00",
+        "rule": {
+          "days": [
+            3
+          ]
+        }
+      },
+      {
+        "id": "barnet-st-johnstone",
+        "name": "Gentle seated exercise",
+        "category": "move",
+        "description": "Move at a gentle pace from a chair at St Johnstone House.",
+        "venue": "St Johnstone House, 49 Woodside Park Road, London N12 8RX",
+        "tags": [
+          "older"
+        ],
+        "who": "For over 55s. You don’t need to live at St Johnstone House.",
+        "contact": "07741 877 027",
+        "price": 6,
+        "booking": "drop",
+        "start": "11:30",
+        "end": "12:30",
+        "rule": {
+          "days": [
+            3
+          ]
+        }
+      },
+      {
+        "id": "barnet-stretch-flex",
+        "name": "Stretch and Flex in Edgware",
+        "category": "move",
+        "description": "Work on balance and flexibility while seated or standing.",
+        "venue": "John Keble Hall, Church Close, off Deans Lane, Edgware HA8 9NS",
+        "tags": [
+          "older"
+        ],
+        "who": "For people aged 55 and over.",
+        "contact": "07741 877 027",
+        "price": 6,
+        "booking": "book",
+        "join": "Call Age UK Barnet to reserve your place.",
+        "expect": "Go through the blue gate on Church Close and look for the large hall on your right.",
+        "start": "14:00",
+        "end": "15:00",
+        "rule": {
+          "days": [
+            3
+          ]
+        }
+      },
+      {
+        "id": "barnet-edgware-social",
+        "name": "Edgware Social Group",
+        "category": "social",
+        "description": "Chat with others at this Thursday group. Help with phones and laptops is sometimes available.",
+        "venue": "St Margaret’s Church, 1 Station Road, Edgware HA8 7JE",
+        "tags": [
+          "older"
+        ],
+        "who": "For people aged 55 and over.",
+        "contact": "020 8432 1415",
+        "price": 2,
+        "booking": "drop",
+        "start": "13:30",
+        "end": "15:00",
+        "rule": {
+          "days": [
+            4
+          ]
+        }
+      },
+      {
+        "id": "barnet-tarling-road-music",
+        "name": "Movement to music in East Finchley",
+        "category": "move",
+        "description": "Exercise along to music, standing or seated. All fitness levels are welcome.",
+        "venue": "Tarling Road Community Centre, Tarling Road, East Finchley, London N2 8LG",
+        "tags": [
+          "older",
+          "beginner"
+        ],
+        "who": "For people aged 55 and over.",
+        "contact": "07741 877 027",
+        "price": 6,
+        "booking": "book",
+        "join": "Call Age UK Barnet to reserve your place.",
+        "start": "11:30",
+        "end": "12:30",
+        "rule": {
+          "days": [
+            5
+          ]
+        }
+      },
+      {
+        "id": "barnet-manor-drive-yoga",
+        "name": "Seated yoga in Whetstone",
+        "category": "move",
+        "description": "Join a chair-based yoga class on Friday mornings.",
+        "venue": "Manor Drive Methodist Church, Manor Drive, Whetstone, London N20 0DZ",
+        "tags": [
+          "older"
+        ],
+        "who": "For people aged 55 and over.",
+        "contact": "07741 877 027",
+        "price": 6,
+        "booking": "book",
+        "join": "Call Age UK Barnet to reserve your place.",
+        "start": "11:30",
+        "end": "12:30",
+        "rule": {
+          "days": [
+            5
+          ]
+        }
+      },
+      {
+        "id": "barnet-lunch-club",
+        "name": "Friday Lunch Club",
+        "category": "food",
+        "description": "Share a two-course lunch with tea or coffee. A vegetarian option is available.",
+        "venue": "Ann Owens Centre, Oak Lane, East Finchley, London N2 8LT",
+        "tags": [
+          "older"
+        ],
+        "who": "For people aged 55 and over.",
+        "contact": "020 8203 5040",
+        "booking": "book",
+        "price": 10,
+        "join": "Book your meal in advance.",
+        "start": "12:45",
+        "rule": {
+          "days": [
+            5
+          ]
+        }
+      },
+      {
+        "id": "barnet-edgware-tai-chi",
+        "name": "Tai chi in Edgware",
+        "category": "move",
+        "description": "Try stretches and tai chi movements seated or standing.",
+        "venue": "John Keble Hall, Church Close, off Deans Lane, Edgware HA8 9NS",
+        "tags": [
+          "older"
+        ],
+        "who": "For people aged 55 and over.",
+        "contact": "07741 877 027",
+        "price": 6,
+        "booking": "book",
+        "join": "Call Age UK Barnet to reserve your place.",
+        "expect": "Go through the blue gate on Church Close and look for the large hall on your right.",
+        "notes": "Use the hall entrance on Church Close. Confirm the entrance with Age UK when you book.",
+        "start": "13:00",
+        "end": "14:00",
+        "rule": {
+          "days": [
+            5
+          ]
+        }
+      },
+      {
+        "id": "barnet-saturday-bridge",
+        "name": "Saturday Bridge Club",
+        "category": "games",
+        "description": "Play bridge with others who already know the game.",
+        "venue": "Wilmot Community Centre, Wilmot Close, Tarling Road, London N2 8LB",
+        "tags": [
+          "older"
+        ],
+        "who": "For over 55s with experience of bridge. The group is unsuitable for beginners.",
+        "contact": "activities@ageukbarnet.org.uk",
+        "price": 3,
+        "booking": "drop",
+        "start": "12:00",
+        "end": "14:00",
+        "rule": {
+          "days": [
+            6
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "org": "Age UK Barnet",
+    "url": "https://www.ageuk.org.uk/barnet/activities-and-events/events/",
+    "checked": "2026-12-18",
+    "who": "For people aged 55 and over.",
+    "tags": [
+      "older"
+    ],
+    "events": [
+      {
+        "id": "barnet-east-finchley-it",
+        "name": "Digital help in East Finchley",
+        "category": "skills",
+        "description": "Ask a volunteer about using your phone, tablet or laptop.",
+        "venue": "Ann Owens Centre, Oak Lane, East Finchley, London N2 8LT",
+        "contact": "020 8432 1415",
+        "price": 0,
+        "start": "14:00",
+        "end": "16:00",
+        "rule": {
+          "days": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "barnet-mahjong-feb-2027",
+        "name": "Mahjong club launch",
+        "category": "games",
+        "description": "Join the first meeting of Age UK Barnet’s new weekly mahjong club.",
+        "venue": "Middlesex University London, The Burroughs, London NW4 4BT",
+        "contact": "activities@ageukbarnet.org.uk",
+        "cost": "£3 donation.",
+        "booking": "book",
+        "join": "Email Age UK Barnet to book and check the meeting room.",
+        "start": "11:30",
+        "end": "13:00",
+        "dates": [
+          "2027-02-04"
+        ]
+      },
+      {
+        "id": "barnet-tech-practical-ai",
+        "name": "Everyday uses for AI",
+        "category": "skills",
+        "description": "Explore practical ways to use AI in everyday life.",
+        "venue": "Ann Owens Centre, Oak Lane, East Finchley, London N2 8LT",
+        "contact": "020 8432 1415",
+        "price": 0,
+        "notes": "This is the time of the support session. Ask the organiser when the talk starts.",
+        "start": "14:00",
+        "end": "16:00",
+        "dates": [
+          "2027-02-01"
+        ]
+      },
+      {
+        "id": "barnet-tech-deepfake",
+        "name": "Real, fake or AI?",
+        "category": "skills",
+        "description": "Find out about deepfakes and how AI changes what we see online.",
+        "venue": "Ann Owens Centre, Oak Lane, East Finchley, London N2 8LT",
+        "contact": "020 8432 1415",
+        "price": 0,
+        "notes": "This is the time of the support session. Ask the organiser when the talk starts.",
+        "start": "14:00",
+        "end": "16:00",
+        "dates": [
+          "2027-03-01"
+        ]
+      },
+      {
+        "id": "barnet-tech-sight-loss",
+        "name": "Tech tips for sight loss",
+        "category": "skills",
+        "description": "Explore ways to use technology when reading or seeing a screen is difficult.",
+        "venue": "Ann Owens Centre, Oak Lane, East Finchley, London N2 8LT",
+        "contact": "020 8432 1415",
+        "price": 0,
+        "notes": "This is the time of the support session. Ask the organiser when the talk starts.",
+        "start": "14:00",
+        "end": "16:00",
+        "dates": [
+          "2027-04-05"
+        ]
+      },
+      {
+        "id": "barnet-tech-courier-fraud",
+        "name": "Understanding courier fraud",
+        "category": "skills",
+        "description": "Hear about scams involving fake couriers at a community technology talk.",
+        "venue": "Ann Owens Centre, Oak Lane, East Finchley, London N2 8LT",
+        "contact": "020 8432 1415",
+        "price": 0,
+        "notes": "This is the time of the support session. Ask the organiser when the talk starts.",
+        "start": "14:00",
+        "end": "16:00",
+        "dates": [
+          "2027-05-10"
+        ]
+      },
+      {
+        "id": "barnet-tech-photo-editing",
+        "name": "Photo editing",
+        "category": "skills",
+        "description": "Learn about editing photos as part of a digital support session.",
+        "venue": "Ann Owens Centre, Oak Lane, East Finchley, London N2 8LT",
+        "contact": "020 8432 1415",
+        "price": 0,
+        "notes": "This is the time of the support session. Ask the organiser when the talk starts.",
+        "start": "14:00",
+        "end": "16:00",
+        "dates": [
+          "2027-06-07"
+        ]
+      }
+    ]
+  },
+  {
+    "org": "Age UK Barnet",
+    "url": "https://www.ageuk.org.uk/barnet/activities-and-events/computers-and-technology/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "barnet-mill-hill-it",
+        "name": "Digital help at Hartley Hall",
+        "category": "skills",
+        "description": "Get individual help with your phone, tablet or laptop.",
+        "venue": "Hartley Hall, 1 Flower Lane, Mill Hill, London NW7 2JA",
+        "tags": [
+          "older"
+        ],
+        "who": "For people aged 55 and over.",
+        "contact": "020 8432 1415",
+        "start": "10:00",
+        "end": "12:00",
+        "rule": {
+          "days": [
+            4
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "org": "Age UK Barnet",
+    "url": "https://www.ageuk.org.uk/barnet/activities-and-events/walking-groups/",
+    "checked": "2026-12-18",
+    "contact": "07741 877 027",
+    "price": 0,
+    "cost": "Donations welcome.",
+    "join": "Call Age UK Barnet to arrange your first walk.",
+    "who": "For over 55s at any fitness level.",
+    "tags": [
+      "older"
+    ],
+    "category": "walk",
+    "events": [
+      {
+        "id": "barnet-friary-walk",
+        "name": "Friary Park social walk",
+        "description": "Walk with the group around the park, with optional tea at the café afterwards.",
+        "venue": "Torrington Park entrance nearest Ashurst Road, Friary Park, North Finchley, London N12 9AJ",
+        "start": "10:00",
+        "end": "11:00",
+        "rule": {
+          "days": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "barnet-northway-walk",
+        "name": "Northway Gardens social walk",
+        "description": "Explore Northway Gardens and Lyttleton Playing Fields with a group.",
+        "venue": "Benches by the H2 bus stop, corner of Northway and Litchfield Way, London NW11",
+        "start": "10:30",
+        "end": "11:30",
+        "rule": {
+          "days": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "barnet-dollis-walk",
+        "name": "Dollis Valley Greenwalk social walk",
+        "description": "Meet below Totteridge and Whetstone station for a walk along the greenway.",
+        "venue": "Map board at Brook Farm Open Space, Totteridge Lane, London N20 9QX",
+        "start": "10:30",
+        "end": "11:30",
+        "rule": {
+          "days": [
+            2
+          ]
+        }
+      },
+      {
+        "id": "barnet-silkstream-walk",
+        "name": "Silkstream Park social walk",
+        "description": "Join the social walk around Silkstream Park and Montrose Playing Fields.",
+        "venue": "Outside UNITAS Barnet Youth Zone, 76 Montrose Avenue, Edgware HA8 0DT",
+        "booking": "book",
+        "start": "10:30",
+        "rule": {
+          "days": [
+            3
+          ]
+        }
+      },
+      {
+        "id": "barnet-stephens-walk",
+        "name": "Stephens House and Gardens social walk",
+        "description": "Take a 40 to 60 minute walk with an optional café visit afterwards.",
+        "venue": "Stephens House Café, 17 East End Road, Finchley, London N3 3QE",
+        "booking": "book",
+        "start": "10:30",
+        "end": "11:30",
+        "rule": {
+          "days": [
+            5
+          ]
+        }
+      },
+      {
+        "id": "barnet-oakhill-walk",
+        "name": "Oak Hill Park social walk",
+        "description": "Walk around the park and stay for a café stop afterwards if you like.",
+        "venue": "Oak Hill Park car park, Parkside Gardens, East Barnet EN4 8JP",
+        "booking": "book",
+        "start": "14:00",
+        "end": "15:00",
+        "rule": {
+          "days": [
+            5
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "org": "Age UK Barnet",
+    "url": "https://www.ageuk.org.uk/barnet/activities-and-events/dementia-activities/",
+    "checked": "2026-12-18",
+    "contact": "020 8203 5040",
+    "category": "peer",
+    "events": [
+      {
+        "id": "barnet-dementia-cafe",
+        "name": "Dementia café and carers group",
+        "description": "Share experiences over refreshments and find out about support nearby.",
+        "venue": "Friends Meeting House, 55 Leicester Road, New Barnet EN5 5EL",
+        "tags": [
+          "carers",
+          "together",
+          "wheelchair"
+        ],
+        "who": "People living with dementia and their carers.",
+        "expect": "Carers can come with you and can choose to join a separate group.",
+        "start": "14:00",
+        "end": "16:00",
+        "rule": {
+          "days": [
+            1
+          ],
+          "nth": 1
+        },
+        "access": "Wheelchair access, an accessible toilet and an accessible parking space."
+      },
+      {
+        "id": "barnet-candlewood-cafe",
+        "name": "Candlewood dementia café",
+        "description": "Meet a dementia adviser, take part in activities and chat over refreshments.",
+        "venue": "Candlewood House Care Home, Bentley Drive, London NW2 2TD",
+        "tags": [
+          "carers",
+          "together"
+        ],
+        "who": "Barnet residents living with dementia. You must come with a carer, partner, relative or friend.",
+        "booking": "book",
+        "expect": "Refreshments are free. Book in advance.",
+        "start": "10:30",
+        "end": "12:00",
+        "rule": {
+          "days": [
+            2
+          ],
+          "nth": -1
+        }
+      }
+    ]
+  },
+  {
+    "org": "Finchley Lido Leisure Centre",
+    "url": "https://www.ageuk.org.uk/barnet/activities-and-events/dementia-activities/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "barnet-finchley-dementia-swim",
+        "name": "Dementia-friendly swimming",
+        "category": "move",
+        "description": "Enjoy an informal swim at Finchley Lido with your carer.",
+        "venue": "Finchley Lido Leisure Centre, Great North Leisure Park, High Road, London N12 0GL",
+        "tags": [
+          "carers",
+          "together"
+        ],
+        "who": "People living with dementia and their carers.",
+        "contact": "finchley.lido@gll.org",
+        "price": 0,
+        "cost": "Carers swim free too.",
+        "start": "12:00",
+        "end": "13:00",
+        "rule": {
+          "days": [
+            4
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "org": "Alzheimer’s Society",
+    "url": "https://www.ageuk.org.uk/barnet/activities-and-events/dementia-activities/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "barnet-mill-hill-singing",
+        "name": "Singing for the Brain in Mill Hill",
+        "category": "music",
+        "description": "Sing together and try some seated movement, with refreshments.",
+        "venue": "The Eversfield Centre, 11 Eversfield Gardens, Mill Hill, London NW7 2AE",
+        "tags": [
+          "carers",
+          "together"
+        ],
+        "who": "People living with dementia and their friends, family and carers.",
+        "contact": "07522 219 363",
+        "booking": "book",
+        "start": "10:30",
+        "end": "12:30",
+        "rule": {
+          "days": [
+            4
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "org": "The Reader",
+    "url": "https://www.thereader.org.uk/get-involved/find-a-group/mill-hill-hybrid-library-online-shared-reading-group-thursdays-at-2pm/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "barnet-mill-hill-hybrid-reader",
+        "name": "Mill Hill shared reading",
+        "description": "Join the group to read stories and poetry together at the library or online.",
+        "category": "books",
+        "rule": {
+          "days": [
+            4
+          ]
+        },
+        "start": "14:00",
+        "end": "15:30",
+        "mode": "hybrid",
+        "join": "Ask The Reader how to join online or at the library.",
+        "contact": "0151 729 2200",
+        "venue": "Mill Hill Library, Hartley Avenue, London NW7 2HX",
+        "expect": "You can listen without reading aloud. There’s no advance reading to do.",
+        "tags": [
+          "observe",
+          "beginner"
+        ]
+      }
+    ]
+  }
+]

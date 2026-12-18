@@ -1,0 +1,861 @@
+[
+  {
+    "org": "Age UK Hillingdon, Harrow and Brent",
+    "url": "https://www.ageuk.org.uk/hillingdonharrowandbrent/activities-and-events/harrow-clubs-and-activities/",
+    "checked": "2026-12-18",
+    "resourceId": "harrow-ageuk",
+    "events": [
+      {
+        "id": "harrow-good-neighbour",
+        "venue": "Seva Care Café, Harrow Recreation Ground, Roxborough Road, Harrow, HA1 1PB",
+        "name": "Good Neighbour Reconnection Club",
+        "category": "social",
+        "start": "11:30",
+        "end": "13:00",
+        "rule": {
+          "days": [
+            3
+          ],
+          "nth": -1
+        },
+        "description": "Meet others at the park café for a chat and group activities.",
+        "price": 0,
+        "contact": "020 8756 4391 or community@ageukhhb.org.uk",
+        "join": "Contact the community team to join."
+      },
+      {
+        "id": "harrow-knitting-wellbeing",
+        "venue": "Harrow Carers, 376–378 Pinner Road, North Harrow, HA2 6DZ",
+        "name": "Knitting for Wellbeing Club",
+        "category": "art",
+        "start": "13:00",
+        "end": "15:00",
+        "rule": {
+          "days": [
+            1
+          ]
+        },
+        "description": "Sit and knit with other people, from first-timers to experienced knitters.",
+        "price": 0,
+        "contact": "020 8756 4391 or community@ageukhhb.org.uk",
+        "expect": "Bring your own needles and wool.",
+        "who": "Harrow residents aged 60 and over, or carers.",
+        "booking": "book",
+        "join": "Call or email to reserve a place.",
+        "tags": [
+          "beginner",
+          "carers",
+          "older"
+        ]
+      },
+      {
+        "id": "harrow-gong",
+        "venue": "Old Lyonians Sports Ground, 74 Pinner View, Harrow, HA1 4QF",
+        "name": "Sound Healing",
+        "category": "wellbeing",
+        "start": "13:45",
+        "end": "15:00",
+        "rule": {
+          "days": [
+            5
+          ],
+          "nth": 3
+        },
+        "description": "Spend time listening to the sound and vibrations of a gong.",
+        "price": 5,
+        "contact": "020 8868 5224 or wellbeing@harrowcarers.org.uk",
+        "booking": "book",
+        "tags": [
+          "beginner"
+        ],
+        "join": "Reserve a place through Harrow Carers."
+      }
+    ]
+  },
+  {
+    "org": "Harrow Libraries",
+    "url": "https://www.harrow.gov.uk/libraries/events-activities-harrow-libraries",
+    "checked": "2026-12-18",
+    "resourceId": "harrow-libraries",
+    "price": 0,
+    "events": [
+      {
+        "id": "harrow-stanmore-crafts",
+        "venue": "Stanmore Library, 8 Stanmore Hill, Stanmore, HA7 3BQ",
+        "name": "Art and Craft Club at Stanmore",
+        "category": "art",
+        "start": "13:00",
+        "end": "15:00",
+        "rule": {
+          "days": [
+            2
+          ]
+        },
+        "description": "Bring your own materials and meet other people who enjoy making things.",
+        "contact": "stanmore.library@harrowlibraries.org.uk",
+        "join": "Contact the library about booking in advance."
+      },
+      {
+        "id": "harrow-stanmore-chess",
+        "venue": "Stanmore Library, 8 Stanmore Hill, Stanmore, HA7 3BQ",
+        "name": "Community Chess Club at Stanmore",
+        "category": "games",
+        "start": "15:30",
+        "end": "17:45",
+        "rule": {
+          "days": [
+            2
+          ]
+        },
+        "description": "Play chess with people of different ages and experience levels.",
+        "contact": "stanmore.library@harrowlibraries.org.uk",
+        "who": "All ages and playing levels welcome.",
+        "tags": [
+          "beginner"
+        ]
+      },
+      {
+        "id": "harrow-greenhill-reading",
+        "venue": "Greenhill Library, Perceval Square, College Road, Harrow, HA1 1GX",
+        "name": "Greenhill Library reading group",
+        "category": "books",
+        "start": "11:00",
+        "end": "12:00",
+        "rule": {
+          "days": [
+            2
+          ],
+          "nth": 3
+        },
+        "description": "Meet other readers for a monthly group at Greenhill Library.",
+        "contact": "greenhill.library@harrowlibraries.org.uk",
+        "join": "Contact the library to check there’s space.",
+        "who": "Everyone welcome."
+      },
+      {
+        "id": "harrow-kenton-reading",
+        "venue": "Kenton Library, 135 Kenton Lane, Harrow, HA3 8UJ",
+        "name": "Kenton Library reading group",
+        "category": "books",
+        "start": "11:30",
+        "end": "12:30",
+        "rule": {
+          "days": [
+            3
+          ],
+          "nth": 2
+        },
+        "description": "Meet other readers for a monthly group at Kenton Library.",
+        "contact": "kenton.library@harrowlibraries.org.uk",
+        "join": "Contact the library to check there’s space.",
+        "who": "Everyone welcome."
+      },
+      {
+        "id": "harrow-pinner-reading1",
+        "venue": "Pinner Library, 78 Marsh Road, Pinner, HA5 5NQ",
+        "name": "Pinner Library reading group 1",
+        "category": "books",
+        "start": "11:30",
+        "end": "12:30",
+        "rule": {
+          "days": [
+            5
+          ],
+          "nth": 1
+        },
+        "description": "Meet other readers for a monthly group at Pinner Library.",
+        "contact": "pinner.library@harrowlibraries.org.uk",
+        "join": "Contact the library to check there’s space.",
+        "who": "Everyone welcome."
+      },
+      {
+        "id": "harrow-pinner-reading2",
+        "venue": "Pinner Library, 78 Marsh Road, Pinner, HA5 5NQ",
+        "name": "Pinner Library reading group 2",
+        "category": "books",
+        "start": "11:00",
+        "end": "12:00",
+        "rule": {
+          "days": [
+            5
+          ],
+          "nth": 2
+        },
+        "description": "Meet other readers for a monthly group at Pinner Library.",
+        "contact": "pinner.library@harrowlibraries.org.uk",
+        "join": "Contact the library to check there’s space.",
+        "who": "Everyone welcome."
+      },
+      {
+        "id": "harrow-pinner-reading3",
+        "venue": "Pinner Library, 78 Marsh Road, Pinner, HA5 5NQ",
+        "name": "Pinner Library reading group 3",
+        "category": "books",
+        "start": "11:30",
+        "end": "12:30",
+        "rule": {
+          "days": [
+            4
+          ],
+          "nth": 2
+        },
+        "description": "Meet other readers for a monthly group at Pinner Library.",
+        "contact": "pinner.library@harrowlibraries.org.uk",
+        "join": "Contact the library to check there’s space.",
+        "who": "Everyone welcome."
+      },
+      {
+        "id": "harrow-wealdstone-reading",
+        "venue": "Wealdstone Library, The Wealdstone Centre, 38–40 High Street, Wealdstone, HA3 7AE",
+        "name": "Wealdstone Library reading group",
+        "category": "books",
+        "start": "12:30",
+        "end": "13:30",
+        "rule": {
+          "days": [
+            2
+          ],
+          "nth": -1
+        },
+        "description": "Meet other readers for a monthly group at Wealdstone Library.",
+        "contact": "wealdstone.library@harrowlibraries.org.uk",
+        "join": "Contact the library to check there’s space.",
+        "who": "Everyone welcome."
+      }
+    ]
+  },
+  {
+    "org": "Harrow Libraries",
+    "url": "https://www.harrow.gov.uk/libraries/childrens-library-service",
+    "checked": "2026-12-18",
+    "resourceId": "harrow-libraries",
+    "tags": [
+      "family",
+      "children"
+    ],
+    "events": [
+      {
+        "id": "harrow-greenhill-rhyme-time",
+        "venue": "Greenhill Library, Perceval Square, College Road, Harrow, HA1 1GX",
+        "name": "Rhyme time at Greenhill",
+        "category": "music",
+        "start": "11:00",
+        "end": "11:30",
+        "rule": {
+          "days": [
+            3,
+            5
+          ]
+        },
+        "description": "Sing nursery rhymes, hear little stories and meet other local parents.",
+        "contact": "greenhill.library@harrowlibraries.org.uk",
+        "price": 0,
+        "who": "For children under five and their families."
+      },
+      {
+        "id": "harrow-kenton-rhyme-time",
+        "venue": "Kenton Library, 135 Kenton Lane, Harrow, HA3 8UJ",
+        "name": "Rhyme time at Kenton",
+        "category": "music",
+        "start": "11:00",
+        "end": "11:30",
+        "rule": {
+          "days": [
+            2,
+            4
+          ]
+        },
+        "description": "Sing nursery rhymes, hear little stories and meet other local parents.",
+        "contact": "kenton.library@harrowlibraries.org.uk",
+        "price": 0,
+        "who": "For children under five and their families."
+      },
+      {
+        "id": "harrow-pinner-rhyme-time",
+        "venue": "Pinner Library, 78 Marsh Road, Pinner, HA5 5NQ",
+        "name": "Rhyme time at Pinner",
+        "category": "music",
+        "start": "10:30",
+        "end": "11:00",
+        "rule": {
+          "days": [
+            2,
+            4
+          ]
+        },
+        "description": "Sing nursery rhymes, hear little stories and meet other local parents.",
+        "contact": "pinner.library@harrowlibraries.org.uk",
+        "price": 0,
+        "who": "For children under five and their families."
+      },
+      {
+        "id": "harrow-stanmore-rhyme-time",
+        "venue": "Stanmore Library, 8 Stanmore Hill, Stanmore, HA7 3BQ",
+        "name": "Rhyme time at Stanmore",
+        "category": "music",
+        "start": "11:00",
+        "end": "11:30",
+        "rule": {
+          "days": [
+            2,
+            4
+          ]
+        },
+        "description": "Sing nursery rhymes, hear little stories and meet other local parents.",
+        "contact": "stanmore.library@harrowlibraries.org.uk",
+        "price": 0,
+        "who": "For children under five and their families."
+      },
+      {
+        "id": "harrow-wealdstone-rhyme-time",
+        "venue": "Wealdstone Library, The Wealdstone Centre, 38–40 High Street, Wealdstone, HA3 7AE",
+        "name": "Rhyme time at Wealdstone",
+        "category": "music",
+        "start": "11:00",
+        "end": "11:30",
+        "rule": {
+          "days": [
+            4
+          ]
+        },
+        "description": "Sing nursery rhymes, hear little stories and meet other local parents.",
+        "contact": "wealdstone.library@harrowlibraries.org.uk",
+        "price": 0,
+        "who": "For children under five and their families."
+      },
+      {
+        "id": "harrow-greenhill-story-time",
+        "venue": "Greenhill Library, Perceval Square, College Road, Harrow, HA1 1GX",
+        "name": "Story time at Greenhill",
+        "category": "books",
+        "start": "11:00",
+        "end": "11:30",
+        "rule": {
+          "days": [
+            6
+          ]
+        },
+        "description": "Listen to children’s stories together at Greenhill Library.",
+        "contact": "greenhill.library@harrowlibraries.org.uk",
+        "who": "For children. Check the age range with the branch."
+      },
+      {
+        "id": "harrow-pinner-story-time",
+        "venue": "Pinner Library, 78 Marsh Road, Pinner, HA5 5NQ",
+        "name": "Story time at Pinner",
+        "category": "books",
+        "start": "10:15",
+        "end": "10:45",
+        "rule": {
+          "days": [
+            5
+          ]
+        },
+        "description": "Listen to children’s stories together at Pinner Library.",
+        "contact": "pinner.library@harrowlibraries.org.uk",
+        "who": "For children. Check the age range with the branch."
+      },
+      {
+        "id": "harrow-stanmore-story-time",
+        "venue": "Stanmore Library, 8 Stanmore Hill, Stanmore, HA7 3BQ",
+        "name": "Story time at Stanmore",
+        "category": "books",
+        "start": "11:00",
+        "end": "11:30",
+        "rule": {
+          "days": [
+            6
+          ]
+        },
+        "description": "Listen to children’s stories together at Stanmore Library.",
+        "contact": "stanmore.library@harrowlibraries.org.uk",
+        "who": "For children. Check the age range with the branch."
+      }
+    ]
+  },
+  {
+    "org": "Harrow Health Walks",
+    "url": "https://www.harrowrec.org.uk/news-article-health-walk",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "harrow-rec-walk",
+        "venue": "Seva Care Café, Harrow Recreation Ground, Roxborough Road, Harrow, HA1 1PB",
+        "resourceId": "harrow-health-walks",
+        "name": "Harrow Rec Walk and Talk",
+        "category": "walk",
+        "start": "10:45",
+        "end": "11:15",
+        "rule": {
+          "days": [
+            5
+          ]
+        },
+        "description": "Take an easy half-hour walk around the park, then stop at the café for a chat if you like.",
+        "price": 0,
+        "booking": "drop",
+        "contact": "info@harrowrec.org.uk",
+        "access": "The group supports wheelchair users and other disabled walkers.",
+        "who": "Open to all ages and levels of fitness.",
+        "tags": [
+          "beginner",
+          "wheelchair",
+          "disability",
+          "together"
+        ],
+        "expect": "Meet the walk leader at the café. You can bring a friend or a dog. A second leader walks at the back."
+      }
+    ]
+  },
+  {
+    "org": "Harrow Health Walks",
+    "url": "https://www.harrowrec.org.uk/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "harrow-rec-womens-walk",
+        "venue": "Seva Care Café, Harrow Recreation Ground, Roxborough Road, Harrow, HA1 1PB",
+        "resourceId": "harrow-health-walks",
+        "name": "Women’s walk at Harrow Rec",
+        "category": "walk",
+        "start": "12:55",
+        "rule": {
+          "days": [
+            3
+          ]
+        },
+        "description": "Walk at an easy pace and get to know other women in the area.",
+        "price": 0,
+        "booking": "drop",
+        "contact": "info@harrowrec.org.uk",
+        "who": "Women of all ages.",
+        "tags": [
+          "women",
+          "together"
+        ],
+        "expect": "Meet at the park café. You can bring a friend."
+      }
+    ]
+  },
+  {
+    "org": "Harrow Tai Chi for Health",
+    "url": "https://www.harrowrec.org.uk/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "harrow-rec-tai-chi",
+        "venue": "Harrow Recreation Ground, Roxborough Road, Harrow, HA1 1PB",
+        "name": "Tai chi at Harrow Rec",
+        "category": "move",
+        "start": "09:30",
+        "end": "10:30",
+        "rule": {
+          "days": [
+            5
+          ]
+        },
+        "description": "Join an outdoor group for gentle movement and mindfulness.",
+        "price": 0,
+        "booking": "drop",
+        "contact": "info@harrowrec.org.uk",
+        "expect": "Look for the group by the green canopy near the café or on the basketball court."
+      }
+    ]
+  },
+  {
+    "org": "Harrow Recreation Ground Users Association",
+    "url": "https://www.harrowrec.org.uk/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "harrow-rec-exercise",
+        "venue": "Harrow Recreation Ground, Roxborough Road, Harrow, HA1 1PB",
+        "name": "Group exercise at Harrow Rec",
+        "category": "move",
+        "start": "09:45",
+        "end": "10:45",
+        "rule": {
+          "days": [
+            2
+          ]
+        },
+        "description": "Exercise outdoors in a group and stay for a chat in the café if you like.",
+        "booking": "drop",
+        "contact": "info@harrowrec.org.uk",
+        "expect": "Look for the group on the grass near the tennis courts or at the basketball court."
+      }
+    ]
+  },
+  {
+    "org": "Harrow parkrun",
+    "url": "https://www.harrowrec.org.uk/partners",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "harrow-rec-parkrun",
+        "venue": "Harrow St Mary’s Pavilion, Harrow Recreation Ground, Roxborough Road, Harrow, HA1 1PB",
+        "resourceId": "harrow-parkrun",
+        "name": "Harrow parkrun",
+        "category": "walk",
+        "start": "09:00",
+        "rule": {
+          "days": [
+            6
+          ]
+        },
+        "description": "Walk, jog or run 5 km at your own pace. You can also volunteer.",
+        "price": 0,
+        "booking": "book",
+        "join": "Register once with parkrun for a barcode."
+      }
+    ]
+  },
+  {
+    "org": "Mind in Harrow",
+    "url": "https://www.mindinharrow.org.uk/services/mind-in-harrows-mens-group/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "harrow-mind-men",
+        "venue": "4th floor, 132–134 College Road, Harrow, HA1 1BQ",
+        "resourceId": "harrow-mind-mens-group",
+        "name": "Mind in Harrow’s men’s group",
+        "category": "peer",
+        "start": "14:00",
+        "end": "15:30",
+        "rule": {
+          "days": [
+            4
+          ]
+        },
+        "description": "Meet other men, share experiences and decide together what the group should do.",
+        "expect": "Arrive at 1.45pm, 15 minutes before the group begins.",
+        "tags": [
+          "men",
+          "mental-health"
+        ],
+        "who": "Men."
+      }
+    ]
+  },
+  {
+    "org": "Harrow Council",
+    "url": "https://www.harrow.gov.uk/conversationcafe",
+    "checked": "2026-12-18",
+    "resourceId": "harrow-conversation-cafe",
+    "access": "The council describes this venue as accessible. Translation is not provided.",
+    "expect": "Arrive at the start as spaces are limited. Bring proof of address. You can bring an English-speaking friend or relative to translate.",
+    "who": "Harrow residents only.",
+    "tags": [
+      "carers",
+      "together"
+    ],
+    "category": "community",
+    "events": [
+      {
+        "id": "harrow-conversation-cafe-2",
+        "venue": "St Peter’s Church, Sumner Road, West Harrow, HA1 4BX",
+        "name": "Conversation Café at St Peter’s Church",
+        "start": "10:00",
+        "end": "13:00",
+        "rule": {
+          "days": [
+            2
+          ],
+          "from": "2027-01-05"
+        },
+        "description": "Talk to the team about feeling isolated, caring for someone or finding activities near home.",
+        "notes": "Registration closes at noon. Free parking is available."
+      },
+      {
+        "id": "harrow-conversation-cafe-3",
+        "venue": "North Harrow Community Library, 429–433 Pinner Road, Harrow, HA1 4HN",
+        "name": "Conversation Café at North Harrow Community Library",
+        "start": "14:00",
+        "end": "16:30",
+        "rule": {
+          "days": [
+            3
+          ],
+          "from": "2027-01-05"
+        },
+        "description": "Talk to the team about feeling isolated, caring for someone or finding activities near home."
+      },
+      {
+        "id": "harrow-conversation-cafe-4",
+        "venue": "Belmont Community Hall, Kenton Lane, Harrow, HA3 8RY",
+        "name": "Conversation Café at Belmont Community Hall",
+        "start": "10:30",
+        "end": "13:00",
+        "rule": {
+          "days": [
+            4
+          ],
+          "from": "2027-01-05"
+        },
+        "description": "Talk to the team about feeling isolated, caring for someone or finding activities near home."
+      }
+    ]
+  },
+  {
+    "org": "Kerry Slack",
+    "url": "https://harrowarts.com/classes/watercolour-wednesdays/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "harrow-watercolour-wednesdays",
+        "venue": "Gainsborough, Harrow Arts Centre, 171 Uxbridge Road, Hatch End, HA5 4EA",
+        "resourceId": "harrow-arts-centre-classes",
+        "name": "Watercolour Wednesdays",
+        "category": "art",
+        "start": "19:00",
+        "end": "21:00",
+        "rule": {
+          "days": [
+            3
+          ],
+          "from": "2027-01-06",
+          "until": "2027-02-10"
+        },
+        "description": "Join a six-week evening course and try a different watercolour technique each week.",
+        "booking": "book",
+        "price": 125,
+        "cost": "For the whole course, including painting materials.",
+        "join": "Book the course through the link on the arts centre page. Check before joining partway through.",
+        "expect": "The tutor supplies sketches, so no drawing experience is needed.",
+        "tags": [
+          "beginner"
+        ],
+        "dates": [
+          "2027-01-06",
+          "2027-01-13",
+          "2027-01-20",
+          "2027-01-27",
+          "2027-02-03",
+          "2027-02-10"
+        ]
+      }
+    ]
+  },
+  {
+    "org": "Harrow Arts Centre",
+    "url": "https://harrowarts.com/classes/tai-chi/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "harrow-hac-tai-chi",
+        "venue": "Dance Studio, Harrow Arts Centre, 171 Uxbridge Road, Hatch End, HA5 4EA",
+        "resourceId": "harrow-arts-centre-classes",
+        "name": "Tai chi at Harrow Arts Centre",
+        "category": "move",
+        "start": "13:15",
+        "end": "14:30",
+        "rule": {
+          "days": [
+            1
+          ],
+          "until": "2027-04-05"
+        },
+        "description": "Practise relaxed, flowing movements with an emphasis on posture and breathing.",
+        "booking": "book",
+        "price": 12,
+        "cost": "£9 per class if you pay monthly in advance.",
+        "contact": "07961 142987",
+        "join": "Contact Christine to book.",
+        "who": "Open to all ages and abilities.",
+        "tags": [
+          "beginner"
+        ]
+      }
+    ]
+  },
+  {
+    "org": "Harrow Arts Centre",
+    "url": "https://harrowarts.com/classes/well-woman-yoga-ladies-only/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "harrow-yoga-women",
+        "venue": "Greenhill Room 1, Harrow Arts Centre, 171 Uxbridge Road, Hatch End, HA5 4EA",
+        "resourceId": "harrow-well-woman-yoga",
+        "name": "Well Woman Yoga",
+        "category": "move",
+        "start": "11:15",
+        "end": "12:45",
+        "rule": {
+          "days": [
+            3
+          ]
+        },
+        "description": "Explore yoga poses, breathing, meditation and relaxation in a women’s class.",
+        "booking": "drop",
+        "price": 16,
+        "cost": "An 11-week block costs £143.",
+        "contact": "07944 557798",
+        "join": "Contact Devyani about booking or drop-in places.",
+        "who": "Women at any level.",
+        "tags": [
+          "beginner",
+          "women"
+        ]
+      }
+    ]
+  },
+  {
+    "org": "Bambusa Pilates",
+    "url": "https://harrowarts.com/classes/chair-pilates-2/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "harrow-hac-chair-pilates",
+        "venue": "Greenhill Studio 1, Harrow Arts Centre, 171 Uxbridge Road, Hatch End, HA5 4EA",
+        "resourceId": "harrow-arts-centre-classes",
+        "name": "Chair Pilates",
+        "category": "move",
+        "start": "10:00",
+        "end": "11:00",
+        "rule": {
+          "days": [
+            4
+          ],
+          "until": "2027-01-14"
+        },
+        "description": "Try gentle seated and standing movements with a chair for support.",
+        "booking": "book",
+        "price": 13.5,
+        "cost": "£11 per class for block bookings.",
+        "contact": "07946 527772 or info@bambusapilates.com",
+        "join": "Book in advance. Contact the teacher if you’re unsure whether the class will suit you.",
+        "who": "Adults aged 18 and over, including beginners.",
+        "tags": [
+          "adults",
+          "beginner"
+        ],
+        "access": "The instructor can adapt movements for individual needs."
+      }
+    ]
+  },
+  {
+    "org": "Bambusa Pilates",
+    "url": "https://harrowarts.com/classes/mat-pilates-thursdays/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "harrow-hac-mat-pilates",
+        "venue": "Greenhill Studio 2, Harrow Arts Centre, 171 Uxbridge Road, Hatch End, HA5 4EA",
+        "resourceId": "harrow-arts-centre-classes",
+        "name": "Mat Pilates at Harrow Arts Centre",
+        "category": "move",
+        "start": "19:45",
+        "end": "20:40",
+        "rule": {
+          "days": [
+            4
+          ],
+          "until": "2027-01-14"
+        },
+        "description": "Practise controlled movements at your own pace in a mixed-level Pilates class.",
+        "booking": "book",
+        "price": 13.5,
+        "cost": "£11 per class for block bookings.",
+        "contact": "07946 527772 or info@bambusapilates.com",
+        "join": "Book in advance. Contact the teacher if you’re unsure whether the class will suit you.",
+        "who": "Adults aged 18 and over with some Pilates experience.",
+        "tags": [
+          "adults"
+        ]
+      }
+    ]
+  },
+  {
+    "org": "Refocus Collective",
+    "url": "https://harrowarts.com/classes/haf-photography-camp-lights-camera-christmas/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "harrow-refocus-christmas",
+        "venue": "Kenton Room, Harrow Arts Centre, 171 Uxbridge Road, Hatch End, HA5 4EA",
+        "resourceId": "harrow-arts-centre-classes",
+        "name": "Lights, Camera, Christmas! Photography camp",
+        "category": "art",
+        "start": "10:30",
+        "end": "14:30",
+        "dates": [
+          "2026-12-21",
+          "2026-12-22",
+          "2026-12-23"
+        ],
+        "description": "Explore nature, take winter portraits and put on a small exhibition over three days.",
+        "booking": "book",
+        "price": 0,
+        "cost": "Free for eligible families only.",
+        "who": "Ages 5 to 11. The arts centre specifies children eligible for free school meals whose families are in the target group. Confirm this before booking.",
+        "tags": [
+          "children",
+          "beginner"
+        ],
+        "contact": "07769 251339 or info@niazmalekniaphotography.com",
+        "join": "Contact Niaz or use the booking link for the three-day programme."
+      }
+    ]
+  },
+  {
+    "org": "Harrow Athletic Club",
+    "url": "https://www.harrowac.co.uk/training/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "harrow-ac-running",
+        "venue": "Bannister Stadium, Uxbridge Road, Harrow, HA3 6SW",
+        "resourceId": "harrow-athletic-club-adult",
+        "name": "Adult middle and long-distance running",
+        "category": "move",
+        "start": "18:45",
+        "end": "20:00",
+        "rule": {
+          "days": [
+            2
+          ]
+        },
+        "description": "Try interval training with a running club that welcomes people who have never run before.",
+        "price": 7.25,
+        "cost": "Adult track fee per visit. Coaching is free for two sessions, then club membership is required.",
+        "booking": "drop",
+        "tags": [
+          "adults",
+          "beginner"
+        ],
+        "who": "Adults at all levels of experience.",
+        "expect": "Take water, trainers and exercise clothes. At the registration desk ask for Dave Gordon or Mike Lepps.",
+        "contact": "info@harrowac.co.uk"
+      }
+    ]
+  },
+  {
+    "org": "Harrow Chess Club",
+    "url": "https://www.harrowchessclub.org.uk/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "harrow-chess-evenings",
+        "venue": "Harrow High School, Gayton Road, Harrow, HA1 2JG",
+        "resourceId": "harrow-chess-club",
+        "name": "Thursday chess at Harrow High School",
+        "category": "games",
+        "start": "18:00",
+        "end": "22:30",
+        "rule": {
+          "days": [
+            4
+          ]
+        },
+        "description": "Meet other chess players for an evening of games. The junior session runs from 6pm until 7.30pm.",
+        "who": "Adults and junior players.",
+        "tags": [
+          "adults",
+          "young"
+        ]
+      }
+    ]
+  }
+]
