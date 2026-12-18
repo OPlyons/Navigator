@@ -45,7 +45,7 @@ test('the mobile homepage offers a direct shortcut to What’s On',async({page})
   expect(await nav.locator('a').evaluateAll(links=>new Set(links.map(a=>a.offsetTop)).size)).toBe(1);
   await page.setViewportSize({width:390,height:844});
   await expect(nav).toBeHidden();
-  const jump=page.locator('.mobile-jumps').getByRole('link',{name:'What’s On',exact:true});
+  const jump=page.getByRole('link',{name:'I want something to do',exact:true});
   await expect(jump.locator('svg')).toBeVisible();
   await jump.click();
   await expect(page).toHaveURL(/\/whats-on\/$/);

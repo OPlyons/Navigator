@@ -47,6 +47,7 @@
   const url=pending?r.unconfirmedContact?.url:r.url,label=pending?r.unconfirmedContact?.label:'Visit website';
   if(/^https:\/\//.test(url||'')){const a=link(url,label,'button secondary');a.setAttribute('aria-label',label+' for '+r.name+' (opens in a new tab)');links.append(a);}
   if(!pending&&r.phone){const a=make('a','Call '+r.phone,'navigator-phone');a.href='tel:'+r.phone.replace(/[^+0-9]/g,'');a.setAttribute('aria-label','Call '+r.phone+' — '+r.name);links.append(a);}
+  if(!pending)window.CNWLResourceDirectory.addActivityLink(links,r);
   article.append(links);
   const details=make('details'),summary=make('summary',pending?'Previously listed details':'Joining details and source');summary.setAttribute('aria-label',summary.textContent+' for '+r.name);details.append(summary,make('p',r.description));
   const dl=make('dl');definition(dl,'Where it helps',r.coverage||dir?.name);definition(dl,'Who it is for',r.who);definition(dl,'How to make contact',r.access);definition(dl,'Costs and things to check',r.check);details.append(dl);
@@ -62,6 +63,25 @@
   $('navigator-more-button').hidden=shownMore>=last.result.more.length;
   $('navigator-more-button').textContent='Show '+Math.min(9,last.result.more.length-shownMore)+' more';
  }
+ const previous=make('button','Previous suggestions','energy-page'),next=make('button','Next suggestions','energy-page');
+ for(const b of [previous,next]){
+  b.type='button';b.hidden=true;
+  b.addEventListener('click',()=>{
+   if(!last)return;
+   showBatch(offset+(b===next?3:-3));$('navigator-result-heading').focus();
+  });
+ }
+ $('navigator-more').before(previous,next);
+ let offset=0;
+ function showBatch(start){
+  const {top,more}=last.result,short=document.documentElement.classList.contains('low-energy');
+  offset=short?Math.max(0,start):0;
+  const hits=short?[...top,...more].slice(offset,offset+3):top;
+  $('navigator-cards').replaceChildren(...hits.map(card).filter(Boolean));
+  previous.hidden=!offset;next.hidden=!short||offset+hits.length>=top.length+more.length;
+  $('navigator-more').hidden=short||!more.length;
+  if(short&&hits.length)status('Showing suggestions '+(offset+1)+' to '+(offset+hits.length)+' of '+(top.length+more.length)+'.');
+ }
  function render(){
   if(!last)return;
   last.result=core.searchDirectory(window.CNWLResourceDirectory.getSearchCatalog(),last.intent,choices(),last.query);const result=last.result;
@@ -76,7 +96,6 @@
   const prefs=$('navigator-preferences');prefs.replaceChildren();
   for(const id of last.intent.preferences)prefs.append(make('span',core.PREFERENCES[id],'navigator-preference'));
   prefs.hidden=!last.intent.preferences.length;
-  $('navigator-cards').replaceChildren(...result.top.map(card).filter(Boolean));
   const note=$('navigator-route-note');note.replaceChildren();note.hidden=true;
   if(last.intent.needs.includes('housing')||last.intent.needs.includes('supported-housing')){
    note.hidden=false;
@@ -89,10 +108,11 @@
   const missing=$('navigator-missing');missing.hidden=!result.missingNeeds.length;
   missing.textContent=result.missingNeeds.length?'No close match for '+result.missingNeeds.map(n=>core.NEEDS[n].label.toLowerCase()).join(', ')+' with these choices. Try another area or browse the directory.':'';
   const clarify=$('navigator-clarify');clarify.hidden=!!result.area||!last.intent.needs.some(n=>['housing','food','meet','sport','outdoors','arts','faith'].includes(n));
-  $('navigator-more').hidden=!result.more.length;$('navigator-more-summary').textContent='See '+result.more.length+' more '+(result.more.length===1?'match':'matches');
+  $('navigator-more-summary').textContent='See '+result.more.length+' more '+(result.more.length===1?'match':'matches');
   $('navigator-limits').textContent='Check the service’s joining details, coverage and current availability. The caller can help find information; the service decides access.'+(last.intent.preferences.includes('online')?' Online or text contact is preferred where it is recorded; check each service’s contact options.':'');
   if(result.count===1)status('One service matches your search.');
   else status(result.count?'Showing '+result.top.length+' of '+result.count+' matches.':'No close matches with these choices.');
+  showBatch(0);
  }
  async function navigate(){
   const query=search.value.trim();stop();clearResults();

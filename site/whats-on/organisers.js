@@ -15,8 +15,13 @@ group('Mind',
   'Islington Mind','Islington Mind – Outcome',
   'Mind BLMK','Mind in Bexley','Mind in Bexley Recovery College',
   'Mind in Camden','Voice Collective, Mind in Camden',
-  'Mind in Harrow','Mind in Hillingdon','Mind in Hillingdon and Hillingdon Libraries',
+  'Mind in Harrow','Mind in Hillingdon',
   'Richmond Borough Mind','West London Mind');
+// Only documented joint credits belong to multiple filters. The first
+// organiser remains the primary credit on the activity card.
+const jointCredits=new Map([
+  [key('Mind in Hillingdon and Hillingdon Libraries'),['Mind','Hillingdon Libraries']]
+]);
 group('CAAS','Centre for ADHD and Autism Support','Centre for ADHD and Autism Support (CAAS)');
 group('NHS','CNWL','CNWL Recovery and Wellbeing College','CNWL Single Point of Access',
   'NHS England','Central and North West London NHS Foundation Trust');
@@ -43,8 +48,7 @@ group('London LGBTQ+ Community Centre','Sappho Events and London LGBTQ+ Communit
 group('QPR','QPR at Brent Hub','QPR Community Trust and Everyone Active');
 group('Voluntary Action Harrow','Churches Together in North Harrow and Voluntary Action Harrow');
 
-export function organiserFor(e){
-  const name=key(e.org);
+function primary(name,org){
   const alias=aliases.get(name);
   if(alias)return alias;
   if(/^age\s?uk\b/.test(name))return 'Age UK';
@@ -52,5 +56,20 @@ export function organiserFor(e){
   if(/^foodcycle\b/.test(name))return 'FoodCycle';
   if(/(?:^| )parkrun$/.test(name))return 'parkrun';
   if(/\bnhs (?:foundation trust|trust|talking therapies)$/.test(name))return 'NHS';
-  return e.org;
+  return org;
+}
+
+export function organisersFor(e){
+  const name=key(e.org);
+  return jointCredits.get(name) || [primary(name,e.org)];
+}
+
+export function organiserFor(e){
+  return organisersFor(e)[0];
+}
+
+export function matchesOrganisation(e,selected){
+  if(!selected?.length)return true;
+  const names=e.brands || (e.org?organisersFor(e):[e.brand]);
+  return names.some(name=>selected.includes(name));
 }

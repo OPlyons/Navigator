@@ -97,6 +97,11 @@
   });
   $('after-hospital-choices').append(b);return b;
  });
+ const hospitalShortcut=document.querySelector('.start-hospital');
+ let fromHome=false;
+ hospitalShortcut.addEventListener('click',event=>{
+  if(!event.ctrlKey&&!event.metaKey&&!event.shiftKey&&!event.altKey)fromHome=true;
+ });
  function openHospitalGuide(){
   if(hospitalDialog.open)return;
   hospitalDialog.returnValue='';
@@ -106,15 +111,48 @@
  $('after-hospital-close').addEventListener('click',()=>hospitalDialog.close());
  hospitalDialog.addEventListener('keydown',event=>{if(event.key!=='Tab')return;const first=$('after-hospital-close'),last=hospitalButtons.at(-1);if(event.shiftKey&&document.activeElement===first){event.preventDefault();last.focus();}else if(!event.shiftKey&&document.activeElement===last){event.preventDefault();first.focus();}});
  hospitalDialog.addEventListener('close',()=>{
+  const trigger=fromHome?hospitalShortcut:null;
+  fromHome=false;
   if(!/^#after-hospital(?:\/|$)/.test(location.hash))return;
   history.replaceState(history.state,'','#support');
   if(hospitalDialog.returnValue==='choice'){showResults();return;}
-  const guides=guideLinks.find(link=>link.getClientRects().length);
-  (guides||$('menu-toggle')).focus();
+  (trigger||guideLinks.find(link=>link.getClientRects().length)||$('menu-toggle')).focus();
  });
  hospitalDialog.addEventListener('click',event=>{if(event.target!==hospitalDialog)return;const r=hospitalDialog.getBoundingClientRect();if(event.clientX<r.left||event.clientX>r.right||event.clientY<r.top||event.clientY>r.bottom)hospitalDialog.close();});
  window.addEventListener('hashchange',()=>{if(hospitalDialog.open)hospitalDialog.close();});
 
+ // A local route through existing directory topics. Commit nothing until the
+ // final step, so backing out leaves the current search intact.
+ const startGuide=$('start-guide'),place=$('start-area');
+ let need='';
+ function askNeed(){
+  $('start-question').textContent='What would help today?';
+  $('start-needs').hidden=false;$('start-place').hidden=true;
+ }
+ $('start-unsure').addEventListener('click',()=>{
+  askNeed();startGuide.showModal();$('start-question').focus();
+ });
+ $('start-close').addEventListener('click',()=>startGuide.close());
+ $('start-needs').addEventListener('click',event=>{
+  const choice=event.target.closest('[data-need]');
+  if(!choice)return;
+  need=choice.dataset.need;
+  $('start-needs').hidden=true;$('start-place').hidden=false;
+  $('start-question').textContent='Where would you like to look?';
+  place.replaceChildren(new Option('All areas','all'),...metadata.directories.map(d=>new Option(d.name,d.id)));
+  place.value=area.value||'all';$('start-question').focus();
+ });
+ $('start-back').addEventListener('click',()=>{
+  askNeed();$('start-needs').querySelector('[data-need="'+need+'"]').focus();
+ });
+ $('start-show').addEventListener('click',()=>{
+  startGuide.close();
+  window.CNWLNavigatorUI?.clear();clearTimeout(timer);
+  activity=need;topic.value='';audience.value='';search.value='';
+  browsingTypes=true;area.value=place.value;pendingArea=area.value;
+  areaChanged();showResults();
+ });
+ window.addEventListener('hashchange',()=>{if(startGuide.open)startGuide.close();});
  function toggleActivity(id){
   activity=id===activity?'all':id;
   // Showing all types is independent of whether the wizard may infer a borough.
@@ -148,6 +186,13 @@
  $('borough-map').addEventListener('click',event=>{const id=event.target.closest('[data-map-shape]')?.dataset.mapShape;if(id)toggleArea(id);});
  function groupFor(category){return groups.find(g=>g.categories?.includes(category))||groups[0];}
  function definition(dl,label,value){if(value)dl.append(make('dt',label),make('dd',value));}
+ function addActivityLink(links,r){
+  if(!(metadata.activityUntil?.[r.id]>Date.now()))return;
+  const a=make('a','See upcoming activities','activity-link');
+  a.href='/whats-on/#service/'+encodeURIComponent(r.id);
+  a.setAttribute('aria-label','See upcoming activities for '+r.name);
+  links.append(a);
+ }
  function resourceCard(r){
   const card=make('article',undefined,'resource-card'),heading=make('h3',r.name),dir=data.directories.find(d=>d.id===r.directoryId),badge=make('span',undefined,'resource-category-icon');badge.setAttribute('aria-hidden','true');badge.append(icon(groupFor(r.category).id));card.append(badge);
   const location=r.national?'National ('+(r.coverage||'check service area').replace(/\.$/,'')+')':dir?.name;
@@ -161,6 +206,7 @@
   const url=pending?r.unconfirmedContact?.url:r.url,label=pending?r.unconfirmedContact?.label:'Visit website';
   if(/^https?:\/\//.test(url||'')){const a=make('a',label,'website-link');a.href=url;a.target='_blank';a.rel='noopener noreferrer';a.setAttribute('aria-label',label+' for '+r.name+' (opens in a new tab)');links.append(a);}
   if(!pending&&r.phone){const a=make('a',r.phone,'phone-link');a.href='tel:'+r.phone.replace(/[^+0-9]/g,'');a.setAttribute('aria-label','Call '+r.name+' on '+r.phone);links.append(a);}
+  if(!pending)addActivityLink(links,r);
   card.append(links);
   const details=make('details'),summary=make('summary',pending?'Previously listed details':'Joining details');summary.setAttribute('aria-label',summary.textContent+' for '+r.name);details.append(summary);
   const dl=make('dl');definition(dl,'Where it helps',r.coverage);definition(dl,'Who it is for',r.who);definition(dl,'How to join or make contact',r.access);definition(dl,'Costs and things to check',r.check);details.append(dl);
@@ -235,8 +281,15 @@
   $('selected-directory-filters').replaceChildren(...choices);$('selected-directory-filters').hidden=!choices.length;
   $('clear-filters').disabled=!choices.length;
  }
- function render(){
+ const lowEnergy=()=>document.documentElement.classList.contains('low-energy');
+ let first=0;
+ const previous=make('button','Previous suggestions','button secondary');
+ previous.id='previous-resources';previous.type='button';previous.hidden=true;
+ $('more-resources').before(previous);
+ function render(keepPage=false){
   if(!data)return;
+  if(!keepPage)first=0;
+  previous.hidden=!first;
   const words=terms(),started=!!(browsingTypes||area.value||words.raw||activity!=='all'||topic.value||audience.value),dir=data.directories.find(d=>d.id===area.value),name=dir?.name||'all areas';
   syncChoices(words);selectedChoices();guidance(words,dir);$('directory-start').hidden=started;$('directory-call-note').hidden=!started;
   $('nd-directory-link').hidden=!(audience.value==='neurodivergent'||(search.value.trim()&&window.CNWLNavigatorCore.localIntent(search.value).audiences.includes('neurodivergent')));
@@ -250,24 +303,29 @@
   $('resource-results-heading').textContent=started?label:'Your local possibilities';
   if(!started){$('search-interpretation').hidden=true;filtered=[];$('resource-list').replaceChildren();$('directory-empty').hidden=true;$('more-resources').hidden=true;$('directory-print-note').hidden=true;$('resource-count').textContent='Search above, choose an area, or browse all listings.';return;}
   filtered=data.resources.filter(r=>matches(r,words)).sort((a,b)=>engine.score(b,words,b.searchIndex,area.value)-engine.score(a,words,a.searchIndex,area.value));
-  $('resource-list').replaceChildren(...filtered.slice(0,shown).map(resourceCard));
-  const count=Math.min(shown,filtered.length);
+  const short=lowEnergy(),batch=filtered.slice(first,short?first+3:shown);
+  $('resource-list').replaceChildren(...batch.map(resourceCard));
+  const count=batch.length;
   const audienceLabel=audiences.find(a=>a[0]===audience.value)?.[1];
   const national=dir&&dir.id!=='wider-support'&&withNational(words)?filtered.filter(r=>r.directoryId==='wider-support'&&r.national).length:0;
   const scope=national?(filtered.length-national)+' local in '+name+' + '+national+' national options':filtered.length+' '+(filtered.length===1?'listing':'listings')+' in '+name;
   $('resource-count').textContent=scope+(audienceLabel?' for '+audienceLabel:'')+(words.raw?' matching “'+search.value.trim()+'”':'')+'.'+(filtered.length>count?' Showing the first '+count+' listings.':'');
+  if(short && count)$('resource-count').textContent='Showing '+(first+1)+'–'+(first+count)+' of '+filtered.length+' in '+name+'.';
   $('search-interpretation').hidden=!words.needIds.length;
   $('search-interpretation').textContent=shortcut?'Support after hospital. Closest matches first.':words.needIds.length?'Showing help for '+words.needIds.map(id=>engine.labels[id].toLowerCase()).join(' and ')+'. Closest matches first.':'';
 
   $('directory-empty').hidden=!!filtered.length;$('directory-call-note').hidden=!filtered.length;
-  $('more-resources').hidden=shown>=filtered.length;$('more-resources').textContent='Show '+Math.min(12,filtered.length-shown)+' more listings';
-  $('directory-print-note').textContent='Printing includes the '+count+' '+(count===1?'listing':'listings')+' shown. Choose “Show more listings” to include more.';$('directory-print-note').hidden=!count;
+  $('more-resources').hidden=first+count>=filtered.length;
+  $('more-resources').textContent=short?'Next suggestions':'Show '+Math.min(12,filtered.length-shown)+' more listings';
+  $('directory-print-note').textContent='Printing includes the '+count+' '+(count===1?'listing':'listings')+' shown.'+(short?'':' Choose “Show more listings” to include more.');$('directory-print-note').hidden=!count;
  }
  function areaChanged(){
   if(!data)return;shown=12;
   const guidesHref=area.value?'/guides/#area-'+area.value:'/guides/';
   for(const link of guideLinks)link.setAttribute('href',guidesHref);
   const dir=data.directories.find(d=>d.id===area.value);$('area-download').replaceChildren();
+  // Carry only the public area choice into the calendar, never the query.
+  document.querySelector('.start-activities').href='/whats-on/'+(dir?'#area-'+dir.id:'');
   if(dir){const original=$('dl-'+data.areaDownloads[dir.id]);if(original){const a=original.cloneNode(true);a.removeAttribute('id');a.querySelector('span').textContent='Download the '+dir.name+' directory';const detail=make('details');detail.append(make('summary','Printable '+dir.name+' directory'),a);$('area-download').append(detail);}}
   render();
  }
@@ -288,17 +346,47 @@
    for(const r of value.resources)r.searchIndex=engine.index(r);
    data=value;area.value=pendingArea;
    topic.replaceChildren(new Option('All types',''));for(const cat of [...new Set(data.resources.map(r=>r.category))].sort())topic.append(new Option(cat,cat));
-   for(const n of [area,topic,search,audience,audienceTrigger,$('clear-filters'),$('browse-all-areas'),...activityButtons,...areaButtons])n.disabled=false;
+   for(const n of [area,topic,search,audience,audienceTrigger,$('clear-filters'),$('browse-all-areas'),$('start-show'),...activityButtons,...areaButtons])n.disabled=false;
    $('browse-all-areas').textContent='Browse all '+data.resources.length+' listings';$('directory-coverage').textContent=data.resources.length+' resources';
    areaChanged();
   }catch(error){$('resource-count').textContent='The directory could not be loaded.';$('directory-loading-error').hidden=false;console.error('Directory load failed:',error);}
   finally{$('resource-list').removeAttribute('aria-busy');loading=null;}})();return loading;
  }
+ // A link from the calendar opens just the named service. Do not inject
+ // service names into search, a request to the AI wizard or browser storage.
+ function openService(id){
+  const resource=data.resources.find(r=>r.id===id);
+  const dialog=make('dialog',undefined,'audience-dialog');
+  dialog.id='service-details';dialog.setAttribute('aria-labelledby','service-heading');
+  const header=make('div',undefined,'audience-dialog-heading');
+  const title=make('h2','Directory listing');title.id='service-heading';
+  const close=make('button','Close','pg-close');close.type='button';
+  header.append(title,close);dialog.append(header);
+  if(resource){
+   const card=resourceCard(resource);
+   card.querySelector('details').open=true;dialog.append(card);
+  }else dialog.append(make('p','This listing is no longer available. Close this window to search for support.'));
+  close.addEventListener('click',()=>dialog.close());
+  dialog.addEventListener('close',()=>{
+   dialog.remove();
+   if(location.hash==='#service/'+id){
+    history.replaceState(history.state,'','#support');
+    $('support-heading').focus();
+   }
+  });
+  $('support').append(dialog);dialog.showModal();
+ }
  async function maybeLoad(){
+  const previous=$('service-details');
+  if(previous){previous.close();previous.remove();}
   if(location.hash==='#pg-heading'){location.replace('/guides/');return;}
   if(!$('support').classList.contains('active'))return;
   await load();
   if(!data)return;
+  if(location.hash.startsWith('#service/')){
+   if(!$('service-details'))openService(location.hash.slice('#service/'.length));
+   return;
+  }
   const guide=location.hash.match(/^#(after-hospital|service-search)(?:\/([a-z-]+))?$/);
   if(guide){
    const [,destination,borough]=guide;
@@ -327,7 +415,18 @@
  $('matching-wider-support').addEventListener('click',()=>{chooseArea('wider-support');showResults();});
  $('browse-all-areas').addEventListener('click',()=>{chooseArea('all');showResults();});
  for(const button of document.querySelectorAll('[data-search-example]'))button.addEventListener('click',()=>{if(window.CNWLNavigatorUI?.active()){window.CNWLNavigatorUI.example(button.dataset.searchExample);return;}clearTimeout(timer);search.value=button.dataset.searchExample;activity='all';topic.value='';shown=12;render();showResults();});
- $('directory-retry').addEventListener('click',load);
- $('more-resources').addEventListener('click',()=>{const index=shown;shown+=12;render();const next=$('resource-list').children[index];if(next){next.tabIndex=-1;next.focus();}});
+ window.CNWLResourceDirectory.addActivityLink=addActivityLink;
+ $('directory-retry').addEventListener('click',maybeLoad);
+ previous.addEventListener('click',()=>{first=Math.max(0,first-3);render(true);showResults();});
+ $('more-resources').addEventListener('click',()=>{
+  if(lowEnergy()){first+=3;render(true);showResults();return;}
+  const index=shown;shown+=12;render();const next=$('resource-list').children[index];if(next){next.tabIndex=-1;next.focus();}
+ });
+ document.addEventListener('energychange',()=>{shown=12;render();});
+ document.querySelector('.start-search').addEventListener('click',async event=>{
+  event.preventDefault();
+  await load();
+  if(data){search.focus({preventScroll:true});$('directory-search-form').scrollIntoView({block:'center'});}
+ });
  window.addEventListener('hashchange',maybeLoad);maybeLoad();
 })();

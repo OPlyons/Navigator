@@ -70,7 +70,9 @@ export function card(e,{areas,saved,open,other,clash}){
         ${pair('Contact',e.contact)}${pair('Before you go',e.notes)}${pair('Source checked',dateText(e.checked))}
         </dl>
         ${e.status==='check'?'<p><strong>Check first.</strong> Confirm the date and time with the organiser before you go.</p>':!e.confirmed?'<p><strong>Check first.</strong> This date follows the usual timetable. The organiser hasn’t confirmed this individual session.</p>':''}
-        <div class="links">${source} ${directions} ${e.service?outside(e.service.url,e.service.name):''}</div>
+        <div class="links">${source} ${directions}
+          ${e.service?'<a href="/#service/'+encodeURIComponent(e.service.id)+'">Directory listing · '+esc(e.service.name)+'</a>':''}
+        </div>
         ${other.length?'<details class="routine"><summary>More dates · build a routine</summary>'+other.map(r=>'<div class="routine-row"><span>'+esc(dateText(r.date))+' · '+timeLabel(r)+' · '+(r.confirmed?'Published':'Check first')+'</span><div class="date-actions">'+diaryButton(r)+'<button data-save="'+r.key+'" aria-pressed="'+saved.has(r.key)+'" aria-label="'+(saved.has(r.key)?'Saved ✓':'Save')+' '+esc(r.name+' '+dateText(r.date))+'">'+(saved.has(r.key)?'Saved ✓':'Save')+'</button></div></div>').join('')+'</details>':''}
         <div class="links tools"><a href="${permalink(e)}">Link to this date</a>
           <button class="plain" data-copy="${e.key}">Copy link</button>

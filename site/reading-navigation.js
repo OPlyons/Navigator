@@ -3,6 +3,47 @@
  document.documentElement.classList.add('js');
  const $=id=>document.getElementById(id);
  const root=document.documentElement;
+ // Keep this independent of larger text, colour and picture preferences.
+ const energyKey='navigator-low-energy';
+ const panel=$('reading-options').querySelector('.reading-controls');
+ const intro=document.querySelector('#support .support-heading-actions, .events .intro .actions');
+ const energy=document.createElement('button');
+ energy.type='button';
+ energy.className='energy-toggle';
+ energy.innerHTML='<svg aria-hidden="true" viewBox="0 0 28 22" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="1" y="4" width="22" height="14" rx="2"/><path d="M26 8v6"/><path fill="currentColor" stroke="none" d="M4 7h5v8H4z"/></svg>Low energy mode<span aria-hidden="true"></span>';
+ const switches=[energy];
+ panel.insertBefore(energy,panel.querySelector('p'));
+ if(intro){
+  const shortcut=energy.cloneNode(true);
+  shortcut.id='energy-toggle';
+  if(intro.classList.contains('support-heading-actions'))intro.append(shortcut);else intro.prepend(shortcut);
+  switches.push(shortcut);
+ }
+ const hint=document.createElement('p');
+ hint.className='energy-hint';
+ hint.textContent=intro?'Three suggestions at a time. Switch off for the full view.':'Fewer choices in Find support and What’s On.';
+ if(intro)intro.closest('.support-heading,.intro').after(hint);else panel.append(hint);
+ function useEnergyMode(on){
+  const changed=on!==root.classList.contains('low-energy');
+  root.classList.toggle('low-energy',on);
+  for(const toggle of switches){
+   toggle.setAttribute('aria-pressed',String(on));
+   toggle.querySelector('span').textContent=on?'On':'';
+  }
+  hint.hidden=!on;
+  if(changed)document.dispatchEvent(new CustomEvent('energychange',{detail:{on}}));
+ }
+ function readMode(){
+  try{useEnergyMode(sessionStorage.getItem(energyKey)==='on');}
+  catch{useEnergyMode(root.classList.contains('low-energy'));}
+ }
+ readMode();
+ window.addEventListener('pageshow',event=>{if(event.persisted)readMode();});
+ for(const toggle of switches)toggle.addEventListener('click',()=>{
+  const on=!root.classList.contains('low-energy');
+  try{if(on)sessionStorage.setItem(energyKey,'on');else sessionStorage.removeItem(energyKey);}catch{}
+  useEnergyMode(on);
+ });
  const options=[
   ['larger-text','large','Larger text','Standard text size'],
   ['hide-pictures','no-pictures','Hide pictures','Show pictures'],
