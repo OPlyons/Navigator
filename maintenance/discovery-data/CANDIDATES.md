@@ -1,7 +1,7 @@
 # New resource suggestions
 
-Last saved search: 2026-12-17. 132 of 300 area/category combinations attempted.
-27 resources await publication. Search coverage is limited, not exhaustive.
+Last saved search: 2026-12-18. 138 of 300 area/category combinations attempted.
+31 resources await publication. Search coverage is limited, not exhaustive.
 
 Candidates are public-source research only. They have not been added to the public directory. Eligible additions publish automatically after the normal quality checks; uncertain cases remain flagged. Existing listing reviews have their own progress and limits.
 
@@ -372,4 +372,59 @@ Category: Culture, identity and belonging
 - Evidence: Westminster Council's current page establishes an open community venue with a clear address, hours and drop-in route, plus regular creative, cultural and social activities intended to connect local residents.
 - Limitations: The current page does not state that every activity is free or publish complete booking, age and accessibility details for each session. People should check the latest programme before attending.
 - Source: <https://www.westminster.gov.uk/leisure-libraries-and-community/community-hubs/lilestone-street-community-hub> — The current council page describes the Church Street location, regular public opening hours, drop-in access, community café, free creative sessions, social groups, cultural events, family activity and current contact route.
+
+## Richmond Adult Social Care — needs assessment — richmond-upon-thames
+Candidate: discovery-c1b054c2d59ee416eb6b. Source checked: 2026-12-18.
+Category: Physical health and care
+- What it offers: Discuss care and support needs, get information and advice, and ask for an assessment to help with day-to-day living and independence.
+- Who: Adults aged 18 or over who are ordinarily resident in Richmond upon Thames and appear to have care and support needs because of a physical or mental condition or impairment.
+- Access: Use the council's secure enquiry form or make an online self-referral to Adult Social Care.
+- Costs/checks: The assessment is free. Any ongoing care depends on assessed eligibility and may involve a financial assessment or contribution.
+- Coverage: London Borough of Richmond upon Thames.
+- Website: <https://www.richmond.gov.uk/services/adult_social_care/contact_adult_social_care>
+- Evidence: Richmond Council provides a direct public enquiry and self-referral route for adults with care and support needs. Its eligibility page confirms Richmond residence, age and needs criteria, free assessment, advice even where ongoing support is not eligible, and the later funding process.
+- Limitations: The sources do not establish what ongoing support an individual will receive or whether the council will fund it; these depend on assessment and financial circumstances.
+- Source: <https://www.richmond.gov.uk/services/adult_social_care/contact_adult_social_care> — The council page confirms information, support and guidance, a secure enquiry form and an online self-referral route.
+- Source: <https://www.richmond.gov.uk/services/adult_social_care/adult_social_care_information_and_advice/who_we_can_help/who_qualifies_for_care_and_support> — The council confirms the age, ordinary-residence and care-needs criteria, that assessment is free, and how eligibility and funding are considered.
+
+## Refuge — Richmond domestic abuse support — richmond-upon-thames
+Candidate: discovery-d2918967c2b680eead0c. Source checked: 2026-12-18.
+Category: Safety and abuse support
+- What it offers: Free, confidential and independent support and advice from an independent domestic violence adviser if you are experiencing domestic abuse.
+- Who: Anyone aged 16 or over experiencing domestic abuse who needs support through the Richmond service.
+- Access: Use the referral form linked from Richmond Council's service page, or use the service email shown there if a form is not suitable.
+- Costs/checks: Use a safe device or contact method. The service is available on weekdays; check the council page for current details before making contact.
+- Coverage: Richmond upon Thames, through Refuge's local independent domestic violence adviser service.
+- Website: <https://www.richmond.gov.uk/where_to_get_help_for_domestic_abuse>
+- Evidence: Richmond Council's updated local support page identifies Refuge as the borough's independent domestic violence adviser service, describes who it supports, and provides a public referral route.
+- Limitations: The source does not state waiting times, physical accessibility or support availability outside the published weekday service. People should use a safe contact method and check current arrangements.
+- Source: <https://www.richmond.gov.uk/where_to_get_help_for_domestic_abuse> — The current council page names Refuge's Richmond service, describes free confidential IDVA support for anyone aged 16 or over, and provides a referral form and local contact route.
+
+## Journey Recovery Hub — Twickenham crisis café — richmond-upon-thames
+Candidate: discovery-e7f0ea6687e1fc0a33f9. Source checked: 2026-12-18.
+Category: Urgent help
+- What it offers: A free, welcoming out-of-hours place to talk, feel safer and get practical support when you are in or close to a mental health crisis.
+- Who: People aged 18 or over who live in South West London and are in, or at risk of, a mental health crisis, with a focus on Richmond and Kingston.
+- Access: Drop in at the Twickenham hub without an appointment, or use the provider's self-referral form.
+- Costs/checks: The provider lists Twickenham sessions on Tuesday, Thursday and Friday evenings and Sunday afternoons. Check the current page before travelling.
+- Coverage: South West London, with the Twickenham location focused on Richmond and Kingston.
+- Website: <https://www.rbmind.org/support-for-adults/journey-recovery-hub/>
+- Evidence: The provider and the local NHS mental-health trust both describe the Journey Recovery Hub as a free out-of-hours recovery café in Twickenham with drop-in and self-referral access for people in or close to mental-health crisis.
+- Limitations: The sources do not establish accessibility adjustments, capacity at a particular session or a guaranteed same-day response to remote contact. Opening times should be checked before travelling.
+- Source: <https://www.rbmind.org/support-for-adults/journey-recovery-hub/> — The provider confirms crisis support, age and area coverage, drop-in and self-referral routes, the Twickenham location and current opening times.
+- Source: <https://swlstg.nhs.uk/urgent-help/> — The NHS urgent-help page independently lists the Richmond Journey Recovery Hub as a free walk-in recovery café, with no referral required and matching Twickenham details.
+
+## Harrow Parent Carer Forum — harrow
+Candidate: discovery-f88e610511ff53253d41. Source checked: 2026-12-18.
+Category: Carers and family
+- What it offers: Information, support, events and local coffee mornings where parent carers can connect and share their experiences with services.
+- Who: Parents and carers of children and young people from birth to age 25 with special educational needs, disabilities or health needs who live in Harrow, before or after diagnosis.
+- Access: Visit the forum website for information and events, or use the public email contact to ask about taking part.
+- Costs/checks: Event dates and places can change. Check the forum website or contact the team for current arrangements and accessibility.
+- Coverage: Families living in the London Borough of Harrow.
+- Website: <https://harrowparentforum.org/>
+- Evidence: The forum's own site and Harrow Council's Local Offer both confirm a parent-led local service for Harrow families of children and young people with SEND, including information, support, events, coffee mornings and public contact routes.
+- Limitations: The sources do not establish a full current event timetable, accessibility at every venue or whether any individual activity has a cost. Check current arrangements before attending.
+- Source: <https://harrowparentforum.org/> — The parent-led forum confirms Harrow coverage, children and young people from birth to 25, pre- and post-diagnosis inclusion, and public information and contact routes.
+- Source: <https://www.harrow.gov.uk/send-local-offer/harrow-parent-carer-forum> — Harrow's Local Offer confirms information and support, events and consultations, coffee mornings, the local SEND audience and ways to contact the forum.
 

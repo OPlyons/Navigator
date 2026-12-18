@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-12-17",
+  "updatedOn": "2026-12-18",
   "cells": {
     "[\"brent\",\"Legal advice and rights\"]": {
       "directoryId": "brent",
@@ -793,6 +793,42 @@
       "category": "Learning, work and volunteering",
       "lastAttempt": "2026-12-17",
       "outcome": "completed"
+    },
+    "[\"richmond-upon-thames\",\"Physical health and care\"]": {
+      "directoryId": "richmond-upon-thames",
+      "category": "Physical health and care",
+      "lastAttempt": "2026-12-18",
+      "outcome": "completed"
+    },
+    "[\"richmond-upon-thames\",\"Safety and abuse support\"]": {
+      "directoryId": "richmond-upon-thames",
+      "category": "Safety and abuse support",
+      "lastAttempt": "2026-12-18",
+      "outcome": "completed"
+    },
+    "[\"richmond-upon-thames\",\"Urgent help\"]": {
+      "directoryId": "richmond-upon-thames",
+      "category": "Urgent help",
+      "lastAttempt": "2026-12-18",
+      "outcome": "completed"
+    },
+    "[\"harrow\",\"Physical health and care\"]": {
+      "directoryId": "harrow",
+      "category": "Physical health and care",
+      "lastAttempt": "2026-12-18",
+      "outcome": "completed"
+    },
+    "[\"harrow\",\"Arts and creativity\"]": {
+      "directoryId": "harrow",
+      "category": "Arts and creativity",
+      "lastAttempt": "2026-12-18",
+      "outcome": "completed"
+    },
+    "[\"harrow\",\"Carers and family\"]": {
+      "directoryId": "harrow",
+      "category": "Carers and family",
+      "lastAttempt": "2026-12-18",
+      "outcome": "completed"
     }
   },
   "days": {
@@ -1140,6 +1176,22 @@
         "discovery-7a2929ac3b9c2dc2581f",
         "discovery-49c0606c7d5beafddcc3",
         "discovery-3c592764eb07f08a3666"
+      ]
+    },
+    "2026-12-18": {
+      "cells": [
+        "[\"richmond-upon-thames\",\"Physical health and care\"]",
+        "[\"richmond-upon-thames\",\"Safety and abuse support\"]",
+        "[\"richmond-upon-thames\",\"Urgent help\"]",
+        "[\"harrow\",\"Physical health and care\"]",
+        "[\"harrow\",\"Arts and creativity\"]",
+        "[\"harrow\",\"Carers and family\"]"
+      ],
+      "candidateIds": [
+        "discovery-c1b054c2d59ee416eb6b",
+        "discovery-d2918967c2b680eead0c",
+        "discovery-e7f0ea6687e1fc0a33f9",
+        "discovery-f88e610511ff53253d41"
       ]
     }
   },
@@ -5634,6 +5686,184 @@
       "publishedResourceId": "hounslow-discovered-f3980c8a94b6",
       "publishedCommit": "0abe6f1a1ee6b19a856fbd617cdf82c14d3024e5",
       "publishedOn": "2026-12-17"
+    },
+    {
+      "id": "discovery-c1b054c2d59ee416eb6b",
+      "status": "proposed",
+      "firstSeen": "2026-12-18",
+      "sourceCheckedOn": "2026-12-18",
+      "resource": {
+        "name": "Richmond Adult Social Care — needs assessment",
+        "directoryId": "richmond-upon-thames",
+        "category": "Physical health and care",
+        "description": "Discuss care and support needs, get information and advice, and ask for an assessment to help with day-to-day living and independence.",
+        "who": "Adults aged 18 or over who are ordinarily resident in Richmond upon Thames and appear to have care and support needs because of a physical or mental condition or impairment.",
+        "access": "Use the council's secure enquiry form or make an online self-referral to Adult Social Care.",
+        "check": "The assessment is free. Any ongoing care depends on assessed eligibility and may involve a financial assessment or contribution.",
+        "url": "https://www.richmond.gov.uk/services/adult_social_care/contact_adult_social_care",
+        "sourceUrl": "https://www.richmond.gov.uk/services/adult_social_care/contact_adult_social_care",
+        "sourceOwner": "London Borough of Richmond upon Thames",
+        "coverage": "London Borough of Richmond upon Thames."
+      },
+      "sources": [
+        {
+          "url": "https://www.richmond.gov.uk/services/adult_social_care/contact_adult_social_care",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "The council page confirms information, support and guidance, a secure enquiry form and an online self-referral route."
+        },
+        {
+          "url": "https://www.richmond.gov.uk/services/adult_social_care/adult_social_care_information_and_advice/who_we_can_help/who_qualifies_for_care_and_support",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "The council confirms the age, ordinary-residence and care-needs criteria, that assessment is free, and how eligibility and funding are considered."
+        }
+      ],
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "sourceUrl",
+        "sourceOwner",
+        "coverage"
+      ],
+      "evidence": "Richmond Council provides a direct public enquiry and self-referral route for adults with care and support needs. Its eligibility page confirms Richmond residence, age and needs criteria, free assessment, advice even where ongoing support is not eligible, and the later funding process.",
+      "limitations": "The sources do not establish what ongoing support an individual will receive or whether the council will fund it; these depend on assessment and financial circumstances."
+    },
+    {
+      "id": "discovery-d2918967c2b680eead0c",
+      "status": "proposed",
+      "firstSeen": "2026-12-18",
+      "sourceCheckedOn": "2026-12-18",
+      "resource": {
+        "name": "Refuge — Richmond domestic abuse support",
+        "directoryId": "richmond-upon-thames",
+        "category": "Safety and abuse support",
+        "description": "Free, confidential and independent support and advice from an independent domestic violence adviser if you are experiencing domestic abuse.",
+        "who": "Anyone aged 16 or over experiencing domestic abuse who needs support through the Richmond service.",
+        "access": "Use the referral form linked from Richmond Council's service page, or use the service email shown there if a form is not suitable.",
+        "check": "Use a safe device or contact method. The service is available on weekdays; check the council page for current details before making contact.",
+        "url": "https://www.richmond.gov.uk/where_to_get_help_for_domestic_abuse",
+        "sourceUrl": "https://www.richmond.gov.uk/where_to_get_help_for_domestic_abuse",
+        "sourceOwner": "London Borough of Richmond upon Thames / Refuge",
+        "coverage": "Richmond upon Thames, through Refuge's local independent domestic violence adviser service."
+      },
+      "sources": [
+        {
+          "url": "https://www.richmond.gov.uk/where_to_get_help_for_domestic_abuse",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "The current council page names Refuge's Richmond service, describes free confidential IDVA support for anyone aged 16 or over, and provides a referral form and local contact route."
+        }
+      ],
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "sourceUrl",
+        "sourceOwner",
+        "coverage"
+      ],
+      "evidence": "Richmond Council's updated local support page identifies Refuge as the borough's independent domestic violence adviser service, describes who it supports, and provides a public referral route.",
+      "limitations": "The source does not state waiting times, physical accessibility or support availability outside the published weekday service. People should use a safe contact method and check current arrangements."
+    },
+    {
+      "id": "discovery-e7f0ea6687e1fc0a33f9",
+      "status": "proposed",
+      "firstSeen": "2026-12-18",
+      "sourceCheckedOn": "2026-12-18",
+      "resource": {
+        "name": "Journey Recovery Hub — Twickenham crisis café",
+        "directoryId": "richmond-upon-thames",
+        "category": "Urgent help",
+        "description": "A free, welcoming out-of-hours place to talk, feel safer and get practical support when you are in or close to a mental health crisis.",
+        "who": "People aged 18 or over who live in South West London and are in, or at risk of, a mental health crisis, with a focus on Richmond and Kingston.",
+        "access": "Drop in at the Twickenham hub without an appointment, or use the provider's self-referral form.",
+        "check": "The provider lists Twickenham sessions on Tuesday, Thursday and Friday evenings and Sunday afternoons. Check the current page before travelling.",
+        "url": "https://www.rbmind.org/support-for-adults/journey-recovery-hub/",
+        "sourceUrl": "https://www.rbmind.org/support-for-adults/journey-recovery-hub/",
+        "sourceOwner": "Richmond Borough Mind / South West London and St George's Mental Health NHS Trust",
+        "coverage": "South West London, with the Twickenham location focused on Richmond and Kingston."
+      },
+      "sources": [
+        {
+          "url": "https://www.rbmind.org/support-for-adults/journey-recovery-hub/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The provider confirms crisis support, age and area coverage, drop-in and self-referral routes, the Twickenham location and current opening times."
+        },
+        {
+          "url": "https://swlstg.nhs.uk/urgent-help/",
+          "ownerType": "nhs",
+          "retrieval": "page",
+          "note": "The NHS urgent-help page independently lists the Richmond Journey Recovery Hub as a free walk-in recovery café, with no referral required and matching Twickenham details."
+        }
+      ],
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "sourceUrl",
+        "sourceOwner",
+        "coverage"
+      ],
+      "evidence": "The provider and the local NHS mental-health trust both describe the Journey Recovery Hub as a free out-of-hours recovery café in Twickenham with drop-in and self-referral access for people in or close to mental-health crisis.",
+      "limitations": "The sources do not establish accessibility adjustments, capacity at a particular session or a guaranteed same-day response to remote contact. Opening times should be checked before travelling."
+    },
+    {
+      "id": "discovery-f88e610511ff53253d41",
+      "status": "proposed",
+      "firstSeen": "2026-12-18",
+      "sourceCheckedOn": "2026-12-18",
+      "resource": {
+        "name": "Harrow Parent Carer Forum",
+        "directoryId": "harrow",
+        "category": "Carers and family",
+        "description": "Information, support, events and local coffee mornings where parent carers can connect and share their experiences with services.",
+        "who": "Parents and carers of children and young people from birth to age 25 with special educational needs, disabilities or health needs who live in Harrow, before or after diagnosis.",
+        "access": "Visit the forum website for information and events, or use the public email contact to ask about taking part.",
+        "check": "Event dates and places can change. Check the forum website or contact the team for current arrangements and accessibility.",
+        "url": "https://harrowparentforum.org/",
+        "sourceUrl": "https://harrowparentforum.org/",
+        "sourceOwner": "Harrow Parent Carer Forum / London Borough of Harrow",
+        "coverage": "Families living in the London Borough of Harrow."
+      },
+      "sources": [
+        {
+          "url": "https://harrowparentforum.org/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The parent-led forum confirms Harrow coverage, children and young people from birth to 25, pre- and post-diagnosis inclusion, and public information and contact routes."
+        },
+        {
+          "url": "https://www.harrow.gov.uk/send-local-offer/harrow-parent-carer-forum",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "Harrow's Local Offer confirms information and support, events and consultations, coffee mornings, the local SEND audience and ways to contact the forum."
+        }
+      ],
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "sourceUrl",
+        "sourceOwner",
+        "coverage"
+      ],
+      "evidence": "The forum's own site and Harrow Council's Local Offer both confirm a parent-led local service for Harrow families of children and young people with SEND, including information, support, events, coffee mornings and public contact routes.",
+      "limitations": "The sources do not establish a full current event timetable, accessibility at every venue or whether any individual activity has a cost. Check current arrangements before attending."
     }
   ]
 }
