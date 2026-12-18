@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "kind": "source_reviews",
+  "sourceDay": "2026-12-18",
+  "applied": [
+    {
+      "id": "brent-accessible-travel",
+      "checkedOn": "2026-12-18",
+      "fields": [
+        "access"
+      ],
+      "beforeFingerprint": "3dc8712f3385d15c4fc9c6dbaa4e68d3b1aef1825e8611da9b669a05132bf2b8",
+      "afterFingerprint": "a22f3754a3805a197d55a9a9d7cc4b051feb8241980705d7d26e84838d5e397a"
+    },
+    {
+      "id": "brent-active-together-finder",
+      "checkedOn": "2026-12-18",
+      "fields": [],
+      "beforeFingerprint": "a6e51bfd394bbb1ad875a9f19d9e18ae0decec8c52f2154554b70219992f2605",
+      "afterFingerprint": "a6e51bfd394bbb1ad875a9f19d9e18ae0decec8c52f2154554b70219992f2605"
+    },
+    {
+      "id": "brent-adult-care",
+      "checkedOn": "2026-12-18",
+      "fields": [
+        "access",
+        "check"
+      ],
+      "beforeFingerprint": "e2dfb4b548eaa756b8bf7fb7a11e322d2a2a5fc3abad3bd19caf2be02694526d",
+      "afterFingerprint": "49901d3570b04adb3f96f4e7ab4c0aaa0a76e96cc747ebf8006e67c9cee128e1"
+    },
+    {
+      "id": "brent-ageuk",
+      "checkedOn": "2026-12-18",
+      "fields": [],
+      "beforeFingerprint": "056d34f1f92f130a812083c7f638a8a27fca66a366c40fee4e86e889fbb64c53",
+      "afterFingerprint": "056d34f1f92f130a812083c7f638a8a27fca66a366c40fee4e86e889fbb64c53"
+    },
+    {
+      "id": "brent-allkind-befriending",
+      "checkedOn": "2026-12-18",
+      "fields": [
+        "check"
+      ],
+      "beforeFingerprint": "3729dbd8ab42922277fcf1e798f4f639cb3f18e505409daf60ca87863d342c75",
+      "afterFingerprint": "ebd7896f94a0ed5b5cb3d26b8a6123c54d5f640d4e791fc5d13fb438161f36ad"
+    },
+    {
+      "id": "brent-ashford-place",
+      "checkedOn": "2026-12-18",
+      "fields": [
+        "access"
+      ],
+      "beforeFingerprint": "275b45519f33950e55549fc3f0079c9bf46e34a1a8443612799c64c2c74c4883",
+      "afterFingerprint": "c2ac0750f202ab5ae96d16e31e137b754e1a784a6eaa9709a13d0d3fb303c71e"
+    },
+    {
+      "id": "brent-barham-community-library",
+      "checkedOn": "2026-12-18",
+      "fields": [
+        "description",
+        "check"
+      ],
+      "beforeFingerprint": "d1d90fa1603f2b2442f560c0d8a082dc939e0b29c96137b6fdea9558a0866259",
+      "afterFingerprint": "3a52c6976c190142cba183be9a6887c43c5c06826a211a724d4c5ed55c63af5b"
+    },
+    {
+      "id": "brent-barn-hill-conservation",
+      "checkedOn": "2026-12-18",
+      "fields": [
+        "access"
+      ],
+      "beforeFingerprint": "4ef60d81e37464c7bc3341817613802be9ad87480ac34cf63cffc2de40c87a7f",
+      "afterFingerprint": "b9f1407a90383a44ad6f54546ce51b387fa6dd64270aa915a43ba150811f4301"
+    }
+  ],
+  "skipped": []
+}
