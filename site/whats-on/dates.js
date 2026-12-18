@@ -45,6 +45,16 @@ export function frequency(e){
   return pattern+' '+r.days.map(n=>days[n-1]).join(', ')+(r.nth?' of the month':'')+(r.terms?' during term':'')+(r.until?' until '+dateText(r.until):'');
 }
 export const regular = e => !!(e.rule || e.dates?.length>1 || e.series);
+// Both the browser and subscribed calendars must apply the same overrides
+// and London clock rules. Booking and expiry filters belong to browsing only.
+export function session(e,d){
+  const row={...e,...e.changes?.[d],date:d,key:e.id+'@'+d,confirmed:!!e.dates?.includes(d) && !e.status};
+  row.at=row.start?instant(d,row.start):null;
+  row.finish=row.end?instant(d,row.end):null;
+  if(row.at!==null && !Number.isFinite(row.at))return null;
+  if(row.finish!==null && (!Number.isFinite(row.finish) || row.finish<=row.at))return null;
+  return row;
+}
 export function occurrences(records,now=Date.now()){
   const all=[],date=today(now);
   for(const e of records){
@@ -59,11 +69,8 @@ export function occurrences(records,now=Date.now()){
     }
     for(const d of dates){
       if(d<date || e.cancelled?.includes(d))continue;
-      const row={...e,...e.changes?.[d],date:d,key:e.id+'@'+d,confirmed:exact.has(d) && e.status!=='check'};
-      row.at=row.start?instant(d,row.start):null;
-      row.finish=row.end?instant(d,row.end):null;
-      if(row.at!==null && (!Number.isFinite(row.at) || row.at<=now))continue;
-      if(row.finish!==null && (!Number.isFinite(row.finish) || row.finish<=row.at))continue;
+      const row=session(e,d);
+      if(!row || row.at!==null && row.at<=now)continue;
       if(row.deadline && now>=Date.parse(row.deadline))continue;
       all.push(row);
     }
@@ -102,7 +109,7 @@ export function diaryLink(hold,provider){
     stz:timezone,etz:timezone,location:venue,details});
   return 'https://calendar.google.com/calendar/r/eventedit?'+params;
 }
-const clean = s => String(s).replace(/\\/g,'\\\\').replace(/\r?\n/g,'\\n').replace(/[,;]/g,'\\$&');
+const clean = s => String(s).replace(/\\/g,'\\\\').replace(/\r\n?|\n/g,'\\n').replace(/[,;]/g,'\\$&');
 function foldLine(s){
   let line='',bytes=0;
   for(const ch of s){
@@ -112,18 +119,21 @@ function foldLine(s){
   }
   return line;
 }
-export function calendarFile(rows,now=Date.now()){
+export function calendarFile(rows,now=Date.now(),feedName=''){
   const lines=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Community Navigator//Whats On//EN','CALSCALE:GREGORIAN'];
+  if(feedName)lines.push('X-WR-CALNAME:'+clean(feedName),'REFRESH-INTERVAL;VALUE=DURATION:PT1H','X-PUBLISHED-TTL:PT1H');
   for(const row of rows){
     // Weekly exports leave unknown finish times open.
     const e=row.title?row:calendarHold(row,0);
     const timed=Number.isFinite(e.at);
-    const uid=e.neutral?crypto.randomUUID():e.id+'-'+e.date+'@navigator.lxportal.space';
-    lines.push('BEGIN:VEVENT','UID:'+uid,'DTSTAMP:'+stamp(now),
-      timed?'DTSTART:'+stamp(e.at):'DTSTART;VALUE=DATE:'+e.date.replaceAll('-',''));
+    const uid=e.neutral && !feedName?crypto.randomUUID():e.id+'-'+e.date+'@navigator.lxportal.space';
+    lines.push('BEGIN:VEVENT','UID:'+uid,'DTSTAMP:'+stamp(now));
+    // One revision per static publication, including multiple edits in one day.
+    if(feedName)lines.push('SEQUENCE:'+Math.floor((now-Date.UTC(2020,0,1))/1000),'LAST-MODIFIED:'+stamp(now));
+    lines.push(timed?'DTSTART:'+stamp(e.at):'DTSTART;VALUE=DATE:'+e.date.replaceAll('-',''));
     if(timed && e.finish>e.at)lines.push('DTEND:'+stamp(e.finish));
-    lines.push('SUMMARY:'+clean(e.title),'CLASS:PRIVATE','TRANSP:'+(timed?'OPAQUE':'TRANSPARENT'),
-      'STATUS:'+(e.confirmed && timed && !e.estimate?'CONFIRMED':'TENTATIVE'));
+    lines.push('SUMMARY:'+clean(e.title),'CLASS:PRIVATE','TRANSP:'+(timed && !e.withdrawn?'OPAQUE':'TRANSPARENT'),
+      'STATUS:'+(e.isCancelled?'CANCELLED':e.confirmed && timed && !e.estimate?'CONFIRMED':'TENTATIVE'));
     if(!e.neutral)lines.push('LOCATION:'+clean(e.venue),'URL:'+e.url);
     if(e.details)lines.push('DESCRIPTION:'+clean(e.details));
     lines.push('END:VEVENT');

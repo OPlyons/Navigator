@@ -1,0 +1,82 @@
+import {esc} from './cards.js';
+import {motif} from './motifs.js';
+
+const $=id=>document.getElementById(id);
+const featured=['Mind','Age UK','FoodCycle','GoodGym','parkrun','CAAS'];
+const normalise=text=>text.toLowerCase().replace(/[’']/g,'').replace(/[^a-z0-9]+/g,' ').trim();
+const count=n=>n+(n===1?' activity':' activities');
+
+export function organisationPicker(onChange){
+  const panel=$('org-picker'),strip=$('org-featured'),list=$('org-list'),search=$('org-query');
+  const selected=new Set();
+  let draft,groups=new Map(),previous='';
+  function tile(name,selection,match=''){
+    const n=groups.get(name).ids.size;
+    const hint=match && match!==name?'<small>'+esc(match)+'</small>':'';
+    return '<button data-org="'+esc(name)+'" aria-pressed="'+selection.has(name)+'">'+motif(name)+
+      '<span>'+esc(name)+hint+'<small>'+count(n)+'</small></span></button>';
+  }
+  function update(rows){
+    // Count distinct activities across all areas, not each repeated date.
+    groups=new Map();
+    for(const e of rows){
+      if(!groups.has(e.brand))groups.set(e.brand,{ids:new Set(),names:new Set()});
+      const group=groups.get(e.brand);
+      group.ids.add(e.id);group.names.add(e.org);
+    }
+    const names=featured.filter(name=>groups.has(name));
+    const signature=names.map(name=>name+groups.get(name).ids.size).join('|');
+    if(signature!==previous){
+      strip.innerHTML=names.map(name=>tile(name,selected)).join('');
+      previous=signature;
+    }
+    for(const b of strip.children)b.setAttribute('aria-pressed',String(selected.has(b.dataset.org)));
+    $('org-browse').textContent='All organisations ('+groups.size+')';
+    $('org-clear').hidden=!selected.size;
+    $('org-clear').textContent='Clear selection ('+selected.size+')';
+  }
+  function summarise(){
+    $('org-apply').textContent=draft.size?'Show activities ('+draft.size+' selected)':'Show all activities';
+    $('org-reset').disabled=!draft.size;
+  }
+  function draw(){
+    const q=normalise(search.value);
+    const tiles=[];
+    for(const name of [...groups.keys()].sort((a,b)=>a.localeCompare(b,'en'))){
+      const alias=normalise(name).includes(q)?name:[...groups.get(name).names].find(org=>normalise(org).includes(q));
+      if(alias)tiles.push(tile(name,draft,alias));
+    }
+    list.innerHTML=tiles.join('');
+    list.scrollTop=0;
+    $('org-count').textContent=tiles.length?tiles.length+(tiles.length===1?' organisation':' organisations'):'No matches. Try a shorter name.';
+    summarise();
+  }
+  $('org-browse').addEventListener('click',()=>{
+    draft=new Set(selected);
+    search.value='';draw();panel.showModal();
+  });
+  search.addEventListener('input',draw);
+  list.addEventListener('click',event=>{
+    const b=event.target.closest('button');
+    if(!b)return;
+    const name=b.dataset.org;
+    if(!draft.delete(name))draft.add(name);
+    b.setAttribute('aria-pressed',String(draft.has(name)));
+    summarise();
+  });
+  $('org-reset').addEventListener('click',()=>{draft.clear();search.value='';draw();search.focus();});
+  $('org-close').addEventListener('click',()=>panel.close());
+  $('org-apply').addEventListener('click',()=>{
+    selected.clear();
+    for(const name of draft)selected.add(name);
+    panel.close();onChange(true);
+  });
+  $('org-clear').addEventListener('click',()=>{selected.clear();onChange(false);$('org-browse').focus();});
+  strip.addEventListener('click',event=>{
+    const b=event.target.closest('button');
+    if(!b)return;
+    if(!selected.delete(b.dataset.org))selected.add(b.dataset.org);
+    onChange(false);
+  });
+  return {selected,update};
+}

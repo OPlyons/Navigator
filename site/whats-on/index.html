@@ -38,6 +38,13 @@
     </div>
     <noscript><p>Turn on JavaScript to use the calendar. You can also <a href="/#resources">download local support directories</a>.</p></noscript>
     <div id="notice" role="status" aria-live="polite"></div>
+    <section id="organisations" aria-labelledby="org-heading">
+      <div class="row"><h2 id="org-heading">Browse by organisation</h2>
+        <div class="actions"><button id="org-clear" class="plain" hidden></button><button id="org-browse" class="plain" aria-haspopup="dialog">All organisations</button></div>
+      </div>
+      <div id="org-featured" class="org-tiles"></div>
+      <button class="plain" id="org-jump" hidden></button>
+    </section>
     <div class="workspace" id="workspace">
       <form id="filters" autocomplete="off">
         <div class="row"><h2>Find an activity</h2><button class="plain" type="reset">Clear all</button></div>
@@ -81,6 +88,15 @@
     <p class="privacy">Saved dates stay in this browser. Anyone using it can see them. You can remove them in My activities. Saving doesn’t book a place.</p>
   </main>
   <footer class="foot"><span>Made by Oscar Patton-Lyons</span><a href="/#support">Find support</a><a href="/#privacy">Your information and privacy</a><a href="/#contact">Contact and help</a><button id="print-page" class="plain">Print this page</button></footer>
+  <dialog id="org-picker" aria-labelledby="org-title">
+    <div class="row"><h2 id="org-title">All organisations</h2><button id="org-close" class="plain">Close</button></div>
+    <label for="org-query">Search by organisation or local branch</label>
+    <input id="org-query" type="search" autocomplete="off" maxlength="100" autofocus>
+    <p class="fine">Choose one or more. Local branches are grouped together. Counts include all areas and dates.</p>
+    <div id="org-count" role="status"></div>
+    <div id="org-list" class="org-tiles"></div>
+    <div class="row"><button id="org-reset" class="plain">Clear selection</button><button id="org-apply" class="accent">Show activities</button></div>
+  </dialog>
   <dialog id="diary" aria-labelledby="diary-heading" aria-describedby="diary-when diary-status">
     <div class="row"><h2 id="diary-heading">Add to calendar</h2><button class="plain" id="diary-close" autofocus>Close</button></div>
     <div class="diary-summary">
@@ -90,17 +106,46 @@
     </div>
     <p id="diary-status"></p>
     <p id="diary-notes" class="fine"></p>
-    <label id="duration-label" hidden>Finish time unknown. How long should your diary hold last?
-      <select id="duration"><option value="30">30 minutes</option><option value="60" selected>1 hour</option><option value="90">1 hour 30 minutes</option><option value="120">2 hours</option></select>
-    </label>
-    <label class="check"><input type="checkbox" id="diary-neutral">Use “Personal appointment” and hide activity details</label>
-    <div class="diary-options">
-      <button id="diary-ics" class="accent">Download calendar file (.ics)</button>
-      <button data-provider="outlook">Outlook on the web <span aria-hidden="true">↗</span></button>
-      <button data-provider="google">Google Calendar <span aria-hidden="true">↗</span></button>
+    <div class="diary-modes pair" role="group" aria-label="Choose how to add this event">
+      <button id="diary-live" aria-pressed="true" aria-controls="subscribe">Keep updated</button>
+      <button id="diary-once" aria-pressed="false" aria-controls="one-off">One-off copy</button>
     </div>
-    <p class="fine">Open the file in Outlook, Apple Calendar or another calendar app and save it. <span id="diary-web-help">Web options send the entry to the calendar you choose. Review it there and select Save.</span></p>
-    <p class="fine">A diary hold doesn’t book a place or update if the event changes.</p>
+    <label class="check"><input type="checkbox" id="diary-neutral">Use “Personal appointment” and hide activity details</label>
+    <div id="subscribe">
+      <p>Subscribe once to get time changes and cancellations when Navigator publishes them. Your calendar may take a day or more to refresh.</p>
+      <label id="scope-label">Dates to follow
+        <select id="diary-scope"><option value="date">This date only</option><option value="all">All listed dates for this activity</option></select>
+      </label>
+      <p class="fine" id="feed-duration" hidden>Where only a start time is known, the hold lasts one hour. Check the finish time with the organiser.</p>
+      <label for="feed-url">Subscription link</label>
+      <input type="url" readonly id="feed-url">
+      <div class="actions feed-actions">
+        <button class="accent" id="feed-copy">Copy link</button>
+        <a id="feed-open" rel="noreferrer">Open in Apple Calendar <span aria-hidden="true">↗</span></a>
+      </div>
+      <div id="feed-feedback" role="status"></div>
+      <details id="feed-how">
+        <summary>How to subscribe in Outlook or Google</summary>
+        <p><strong>Outlook on the web</strong> — In Calendar, select Add calendar → Subscribe from web. Paste the link, name the calendar and select Import.</p>
+        <p><strong>Google Calendar</strong> — On a computer, select + next to Other calendars → From URL. Paste the link and select Add calendar.</p>
+        <p><strong>Apple Calendar</strong> — Open the link above and confirm the subscription, or paste it into New Calendar Subscription.</p>
+        <p>Earlier one-off copies stay separate. Remove them to avoid duplicates. To stop updates, unsubscribe in your calendar app.</p>
+      </details>
+      <p class="fine">Your calendar provider can see this public link. Hiding details changes what appears in the diary. The link can still be matched to the activity.</p>
+    </div>
+    <div id="one-off" hidden>
+      <p>This copy won’t update if the event changes.</p>
+      <label id="duration-label" hidden>Finish time unknown. How long should your diary hold last?
+        <select id="duration"><option value="30">30 minutes</option><option value="60" selected>1 hour</option><option value="90">1 hour 30 minutes</option><option value="120">2 hours</option></select>
+      </label>
+      <div class="diary-options">
+        <button id="diary-ics" class="accent">Download calendar file (.ics)</button>
+        <button data-provider="outlook">Outlook on the web <span aria-hidden="true">↗</span></button>
+        <button data-provider="google">Google Calendar <span aria-hidden="true">↗</span></button>
+      </div>
+      <p class="fine">Open the file in Outlook, Apple Calendar or another calendar app and save it. <span id="diary-web-help">Web options send the entry to the calendar you choose. Review it there and select Save.</span></p>
+    </div>
+    <p class="fine">Adding an event doesn’t book a place. Check with the organiser before travelling.</p>
   </dialog>
   <dialog id="finder" aria-labelledby="find-title">
     <form method="dialog" id="guided">
@@ -114,7 +159,7 @@
       <button class="accent" value="go">Show my matches</button>
     </form>
   </dialog>
-  <dialog id="delete-plan" aria-labelledby="delete-heading"><form method="dialog"><h2 id="delete-heading">Remove all saved dates from this browser?</h2><p>Downloaded files and entries in your own calendar will stay there.</p><div class="actions"><button value="cancel">Keep my plan</button><button value="yes">Delete all dates</button></div></form></dialog>
+  <dialog id="delete-plan" aria-labelledby="delete-heading"><form method="dialog"><h2 id="delete-heading">Remove all saved dates from this browser?</h2><p>Files, diary entries and subscriptions stay in your calendar. To stop updates, unsubscribe there.</p><div class="actions"><button value="cancel">Keep my plan</button><button value="yes">Delete all dates</button></div></form></dialog>
   <!-- dialog -->
   <script type="application/json" id="catalogue"><!-- events --></script>
 </body>

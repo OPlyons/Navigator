@@ -1,5 +1,7 @@
 import {AREAS,namedLocalAreas,sensitiveInput} from './shared.js';
 import {today,add,weekday,monday,dateText,days,occurrences,soon,regular,calendarHold,diaryLink} from './dates.js';
+import {organiserFor} from './organisers.js';
+import {organisationPicker} from './picker.js';
 import {choices,fields,matches,parse,categories} from './search.js';
 import {esc,card,permalink,download,timeLabel} from './cards.js';
 
@@ -8,7 +10,9 @@ const areas={...AREAS,'wider-support':'Wider London & online'};
 window.CNWLNavigatorCore={AREAS:areas,sensitiveInput};
 import('./suggest.js');
 const records=JSON.parse($('catalogue').textContent);
-for(const e of records)e.text=[e.name,e.org,e.description,e.who,e.venue,e.expect,categories[e.category],e.notes].join(' ').toLowerCase().replace(/[’']/g,'');
+const orgs=organisationPicker(focus=>{edit();if(focus)$('heading').focus();});
+for(const e of records)e.brand=organiserFor(e);
+for(const e of records)e.text=[e.name,e.org,e.brand,e.description,e.who,e.venue,e.expect,categories[e.category],e.notes].join(' ').toLowerCase().replace(/[’']/g,'');
 const filters=$('filters'), guided=$('guided');
 const catalogue=new Map(records.map(e=>[e.id,e]));
 const views={upcoming:'Upcoming',today:'Today',tomorrow:'Tomorrow',week:'This week',weekend:'This weekend',month:'Month',regular:'Regular groups',map:'Map'};
@@ -55,7 +59,7 @@ function notice(message=''){
   $('notice').textContent=[message,!persistent?'Your browser has blocked storage. Changes only apply in this tab. Check saved activities again before leaving a shared device.':''].filter(Boolean).join(' ');
 }
 const control=name=>filters.elements.namedItem(name);
-const prefs=()=>({...Object.fromEntries(new FormData(filters)),words,areas:places});
+const prefs=()=>({...Object.fromEntries(new FormData(filters)),words,areas:places,organisations:[...orgs.selected]});
 const nextMonth=(d,n)=>{const a=new Date(d.slice(0,7)+'-01');a.setUTCMonth(a.getUTCMonth()+n);return a.toISOString().slice(0,10);};
 const between=(date,from,until)=>date>=from && date<=until;
 function removeLink(){
@@ -122,8 +126,10 @@ function chips(f){
   }
   if(words.length)out.push(['words',words.join(' ')]);
   if(places.length)out.push(['areas',places.map(a=>areas[a]).join(', ')]);
-  $('filter-count').textContent=out.length?'('+out.length+')':'';
-  return out.map(([k,v])=>'<button data-clear="'+k+'" aria-label="Remove '+esc(v)+'">'+esc(v)+' ×</button>').join('');
+  const size=out.length+orgs.selected.size;
+  $('filter-count').textContent=size?'('+size+')':'';
+  const orgChips=f.organisations.map(name=>'<button data-remove-org="'+esc(name)+'" aria-label="Remove '+esc(name)+'">'+esc(name)+' ×</button>').join('');
+  return orgChips+out.map(([k,v])=>'<button data-clear="'+k+'" aria-label="Remove '+esc(v)+'">'+esc(v)+' ×</button>').join('');
 }
 function render(){
   const now=Date.now();
@@ -163,6 +169,8 @@ function render(){
     }
   }
   $('workspace').classList.toggle('solo',mine||detail);
+  $('organisations').hidden=mine||detail;
+  if(!mine && !detail)orgs.update(future);
   filters.hidden=mine||detail;
   $('views').hidden=mine||detail;
   $('map-panel').hidden=!map;
@@ -189,6 +197,8 @@ function render(){
   $('heading').textContent=title;
   const count=new Set(rows.map(e=>e.id)).size;
   $('total').textContent=count+(count===1?' listing':' listings')+(rows.length!==count?' · '+rows.length+' sessions':'');
+  $('org-jump').hidden=!orgs.selected.size;
+  $('org-jump').textContent=(rows.length?'Show '+$('total').textContent:'No matches · check filters')+' ↓';
   const displayed=mine?rows:rows.slice(0,quantity);
   $('more').hidden=displayed.length>=rows.length;
   let previous='';
@@ -206,7 +216,7 @@ function resetFilters(){
     if(el.type==='checkbox')el.checked=false;
     else if(['INPUT','SELECT'].includes(el.tagName))el.value='';
   }
-  words=[];places=[];lastQuery={};near=false;
+  orgs.selected.clear();words=[];places=[];lastQuery={};near=false;
 }
 function edit(){
   randomKey='';picked='';quantity=12;notice();
@@ -254,6 +264,44 @@ function currentDate(key){
   refresh();render();notice('That date or its booking deadline has passed. Please choose another date.');
   $('heading').focus();
 }
+function diaryMode(live){
+  $('diary-live').setAttribute('aria-pressed',String(live));
+  $('diary-once').setAttribute('aria-pressed',String(!live));
+  $('subscribe').hidden=!live;
+  $('one-off').hidden=live;
+}
+function subscription(){
+  const e=currentDate(diary.dataset.key);
+  if(!e)return;
+  const id=$('diary-neutral').checked?e.neutralFeedId:e.feedId;
+  const seriesLink=$('diary-scope').value==='all';
+  const file=id+'-'+(seriesLink?'all':e.date)+'.ics';
+  const address=new URL('/whats-on/feeds/'+file,location.origin).href;
+  $('feed-url').value=address;
+  $('feed-open').href=address.replace(/^https?:/,'webcal:');
+  $('feed-feedback').textContent='';
+  $('feed-duration').hidden=!(seriesLink?series.get(e.id):[e]).some(r=>r.at&&!r.finish);
+}
+$('diary-live').addEventListener('click',()=>diaryMode(true));
+$('diary-once').addEventListener('click',()=>diaryMode(false));
+$('diary-neutral').addEventListener('change',subscription);
+$('diary-scope').addEventListener('change',subscription);
+$('feed-url').addEventListener('click',event=>event.target.select());
+$('feed-copy').addEventListener('click',async()=>{
+  if(!currentDate(diary.dataset.key))return;
+  const input=$('feed-url'),url=input.value;
+  try{
+    await navigator.clipboard.writeText(url);
+    if(url===input.value){
+      $('feed-feedback').textContent='Link copied. Paste it into your calendar to subscribe.';
+      $('feed-how').open=true;
+    }
+  }catch{
+    input.focus();input.select();
+    $('feed-feedback').textContent='Copy the selected link and paste it into your calendar.';
+    $('feed-how').open=true;
+  }
+});
 function openDiary(key){
   const e=currentDate(key);
   if(!e)return;
@@ -271,7 +319,12 @@ function openDiary(key){
   $('duration').value='60';
   $('diary-neutral').checked=false;
   for(const button of diary.querySelectorAll('[data-provider]'))button.hidden=!e.at;
+  $('diary-scope').value='date';
+  $('scope-label').hidden=!regular(e);
+  $('feed-how').open=false;
+  diaryMode(true);subscription();
   openDialog(diary);
+  diary.scrollTop=0;
 }
 $('diary-close').addEventListener('click',()=>diary.close());
 diary.addEventListener('click',event=>{
@@ -339,6 +392,13 @@ document.addEventListener('click',async event=>{
   }
   if(date){dateSwitch(()=>{picked=picked===date?'':date;},'[data-day="'+date+'"]');return;}
   if(save){updateSaved(save);return;}
+  if(b.dataset.removeOrg){
+    orgs.selected.delete(b.dataset.removeOrg);edit();$('heading').focus();return;
+  }
+  if(b.dataset.byOrg){
+    if(view==='detail' || view==='mine')resetFilters();
+    orgs.selected.clear();orgs.selected.add(b.dataset.byOrg);edit();$('heading').focus();return;
+  }
   if(clear){
     if(clear==='words'){words=[];$('q').value='';}
     else if(clear==='areas')places=[];
@@ -365,6 +425,7 @@ document.addEventListener('click',async event=>{
     $('resource-suggestion-description').focus();return;
   }
   switch(b.id){
+    case 'org-jump':$('heading').focus();$('heading').scrollIntoView({block:'start'});break;
     case 'guide':openDialog($('finder'));break;
     case 'mine':show(view==='mine'?'upcoming':'mine',true);break;
     case 'browse':case 'reset-view':resetFilters();show('upcoming',true);break;

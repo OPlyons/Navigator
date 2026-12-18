@@ -4,6 +4,7 @@ import {createHash} from 'node:crypto';
 import {renderMasthead} from './render-masthead.mjs';
 import {AREAS} from '../navigator/shared.mjs';
 import {categories,choices} from '../site/whats-on/search.js';
+import {buildEventFeeds} from './build-event-feeds.mjs';
 import {validDay} from '../site/whats-on/dates.js';
 
 const tags = new Set(['age','community','referral','access','comfort'].flatMap(k=>Object.keys(choices[k])));
@@ -68,7 +69,7 @@ export async function loadEvents(root){
 
 export function calendarNavigation(template){
   return template.replace('<a data-nav="guides"', '<a data-nav="whats-on" href="/whats-on/">What’s On</a><a data-nav="guides"')
-    .replace(/(<h1 id="privacy-heading"[^>]*>[^<]*<\/h1>)/,'$1<p>What’s On searches stay in this tab. If you save a date, its activity ID and date stay in this browser. Other people using it can see your plan. Use Delete all in My activities to clear it. Exported files and calendar entries are separate copies.</p>');
+    .replace(/(<h1 id="privacy-heading"[^>]*>[^<]*<\/h1>)/,'$1<p>What’s On searches stay in this tab. If you save a date, its activity ID and date stay in this browser. Other people using it can see your plan. Use Delete all in My activities to clear it. A one-off calendar entry is a separate copy. A subscription lets your calendar provider fetch a public activity link for updates. Remove subscriptions in your calendar app.</p>');
 }
 export async function buildWhatsOn({root,out,template,directory}){
   const read=p=>fs.readFile(path.join(root,p),'utf8');
@@ -80,6 +81,7 @@ export async function buildWhatsOn({root,out,template,directory}){
   }
   const folder=path.join(out,'whats-on');
   await fs.mkdir(folder,{recursive:true});
+  await buildEventFeeds(events,folder);
   const map=template.match(/<div id="area-map-panel"[\s\S]*?<\/details><\/div>/)?.[0]
     .replace('Wider support','Wider London &amp; online').replaceAll('service addresses','venue addresses')
     .replace('Check joining details and availability with the service.','Check dates and places with the organiser.');
@@ -100,7 +102,7 @@ export async function buildWhatsOn({root,out,template,directory}){
     'shared.js':await read('navigator/shared.mjs'),
     'suggest.js':await read('site/resource-suggestions.js')
   };
-  for(const file of ['app','dates','search','cards'])ui[file+'.js']=await read('site/whats-on/'+file+'.js');
+  for(const file of ['app','dates','search','cards','organisers','motifs','picker'])ui[file+'.js']=await read('site/whats-on/'+file+'.js');
   const version='ui-'+createHash('sha256').update(JSON.stringify(ui)).digest('hex').slice(0,16);
   const assetDir=path.join(folder,version);
   await fs.mkdir(assetDir,{recursive:true});
