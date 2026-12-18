@@ -18,40 +18,76 @@ Field: **access** · **Priority review**
 - Source: <https://ealing.foodbank.org.uk/get-help/extra-help-and-foodbank-vouchers/>
 - First found: 2026-12-15; last seen: 2026-12-15.
 
-### Age UK Barnet — Enabling Connections — barnet
-Field: **access**
-- Current: Call Age UK Barnet or email enablingconnections@ageukbarnet.org.uk to discuss whether it suits you.
-- Suggested: Call Age UK Barnet or email enablingconnections@ageukbarnet.org.uk to discuss whether the service suits you. You can also use the referral form on the befriending page.
-- Why: The provider lists a referral form as another way to ask about support.
-- Evidence summary: The Making a referral section offers a form alongside the phone and email routes.
-- Source: <https://www.ageuk.org.uk/barnet/our-services/befriending-94c1bc3e-a6fa-eb11-ba5e-00155d585af3/>
+### Allkind — Community Befriending — brent
+Field: **check**
+- Current: Paid support: personal budget or self-funding. Provider lists rates from £19.75/hour plus activity/travel costs. Confirm current charges.
+- Suggested: Sessions last at least two hours. You can use a personal budget or pay yourself. Allkind lists self-funded support from £19.75 per hour, plus activity and travel costs. Ask the team for the full cost before you book.
+- Why: The hourly price alone does not tell someone how long a paid visit lasts.
+- Evidence summary: Allkind states a minimum of two hours per session. It distinguishes personal budgets from self-funding and lists the starting hourly rate and additional costs.
+- Source: <https://allkind.org.uk/adult-services/community-befriending/>
 - First found: 2026-12-18; last seen: 2026-12-18.
 
-### Barnet Recovery College — barnet
+### Ashford Place — community support — brent
 Field: **access**
-- Current: Email wellbeingactivities@mindeb.org.uk yourself. Mind will ask about your goals before you enrol.
-- Suggested: You can email wellbeingactivities@mindeb.org.uk yourself or use the Hub’s self-referral form on the Recovery College page. Mind will ask about your goals before you enrol.
-- Why: The existing instructions omit the self-referral option through the Wellbeing Hub.
-- Evidence summary: The partnership page describes two routes: the Hub’s self-referral form and direct contact with Mind. It explains the assessment before enrolment.
-- Source: <https://www.barnetwellbeing.org.uk/the-recovery-college>
+- Current: Call or use Get help or Join in to discuss what you need.
+- Suggested: Call Ashford Place or use Ask us for help on its website. For housing or benefits advice, choose option 3. For befriending, ask for extension 219.
+- Why: Give people the right route through the centre’s main number.
+- Evidence summary: The centre lists option 3 for housing and benefit assistance and extension 219 for befriending.
+- Source: <https://www.ashfordplace.org.uk/get-help-or-join/general-help-advice>
 - First found: 2026-12-18; last seen: 2026-12-18.
 
-### Barnet Wellbeing Hub — barnet
-Field: **phone**
-- Current: 
-- Suggested: 03333 449 088
-- Why: Include the number the Hub provides for arranging an appointment.
-- Evidence summary: The Wellbeing Hub contact section gives this phone number alongside the listed email address.
-- Source: <https://www.barnetwellbeing.org.uk/wellbeing-hub>
+### Barham Community Library — community activities — brent
+Field: **description**
+- Current: A volunteer-run library with knitting and sewing activities.
+- Suggested: A volunteer-run library with arts and crafts, board games and a Memory Lounge for people with memory loss or dementia and their carers.
+- Why: Use activities currently listed by the library rather than relying on an older knitting timetable.
+- Evidence summary: The library lists a Memory Lounge for people with memory loss or dementia and carers, arts and crafts, and games.
+- Source: <https://barhamlibrary.tumblr.com/activities>
 - First found: 2026-12-18; last seen: 2026-12-18.
 
-### Barnet Wellbeing Hub — barnet
+### Barham Community Library — community activities — brent
+Field: **check**
+- Current: Confirm current adult groups, opening hours, booking and any charges.
+- Suggested: If you’re interested in the Sewcial knitting and sewing group, ask the library when it next meets. Check which activities are for adults, how to book and whether there’s a charge.
+- Why: The current activities page does not confirm the earlier timetable. Keep the group as an enquiry, without assuming it has stopped.
+- Evidence summary: Sewcial is missing from the library’s current list of activities, although earlier library and council information describes it.
+- Source: <https://barhamlibrary.tumblr.com/activities>
+- First found: 2026-12-18; last seen: 2026-12-18.
+
+### Barn Hill Conservation Group — brent
 Field: **access**
-- Current: Use the self-referral link on the Hub page, or email info@barnetwellbeing.org.uk to arrange a conversation.
-- Suggested: Use the self-referral link on the Hub page, phone the team or email info@barnetwellbeing.org.uk to arrange a conversation.
-- Why: The Hub also lets people book an appointment by phone.
-- Evidence summary: The Hub explicitly offers telephone and email booking as well as a self-referral link.
-- Source: <https://www.barnetwellbeing.org.uk/wellbeing-hub>
+- Current: Contact the group to find the next work party and meeting point.
+- Suggested: The group meets on Sunday mornings. Check the Sunday Project Schedule and meeting points on the Get Involved page, then confirm where to meet with the group.
+- Why: Show volunteers where to find the meeting details for each project.
+- Evidence summary: The provider welcomes new volunteers on Sunday mornings and links to its schedule and meeting points alongside its contact options.
+- Source: <https://www.barnhillconservationgroup.org/get-involved>
+- First found: 2026-12-18; last seen: 2026-12-18.
+
+### Brent — accessible travel and transport — brent
+Field: **access**
+- Current: Choose a scheme on the council page and follow its application or contact route.
+- Suggested: Choose a scheme on the council page and follow its application or booking instructions. For general advice, call Brent Adult Social Care Monday to Friday, 9am to 5pm.
+- Why: Distinguish the listed council advice line from the separate scheme booking routes.
+- Evidence summary: The travel page identifies the listed number as Adult Social Care and gives weekday adviser hours of 9am to 5pm.
+- Source: <https://www.brent.gov.uk/adult-social-care/travel-and-transport>
+- First found: 2026-12-18; last seen: 2026-12-18.
+
+### Brent Adult Social Care — brent
+Field: **access**
+- Current: Contact Adult Social Care or begin the online care needs self-assessment.
+- Suggested: Contact Brent Adult Social Care to ask for a care needs assessment. You can also complete the online self-assessment and send it to the team to discuss what might help.
+- Why: Explain how someone can request an assessment and what happens after submitting the online questionnaire.
+- Evidence summary: The council says the self-assessment report can be submitted for follow-up and describes how to request a full assessment.
+- Source: <https://www.brent.gov.uk/adult-social-care/how-to-get-adult-care-and-support>
+- First found: 2026-12-18; last seen: 2026-12-18.
+
+### Brent Adult Social Care — brent
+Field: **check**
+- Current: Ask about assessment, equipment, help at home and any costs that apply to ongoing care.
+- Suggested: The care needs assessment is free. Some ongoing care services have a charge. If you need one of these services, the council will assess your finances to work out what you may need to pay.
+- Why: Separate the cost of the assessment from any later care charges.
+- Evidence summary: Brent explicitly describes the assessment as free and says a financial assessment determines contributions for paid support.
+- Source: <https://www.brent.gov.uk/adult-social-care/care-needs-assessment>
 - First found: 2026-12-18; last seen: 2026-12-18.
 
 ### Hillingdon Citizens Advice — hillingdon
@@ -62,24 +98,6 @@ Field: **check**
 - Evidence summary: The national Uxbridge entry lists phone hours for just two days and no public drop-in. The provider contact page lists five weekdays.
 - Source: <https://www.citizensadvice.org.uk/about-us/contact-us/local-citizens-advice/0014K000009EMMuQAO/>
 - First found: 2026-12-16; last seen: 2026-12-16.
-
-### Inclusion Barnet — Touchpoint Peer Support — barnet
-Field: **phone**
-- Current: 
-- Suggested: 020 3475 1306
-- Why: The listing says to call the team for help completing the form but omitted the number.
-- Evidence summary: Touchpoint publishes this number for questions about the service or completing the form.
-- Source: <https://www.inclusionbarnet.org.uk/touchpoint-support/>
-- First found: 2026-12-18; last seen: 2026-12-18.
-
-### Meridian Wellbeing — Chinese Wellbeing Club — barnet
-Field: **phone**
-- Current: 
-- Suggested: 020 7613 1008
-- Why: Provide the organisation’s telephone contact for questions about the club.
-- Evidence summary: The programme page lists this as Meridian Wellbeing’s general telephone number. It is not presented as a dedicated club line.
-- Source: <https://www.meridianwellbeing.com/chinese-wellbeing-services>
-- First found: 2026-12-18; last seen: 2026-12-18.
 
 ### New Horizon Youth Centre — camden
 Field: **check**
@@ -107,24 +125,6 @@ Field: **check**
 - Evidence summary: The centre page lists crisis support for people sleeping rough or homeless from 8am to 10.30am on Christmas and New Year bank holidays without specifying a year. Do not assume these times apply this winter.
 - Source: <https://www.unitymk.org/ups-welfare-centre>
 - First found: 2026-12-14; last seen: 2026-12-14.
-
-### Volunteering Barnet — find a volunteer role — barnet
-Field: **phone**
-- Current: 
-- Suggested: 0300 365 9960
-- Why: The listing tells people to contact the team but has no telephone number.
-- Evidence summary: Volunteering Barnet lists this number under Call on its contact page.
-- Source: <https://volunteeringbarnet.org.uk/contact-us/>
-- First found: 2026-12-18; last seen: 2026-12-18.
-
-### Volunteering Barnet — find a volunteer role — barnet
-Field: **access**
-- Current: Register free on the opportunity database, then search by postcode and apply for suitable roles. Contact Volunteering Barnet if you need help.
-- Suggested: Register free with your email address, then search by postcode and apply for roles. For help, call Volunteering Barnet on weekdays from 10am to 4pm. You can also check its calendar for drop-ins.
-- Why: People who need help registering can use the team’s weekday phone service.
-- Evidence summary: The provider gives 10am to 4pm weekday phone hours and one-to-one support. The linked role finder confirms registration and the drop-in calendar.
-- Source: <https://volunteeringbarnet.org.uk/contact-us/>
-- First found: 2026-12-18; last seen: 2026-12-18.
 
 
 ## Could not verify

@@ -2880,15 +2880,60 @@
         }
       ],
       "sourceUrls": [
-        "https://sharonworthcoaching.com/"
+        "https://sharonworthcoaching.com/",
+        "https://sharonworthcoaching.com/work-with-me-2/"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-18",
+      "nextEligibleCheck": "2027-01-08",
+      "dueOn": "2027-01-15",
+      "lastAttempt": "2026-12-18",
+      "lastOutcome": "source_confirmed",
+      "evidence": "The provider offers private online coaching for women exploring ADHD or autism. No diagnosis is needed. The introductory call is free for 30 minutes; the pricing page lists a single 60-minute session at £95. No funded place assumed.",
+      "attempts": [
+        {
+          "day": "2026-12-18",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://sharonworthcoaching.com/",
+            "https://sharonworthcoaching.com/work-with-me-2/"
+          ],
+          "evidence": "The provider offers private online coaching for women exploring ADHD or autism. No diagnosis is needed. The introductory call is free for 30 minutes; the pricing page lists a single 60-minute session at £95. No funded place assumed.",
+          "findings": [
+            {
+              "field": "description",
+              "currentValue": "Private coaching for women exploring ADHD or autism in adulthood, including around menopause.",
+              "proposedValue": "Private online coaching for women exploring ADHD or autism, including around menopause. You don’t need a diagnosis. A 30-minute introductory call is free. The provider lists a single hour of coaching at £95.",
+              "sourceUrls": [
+                "https://sharonworthcoaching.com/",
+                "https://sharonworthcoaching.com/work-with-me-2/"
+              ]
+            },
+            {
+              "field": "links",
+              "currentValue": [
+                {
+                  "label": "ADHD & Neurodiversity Coach for Women",
+                  "url": "https://sharonworthcoaching.com/"
+                }
+              ],
+              "proposedValue": [
+                {
+                  "label": "ADHD & Neurodiversity Coach for Women",
+                  "url": "https://sharonworthcoaching.com/"
+                },
+                {
+                  "label": "Coaching options and prices",
+                  "url": "https://sharonworthcoaching.com/work-with-me-2/"
+                }
+              ],
+              "sourceUrls": [
+                "https://sharonworthcoaching.com/",
+                "https://sharonworthcoaching.com/work-with-me-2/"
+              ]
+            }
+          ]
+        }
+      ]
     },
     "A5chALkr": {
       "title": "Read Easy",
@@ -2902,15 +2947,64 @@
         }
       ],
       "sourceUrls": [
-        "https://readeasy.org.uk/"
+        "https://readeasy.org.uk/",
+        "https://readeasy.org.uk/learn-to-read/",
+        "https://readeasy.org.uk/find-nearest-group/"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-18",
+      "nextEligibleCheck": "2027-01-08",
+      "dueOn": "2027-01-15",
+      "lastAttempt": "2026-12-18",
+      "lastOutcome": "source_confirmed",
+      "evidence": "Read Easy confirms free, confidential one-to-one coaching for adults who struggle with reading or lack confidence. Its group finder accepts a town or full postcode. Local availability is not confirmed.",
+      "attempts": [
+        {
+          "day": "2026-12-18",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://readeasy.org.uk/",
+            "https://readeasy.org.uk/learn-to-read/",
+            "https://readeasy.org.uk/find-nearest-group/"
+          ],
+          "evidence": "Read Easy confirms free, confidential one-to-one coaching for adults who struggle with reading or lack confidence. Its group finder accepts a town or full postcode. Local availability is not confirmed.",
+          "findings": [
+            {
+              "field": "description",
+              "currentValue": "Explore one-to-one reading support for adults and find out whether there is a group nearby.",
+              "proposedValue": "Read Easy offers free, confidential one-to-one coaching for adults who find reading difficult or want more confidence. Search by town or full postcode to find your nearest group.",
+              "sourceUrls": [
+                "https://readeasy.org.uk/",
+                "https://readeasy.org.uk/learn-to-read/",
+                "https://readeasy.org.uk/find-nearest-group/"
+              ]
+            },
+            {
+              "field": "links",
+              "currentValue": [
+                {
+                  "label": "Read Easy",
+                  "url": "https://readeasy.org.uk/"
+                }
+              ],
+              "proposedValue": [
+                {
+                  "label": "Read Easy",
+                  "url": "https://readeasy.org.uk/"
+                },
+                {
+                  "label": "Find a local Read Easy group",
+                  "url": "https://readeasy.org.uk/find-nearest-group/"
+                }
+              ],
+              "sourceUrls": [
+                "https://readeasy.org.uk/",
+                "https://readeasy.org.uk/learn-to-read/",
+                "https://readeasy.org.uk/find-nearest-group/"
+              ]
+            }
+          ]
+        }
+      ]
     },
     "AB3FM5UC": {
       "title": "Autism and Asperger Syndrome in Adults",
@@ -5988,15 +6082,60 @@
         }
       ],
       "sourceUrls": [
-        "https://www.autisticinclusivemeets.org/"
+        "https://www.autisticinclusivemeets.org/",
+        "https://www.autisticinclusivemeets.org/meet-ups"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-18",
+      "nextEligibleCheck": "2027-01-08",
+      "dueOn": "2027-01-15",
+      "lastAttempt": "2026-12-18",
+      "lastOutcome": "source_confirmed",
+      "evidence": "Autistic Inclusive Meets describes its autistic-led work with autistic people and families. The meet-ups page lists play and social groups, with free and paid activities. Its January resumption note lacks a year. No session date or place confirmed.",
+      "attempts": [
+        {
+          "day": "2026-12-18",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://www.autisticinclusivemeets.org/",
+            "https://www.autisticinclusivemeets.org/meet-ups"
+          ],
+          "evidence": "Autistic Inclusive Meets describes its autistic-led work with autistic people and families. The meet-ups page lists play and social groups, with free and paid activities. Its January resumption note lacks a year. No session date or place confirmed.",
+          "findings": [
+            {
+              "field": "description",
+              "currentValue": "An autistic-led organisation with information on social activities and community events.",
+              "proposedValue": "This autistic-led organisation runs play and social groups for autistic people and their families. Some activities are free and others have a charge. Check the group details and next date before travelling.",
+              "sourceUrls": [
+                "https://www.autisticinclusivemeets.org/",
+                "https://www.autisticinclusivemeets.org/meet-ups"
+              ]
+            },
+            {
+              "field": "links",
+              "currentValue": [
+                {
+                  "label": "Autistic Inclusive Meets UK",
+                  "url": "https://www.autisticinclusivemeets.org/"
+                }
+              ],
+              "proposedValue": [
+                {
+                  "label": "Autistic Inclusive Meets UK",
+                  "url": "https://www.autisticinclusivemeets.org/"
+                },
+                {
+                  "label": "Play and social groups, including charges",
+                  "url": "https://www.autisticinclusivemeets.org/meet-ups"
+                }
+              ],
+              "sourceUrls": [
+                "https://www.autisticinclusivemeets.org/",
+                "https://www.autisticinclusivemeets.org/meet-ups"
+              ]
+            }
+          ]
+        }
+      ]
     },
     "aG3cBX0P": {
       "title": "Respond",
@@ -8171,12 +8310,12 @@
     "asOf": "2026-12-18",
     "total": 293,
     "sourceChecksOverdue": 0,
-    "eligibleRemaining": 234,
+    "eligibleRemaining": 231,
     "firstDueOn": "2026-12-22",
-    "remainingDueByFirstDeadline": 236,
-    "remainingCapacityByFirstDeadline": 84,
+    "remainingDueByFirstDeadline": 233,
+    "remainingCapacityByFirstDeadline": 81,
     "minimumShortfallByFirstDeadline": 152,
     "capacitySufficient": false,
-    "note": "292 resources shared the 24 November baseline. Of 60 attempts since 15 December, 56 were confirmed. The Ealing group is due for retry on 19 December and Autism Links on 21 December. Further failures may reduce coverage. Harrow Talking Therapies GP eligibility wording is held for review because CNWL pages disagree."
+    "note": "292 resources shared the 24 November baseline. Of 63 attempts since 15 December, 59 were confirmed. The Ealing group is due for retry on 19 December and Autism Links on 21 December. Further failures may reduce coverage. Harrow Talking Therapies GP eligibility wording is held for review because CNWL pages disagree."
   }
 }

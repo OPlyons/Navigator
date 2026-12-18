@@ -651,6 +651,350 @@
       ],
       "kind": "regular",
       "fingerprint": "4b0384edb265eb691c4565bc73a7637f1a8183b27a099a1abd5206380258bde1"
+    },
+    {
+      "id": "brent-accessible-travel",
+      "status": "changes_found",
+      "summary": "Brent Council confirms concessionary travel, mobility schemes, community transport and general advice hours. The council’s number is for Adult Social Care advice; individual schemes have their own routes.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.brent.gov.uk/adult-social-care/travel-and-transport",
+          "ownerType": "council",
+          "note": "The travel page lists Freedom Passes, Taxicards, mobility hire and community transport, with links to scheme criteria and Adult Social Care contact details.",
+          "retrieval": "page"
+        },
+        {
+          "url": "https://www.brent.gov.uk/neighbourhoods-and-communities/community-directory/brent-community-transport",
+          "ownerType": "council",
+          "note": "The council’s community transport entry describes a door-to-door car scheme for eligible Brent residents, with separate booking contacts.",
+          "retrieval": "page"
+        }
+      ],
+      "findings": [
+        {
+          "field": "access",
+          "currentValue": "Choose a scheme on the council page and follow its application or contact route.",
+          "proposedValue": "Choose a scheme on the council page and follow its application or booking instructions. For general advice, call Brent Adult Social Care Monday to Friday, 9am to 5pm.",
+          "reason": "Distinguish the listed council advice line from the separate scheme booking routes.",
+          "sourceUrl": "https://www.brent.gov.uk/adult-social-care/travel-and-transport",
+          "evidence": "The travel page identifies the listed number as Adult Social Care and gives weekday adviser hours of 9am to 5pm.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "3dc8712f3385d15c4fc9c6dbaa4e68d3b1aef1825e8611da9b669a05132bf2b8"
+    },
+    {
+      "id": "brent-active-together-finder",
+      "status": "no_change_found",
+      "summary": "Brent Active Together confirms its borough-wide activity finder, including walks and dance sessions. The embedded search needs JavaScript. Individual prices, eligibility, booking arrangements and places were not verified.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://brentactivetogether.co.uk/",
+          "ownerType": "provider",
+          "note": "The provider describes local activities, including walks and family sessions, and directs residents to the finder.",
+          "retrieval": "page"
+        },
+        {
+          "url": "https://brentactivetogether.co.uk/activity-finder/",
+          "ownerType": "provider",
+          "note": "The Activity Finder page contains the embedded search. Its individual results were not readable.",
+          "retrieval": "page"
+        },
+        {
+          "url": "https://getactive.activityfinder.net/search?distance=5&lat=51.53710090000001&limit=50&lng=-0.2427341&page=1&place_id=ChIJD4iM2bcRdkgRsR2myC6uDiY",
+          "ownerType": "provider",
+          "note": "The embedded service displayed a JavaScript prompt, not activity listings.",
+          "retrieval": "link_only"
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "a6e51bfd394bbb1ad875a9f19d9e18ae0decec8c52f2154554b70219992f2605"
+    },
+    {
+      "id": "brent-adult-care",
+      "status": "changes_found",
+      "summary": "Brent confirms that the care needs assessment is free. Some ongoing services may cost money. Completing the online self-assessment does not establish eligibility for care.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.brent.gov.uk/adult-social-care",
+          "ownerType": "council",
+          "note": "Adult Social Care lists advice, support at home and for unpaid carers, a phone contact and weekday adviser hours.",
+          "retrieval": "page"
+        },
+        {
+          "url": "https://www.brent.gov.uk/adult-social-care/how-to-get-adult-care-and-support",
+          "ownerType": "council",
+          "note": "The council explains how to submit a self-assessment for consideration and request a full assessment. The questionnaire does not decide eligibility.",
+          "retrieval": "page"
+        },
+        {
+          "url": "https://www.brent.gov.uk/adult-social-care/care-needs-assessment",
+          "ownerType": "council",
+          "note": "The care needs page confirms direct requests, free assessments and a financial assessment for chargeable services.",
+          "retrieval": "page"
+        }
+      ],
+      "findings": [
+        {
+          "field": "access",
+          "currentValue": "Contact Adult Social Care or begin the online care needs self-assessment.",
+          "proposedValue": "Contact Brent Adult Social Care to ask for a care needs assessment. You can also complete the online self-assessment and send it to the team to discuss what might help.",
+          "reason": "Explain how someone can request an assessment and what happens after submitting the online questionnaire.",
+          "sourceUrl": "https://www.brent.gov.uk/adult-social-care/how-to-get-adult-care-and-support",
+          "evidence": "The council says the self-assessment report can be submitted for follow-up and describes how to request a full assessment.",
+          "priority": "normal"
+        },
+        {
+          "field": "check",
+          "currentValue": "Ask about assessment, equipment, help at home and any costs that apply to ongoing care.",
+          "proposedValue": "The care needs assessment is free. Some ongoing care services have a charge. If you need one of these services, the council will assess your finances to work out what you may need to pay.",
+          "reason": "Separate the cost of the assessment from any later care charges.",
+          "sourceUrl": "https://www.brent.gov.uk/adult-social-care/care-needs-assessment",
+          "evidence": "Brent explicitly describes the assessment as free and says a financial assessment determines contributions for paid support.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "e2dfb4b548eaa756b8bf7fb7a11e322d2a2a5fc3abad3bd19caf2be02694526d"
+    },
+    {
+      "id": "brent-ageuk",
+      "status": "no_change_found",
+      "summary": "Age UK confirms local advice, practical support and social activities for older people. Its service list includes both free and paid options. Age and borough criteria differ between services.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.ageuk.org.uk/hillingdonharrowandbrent/",
+          "ownerType": "provider",
+          "note": "The homepage confirms the three boroughs, older adult support, advice, practical help, activity groups and the listed telephone number.",
+          "retrieval": "page"
+        },
+        {
+          "url": "https://www.ageuk.org.uk/hillingdonharrowandbrent/our-services/",
+          "ownerType": "provider",
+          "note": "The service directory identifies different locality and age thresholds, including a Brent project, and distinguishes free and paid services.",
+          "retrieval": "page"
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "056d34f1f92f130a812083c7f638a8a27fca66a366c40fee4e86e889fbb64c53"
+    },
+    {
+      "id": "brent-allkind-befriending",
+      "status": "changes_found",
+      "summary": "Allkind confirms paid one-to-one support for eligible adults in Brent, with a healthcare professional referral. It lists sessions of at least two hours and additional activity and travel costs. Confirm the full price with the team.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://allkind.org.uk/adult-services/community-befriending/",
+          "ownerType": "provider",
+          "note": "The service page confirms the 18+ criteria, social isolation and mental health needs, support with outings and appointments, healthcare referral, phone, funding and minimum session length.",
+          "retrieval": "page"
+        }
+      ],
+      "findings": [
+        {
+          "field": "check",
+          "currentValue": "Paid support: personal budget or self-funding. Provider lists rates from £19.75/hour plus activity/travel costs. Confirm current charges.",
+          "proposedValue": "Sessions last at least two hours. You can use a personal budget or pay yourself. Allkind lists self-funded support from £19.75 per hour, plus activity and travel costs. Ask the team for the full cost before you book.",
+          "reason": "The hourly price alone does not tell someone how long a paid visit lasts.",
+          "sourceUrl": "https://allkind.org.uk/adult-services/community-befriending/",
+          "evidence": "Allkind states a minimum of two hours per session. It distinguishes personal budgets from self-funding and lists the starting hourly rate and additional costs.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "3729dbd8ab42922277fcf1e798f4f639cb3f18e505409daf60ca87863d342c75"
+    },
+    {
+      "id": "brent-ashford-place",
+      "status": "changes_found",
+      "summary": "Ashford Place confirms local wellbeing support, housing and benefits help, befriending and telephone advice. The general advice page gives separate phone options. Project-specific costs and hospital discharge support were not verified.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.ashfordplace.org.uk/about-us",
+          "ownerType": "provider",
+          "note": "The centre provides its main telephone number, opening hours and an Ask us for help link.",
+          "retrieval": "page"
+        },
+        {
+          "url": "https://www.ashfordplace.org.uk/about-us/our-approach",
+          "ownerType": "provider",
+          "note": "The centre describes community work on loneliness, health, wellbeing and secure housing.",
+          "retrieval": "page"
+        },
+        {
+          "url": "https://www.ashfordplace.org.uk/get-help-or-join/general-help-advice",
+          "ownerType": "provider",
+          "note": "General Help & Advice gives phone options for housing and benefits and for befriending, alongside online and in-person advice.",
+          "retrieval": "page"
+        }
+      ],
+      "findings": [
+        {
+          "field": "access",
+          "currentValue": "Call or use Get help or Join in to discuss what you need.",
+          "proposedValue": "Call Ashford Place or use Ask us for help on its website. For housing or benefits advice, choose option 3. For befriending, ask for extension 219.",
+          "reason": "Give people the right route through the centre’s main number.",
+          "sourceUrl": "https://www.ashfordplace.org.uk/get-help-or-join/general-help-advice",
+          "evidence": "The centre lists option 3 for housing and benefit assistance and extension 219 for befriending.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "275b45519f33950e55549fc3f0079c9bf46e34a1a8443612799c64c2c74c4883"
+    },
+    {
+      "id": "brent-barham-community-library",
+      "status": "changes_found",
+      "summary": "Brent’s June 2024 entry and a Friends of Barham Library update mention Sewcial. The library’s activities page lists a Memory Lounge, games and crafts but not the knitting group. Its current timetable is unconfirmed; no closure inferred.",
+      "checkedFields": [
+        "name",
+        "description",
+        "access",
+        "check",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.brent.gov.uk/neighbourhoods-and-communities/community-directory/barham-community-library",
+          "ownerType": "council",
+          "note": "The council identifies the volunteer-run library and a contact route for Friends of Barham Library. Its Sewcial timetable was last updated in June 2024.",
+          "retrieval": "page"
+        },
+        {
+          "url": "https://barhamlibrary.tumblr.com/",
+          "ownerType": "provider",
+          "note": "Friends of Barham Library describes Sewcial knitting activity and links to its activities, hours and contact pages. The news item does not establish a current meeting time.",
+          "retrieval": "page"
+        },
+        {
+          "url": "https://barhamlibrary.tumblr.com/activities",
+          "ownerType": "provider",
+          "note": "The activities page lists a Memory Lounge for people with memory loss or dementia and carers, chess and board games, and arts and crafts. No Sewcial time is shown.",
+          "retrieval": "page"
+        }
+      ],
+      "findings": [
+        {
+          "field": "description",
+          "currentValue": "A volunteer-run library with knitting and sewing activities.",
+          "proposedValue": "A volunteer-run library with arts and crafts, board games and a Memory Lounge for people with memory loss or dementia and their carers.",
+          "reason": "Use activities currently listed by the library rather than relying on an older knitting timetable.",
+          "sourceUrl": "https://barhamlibrary.tumblr.com/activities",
+          "evidence": "The library lists a Memory Lounge for people with memory loss or dementia and carers, arts and crafts, and games.",
+          "priority": "normal"
+        },
+        {
+          "field": "check",
+          "currentValue": "Confirm current adult groups, opening hours, booking and any charges.",
+          "proposedValue": "If you’re interested in the Sewcial knitting and sewing group, ask the library when it next meets. Check which activities are for adults, how to book and whether there’s a charge.",
+          "reason": "The current activities page does not confirm the earlier timetable. Keep the group as an enquiry, without assuming it has stopped.",
+          "sourceUrl": "https://barhamlibrary.tumblr.com/activities",
+          "evidence": "Sewcial is missing from the library’s current list of activities, although earlier library and council information describes it.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "d1d90fa1603f2b2442f560c0d8a082dc939e0b29c96137b6fdea9558a0866259"
+    },
+    {
+      "id": "brent-barn-hill-conservation",
+      "status": "changes_found",
+      "summary": "Barn Hill Conservation Group welcomes new volunteers for Sunday morning conservation in Fryent Country Park. Meeting points depend on the project. Check the date and location with the group before setting out.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.barnhillconservationgroup.org/get-involved",
+          "ownerType": "provider",
+          "note": "The group confirms conservation work, Sunday mornings, new volunteers, contact routes and links to the project schedule and meeting points.",
+          "retrieval": "page"
+        },
+        {
+          "url": "https://www.barnhillconservationgroup.org/_files/ugd/cd8a38_83cf61957c5d42008744b39144097b7b.pdf",
+          "ownerType": "provider",
+          "note": "The linked document is identified as a Fryent Country Park meeting-point map. No project times verified from it.",
+          "retrieval": "link_only"
+        },
+        {
+          "url": "https://www.barnhillconservationgroup.org/_files/ugd/cd8a38_ea526111146f4753a3a66968be76d824.pdf",
+          "ownerType": "provider",
+          "note": "The linked New Year 2027 draft programme uses different meeting points for different projects. No future date or time treated as confirmed.",
+          "retrieval": "page"
+        }
+      ],
+      "findings": [
+        {
+          "field": "access",
+          "currentValue": "Contact the group to find the next work party and meeting point.",
+          "proposedValue": "The group meets on Sunday mornings. Check the Sunday Project Schedule and meeting points on the Get Involved page, then confirm where to meet with the group.",
+          "reason": "Show volunteers where to find the meeting details for each project.",
+          "sourceUrl": "https://www.barnhillconservationgroup.org/get-involved",
+          "evidence": "The provider welcomes new volunteers on Sunday mornings and links to its schedule and meeting points alongside its contact options.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "4ef60d81e37464c7bc3341817613802be9ad87480ac34cf63cffc2de40c87a7f"
     }
   ]
 }
