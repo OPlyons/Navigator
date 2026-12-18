@@ -130,7 +130,7 @@ function render(){
   if(day!==today(now))refresh();
   const mine=view==='mine',map=view==='map',detail=view==='detail';
   const f=prefs();
-  const future=all.filter(e=>e.at===null || e.at>now);
+  const future=all.filter(e=>(e.at===null || e.at>now) && (!e.deadline || Date.parse(e.deadline)>now));
   const savedRows=future.filter(e=>saved.has(e.key));
   const omitted=saved.size-savedRows.length;
   let rows=mine?savedRows:detail?future.filter(e=>e.key===shared):future.filter(e=>matches(e,f));
@@ -188,7 +188,7 @@ function render(){
   visible=rows;
   $('heading').textContent=title;
   const count=new Set(rows.map(e=>e.id)).size;
-  $('total').textContent=count+' activit'+(count===1?'y':'ies')+(rows.length!==count?' · '+rows.length+' sessions':'');
+  $('total').textContent=count+(count===1?' listing':' listings')+(rows.length!==count?' · '+rows.length+' sessions':'');
   const displayed=mine?rows:rows.slice(0,quantity);
   $('more').hidden=displayed.length>=rows.length;
   let previous='';
@@ -236,6 +236,13 @@ filters.addEventListener('submit',ev=>{
 $('guided').addEventListener('change',()=>{
   $('destinations').hidden=guided.elements.travel.value!=='choose';
 });
+guided.addEventListener('submit',event=>{
+  if(event.submitter?.value!=='go' || guided.elements.travel.value!=='choose')return;
+  if(!new FormData(guided).getAll('places').length){
+    event.preventDefault();const el=$('destinations').querySelector('input');
+    el.setCustomValidity('Select an area, or choose Any area above.');el.reportValidity();el.setCustomValidity('');
+  }
+});
 function openDialog(dialog){
   dialog.returnValue='';dialog.showModal();
 }
@@ -255,7 +262,7 @@ $('delete-plan').addEventListener('close',()=>{
 });
 function updateSaved(key){
   const e=byKey.get(key);if(!e)return;
-  if(!saved.has(key) && e.at && e.at<=Date.now()){refresh();render();notice('That start time has passed.');return;}
+  if(!saved.has(key) && ((e.at && e.at<=Date.now()) || (e.deadline && Date.parse(e.deadline)<=Date.now()))){refresh();render();notice('That start time has passed.');return;}
   if(saved.has(key))saved.delete(key);else saved.add(key);
   persist();
   if(view==='mine'){render();$('heading').focus();}
@@ -313,6 +320,7 @@ document.addEventListener('click',async event=>{
     if(!$('resource-suggestion-success').hidden)$('resource-suggestion-another').click();
     $('suggest').click();$('suggest-kind').value='Change';
     $('resource-suggestion-name').value=e.name.slice(0,90);
+    $('event-report-date').value=e.date;
     $('resource-suggestion-area').value=e.area;
     $('resource-suggestion-website').value=e.url;
     $('resource-suggestion-description').value=dateText(e.date)+' — ';

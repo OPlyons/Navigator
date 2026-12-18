@@ -89,7 +89,7 @@ export async function buildWhatsOn({root,out,template,directory}){
     .replace('What does it offer?','What should we add or change?')
     .replace('A short description of the support or activity','Give the day, time, venue name and any changes.')
     .replace('href="#resource-suggestion-privacy"','href="/#resource-suggestion-privacy"')
-    .replace('<label for="resource-suggestion-name">','<label for="suggest-kind">What are you suggesting?</label><select id="suggest-kind"><option>New event</option><option>Regular group</option><option>Change</option><option>Cancellation</option><option>Accessibility</option><option>Correction</option></select><label for="resource-suggestion-name">');
+    .replace('<label for="resource-suggestion-name">','<label for="suggest-kind">What are you suggesting?</label><select id="suggest-kind"><option>New event</option><option>Regular group</option><option>Change</option><option>Cancellation</option><option>Accessibility</option><option>Correction</option></select><label for="event-report-date">Affected date (optional)</label><input type="date" id="event-report-date"><label for="resource-suggestion-name">');
   if(!map || !dialog)throw Error('Shared event controls missing');
   const slots={masthead:renderMasthead(template,'whats-on'),map,dialog,events:JSON.stringify(events).replaceAll('<','\\u003c')};
   let html=await read('site/whats-on/index.html');

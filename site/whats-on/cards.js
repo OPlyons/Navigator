@@ -47,7 +47,7 @@ export function card(e,{areas,saved,open,other,clash}){
   const when=dateText(e.date);
   const tags=(e.tags||[]).map(t=>Object.values(choices).map(set=>set[t]).find(Boolean)).filter(Boolean);
   const label=esc(e.name+' on '+when+' '+timeLabel(e));
-  const source=outside(e.url,'Organiser or listing')+(e.link?' '+outside(e.link,'Booking page'):'');
+  const source=outside(e.url,'Organiser or listing')+(e.link?' '+outside(e.link,'Joining information'):'');
   const directions=e.mode==='online'?'':outside('https://www.google.com/maps/dir/?api=1&destination='+encodeURIComponent(e.venue),'Directions');
   const tip=e.confirmed?'Published date':'Check first';
   return `<article class="card" data-key="${e.key}" aria-labelledby="title-${e.key}">
