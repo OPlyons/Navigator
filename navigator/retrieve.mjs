@@ -39,6 +39,8 @@ export function searchDirectory(catalog,intent,choices={},raw=''){
  const matches=[];
  for(const r of catalog.resources){
   if(area&&r.directoryId!==area&&r.directoryId!=='wider-support')continue;
+  // Regional services can have specific borough residency requirements.
+  if(area&&area!==r.directoryId&&r.servesAreas&&!r.servesAreas.includes(area))continue;
   if(requiredAudience&&!(r.audiences||[]).includes(requiredAudience))continue;
   if(choices.topic&&r.category!==choices.topic)continue;
   const x=r.navigatorIndex||indexResource(r);

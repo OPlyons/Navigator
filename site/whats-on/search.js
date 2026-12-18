@@ -44,7 +44,15 @@ export function matches(e,f){
     }else if(!tags.includes(v) && !(v==='neurodivergent' && tags.includes('autism')))return false;
   }
   if(f.words?.length===1 && f.words[0]==='mind' && e.brand)return matchesOrganisation(e,['Mind']);
-  return !f.words || f.words.every(w=>e.text.includes(w));
+  // Keep ordinary searches for groups called a meetup, but allow an
+  // exact source search as well, without treating Meetup as the host.
+  return !f.words || f.words.every(w=>{
+    if(w==='meetup.com'||w==='meetup'){
+      const direct=/^https:\/\/(?:www\.)?meetup\.com\//i.test(e.url);
+      if(direct||w==='meetup.com')return direct;
+    }
+    return e.text.includes(w);
+  });
 }
 const patterns=[
   ['walk',/\b(walks?|walking|hikes?|hiking)\b/],['art',/\b(creative|arts?|crafts?|crafting)\b/],
@@ -66,7 +74,7 @@ const durationPatterns=[
 // Keep unrecognised words as literal requirements, never generate new results.
 export function parse(input,date,namedLocalAreas){
   const f={}, areas=namedLocalAreas(input);
-  let q=input.toLowerCase().replace(/[’']/g,'').replace(/[-?!,]|\.(?!\d)/g,' ').replace(/\s+/g,' ').trim();
+  let q=input.toLowerCase().replace(/[’']/g,'').replace(/[-?!,]|\.(?!\d|com\b)/g,' ').replace(/\s+/g,' ').trim();
   const take=(re)=>{if(!re.test(q))return false;q=q.replace(re,' ');return true;};
   if(areas.length){
     if(areas.length===1)f.area=areas[0];
