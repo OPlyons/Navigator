@@ -1,5 +1,6 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
+import {createHash} from 'node:crypto';
 import {renderMasthead} from './render-masthead.mjs';
 import {AREAS} from '../navigator/shared.mjs';
 import {categories,choices} from '../site/whats-on/search.js';
@@ -92,12 +93,21 @@ export async function buildWhatsOn({root,out,template,directory}){
     .replace('<label for="resource-suggestion-name">','<label for="suggest-kind">What are you suggesting?</label><select id="suggest-kind"><option>New event</option><option>Regular group</option><option>Change</option><option>Cancellation</option><option>Accessibility</option><option>Correction</option></select><label for="event-report-date">Affected date (optional)</label><input type="date" id="event-report-date"><label for="resource-suggestion-name">');
   if(!map || !dialog)throw Error('Shared event controls missing');
   const slots={masthead:renderMasthead(template,'whats-on'),map,dialog,events:JSON.stringify(events).replaceAll('<','\\u003c')};
-  let html=await read('site/whats-on/index.html');
+  // Serve all the relative imports from one versioned folder. A returning
+  // browser must not mix a new page with cached cards or calendar logic.
+  const ui={
+    'calendar.css':(await Promise.all(['site/community-design.css','site/resource-suggestions.css','site/whats-on/calendar.css'].map(read))).join('\n'),
+    'shared.js':await read('navigator/shared.mjs'),
+    'suggest.js':await read('site/resource-suggestions.js')
+  };
+  for(const file of ['app','dates','search','cards'])ui[file+'.js']=await read('site/whats-on/'+file+'.js');
+  const version='ui-'+createHash('sha256').update(JSON.stringify(ui)).digest('hex').slice(0,16);
+  const assetDir=path.join(folder,version);
+  await fs.mkdir(assetDir,{recursive:true});
+  for(const [name,contents] of Object.entries(ui))await fs.writeFile(path.join(assetDir,name),contents);
+  let html=(await read('site/whats-on/index.html'))
+    .replace('href="./calendar.css"','href="./'+version+'/calendar.css"')
+    .replace('src="./app.js"','src="./'+version+'/app.js"');
   for(const [name,markup] of Object.entries(slots))html=html.replace('<!-- '+name+' -->',()=>markup);
   await fs.writeFile(path.join(folder,'index.html'),html);
-  const css=await read('site/community-design.css');
-  await fs.writeFile(path.join(folder,'calendar.css'),css+'\n'+await read('site/resource-suggestions.css')+'\n'+await read('site/whats-on/calendar.css'));
-  for(const file of ['app','dates','search','cards'])await fs.copyFile(path.join(root,'site/whats-on/'+file+'.js'),path.join(folder,file+'.js'));
-  await fs.copyFile(path.join(root,'navigator/shared.mjs'),path.join(folder,'shared.js'));
-  await fs.copyFile(path.join(root,'site/resource-suggestions.js'),path.join(folder,'suggest.js'));
 }
