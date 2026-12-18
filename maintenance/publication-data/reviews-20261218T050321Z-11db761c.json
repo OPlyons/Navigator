@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "kind": "source_reviews",
+  "sourceDay": "2026-12-18",
+  "applied": [
+    {
+      "id": "barnet-discovered-591ab712c7e1",
+      "checkedOn": "2026-12-18",
+      "fields": [
+        "phone",
+        "access"
+      ],
+      "beforeFingerprint": "d6aafd8d2a80383c8f2618aab1fbd5eb5e5412a6d7d2fb91498e8cde6eb137b4",
+      "afterFingerprint": "8a7349bac7ac9b2b64ba11412f5a3c4411345f36d48eb115a9d380d123403740"
+    },
+    {
+      "id": "barnet-discovered-7cd490d269ab",
+      "checkedOn": "2026-12-18",
+      "fields": [],
+      "beforeFingerprint": "04904f624fc57d7b6aa29a8547a1cdef669ecc5375dfc15a6a5e17a31ce6d8ab",
+      "afterFingerprint": "04904f624fc57d7b6aa29a8547a1cdef669ecc5375dfc15a6a5e17a31ce6d8ab"
+    },
+    {
+      "id": "barnet-discovered-83d776b02ee9",
+      "checkedOn": "2026-12-18",
+      "fields": [
+        "phone"
+      ],
+      "beforeFingerprint": "80d94898f4230972d068953d4a4bf57b6cfe31c555543d912edc3c249c354f32",
+      "afterFingerprint": "fa63a34abc7747006e75c05e18a45b675a63f98f81049b8dc69050e4766d0ac5"
+    },
+    {
+      "id": "barnet-discovered-b3f8d7031e91",
+      "checkedOn": "2026-12-18",
+      "fields": [
+        "phone",
+        "access"
+      ],
+      "beforeFingerprint": "3caa6ba5b33a945915a3803959550a5560806100df195128dce193f47172e9b5",
+      "afterFingerprint": "486f18b627081dab232e23a37d5b2962077475fa3251fb42b1fab0fd2bd7da99"
+    },
+    {
+      "id": "barnet-discovered-bfded5e51953",
+      "checkedOn": "2026-12-18",
+      "fields": [
+        "phone"
+      ],
+      "beforeFingerprint": "734e517663c42f0b713ba32110d3f71b97f68b52cb10058da85e9ab09ae35027",
+      "afterFingerprint": "818a1d44b2fa384846e3e97598d7c052676b490d447d166b297d0e2e39e5b157"
+    },
+    {
+      "id": "barnet-discovered-f4ca582b77fe",
+      "checkedOn": "2026-12-18",
+      "fields": [],
+      "beforeFingerprint": "f1c77aab5be8d36be259c7d79e1b07bfefaaea4589954dd5c10ded29aeac60dd",
+      "afterFingerprint": "f1c77aab5be8d36be259c7d79e1b07bfefaaea4589954dd5c10ded29aeac60dd"
+    },
+    {
+      "id": "barnet-enabling-connections",
+      "checkedOn": "2026-12-18",
+      "fields": [
+        "access"
+      ],
+      "beforeFingerprint": "ae5ec9954506cfae659c6db6adb5187c2f026d3c7c46627cecf97246ae2d5a99",
+      "afterFingerprint": "0aadb3884c152adbc0ffcbe8acab247e48e1c6a40f9017fb296b98fe97d55dee"
+    },
+    {
+      "id": "barnet-recovery-college",
+      "checkedOn": "2026-12-18",
+      "fields": [
+        "access"
+      ],
+      "beforeFingerprint": "4b0384edb265eb691c4565bc73a7637f1a8183b27a099a1abd5206380258bde1",
+      "afterFingerprint": "3f164b4c8d7fcb581ec44bf2bca1b0894e2602b32409bc08603077c69a3b00b2"
+    }
+  ],
+  "skipped": []
+}
