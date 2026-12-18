@@ -220,9 +220,13 @@
  }
  function terms(){return engine.parse(search.value);}
  function withNational(query){return query.needIds.length>0||groups.find(g=>g.id===activity)?.includeNational||['Housing and homelessness','Money and benefits','Food and essentials','Legal advice and rights'].includes(topic.value);}
+ // Browsing a borough alone shows its own directory. A more specific
+ // search can also find London services that cover the selected borough.
+ function includeRegional(query){return !!(query.raw||topic.value||audience.value||activity!=='all');}
  function matches(r,query,ignoreArea=false){
+  if(query.normal==='london friend'&&r.sourceOwner!=='London Friend')return false;
   const g=groups.find(g=>g.id===activity)||groups[0];
-  const sameArea=ignoreArea||!area.value||area.value==='all'||r.directoryId===area.value;
+  const sameArea=ignoreArea||!area.value||area.value==='all'||r.directoryId===area.value||(includeRegional(query)&&r.servesAreas?.includes(area.value));
   const nationalMatch=withNational(query)&&r.national&&r.directoryId==='wider-support';
   return (sameArea||nationalMatch)&&matchesGroup(r,g)&&(!topic.value||r.category===topic.value)&&(!audience.value||(r.audiences||[]).includes(audience.value))&&engine.match(r,query,r.searchIndex);
  }
@@ -253,7 +257,10 @@
  }
  function syncChoices(words){
   const counts=Object.fromEntries(data.directories.map(d=>[d.id,0]));
-  for(const r of data.resources)if(matches(r,engine.parse(''),true))counts[r.directoryId]++;
+  for(const r of data.resources)if(matches(r,engine.parse(''),true)){
+   counts[r.directoryId]++;
+   if(includeRegional(words))for(const id of r.servesAreas||[])counts[id]++;
+  }
   for(const b of areaButtons){const id=b.dataset.area,count=counts[id]||0,selected=area.value===id;const name=data.directories.find(d=>d.id===id)?.name;
    if(!name)continue;
    b.setAttribute('aria-pressed',String(selected));b.title=name+' ('+count+' '+(count===1?'listing':'listings')+')';
@@ -294,7 +301,7 @@
   syncChoices(words);selectedChoices();guidance(words,dir);$('directory-start').hidden=started;$('directory-call-note').hidden=!started;
   $('nd-directory-link').hidden=!(audience.value==='neurodivergent'||(search.value.trim()&&window.CNWLNavigatorCore.localIntent(search.value).audiences.includes('neurodivergent')));
   document.dispatchEvent(new CustomEvent('directorychoiceschange',{detail:{started}}));
-  const widerCount=data.resources.filter(r=>r.directoryId==='wider-support'&&matches(r,words,true)&&!(withNational(words)&&r.national)).length;
+  const widerCount=data.resources.filter(r=>r.directoryId==='wider-support'&&!(includeRegional(words)&&r.servesAreas?.includes(area.value))&&matches(r,words,true)&&!(withNational(words)&&r.national)).length;
   $('wider-results-hint').hidden=!dir||dir.id==='wider-support'||!widerCount;
   $('matching-wider-support').textContent='Explore '+widerCount+' '+(widerCount===1?'option':'options')+' from wider support';
   $('area-intro').replaceChildren();if(started)$('area-intro').append(make('p',dir?.name||'Across all areas'));

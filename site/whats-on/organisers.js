@@ -20,6 +20,7 @@ group('Mind',
 // Only documented joint credits belong to multiple filters. The first
 // organiser remains the primary credit on the activity card.
 const jointCredits=new Map([
+  [key('Antidote at London Friend'),['Antidote','London Friend']],
   [key('Mind in Hillingdon and Hillingdon Libraries'),['Mind','Hillingdon Libraries']]
 ]);
 group('CAAS','Centre for ADHD and Autism Support','Centre for ADHD and Autism Support (CAAS)');

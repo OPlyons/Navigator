@@ -39,8 +39,12 @@ export function searchDirectory(catalog,intent,choices={},raw=''){
  const matches=[];
  for(const r of catalog.resources){
   if(area&&r.directoryId!==area&&r.directoryId!=='wider-support')continue;
+  // Regional services can have specific borough residency requirements.
+  if(area&&area!==r.directoryId&&r.servesAreas&&!r.servesAreas.includes(area))continue;
   if(requiredAudience&&!(r.audiences||[]).includes(requiredAudience))continue;
   if(choices.topic&&r.category!==choices.topic)continue;
+  // This provider name would otherwise match unrelated London friendship groups.
+  if(query==='london friend'&&r.sourceOwner!=='London Friend')continue;
   const x=r.navigatorIndex||indexResource(r);
   if(urgent&&r.housingRoute==='long-term')continue;
   if(intent.preferences.includes('gentle')&&/intermediate.{0,20}advanced|intermediate or above|experienced players/.test(x.text))continue;
@@ -54,6 +58,7 @@ export function searchDirectory(catalog,intent,choices={},raw=''){
   if(!intent.needs.length&&keywords.length&&!keywordHits.length)continue;
   if(!intent.needs.length&&!keywords.length)continue;
   let score=matchedNeeds.length*85+keywordHits.length*95+(area&&r.directoryId===area?160:0)+(exactName?1000:0);
+  if(query==='london friend'&&r.id==='wider-london-friend-groups')score+=250;
   if(matchedNeeds.includes('meet'))score+=companionshipPriority(query,x.name,!area&&r.directoryId==='wider-support');
   if(practicalMatch)score+=1000;
   if(/\badvice\b/.test(query)&&/\badvice\b/.test(x.own))score+=150;

@@ -1436,5 +1436,105 @@
         }
       }
     ]
+  },
+  {
+    "org": "Curious Kat’s Adventure Club",
+    "url": "https://www.meetup.com/curious-kat-adventure-club/events/317701543/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "hammersmith-fulham-ten-bridges-thames",
+        "name": "Ten bridges walk from Fulham to Richmond",
+        "category": "walk",
+        "dates": [
+          "2026-12-19"
+        ],
+        "start": "11:00",
+        "end": "16:00",
+        "venue": "Putney Bridge Underground station, Fulham, London SW6 3UH",
+        "description": "Follow the Thames towpath for 10 miles at a brisk pace. Finish at Richmond Bridge, about 10 to 15 minutes’ walk from Richmond station.",
+        "price": 0,
+        "cost": "Any purchases during the pub stop are extra.",
+        "join": "Check the Meetup page before setting off. Meet at the Tube station at 11am.",
+        "expect": "Bring lunch and water. Sections may be muddy and the finish time depends on the group’s pace."
+      }
+    ]
+  },
+  {
+    "org": "Social Chess @ Hammersmith",
+    "url": "https://www.meetup.com/social-chess-hammersmith/events/317157543/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "hammersmith-fulham-social-chess-saturdays",
+        "name": "Saturday social chess in Hammersmith",
+        "category": "games",
+        "dates": [
+          "2026-12-19",
+          "2027-01-02",
+          "2027-01-09",
+          "2027-01-16"
+        ],
+        "start": "11:00",
+        "venue": "245 Hammersmith Road, London W6 8PW",
+        "description": "Play informal games of chess. Experienced players can help you learn, and the group provides sets.",
+        "tags": [
+          "beginner"
+        ],
+        "booking": "book",
+        "join": "Reserve a place using Attend on Meetup. Check any costs and the finish time with the host. The description says 2pm and the calendar says 3pm.",
+        "changes": {
+          "2027-01-02": {
+            "link": "https://www.meetup.com/social-chess-hammersmith/events/317157547/"
+          },
+          "2027-01-09": {
+            "link": "https://www.meetup.com/social-chess-hammersmith/events/317157548/"
+          },
+          "2027-01-16": {
+            "link": "https://www.meetup.com/social-chess-hammersmith/events/zxfwntykccbvb/"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "org": "Shepherds Bush Book Club",
+    "url": "https://www.meetup.com/shepherds-bush-book-lovers/events/317276868/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "hammersmith-fulham-shepherds-bush-palace-walk",
+        "name": "Book club – Palace Walk",
+        "category": "books",
+        "dates": [
+          "2027-01-26"
+        ],
+        "start": "19:00",
+        "end": "21:00",
+        "venue": "The Queen’s Head, 13 Brook Green, Hammersmith, London",
+        "description": "Meet other readers in a pub to discuss Palace Walk by Naguib Mahfouz.",
+        "join": "Check costs and meeting details on the book club’s Meetup page."
+      }
+    ]
+  },
+  {
+    "org": "Shepherds Bush Book Club",
+    "url": "https://www.meetup.com/shepherds-bush-book-lovers/events/317276883/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "hammersmith-fulham-shepherds-bush-jamaica-inn",
+        "name": "Book club – Jamaica Inn",
+        "category": "books",
+        "dates": [
+          "2027-02-16"
+        ],
+        "start": "19:00",
+        "end": "21:00",
+        "venue": "The Queen’s Head, 13 Brook Green, Hammersmith, London",
+        "description": "Join a pub discussion of Daphne du Maurier’s novel Jamaica Inn, set on Bodmin Moor.",
+        "join": "Check costs and joining details on the book club’s Meetup page."
+      }
+    ]
   }
 ]

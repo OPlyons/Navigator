@@ -95,6 +95,7 @@ export function sensitiveInput(value) {
  return /\b[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}\b/i.test(text)||/(?:\+44\s?\(?0?\)?|\b0)(?:[\s()-]*\d){9,10}\b/.test(text)||/\b\d{3}[ -]?\d{3}[ -]?\d{4}\b/.test(text)||/\b(?:nhs (?:number|no)|date of birth|dob|my name is|their name is|patient name|home address)\b/i.test(text)||/\b(?:\d{1,2}[/-]){2}\d{2,4}\b/.test(text)||/\b[A-Z]{1,2}\d[A-Z\d]?\s*\d[A-Z]{2}\b/i.test(text);
 }
 export function urgentSafetyInput(value){return /\b(?:suicid\w*|kill myself|end my life|overdos\w*|immediate danger|hurt myself|harm myself)\b/.test(fold(value));}
+const namedServices=['antidote','london friend','sash','sash london','atypical','atypiqueers'];
 export function localIntent(raw) {
  const q=fold(raw).replace(/\baccom(?:o|a)dation\b/g,'accommodation').replace(/\bhomless\b/g,'homeless').replace(/\bben(?:i|e)fits?\b/g,'benefits');
  const needs=practicalNeeds(q);
@@ -123,7 +124,7 @@ export function localIntent(raw) {
  const preferences=Object.entries(preferencePatterns).filter(([,re])=>re.test(q)).map(([id])=>id);
  const exclude=[...q.matchAll(/\b(?:not|no) (football|swimming|yoga|church|housing|alcohol|drugs|sport|sports)\b/g)].map(x=>x[1]);
  const finalNeeds=needs.filter(id=>!(id==='housing'&&exclude.includes('housing')));
- const specificWords=['board game','board games','boardgames','chess','bingo','football','badminton','badmington','swimming','yoga','volleyball','tennis','walking','mosque','masjid','muslim','church','synagogue','quaker','gurdwara','temple','aa','na','smart recovery','citizens advice','cab','adhd','autism','hidayah'];
+ const specificWords=['board game','board games','boardgames','chess','bingo','football','badminton','badmington','swimming','yoga','volleyball','tennis','walking','mosque','masjid','muslim','church','synagogue','quaker','gurdwara','temple','aa','na','smart recovery','citizens advice','cab','adhd','autism','hidayah',...namedServices];
  const keywords=specificWords.filter(w=>new RegExp('\\b'+w+'\\b').test(q)&&!exclude.includes(w)).map(w=>w==='badmington'?'badminton':w==='cab'?'citizens advice':w==='boardgames'?'board games':w==='walking'?'walk':w);
  return {needs:finalNeeds.slice(0,4),area:areas[0]||'',keywords:keywords.slice(0,8),exclude:exclude.slice(0,4),audiences,preferences,urgency:needs.includes('housing')&&/\b(?:tonight|nowhere|rough|outside|immediately|kicked out)\b/.test(q)?'tonight':'general',specific:keywords.length>0,outOfScope:false};
 }
@@ -136,6 +137,8 @@ export function buildPrompt(){return `You classify a request for a UK community 
 export function normaliseIntent(candidate, raw) {
  if(!candidate||typeof candidate!=='object'||!Array.isArray(candidate.needs)||!Array.isArray(candidate.keywords))throw new Error('Invalid interpretation');
  const local=localIntent(raw),q=fold(raw);
+ // A request for a service by name needs no inference about identity or health.
+ if(namedServices.includes(q))return local;
  const allowed=(value,dict,max)=>[...new Set((Array.isArray(value)?value:[]).filter(v=>typeof v==='string'&&Object.hasOwn(dict,v)))].slice(0,max);
  const phrases=(value,max)=>[...new Set((Array.isArray(value)?value:[]).filter(v=>typeof v==='string').map(fold).filter(v=>v.length>1&&v.length<=42&&!sensitiveInput(v)))].slice(0,max);
  let needs=allowed(candidate.needs,NEEDS,4);

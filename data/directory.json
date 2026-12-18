@@ -28555,10 +28555,10 @@
       "directoryId": "wider-support",
       "name": "London Friend — LGBTQ+ social and support groups",
       "category": "Culture, identity and belonging",
-      "description": "Friendly groups for connection, coming out, creativity and shared experiences.",
-      "who": "The groups are for LGBTQ+ people. Separate groups include women, gay and bisexual men, trans and non-binary people, over-50s and neurodivergent people.",
-      "access": "Check the current group page or phone London Friend. Most in-person groups are drop-in; Atypical needs sign-up by Meetup or email.",
-      "check": "In-person groups are in Islington, London. Check changes, access and any costs before travelling. Atypical welcomes formal or self-diagnosis; online sessions also require sign-up.",
+      "description": "Meet other LGBTQ+ people over a cuppa, join a creative group or find a space to talk about coming out.",
+      "who": "Groups include women, gay and bisexual men, trans and non-binary people, over-50s and neurodivergent people. Each group explains who can join.",
+      "access": "Check the group page or phone London Friend. You can drop in to most in-person groups. Register in advance for Atypical and online groups.",
+      "check": "Check the date, any costs and access before travelling. Ring the bell for wheelchair access at the Caledonian Road entrance.",
       "url": "https://londonfriend.org.uk/london-friend-groups/",
       "phone": "020 7833 1674",
       "picture": "people",
@@ -28575,7 +28575,13 @@
         "social groups",
         "coming out",
         "London",
-        "online"
+        "online",
+        "Pink Ink",
+        "Open Stage",
+        "T on Tuesday",
+        "Mattrix",
+        "Changes",
+        "Turning Point"
       ],
       "audiences": [
         "women",
@@ -28585,27 +28591,49 @@
         "trans",
         "older"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-18",
+      "nextReview": "2027-01-15",
       "sourceUrl": "https://londonfriend.org.uk/london-friend-groups/",
       "sourceOwner": "London Friend",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-18",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
           "who",
           "access",
-          "phone",
-          "url"
+          "check",
+          "coverage",
+          "url",
+          "sourceUrl",
+          "sourceOwner",
+          "phone"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "Group programmes, location and access checked. Use the current timetable for individual dates.",
         "evidenceUrls": [
-          "https://londonfriend.org.uk/london-friend-groups/"
+          "https://londonfriend.org.uk/london-friend-groups/",
+          "https://londonfriend.org.uk/accessibility-statement/",
+          "https://londonfriend.org.uk/calendar/",
+          "https://londonfriend.org.uk/antidote-drop-ins/"
         ]
-      }
+      },
+      "coverage": "London. In-person groups at 86 Caledonian Road, Islington, London N1 9DN, and some online sessions.",
+      "servesAreas": [
+        "brent",
+        "harrow",
+        "kensington-chelsea",
+        "westminster",
+        "camden",
+        "hillingdon",
+        "ealing",
+        "barnet",
+        "islington",
+        "hammersmith-fulham",
+        "hounslow",
+        "richmond-upon-thames"
+      ]
     },
     {
       "id": "wider-london-lgbtq-centre",
@@ -42671,6 +42699,2557 @@
         "evidenceUrls": [
           "https://harrowparentforum.org/",
           "https://www.harrow.gov.uk/send-local-offer/harrow-parent-carer-forum"
+        ]
+      }
+    },
+    {
+      "id": "wider-london-friend-atypical",
+      "directoryId": "wider-support",
+      "name": "Atypical LGBTQ+ group at London Friend",
+      "category": "Disability and neurodiversity",
+      "description": "Confidential group discussions for neurodivergent LGBTQ+ people. London Friend has also used the name Atypiqueers for this group.",
+      "who": "Neurodivergent LGBTQ+ people, including people who self-identify and those with a formal diagnosis.",
+      "access": "Sign up through the group on Meetup or email atypical@londonfriend.org.uk. Check your place and the topic before attending.",
+      "check": "Check any costs with London Friend. The group cannot admit people more than 15 minutes after the start. Ground-floor rooms have wheelchair access.",
+      "coverage": "London Friend, 86 Caledonian Road, Islington, London N1 9DN. Online meetings are also available.",
+      "url": "https://www.meetup.com/lgbtq-atypical-group/",
+      "phone": "",
+      "picture": "people",
+      "tags": [
+        "Atypical",
+        "Atypiqueers",
+        "Atypiqueer",
+        "LGBTQ+",
+        "autistic",
+        "autism",
+        "ADHD",
+        "neurodivergent",
+        "neurodiversity",
+        "London Friend",
+        "peer support",
+        "online"
+      ],
+      "audiences": [
+        "lgbtq",
+        "neurodivergent"
+      ],
+      "lastChecked": "2026-12-18",
+      "nextReview": "2027-01-15",
+      "sourceUrl": "https://londonfriend.org.uk/london-friend-groups/",
+      "sourceOwner": "London Friend",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "servesAreas": [
+        "brent",
+        "harrow",
+        "kensington-chelsea",
+        "westminster",
+        "camden",
+        "hillingdon",
+        "ealing",
+        "barnet",
+        "islington",
+        "hammersmith-fulham",
+        "hounslow",
+        "richmond-upon-thames"
+      ],
+      "sourceCheck": {
+        "date": "2026-12-18",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "coverage",
+          "url",
+          "sourceUrl",
+          "sourceOwner"
+        ],
+        "notes": "The historical name helps people find the current London Friend programme. Use the current group page to check dates and registration.",
+        "evidenceUrls": [
+          "https://www.meetup.com/lgbtq-atypical-group/",
+          "https://londonfriend.org.uk/london-friend-groups/",
+          "https://londonfriend.org.uk/atypiqueers-rules/",
+          "https://www.50thbirthday.londonfriend.org.uk/about/project-booklet/a-wealth-of-support-london-friends-social-groups/",
+          "https://londonfriend.org.uk/accessibility-statement/",
+          "https://www.elft.nhs.uk/camhs/where-we-work/city-hackney-camhs/city-hackney-camhs-ndt-resources-autism"
+        ]
+      }
+    },
+    {
+      "id": "wider-london-friend-antidote",
+      "directoryId": "wider-support",
+      "name": "Antidote at London Friend",
+      "category": "Alcohol and drug support",
+      "description": "Free, confidential LGBTQ+ support with alcohol, drugs and chemsex. Talk about safer use, cutting down or stopping. One-to-one support, groups and sober social activities are available.",
+      "who": "LGBTQ+ people in London. You can ask to speak to a woman worker.",
+      "access": "Attend a drop-in without an appointment, email antidote@londonfriend.org.uk or call London Friend and ask for Antidote.",
+      "check": "Check the latest opening times before travelling. The two providers give different Thursday closing times. Some groups require an assessment first.",
+      "coverage": "All London boroughs. Drop-ins in Islington and Soho.",
+      "url": "https://londonfriend.org.uk/antidote/",
+      "phone": "020 7833 1674",
+      "picture": "people",
+      "tags": [
+        "Antidote",
+        "London Friend",
+        "LGBTQ+",
+        "chemsex",
+        "chems",
+        "harm reduction",
+        "substance use",
+        "drug support",
+        "alcohol",
+        "sober",
+        "drop-in",
+        "recovery"
+      ],
+      "audiences": [
+        "lgbtq"
+      ],
+      "lastChecked": "2026-12-18",
+      "nextReview": "2027-01-15",
+      "sourceUrl": "https://londonfriend.org.uk/antidote/",
+      "sourceOwner": "London Friend",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "servesAreas": [
+        "brent",
+        "harrow",
+        "kensington-chelsea",
+        "westminster",
+        "camden",
+        "hillingdon",
+        "ealing",
+        "barnet",
+        "islington",
+        "hammersmith-fulham",
+        "hounslow",
+        "richmond-upon-thames"
+      ],
+      "sourceCheck": {
+        "date": "2026-12-18",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "coverage",
+          "url",
+          "sourceUrl",
+          "sourceOwner",
+          "phone"
+        ],
+        "notes": "The provider and its partner agree on the venues and start times. The Thursday finish is unconfirmed.",
+        "evidenceUrls": [
+          "https://londonfriend.org.uk/antidote/",
+          "https://londonfriend.org.uk/antidote-drop-ins/",
+          "https://www.turning-point.co.uk/services/lgbtq-london",
+          "https://www.nhs.uk/services/service-directory/antidote/N10870982",
+          "https://londonfriend.org.uk/realchemistry/"
+        ]
+      }
+    },
+    {
+      "id": "wider-sash-london",
+      "directoryId": "wider-support",
+      "name": "SASH London — Support and Advice on Sexual Health",
+      "category": "Physical health and care",
+      "description": "Free, confidential, non-clinical support with sexual health and relationships. Options include peer support, coaching and counselling for adults in three London boroughs.",
+      "who": "People aged 18 or over who live in Westminster, Kensington and Chelsea, or Hammersmith and Fulham.",
+      "access": "Use Get Support to refer yourself or someone you support, or phone the team. Ask about in-person, phone or video support and any access needs.",
+      "check": "Free. Check eligibility for individual groups. Contact a sexual health clinic for clinical care.",
+      "coverage": "Westminster, Kensington and Chelsea, and Hammersmith and Fulham residents only.",
+      "url": "https://www.sashlondon.org/get-support",
+      "phone": "020 7851 2955",
+      "picture": "talk",
+      "tags": [
+        "SASH",
+        "Support and Advice on Sexual Health",
+        "Turning Point",
+        "NAZ",
+        "London Friend",
+        "LGBTQ+",
+        "HIV",
+        "chemsex",
+        "sexual wellbeing",
+        "relationships",
+        "peer support",
+        "counselling",
+        "Westminster",
+        "Kensington and Chelsea",
+        "Hammersmith and Fulham"
+      ],
+      "audiences": [
+        "relationships",
+        "lgbtq"
+      ],
+      "lastChecked": "2026-12-18",
+      "nextReview": "2027-01-15",
+      "sourceUrl": "https://www.sashlondon.org/our-service",
+      "sourceOwner": "SASH London",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "servesAreas": [
+        "westminster",
+        "kensington-chelsea",
+        "hammersmith-fulham"
+      ],
+      "sourceCheck": {
+        "date": "2026-12-18",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "coverage",
+          "url",
+          "sourceUrl",
+          "sourceOwner",
+          "phone"
+        ],
+        "notes": "SASH sets a minimum age of 18 and a three-borough residency criterion for this service. Check individual event arrangements separately.",
+        "evidenceUrls": [
+          "https://www.sashlondon.org/get-support",
+          "https://www.sashlondon.org/",
+          "https://www.sashlondon.org/our-service",
+          "https://www.sashlondon.org/inclusive-support/accessibility",
+          "https://www.sashlondon.org/events"
+        ]
+      }
+    },
+    {
+      "id": "wider-london-friend-counselling",
+      "directoryId": "wider-support",
+      "name": "London Friend — LGBTQ+ counselling",
+      "category": "Mental health and wellbeing",
+      "description": "Talk one to one with an LGBTQ+ volunteer counsellor over 12 weeks. You can talk about relationships, bereavement, identity or other concerns.",
+      "who": "LGBTQ+ people and people questioning their sexual orientation or gender identity.",
+      "access": "Email counselling@londonfriend.org.uk to enquire about an assessment. Ask about access needs in advance because the basement counselling rooms have stairs.",
+      "check": "There is a waiting list. The service discusses contributions based on income at assessment. New specialist domestic abuse counselling referrals are restricted to Hammersmith and Fulham residents.",
+      "coverage": "London Friend in Islington. Ask the team about current arrangements.",
+      "url": "https://londonfriend.org.uk/counselling/",
+      "phone": "",
+      "picture": "talk",
+      "tags": [
+        "LGBTQ+",
+        "LGBTIQ",
+        "counselling",
+        "talking therapy",
+        "coming out",
+        "bereavement",
+        "relationships",
+        "sexual orientation",
+        "gender identity",
+        "London Friend"
+      ],
+      "audiences": [
+        "lgbtq",
+        "trans",
+        "relationships"
+      ],
+      "lastChecked": "2026-12-18",
+      "nextReview": "2027-01-15",
+      "sourceUrl": "https://londonfriend.org.uk/counselling/",
+      "sourceOwner": "London Friend",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "servesAreas": [
+        "brent",
+        "harrow",
+        "kensington-chelsea",
+        "westminster",
+        "camden",
+        "hillingdon",
+        "ealing",
+        "barnet",
+        "islington",
+        "hammersmith-fulham",
+        "hounslow",
+        "richmond-upon-thames"
+      ],
+      "sourceCheck": {
+        "date": "2026-12-18",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "coverage",
+          "url",
+          "sourceUrl",
+          "sourceOwner"
+        ],
+        "notes": "The provider describes a waiting list and separate eligibility for specialist domestic abuse counselling.",
+        "evidenceUrls": [
+          "https://londonfriend.org.uk/counselling/",
+          "https://londonfriend.org.uk/accessibility-statement/"
+        ]
+      }
+    },
+    {
+      "id": "wider-crystal-meth-anonymous",
+      "directoryId": "wider-support",
+      "name": "Crystal Meth Anonymous UK",
+      "category": "Alcohol and drug support",
+      "description": "Peer support for people who want to stop using crystal meth. The group runs face-to-face and online meetings.",
+      "who": "Open meetings welcome anyone interested. Closed meetings are for people concerned about their own use. Check the description of each meeting for any other restrictions.",
+      "access": "Choose a meeting on the website and check the entry details. Use the online meetings page to find the current joining instructions.",
+      "check": "No fee or advance registration. Contributions are voluntary. Check changes over holidays and access arrangements for each venue.",
+      "coverage": "UK, with meetings in London and online.",
+      "url": "https://www.crystalmeth.org.uk/find-a-meeting",
+      "phone": "",
+      "picture": "people",
+      "tags": [
+        "CMA",
+        "crystal meth",
+        "methamphetamine",
+        "recovery",
+        "mutual aid",
+        "peer support",
+        "online",
+        "London",
+        "12 step"
+      ],
+      "audiences": [],
+      "lastChecked": "2026-12-18",
+      "nextReview": "2027-01-15",
+      "sourceUrl": "https://www.crystalmeth.org.uk/find-a-meeting",
+      "sourceOwner": "Crystal Meth Anonymous UK",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "national": true,
+      "sourceCheck": {
+        "date": "2026-12-18",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "coverage",
+          "url",
+          "sourceUrl",
+          "sourceOwner"
+        ],
+        "notes": "Membership is open to people with a desire to stop using. Individual meetings have different access arrangements.",
+        "evidenceUrls": [
+          "https://www.crystalmeth.org.uk/find-a-meeting",
+          "https://www.crystalmeth.org.uk/faqs",
+          "https://www.crystalmeth.org.uk/online"
+        ]
+      }
+    },
+    {
+      "id": "wider-cliniq-trans-sexual-health",
+      "directoryId": "wider-support",
+      "name": "CliniQ — trans-led sexual health and wellbeing",
+      "category": "Physical health and care",
+      "description": "A trans-led service offering HIV and STI tests, sexual health appointments and wellbeing support at King’s College Hospital.",
+      "who": "Trans, non-binary and gender-diverse people.",
+      "access": "Email admin@cliniq.org.uk with your name, pronouns and the service you would like to use. The team will contact you about an appointment.",
+      "check": "Check the appointment time before travelling. The Tuesday clinic has step-free access through the main entrance.",
+      "coverage": "Caldecot Centre, 15–22 Caldecot Road, London SE5 9RS. Some wellbeing appointments are available online.",
+      "url": "https://cliniq.org.uk/sexual-health-services/",
+      "phone": "",
+      "picture": "ward",
+      "tags": [
+        "CliniQ",
+        "London",
+        "LGBTQ+",
+        "trans",
+        "non-binary",
+        "gender diverse",
+        "sexual health",
+        "HIV",
+        "STI testing",
+        "PrEP",
+        "PEP",
+        "wellbeing"
+      ],
+      "audiences": [
+        "lgbtq",
+        "trans"
+      ],
+      "lastChecked": "2026-12-18",
+      "nextReview": "2027-01-15",
+      "sourceUrl": "https://cliniq.org.uk/sexual-health-services/",
+      "sourceOwner": "CliniQ",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-12-18",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "url",
+          "coverage"
+        ],
+        "notes": "CliniQ describes its trans-led service, eligibility, appointment email and location. The FAQ confirms access arrangements. Published closing times differ so no end time is quoted.",
+        "evidenceUrls": [
+          "https://cliniq.org.uk/sexual-health-services/",
+          "https://cliniq.org.uk/",
+          "https://cliniq.org.uk/frequently-asked-questions/"
+        ]
+      }
+    },
+    {
+      "id": "wider-love-tank-queer-migrant-men",
+      "directoryId": "wider-support",
+      "name": "The Love Tank — sexual health support for queer migrant men",
+      "category": "Physical health and care",
+      "description": "Help booking a sexual health check, finding HIV testing and PrEP, and getting support if you are having difficulty using NHS services.",
+      "who": "Men who have sex with men, including trans men, who live in London and are from outside the UK.",
+      "access": "Email outreach@thelovetank.info to ask for help or a referral.",
+      "check": "Information is available in English, Arabic, Cantonese, Hindi, Portuguese, Russian, Spanish and Urdu. Ask which languages are available for individual support.",
+      "coverage": "London. The Queer Migrant Men project supports people living in London who are from outside the UK.",
+      "url": "https://www.queerhealth.info/projects/qmm",
+      "phone": "",
+      "picture": "people",
+      "tags": [
+        "London",
+        "QMM",
+        "Queer Health",
+        "LGBTQ+",
+        "gay",
+        "bisexual",
+        "MSM",
+        "trans men",
+        "migrants",
+        "sexual health",
+        "HIV",
+        "PrEP",
+        "multilingual"
+      ],
+      "audiences": [
+        "lgbtq",
+        "men",
+        "trans",
+        "culture-faith"
+      ],
+      "lastChecked": "2026-12-18",
+      "nextReview": "2027-01-15",
+      "sourceUrl": "https://www.queerhealth.info/projects/qmm",
+      "sourceOwner": "The Love Tank CIC",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-12-18",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "url",
+          "coverage"
+        ],
+        "notes": "Queer Health identifies The Love Tank and gives the London eligibility, assistance with appointments, languages and public outreach email. The Love Tank describes its work with queer migrants.",
+        "evidenceUrls": [
+          "https://www.queerhealth.info/projects/qmm",
+          "https://www.thelovetank.info/programmes"
+        ]
+      },
+      "servesAreas": [
+        "brent",
+        "harrow",
+        "kensington-chelsea",
+        "westminster",
+        "camden",
+        "hillingdon",
+        "ealing",
+        "barnet",
+        "islington",
+        "hammersmith-fulham",
+        "hounslow",
+        "richmond-upon-thames"
+      ]
+    },
+    {
+      "id": "wider-spectra-community-testing",
+      "directoryId": "wider-support",
+      "name": "Spectra — community HIV and STI testing",
+      "category": "Physical health and care",
+      "description": "Free, confidential HIV testing and help using STI test kits in community venues. The team also provides sexual health information and free condoms.",
+      "who": "People aged 16 or over who live, work, study or socialise in one of the ten boroughs covered.",
+      "access": "Check the Spectra calendar for a session offering HIV or STI testing. You can drop in without booking. Email sexualhealth@spectra-london.org.uk with questions.",
+      "check": "Check the location and which tests are available at the session you plan to visit.",
+      "coverage": "Brent, Croydon, Ealing, Harrow, Hillingdon, Kingston, Merton, Richmond, Sutton and Wandsworth.",
+      "url": "https://spectra-london.org.uk/spectra_services/hiv-stis-testing-and-sexual-health-awareness/",
+      "phone": "0800 587 8302",
+      "picture": "ward",
+      "tags": [
+        "London",
+        "HIV testing",
+        "STI testing",
+        "sexual health",
+        "free",
+        "drop in",
+        "outreach",
+        "condoms",
+        "Brent",
+        "Ealing",
+        "Harrow",
+        "Hillingdon",
+        "Richmond"
+      ],
+      "audiences": [],
+      "lastChecked": "2026-12-18",
+      "nextReview": "2027-01-15",
+      "sourceUrl": "https://spectra-london.org.uk/spectra_services/hiv-stis-testing-and-sexual-health-awareness/",
+      "sourceOwner": "Spectra",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-12-18",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "phone",
+          "url",
+          "coverage"
+        ],
+        "notes": "Spectra lists ten qualifying boroughs, the age threshold, links to the session calendar and confirms free drop-in testing. The sexual health email and general telephone number are published on this page.",
+        "evidenceUrls": [
+          "https://spectra-london.org.uk/spectra_services/hiv-stis-testing-and-sexual-health-awareness/"
+        ]
+      },
+      "servesAreas": [
+        "brent",
+        "ealing",
+        "harrow",
+        "hillingdon",
+        "richmond-upon-thames"
+      ]
+    },
+    {
+      "id": "wider-controlling-chemsex",
+      "directoryId": "wider-support",
+      "name": "Controlling Chemsex — one-to-one support online",
+      "category": "Alcohol and drug support",
+      "description": "A specialist adviser can work with you by video call to set your own goals, understand triggers and make a plan for the week.",
+      "who": "People who want to change, reduce or stop their use of drugs during sex.",
+      "access": "Use the email link near the bottom of the one-to-one support page to ask for a session.",
+      "check": "The sessions are free. Ask about waiting times and how to join a video call. Separate support is available for partners, family and friends.",
+      "coverage": "Online support for people in London and beyond.",
+      "url": "https://controllingchemsex.com/get-support/1-to-1-support",
+      "phone": "",
+      "picture": "talk",
+      "tags": [
+        "London",
+        "chemsex",
+        "chems",
+        "drug use",
+        "sexual health",
+        "harm reduction",
+        "video call",
+        "online",
+        "free",
+        "one to one",
+        "substance use"
+      ],
+      "audiences": [],
+      "lastChecked": "2026-12-18",
+      "nextReview": "2027-01-15",
+      "sourceUrl": "https://controllingchemsex.com/get-support/1-to-1-support",
+      "sourceOwner": "Controlling Chemsex",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-12-18",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "url",
+          "coverage"
+        ],
+        "notes": "The charity describes free practical keyworking by video and provides a contact link. Its programme page confirms support for loved ones. The proposed phone line is excluded.",
+        "evidenceUrls": [
+          "https://controllingchemsex.com/get-support/1-to-1-support",
+          "https://controllingchemsex.com/about-us/our-projects",
+          "https://controllingchemsex.com/"
+        ]
+      }
+    },
+    {
+      "id": "wider-body-soul-hiv-life-beyond",
+      "directoryId": "wider-support",
+      "name": "Body & Soul — HIV and Life Beyond",
+      "category": "Mental health and wellbeing",
+      "description": "Community evenings, therapy and groups alongside practical help with housing, benefits, immigration and family issues.",
+      "who": "Displaced people in the UK living with HIV, including adults, children and families.",
+      "access": "Select “Make a Referral”, then choose “Refer Yourself” and “Life Beyond HIV”. You can also ask the team about referrals at referrals@bodyandsoulcharity.org.",
+      "check": "The team assesses referrals and discusses suitable support. Ask which sessions are available online or in person.",
+      "coverage": "London-based service with in-person and online groups. Check eligibility with the team if you are outside London.",
+      "url": "https://bodyandsoulcharity.org/offerings/support-communities",
+      "phone": "020 7923 6880",
+      "picture": "people",
+      "tags": [
+        "London",
+        "HIV",
+        "displacement",
+        "refugees",
+        "asylum seekers",
+        "family",
+        "therapy",
+        "housing",
+        "immigration",
+        "advocacy"
+      ],
+      "audiences": [
+        "culture-faith"
+      ],
+      "lastChecked": "2026-12-18",
+      "nextReview": "2027-01-15",
+      "sourceUrl": "https://bodyandsoulcharity.org/offerings/support-communities",
+      "sourceOwner": "Body & Soul",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-12-18",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "phone",
+          "url",
+          "coverage"
+        ],
+        "notes": "The programme covers HIV and displacement. Body & Soul describes group and individual support and lists its telephone and referrals email. The form includes self-referral, all ages and assessment.",
+        "evidenceUrls": [
+          "https://bodyandsoulcharity.org/offerings/support-communities",
+          "https://bodyandsoulcharity.org/refer"
+        ]
+      }
+    },
+    {
+      "id": "wider-food-chain-hiv",
+      "directoryId": "wider-support",
+      "name": "The Food Chain — food and nutrition support for people living with HIV",
+      "category": "Food and essentials",
+      "description": "Depending on your needs, support can include groceries, meals, cooking classes or eating with others.",
+      "who": "Londoners living with HIV and their dependants who need help getting or preparing food, or support to eat well.",
+      "access": "Ask your HIV clinic, another healthcare professional, a social worker or an HIV support charity about a referral. Call The Food Chain for guidance if you are unsure who can refer you.",
+      "check": "An approved organisation must assess your needs and refer you. Ask which support is available.",
+      "coverage": "London, including eligible dependants of people living with HIV.",
+      "url": "https://www.foodchain.org.uk/get-support/how-to-access-services/",
+      "phone": "020 7843 1800",
+      "picture": "talk",
+      "tags": [
+        "London",
+        "HIV",
+        "nutrition",
+        "food support",
+        "meals",
+        "groceries",
+        "cooking",
+        "referral",
+        "dependants"
+      ],
+      "audiences": [],
+      "needs": [
+        "food"
+      ],
+      "lastChecked": "2026-12-18",
+      "nextReview": "2027-01-15",
+      "sourceUrl": "https://www.foodchain.org.uk/get-support/how-to-access-services/",
+      "sourceOwner": "The Food Chain",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-12-18",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "phone",
+          "url",
+          "coverage"
+        ],
+        "notes": "The charity sets out London eligibility, support options and the approved referral process. Its home page confirms the Christmas pause and reopening date.",
+        "evidenceUrls": [
+          "https://www.foodchain.org.uk/get-support/how-to-access-services/",
+          "https://www.foodchain.org.uk/"
+        ]
+      },
+      "serviceNotice": {
+        "text": "Referrals pause from midday on 21 December 2026 until the morning of 4 January 2027.",
+        "through": "2027-01-04",
+        "checkedOn": "2026-12-18",
+        "source": "https://www.foodchain.org.uk/"
+      },
+      "servesAreas": [
+        "brent",
+        "harrow",
+        "kensington-chelsea",
+        "westminster",
+        "camden",
+        "hillingdon",
+        "ealing",
+        "barnet",
+        "islington",
+        "hammersmith-fulham",
+        "hounslow",
+        "richmond-upon-thames"
+      ]
+    },
+    {
+      "id": "wider-positively-connected",
+      "directoryId": "wider-support",
+      "name": "Positively Connected — LGBTQ+ peer group for people living with HIV",
+      "category": "Culture, identity and belonging",
+      "description": "Meet other LGBTQ+ people living with HIV and talk about relationships, confidence, work and wellbeing with a peer supporter and coach.",
+      "who": "LGBTQ+ people living with HIV across London, whether recently diagnosed or living with HIV for years.",
+      "access": "Call Positively UK or email info@positivelyuk.org to ask about joining Positively Connected.",
+      "check": "Ask about the next meeting, costs and access before travelling.",
+      "coverage": "London-wide group meeting at Brick Yard, 28 Charles Square, London N1 6HT.",
+      "url": "https://positivelyuk.org/positively-connected/",
+      "phone": "020 7713 0444",
+      "picture": "people",
+      "tags": [
+        "LGBTQ+",
+        "London",
+        "HIV",
+        "gay",
+        "bisexual",
+        "queer",
+        "coaching",
+        "peer support",
+        "social group",
+        "Living Well"
+      ],
+      "audiences": [
+        "lgbtq"
+      ],
+      "facets": [
+        "peer-support"
+      ],
+      "lastChecked": "2026-12-18",
+      "nextReview": "2027-01-15",
+      "sourceUrl": "https://positivelyuk.org/positively-connected/",
+      "sourceOwner": "Positively UK and Living Well",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-12-18",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "phone",
+          "url",
+          "coverage"
+        ],
+        "notes": "The programme and provider account confirm a pan-London LGBTQ+ group, meeting venue and joint delivery. Positively UK lists the public phone and email. The older Gay Men’s Project is closed.",
+        "evidenceUrls": [
+          "https://positivelyuk.org/positively-connected/",
+          "https://positivelyuk.org/reclaiming-social-connexion-with-positively-connected/",
+          "https://positivelyuk.org/contactus/"
+        ]
+      },
+      "servesAreas": [
+        "brent",
+        "harrow",
+        "kensington-chelsea",
+        "westminster",
+        "camden",
+        "hillingdon",
+        "ealing",
+        "barnet",
+        "islington",
+        "hammersmith-fulham",
+        "hounslow",
+        "richmond-upon-thames"
+      ]
+    },
+    {
+      "id": "wider-positively-uk-womens-rise",
+      "directoryId": "wider-support",
+      "name": "Positively UK — Women’s RISE Project",
+      "category": "Culture, identity and belonging",
+      "description": "Join a women’s community chat on Zoom, try beginner craft workshops in London or learn more about living well with HIV.",
+      "who": "Women living with HIV.",
+      "access": "Call Positively UK or email info@positivelyuk.org to ask about the next RISE group.",
+      "check": "Ask in advance about costs and help with travel or childcare. Reimbursement is restricted to women who are out of work, have no recourse to public funds or are seeking asylum.",
+      "coverage": "In-person workshops in London and community chats online.",
+      "url": "https://positivelyuk.org/women/",
+      "phone": "020 7713 0444",
+      "picture": "people",
+      "tags": [
+        "London",
+        "women",
+        "HIV",
+        "community chat",
+        "creative workshops",
+        "crafts",
+        "wellbeing",
+        "online",
+        "Zoom"
+      ],
+      "audiences": [
+        "women"
+      ],
+      "lastChecked": "2026-12-18",
+      "nextReview": "2027-01-15",
+      "sourceUrl": "https://positivelyuk.org/women/",
+      "sourceOwner": "Positively UK",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-12-18",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "phone",
+          "url",
+          "coverage"
+        ],
+        "notes": "The Women’s RISE page confirms eligibility, in-person and online activities and limits on reimbursement. Positively UK lists a general contact number and email. The separate borough-specific Bridges group is excluded.",
+        "evidenceUrls": [
+          "https://positivelyuk.org/women/",
+          "https://positivelyuk.org/contactus/"
+        ]
+      }
+    },
+    {
+      "id": "wider-positively-uk-welfare",
+      "directoryId": "wider-support",
+      "name": "Positively UK — benefits, debt and housing advice",
+      "category": "Money and benefits",
+      "description": "Get help with benefits claims, debt, rent arrears or housing applications. Advisers can also refer you to specialist immigration support.",
+      "who": "People living with HIV in London.",
+      "access": "Call Positively UK or use “Make a referral” on its contact page to request welfare advice.",
+      "check": "Housing advice prioritises people facing homelessness. The charity warns of long waits. Ask about current times and any costs.",
+      "coverage": "Across London.",
+      "url": "https://positivelyuk.org/welfare-rights-advice/",
+      "phone": "020 7713 0444",
+      "picture": "choice",
+      "tags": [
+        "London",
+        "HIV",
+        "welfare rights",
+        "benefits",
+        "PIP",
+        "debt",
+        "housing",
+        "rent arrears",
+        "hardship",
+        "immigration"
+      ],
+      "audiences": [],
+      "needs": [
+        "benefits",
+        "debt",
+        "housing",
+        "money"
+      ],
+      "lastChecked": "2026-12-18",
+      "nextReview": "2027-01-15",
+      "sourceUrl": "https://positivelyuk.org/welfare-rights-advice/",
+      "sourceOwner": "Positively UK",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-12-18",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "phone",
+          "url",
+          "coverage"
+        ],
+        "notes": "The charity confirms London-wide welfare, debt and housing advice for people living with HIV. Its notice prioritises homelessness. The contact page links to the referral form.",
+        "evidenceUrls": [
+          "https://positivelyuk.org/welfare-rights-advice/",
+          "https://positivelyuk.org/contactus/"
+        ]
+      },
+      "servesAreas": [
+        "brent",
+        "harrow",
+        "kensington-chelsea",
+        "westminster",
+        "camden",
+        "hillingdon",
+        "ealing",
+        "barnet",
+        "islington",
+        "hammersmith-fulham",
+        "hounslow",
+        "richmond-upon-thames"
+      ]
+    },
+    {
+      "id": "wider-tht-direct",
+      "directoryId": "wider-support",
+      "name": "Terrence Higgins Trust — THT Direct",
+      "category": "Physical health and care",
+      "description": "Speak to an adviser about HIV or sexual health, get emotional support and find local services.",
+      "who": "Anyone in the UK with questions about HIV or sexual health.",
+      "access": "Call 0808 802 1221 or use the confidential live chat on the THT Direct page.",
+      "check": "Calls are free from UK landlines and most major mobile networks. The usual hours are Monday to Friday, 10am to 6pm.",
+      "coverage": "UK-wide telephone and online service.",
+      "url": "https://tht.org.uk/get-help/services/tht-direct-helpline",
+      "phone": "0808 802 1221",
+      "picture": "phone",
+      "tags": [
+        "HIV",
+        "sexual health",
+        "advice",
+        "helpline",
+        "live chat",
+        "THT",
+        "UK",
+        "PrEP",
+        "PEP"
+      ],
+      "audiences": [],
+      "national": true,
+      "lastChecked": "2026-12-18",
+      "nextReview": "2027-01-15",
+      "sourceUrl": "https://tht.org.uk/get-help/services/tht-direct-helpline",
+      "sourceOwner": "Terrence Higgins Trust",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-12-18",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "phone",
+          "url",
+          "coverage"
+        ],
+        "notes": "The charity lists the helpline and live chat, their opening hours, call costs and signposting to local services across the UK.",
+        "evidenceUrls": [
+          "https://tht.org.uk/get-help/services/tht-direct-helpline"
+        ]
+      },
+      "serviceNotice": {
+        "text": "THT Direct lists revised Christmas opening hours of 10am to 4pm on 24, 29, 30 and 31 December 2026.",
+        "through": "2027-01-01",
+        "checkedOn": "2026-12-18",
+        "source": "https://tht.org.uk/get-help/services/tht-direct-helpline"
+      }
+    },
+    {
+      "id": "wider-tht-my-community",
+      "directoryId": "wider-support",
+      "name": "Terrence Higgins Trust — My Community HIV peer forum",
+      "category": "Social connection and activities",
+      "description": "A moderated online community to share experiences, join discussions and find groups and events with other people living with HIV.",
+      "who": "Anyone living with HIV in the UK.",
+      "access": "Choose “Join My Community” on the charity’s page. You can use a web browser or the Mighty Networks app.",
+      "check": "Membership is free. You can choose a display name and leave your profile picture blank.",
+      "coverage": "Online throughout the UK.",
+      "url": "https://tht.org.uk/get-help/support-living-well-hiv/my-community-forum",
+      "phone": "",
+      "picture": "people",
+      "tags": [
+        "HIV",
+        "THT",
+        "peer support",
+        "online forum",
+        "community",
+        "new diagnosis",
+        "free",
+        "UK"
+      ],
+      "audiences": [],
+      "national": true,
+      "facets": [
+        "peer-support"
+      ],
+      "lastChecked": "2026-12-18",
+      "nextReview": "2027-01-15",
+      "sourceUrl": "https://tht.org.uk/get-help/support-living-well-hiv/my-community-forum",
+      "sourceOwner": "Terrence Higgins Trust",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-12-18",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "url",
+          "coverage"
+        ],
+        "notes": "Terrence Higgins Trust confirms free access for UK residents living with HIV, the joining links, moderation and profile options.",
+        "evidenceUrls": [
+          "https://tht.org.uk/get-help/support-living-well-hiv/my-community-forum"
+        ]
+      }
+    },
+    {
+      "id": "wider-national-aids-trust-discrimination",
+      "directoryId": "wider-support",
+      "name": "National AIDS Trust — HIV discrimination advice",
+      "category": "Legal advice and rights",
+      "description": "Talk through unfair treatment linked to HIV, get advice about your options and ask for help writing a complaint.",
+      "who": "People living with or affected by HIV who think they may have experienced discrimination.",
+      "access": "Use the email link on the advice page to describe what happened to the discrimination caseworker. The phone number is for general enquiries.",
+      "check": "Advice is free and confidential. Legal representation is not guaranteed. Get consent before sharing someone else’s personal details.",
+      "coverage": "UK HIV rights charity based in London. Contact the team by email for advice.",
+      "url": "https://nat.org.uk/about-hiv/discrimination-advice-and-support-service/",
+      "phone": "020 7814 6767",
+      "picture": "talk",
+      "tags": [
+        "HIV",
+        "AIDS",
+        "discrimination",
+        "legal advice",
+        "rights",
+        "stigma",
+        "complaints",
+        "advocacy",
+        "free",
+        "London"
+      ],
+      "audiences": [],
+      "needs": [
+        "discrimination",
+        "rights",
+        "legal"
+      ],
+      "lastChecked": "2026-12-18",
+      "nextReview": "2027-01-15",
+      "sourceUrl": "https://nat.org.uk/about-hiv/discrimination-advice-and-support-service/",
+      "sourceOwner": "National AIDS Trust",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-12-18",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "phone",
+          "url",
+          "coverage"
+        ],
+        "notes": "The casework page explains who can contact the team, the advice available, confidentiality, consent and limits on legal representation. The charity lists a general office number and separate casework email link.",
+        "evidenceUrls": [
+          "https://nat.org.uk/about-hiv/discrimination-advice-and-support-service/",
+          "https://nat.org.uk/",
+          "https://nat.org.uk/contact-us/"
+        ]
+      }
+    },
+    {
+      "id": "wider-elop-support",
+      "directoryId": "wider-support",
+      "name": "ELOP — LGBTQ+ counselling and community groups",
+      "category": "Mental health and wellbeing",
+      "description": "Counselling, mental health support, wellbeing groups and community activities. ELOP also runs Youth Out East for young people.",
+      "who": "LGBTQ+ people in London. Individual services have different age groups.",
+      "access": "Call or email info@elop.org to ask about counselling, groups or youth activities.",
+      "check": "The team is still running services while the website is rebuilt. Ask about fees, eligibility, waiting times and how to join.",
+      "coverage": "London.",
+      "url": "https://www.elop.org/",
+      "phone": "07908 553744",
+      "picture": "talk",
+      "tags": [
+        "LGBTQ+",
+        "counselling",
+        "wellbeing",
+        "social groups",
+        "youth",
+        "East London Out Project"
+      ],
+      "audiences": [
+        "lgbtq"
+      ],
+      "lastChecked": "2026-12-18",
+      "nextReview": "2027-01-15",
+      "sourceUrl": "https://www.elop.org/",
+      "sourceOwner": "East London Out Project (ELOP)",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-12-18",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "url",
+          "coverage",
+          "phone"
+        ],
+        "notes": "ELOP confirms its London services continue during the website rebuild and lists its public phone and email. Programme details and available places need checking.",
+        "evidenceUrls": [
+          "https://www.elop.org/"
+        ]
+      },
+      "servesAreas": [
+        "brent",
+        "harrow",
+        "kensington-chelsea",
+        "westminster",
+        "camden",
+        "hillingdon",
+        "ealing",
+        "barnet",
+        "islington",
+        "hammersmith-fulham",
+        "hounslow",
+        "richmond-upon-thames"
+      ]
+    },
+    {
+      "id": "wider-lgbt-hero-hangouts",
+      "directoryId": "wider-support",
+      "name": "LGBT HERO — online HangOuts",
+      "category": "Culture, identity and belonging",
+      "description": "Facilitated Zoom groups to meet people, talk about shared experiences and try creative activities. You can spend more time listening than talking.",
+      "who": "LGBTQ+ adults aged 18 and over. There are separate groups for people aged 50+, trans and non-binary people, and gay, bi and trans men of South Asian heritage.",
+      "access": "Choose a HangOut and use the Eventbrite link on the website to book. Read the group agreement before joining.",
+      "check": "Check who the session is for, the cost and the Zoom arrangements. For the general LGBTQ+ group, contact the facilitator in advance if you want to keep your camera off.",
+      "coverage": "Online via Zoom.",
+      "url": "https://www.lgbthero.org.uk/pages/category/hangouts",
+      "phone": "",
+      "picture": "people",
+      "tags": [
+        "LGBTQ+",
+        "peer support",
+        "online",
+        "Zoom",
+        "isolation",
+        "older people",
+        "South Asian",
+        "trans",
+        "social groups"
+      ],
+      "audiences": [
+        "lgbtq",
+        "older",
+        "trans",
+        "culture-faith"
+      ],
+      "lastChecked": "2026-12-18",
+      "nextReview": "2027-01-15",
+      "sourceUrl": "https://www.lgbthero.org.uk/pages/category/hangouts",
+      "sourceOwner": "LGBT HERO",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-12-18",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "url",
+          "coverage"
+        ],
+        "notes": "The provider describes its separate 18+ social and peer groups, how to book and the camera arrangements for the general group.",
+        "evidenceUrls": [
+          "https://www.lgbthero.org.uk/pages/category/hangouts",
+          "https://www.lgbthero.org.uk/lgbtq-hangouts"
+        ]
+      }
+    },
+    {
+      "id": "wider-gendered-intelligence-youth",
+      "directoryId": "wider-support",
+      "name": "Gendered Intelligence — London youth groups",
+      "category": "Culture, identity and belonging",
+      "description": "Free groups with trans youth workers. Choose activities such as arts and crafts, join a conversation or spend time with other young people. Introductions are optional.",
+      "who": "Trans, non-binary and gender-questioning young people aged 8 to 25. Each group covers a different age range.",
+      "access": "Email youthwork@genderedintelligence.co.uk to ask about joining the right group for your age.",
+      "check": "Confirm the next date, location and access arrangements with the youth team.",
+      "coverage": "In person in Westminster and central London.",
+      "url": "https://genderedintelligence.co.uk/services/104-in-person-london-youth-groups-8-25",
+      "phone": "",
+      "picture": "people",
+      "tags": [
+        "LGBTQ+",
+        "trans",
+        "non-binary",
+        "gender questioning",
+        "free",
+        "youth groups",
+        "Westminster",
+        "swimming"
+      ],
+      "audiences": [
+        "lgbtq",
+        "trans",
+        "young-adults"
+      ],
+      "lastChecked": "2026-12-18",
+      "nextReview": "2027-01-15",
+      "sourceUrl": "https://genderedintelligence.co.uk/services/104-in-person-london-youth-groups-8-25",
+      "sourceOwner": "Gendered Intelligence",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-12-18",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "url",
+          "coverage"
+        ],
+        "notes": "The London youth page lists free age-specific groups, activities and the shared youth work contact. Exact venues are not reproduced.",
+        "evidenceUrls": [
+          "https://genderedintelligence.co.uk/services/104-in-person-london-youth-groups-8-25"
+        ]
+      }
+    },
+    {
+      "id": "wider-mosaic-youth-club",
+      "directoryId": "wider-support",
+      "name": "Mosaic — LGBT+ Young Persons Club, ages 12–18",
+      "category": "Culture, identity and belonging",
+      "description": "A weekly youth club with workshops, friendships and support. Members can also join cultural outings around London.",
+      "who": "LGBT+ young people aged 12 to 18.",
+      "access": "The young person should complete the sign-up form on the club page themselves. Mosaic shares the meeting address after registration.",
+      "check": "Mosaic says most activities are free. Ask about any costs, help with fees and access needs before attending.",
+      "coverage": "Camden, with cultural outings across London.",
+      "url": "https://www.mosaictrust.org.uk/young-persons-club/",
+      "phone": "",
+      "picture": "people",
+      "tags": [
+        "LGBTQ+",
+        "Mosaic Trust",
+        "youth club",
+        "teenagers",
+        "friendship",
+        "Camden",
+        "workshops"
+      ],
+      "audiences": [
+        "lgbtq"
+      ],
+      "lastChecked": "2026-12-18",
+      "nextReview": "2027-01-15",
+      "sourceUrl": "https://www.mosaictrust.org.uk/young-persons-club/",
+      "sourceOwner": "Mosaic LGBT+ Young Persons’ Trust",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-12-18",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "url",
+          "coverage"
+        ],
+        "notes": "The club page confirms its 12–18 age range, youth-led sign-up, approximate area and arrangements for charges. The meeting address is private.",
+        "evidenceUrls": [
+          "https://www.mosaictrust.org.uk/young-persons-club/"
+        ]
+      }
+    },
+    {
+      "id": "wider-mosaic-young-adults",
+      "directoryId": "wider-support",
+      "name": "Mosaic — LGBT+ Young Adults Group, ages 18–25",
+      "category": "Culture, identity and belonging",
+      "description": "Monthly meetings to make friends and get support. Mosaic also offers mentoring, a clothes swap and trips to cultural venues.",
+      "who": "LGBT+ young adults aged 18 to 25.",
+      "access": "Use the Young Adults Group registration link on the website. Mosaic shares the venue with members.",
+      "check": "Mosaic says most activities are free. Ask about any costs, help with fees and access needs before attending.",
+      "coverage": "Camden, with cultural outings across London.",
+      "url": "https://www.mosaictrust.org.uk/young-adults/",
+      "phone": "",
+      "picture": "people",
+      "tags": [
+        "LGBTQ+",
+        "Mosaic Trust",
+        "young adults",
+        "mentoring",
+        "clothes swap",
+        "Camden",
+        "friends"
+      ],
+      "audiences": [
+        "lgbtq",
+        "young-adults"
+      ],
+      "lastChecked": "2026-12-18",
+      "nextReview": "2027-01-15",
+      "sourceUrl": "https://www.mosaictrust.org.uk/young-adults/",
+      "sourceOwner": "Mosaic LGBT+ Young Persons’ Trust",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-12-18",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "url",
+          "coverage"
+        ],
+        "notes": "The young adults page confirms the 18–25 age range, monthly meetings, access route and details of other programmes. Individual schemes have their own requirements.",
+        "evidenceUrls": [
+          "https://www.mosaictrust.org.uk/young-adults/"
+        ]
+      }
+    },
+    {
+      "id": "wider-free2b-parents",
+      "directoryId": "wider-support",
+      "name": "Free2B — support for parents of trans children",
+      "category": "Carers and family",
+      "description": "Online peer support for parents. Topics include coming out, bullying and working with schools. There is also a guide for parents.",
+      "who": "Parents of trans and gender-diverse children, including adult children. Other family members can ask about support.",
+      "access": "Email hello@free2b.lgbt or call the team to ask about joining.",
+      "check": "Ask about the next meeting, any charges and the format. Check before travelling for occasional in-person trips.",
+      "coverage": "London-based service with online meetings.",
+      "url": "https://free2b.lgbt/parents-carers/",
+      "phone": "07757 502 726",
+      "picture": "people",
+      "tags": [
+        "LGBTQ+",
+        "trans",
+        "parents",
+        "carers",
+        "families",
+        "school",
+        "online",
+        "bullying"
+      ],
+      "audiences": [
+        "lgbtq",
+        "pregnancy-parents",
+        "carers",
+        "relationships"
+      ],
+      "lastChecked": "2026-12-18",
+      "nextReview": "2027-01-15",
+      "sourceUrl": "https://free2b.lgbt/parents-carers/",
+      "sourceOwner": "Free2B Alliance",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-12-18",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "url",
+          "coverage",
+          "phone"
+        ],
+        "notes": "Free2B confirms its London base, parent support, contact details and festive break. Session frequency varies between pages so users are asked to check.",
+        "evidenceUrls": [
+          "https://free2b.lgbt/parents-carers/",
+          "https://free2b.lgbt/contact/",
+          "https://free2b.lgbt/about-us/"
+        ]
+      },
+      "serviceNotice": {
+        "text": "Free2B closes from 21 December 2026 and plans to return on 5 January 2027.",
+        "through": "2027-01-05",
+        "checkedOn": "2026-12-18",
+        "source": "https://free2b.lgbt/parents-carers/"
+      }
+    },
+    {
+      "id": "wider-families-together-london",
+      "directoryId": "wider-support",
+      "name": "Families Together London — support for families and friends",
+      "category": "Carers and family",
+      "description": "Talk with other families by phone, in a confidential meeting in Battersea or on Zoom. One online group is specifically for parents of trans children.",
+      "who": "Parents, relatives and friends of lesbian, gay, bisexual and trans people.",
+      "access": "Call between 9am and 9pm or use the contact page to ask about support and joining a meeting.",
+      "check": "Check the next date, access needs and any costs with the group before attending.",
+      "coverage": "Battersea in south London, by phone and on Zoom.",
+      "url": "https://www.familiestogetherlondon.com/",
+      "phone": "0118 940 3160",
+      "picture": "people",
+      "tags": [
+        "LGBTQ+",
+        "parents",
+        "friends",
+        "relatives",
+        "trans children",
+        "peer support",
+        "Battersea",
+        "online"
+      ],
+      "audiences": [
+        "lgbtq",
+        "relationships",
+        "pregnancy-parents"
+      ],
+      "lastChecked": "2026-12-18",
+      "nextReview": "2027-01-15",
+      "sourceUrl": "https://www.familiestogetherlondon.com/",
+      "sourceOwner": "Families Together London",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-12-18",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "url",
+          "coverage",
+          "phone"
+        ],
+        "notes": "The group publishes its helpline, calling hours, Zoom options and Battersea meetings. The family group and the parents of trans children group have distinct arrangements.",
+        "evidenceUrls": [
+          "https://www.familiestogetherlondon.com/",
+          "https://www.familiestogetherlondon.com/contact",
+          "https://www.familiestogetherlondon.com/about"
+        ]
+      }
+    },
+    {
+      "id": "wider-maari-house",
+      "directoryId": "wider-support",
+      "name": "The Outside Project — Maari House winter shelter",
+      "category": "Housing and homelessness",
+      "description": "Short-term emergency accommodation in south London, with a weekly meeting to help you work on your housing options.",
+      "who": "LGBTIQ+ women and trans+ people who are homeless, sleeping rough, facing violence, abuse or exploitation, or at immediate risk of losing their home.",
+      "access": "Use the self-referral form on the Maari House page. The project arranges an intake meeting and does not accept agency referrals.",
+      "check": "This winter service runs from December 2026 to April 2027. A referral does not guarantee a place. Check current capacity and any costs with the team.",
+      "coverage": "South London.",
+      "url": "https://lgbtiqoutside.org/Maari-House/",
+      "phone": "",
+      "picture": "home",
+      "tags": [
+        "LGBTQ+",
+        "LGBTIQ+",
+        "trans",
+        "women",
+        "homelessness",
+        "rough sleeping",
+        "housing",
+        "domestic abuse",
+        "self-referral"
+      ],
+      "audiences": [
+        "lgbtq",
+        "women",
+        "trans"
+      ],
+      "lastChecked": "2026-12-18",
+      "nextReview": "2027-01-15",
+      "sourceUrl": "https://lgbtiqoutside.org/Maari-House/",
+      "sourceOwner": "The Outside Project",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-12-18",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "url",
+          "coverage"
+        ],
+        "notes": "The current Maari House page confirms the 2026–27 winter period, target group, self-referral requirement and weekly housing meetings. Review before the season ends. No shelter address published here.",
+        "evidenceUrls": [
+          "https://lgbtiqoutside.org/Maari-House/"
+        ]
+      }
+    },
+    {
+      "id": "wider-african-rainbow-family",
+      "directoryId": "wider-support",
+      "name": "African Rainbow Family — refugee and asylum support",
+      "category": "Culture, identity and belonging",
+      "description": "Peer support, advocacy, free counselling and social activities from a charity led by people with lived experience of seeking safety.",
+      "who": "LGBTIQ+ refugees and people seeking asylum, particularly those of African heritage and the global majority.",
+      "access": "Choose Referral Form under Contact Us on the charity website. The team will assess what support you need.",
+      "check": "Ask which services are running in London, how long you may wait and whether there are any costs.",
+      "coverage": "A UK network with a London centre.",
+      "url": "https://africanrainbowfamily.org/about-us/",
+      "phone": "",
+      "picture": "talk",
+      "tags": [
+        "LGBTQ+",
+        "refugees",
+        "asylum seekers",
+        "LGBTIQ+",
+        "African heritage",
+        "advocacy",
+        "peer support",
+        "counselling"
+      ],
+      "audiences": [
+        "lgbtq",
+        "culture-faith"
+      ],
+      "lastChecked": "2026-12-18",
+      "nextReview": "2027-01-15",
+      "sourceUrl": "https://africanrainbowfamily.org/about-us/",
+      "sourceOwner": "African Rainbow Family",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-12-18",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "url",
+          "coverage"
+        ],
+        "notes": "The charity confirms peer support, social activities, free counselling and its London centre. Its referral page sets out the request and assessment process.",
+        "evidenceUrls": [
+          "https://africanrainbowfamily.org/about-us/",
+          "https://africanrainbowfamily.org/forms/"
+        ]
+      }
+    },
+    {
+      "id": "wider-london-bisexuals",
+      "directoryId": "wider-support",
+      "name": "London Bisexuals — bi+ social meetups",
+      "category": "Culture, identity and belonging",
+      "description": "Meet people at pub socials, picnics, walks and trips to arts events.",
+      "who": "Bi, pan, queer, fluid and questioning people, along with supportive partners, friends and allies.",
+      "access": "Join London Bisexuals on Meetup. Pick a date and let the organiser know you are coming.",
+      "check": "Most meetups are free. Check any ticket costs and age limits, especially for events put on by other groups. The monthly Soho pub social is for over 18s.",
+      "coverage": "London, with different venues for each activity.",
+      "url": "https://www.meetup.com/london-bisexuals/",
+      "phone": "",
+      "picture": "people",
+      "tags": [
+        "LGBTQ+",
+        "bisexual",
+        "pansexual",
+        "questioning",
+        "social groups",
+        "walks"
+      ],
+      "audiences": [
+        "lgbtq"
+      ],
+      "lastChecked": "2026-12-18",
+      "nextReview": "2027-01-15",
+      "sourceUrl": "https://www.meetup.com/london-bisexuals/",
+      "sourceOwner": "London Bisexuals",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-12-18",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "url",
+          "coverage"
+        ],
+        "notes": "The group’s Meetup page describes who can attend, social activities and typical costs. The Soho pub listing specifies 18+.",
+        "evidenceUrls": [
+          "https://www.meetup.com/london-bisexuals/"
+        ]
+      }
+    },
+    {
+      "id": "wider-lesbian-discussion-group",
+      "directoryId": "wider-support",
+      "name": "Lesbian Discussion Group at Gay’s the Word",
+      "category": "Culture, identity and belonging",
+      "description": "Join a Wednesday conversation about lesbian life, relationships, politics or current affairs. You can just listen if you prefer.",
+      "who": "Women interested in lesbian issues. There is also a separate group for older lesbians.",
+      "access": "Come to Gay’s the Word, 66 Marchmont Street, London WC1N 1AB. No booking is needed. The group suggests arriving 15 minutes early as places are limited.",
+      "check": "Check start times, access and any contribution before travelling. The older group meets earlier on the last Wednesday of the month.",
+      "coverage": "London, in person in Bloomsbury.",
+      "url": "https://www.lesbiandiscussiongroup.com/",
+      "phone": "",
+      "picture": "people",
+      "tags": [
+        "LGBTQ+",
+        "lesbian",
+        "discussion",
+        "social groups",
+        "older lesbians"
+      ],
+      "audiences": [
+        "lgbtq",
+        "women",
+        "older"
+      ],
+      "lastChecked": "2026-12-18",
+      "nextReview": "2027-01-15",
+      "sourceUrl": "https://www.lesbiandiscussiongroup.com/",
+      "sourceOwner": "Lesbian Discussion Group",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-12-18",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "url",
+          "coverage"
+        ],
+        "notes": "The group’s home, about and contact pages cover the venue, audience, separate older group and first-come arrangements.",
+        "evidenceUrls": [
+          "https://www.lesbiandiscussiongroup.com/",
+          "https://www.lesbiandiscussiongroup.com/abouttheldg.html",
+          "https://www.lesbiandiscussiongroup.com/contact.html"
+        ]
+      }
+    },
+    {
+      "id": "wider-deaf-rainbow-uk",
+      "directoryId": "wider-support",
+      "name": "Deaf Rainbow UK — BSL resources and community",
+      "category": "Culture, identity and belonging",
+      "description": "Explore a British Sign Language glossary, videos about coming out and Deaf LGBTQ+ history. Volunteers also run workshops and community activities.",
+      "who": "Deaf LGBTQ+ people and anyone looking for information in British Sign Language.",
+      "access": "Use the Info & Resources page or email hello@deafrainbowuk.org.uk to ask about taking part.",
+      "check": "Check dates, locations, access and costs for individual events. A volunteer may take time to reply.",
+      "coverage": "UK-wide online resources available across London, with some activities in London.",
+      "url": "https://deafrainbowuk.org.uk/info-resources/",
+      "phone": "",
+      "picture": "talk",
+      "tags": [
+        "LGBTQ+",
+        "Deaf",
+        "BSL",
+        "British Sign Language",
+        "workshops"
+      ],
+      "audiences": [
+        "lgbtq",
+        "disabled"
+      ],
+      "lastChecked": "2026-12-18",
+      "nextReview": "2027-01-15",
+      "sourceUrl": "https://deafrainbowuk.org.uk/info-resources/",
+      "sourceOwner": "Deaf Rainbow UK",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-12-18",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "url",
+          "coverage"
+        ],
+        "notes": "The charity describes its volunteer team, Deaf LGBTQ+ events, BSL resources and public email on its own website.",
+        "evidenceUrls": [
+          "https://deafrainbowuk.org.uk/info-resources/",
+          "https://deafrainbowuk.org.uk/about/",
+          "https://deafrainbowuk.org.uk/contact-us/"
+        ]
+      }
+    },
+    {
+      "id": "wider-blkout-uk",
+      "directoryId": "wider-support",
+      "name": "BLKOUT UK — community for Black queer men",
+      "category": "Culture, identity and belonging",
+      "description": "Find local groups, cultural events, creative projects and opportunities to learn with other Black queer men.",
+      "who": "Black queer men, including gay, bi and trans men.",
+      "access": "Choose Events on the website and look for your area. Use the individual listing to find out how to join.",
+      "check": "The calendar includes other organisers’ events and adult nightlife. Check who the event is for, age limits, access and ticket costs.",
+      "coverage": "UK-wide, including London activities in Brent, Camden and Westminster.",
+      "url": "https://blkoutuk.com/",
+      "phone": "",
+      "picture": "people",
+      "tags": [
+        "LGBTQ+",
+        "Black queer men",
+        "gay",
+        "bisexual",
+        "arts",
+        "social groups"
+      ],
+      "audiences": [
+        "lgbtq",
+        "men",
+        "culture-faith",
+        "trans"
+      ],
+      "lastChecked": "2026-12-18",
+      "nextReview": "2027-01-15",
+      "sourceUrl": "https://blkoutuk.com/",
+      "sourceOwner": "BLKOUT UK",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-12-18",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "url",
+          "coverage"
+        ],
+        "notes": "The collective’s website describes the community it serves and links to listings by London borough and organiser.",
+        "evidenceUrls": [
+          "https://blkoutuk.com/",
+          "https://events.blkoutuk.com/"
+        ]
+      }
+    },
+    {
+      "id": "wider-pink-singers",
+      "directoryId": "wider-support",
+      "name": "Pink Singers — London LGBTQ+ choir",
+      "category": "Arts and creativity",
+      "description": "Sing with a London LGBTQ+ choir at Sunday afternoon rehearsals. You do not need to read sheet music.",
+      "who": "Adults aged 18 and over who would like to sing in a choir.",
+      "access": "Email joining@pinksingers.co.uk to ask about open rehearsals and the next auditions. You need to audition to become a regular member.",
+      "check": "Ask about current donations and reduced rates. Members are expected to attend at least 70% of rehearsals.",
+      "coverage": "Central London.",
+      "url": "https://www.pinksingers.co.uk/membership/",
+      "phone": "",
+      "picture": "community",
+      "tags": [
+        "LGBTQ+",
+        "singing",
+        "choir",
+        "music",
+        "rehearsals"
+      ],
+      "audiences": [
+        "lgbtq"
+      ],
+      "lastChecked": "2026-12-18",
+      "nextReview": "2027-01-15",
+      "sourceUrl": "https://www.pinksingers.co.uk/membership/",
+      "sourceOwner": "Pink Singers",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-12-18",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "url",
+          "coverage"
+        ],
+        "notes": "The choir lists its age limit, auditions, open rehearsals, joining address and attendance expectations. Older donation figures have been omitted.",
+        "evidenceUrls": [
+          "https://www.pinksingers.co.uk/membership/"
+        ]
+      }
+    },
+    {
+      "id": "wider-queer-britain",
+      "directoryId": "wider-support",
+      "name": "Queer Britain — LGBTQ+ museum",
+      "category": "Arts and creativity",
+      "description": "Explore LGBTQ+ history through exhibitions and creative events. The museum has step-free access and a visual guide for visitors.",
+      "who": "Visitors of all ages.",
+      "access": "Book online or visit 2 Granary Square, King’s Cross, London N1C 4BH. For enquiries email hello@queerbritain.org.uk.",
+      "check": "Museum entry is pay what you can. You can visit for free on arrival. Check opening times and any separate event charges.",
+      "coverage": "King’s Cross, London.",
+      "url": "https://queerbritain.org.uk/visit",
+      "phone": "",
+      "picture": "book",
+      "tags": [
+        "LGBTQ+",
+        "museum",
+        "exhibitions",
+        "history",
+        "art",
+        "step-free"
+      ],
+      "audiences": [
+        "lgbtq"
+      ],
+      "lastChecked": "2026-12-18",
+      "nextReview": "2027-01-15",
+      "sourceUrl": "https://queerbritain.org.uk/visit",
+      "sourceOwner": "Queer Britain",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-12-18",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "url",
+          "coverage"
+        ],
+        "notes": "The museum’s visit page and FAQ list its holiday closure, admission policy, address, access and contact details.",
+        "evidenceUrls": [
+          "https://queerbritain.org.uk/visit",
+          "https://queerbritain.org.uk/faq"
+        ]
+      },
+      "serviceNotice": {
+        "text": "The museum closes on 22 December 2026 and reopens on 7 January 2027.",
+        "through": "2027-01-07",
+        "checkedOn": "2026-12-18",
+        "source": "https://queerbritain.org.uk/visit"
+      }
+    },
+    {
+      "id": "wider-laviot",
+      "directoryId": "wider-support",
+      "name": "Laviot — Jewish LGBTQ+ community",
+      "category": "Culture, identity and belonging",
+      "description": "A volunteer-run group where Jewish LGBTQ+ women and non-binary people can meet and share experiences across religious traditions.",
+      "who": "LGBTQ+ Jewish women and non-binary people. Some activities are also open to allies.",
+      "access": "Use the contact form or email laviotinfo@gmail.com to ask about joining the mailing list and upcoming activities.",
+      "check": "Ask whether a meeting is planned, who can attend and whether there is a cost before making travel plans.",
+      "coverage": "London and online.",
+      "url": "https://www.laviot.org/",
+      "phone": "",
+      "picture": "people",
+      "tags": [
+        "LGBTQ+",
+        "Jewish",
+        "faith",
+        "lesbian",
+        "non-binary",
+        "social groups"
+      ],
+      "audiences": [
+        "lgbtq",
+        "women",
+        "culture-faith"
+      ],
+      "lastChecked": "2026-12-18",
+      "nextReview": "2027-01-15",
+      "sourceUrl": "https://www.laviot.org/",
+      "sourceOwner": "Laviot",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-12-18",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "url",
+          "coverage"
+        ],
+        "notes": "The group’s website confirms its audience and contact options. No current meeting dates confirmed.",
+        "evidenceUrls": [
+          "https://www.laviot.org/"
+        ]
+      }
+    },
+    {
+      "id": "wider-proudminds-london",
+      "directoryId": "wider-support",
+      "name": "ProudMinds — LGBTQIA+ ADHD drop-in",
+      "category": "Disability and neurodiversity",
+      "description": "Meet other LGBTQIA+ adults, try a creative activity or spend time in the quiet area. You can listen without speaking and take breaks when you like.",
+      "who": "LGBTQIA+ adults with ADHD, including people who are self-identified or wondering whether they have ADHD.",
+      "access": "Email hello@proudminds.lgbt to ask when the London group next meets at the London LGBTQ+ Community Centre, Blackfriars SE1 9JH.",
+      "check": "The group is free. The support page shows an old date, so confirm the next meeting before travelling. Ask in advance about BSL or other access support.",
+      "coverage": "In person in London. The provider also runs a Brighton group.",
+      "url": "https://www.proudminds.lgbt/",
+      "sourceUrl": "https://www.proudminds.lgbt/",
+      "sourceOwner": "ProudMinds",
+      "phone": "",
+      "picture": "people",
+      "tags": [
+        "ADHD",
+        "LGBTQIA+",
+        "queer",
+        "peer support",
+        "sensory",
+        "quiet space",
+        "London",
+        "no diagnosis needed"
+      ],
+      "audiences": [
+        "neurodivergent",
+        "lgbtq"
+      ],
+      "lastChecked": "2026-12-18",
+      "nextReview": "2027-01-15",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-12-18",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "url",
+          "sourceUrl",
+          "sourceOwner",
+          "coverage"
+        ],
+        "notes": "The provider describes the London drop-in, cost, contact and access. The dated example is from 2025, so ask for a new date.",
+        "evidenceUrls": [
+          "https://www.proudminds.lgbt/",
+          "https://www.proudminds.lgbt/supportgroups"
+        ]
+      }
+    },
+    {
+      "id": "wider-qnda-london",
+      "directoryId": "wider-support",
+      "name": "Queer Neurodivergents and Alternatives (QNDA)",
+      "category": "Culture, identity and belonging",
+      "description": "Volunteer hosts run relaxed socials for LGBTQIA+ people. You can ask a host to check in with you during a gathering.",
+      "who": "LGBTQIA+ adults aged 18 and over who are or may be neurodivergent, have experienced mental health difficulties or feel out of place at other social events. No diagnosis needed.",
+      "access": "Email QNDA.Organisation@gmail.com about the next London social. When a date is listed, use the RSVP links to reach Eventbrite.",
+      "check": "The events page still shows a past date. Check the next date, venue access and price with the group.",
+      "coverage": "London, with venues varying by event.",
+      "url": "https://www.queer-neurodivergents-and-alternatives.co.uk/",
+      "sourceUrl": "https://www.queer-neurodivergents-and-alternatives.co.uk/",
+      "sourceOwner": "Queer Neurodivergents and Alternatives",
+      "phone": "",
+      "picture": "people",
+      "tags": [
+        "LGBTQIA+",
+        "queer",
+        "autism",
+        "ADHD",
+        "mental health",
+        "neurodivergent",
+        "social groups",
+        "London"
+      ],
+      "audiences": [
+        "neurodivergent",
+        "lgbtq"
+      ],
+      "lastChecked": "2026-12-18",
+      "nextReview": "2027-01-15",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-12-18",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "url",
+          "sourceUrl",
+          "sourceOwner",
+          "coverage"
+        ],
+        "notes": "The London group confirms its age range, no-diagnosis policy and access contact. The latest event shown is from November 2026.",
+        "evidenceUrls": [
+          "https://www.queer-neurodivergents-and-alternatives.co.uk/",
+          "https://www.queer-neurodivergents-and-alternatives.co.uk/events"
+        ]
+      }
+    },
+    {
+      "id": "wider-adhdaf-plus-london",
+      "directoryId": "wider-support",
+      "name": "ADHDAF+ — London ADHD peer support",
+      "category": "Disability and neurodiversity",
+      "description": "Meet other adults for a two-hour discussion about a different aspect of ADHD each month. You can listen, move around or take a break.",
+      "who": "Adults over 18 with or exploring ADHD, and people supporting someone with ADHD. The group centres marginalised genders and welcomes all genders.",
+      "access": "Find London on the group list and check the date at Almorah Road Community Centre, 58 Almorah Road, London N1 3EU. You can turn up without signing up.",
+      "check": "Free. No diagnosis needed. Email reminders are optional.",
+      "coverage": "In-person London group within a wider network.",
+      "url": "https://www.adhdafplus.org.uk/peersupport",
+      "sourceUrl": "https://www.adhdafplus.org.uk/peersupport",
+      "sourceOwner": "ADHDAF+ Charity",
+      "phone": "",
+      "picture": "people",
+      "tags": [
+        "ADHD",
+        "neurodivergent",
+        "peer support",
+        "drop-in",
+        "no diagnosis needed",
+        "London",
+        "women",
+        "non-binary"
+      ],
+      "audiences": [
+        "neurodivergent",
+        "women",
+        "trans"
+      ],
+      "lastChecked": "2026-12-18",
+      "nextReview": "2027-01-15",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-12-18",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "url",
+          "sourceUrl",
+          "sourceOwner",
+          "coverage"
+        ],
+        "notes": "The group page lists London dates and the venue. The charity’s FAQs and update confirm eligibility, flexible participation and no registration.",
+        "evidenceUrls": [
+          "https://www.adhdafplus.org.uk/peersupport",
+          "https://www.adhdafplus.org.uk/faqs",
+          "https://www.adhdafplus.org.uk/blog/house-of-lords-awards-adhd-xmas-sos"
+        ]
+      }
+    },
+    {
+      "id": "wider-adhd-babes",
+      "directoryId": "wider-support",
+      "name": "ADHD Babes — Black women and non-binary people with ADHD",
+      "category": "Disability and neurodiversity",
+      "description": "A fortnightly online group to talk about living with ADHD, including relationships, work, racism and wellbeing.",
+      "who": "Black women and Black non-binary people of African-Caribbean descent with ADHD.",
+      "access": "Email membership@adhdbabes.com to ask about the next Zoom group and how to join.",
+      "check": "The support group is open to non-members. Optional membership starts at £3 a month, with a no-cost option available by email for people who cannot afford it.",
+      "coverage": "Online peer support. Ask the group about current in-person events.",
+      "url": "https://www.adhdbabes.com/become-a-member",
+      "sourceUrl": "https://www.adhdbabes.com/become-a-member",
+      "sourceOwner": "ADHD Babes",
+      "phone": "",
+      "picture": "people",
+      "tags": [
+        "ADHD",
+        "Black community",
+        "African Caribbean",
+        "women",
+        "non-binary",
+        "peer support",
+        "online",
+        "Zoom"
+      ],
+      "audiences": [
+        "neurodivergent",
+        "women",
+        "culture-faith"
+      ],
+      "lastChecked": "2026-12-18",
+      "nextReview": "2027-01-15",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-12-18",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "url",
+          "sourceUrl",
+          "sourceOwner",
+          "coverage"
+        ],
+        "notes": "The provider lists Zoom support for members and non-members and a free membership option on request. No local event or particular borough is promised.",
+        "evidenceUrls": [
+          "https://www.adhdbabes.com/become-a-member",
+          "https://www.adhdbabes.com/"
+        ]
+      }
+    },
+    {
+      "id": "wider-alag-peer-support",
+      "directoryId": "wider-support",
+      "name": "Asperger London Area Group (ALAG) — adult peer meetings",
+      "category": "Disability and neurodiversity",
+      "description": "A monthly meeting with refreshments and time to chat, followed by a discussion or a guest speaker.",
+      "who": "Autistic adults without a learning disability. The group focuses on Greater London and welcomes people from elsewhere.",
+      "access": "Use the message link on the meetings page or phone ALAG to ask for the next date and book a place.",
+      "check": "The membership page lists £3 for members and £5 for non-members per meeting. Check the venue and fee before you go.",
+      "coverage": "Greater London. This group is separate from the Camden and Islington Autism Hub.",
+      "url": "https://alag.org.uk/meetings-and-events/",
+      "sourceUrl": "https://alag.org.uk/meetings-and-events/",
+      "sourceOwner": "Asperger London Area Group",
+      "phone": "07562 949 683",
+      "picture": "people",
+      "tags": [
+        "autism",
+        "autistic adults",
+        "Asperger",
+        "London",
+        "peer support",
+        "social groups"
+      ],
+      "audiences": [
+        "neurodivergent"
+      ],
+      "lastChecked": "2026-12-18",
+      "nextReview": "2027-01-15",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-12-18",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "url",
+          "sourceUrl",
+          "sourceOwner",
+          "coverage",
+          "phone"
+        ],
+        "notes": "The monthly London group is distinct from the local Autism Hub. The latest dated meeting has passed. Phone the group for future dates.",
+        "evidenceUrls": [
+          "https://alag.org.uk/meetings-and-events/",
+          "https://alag.org.uk/",
+          "https://alag.org.uk/alag-membership/"
+        ]
+      },
+      "servesAreas": [
+        "brent",
+        "harrow",
+        "kensington-chelsea",
+        "westminster",
+        "camden",
+        "hillingdon",
+        "ealing",
+        "barnet",
+        "islington",
+        "hammersmith-fulham",
+        "hounslow",
+        "richmond-upon-thames"
+      ]
+    },
+    {
+      "id": "wider-lag-activity-days",
+      "directoryId": "wider-support",
+      "name": "London Autism Group Charity — Activity Days",
+      "category": "Social connection and activities",
+      "description": "Try art, sensory tai chi or a social session at Holy Sepulchre Church, Holborn Viaduct, London EC1A 2DQ. At social time you can sit and watch until you feel ready to join in.",
+      "who": "Autistic adults from London and surrounding areas.",
+      "access": "Check the programme for the next Activity Day and read the community guidelines before attending. Email contact@londonautismgroupcharity.org with questions.",
+      "check": "Free. Activities vary each time and everyone attending must follow the group guidelines.",
+      "coverage": "Central London, serving London and surrounding counties.",
+      "url": "https://www.londonautismgroupcharity.org/activity-days",
+      "sourceUrl": "https://www.londonautismgroupcharity.org/activity-days",
+      "sourceOwner": "London Autism Group Charity",
+      "phone": "",
+      "picture": "people",
+      "tags": [
+        "autism",
+        "autistic",
+        "social groups",
+        "can just watch",
+        "arts",
+        "tai chi",
+        "London",
+        "free"
+      ],
+      "audiences": [
+        "neurodivergent"
+      ],
+      "lastChecked": "2026-12-18",
+      "nextReview": "2027-01-15",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-12-18",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "url",
+          "sourceUrl",
+          "sourceOwner",
+          "coverage"
+        ],
+        "notes": "The charity confirms free Activity Days, the central London venue and flexible participation during social time. The activity mix can change.",
+        "evidenceUrls": [
+          "https://www.londonautismgroupcharity.org/activity-days",
+          "https://www.londonautismgroupcharity.org/social-time",
+          "https://www.londonautismgroupcharity.org/"
+        ]
+      },
+      "servesAreas": [
+        "brent",
+        "harrow",
+        "kensington-chelsea",
+        "westminster",
+        "camden",
+        "hillingdon",
+        "ealing",
+        "barnet",
+        "islington",
+        "hammersmith-fulham",
+        "hounslow",
+        "richmond-upon-thames"
+      ]
+    },
+    {
+      "id": "wider-lag-womens-group",
+      "directoryId": "wider-support",
+      "name": "London Autism Group Charity — Autistic Women’s Group",
+      "category": "Disability and neurodiversity",
+      "description": "Share a meal and talk about everyday experiences with other autistic people. Volunteers guide the conversation and make room for everyone to speak.",
+      "who": "Autistic women, including non-binary people who identify with the group.",
+      "access": "Email contact@londonautismgroupcharity.org for the next Saturday meal, restaurant details and how to join.",
+      "check": "The charity funds the monthly meal. The restaurant changes, so ask about access or dietary requirements in advance.",
+      "coverage": "Central London, near Holy Sepulchre Church on Holborn Viaduct.",
+      "url": "https://www.londonautismgroupcharity.org/autistic-womens-group",
+      "sourceUrl": "https://www.londonautismgroupcharity.org/autistic-womens-group",
+      "sourceOwner": "London Autism Group Charity",
+      "phone": "",
+      "picture": "people",
+      "tags": [
+        "autism",
+        "autistic women",
+        "non-binary",
+        "shared meal",
+        "peer support",
+        "London"
+      ],
+      "audiences": [
+        "neurodivergent",
+        "women"
+      ],
+      "lastChecked": "2026-12-18",
+      "nextReview": "2027-01-15",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-12-18",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "url",
+          "sourceUrl",
+          "sourceOwner",
+          "coverage"
+        ],
+        "notes": "The charity describes a meal before its main Activity Day, with its own email enquiry route. No individual restaurant or place is guaranteed.",
+        "evidenceUrls": [
+          "https://www.londonautismgroupcharity.org/autistic-womens-group",
+          "https://www.londonautismgroupcharity.org/activity-days",
+          "https://www.londonautismgroupcharity.org/contact"
+        ]
+      }
+    },
+    {
+      "id": "wider-lag-neurodivergent-pathways",
+      "directoryId": "wider-support",
+      "name": "Neurodivergent Pathways London — help with learning and work",
+      "category": "Learning, work and volunteering",
+      "description": "Talk through your interests, compare courses and employment support, and get practical help with forms and access arrangements.",
+      "who": "Neurodivergent London residents aged 19 and over, including people with ADHD, autism, dyslexia or dyspraxia.",
+      "access": "Use the Pathways enquiry form or email contact@londonautismgroupcharity.org. Someone you trust can help you enquire with your permission.",
+      "check": "Free support. You can explore options before you feel ready for work. Other providers decide who can enrol or take up a place.",
+      "coverage": "All London boroughs.",
+      "url": "https://www.londonautismgroupcharity.org/neurodivergent-pathways-london",
+      "sourceUrl": "https://www.londonautismgroupcharity.org/neurodivergent-pathways-london",
+      "sourceOwner": "London Autism Group Charity",
+      "phone": "",
+      "picture": "book",
+      "tags": [
+        "neurodivergent",
+        "autism",
+        "ADHD",
+        "dyslexia",
+        "dyspraxia",
+        "learning",
+        "education",
+        "employment",
+        "forms",
+        "London"
+      ],
+      "audiences": [
+        "neurodivergent"
+      ],
+      "lastChecked": "2026-12-18",
+      "nextReview": "2027-01-15",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-12-18",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "url",
+          "sourceUrl",
+          "sourceOwner",
+          "coverage"
+        ],
+        "notes": "The charity confirms the London residence and age requirements and free support. Enquiring does not enrol anyone on a course.",
+        "evidenceUrls": [
+          "https://www.londonautismgroupcharity.org/neurodivergent-pathways-london",
+          "https://www.londonautismgroupcharity.org/"
+        ]
+      },
+      "servesAreas": [
+        "brent",
+        "harrow",
+        "kensington-chelsea",
+        "westminster",
+        "camden",
+        "hillingdon",
+        "ealing",
+        "barnet",
+        "islington",
+        "hammersmith-fulham",
+        "hounslow",
+        "richmond-upon-thames"
+      ]
+    },
+    {
+      "id": "wider-bubble-club-london",
+      "directoryId": "wider-support",
+      "name": "Bubble Club — inclusive club nights",
+      "category": "Social connection and activities",
+      "description": "Club nights in east London with live music, DJs and an open mic. People with learning disabilities help create the nights. There are quieter spaces away from the loud main room.",
+      "who": "Adults aged 18 and over, with or without disabilities. No membership required.",
+      "access": "Check the club nights page for dates and tickets. Email info@bubbleclub.org or phone or text the club to ask about support and concessions.",
+      "check": "Standard tickets cost £10 and concessions £7. Request a free carer ticket if needed. Bring your own support. The venue has wheelchair access and an accessible toilet without a hoist.",
+      "coverage": "Open to the public at 93 Feet East, 150 Brick Lane, London E1 6QL.",
+      "url": "https://www.bubbleclub.org/events",
+      "sourceUrl": "https://www.bubbleclub.org/events",
+      "sourceOwner": "Bubble Club",
+      "phone": "07417 534130",
+      "picture": "people",
+      "tags": [
+        "learning disability",
+        "autism",
+        "accessible nightlife",
+        "quiet space",
+        "music",
+        "dancing",
+        "London",
+        "carers"
+      ],
+      "audiences": [
+        "disabled",
+        "neurodivergent",
+        "carers"
+      ],
+      "lastChecked": "2026-12-18",
+      "nextReview": "2027-01-15",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-12-18",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "url",
+          "sourceUrl",
+          "sourceOwner",
+          "coverage",
+          "phone"
+        ],
+        "notes": "The club lists dates, venue access, admission charges and a public contact. Quieter areas are available but the main room can be busy and loud.",
+        "evidenceUrls": [
+          "https://www.bubbleclub.org/events",
+          "https://www.bubbleclub.org/faq",
+          "https://www.bubbleclub.org/contact"
+        ]
+      }
+    },
+    {
+      "id": "wider-allkind-community-wellbeing",
+      "directoryId": "wider-support",
+      "name": "Allkind — Community Wellbeing Programmes",
+      "category": "Mental health and wellbeing",
+      "description": "Free groups including creative writing, music and walks around London. You can join in at your own pace and no experience is needed.",
+      "who": "London residents aged 18 or over who want support with their mental health and social connection and can take part with little supervision.",
+      "access": "Register yourself through the website or contact community@allkind.org.uk. A healthcare professional can also refer you.",
+      "check": "Check the timetable for venues and dates. The facilitators lead activities and cannot provide dedicated one-to-one care during a group.",
+      "coverage": "Residents of any London borough.",
+      "url": "https://allkind.org.uk/adult-services/community-wellbeing-programmes/",
+      "sourceUrl": "https://allkind.org.uk/adult-services/community-wellbeing-programmes/",
+      "sourceOwner": "Allkind",
+      "phone": "020 3834 3778",
+      "picture": "community",
+      "tags": [
+        "mental health",
+        "loneliness",
+        "art",
+        "walking",
+        "music",
+        "creative writing",
+        "social groups",
+        "self-referral",
+        "London",
+        "free"
+      ],
+      "audiences": [],
+      "lastChecked": "2026-12-18",
+      "nextReview": "2027-01-15",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-12-18",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "url",
+          "sourceUrl",
+          "sourceOwner",
+          "coverage",
+          "phone"
+        ],
+        "notes": "The provider confirms London-wide eligibility and registration. These groups are separate from Allkind’s befriending, counselling and borough-specific peer support services.",
+        "evidenceUrls": [
+          "https://allkind.org.uk/adult-services/community-wellbeing-programmes/"
+        ]
+      },
+      "servesAreas": [
+        "brent",
+        "harrow",
+        "kensington-chelsea",
+        "westminster",
+        "camden",
+        "hillingdon",
+        "ealing",
+        "barnet",
+        "islington",
+        "hammersmith-fulham",
+        "hounslow",
+        "richmond-upon-thames"
+      ]
+    },
+    {
+      "id": "wider-london-friend-counselling-groups",
+      "directoryId": "wider-support",
+      "name": "London Friend — LGBTQ+ counselling groups",
+      "category": "Mental health and wellbeing",
+      "description": "Join a small group with a counsellor for 12 weekly sessions. Explore your relationships and share experiences with other LGBTQ+ people.",
+      "who": "Each course is for a particular group, including trans and non-binary people, LGBTQ+ people of colour and people aged 50 or over.",
+      "access": "Check which groups are open and use the self-referral form. A counsellor will assess whether the group is right for you before confirming a place.",
+      "check": "London Friend asks for a weekly contribution based on your income. Discuss cost and access needs at the assessment.",
+      "coverage": "London and online. Check where your group meets.",
+      "url": "https://londonfriend.org.uk/counselling-groups/",
+      "phone": "",
+      "picture": "talk",
+      "tags": [
+        "LGBTQ+",
+        "London Friend",
+        "counselling",
+        "group therapy",
+        "people of colour",
+        "non-binary",
+        "50+"
+      ],
+      "audiences": [
+        "lgbtq",
+        "trans",
+        "older",
+        "culture-faith"
+      ],
+      "lastChecked": "2026-12-18",
+      "nextReview": "2027-01-15",
+      "sourceUrl": "https://londonfriend.org.uk/counselling-groups/",
+      "sourceOwner": "London Friend",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "servesAreas": [
+        "brent",
+        "harrow",
+        "kensington-chelsea",
+        "westminster",
+        "camden",
+        "hillingdon",
+        "ealing",
+        "barnet",
+        "islington",
+        "hammersmith-fulham",
+        "hounslow",
+        "richmond-upon-thames"
+      ],
+      "sourceCheck": {
+        "date": "2026-12-18",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "coverage",
+          "url",
+          "sourceUrl",
+          "sourceOwner"
+        ],
+        "notes": "Courses and places change. Check current availability directly with London Friend.",
+        "evidenceUrls": [
+          "https://londonfriend.org.uk/counselling-groups/",
+          "https://londonfriend.org.uk/counselling/"
         ]
       }
     }
