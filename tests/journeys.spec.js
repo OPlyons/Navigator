@@ -15,11 +15,16 @@ test('standalone home and navigation open the navigator',async({page})=>{
  await expect(page).toHaveTitle(homeTitle+' | Community Navigator');
  await expect(page.locator('#service-search')).toBeEnabled();
  const navigation=await openMainNavigation(page);
- await expect(navigation.getByRole('link')).toHaveText(['Find support','Practical guides','Neurodiversity','Printable directories','Contact and help']);
+ await expect(navigation.getByRole('link')).toHaveText(['Find support','What’s On','Practical guides','Neurodiversity','Printable directories','Contact and help']);
  await expect(navigation.locator('[aria-current="page"]')).toHaveText('Find support');
  await expect(homeLink).toHaveAttribute('href','#support');
  await expect(homeLink.locator('svg')).toBeVisible();
  await expect(page.locator('a[href*="dtp.lxportal.space"]')).toHaveCount(0);
+ await visit('What’s On');
+ await expect(page).toHaveURL(/\/whats-on\/$/);
+ await expect(page.getByRole('heading',{level:1,name:'What’s On',exact:true})).toBeVisible();
+ await expect(page.locator('#primary-nav [aria-current="page"]')).toHaveText('What’s On');
+ await expect(page.locator('#q')).toBeVisible();
  await visit('Practical guides');
  await expect(page).toHaveURL(/\/guides\/$/);
  await expect(page.getByRole('heading',{level:1,name:'Practical guides',exact:true})).toBeVisible();
