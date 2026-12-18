@@ -28,11 +28,11 @@
           <path fill="var(--acid)" d="m68 37 6 12 15-4-5 13 11 7-14 4-1 13-11-9-11 7 1-14-12-6 14-5z"/>
           <path d="m65 61 4 4 8-10M80 25l8-7m-4 15 9-2M73 13l2-8"/>
         </svg>
-        <div><h1>What’s <span>On</span></h1><p>Find something to try or plan your week.</p></div>
+        <div><h1>What’s <span>On</span></h1><p>Find a local activity or plan your week.</p></div>
       </div>
       <div class="actions">
         <button class="plain" id="suggest" data-suggest-resource aria-haspopup="dialog" aria-expanded="false" disabled>+ Suggest an event</button>
-        <button id="guide">Find something for me</button>
+        <button id="guide">Help me choose</button>
         <button id="mine" class="accent" aria-pressed="false">My activities <span id="saved-count">0</span></button>
       </div>
     </div>
@@ -43,35 +43,64 @@
         <div class="actions"><button id="org-clear" class="plain" hidden></button><button id="org-browse" class="plain" aria-haspopup="dialog">All organisations</button></div>
       </div>
       <div id="org-featured" class="org-tiles"></div>
-      <button class="plain" id="org-jump" hidden></button>
     </section>
     <div class="workspace" id="workspace">
-      <form id="filters" autocomplete="off">
+      <form id="filters" autocomplete="off" novalidate>
         <div class="row"><h2>Find an activity</h2><button class="plain" type="reset">Clear all</button></div>
         <label for="q">In your own words</label>
         <div class="query"><input type="search" id="q" placeholder="Free in Harrow tomorrow" maxlength="180"><button type="submit" class="accent">Go</button></div>
         <p class="fine">Your search stays in this tab.</p>
         <div id="basics"></div>
-        <details id="more-filters">
-          <summary>More filters <span id="filter-count"></span></summary>
-          <div class="more">
-            <label>Specific date<input type="date" id="date" name="date"></label>
-            <div id="extra"></div>
-            <div class="pair"><label>Min £<input type="number" step="0.01" min="0" name="min" inputmode="decimal"></label><label>Max £<input type="number" step="0.01" min="0" name="max" inputmode="decimal"></label></div>
-            <label class="check"><input type="checkbox" name="confirmed"> Published dates only</label>
-            <p class="fine">Access, costs and who can join are shown only when the source gives details.</p>
-            <button type="button" id="apply">Show results</button>
+        <div id="quick-filters" role="group" aria-label="Quick filters">
+          <button type="button" data-quick="cost" value="free" aria-pressed="false">Free</button>
+          <button type="button" data-quick="booking" value="drop" aria-pressed="false">Drop in</button>
+          <button type="button" data-quick="mode" value="local" aria-pressed="false">In person</button>
+          <button type="button" data-quick="mode" value="online" aria-pressed="false">Online</button>
+        </div>
+        <div id="filter-actions">
+          <button type="button" id="open-filters" aria-haspopup="dialog">
+            <svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" class="line-icon"><path d="M2 6h4m5 0h11M2 17h11m5 0h4"/><circle cx="8.5" cy="6" r="2.5"/><circle cx="15.5" cy="17" r="2.5"/></svg>
+            More filters <span id="filter-count"></span>
+          </button>
+          <button type="button" id="jump-results" class="accent">See results</button>
+        </div>
+        <dialog id="more-filters" aria-labelledby="filters-title">
+          <div class="row"><h2 id="filters-title">More filters</h2><button type="button" id="close-filters" class="plain" autofocus>Cancel</button></div>
+          <div class="filter-body" tabindex="0" role="group" aria-label="Dates, cost, joining, access and who can attend">
+            <fieldset>
+              <legend>Dates and times</legend>
+              <div class="filter-grid" id="when-filters">
+                <label>Specific date<input type="date" id="date" name="date"></label>
+              </div>
+              <label class="check"><input type="checkbox" name="confirmed"> Published dates only</label>
+              <p class="fine">Duration uses listed start and finish times.</p>
+            </fieldset>
+            <fieldset>
+              <legend>Cost and joining</legend>
+              <div class="filter-grid" id="joining-filters"></div>
+              <div class="pair"><label>Min £<input type="number" step="0.01" min="0" name="min" inputmode="decimal"></label><label>Max £<input type="number" step="0.01" min="0" name="max" inputmode="decimal"></label></div>
+            </fieldset>
+            <fieldset>
+              <legend>Who it’s for and what to expect</legend>
+              <div class="filter-grid" id="people-filters"></div>
+              <p class="fine">These filters only show activities where the organiser has given the relevant details.</p>
+            </fieldset>
           </div>
-        </details>
+          <p id="price-warning" role="alert" hidden></p>
+          <div class="row filter-footer">
+            <button type="button" class="plain" id="reset-more">Clear these filters</button>
+            <button type="button" class="accent" id="apply" aria-live="polite">Show results</button>
+          </div>
+        </dialog>
         <div class="quick">
-          <button type="button" id="small" aria-pressed="false">Start small</button>
+          <button type="button" id="small" aria-describedby="small-help" aria-pressed="false">Start small</button>
           <button type="button" id="surprise">Surprise me</button>
         </div>
-        <p class="fine" id="small-help">Start small shows drop-ins and activities that welcome beginners, people coming alone or people who just want to watch.</p>
-        <button id="soon" type="button" class="plain" aria-pressed="false">Something to do now</button>
+        <p class="fine" id="small-help">Try a drop-in or a group that welcomes beginners, people coming alone or those who prefer to watch.</p>
+        <button id="soon" aria-label="Starting soon, in the next three hours" type="button" class="plain" aria-pressed="false">Starting soon</button>
       </form>
       <div class="board">
-        <div id="views" role="group" aria-label="Calendar views"></div>
+        <div id="views" tabindex="-1" role="group" aria-label="Calendar views"></div>
         <div id="context"></div>
         <div id="map-panel" hidden>
           <div id="support"><!-- map --></div>
@@ -79,10 +108,10 @@
         </div>
         <div id="grid"></div>
         <div id="criteria"></div>
-        <div class="result-header"><h2 tabindex="-1" id="heading">Upcoming</h2><span id="total" role="status"></span></div>
-        <p id="checks" class="fine">Times are UK local time. <strong>Check first</strong> means you should confirm the date or time with the organiser. A published date doesn’t guarantee a place.</p>
+        <div class="result-header"><h2 tabindex="-1" id="heading">Upcoming</h2><span id="total" role="status"></span><button class="plain" hidden id="group-dates">Group repeat dates</button><button class="plain" id="back-filters">Edit filters ↑</button></div>
+        <p id="checks" class="fine">Times are UK local time. If a date says <strong>Check first</strong>, confirm it with the organiser. Saving doesn’t book a place.</p>
         <div id="results"><p>Loading activities…</p></div>
-        <button type="button" id="more" hidden>Show more activities</button>
+        <div class="row end-results"><button type="button" id="more" hidden>Show more activities</button><button class="plain" id="back-search">Back to search ↑</button></div>
       </div>
     </div>
     <p class="privacy">Saved dates stay in this browser. Anyone using it can see them. You can remove them in My activities. Saving doesn’t book a place.</p>
@@ -92,7 +121,7 @@
     <div class="row"><h2 id="org-title">All organisations</h2><button id="org-close" class="plain">Close</button></div>
     <label for="org-query">Search by organisation or local branch</label>
     <input id="org-query" type="search" autocomplete="off" maxlength="100" autofocus>
-    <p class="fine">Choose one or more. Local branches are grouped together. Counts include all areas and dates.</p>
+    <p class="fine">Choose one or more. Local branches are grouped together. Counts reflect your other filters and dates.</p>
     <div id="org-count" role="status"></div>
     <div id="org-list" class="org-tiles"></div>
     <div class="row"><button id="org-reset" class="plain">Clear selection</button><button id="org-apply" class="accent">Show activities</button></div>
@@ -149,7 +178,7 @@
   </dialog>
   <dialog id="finder" aria-labelledby="find-title">
     <form method="dialog" id="guided">
-      <div class="row"><h2 id="find-title">Find something for me</h2><button class="plain" value="cancel">Close</button></div>
+      <div class="row"><h2 id="find-title">Help me choose</h2><button class="plain" value="cancel">Close</button></div>
       <p>Skip any question. These choices replace your current filters.</p>
       <div id="questions"></div>
       <label>How far would you like to travel?

@@ -232,3 +232,61 @@ test('organiser filters use the credited organisation, including local Mind part
     assert.ok(matches({...e,brand},{organisations:[]}));
   }
 });
+
+test('natural searches use explicit access, first-visit, age and booking evidence',()=>{
+  const queries=[
+    ['Can I attend on my own?',{comfort:'alone'}],
+    ['Can just watch',{comfort:'observe'}],
+    ['Can I bring someone?',{comfort:'together'}],
+    ['No referral needed',{referral:'no-referral'}],
+    ['Family-friendly drop-in',{age:'family',booking:'drop'}],
+    ['Older adults online only',{age:'older',mode:'online'}],
+    ['Hearing support',{access:'hearing'}],
+    ['Quiet or sensory provision',{access:'quiet'}],
+    ['Wheelchair-accessible hybrid events',{access:'wheelchair',mode:'hybrid'}],
+    ['One-off, book first',{repeat:'once',booking:'book'}],
+  ];
+  for(const [q,expected] of queries){
+    const f=parse(q,'2026-12-18',namedLocalAreas);
+    assert.deepEqual(f,{...expected,words:[]},q);
+    assert.equal(matches({text:''},f),false,q);
+  }
+});
+
+test('price and duration caps use published values and preserve strict penny limits',()=>{
+  const search=q=>parse(q,'2026-12-18',namedLocalAreas);
+  assert.deepEqual(search('£5 or less'),{max:'5',words:[]});
+  assert.deepEqual(search('Up to £5 in Hillingdon'),{area:'hillingdon',max:'5',words:[]});
+  assert.deepEqual(search('Under £5'),{max:'4.99',words:[]});
+  assert.deepEqual(search('under £5.50'),{max:'5.49',words:[]});
+  assert.ok(matches({price:4.99},search('under £5')));
+  assert.ok(!matches({price:5},search('under £5')));
+  assert.ok(!matches({},search('£5 or less')));
+  for(const [q,limit] of [['up to 30 minutes',30],['an hour or less',60],['up to 1 hour 30 minutes',90],['2 hours or less',120]]){
+    const f=search(q);
+    assert.deepEqual(f,{duration:String(limit),words:[]});
+    assert.ok(matches({at:now,finish:now+limit*60000},f));
+    assert.ok(!matches({at:now,finish:now+(limit+1)*60000},f));
+    for(const partial of [{at:now,finish:null},{at:null,finish:now},{at:now,finish:now},{}])assert.ok(!matches(partial,f));
+  }
+  assert.deepEqual(search('Free in Harrow for an hour or less'),{area:'harrow',duration:'60',cost:'free',words:[]});
+});
+
+test('multiple boroughs, named weekends, weekdays and festive searches stay distinct',()=>{
+  const search=(q,date='2026-12-18')=>parse(q,date,namedLocalAreas);
+  const f=search('Harrow or Brent');
+  assert.deepEqual(f,{areas:namedLocalAreas('Brent Harrow'),words:[]});
+  assert.ok(matches({area:'harrow'},f) && matches({area:'brent'},f) && !matches({area:'camden'},f));
+  assert.deepEqual(search('K&C'),{area:'kensington-chelsea',words:[]});
+  assert.deepEqual(search('Free next weekend'),{view:'nextWeekend',cost:'free',words:[]});
+  assert.deepEqual(search('This weekend'),{view:'weekend',words:[]});
+  assert.deepEqual(search('Next week'),{view:'next',words:[]});
+  assert.deepEqual(search('Saturday'),{day:'6',words:[]});
+  assert.deepEqual(search('This Saturday'),{date:'2026-12-19',words:[]});
+  assert.deepEqual(search('Next Monday afternoon'),{date:'2026-12-21',time:'pm',words:[]});
+  assert.deepEqual(search('Next Friday'),{date:'2026-12-25',words:[]});
+  assert.deepEqual(search('Christmas Eve'),{date:'2026-12-24',words:[]});
+  assert.deepEqual(search('Christmas Day','2026-12-25'),{date:'2026-12-25',words:[]});
+  assert.deepEqual(search('Christmas Day','2026-12-26'),{date:'2027-12-25',words:[]});
+  assert.deepEqual(search('Christmas Eve','2026-12-25'),{date:'2027-12-24',words:[]});
+});

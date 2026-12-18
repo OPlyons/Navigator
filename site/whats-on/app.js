@@ -10,8 +10,14 @@ const areas={...AREAS,'wider-support':'Wider London & online'};
 window.CNWLNavigatorCore={AREAS:areas,sensitiveInput};
 import('./suggest.js');
 const records=JSON.parse($('catalogue').textContent);
-const orgs=organisationPicker(focus=>{edit();if(focus)$('heading').focus();});
 for(const e of records)e.brand=organiserFor(e);
+const searchMore=$('more-filters');
+const organisationNames=new Map(records.map(e=>[e.brand.toLowerCase(),e.brand]));
+const orgs=organisationPicker(focus=>{
+  if(queryOrg){queryOrg='';$('q').value='';}
+  edit();
+  if(focus)jumpToResults();
+});
 for(const e of records)e.text=[e.name,e.org,e.brand,e.description,e.who,e.venue,e.expect,categories[e.category],e.notes].join(' ').toLowerCase().replace(/[’']/g,'');
 const filters=$('filters'), guided=$('guided');
 const catalogue=new Map(records.map(e=>[e.id,e]));
@@ -20,13 +26,22 @@ const options={...choices,area:areas};
 function select(name,label=fields[name],blank='Any'){
   return '<label>'+esc(label)+'<select name="'+name+'"><option value="">'+blank+'</option>'+Object.entries(options[name]).map(([id,title])=>'<option value="'+id+'">'+esc(title)+'</option>').join('')+'</select></label>';
 }
-$('basics').innerHTML=select('area','Area','All areas')+select('category','Activity','All activities')+'<div class="pair">'+select('day','Day')+select('time','Time')+'</div>';
-$('extra').innerHTML=['cost','booking','repeat','mode','age','community','access','comfort','referral'].map(k=>select(k)).join('');
-const timing=$('basics').querySelector('.pair');
+$('basics').innerHTML=select('area','Area','All areas')+select('category','Activity','All activities');
+const timing=document.createElement('div');
+timing.className='pair';
+timing.innerHTML=select('day','Day')+select('time','Time');
+$('when-filters').insertAdjacentHTML('beforeend',select('duration')+select('repeat'));
+$('joining-filters').innerHTML=['cost','booking','mode','referral'].map(k=>select(k)).join('');
+$('people-filters').innerHTML=['comfort','access','age','community'].map(k=>select(k)).join('');
 const smallScreen=matchMedia('(max-width:52rem)');
 function fitFilters(){
-  if(smallScreen.matches)document.querySelector('#more-filters .more').prepend(timing);
-  else $('basics').append(timing);
+  if(smallScreen.matches){
+    $('when-filters').prepend(timing);
+    filters.after($('organisations'));
+  }else{
+    $('basics').append(timing);
+    $('workspace').before($('organisations'));
+  }
 }
 smallScreen.addEventListener('change',fitFilters);fitFilters();
 $('questions').innerHTML=select('category','What do you enjoy?','Anything')+'<div class="pair">'+select('day','Which day?')+select('time','What time?')+'</div>'+select('comfort','What would help you feel comfortable?')+select('cost','What fits your budget?');
@@ -66,20 +81,48 @@ function removeLink(){
   if(location.hash.startsWith('#event/'))history.replaceState({},'',location.pathname);
   shared='';
 }
+// Browsing context stays in memory only. A saved plan has its own week and
+// selected day, so opening it must not reset the search or move its calendar.
+let previousBrowse=null,queryOrg='',queryAreas=false,groupDates=false;
+function rememberBrowse(){
+  if(!['mine','detail'].includes(view))previousBrowse={view,anchor,picked,quantity,randomKey};
+}
+function returnToBrowse(){
+  removeLink();notice();
+  if(!previousBrowse){show('upcoming',true);return;}
+  ({view,anchor,picked,quantity,randomKey}=previousBrowse);
+  previousBrowse=null;
+  if(picked && picked<day)picked='';
+  if(anchor<day)anchor=day;
+  render();focusBoard();
+}
+function jumpToResults(){
+  const el=$('criteria').firstElementChild?$('criteria'):$('heading');
+  $('heading').focus({preventScroll:true});
+  el.scrollIntoView({block:'start'});
+}
+function backToSearch(){
+  $('q').focus({preventScroll:true});
+  filters.scrollIntoView({block:'start'});
+}
 function show(next,focus=false){
+  if(next==='mine')rememberBrowse();
   removeLink();notice();
   view=next;anchor=day;picked='';quantity=12;randomKey='';
   if(next==='mine'){
     const first=all.find(e=>saved.has(e.key));
     if(first)anchor=first.date;
   }
-  if(['today','tomorrow','week','weekend','month','soon'].includes(next))control('date').value='';
+  if(['today','tomorrow','week','weekend','nextWeekend','month','soon'].includes(next)){
+    if(control('date').value && lastQuery.date)$('q').value='';
+    control('date').value='';delete lastQuery.date;
+  }
   if(next==='regular')control('repeat').value='';
   render();
   if(focus)focusBoard();
 }
 function focusBoard(){
-  const el=$('context').firstElementChild||$('heading');
+  const el=$('context').firstElementChild||(!filters.hidden?$('views'):$('heading'));
   el.tabIndex=-1;el.focus({preventScroll:true});el.scrollIntoView({block:'start'});
 }
 function drawMap(rows,area){
@@ -89,11 +132,11 @@ function drawMap(rows,area){
     counts.get(e.area).add(e.id);
   }
   for(const b of $('map-panel').querySelectorAll('[data-area]')){
-    const id=b.dataset.area,n=counts.get(id)?.size||0;
-    b.disabled=false;b.setAttribute('aria-pressed',String(area===id));
+    const id=b.dataset.area,n=counts.get(id)?.size||0,chosen=area===id||places.includes(id);
+    b.disabled=false;b.setAttribute('aria-pressed',String(chosen));
     b.setAttribute('aria-label',areas[id]+' '+n+' activit'+(n===1?'y':'ies'));
     b.querySelector('.map-place-count,.area-count').textContent=' '+n;
-    $('map-panel').querySelector('[data-map-shape="'+id+'"]')?.classList.toggle('is-selected',area===id);
+    $('map-panel').querySelector('[data-map-shape="'+id+'"]')?.classList.toggle('is-selected',chosen);
   }
 }
 function calendar(rows,month){
@@ -126,10 +169,21 @@ function chips(f){
   }
   if(words.length)out.push(['words',words.join(' ')]);
   if(places.length)out.push(['areas',places.map(a=>areas[a]).join(', ')]);
-  const size=out.length+orgs.selected.size;
+  const size=out.filter(([k])=>searchMore.contains(control(k))).length;
   $('filter-count').textContent=size?'('+size+')':'';
   const orgChips=f.organisations.map(name=>'<button data-remove-org="'+esc(name)+'" aria-label="Remove '+esc(name)+'">'+esc(name)+' ×</button>').join('');
   return orgChips+out.map(([k,v])=>'<button data-clear="'+k+'" aria-label="Remove '+esc(v)+'">'+esc(v)+' ×</button>').join('');
+}
+function emptyResults(mine,future,f){
+  if(mine)return '<div class="empty"><h3>No saved activities for these dates</h3><p>Choose another week or save a date from the list.</p><button id="find-activity">Find an activity</button></div>';
+  // Offer a real match by relaxing only the date. Never silently widen access,
+  // price, location or first-visit requirements.
+  const limited=f.date || ['today','tomorrow','weekend','nextWeekend','week','month','soon'].includes(view);
+  const options={...f,date:''};
+  const match=limited && future.find(e=>matches(e,options) && (view!=='regular' || regular(e)));
+  const change=match?'<p>There’s a match on '+esc(dateText(match.date))+'. Your other filters will stay on.</p><button id="other-days">Show matching dates</button>':
+    '<p>Try removing one filter above or changing the area.</p><button id="edit-filters">Change filters</button>';
+  return '<div class="empty"><h3>No matching activities</h3>'+change+' <button class="plain" id="reset-view">Clear all filters</button></div>';
 }
 function render(){
   const now=Date.now();
@@ -139,10 +193,18 @@ function render(){
   const future=all.filter(e=>(e.at===null || e.at>now) && (!e.deadline || Date.parse(e.deadline)>now));
   const savedRows=future.filter(e=>saved.has(e.key));
   const omitted=saved.size-savedRows.length;
-  let rows=mine?savedRows:detail?future.filter(e=>e.key===shared):future.filter(e=>matches(e,f));
   let title=views[view]||'Upcoming',help='';
-  if(view==='today'||view==='tomorrow')rows=rows.filter(e=>e.date===(view==='today'?day:add(day,1)));
-  if(view==='weekend')rows=rows.filter(e=>weekday(e.date)>=6 && monday(e.date)===monday(day));
+  const weekend=add(monday(day),view==='nextWeekend'?12:5);
+  const sunday=add(weekend,1),tomorrow=add(day,1);
+  function onDate(e){
+    if(view==='today'||view==='tomorrow')return e.date===(view==='today'?day:tomorrow);
+    if(view==='weekend'||view==='nextWeekend')return between(e.date,weekend,sunday);
+    return true;
+  }
+  const noOrg={...f,organisations:[]};
+  const matching=mine || detail?[]:future.filter(e=>onDate(e) && matches(e,noOrg));
+  let rows=mine?savedRows:detail?future.filter(e=>e.key===shared):f.organisations.length?matching.filter(e=>f.organisations.includes(e.brand)):matching;
+  if(view==='nextWeekend')title='Next weekend';
   if(view==='regular'){
     const seen=new Set();
     rows=rows.filter(e=>regular(e) && !seen.has(e.id) && seen.add(e.id));
@@ -170,11 +232,21 @@ function render(){
   }
   $('workspace').classList.toggle('solo',mine||detail);
   $('organisations').hidden=mine||detail;
-  if(!mine && !detail)orgs.update(future);
+  if(!mine && !detail){
+    const start=view==='month'?anchor.slice(0,7)+'-01':monday(anchor);
+    const stop=view==='month'?add(nextMonth(start,1),-1):add(start,6);
+    const available=matching.filter(e=>{
+      if(view==='month'||view==='week')return picked?e.date===picked:between(e.date,start,stop);
+      if(view==='regular')return regular(e);
+      if(view==='soon')return soon(e,now,travel);
+      return true;
+    });
+    orgs.update(future,available);
+  }
   filters.hidden=mine||detail;
   $('views').hidden=mine||detail;
   $('map-panel').hidden=!map;
-  if(map)drawMap(future.filter(e=>matches(e,{...f,area:''})),f.area);
+  if(map)drawMap(future.filter(e=>matches(e,{...f,area:'',areas:[]})),f.area);
   $('grid').innerHTML='';
   if(['month','week','mine'].includes(view)){
     rows=calendar(rows,view==='month');
@@ -197,18 +269,32 @@ function render(){
   $('heading').textContent=title;
   const count=new Set(rows.map(e=>e.id)).size;
   $('total').textContent=count+(count===1?' listing':' listings')+(rows.length!==count?' · '+rows.length+' sessions':'');
-  $('org-jump').hidden=!orgs.selected.size;
-  $('org-jump').textContent=(rows.length?'Show '+$('total').textContent:'No matches · check filters')+' ↓';
+  const groupable=!mine && !detail && rows.length>count;
+  $('group-dates').hidden=!groupable;
+  $('group-dates').textContent=groupDates?'Show every date':'Group repeat dates';
+  if(groupDates && groupable){
+    const seen=new Set();
+    rows=rows.filter(e=>!seen.has(e.id) && seen.add(e.id));
+    $('total').textContent+=' · first matching date shown';
+  }
+  const summary=rows.length?'Show '+rows.length.toLocaleString('en-GB')+(rows.length===1?' result':' results'):'View options';
+  $('jump-results').textContent=summary+' ↓';
+  $('apply').textContent=summary;
+  $('back-filters').hidden=$('back-search').hidden=mine||detail;
+  for(const b of $('quick-filters').children)b.setAttribute('aria-pressed',String(f[b.dataset.quick]===b.value));
+  priceCheck();
+  const requirements={...f,date:''};
   const displayed=mine?rows:rows.slice(0,quantity);
   $('more').hidden=displayed.length>=rows.length;
   let previous='';
   $('results').innerHTML=displayed.map(e=>{
     const line=e.date!==previous && !detail?'<p class="divider">'+dateText(e.date)+'</p>':'';
     previous=e.date;
-    const other=mine?[]:(series.get(e.id)||[]).filter(r=>r.key!==e.key && (!r.at || r.at>now));
+    const other=mine?[]:(series.get(e.id)||[]).filter(r=>r.key!==e.key && (!r.at || r.at>now) &&
+      (!r.deadline || Date.parse(r.deadline)>now) && (detail || matches(r,requirements)));
     const clash=mine && e.at && rows.some(r=>r.key!==e.key && r.at && (e.at===r.at || e.at<r.finish && r.at<e.finish));
     return line+card(e,{areas,saved,open:detail,other,clash});
-  }).join('') || (detail?'':'<div class="empty"><h3>'+(mine?'No saved activities for these dates':'No matching activities')+'</h3><p>'+(mine?'Choose another week or save a date from the list.':'Try another date or remove a filter. Some groups pause over holidays.')+'</p><button id="reset-view">'+(mine?'Find an activity':'Show all upcoming')+'</button></div>');
+  }).join('') || (detail?'':emptyResults(mine,future,f));
 }
 
 function resetFilters(){
@@ -216,32 +302,94 @@ function resetFilters(){
     if(el.type==='checkbox')el.checked=false;
     else if(['INPUT','SELECT'].includes(el.tagName))el.value='';
   }
-  orgs.selected.clear();words=[];places=[];lastQuery={};near=false;
+  groupDates=false;orgs.selected.clear();words=[];places=[];lastQuery={};near=false;queryOrg='';queryAreas=false;
 }
 function edit(){
-  randomKey='';picked='';quantity=12;notice();
+  randomKey='';quantity=12;notice();
   if(view==='detail'||view==='mine')show('upcoming');else render();
+}
+function setFilter(name){
+  const value=control(name).value;
+  if(name==='area'){if(queryAreas)$('q').value='';places=[];queryAreas=false;near=false;}
+  if(Object.hasOwn(lastQuery,name))$('q').value='';
+  delete lastQuery[name];
+  // A chosen date and a weekday are two ways to specify when to go.
+  if(name==='date' && value){control('day').value='';delete lastQuery.day;}
+  if(name==='day' && value){control('date').value='';delete lastQuery.date;picked='';}
+  if((name==='date' && value) || (name==='day' && value && ['today','tomorrow','weekend','nextWeekend'].includes(view)) ||
+    (name==='repeat' && view==='regular'))show('upcoming');
+  else edit();
+}
+function priceCheck(){
+  const min=control('min'),max=control('max');
+  let message='';
+  if(!$('date').validity.valid)message='Choose today or a future date.';
+  else if(!min.validity.valid || !max.validity.valid)message='Enter a price of £0 or more, using up to two decimal places.';
+  else if(min.value && max.value && +min.value>+max.value)message='The minimum price must be less than or equal to the maximum.';
+  else if(+min.value>0 && control('cost').value==='free')message='For free activities, remove the minimum price.';
+  else if(max.value && +max.value===0 && control('cost').value==='paid')message='For paid activities, choose a maximum above £0.';
+  $('price-warning').hidden=!message;
+  $('price-warning').textContent=message;
+  $('apply').disabled=!!message;
+  return !message;
+}
+// Changes preview the number of matches. Cancel and Escape restore the
+// original controls and dates, including a search that was typed by hand.
+let beforeFilters;
+function openFilters(){
+  const controls=Array.from(filters.querySelectorAll('input,select'),el=>[el,el.value,el.checked]);
+  beforeFilters={controls,view,anchor,picked,quantity,randomKey,lastQuery:{...lastQuery}};
+  openDialog(searchMore);searchMore.querySelector('.filter-body').scrollTop=0;
+}
+function leaveFilters(apply=false){
+  if(apply && !priceCheck()){($('date').validity.valid?control('min'):$('date')).focus();return;}
+  if(!apply){
+    for(const [el,value,checked] of beforeFilters.controls){el.value=value;el.checked=checked;}
+    ({view,anchor,picked,quantity,randomKey,lastQuery}=beforeFilters);
+    render();
+  }
+  searchMore.close();
+  if(apply)jumpToResults();
 }
 filters.addEventListener('reset',e=>{e.preventDefault();resetFilters();show('upcoming');});
 filters.addEventListener('change',e=>{
-  if(!e.target.name)return;
-  if(e.target.name==='area'){places=[];near=false;}
-  delete lastQuery[e.target.name];
-  if(e.target.name==='date' || e.target.name==='repeat' && view==='regular')show('upcoming');
-  else edit();
+  if(e.target.name && e.target.type!=='number')setFilter(e.target.name);
 });
+filters.addEventListener('input',e=>{
+  if(e.target.type==='number')setFilter(e.target.name);
+});
+searchMore.addEventListener('cancel',e=>{e.preventDefault();leaveFilters();});
 filters.addEventListener('submit',ev=>{
   ev.preventDefault();
+  if(searchMore.open){leaveFilters(true);return;}
   for(const [k,v] of Object.entries(lastQuery))if(control(k)?.value===v)control(k).value='';
-  const {view:requested,words:terms,near:local,...values}=parse($('q').value,day,namedLocalAreas);
-  words=terms;lastQuery=values;near=local;
+  if(queryAreas)places=[];
+  if(queryOrg)orgs.selected.delete(queryOrg);
+  // Match full organiser names before interpreting e.g. "Sport in Mind" as
+  // a sport or "Age UK" as a pair of common words.
+  let text=$('q').value.trim().replace(/\s+/g,' ');
+  const exact=organisationNames.get(text.toLowerCase().replace(/[.?!]+$/,''));
+  const brand=text.match(/\b(sport in mind|age uk|goodgym|foodcycle|parkrun|caas|mind)\b/i);
+  queryOrg=exact || (brand && organisationNames.get(brand[0].toLowerCase())) || '';
+  if(queryOrg){
+    orgs.selected.clear();orgs.selected.add(queryOrg);
+    text=exact?'':text.replace(brand[0],' ');
+  }
+  const {view:requested,words:terms,near:local,areas:multiple,...values}=parse(text,day,namedLocalAreas);
+  words=terms;lastQuery=values;near=local;queryAreas=!!multiple;
+  if(multiple){places=multiple;control('area').value='';}
   if(values.area)places=[];
+  if(values.day)control('date').value='';
+  if(values.date)control('day').value='';
+  if(values.max && +values.max<+control('min').value)control('min').value='';
+  if(values.cost==='free')control('min').value='';
+  if(values.cost==='paid' && control('max').value==='0')control('max').value='';
   for(const [k,v] of Object.entries(values))control(k).value=v;
   show(requested==='next'?'week':requested||'upcoming');
   if(requested==='next'){anchor=add(day,7);render();}
   if(near && !control('area').value && !places.length){
     notice('Choose an area to narrow these matches. We don’t track your location.');control('area').focus();
-  }else $('heading').focus();
+  }else jumpToResults();
 });
 $('guided').addEventListener('change',()=>{
   $('destinations').hidden=guided.elements.travel.value!=='choose';
@@ -382,10 +530,18 @@ document.addEventListener('click',async event=>{
   if(!b)return;
   const {view:next,area,mapShape,step,day:date,clear,save,copy,correct,export:key}=b.dataset;
   if(next){show(next);return;}
+  if(b.dataset.quick){
+    const name=b.dataset.quick,el=control(name);
+    el.value=el.value===b.value?'':b.value;
+    if(name==='cost' && el.value==='free' && +control('min').value>0){
+      control('min').value='';delete lastQuery.min;
+    }
+    setFilter(name);return;
+  }
   if(area||mapShape){
     const id=area||mapShape;
     control('area').value=control('area').value===id?'':id;
-    places=[];delete lastQuery.area;edit();return;
+    setFilter('area');return;
   }
   if(step){
     dateSwitch(()=>{anchor=view==='month'?nextMonth(anchor,+step):add(anchor,7*step);picked='';},'[data-step="'+step+'"]');return;
@@ -393,17 +549,20 @@ document.addEventListener('click',async event=>{
   if(date){dateSwitch(()=>{picked=picked===date?'':date;},'[data-day="'+date+'"]');return;}
   if(save){updateSaved(save);return;}
   if(b.dataset.removeOrg){
+    if(b.dataset.removeOrg===queryOrg){queryOrg='';$('q').value='';}
     orgs.selected.delete(b.dataset.removeOrg);edit();$('heading').focus();return;
   }
   if(b.dataset.byOrg){
     if(view==='detail' || view==='mine')resetFilters();
+    if(queryOrg){queryOrg='';$('q').value='';}
     orgs.selected.clear();orgs.selected.add(b.dataset.byOrg);edit();$('heading').focus();return;
   }
   if(clear){
     if(clear==='words'){words=[];$('q').value='';}
-    else if(clear==='areas')places=[];
+    else if(clear==='areas'){places=[];if(queryAreas)$('q').value='';queryAreas=false;}
     else if(clear==='confirmed')control(clear).checked=false;
     else control(clear).value='';
+    if(Object.hasOwn(lastQuery,clear))$('q').value='';
     delete lastQuery[clear];edit();$('heading').focus();return;
   }
   if(key){openDiary(key);return;}
@@ -425,12 +584,31 @@ document.addEventListener('click',async event=>{
     $('resource-suggestion-description').focus();return;
   }
   switch(b.id){
-    case 'org-jump':$('heading').focus();$('heading').scrollIntoView({block:'start'});break;
     case 'guide':openDialog($('finder'));break;
-    case 'mine':show(view==='mine'?'upcoming':'mine',true);break;
-    case 'browse':case 'reset-view':resetFilters();show('upcoming',true);break;
-    case 'apply':$('more-filters').open=false;$('heading').focus();break;
-    case 'small':control('comfort').value=control('comfort').value==='small'?'':'small';edit();break;
+    case 'mine':
+      if(view==='mine')returnToBrowse();else show('mine',true);
+      break;
+    case 'find-activity':case 'browse':returnToBrowse();break;
+    case 'reset-view':resetFilters();show('upcoming',true);break;
+    case 'other-days':
+      control('date').value='';delete lastQuery.date;$('q').value='';
+      show(view==='regular'?'regular':'upcoming');jumpToResults();break;
+    case 'edit-filters':case 'open-filters':
+      openFilters();break;
+    case 'apply':leaveFilters(true);break;
+    case 'close-filters':leaveFilters();break;
+    case 'reset-more':
+      for(const el of searchMore.querySelectorAll('input,select')){
+        if(el.type==='checkbox')el.checked=false;
+        else el.value='';
+        if(Object.hasOwn(lastQuery,el.name))$('q').value='';
+        delete lastQuery[el.name];
+      }
+      edit();break;
+    case 'group-dates':groupDates=!groupDates;quantity=12;render();break;
+    case 'jump-results':jumpToResults();break;
+    case 'back-filters':case 'back-search':backToSearch();break;
+    case 'small':control('comfort').value=control('comfort').value==='small'?'':'small';setFilter('comfort');break;
     case 'soon':show(view==='soon'?'upcoming':'soon',true);break;
     case 'surprise':{
       randomKey='';render();
@@ -455,8 +633,8 @@ document.addEventListener('click',async event=>{
 });
 function route(){
   const match=location.hash.match(/^#event\/([a-z0-9-]+)\/(\d{4}-\d\d-\d\d)$/);
-  if(match){shared=match[1]+'@'+match[2];view='detail';randomKey='';render();$('heading').focus();}
-  else if(view==='detail')show('upcoming');
+  if(match){rememberBrowse();shared=match[1]+'@'+match[2];view='detail';randomKey='';render();$('heading').focus();}
+  else if(view==='detail')returnToBrowse();
 }
 window.addEventListener('hashchange',route);
 window.addEventListener('storage',ev=>{
