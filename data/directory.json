@@ -42430,6 +42430,181 @@
           "https://pre.hillingdon.gov.uk/youth-offer/targeted-programmes"
         ]
       }
+    },
+    {
+      "id": "richmond-upon-thames-discovered-12dd0935c9d3",
+      "directoryId": "richmond-upon-thames",
+      "name": "Richmond Adult Social Care — needs assessment",
+      "category": "Physical health and care",
+      "description": "Discuss care and support needs, get information and advice, and ask for an assessment to help with day-to-day living and independence.",
+      "who": "Adults aged 18 or over who are ordinarily resident in Richmond upon Thames and appear to have care and support needs because of a physical or mental condition or impairment.",
+      "access": "Use the council's secure enquiry form or make an online self-referral to Adult Social Care.",
+      "check": "The assessment is free. Any ongoing care depends on assessed eligibility and may involve a financial assessment or contribution.",
+      "coverage": "London Borough of Richmond upon Thames.",
+      "url": "https://www.richmond.gov.uk/services/adult_social_care/contact_adult_social_care",
+      "sourceUrl": "https://www.richmond.gov.uk/services/adult_social_care/contact_adult_social_care",
+      "sourceOwner": "London Borough of Richmond upon Thames",
+      "phone": "",
+      "picture": "hospital",
+      "tags": [
+        "Richmond Adult Social Care — needs assessment",
+        "Physical health and care"
+      ],
+      "audiences": [],
+      "lastChecked": "2026-12-18",
+      "nextReview": "2027-01-15",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-12-18",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "url",
+          "sourceUrl",
+          "sourceOwner",
+          "coverage"
+        ],
+        "notes": "The sources do not establish what ongoing support an individual will receive or whether the council will fund it; these depend on assessment and financial circumstances.",
+        "evidenceUrls": [
+          "https://www.richmond.gov.uk/services/adult_social_care/contact_adult_social_care",
+          "https://www.richmond.gov.uk/services/adult_social_care/adult_social_care_information_and_advice/who_we_can_help/who_qualifies_for_care_and_support"
+        ]
+      }
+    },
+    {
+      "id": "richmond-upon-thames-discovered-3f49f3480d46",
+      "directoryId": "richmond-upon-thames",
+      "name": "Refuge — Richmond domestic abuse support",
+      "category": "Safety and abuse support",
+      "description": "Free, confidential and independent support and advice from an independent domestic violence adviser if you are experiencing domestic abuse.",
+      "who": "Anyone aged 16 or over experiencing domestic abuse who needs support through the Richmond service.",
+      "access": "Use the referral form linked from Richmond Council's service page, or use the service email shown there if a form is not suitable.",
+      "check": "Use a safe device or contact method. The service is available on weekdays; check the council page for current details before making contact.",
+      "coverage": "Richmond upon Thames, through Refuge's local independent domestic violence adviser service.",
+      "url": "https://www.richmond.gov.uk/where_to_get_help_for_domestic_abuse",
+      "sourceUrl": "https://www.richmond.gov.uk/where_to_get_help_for_domestic_abuse",
+      "sourceOwner": "London Borough of Richmond upon Thames / Refuge",
+      "phone": "",
+      "picture": "help",
+      "tags": [
+        "Refuge — Richmond domestic abuse support",
+        "Safety and abuse support"
+      ],
+      "audiences": [],
+      "lastChecked": "2026-12-18",
+      "nextReview": "2027-01-15",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-12-18",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "url",
+          "sourceUrl",
+          "sourceOwner",
+          "coverage"
+        ],
+        "notes": "The source does not state waiting times, physical accessibility or support availability outside the published weekday service. People should use a safe contact method and check current arrangements.",
+        "evidenceUrls": [
+          "https://www.richmond.gov.uk/where_to_get_help_for_domestic_abuse"
+        ]
+      }
+    },
+    {
+      "id": "richmond-upon-thames-discovered-6d2c58f01952",
+      "directoryId": "richmond-upon-thames",
+      "name": "Journey Recovery Hub — Twickenham crisis café",
+      "category": "Urgent help",
+      "description": "A free, welcoming out-of-hours place to talk, feel safer and get practical support when you are in or close to a mental health crisis.",
+      "who": "People aged 18 or over who live in South West London and are in, or at risk of, a mental health crisis, with a focus on Richmond and Kingston.",
+      "access": "Drop in at the Twickenham hub without an appointment, or use the provider's self-referral form.",
+      "check": "The provider lists Twickenham sessions on Tuesday, Thursday and Friday evenings and Sunday afternoons. Check the current page before travelling.",
+      "coverage": "South West London, with the Twickenham location focused on Richmond and Kingston.",
+      "url": "https://www.rbmind.org/support-for-adults/journey-recovery-hub/",
+      "sourceUrl": "https://www.rbmind.org/support-for-adults/journey-recovery-hub/",
+      "sourceOwner": "Richmond Borough Mind / South West London and St George's Mental Health NHS Trust",
+      "phone": "",
+      "picture": "phone",
+      "tags": [
+        "Journey Recovery Hub — Twickenham crisis café",
+        "Urgent help"
+      ],
+      "audiences": [],
+      "lastChecked": "2026-12-18",
+      "nextReview": "2027-01-15",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-12-18",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "url",
+          "sourceUrl",
+          "sourceOwner",
+          "coverage"
+        ],
+        "notes": "The sources do not establish accessibility adjustments, capacity at a particular session or a guaranteed same-day response to remote contact. Opening times should be checked before travelling.",
+        "evidenceUrls": [
+          "https://www.rbmind.org/support-for-adults/journey-recovery-hub/",
+          "https://swlstg.nhs.uk/urgent-help/"
+        ]
+      }
+    },
+    {
+      "id": "harrow-discovered-726a4819ef46",
+      "directoryId": "harrow",
+      "name": "Harrow Parent Carer Forum",
+      "category": "Carers and family",
+      "description": "Information, support, events and local coffee mornings where parent carers can connect and share their experiences with services.",
+      "who": "Parents and carers of children and young people from birth to age 25 with special educational needs, disabilities or health needs who live in Harrow, before or after diagnosis.",
+      "access": "Visit the forum website for information and events, or use the public email contact to ask about taking part.",
+      "check": "Event dates and places can change. Check the forum website or contact the team for current arrangements and accessibility.",
+      "coverage": "Families living in the London Borough of Harrow.",
+      "url": "https://harrowparentforum.org/",
+      "sourceUrl": "https://harrowparentforum.org/",
+      "sourceOwner": "Harrow Parent Carer Forum / London Borough of Harrow",
+      "phone": "",
+      "picture": "community",
+      "tags": [
+        "Harrow Parent Carer Forum",
+        "Carers and family"
+      ],
+      "audiences": [],
+      "lastChecked": "2026-12-18",
+      "nextReview": "2027-01-15",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-12-18",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "url",
+          "sourceUrl",
+          "sourceOwner",
+          "coverage"
+        ],
+        "notes": "The sources do not establish a full current event timetable, accessibility at every venue or whether any individual activity has a cost. Check current arrangements before attending.",
+        "evidenceUrls": [
+          "https://harrowparentforum.org/",
+          "https://www.harrow.gov.uk/send-local-offer/harrow-parent-carer-forum"
+        ]
+      }
     }
   ],
   "areaDownloads": {
