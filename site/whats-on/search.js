@@ -1,4 +1,5 @@
 import {add,weekday,days,regular} from './dates.js';
+import {matchesOrganisation} from './organisers.js';
 export const categories={
   walk:'Walking & outdoors',social:'Meeting people',peer:'Peer support',art:'Arts & crafts',
   music:'Music & singing',games:'Games',garden:'Gardening & nature',move:'Sport & movement',
@@ -22,7 +23,7 @@ export const choices={
 };
 export const fields={area:'Area',category:'Activity',day:'Day of the week',time:'Time of day',duration:'Duration',cost:'Cost',booking:'How to join',repeat:'How often',mode:'Where',age:'Age group',community:'Identity or community',access:'Accessibility',comfort:'First visit',referral:'Referral'};
 export function matches(e,f){
-  if(f.organisations?.length && !f.organisations.includes(e.brand))return false;
+  if(!matchesOrganisation(e,f.organisations))return false;
   const tags=e.tags||[];
   if(f.area && e.area!==f.area)return false;
   if(f.areas?.length && !f.areas.includes(e.area))return false;
@@ -42,7 +43,7 @@ export function matches(e,f){
       if(e.booking!=='drop' && !tags.some(t=>['beginner','observe','alone'].includes(t)))return false;
     }else if(!tags.includes(v) && !(v==='neurodivergent' && tags.includes('autism')))return false;
   }
-  if(f.words?.length===1 && f.words[0]==='mind' && e.brand)return e.brand==='Mind';
+  if(f.words?.length===1 && f.words[0]==='mind' && e.brand)return matchesOrganisation(e,['Mind']);
   return !f.words || f.words.every(w=>e.text.includes(w));
 }
 const patterns=[

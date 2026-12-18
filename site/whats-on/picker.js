@@ -6,6 +6,21 @@ const featured=['Mind','Age UK','FoodCycle','GoodGym','parkrun','CAAS'];
 const normalise=text=>text.toLowerCase().replace(/[’']/g,'').replace(/[^a-z0-9]+/g,' ').trim();
 const count=n=>n+(n===1?' activity':' activities');
 
+// Each credited host counts the activity once, regardless of repeat dates.
+export function organisationGroups(rows,available){
+  const groups=new Map();
+  for(const e of rows){
+    for(const name of e.brands){
+      if(!groups.has(name))groups.set(name,{ids:new Set(),names:new Set()});
+      if(name===e.brand)groups.get(name).names.add(e.org);
+    }
+  }
+  for(const e of available){
+    for(const name of e.brands)groups.get(name).ids.add(e.id);
+  }
+  return groups;
+}
+
 export function organisationPicker(onChange){
   const panel=$('org-picker'),strip=$('org-featured'),list=$('org-list'),search=$('org-query');
   const selected=new Set();
@@ -17,14 +32,7 @@ export function organisationPicker(onChange){
       '<span>'+esc(name)+hint+'<small>'+count(n)+'</small></span></button>';
   }
   function update(rows,available){
-    // Count distinct activities across all areas, not each repeated date.
-    groups=new Map();
-    for(const e of rows){
-      if(!groups.has(e.brand))groups.set(e.brand,{ids:new Set(),names:new Set()});
-      const group=groups.get(e.brand);
-      group.names.add(e.org);
-    }
-    for(const e of available)groups.get(e.brand).ids.add(e.id);
+    groups=organisationGroups(rows,available);
     const names=featured.filter(name=>groups.has(name));
     const signature=names.join('|');
     if(signature!==previous){

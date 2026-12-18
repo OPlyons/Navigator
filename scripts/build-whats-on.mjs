@@ -2,10 +2,10 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import {createHash} from 'node:crypto';
 import {renderMasthead} from './render-masthead.mjs';
-import {AREAS} from '../navigator/shared.mjs';
+import {AREAS,unresolvedSourceNotice} from '../navigator/shared.mjs';
 import {categories,choices} from '../site/whats-on/search.js';
 import {buildEventFeeds} from './build-event-feeds.mjs';
-import {validDay} from '../site/whats-on/dates.js';
+import {validDay,occurrences,instant,add} from '../site/whats-on/dates.js';
 
 const tags = new Set(['age','community','referral','access','comfort'].flatMap(k=>Object.keys(choices[k])));
 const time = t=>/^([01]\d|2[0-3]):[0-5]\d$/.test(t);
@@ -74,19 +74,37 @@ export function calendarNavigation(template){
     <path fill="var(--pink)" d="M3 5h21v6H3z"/>
     <path d="M8 2v5m11-5v5m-10 10 3 3 6-6"/>
   </svg>`;
-  const link=(attributes='')=>`<a ${attributes}href="/whats-on/" class="calendar-nav-link">${calendar}<span>What’s On</span></a>`;
-  return template.replace('<a data-nav="guides"',link('data-nav="whats-on" ')+'<a data-nav="guides"')
-    .replace('<a href="#pg-heading">Practical guides',link()+'<a href="#pg-heading">Practical guides')
+  const link=`<a data-nav="whats-on" href="/whats-on/" class="calendar-nav-link">${calendar}<span>What’s On</span></a>`;
+  return template.replace('<a data-nav="guides"',link+'<a data-nav="guides"')
     .replace(/(<h1 id="privacy-heading"[^>]*>[^<]*<\/h1>)/,'$1<p>What’s On searches stay in this tab. If you save a date, its activity ID and date stay in this browser. Other people using it can see your plan. Use Delete all in My activities to clear it. A one-off calendar entry is a separate copy. A subscription lets your calendar provider fetch a public activity link for updates. Remove subscriptions in your calendar app.</p>');
+}
+// Only explicit catalogue IDs connect the pages. A venue or an organiser's
+// name can represent several unrelated services, even within one borough.
+export function linkServices(events,directory){
+  const resources=new Map(directory.resources.map(e=>[e.id,e]));
+  for(const e of events){
+    delete e.service;
+    const resource=resources.get(e.resourceId);
+    if(!resource || unresolvedSourceNotice(resource))continue;
+    e.service={id:resource.id,name:resource.name};
+  }
+  // Give the directory just the latest usable timestamp for each service.
+  // Use the same London dates, exceptions and booking deadlines as the calendar.
+  const until=Object.create(null);
+  const linked=events.filter(e=>e.service);
+  if(!linked.length)return until;
+  const start=Math.min(...linked.map(e=>Date.parse(e.checked)));
+  for(const row of occurrences(linked,start)){
+    const cutoff=row.at??instant(add(row.date,1),'00:00');
+    const expires=row.deadline?Math.min(cutoff,Date.parse(row.deadline)):cutoff;
+    until[row.service.id]=Math.max(until[row.service.id]||0,expires);
+  }
+  return until;
 }
 export async function buildWhatsOn({root,out,template,directory}){
   const read=p=>fs.readFile(path.join(root,p),'utf8');
   const events=await loadEvents(root);
-  const resources=new Map(directory.resources.map(e=>[e.id,e]));
-  for(const e of events){
-    const resource=resources.get(e.resourceId);
-    if(resource && publicLink(resource.url) && resource.url!==e.url)e.service={name:resource.name,url:resource.url};
-  }
+  const activityUntil=linkServices(events,directory);
   const folder=path.join(out,'whats-on');
   await fs.mkdir(folder,{recursive:true});
   await buildEventFeeds(events,folder);
@@ -120,4 +138,5 @@ export async function buildWhatsOn({root,out,template,directory}){
     .replace('src="./app.js"','src="./'+version+'/app.js"');
   for(const [name,markup] of Object.entries(slots))html=html.replace('<!-- '+name+' -->',()=>markup);
   await fs.writeFile(path.join(folder,'index.html'),html);
+  return activityUntil;
 }

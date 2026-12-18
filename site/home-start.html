@@ -1,0 +1,56 @@
+<div class="home-start" role="group" aria-label="Where would you like to start?">
+  <a href="#service-search" class="start-search">
+    <svg aria-hidden="true" viewBox="0 0 56 56">
+      <path fill="var(--white)" d="M5 9h38v27H22L10 45l1-9H5z"/>
+      <path d="M12 17h21m-21 7h9"/>
+      <path fill="var(--pink)" d="m37 38 4-4 11 11-4 4z"/>
+      <circle fill="var(--acid)" cx="33" cy="30" r="11"/><path d="M28 29q1-5 6-5"/>
+    </svg>
+    <span>I need some support</span>
+  </a>
+  <a href="/whats-on/" class="start-activities">
+    <svg aria-hidden="true" viewBox="0 0 56 56">
+      <g transform="rotate(-8 25 26)">
+        <path fill="var(--white)" d="M5 10h39v35H5z"/><path fill="var(--pink)" d="M5 10h39v10H5z"/>
+        <path d="M15 5v9M34 5v9M13 27h3m6 0h3m6 0h3M13 35h3m6 0h3"/>
+      </g>
+      <path fill="var(--acid)" d="m40 25 4 8 9 1-7 6 2 10-8-5-9 5 2-10-7-6 10-1z"/>
+    </svg>
+    <span>I want something to do</span>
+  </a>
+  <a href="#after-hospital" class="start-hospital" aria-haspopup="dialog">
+    <svg aria-hidden="true" viewBox="0 0 56 56">
+      <path fill="var(--white)" d="M5 47V8h26v39z"/><path fill="var(--pink)" d="M16 13h5v5h5v5h-5v5h-5v-5h-5v-5h5z"/>
+      <path d="M12 47V35h11v12"/><path fill="var(--peach)" d="m22 34 16-14 16 14h-5v15H27V34z"/>
+      <path fill="var(--white)" d="M35 49V38h7v11z"/><path d="M35 6h10v9m0-9-9 9"/>
+    </svg>
+    <span>I’m leaving hospital</span>
+  </a>
+  <button type="button" id="start-unsure" aria-haspopup="dialog" aria-controls="start-guide">
+    <svg aria-hidden="true" viewBox="0 0 56 56">
+      <path fill="var(--white)" d="M5 8h45v33H30L18 51V41H5z"/>
+      <path d="M20 20c0-10 16-10 16 0 0 6-8 5-8 10" stroke-width="3.5"/>
+      <circle fill="currentColor" cx="28" cy="35" r="1"/>
+      <path fill="var(--acid)" d="m46 1 2 7 7 2-7 2-2 7-2-7-7-2 7-2z"/>
+    </svg>
+    <span>I’m not sure where to start</span>
+  </button>
+</div>
+<dialog id="start-guide" aria-labelledby="start-question">
+  <button type="button" id="start-close" class="start-text">Close</button>
+  <h2 id="start-question" tabindex="-1">What would help today?</h2>
+  <div id="start-needs">
+    <button type="button" data-need="practical">Help with food, money or housing</button>
+    <button type="button" data-need="meet">Some company</button>
+    <button type="button" data-need="peers">Talking to someone with similar experiences</button>
+    <button type="button" data-need="relax">Something to help me unwind</button>
+    <a href="/guides/">I’d like to see the practical guides</a>
+  </div>
+  <div id="start-place" hidden>
+    <label for="start-area">Choose an area, or leave it open</label>
+    <select id="start-area"></select>
+    <p>This replaces your current search and filters. Your answers stay in this tab.</p>
+    <button type="button" id="start-show" disabled>Show suggestions</button>
+    <button type="button" id="start-back" class="start-text">Back</button>
+  </div>
+</dialog>

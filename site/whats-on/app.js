@@ -1,6 +1,6 @@
 import {AREAS,namedLocalAreas,sensitiveInput} from './shared.js';
 import {today,add,weekday,monday,dateText,days,occurrences,soon,regular,calendarHold,diaryLink} from './dates.js';
-import {organiserFor} from './organisers.js';
+import {organisersFor,matchesOrganisation} from './organisers.js';
 import {organisationPicker} from './picker.js';
 import {choices,fields,matches,parse,categories} from './search.js';
 import {esc,card,permalink,download,timeLabel} from './cards.js';
@@ -10,9 +10,12 @@ const areas={...AREAS,'wider-support':'Wider London & online'};
 window.CNWLNavigatorCore={AREAS:areas,sensitiveInput};
 import('./suggest.js');
 const records=JSON.parse($('catalogue').textContent);
-for(const e of records)e.brand=organiserFor(e);
+for(const e of records){
+  e.brands=organisersFor(e);
+  e.brand=e.brands[0];
+}
 const searchMore=$('more-filters');
-const organisationNames=new Map(records.map(e=>[e.brand.toLowerCase(),e.brand]));
+const organisationNames=new Map(records.flatMap(e=>e.brands.map(name=>[name.toLowerCase(),name])));
 const orgs=organisationPicker(focus=>{
   if(queryOrg){queryOrg='';$('q').value='';}
   edit();
@@ -21,6 +24,11 @@ const orgs=organisationPicker(focus=>{
 for(const e of records)e.text=[e.name,e.org,e.brand,e.description,e.who,e.venue,e.expect,categories[e.category],e.notes].join(' ').toLowerCase().replace(/[’']/g,'');
 const filters=$('filters'), guided=$('guided');
 const catalogue=new Map(records.map(e=>[e.id,e]));
+const services=new Map(records.filter(e=>e.service).map(e=>[e.service.id,e.service.name]));
+const serviceHash=()=>location.hash.startsWith('#service/')?location.hash:'';
+function clearService(){
+  if(serviceHash())history.replaceState(history.state,'',location.pathname);
+}
 const views={upcoming:'Upcoming',today:'Today',tomorrow:'Tomorrow',week:'This week',weekend:'This weekend',month:'Month',regular:'Regular groups',map:'Map'};
 const options={...choices,area:areas};
 function select(name,label=fields[name],blank='Any'){
@@ -84,13 +92,25 @@ function removeLink(){
 // Browsing context stays in memory only. A saved plan has its own week and
 // selected day, so opening it must not reset the search or move its calendar.
 let previousBrowse=null,queryOrg='',queryAreas=false,groupDates=false;
-function rememberBrowse(){
-  if(!['mine','detail'].includes(view))previousBrowse={view,anchor,picked,quantity,randomKey};
+const lowEnergy=()=>document.documentElement.classList.contains('low-energy');
+let firstIdea=0;
+document.addEventListener('energychange',()=>{
+  firstIdea=0;quantity=12;
+  document.body.classList.remove('extra-search');
+  $('energy-options').setAttribute('aria-expanded','false');
+  $('energy-options').textContent='More search options';
+  render();
+});
+function rememberBrowse(service=serviceHash()){
+  if(!['mine','detail'].includes(view))previousBrowse={view,anchor,picked,quantity,randomKey,service,firstIdea};
 }
 function returnToBrowse(){
+  if(previousBrowse?.service && !serviceHash()){
+    history.replaceState(history.state,'',previousBrowse.service);
+  }
   removeLink();notice();
   if(!previousBrowse){show('upcoming',true);return;}
-  ({view,anchor,picked,quantity,randomKey}=previousBrowse);
+  ({view,anchor,picked,quantity,randomKey,firstIdea}=previousBrowse);
   previousBrowse=null;
   if(picked && picked<day)picked='';
   if(anchor<day)anchor=day;
@@ -108,7 +128,7 @@ function backToSearch(){
 function show(next,focus=false){
   if(next==='mine')rememberBrowse();
   removeLink();notice();
-  view=next;anchor=day;picked='';quantity=12;randomKey='';
+  view=next;anchor=day;picked='';quantity=12;firstIdea=0;randomKey='';
   if(next==='mine'){
     const first=all.find(e=>saved.has(e.key));
     if(first)anchor=first.date;
@@ -172,10 +192,15 @@ function chips(f){
   const size=out.filter(([k])=>searchMore.contains(control(k))).length;
   $('filter-count').textContent=size?'('+size+')':'';
   const orgChips=f.organisations.map(name=>'<button data-remove-org="'+esc(name)+'" aria-label="Remove '+esc(name)+'">'+esc(name)+' ×</button>').join('');
-  return orgChips+out.map(([k,v])=>'<button data-clear="'+k+'" aria-label="Remove '+esc(v)+'">'+esc(v)+' ×</button>').join('');
+  const hash=serviceHash(),service=services.get(hash.slice('#service/'.length));
+  const link=service?'<a href="/'+esc(hash)+'">View directory listing</a>':'';
+  const label=esc(service||'Service');
+  const scope=hash?'<div class="actions"><button id="clear-service" aria-label="Remove service filter for '+label+'">'+label+' ×</button>'+link+'</div>':'';
+  return scope+orgChips+out.map(([k,v])=>'<button data-clear="'+k+'" aria-label="Remove '+esc(v)+'">'+esc(v)+' ×</button>').join('');
 }
 function emptyResults(mine,future,f){
   if(mine)return '<div class="empty"><h3>No saved activities for these dates</h3><p>Choose another week or save a date from the list.</p><button id="find-activity">Find an activity</button></div>';
+  if(serviceHash() && !future.length)return '<div class="empty"><h3>No upcoming dates for this service</h3><p>There are no current dates linked to this listing.</p><button id="reset-view">Browse all activities</button></div>';
   // Offer a real match by relaxing only the date. Never silently widen access,
   // price, location or first-visit requirements.
   const limited=f.date || ['today','tomorrow','weekend','nextWeekend','week','month','soon'].includes(view);
@@ -190,8 +215,13 @@ function render(){
   if(day!==today(now))refresh();
   const mine=view==='mine',map=view==='map',detail=view==='detail';
   const f=prefs();
-  const future=all.filter(e=>(e.at===null || e.at>now) && (!e.deadline || Date.parse(e.deadline)>now));
-  const savedRows=future.filter(e=>saved.has(e.key));
+  const upcoming=all.filter(e=>(e.at===null || e.at>now) && (!e.deadline || Date.parse(e.deadline)>now));
+  const savedRows=upcoming.filter(e=>saved.has(e.key));
+  // Apply the same scope to suggestions, organisation counts and the map.
+  // Even a stale or malformed link must never show unrelated sessions.
+  const scope=!mine && !detail?serviceHash():'';
+  const resourceId=scope.slice('#service/'.length);
+  const future=scope?upcoming.filter(e=>e.service?.id===resourceId):upcoming;
   const omitted=saved.size-savedRows.length;
   let title=views[view]||'Upcoming',help='';
   const weekend=add(monday(day),view==='nextWeekend'?12:5);
@@ -203,7 +233,7 @@ function render(){
   }
   const noOrg={...f,organisations:[]};
   const matching=mine || detail?[]:future.filter(e=>onDate(e) && matches(e,noOrg));
-  let rows=mine?savedRows:detail?future.filter(e=>e.key===shared):f.organisations.length?matching.filter(e=>f.organisations.includes(e.brand)):matching;
+  let rows=mine?savedRows:detail?future.filter(e=>e.key===shared):f.organisations.length?matching.filter(e=>matchesOrganisation(e,f.organisations)):matching;
   if(view==='nextWeekend')title='Next weekend';
   if(view==='regular'){
     const seen=new Set();
@@ -224,13 +254,14 @@ function render(){
   }
   if(detail){
     title='Activity details';
-    help='<button id="browse" class="plain">← Browse all activities</button>';
+    help='<button id="browse" class="plain">← '+(previousBrowse?.service?'Back to service activities':'Browse all activities')+'</button>';
     if(!rows.length){
       const id=shared.split('@')[0],e=catalogue.get(id),next=series.get(id)?.find(r=>!r.at||r.at>now);
       help+='<p>This date has passed or is no longer listed. '+(e?'<a rel="noreferrer" href="'+esc(e.url)+'">Check '+esc(e.name)+'</a>. ':'')+(next?'<a href="'+permalink(next)+'">See the next listed date</a>':'')+'</p>';
     }
   }
   $('workspace').classList.toggle('solo',mine||detail);
+  $('energy-options').hidden=!lowEnergy()||mine||detail;
   $('organisations').hidden=mine||detail;
   if(!mine && !detail){
     const start=view==='month'?anchor.slice(0,7)+'-01':monday(anchor);
@@ -284,8 +315,25 @@ function render(){
   for(const b of $('quick-filters').children)b.setAttribute('aria-pressed',String(f[b.dataset.quick]===b.value));
   priceCheck();
   const requirements={...f,date:''};
-  const displayed=mine?rows:rows.slice(0,quantity);
-  $('more').hidden=displayed.length>=rows.length;
+  // Keep saved plans complete for printing. When browsing, page through
+  // small sets without losing any results or changing the selected filters.
+  const simple=lowEnergy()&&!mine&&!detail;
+  if(simple && view==='upcoming' && !f.comfort && !f.booking && rows.length>1){
+    const rank=e=>e.booking==='drop'?0:matches(e,{comfort:'small'})?1:2;
+    rows.sort((a,b)=>a.date.localeCompare(b.date)||rank(a)-rank(b));
+  }
+  const start=simple?Math.min(firstIdea,3*Math.max(0,Math.floor((rows.length-1)/3))):0;
+  if(simple)firstIdea=start;
+  const displayed=mine?rows:rows.slice(start,simple?start+3:quantity);
+  $('previous-ideas').hidden=start===0;
+  $('more').textContent=simple?'Next activities':'Show more activities';
+  $('more').hidden=start+displayed.length>=rows.length;
+  if(simple){
+    $('total').textContent=rows.length>3?'Showing '+(start+1)+'–'+(start+displayed.length)+' of '+rows.length.toLocaleString('en-GB'):'';
+    if(view==='upcoming'&&!f.comfort&&!f.booking&&rows.length>1)$('total').textContent+=
+      (rows.length>3?' · ':'')+'Drop-ins first each day';
+    $('jump-results').textContent=rows.length?'See suggestions ↓':'View options';
+  }
   let previous='';
   $('results').innerHTML=displayed.map(e=>{
     const line=e.date!==previous && !detail?'<p class="divider">'+dateText(e.date)+'</p>':'';
@@ -298,6 +346,7 @@ function render(){
 }
 
 function resetFilters(){
+  clearService();
   for(const el of filters.elements){
     if(el.type==='checkbox')el.checked=false;
     else if(['INPUT','SELECT'].includes(el.tagName))el.value='';
@@ -305,7 +354,7 @@ function resetFilters(){
   groupDates=false;orgs.selected.clear();words=[];places=[];lastQuery={};near=false;queryOrg='';queryAreas=false;
 }
 function edit(){
-  randomKey='';quantity=12;notice();
+  randomKey='';quantity=12;firstIdea=0;notice();
   if(view==='detail'||view==='mine')show('upcoming');else render();
 }
 function setFilter(name){
@@ -403,6 +452,20 @@ guided.addEventListener('submit',event=>{
 });
 function openDialog(dialog){
   dialog.returnValue='';dialog.showModal();
+}
+// The same form keeps the same answers when moving between questions.
+let stepIndex=0;
+function guideStep(index){
+  const steps=[...guided.querySelectorAll('#questions label'),guided.elements.travel.closest('label')];
+  const simple=lowEnergy();
+  stepIndex=Math.max(0,Math.min(index,steps.length-1));
+  steps.forEach((label,i)=>{label.hidden=simple&&i!==stepIndex;});
+  const last=stepIndex===steps.length-1;
+  $('destinations').hidden=(simple&&!last)||guided.elements.travel.value!=='choose';
+  $('guide-back').hidden=!simple||!stepIndex;
+  $('guide-next').hidden=!simple||last;
+  guided.querySelector('[value="go"]').hidden=simple&&!last;
+  if(simple)steps[stepIndex].querySelector('select').focus();
 }
 const diary=$('diary');
 function currentDate(key){
@@ -515,7 +578,7 @@ function updateSaved(key){
   notice(saved.has(key)?'Saved in My activities. Check joining details before you go.':'Removed from My activities.');
 }
 function dateSwitch(fn,selector){
-  fn();quantity=12;randomKey='';render();
+  fn();quantity=12;firstIdea=0;randomKey='';render();
   const target=document.querySelector(selector);
   if(target && !target.disabled)target.focus({preventScroll:true});
   else $('heading').focus({preventScroll:true});
@@ -584,11 +647,19 @@ document.addEventListener('click',async event=>{
     $('resource-suggestion-description').focus();return;
   }
   switch(b.id){
-    case 'guide':openDialog($('finder'));break;
+    case 'guide':openDialog($('finder'));guideStep(0);break;
+    case 'guide-next':guideStep(stepIndex+1);break;
+    case 'guide-back':guideStep(stepIndex-1);break;
+    case 'energy-options':{
+      const expanded=document.body.classList.toggle('extra-search');
+      b.setAttribute('aria-expanded',String(expanded));
+      b.textContent=expanded?'Fewer search options':'More search options';break;
+    }
     case 'mine':
       if(view==='mine')returnToBrowse();else show('mine',true);
       break;
     case 'find-activity':case 'browse':returnToBrowse();break;
+    case 'clear-service':clearService();edit();jumpToResults();break;
     case 'reset-view':resetFilters();show('upcoming',true);break;
     case 'other-days':
       control('date').value='';delete lastQuery.date;$('q').value='';
@@ -605,7 +676,7 @@ document.addEventListener('click',async event=>{
         delete lastQuery[el.name];
       }
       edit();break;
-    case 'group-dates':groupDates=!groupDates;quantity=12;render();break;
+    case 'group-dates':groupDates=!groupDates;quantity=12;firstIdea=0;render();break;
     case 'jump-results':jumpToResults();break;
     case 'back-filters':case 'back-search':backToSearch();break;
     case 'small':control('comfort').value=control('comfort').value==='small'?'':'small';setFilter('comfort');break;
@@ -619,7 +690,9 @@ document.addEventListener('click',async event=>{
       randomKey=pool[Math.floor(Math.random()*pool.length)].key;render();$('heading').focus();break;
     }
     case 'all-matches':randomKey='';render();$('heading').focus();break;
+    case 'previous-ideas':firstIdea=Math.max(0,firstIdea-3);render();jumpToResults();break;
     case 'more':{
+      if(lowEnergy()){firstIdea+=3;render();jumpToResults();break;}
       const pos=quantity;quantity+=12;render();
       const card=$('results').querySelectorAll('article')[pos];
       if(card){card.tabIndex=-1;card.focus();}break;
@@ -631,10 +704,18 @@ document.addEventListener('click',async event=>{
     case 'prune':saved=new Set(all.filter(e=>saved.has(e.key)).map(e=>e.key));persist();render();$('heading').focus();break;
   }
 });
-function route(){
+function route(event){
   const match=location.hash.match(/^#event\/([a-z0-9-]+)\/(\d{4}-\d\d-\d\d)$/);
-  if(match){rememberBrowse();shared=match[1]+'@'+match[2];view='detail';randomKey='';render();$('heading').focus();}
+  if(match){
+    const from=event?.oldURL?new URL(event.oldURL).hash:'';
+    rememberBrowse(from.startsWith('#service/')?from:'');
+    shared=match[1]+'@'+match[2];view='detail';randomKey='';render();$('heading').focus();
+  }
   else if(view==='detail')returnToBrowse();
+  else{
+    render();
+    if(serviceHash())jumpToResults();
+  }
 }
 window.addEventListener('hashchange',route);
 window.addEventListener('storage',ev=>{
@@ -650,4 +731,11 @@ function expire(){
   }
 }
 document.addEventListener('visibilitychange',expire);setInterval(expire,60000);
-notice();render();route();
+// Use the homepage's area as a starting point. It is a normal removable
+// filter from here on and must not be reapplied when someone clears it.
+if(location.hash.startsWith('#area-')){
+  const area=location.hash.slice(6);
+  if(Object.hasOwn(areas,area))control('area').value=area;
+  history.replaceState(history.state,'',location.pathname);
+}
+notice();route();

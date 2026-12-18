@@ -20,13 +20,13 @@ const pdfManifest=await buildDirectoryPdfs({root,out,directory});
 const moduleSource=async p=>(await read(p)).replace(/^import .*?;\n/gm,'').replace(/\bexport /g,'');
 const core='window.CNWLNavigatorCore=(()=>{\n'+await moduleSource('navigator/shared.mjs')+'\n'+await moduleSource('navigator/retrieve.mjs')+'\nreturn {RELEASE,AREAS,NEEDS,AUDIENCES,PREFERENCES,PRACTICAL_NEEDS,practicalNeeds,practicalResourceNeeds,serviceNotice,unresolvedSourceNotice,fold,sensitiveInput,urgentSafetyInput,localIntent,normaliseIntent,indexResource,searchDirectory};\n})();';
 let template=calendarNavigation(await read('site/template.html'));
-await buildWhatsOn({root,out,template,directory});
+const activityUntil=await buildWhatsOn({root,out,template,directory});
 await buildNeurodiversity({root,out,template});
 function fill(tag,id,value){const re=new RegExp('(<'+tag+'\\b[^>]*\\bid="'+id+'"[^>]*>)[\\s\\S]*?(</'+tag+'>)','g');let count=0;template=template.replace(re,(_all,open,close)=>{count++;return open+value+close;});if(count!==1)throw new Error('Expected one '+id+', got '+count);}
 fill('script','navigator-core',core);fill('script','navigator-ui',await read('site/navigator-ui.js'));fill('script','service-directory',await read('site/directory.js'));fill('script','needs-search-engine',await read('site/needs-search.js'));
 fill('script','reading-navigation',await read('site/reading-navigation.js'));
 fill('style','navigator-design',await read('site/navigator.css'));fill('style','needs-search-design',await read('site/needs-search.css'));
-fill('script','public-resources',JSON.stringify({directories:directory.directories,areaDownloads:directory.areaDownloads,directoryRelease:directory.directoryRelease}));
+fill('script','public-resources',JSON.stringify({directories:directory.directories,areaDownloads:directory.areaDownloads,directoryRelease:directory.directoryRelease,activityUntil}));
 fill('span','directory-coverage',directory.resources.length+' resources');
 fill('button','browse-all-areas','Browse all '+directory.resources.length+' listings');
 template=template.replace('</head>','<style id="support-dashboard-design">'+await read('site/support-dashboard.css')+'</style></head>');
@@ -57,6 +57,10 @@ template=template.replace('</head>','<style>'+await read('site/crisis-help.css')
 template=template.replace('</body>','<script>'+await read('site/crisis-help.js')+'</script></body>');
 
 template=await buildPracticalGuides({root,out,template});
+const homeStart=await read('site/home-start.html');
+const jumps=template.match(/<nav class="mobile-jumps"[\s\S]*?<\/nav>/)?.[0];
+if(!jumps)throw Error('Missing homepage shortcuts');
+template=template.replace(jumps,'').replace('<div class="support-dashboard"',()=>homeStart+jumps+'<div class="support-dashboard"');
 // The template includes base styles for the directory, its dialogs and printable pages.
 template=template.replace(/(<style\b[^>]*>)([\s\S]*?)(<\/style>)/g,
  (_match,open,css,close)=>open+'@layer original {\n'+css+'\n}'+close);

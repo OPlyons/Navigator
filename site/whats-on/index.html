@@ -38,6 +38,7 @@
     </div>
     <noscript><p>Turn on JavaScript to use the calendar. You can also <a href="/#resources">download local support directories</a>.</p></noscript>
     <div id="notice" role="status" aria-live="polite"></div>
+    <button type="button" id="energy-options" aria-expanded="false" hidden>More search options</button>
     <section id="organisations" aria-labelledby="org-heading">
       <div class="row"><h2 id="org-heading">Browse by organisation</h2>
         <div class="actions"><button id="org-clear" class="plain" hidden></button><button id="org-browse" class="plain" aria-haspopup="dialog">All organisations</button></div>
@@ -111,7 +112,7 @@
         <div class="result-header"><h2 tabindex="-1" id="heading">Upcoming</h2><span id="total" role="status"></span><button class="plain" hidden id="group-dates">Group repeat dates</button><button class="plain" id="back-filters">Edit filters ↑</button></div>
         <p id="checks" class="fine">Times are UK local time. If a date says <strong>Check first</strong>, confirm it with the organiser. Saving doesn’t book a place.</p>
         <div id="results"><p>Loading activities…</p></div>
-        <div class="row end-results"><button type="button" id="more" hidden>Show more activities</button><button class="plain" id="back-search">Back to search ↑</button></div>
+        <div class="row end-results"><button type="button" id="previous-ideas" hidden>Previous activities</button><button type="button" id="more" hidden>Show more activities</button><button class="plain" id="back-search">Back to search ↑</button></div>
       </div>
     </div>
     <p class="privacy">Saved dates stay in this browser. Anyone using it can see them. You can remove them in My activities. Saving doesn’t book a place.</p>
@@ -185,6 +186,8 @@
         <select name="travel"><option value="">Any area</option><option value="home">Stay at home, online</option><option value="choose">Only to areas I choose</option></select>
       </label>
       <fieldset id="destinations" hidden><legend>Where could you get to?</legend></fieldset>
+      <button type="button" class="plain" id="guide-back" hidden>Back</button>
+      <button type="button" class="accent" id="guide-next" hidden>Next</button>
       <button class="accent" value="go">Show my matches</button>
     </form>
   </dialog>

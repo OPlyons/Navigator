@@ -331,3 +331,27 @@
  #filters .quick{gap:1rem}
  .events .result-header{column-gap:.82rem}
 }
+
+/* Keep all the controls available on request. Saved weeks and printouts
+   always include every saved date in the selected week. */
+.events #energy-toggle{flex:none}
+.events #energy-toggle span{flex:none;white-space:nowrap}
+.events #energy-options{margin:0 0 .75rem}
+@media(max-width:52rem){
+ .events .intro .actions #energy-toggle{flex:1 0 100%;grid-column:1/-1}
+}
+@media screen{
+ .low-energy .events :is(.artwork,.wordmark p,#suggest){display:none}
+ .low-energy .events .intro{margin-bottom:.65rem}
+ .low-energy .events .energy-hint{margin:0 0 .5rem}
+ .low-energy .events:not(.extra-search) :is(#organisations,#quick-filters,#surprise,#soon,#basics .pair),
+ .low-energy .events:not(.extra-search) #views button:not([data-view=upcoming],[data-view=today],[data-view=tomorrow],[aria-pressed=true]){display:none}
+ .low-energy .events:not(.extra-search) #filters .quick{display:flex;gap:.4rem}
+ .low-energy .events:not(.extra-search) #filters #small{flex:1}
+ .low-energy .events #questions .pair{grid-template-columns:1fr}
+ .low-energy .events #guide-next,.low-energy .events #guide-back{margin-top:.8rem}
+ .low-energy .events #filters,.low-energy .events #views{border-width:2px}
+ .low-energy .events .org-mark{display:none}
+ .low-energy .events .card{box-shadow:none}
+ .low-energy .events #total{font-family:var(--body);font-size:.95rem}
+}
