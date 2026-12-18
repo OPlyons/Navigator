@@ -3186,13 +3186,34 @@
         "https://www.cnwl.nhs.uk/patients-and-carers/help-mental-physical-health-crisis",
         "https://www.harrow.gov.uk/adult-social-care/mental-health"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-18",
+      "nextEligibleCheck": "2027-01-08",
+      "dueOn": "2027-01-15",
+      "lastAttempt": "2026-12-18",
+      "lastOutcome": "source_confirmed",
+      "evidence": "Both CNWL and Harrow Council describe current urgent mental health support. CNWL gives a round-the-clock crisis route for all ages, including carers and family, and the council distinguishes immediate danger. Retain the official links without copying emergency contacts.",
+      "attempts": [
+        {
+          "day": "2026-12-18",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://www.cnwl.nhs.uk/patients-and-carers/help-mental-physical-health-crisis",
+            "https://www.harrow.gov.uk/adult-social-care/mental-health"
+          ],
+          "evidence": "Both CNWL and Harrow Council describe current urgent mental health support. CNWL gives a round-the-clock crisis route for all ages, including carers and family, and the council distinguishes immediate danger. Retain the official links without copying emergency contacts.",
+          "findings": [
+            {
+              "field": "description",
+              "currentValue": "Use the current NHS crisis information for Harrow. The board’s original entry is a list of emergency contacts.",
+              "proposedValue": "CNWL explains how to get urgent mental health support at any time, for yourself or someone else. Harrow Council also explains what to do if there is an immediate risk to life.",
+              "sourceUrls": [
+                "https://www.cnwl.nhs.uk/patients-and-carers/help-mental-physical-health-crisis",
+                "https://www.harrow.gov.uk/adult-social-care/mental-health"
+              ]
+            }
+          ]
+        }
+      ]
     },
     "AqoaF1kS": {
       "title": "Hillingdon Law Centre closure",
@@ -3206,15 +3227,64 @@
         }
       ],
       "sourceUrls": [
-        "https://www.lawcentres.org.uk/news/hillingdon-law-centre-closes-after-five-decades-serving-west-london"
+        "https://www.lawcentres.org.uk/news/hillingdon-law-centre-closes-after-five-decades-serving-west-london",
+        "https://caresupport.hillingdon.gov.uk/Services/3645",
+        "https://www.gov.uk/find-legal-advice"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-18",
+      "nextEligibleCheck": "2027-01-08",
+      "dueOn": "2027-01-15",
+      "lastAttempt": "2026-12-18",
+      "lastOutcome": "source_confirmed",
+      "evidence": "Law Centres Network confirmed permanent closure on 14 October 2026. Its onward partnership page could not be read. GOV.UK provides a separate route to finding a legal adviser. No local availability or free service assumed.",
+      "attempts": [
+        {
+          "day": "2026-12-18",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://www.lawcentres.org.uk/news/hillingdon-law-centre-closes-after-five-decades-serving-west-london",
+            "https://caresupport.hillingdon.gov.uk/Services/3645",
+            "https://www.gov.uk/find-legal-advice"
+          ],
+          "evidence": "Law Centres Network confirmed permanent closure on 14 October 2026. Its onward partnership page could not be read. GOV.UK provides a separate route to finding a legal adviser. No local availability or free service assumed.",
+          "findings": [
+            {
+              "field": "description",
+              "currentValue": "The centre has permanently closed. Its network’s October 2026 notice points to other legal advice in Hillingdon.",
+              "proposedValue": "Law Centres Network confirmed on 14 October 2026 that Hillingdon Law Centre had closed permanently. GOV.UK explains how to find another legal adviser.",
+              "sourceUrls": [
+                "https://www.lawcentres.org.uk/news/hillingdon-law-centre-closes-after-five-decades-serving-west-london",
+                "https://caresupport.hillingdon.gov.uk/Services/3645",
+                "https://www.gov.uk/find-legal-advice"
+              ]
+            },
+            {
+              "field": "links",
+              "currentValue": [
+                {
+                  "label": "Closure notice and local alternatives",
+                  "url": "https://www.lawcentres.org.uk/news/hillingdon-law-centre-closes-after-five-decades-serving-west-london"
+                }
+              ],
+              "proposedValue": [
+                {
+                  "label": "Hillingdon Law Centre closure notice",
+                  "url": "https://www.lawcentres.org.uk/news/hillingdon-law-centre-closes-after-five-decades-serving-west-london"
+                },
+                {
+                  "label": "Find legal advice and information on GOV.UK",
+                  "url": "https://www.gov.uk/find-legal-advice"
+                }
+              ],
+              "sourceUrls": [
+                "https://www.lawcentres.org.uk/news/hillingdon-law-centre-closes-after-five-decades-serving-west-london",
+                "https://caresupport.hillingdon.gov.uk/Services/3645",
+                "https://www.gov.uk/find-legal-advice"
+              ]
+            }
+          ]
+        }
+      ]
     },
     "AtoGDrhW": {
       "title": "UNITY+ in Harrow",
@@ -3231,12 +3301,25 @@
         "https://www.harrow.gov.uk/childrens-social-care/wealdstone-youth-centre"
       ],
       "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
+      "nextEligibleCheck": "2026-12-19",
       "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastAttempt": "2026-12-18",
+      "lastOutcome": "unable_to_verify",
+      "evidence": "Harrow Council confirms Wealdstone Youth Centre and how to contact the hub. The term-time timetable does not name UNITY+ and searches did not locate a current authoritative programme for this group. Retain the enquiry link and retry; no closure or age criteria inferred.",
+      "attempts": [
+        {
+          "day": "2026-12-18",
+          "outcome": "unable_to_verify",
+          "sourceUrls": [
+            "https://www.harrow.gov.uk/childrens-social-care/wealdstone-youth-centre"
+          ],
+          "evidence": "Harrow Council confirms Wealdstone Youth Centre and how to contact the hub. The term-time timetable does not name UNITY+ and searches did not locate a current authoritative programme for this group. Retain the enquiry link and retry; no closure or age criteria inferred.",
+          "nextRetry": "2026-12-19"
+        }
+      ],
+      "consecutiveFailures": 1,
+      "retryCount": 0,
+      "nextRetry": "2026-12-19"
     },
     "B3gzvjts": {
       "title": "Association of Neurodivergent Therapists",
@@ -8411,12 +8494,12 @@
     "asOf": "2026-12-18",
     "total": 293,
     "sourceChecksOverdue": 0,
-    "eligibleRemaining": 228,
+    "eligibleRemaining": 225,
     "firstDueOn": "2026-12-22",
-    "remainingDueByFirstDeadline": 231,
-    "remainingCapacityByFirstDeadline": 78,
-    "minimumShortfallByFirstDeadline": 153,
+    "remainingDueByFirstDeadline": 229,
+    "remainingCapacityByFirstDeadline": 75,
+    "minimumShortfallByFirstDeadline": 154,
     "capacitySufficient": false,
-    "note": "292 resources shared the 24 November baseline. Of 66 attempts since 15 December, 61 were confirmed. The Ealing group and Neurodiversity App are due for retry on 19 December and Autism Links on 21 December. Further failures may reduce coverage. Harrow Talking Therapies GP eligibility wording is held for review because CNWL pages disagree."
+    "note": "292 resources shared the 24 November baseline. Of 69 attempts since 15 December, 63 were confirmed. The Ealing group, Neurodiversity App and UNITY+ are due for retry on 19 December and Autism Links on 21 December. Further failures may reduce coverage. Harrow Talking Therapies GP eligibility wording is held for review because CNWL pages disagree."
   }
 }

@@ -1,7 +1,7 @@
 # Directory review queue
 
-Updated: 2026-12-18. 999 of 999 listings attempted in the last 28 days.
-997 listings had provider or official source content read in that period.
+Updated: 2026-12-18. 1003 of 1003 listings attempted in the last 28 days.
+1001 listings had provider or official source content read in that period.
 Last recorded run: 2026-12-18.
 2 listings are overdue for a source check. Routine capacity: 1344 per 28 days.
 
@@ -18,94 +18,58 @@ Field: **access** · **Priority review**
 - Source: <https://ealing.foodbank.org.uk/get-help/extra-help-and-foodbank-vouchers/>
 - First found: 2026-12-15; last seen: 2026-12-15.
 
-### Black Girls Do Run UK — North West London — brent
-Field: **check**
-- Current: Free. Check the meeting point and current session; Brent Council lists a local group.
-- Suggested: Runs are free and take place on Tuesdays in term time. Meet at 6.50pm for a 7pm start. Check Heylo for the next date and meeting point. There is no bag drop.
-- Why: Distinguish the local term-time schedule from the general weekly listing.
-- Evidence summary: The North West London event details give Tuesday term-time dates, 18:50 arrival, 19:00 start, free entry and no bag drop.
-- Source: <https://www.blackgirlsdorun.co.uk/north-west-london>
-- First found: 2026-12-18; last seen: 2026-12-18.
-
-### Brent Carers Centre — brent
+### Brent Cycling Campaign — brent
 Field: **access**
-- Current: Contact the centre to register and discuss the support you want.
-- Suggested: Contact the centre to register and discuss the support you want. The office is open Monday to Friday, 9am to 5pm.
-- Why: Include the office hours for people contacting the centre.
-- Evidence summary: The centre lists Monday to Friday, 9am to 5pm as its office opening times.
-- Source: <https://brentcarerscentre.org.uk/contact-us/>
+- Current: Use the council page to contact Brent Cycling Campaign.
+- Suggested: Use the email address on the council page to ask about rides or joining the group’s online meeting. The group meets online at 7pm on the first Tuesday of each month.
+- Why: Give people a way to get involved even if they are not ready to join a ride.
+- Evidence summary: The council lists an email contact and an online meeting on the first Tuesday of each month at 7pm.
+- Source: <https://www.brent.gov.uk/parks-leisure-and-healthy-living/sports-clubs-and-activities/sport-activity-finder/brent-cycling-campaign-formerly-brent-cyclists>
 - First found: 2026-12-18; last seen: 2026-12-18.
 
-### Brent Changing Mindsets — Ashford Place — brent
+### Diya — South Asian peer support — brent
 Field: **check**
-- Current: Wellbeing Thursdays are for members. Confirm the next session and any access needs before attending.
-- Suggested: Wellbeing Thursdays are for members and run from 11am to 1pm at Ashford Place. Check the next date and discuss any access needs before attending.
-- Why: Include the regular time and venue alongside the membership requirement.
-- Evidence summary: Ashford Place specifies Thursday 11am to 1pm at its centre for members only.
-- Source: <https://www.ashfordplace.org.uk/our-work/supporting-health-wellbeing/brent-changing-mindsets>
+- Current: Free. Group meets in Harrow; check the next date and any access or language needs.
+- Suggested: The group is free and usually meets at Harrow Baptist Church in central Harrow. Ask the team to confirm the next date, venue and any language or access needs.
+- Why: Identify the usual venue without predicting the next session from an older list of dates.
+- Evidence summary: Mind in Harrow names Harrow Baptist Church, confirms the group is free and lists several monthly sessions there.
+- Source: <https://www.mindinharrow.org.uk/services/diya-south-asian-group/>
 - First found: 2026-12-18; last seen: 2026-12-18.
 
-### Brent Irish Advisory Service — Active Ageing — brent
-Field: **url**
-- Current: https://www.brent.gov.uk/neighbourhoods-and-communities/community-directory/brent-irish-advisory-service
-- Suggested: https://biasbrent.co.uk/get-support/active-ageing/
-- Why: Link to the programme timetable and price directly.
-- Evidence summary: BIAS lists the four locations and times on its Active Ageing page.
-- Source: <https://biasbrent.co.uk/get-support/active-ageing/>
-- First found: 2026-12-18; last seen: 2026-12-18.
-
-### Brent Irish Advisory Service — Active Ageing — brent
+### Elders Voice — social and creative activities — brent
 Field: **access**
-- Current: Contact BIAS to ask about the Active Ageing programme and lunch clubs.
-- Suggested: You can attend a lunch club week by week without becoming a member. Check the Active Ageing page for venues and times, or call BIAS to confirm the next session.
-- Why: Make the attendance arrangements clear.
-- Evidence summary: The provider explicitly says membership is not required and people can attend week by week.
-- Source: <https://biasbrent.co.uk/get-support/active-ageing/>
+- Current: Phone the activities team to choose a session and check places.
+- Suggested: Call the activities team to choose a session. Book yoga and weight training in advance. If you want to go to the retirees’ drop-in, phone ahead.
+- Why: Distinguish sessions with explicit advance booking from the drop-in.
+- Evidence summary: The activities page asks people to book yoga and weight training by phone and to ring ahead for the retirees’ drop-in.
+- Source: <https://www.eldersvoice.org.uk/what-we-do/wellbeing-centre/activities/>
 - First found: 2026-12-18; last seen: 2026-12-18.
 
-### Brent Irish Advisory Service — Active Ageing — brent
+### Elders Voice — social and creative activities — brent
 Field: **check**
-- Current: Check membership, current activities, costs and any transport needs.
-- Suggested: Entry costs £5. Refreshments are provided. Ask BIAS about transport or any access needs before you go.
-- Why: Give the advertised entry price without assuming transport is included.
-- Evidence summary: BIAS states that there is a £5 fee on entry and that refreshments are provided.
-- Source: <https://biasbrent.co.uk/get-support/active-ageing/>
+- Current: Prices vary: singing is listed as free, art £2 and movement classes £4. Confirm current costs.
+- Suggested: Singing is free and donations are welcome. Art costs £2 a session. Yoga, chair yoga, Zumba Gold and weight training cost £4 a session. The free drop-in for retirees is for people over 65.
+- Why: Specify the class prices and which activity has a higher age requirement.
+- Evidence summary: The provider gives these individual prices and lists a free Thursday drop-in for retirees over 65, with optional donations.
+- Source: <https://www.eldersvoice.org.uk/what-we-do/wellbeing-centre/activities/>
 - First found: 2026-12-18; last seen: 2026-12-18.
 
-### Café Džezva — 50+ coffee, games and company — brent
-Field: **check**
-- Current: A £2 suggested donation is advertised on a pay-what-you-feel basis. The café has summer and December breaks; check the next date and access.
-- Suggested: The café usually runs on Wednesdays from 2pm to 4pm. It takes a break in July and August and from mid to late December. The suggested donation is £2, but you can give what you feel able to. Confirm the next date before travelling.
-- Why: Specify when the regular café pauses so people do not travel during the break.
-- Evidence summary: BHCAC specifies Wednesdays 2–4pm, except July–August and mid to late December, with a suggested £2 donation on a pay-what-you-feel basis.
-- Source: <https://bhcac.org.uk/what-we-do/social-activities/>
-- First found: 2026-12-18; last seen: 2026-12-18.
-
-### Cycletastic — learn to fix your bike — brent
+### Gladstone parkrun — brent
 Field: **access**
-- Current: Email info@cycletastic.org.uk to book a learn-to-fix session or check the next open shed.
-- Suggested: You need to book Learn to Fix in advance. Email info@cycletastic.org.uk to ask for the next workshop. For a drop-in repair session, check the latest shed opening dates before travelling.
-- Why: Separate the workshops that require booking from the seasonal repair drop-ins.
-- Evidence summary: The provider says booking is essential for Learn to Fix and describes separate drop-in shed sessions.
-- Source: <https://cycletastic.org.uk/>
+- Current: Follow the registration link on the council page and read the event information.
+- Suggested: Use the registration link on the council page before your first parkrun. You only need to register once. Bring a scannable copy of your barcode if you want a recorded time.
+- Why: Explain the one-off registration and what the barcode is for.
+- Evidence summary: Brent Council specifies one registration before the first visit and says a barcode is needed to receive a time.
+- Source: <https://www.brent.gov.uk/events-in-brent/regular-events/park-run>
 - First found: 2026-12-18; last seen: 2026-12-18.
 
-### Cycletastic — learn to fix your bike — brent
-Field: **check**
-- Current: Seasonal sessions at Our Yard, Clitterhouse Farm in nearby Cricklewood. Learn-to-fix sessions are free; ask about repairs, parts, access and current dates.
-- Suggested: Learn to Fix workshops at Clitterhouse Farm are free. The bike shed closes during the cold winter months. Ask about reopening dates, repair costs and access. Bike parts are sold separately.
-- Why: Explain the winter break without treating it as a permanent closure or assuming all repairs are free.
-- Evidence summary: Cycletastic names Clitterhouse Farm, labels Learn to Fix as free, states it closes in the cold winter months and sells parts.
-- Source: <https://cycletastic.org.uk/>
-- First found: 2026-12-18; last seen: 2026-12-18.
-
-### Disability Sports Coach — Club Brent — brent
-Field: **check**
-- Current: Listed at £4 per session, in term time. Confirm the current session before booking.
-- Suggested: Sessions cost £4 per person and run on Saturdays from 2pm to 4pm in term time. Check the next date before booking.
-- Why: Give the session times and make clear that the price is per person.
-- Evidence summary: The provider lists Saturday 2–4pm in term time for £4. Its linked booking page specifies the per-person rate.
-- Source: <https://disabilitysportscoach.org.uk/get-active/community-clubs/club-brent/>
+### Global Co-operation House — meditation in Willesden Green — brent
+Field: **access**
+- Current: Browse the current programme or contact the centre about beginner courses and visiting.
+- Suggested: For the Quiet Room, ask at reception. It is open daily from 8am to 8pm and you do not need to book. For meditation courses, check the programme or contact the centre.
+- Why: Distinguish visiting the Quiet Room from joining a course.
+- Evidence summary: The meditation page says the Quiet Room is open every day from 8am to 8pm, with no booking required, and directs visitors to reception.
+- Source: <https://gch.brahmakumaris.uk/meditation>
 - First found: 2026-12-18; last seen: 2026-12-18.
 
 ### Hillingdon Citizens Advice — hillingdon
