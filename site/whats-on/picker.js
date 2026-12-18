@@ -16,21 +16,26 @@ export function organisationPicker(onChange){
     return '<button data-org="'+esc(name)+'" aria-pressed="'+selection.has(name)+'">'+motif(name)+
       '<span>'+esc(name)+hint+'<small>'+count(n)+'</small></span></button>';
   }
-  function update(rows){
+  function update(rows,available){
     // Count distinct activities across all areas, not each repeated date.
     groups=new Map();
     for(const e of rows){
       if(!groups.has(e.brand))groups.set(e.brand,{ids:new Set(),names:new Set()});
       const group=groups.get(e.brand);
-      group.ids.add(e.id);group.names.add(e.org);
+      group.names.add(e.org);
     }
+    for(const e of available)groups.get(e.brand).ids.add(e.id);
     const names=featured.filter(name=>groups.has(name));
-    const signature=names.map(name=>name+groups.get(name).ids.size).join('|');
+    const signature=names.join('|');
     if(signature!==previous){
       strip.innerHTML=names.map(name=>tile(name,selected)).join('');
       previous=signature;
     }
-    for(const b of strip.children)b.setAttribute('aria-pressed',String(selected.has(b.dataset.org)));
+    for(const b of strip.children){
+      b.setAttribute('aria-pressed',String(selected.has(b.dataset.org)));
+      const number=count(groups.get(b.dataset.org).ids.size);
+      if(b.querySelector('small').textContent!==number)b.querySelector('small').textContent=number;
+    }
     $('org-browse').textContent='All organisations ('+groups.size+')';
     $('org-clear').hidden=!selected.size;
     $('org-clear').textContent='Clear selection ('+selected.size+')';
@@ -42,7 +47,8 @@ export function organisationPicker(onChange){
   function draw(){
     const q=normalise(search.value);
     const tiles=[];
-    for(const name of [...groups.keys()].sort((a,b)=>a.localeCompare(b,'en'))){
+    // Keep all organisers searchable, with those that have matches first.
+    for(const name of [...groups.keys()].sort((a,b)=>Number(!!groups.get(b).ids.size)-Number(!!groups.get(a).ids.size) || a.localeCompare(b,'en'))){
       const alias=normalise(name).includes(q)?name:[...groups.get(name).names].find(org=>normalise(org).includes(q));
       if(alias)tiles.push(tile(name,draft,alias));
     }
