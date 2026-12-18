@@ -2732,11 +2732,15 @@
     },
     {
       "title": "Harrow Jobcentre",
-      "description": "Find the current official route for contacting a Jobcentre about employment support.",
+      "description": "For help in Harrow, choose the reason you want to contact Jobcentre Plus. The office finder has a separate route for Universal Credit. For other enquiries, enter your full postcode to find your local office address.",
       "links": [
         {
-          "label": "Find or contact your Jobcentre Plus office",
+          "label": "Contact Jobcentre Plus on GOV.UK",
           "url": "https://www.gov.uk/contact-jobcentre-plus"
+        },
+        {
+          "label": "Find your local Jobcentre Plus office",
+          "url": "https://find-your-nearest-jobcentre.dwp.gov.uk/"
         }
       ],
       "sources": [
@@ -3804,10 +3808,10 @@
     },
     {
       "title": "Autism and Asperger Syndrome in Adults",
-      "description": "A book about autistic adults’ lives, using the author’s published title.",
+      "description": "A book about autistic adults’ experiences of diagnosis, relationships, work and study. The publisher lists the paperback at £9.99.",
       "links": [
         {
-          "label": "Book details at sheldonpress.co.uk",
+          "label": "Book details and paperback price at Sheldon Press",
           "url": "https://www.sheldonpress.co.uk/titles/luke-beardon-2/autism-and-asperger-syndrome-in-adults/9781847094452/"
         }
       ],
