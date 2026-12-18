@@ -242,7 +242,7 @@ main>.page:not(#support) p{font-size:1rem;line-height:1.48}
  .neo-bar{gap:clamp(.75rem,calc(9vw - 6.5rem),2rem)}
  #primary-nav{column-gap:clamp(.75rem,calc(3vw - 1.5rem),1.25rem)}
  .neo-utility{gap:.65rem}
- .reading-name{width:min-content;overflow-wrap:normal}
+ .reading-name{width:min-content;white-space:normal;overflow-wrap:normal}
 }
 @media(min-width:1150px) and (max-width:1279px){.neo-bar{width:calc(100% - 2rem)}}
 @media(min-width:1150px) and (max-width:1219px){.reading-name{display:none}}

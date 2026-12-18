@@ -36,6 +36,21 @@ test('What’s On stays easy to find in the menu and with pictures hidden',async
   await expect(link.locator('svg')).toBeHidden();
   await expect(link).toBeVisible();await noOverflow(page);
 });
+test('the mobile homepage offers a direct shortcut to What’s On',async({page})=>{
+  await page.goto('/');
+  await page.evaluate(()=>document.fonts.ready);
+  const nav=page.locator('#primary-nav');
+  await page.setViewportSize({width:1280,height:800});
+  await expect(nav).toBeVisible();
+  expect(await nav.locator('a').evaluateAll(links=>new Set(links.map(a=>a.offsetTop)).size)).toBe(1);
+  await page.setViewportSize({width:390,height:844});
+  await expect(nav).toBeHidden();
+  const jump=page.locator('.mobile-jumps').getByRole('link',{name:'What’s On',exact:true});
+  await expect(jump.locator('svg')).toBeVisible();
+  await jump.click();
+  await expect(page).toHaveURL(/\/whats-on\/$/);
+  await expect(page.locator('#results .card').first()).toBeVisible();
+});
 test('views, map, keyboard navigation, tablet and large text',async({page})=>{
   await audit(page);
   for(const view of ['today','tomorrow','week','weekend','month','regular','map']){
