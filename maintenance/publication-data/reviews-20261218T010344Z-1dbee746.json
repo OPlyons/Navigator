@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "kind": "source_reviews",
+  "sourceDay": "2026-12-18",
+  "applied": [
+    {
+      "id": "milton-keynes-saass",
+      "checkedOn": "2026-12-18",
+      "fields": [
+        "description",
+        "access"
+      ],
+      "beforeFingerprint": "44a3249953e9ccf35485d72bf3778b7a0aa60a8fa61517f30de545b4cf441052",
+      "afterFingerprint": "250571117842758d34615bef8e0e82a51fa65a03923b43957173d0e9c3b6e019"
+    },
+    {
+      "id": "camden-new-horizon",
+      "checkedOn": "2026-12-18",
+      "fields": [],
+      "beforeFingerprint": "36ed80c15c3e05f4262f4583af0523d0b36b5d998d648acd071f5aee28240434",
+      "afterFingerprint": "36ed80c15c3e05f4262f4583af0523d0b36b5d998d648acd071f5aee28240434"
+    },
+    {
+      "id": "milton-keynes-unity",
+      "checkedOn": "2026-12-18",
+      "fields": [],
+      "beforeFingerprint": "d3eec93eefa467f009221e277437ba355bcb7ceb0ca56b3a311f5dff6e16a356",
+      "afterFingerprint": "d3eec93eefa467f009221e277437ba355bcb7ceb0ca56b3a311f5dff6e16a356"
+    },
+    {
+      "id": "wider-centrepoint-helpline",
+      "checkedOn": "2026-12-18",
+      "fields": [
+        "check"
+      ],
+      "beforeFingerprint": "39b01990b08761dc5e2b7011c900951dea9786652a699f3f3e02089e102e6f84",
+      "afterFingerprint": "4bd675455d4c00f2149cc618993cde64a8189e2fda6f467c72a7a0b111e559c0"
+    },
+    {
+      "id": "ealing-foodbank",
+      "checkedOn": "2026-12-18",
+      "fields": [
+        "check"
+      ],
+      "beforeFingerprint": "18ce236d9d7b3ddda1ffe42e32a0926566632911583ef1dd159f0e8dd7416e7b",
+      "afterFingerprint": "8c368c8c1fa870068928d130e54f85630fcedbaab920591b92bfe58905dbee5e"
+    },
+    {
+      "id": "ealing-advice-service",
+      "checkedOn": "2026-12-18",
+      "fields": [
+        "who",
+        "check"
+      ],
+      "beforeFingerprint": "8af98bd1fa1929167f3e95c8d9a73f32cb03e58ca1931b98e716857202403638",
+      "afterFingerprint": "3d7d528773fe392a307e571720a2803cb1d241052fe8ea8e24e00ccd5943d9d8"
+    },
+    {
+      "id": "hillingdon-citizens-advice",
+      "checkedOn": "2026-12-18",
+      "fields": [],
+      "beforeFingerprint": "da05ccdda31df9b49fe7a15be7275ff93dcfe6ae9d47dca1f339eea52291100c",
+      "afterFingerprint": "da05ccdda31df9b49fe7a15be7275ff93dcfe6ae9d47dca1f339eea52291100c"
+    },
+    {
+      "id": "westminster-citizens-advice",
+      "checkedOn": "2026-12-18",
+      "fields": [
+        "check"
+      ],
+      "beforeFingerprint": "0494cfa2b9c7080d5cabfaf31dac83ede31dd7f6135ae1ffec07dd289967812c",
+      "afterFingerprint": "3c8d395176242a7aed87b685587bbe0db341e9c9cd8f5fd14653d50cc5759b73"
+    }
+  ],
+  "skipped": []
+}
