@@ -3020,13 +3020,50 @@
       "sourceUrls": [
         "https://www.sheldonpress.co.uk/titles/luke-beardon-2/autism-and-asperger-syndrome-in-adults/9781847094452/"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-18",
+      "nextEligibleCheck": "2027-01-08",
+      "dueOn": "2027-01-15",
+      "lastAttempt": "2026-12-18",
+      "lastOutcome": "source_confirmed",
+      "evidence": "The publisher confirms this title and describes discussion of diagnosis, relationships, work and study. It lists the paperback at £9.99. No stock or delivery assumed.",
+      "attempts": [
+        {
+          "day": "2026-12-18",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://www.sheldonpress.co.uk/titles/luke-beardon-2/autism-and-asperger-syndrome-in-adults/9781847094452/"
+          ],
+          "evidence": "The publisher confirms this title and describes discussion of diagnosis, relationships, work and study. It lists the paperback at £9.99. No stock or delivery assumed.",
+          "findings": [
+            {
+              "field": "description",
+              "currentValue": "A book about autistic adults’ lives, using the author’s published title.",
+              "proposedValue": "A book about autistic adults’ experiences of diagnosis, relationships, work and study. The publisher lists the paperback at £9.99.",
+              "sourceUrls": [
+                "https://www.sheldonpress.co.uk/titles/luke-beardon-2/autism-and-asperger-syndrome-in-adults/9781847094452/"
+              ]
+            },
+            {
+              "field": "links",
+              "currentValue": [
+                {
+                  "label": "Book details at sheldonpress.co.uk",
+                  "url": "https://www.sheldonpress.co.uk/titles/luke-beardon-2/autism-and-asperger-syndrome-in-adults/9781847094452/"
+                }
+              ],
+              "proposedValue": [
+                {
+                  "label": "Book details and paperback price at Sheldon Press",
+                  "url": "https://www.sheldonpress.co.uk/titles/luke-beardon-2/autism-and-asperger-syndrome-in-adults/9781847094452/"
+                }
+              ],
+              "sourceUrls": [
+                "https://www.sheldonpress.co.uk/titles/luke-beardon-2/autism-and-asperger-syndrome-in-adults/9781847094452/"
+              ]
+            }
+          ]
+        }
+      ]
     },
     "AOykKwhG": {
       "title": "Neurodiversity App",
@@ -3039,14 +3076,29 @@
           "topic": "apps"
         }
       ],
-      "sourceUrls": [],
+      "sourceUrls": [
+        "https://trello.com/c/AOykKwhG"
+      ],
       "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
+      "nextEligibleCheck": "2026-12-19",
       "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastAttempt": "2026-12-18",
+      "lastOutcome": "unable_to_verify",
+      "evidence": "No direct destination is displayed. The public card was not readable here and search results for similar app names did not establish the exact product or current UK availability. Keep the existing caution and retry.",
+      "attempts": [
+        {
+          "day": "2026-12-18",
+          "outcome": "unable_to_verify",
+          "sourceUrls": [
+            "https://trello.com/c/AOykKwhG"
+          ],
+          "evidence": "No direct destination is displayed. The public card was not readable here and search results for similar app names did not establish the exact product or current UK availability. Keep the existing caution and retry.",
+          "nextRetry": "2026-12-19"
+        }
+      ],
+      "consecutiveFailures": 1,
+      "retryCount": 0,
+      "nextRetry": "2026-12-19"
     },
     "Agz14rXk": {
       "title": "Harrow Jobcentre",
@@ -3060,15 +3112,64 @@
         }
       ],
       "sourceUrls": [
-        "https://www.gov.uk/contact-jobcentre-plus"
+        "https://www.gov.uk/contact-jobcentre-plus",
+        "https://find-your-nearest-jobcentre.dwp.gov.uk/",
+        "https://find-your-nearest-jobcentre.dwp.gov.uk/search.php"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-18",
+      "nextEligibleCheck": "2027-01-08",
+      "dueOn": "2027-01-15",
+      "lastAttempt": "2026-12-18",
+      "lastOutcome": "source_confirmed",
+      "evidence": "GOV.UK provides contact options and links to the DWP office finder. It separates Universal Credit enquiries and offers full postcode search for other enquiries. No specific Harrow address or opening hours confirmed.",
+      "attempts": [
+        {
+          "day": "2026-12-18",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://www.gov.uk/contact-jobcentre-plus",
+            "https://find-your-nearest-jobcentre.dwp.gov.uk/",
+            "https://find-your-nearest-jobcentre.dwp.gov.uk/search.php"
+          ],
+          "evidence": "GOV.UK provides contact options and links to the DWP office finder. It separates Universal Credit enquiries and offers full postcode search for other enquiries. No specific Harrow address or opening hours confirmed.",
+          "findings": [
+            {
+              "field": "description",
+              "currentValue": "Find the current official route for contacting a Jobcentre about employment support.",
+              "proposedValue": "For help in Harrow, choose the reason you want to contact Jobcentre Plus. The office finder has a separate route for Universal Credit. For other enquiries, enter your full postcode to find your local office address.",
+              "sourceUrls": [
+                "https://www.gov.uk/contact-jobcentre-plus",
+                "https://find-your-nearest-jobcentre.dwp.gov.uk/",
+                "https://find-your-nearest-jobcentre.dwp.gov.uk/search.php"
+              ]
+            },
+            {
+              "field": "links",
+              "currentValue": [
+                {
+                  "label": "Find or contact your Jobcentre Plus office",
+                  "url": "https://www.gov.uk/contact-jobcentre-plus"
+                }
+              ],
+              "proposedValue": [
+                {
+                  "label": "Contact Jobcentre Plus on GOV.UK",
+                  "url": "https://www.gov.uk/contact-jobcentre-plus"
+                },
+                {
+                  "label": "Find your local Jobcentre Plus office",
+                  "url": "https://find-your-nearest-jobcentre.dwp.gov.uk/"
+                }
+              ],
+              "sourceUrls": [
+                "https://www.gov.uk/contact-jobcentre-plus",
+                "https://find-your-nearest-jobcentre.dwp.gov.uk/",
+                "https://find-your-nearest-jobcentre.dwp.gov.uk/search.php"
+              ]
+            }
+          ]
+        }
+      ]
     },
     "ApVofVOx": {
       "title": "Urgent help in Harrow",
@@ -8310,12 +8411,12 @@
     "asOf": "2026-12-18",
     "total": 293,
     "sourceChecksOverdue": 0,
-    "eligibleRemaining": 231,
+    "eligibleRemaining": 228,
     "firstDueOn": "2026-12-22",
-    "remainingDueByFirstDeadline": 233,
-    "remainingCapacityByFirstDeadline": 81,
-    "minimumShortfallByFirstDeadline": 152,
+    "remainingDueByFirstDeadline": 231,
+    "remainingCapacityByFirstDeadline": 78,
+    "minimumShortfallByFirstDeadline": 153,
     "capacitySufficient": false,
-    "note": "292 resources shared the 24 November baseline. Of 63 attempts since 15 December, 59 were confirmed. The Ealing group is due for retry on 19 December and Autism Links on 21 December. Further failures may reduce coverage. Harrow Talking Therapies GP eligibility wording is held for review because CNWL pages disagree."
+    "note": "292 resources shared the 24 November baseline. Of 66 attempts since 15 December, 61 were confirmed. The Ealing group and Neurodiversity App are due for retry on 19 December and Autism Links on 21 December. Further failures may reduce coverage. Harrow Talking Therapies GP eligibility wording is held for review because CNWL pages disagree."
   }
 }

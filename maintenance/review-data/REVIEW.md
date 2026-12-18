@@ -18,76 +18,94 @@ Field: **access** · **Priority review**
 - Source: <https://ealing.foodbank.org.uk/get-help/extra-help-and-foodbank-vouchers/>
 - First found: 2026-12-15; last seen: 2026-12-15.
 
-### Allkind — Community Befriending — brent
+### Black Girls Do Run UK — North West London — brent
 Field: **check**
-- Current: Paid support: personal budget or self-funding. Provider lists rates from £19.75/hour plus activity/travel costs. Confirm current charges.
-- Suggested: Sessions last at least two hours. You can use a personal budget or pay yourself. Allkind lists self-funded support from £19.75 per hour, plus activity and travel costs. Ask the team for the full cost before you book.
-- Why: The hourly price alone does not tell someone how long a paid visit lasts.
-- Evidence summary: Allkind states a minimum of two hours per session. It distinguishes personal budgets from self-funding and lists the starting hourly rate and additional costs.
-- Source: <https://allkind.org.uk/adult-services/community-befriending/>
+- Current: Free. Check the meeting point and current session; Brent Council lists a local group.
+- Suggested: Runs are free and take place on Tuesdays in term time. Meet at 6.50pm for a 7pm start. Check Heylo for the next date and meeting point. There is no bag drop.
+- Why: Distinguish the local term-time schedule from the general weekly listing.
+- Evidence summary: The North West London event details give Tuesday term-time dates, 18:50 arrival, 19:00 start, free entry and no bag drop.
+- Source: <https://www.blackgirlsdorun.co.uk/north-west-london>
 - First found: 2026-12-18; last seen: 2026-12-18.
 
-### Ashford Place — community support — brent
+### Brent Carers Centre — brent
 Field: **access**
-- Current: Call or use Get help or Join in to discuss what you need.
-- Suggested: Call Ashford Place or use Ask us for help on its website. For housing or benefits advice, choose option 3. For befriending, ask for extension 219.
-- Why: Give people the right route through the centre’s main number.
-- Evidence summary: The centre lists option 3 for housing and benefit assistance and extension 219 for befriending.
-- Source: <https://www.ashfordplace.org.uk/get-help-or-join/general-help-advice>
+- Current: Contact the centre to register and discuss the support you want.
+- Suggested: Contact the centre to register and discuss the support you want. The office is open Monday to Friday, 9am to 5pm.
+- Why: Include the office hours for people contacting the centre.
+- Evidence summary: The centre lists Monday to Friday, 9am to 5pm as its office opening times.
+- Source: <https://brentcarerscentre.org.uk/contact-us/>
 - First found: 2026-12-18; last seen: 2026-12-18.
 
-### Barham Community Library — community activities — brent
-Field: **description**
-- Current: A volunteer-run library with knitting and sewing activities.
-- Suggested: A volunteer-run library with arts and crafts, board games and a Memory Lounge for people with memory loss or dementia and their carers.
-- Why: Use activities currently listed by the library rather than relying on an older knitting timetable.
-- Evidence summary: The library lists a Memory Lounge for people with memory loss or dementia and carers, arts and crafts, and games.
-- Source: <https://barhamlibrary.tumblr.com/activities>
-- First found: 2026-12-18; last seen: 2026-12-18.
-
-### Barham Community Library — community activities — brent
+### Brent Changing Mindsets — Ashford Place — brent
 Field: **check**
-- Current: Confirm current adult groups, opening hours, booking and any charges.
-- Suggested: If you’re interested in the Sewcial knitting and sewing group, ask the library when it next meets. Check which activities are for adults, how to book and whether there’s a charge.
-- Why: The current activities page does not confirm the earlier timetable. Keep the group as an enquiry, without assuming it has stopped.
-- Evidence summary: Sewcial is missing from the library’s current list of activities, although earlier library and council information describes it.
-- Source: <https://barhamlibrary.tumblr.com/activities>
+- Current: Wellbeing Thursdays are for members. Confirm the next session and any access needs before attending.
+- Suggested: Wellbeing Thursdays are for members and run from 11am to 1pm at Ashford Place. Check the next date and discuss any access needs before attending.
+- Why: Include the regular time and venue alongside the membership requirement.
+- Evidence summary: Ashford Place specifies Thursday 11am to 1pm at its centre for members only.
+- Source: <https://www.ashfordplace.org.uk/our-work/supporting-health-wellbeing/brent-changing-mindsets>
 - First found: 2026-12-18; last seen: 2026-12-18.
 
-### Barn Hill Conservation Group — brent
+### Brent Irish Advisory Service — Active Ageing — brent
+Field: **url**
+- Current: https://www.brent.gov.uk/neighbourhoods-and-communities/community-directory/brent-irish-advisory-service
+- Suggested: https://biasbrent.co.uk/get-support/active-ageing/
+- Why: Link to the programme timetable and price directly.
+- Evidence summary: BIAS lists the four locations and times on its Active Ageing page.
+- Source: <https://biasbrent.co.uk/get-support/active-ageing/>
+- First found: 2026-12-18; last seen: 2026-12-18.
+
+### Brent Irish Advisory Service — Active Ageing — brent
 Field: **access**
-- Current: Contact the group to find the next work party and meeting point.
-- Suggested: The group meets on Sunday mornings. Check the Sunday Project Schedule and meeting points on the Get Involved page, then confirm where to meet with the group.
-- Why: Show volunteers where to find the meeting details for each project.
-- Evidence summary: The provider welcomes new volunteers on Sunday mornings and links to its schedule and meeting points alongside its contact options.
-- Source: <https://www.barnhillconservationgroup.org/get-involved>
+- Current: Contact BIAS to ask about the Active Ageing programme and lunch clubs.
+- Suggested: You can attend a lunch club week by week without becoming a member. Check the Active Ageing page for venues and times, or call BIAS to confirm the next session.
+- Why: Make the attendance arrangements clear.
+- Evidence summary: The provider explicitly says membership is not required and people can attend week by week.
+- Source: <https://biasbrent.co.uk/get-support/active-ageing/>
 - First found: 2026-12-18; last seen: 2026-12-18.
 
-### Brent — accessible travel and transport — brent
-Field: **access**
-- Current: Choose a scheme on the council page and follow its application or contact route.
-- Suggested: Choose a scheme on the council page and follow its application or booking instructions. For general advice, call Brent Adult Social Care Monday to Friday, 9am to 5pm.
-- Why: Distinguish the listed council advice line from the separate scheme booking routes.
-- Evidence summary: The travel page identifies the listed number as Adult Social Care and gives weekday adviser hours of 9am to 5pm.
-- Source: <https://www.brent.gov.uk/adult-social-care/travel-and-transport>
-- First found: 2026-12-18; last seen: 2026-12-18.
-
-### Brent Adult Social Care — brent
-Field: **access**
-- Current: Contact Adult Social Care or begin the online care needs self-assessment.
-- Suggested: Contact Brent Adult Social Care to ask for a care needs assessment. You can also complete the online self-assessment and send it to the team to discuss what might help.
-- Why: Explain how someone can request an assessment and what happens after submitting the online questionnaire.
-- Evidence summary: The council says the self-assessment report can be submitted for follow-up and describes how to request a full assessment.
-- Source: <https://www.brent.gov.uk/adult-social-care/how-to-get-adult-care-and-support>
-- First found: 2026-12-18; last seen: 2026-12-18.
-
-### Brent Adult Social Care — brent
+### Brent Irish Advisory Service — Active Ageing — brent
 Field: **check**
-- Current: Ask about assessment, equipment, help at home and any costs that apply to ongoing care.
-- Suggested: The care needs assessment is free. Some ongoing care services have a charge. If you need one of these services, the council will assess your finances to work out what you may need to pay.
-- Why: Separate the cost of the assessment from any later care charges.
-- Evidence summary: Brent explicitly describes the assessment as free and says a financial assessment determines contributions for paid support.
-- Source: <https://www.brent.gov.uk/adult-social-care/care-needs-assessment>
+- Current: Check membership, current activities, costs and any transport needs.
+- Suggested: Entry costs £5. Refreshments are provided. Ask BIAS about transport or any access needs before you go.
+- Why: Give the advertised entry price without assuming transport is included.
+- Evidence summary: BIAS states that there is a £5 fee on entry and that refreshments are provided.
+- Source: <https://biasbrent.co.uk/get-support/active-ageing/>
+- First found: 2026-12-18; last seen: 2026-12-18.
+
+### Café Džezva — 50+ coffee, games and company — brent
+Field: **check**
+- Current: A £2 suggested donation is advertised on a pay-what-you-feel basis. The café has summer and December breaks; check the next date and access.
+- Suggested: The café usually runs on Wednesdays from 2pm to 4pm. It takes a break in July and August and from mid to late December. The suggested donation is £2, but you can give what you feel able to. Confirm the next date before travelling.
+- Why: Specify when the regular café pauses so people do not travel during the break.
+- Evidence summary: BHCAC specifies Wednesdays 2–4pm, except July–August and mid to late December, with a suggested £2 donation on a pay-what-you-feel basis.
+- Source: <https://bhcac.org.uk/what-we-do/social-activities/>
+- First found: 2026-12-18; last seen: 2026-12-18.
+
+### Cycletastic — learn to fix your bike — brent
+Field: **access**
+- Current: Email info@cycletastic.org.uk to book a learn-to-fix session or check the next open shed.
+- Suggested: You need to book Learn to Fix in advance. Email info@cycletastic.org.uk to ask for the next workshop. For a drop-in repair session, check the latest shed opening dates before travelling.
+- Why: Separate the workshops that require booking from the seasonal repair drop-ins.
+- Evidence summary: The provider says booking is essential for Learn to Fix and describes separate drop-in shed sessions.
+- Source: <https://cycletastic.org.uk/>
+- First found: 2026-12-18; last seen: 2026-12-18.
+
+### Cycletastic — learn to fix your bike — brent
+Field: **check**
+- Current: Seasonal sessions at Our Yard, Clitterhouse Farm in nearby Cricklewood. Learn-to-fix sessions are free; ask about repairs, parts, access and current dates.
+- Suggested: Learn to Fix workshops at Clitterhouse Farm are free. The bike shed closes during the cold winter months. Ask about reopening dates, repair costs and access. Bike parts are sold separately.
+- Why: Explain the winter break without treating it as a permanent closure or assuming all repairs are free.
+- Evidence summary: Cycletastic names Clitterhouse Farm, labels Learn to Fix as free, states it closes in the cold winter months and sells parts.
+- Source: <https://cycletastic.org.uk/>
+- First found: 2026-12-18; last seen: 2026-12-18.
+
+### Disability Sports Coach — Club Brent — brent
+Field: **check**
+- Current: Listed at £4 per session, in term time. Confirm the current session before booking.
+- Suggested: Sessions cost £4 per person and run on Saturdays from 2pm to 4pm in term time. Check the next date before booking.
+- Why: Give the session times and make clear that the price is per person.
+- Evidence summary: The provider lists Saturday 2–4pm in term time for £4. Its linked booking page specifies the per-person rate.
+- Source: <https://disabilitysportscoach.org.uk/get-active/community-clubs/club-brent/>
 - First found: 2026-12-18; last seen: 2026-12-18.
 
 ### Hillingdon Citizens Advice — hillingdon
