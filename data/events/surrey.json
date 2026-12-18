@@ -1572,7 +1572,6 @@
         "description": "Meet other LGBT+ young adults over board games, hot drinks and workshops on skills for work.",
         "category": "social",
         "start": "12:00",
-        "end": "15:00",
         "rule": {
           "days": [
             6
@@ -1580,7 +1579,8 @@
           "from": "2027-01-09"
         },
         "dates": [
-          "2027-01-09"
+          "2027-01-09",
+          "2027-01-16"
         ],
         "price": 0,
         "booking": "book",
@@ -1597,7 +1597,16 @@
           "alone",
           "quiet",
           "wheelchair"
-        ]
+        ],
+        "changes": {
+          "2027-01-09": {
+            "end": "15:00"
+          },
+          "2027-01-16": {
+            "end": "14:00"
+          }
+        },
+        "notes": "The finish time varies. Confirm the time for your chosen Saturday when signing up."
       }
     ]
   },
@@ -1982,7 +1991,10 @@
           "days": [
             7
           ],
-          "nth": -1
+          "nth": -1,
+          "skip": [
+            "2026-12-27"
+          ]
         },
         "contact": "01483 976049 • info@thelightbox.org.uk",
         "access": "Step-free entrance on Chobham Road, lift to all floors and accessible toilets. Ask about hearing loops.",
@@ -1996,6 +2008,277 @@
         "link": "https://www.thelightbox.org.uk/visit",
         "cost": "Check admission for the rooms you want to visit. The ground floor is free.",
         "expect": "You can come with a friend, family member or carer. Download the sensory guide and visual story from the gallery before you go."
+      }
+    ]
+  },
+  {
+    "org": "Brooklands Horticultural Society",
+    "url": "https://surreyhorticulturalfederation.org/events/victorian/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "surrey-weybridge-victorian",
+        "venue": "St James’s Parish Church Hall, Church Street, Weybridge KT13 8DE",
+        "name": "The Victorian gardener",
+        "category": "garden",
+        "dates": [
+          "2027-01-06"
+        ],
+        "start": "13:30",
+        "end": "15:45",
+        "description": "Hear Judith Hill talk about gardening in Victorian times and meet other people who enjoy growing plants.",
+        "price": 2,
+        "cost": "Your first visit is free, then £2 per visit.",
+        "contact": "01932 569441 • brooklandshs@gmail.com",
+        "expect": "Tea, coffee and cake or biscuits from 1.30pm. The talk starts at 2pm."
+      }
+    ]
+  },
+  {
+    "org": "Brooklands Horticultural Society",
+    "url": "https://surreyhorticulturalfederation.org/events/february/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "surrey-weybridge-february",
+        "venue": "St James’s Parish Church Hall, Church Street, Weybridge KT13 8DE",
+        "name": "February in the garden",
+        "category": "garden",
+        "dates": [
+          "2027-02-03"
+        ],
+        "start": "13:30",
+        "end": "15:45",
+        "description": "Join Valerie Munro, also known as Aunty Planty, to find out what to do in the garden in February.",
+        "price": 2,
+        "cost": "Your first visit is free, then £2 per visit.",
+        "contact": "01932 569441 • brooklandshs@gmail.com",
+        "expect": "Tea, coffee and cake or biscuits from 1.30pm. The talk starts at 2pm."
+      }
+    ]
+  },
+  {
+    "org": "Brooklands Horticultural Society",
+    "url": "https://surreyhorticulturalfederation.org/events/herbs/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "surrey-weybridge-herbs",
+        "venue": "St James’s Parish Church Hall, Church Street, Weybridge KT13 8DE",
+        "name": "Growing herbs, cooking and folklore",
+        "category": "garden",
+        "dates": [
+          "2027-03-03"
+        ],
+        "start": "13:30",
+        "end": "15:45",
+        "description": "Jacqueline Aviolet explores how to grow herbs, cook with them and discover the stories behind them.",
+        "price": 2,
+        "cost": "Your first visit is free, then £2 per visit.",
+        "contact": "01932 569441 • brooklandshs@gmail.com",
+        "expect": "Tea, coffee and cake or biscuits from 1.30pm. The talk starts at 2pm."
+      }
+    ]
+  },
+  {
+    "org": "Hardy Plant Society Southern Counties Group",
+    "url": "https://surreyhorticulturalfederation.org/events/raised-bed/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "surrey-bookham-raised-bed",
+        "venue": "The Old Barn Hall, 55 Church Road, Great Bookham, Leatherhead KT23 3PQ",
+        "name": "Growing in raised beds",
+        "category": "garden",
+        "dates": [
+          "2027-01-09"
+        ],
+        "start": "10:45",
+        "description": "Learn about gardening in raised beds with David Hurrion, a garden writer and former teacher.",
+        "price": 7,
+        "cost": "£7 for visitors.",
+        "expect": "Doors open at 10am. There will also be a plant sale.",
+        "contact": "anne@grabaskey.com"
+      }
+    ]
+  },
+  {
+    "org": "Hardy Plant Society Southern Counties Group",
+    "url": "https://surreyhorticulturalfederation.org/events/new-garden/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "surrey-bookham-new-garden",
+        "venue": "The Old Barn Hall, 55 Church Road, Great Bookham, Leatherhead KT23 3PQ",
+        "name": "The New Way to Garden",
+        "category": "garden",
+        "dates": [
+          "2027-02-20"
+        ],
+        "start": "10:45",
+        "description": "Doug Stewart shares ideas for looking after your soil, plants and wellbeing through sustainable gardening.",
+        "price": 7,
+        "cost": "£7 for visitors.",
+        "expect": "Doors open at 10am. There will also be a plant sale.",
+        "contact": "anne@grabaskey.com"
+      }
+    ]
+  },
+  {
+    "org": "Merstham Horticultural Society",
+    "url": "https://surreyhorticulturalfederation.org/events/winter-colour-in-your-garden-evening/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "surrey-merstham-winter",
+        "venue": "Canada Hall, Battlebridge Lane, Merstham RH1 3LH",
+        "name": "Winter colour in your garden",
+        "category": "garden",
+        "dates": [
+          "2027-02-01"
+        ],
+        "start": "20:00",
+        "end": "22:00",
+        "description": "Meet local gardeners and explore ways to bring colour to a garden during winter.",
+        "price": 3,
+        "cost": "£3 for visitors.",
+        "contact": "07938 643931 • info@mersthamhorti.org.uk"
+      }
+    ]
+  },
+  {
+    "org": "Merstham Horticultural Society",
+    "url": "https://surreyhorticulturalfederation.org/events/vegetables-growing-in-a-small-space-a-talk-by-an-rhs-speaker-evening/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "surrey-merstham-vegetables",
+        "venue": "Canada Hall, Battlebridge Lane, Merstham RH1 3LH",
+        "name": "Growing vegetables in a small space",
+        "category": "garden",
+        "dates": [
+          "2027-03-01"
+        ],
+        "start": "20:00",
+        "end": "22:00",
+        "description": "Learn how to grow vegetables when space is limited, with a speaker from the Royal Horticultural Society.",
+        "price": 3,
+        "cost": "£3 for visitors.",
+        "contact": "07938 643931 • info@mersthamhorti.org.uk"
+      }
+    ]
+  },
+  {
+    "org": "Lightwater Gardening Club",
+    "url": "https://surreyhorticulturalfederation.org/events/ireland/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "surrey-lightwater-sissinghurst",
+        "venue": "All Saints’ Church Hall, Broadway Road, Lightwater GU18 5SJ",
+        "name": "Sissinghurst Castle",
+        "category": "garden",
+        "dates": [
+          "2027-02-05"
+        ],
+        "start": "19:30",
+        "description": "Hear Julie Verity speak about Sissinghurst Castle at an evening meeting of Lightwater Gardening Club.",
+        "price": 5,
+        "cost": "£5 for visitors.",
+        "contact": "01276 502025",
+        "expect": "Doors open at 7pm."
+      }
+    ]
+  },
+  {
+    "org": "Lightwater Gardening Club",
+    "url": "https://surreyhorticulturalfederation.org/events/geoff-hawkins/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "surrey-lightwater-practical",
+        "venue": "All Saints’ Church Hall, Broadway Road, Lightwater GU18 5SJ",
+        "name": "Practical gardening with Geoff Hawkins",
+        "category": "garden",
+        "dates": [
+          "2027-03-05"
+        ],
+        "start": "19:30",
+        "description": "Join Geoff Hawkins and members of the local gardening club for an evening of practical gardening.",
+        "price": 5,
+        "cost": "£5 for visitors.",
+        "contact": "01276 502025",
+        "expect": "Doors open at 7pm."
+      }
+    ]
+  },
+  {
+    "org": "Ewhurst Horticultural Society",
+    "url": "https://surreyhorticulturalfederation.org/events/world-food-garden/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "surrey-ewhurst-no-dig",
+        "venue": "The Glebe Centre, The Glebe, Ewhurst GU6 7PY",
+        "name": "No-dig gardening at Wisley",
+        "category": "garden",
+        "dates": [
+          "2027-02-08"
+        ],
+        "start": "19:30",
+        "description": "Meet Liz Mooney from RHS Garden Wisley and hear about growing food without digging over the soil.",
+        "price": 2,
+        "cost": "Visitors pay £2. Members attend free.",
+        "contact": "07980 122530",
+        "booking": "drop",
+        "join": "Pay on the night.",
+        "expect": "Tea and a raffle start at 7.30pm. The talk begins at 8pm."
+      }
+    ]
+  },
+  {
+    "org": "Dunsfold and Hascombe Horticultural Society",
+    "url": "https://surreyhorticulturalfederation.org/events/self-sufficiency/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "surrey-dunsfold-self-sufficiency",
+        "venue": "The Winn Hall, Dunsfold Common Road, Dunsfold, Godalming GU8 4LA",
+        "name": "Self-sufficiency in a small space",
+        "category": "garden",
+        "dates": [
+          "2027-02-24"
+        ],
+        "start": "19:00",
+        "description": "Hear Liz Mooney discuss how to grow more of your own food in a small space.",
+        "price": 5,
+        "cost": "Free for members. Visitors pay £5 at the door.",
+        "contact": "membershipdhhs@gmail.com",
+        "booking": "drop",
+        "join": "Pay at the door."
+      }
+    ]
+  },
+  {
+    "org": "Dunsfold and Hascombe Horticultural Society",
+    "url": "https://surreyhorticulturalfederation.org/events/garden-6/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "surrey-dunsfold-garden",
+        "venue": "The Winn Hall, Dunsfold Common Road, Dunsfold, Godalming GU8 4LA",
+        "name": "What makes a good garden?",
+        "category": "garden",
+        "dates": [
+          "2027-03-17"
+        ],
+        "start": "19:00",
+        "description": "Join local gardeners for an evening with Edward Flint exploring what makes a garden work well.",
+        "price": 5,
+        "cost": "Free for members. Visitors pay £5 at the door.",
+        "contact": "membershipdhhs@gmail.com",
+        "booking": "drop",
+        "join": "Pay at the door."
       }
     ]
   }

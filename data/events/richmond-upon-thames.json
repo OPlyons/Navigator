@@ -1464,7 +1464,8 @@
         "tags": [
           "adults",
           "beginner"
-        ]
+        ],
+        "notes": "The group takes a Christmas and New Year break. Contact John to confirm the last session in December and the first one in January."
       }
     ]
   },
@@ -1915,6 +1916,337 @@
           "from": "2026-11-11",
           "until": "2027-04-29"
         }
+      }
+    ]
+  },
+  {
+    "org": "Twickenham Repair Café",
+    "url": "https://www.twickenhamrepaircafe.org/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "richmond-upon-thames-twickenham-repair-cafe",
+        "venue": "St Margarets Church Hall, 130 St Margarets Road, Twickenham TW1 1RL",
+        "name": "Twickenham Repair Café",
+        "category": "community",
+        "dates": [
+          "2026-12-19",
+          "2027-01-16",
+          "2027-02-20",
+          "2027-03-20",
+          "2027-04-17",
+          "2027-05-15",
+          "2027-06-19",
+          "2027-07-17",
+          "2027-09-18"
+        ],
+        "start": "10:30",
+        "end": "13:00",
+        "description": "Bring one broken item, such as a radio, toy or piece of clothing. Volunteers will try to fix it while you wait.",
+        "price": 0,
+        "cost": "Donations are welcome. You pay for any new parts.",
+        "booking": "drop",
+        "join": "Arrive before 12.30pm. The team may stop taking repairs earlier if it gets busy."
+      }
+    ]
+  },
+  {
+    "org": "LGOAL and Friends of Meadway Orchard",
+    "url": "https://habitatsandheritage.org.uk/series/nature-conservation-at-meadway-orchard-twickenham/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "richmond-upon-thames-meadway-orchard",
+        "venue": "Meadway Orchard, next to 55 Meadway, Twickenham TW2 6PG",
+        "name": "Volunteer at Meadway Orchard",
+        "category": "volunteer",
+        "dates": [
+          "2026-12-23",
+          "2026-12-30",
+          "2027-01-06",
+          "2027-01-13",
+          "2027-01-20",
+          "2027-01-27",
+          "2027-02-03",
+          "2027-02-10",
+          "2027-02-17",
+          "2027-02-24"
+        ],
+        "start": "10:45",
+        "end": "14:00",
+        "description": "Help care for the orchard and green spaces along the River Crane. You can learn practical conservation skills as you go.",
+        "tags": [
+          "beginner"
+        ],
+        "who": "No experience needed.",
+        "contact": "020 8401 6837 • frances.bennett@lgoal.org.uk",
+        "notes": "Check the Christmas week dates with Frances before travelling.",
+        "link": "https://habitatsandheritage.org.uk/events/nature-conservation-at-meadway-orchard-twickenham/2026-12-23/"
+      }
+    ]
+  },
+  {
+    "org": "Ham and Petersham Association and Amenities Group",
+    "url": "https://habitatsandheritage.org.uk/series/join-ham-pond-maintenance/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "richmond-upon-thames-ham-pond-litter-pick",
+        "venue": "Ham Pond, Ham Common, Ham TW10 5LA",
+        "name": "Ham Pond care and litter pick",
+        "category": "volunteer",
+        "dates": [
+          "2027-01-02",
+          "2027-02-06",
+          "2027-03-06",
+          "2027-04-03",
+          "2027-05-01"
+        ],
+        "start": "10:00",
+        "end": "12:00",
+        "description": "Meet local volunteers by the pond to collect litter and look after the surrounding area.",
+        "link": "https://habitatsandheritage.org.uk/events/join-ham-pond-maintenance/2027-01-02/"
+      }
+    ]
+  },
+  {
+    "org": "Friends of Arundel Close",
+    "url": "https://habitatsandheritage.org.uk/events/tree-planting-afternoon-at-arundel-close-wildlife-site-hampton-hill/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "richmond-upon-thames-arundel-orchard-planting",
+        "venue": "Arundel Close Wildlife Site, Hampton Hill TW12 1SW",
+        "name": "Plant trees in Hampton Hill",
+        "category": "garden",
+        "dates": [
+          "2027-01-09"
+        ],
+        "start": "13:00",
+        "end": "15:00",
+        "description": "Help plant native trees and shrubs in a community orchard to provide food and shelter for wildlife.",
+        "price": 0,
+        "contact": "friendsofarundelorchard@gmail.com"
+      }
+    ]
+  },
+  {
+    "org": "London Borough of Richmond upon Thames",
+    "url": "https://www.richmond.gov.uk/council/have_your_say/community_conversation",
+    "checked": "2026-12-18",
+    "mode": "hybrid",
+    "category": "community",
+    "booking": "book",
+    "price": 0,
+    "join": "Register in advance for either option. The council will email the Zoom details.",
+    "expect": "Doors open at 6.30pm for refreshments. The discussion starts at 7pm.",
+    "start": "18:30",
+    "end": "21:00",
+    "events": [
+      {
+        "id": "richmond-upon-thames-community-conversation-teddington",
+        "venue": "The Elleray Centre, 23 North Lane, Teddington TW11 0HJ",
+        "name": "Community Conversation • Teddington and Hampton Wick",
+        "dates": [
+          "2027-01-11"
+        ],
+        "description": "Talk with councillors about Teddington, Hampton Wick and South Teddington. Share ideas or ask questions about local decisions.",
+        "link": "https://www.eventbrite.co.uk/e/teddington-hampton-wick-and-south-teddington-community-conversation-tickets-2005395031523?aff=oddtdtcreator"
+      },
+      {
+        "id": "richmond-upon-thames-community-conversation-east-sheen",
+        "venue": "Sheen Lane Centre, 74 Sheen Lane, East Sheen SW14 8LP",
+        "name": "Community Conversation • East Sheen",
+        "dates": [
+          "2027-01-25"
+        ],
+        "description": "Meet East Sheen councillors, raise a local issue or listen to other residents’ ideas for the area.",
+        "link": "https://www.eventbrite.co.uk/e/east-sheen-community-conversation-tickets-2005467616627"
+      },
+      {
+        "id": "richmond-upon-thames-community-conversation-st-margarets",
+        "venue": "Orleans Park School, Richmond Road, Twickenham TW1 3BA",
+        "name": "Community Conversation • St Margarets and Twickenham",
+        "dates": [
+          "2027-02-03"
+        ],
+        "description": "Join the discussion about St Margarets, North Twickenham and Twickenham Riverside. You can ask councillors questions in person or online.",
+        "link": "https://www.eventbrite.co.uk/e/community-conversation-st-margaretsnorth-twickenhamtwickenham-riverside-tickets-1989213862210?aff=oddtdtcreator"
+      }
+    ]
+  },
+  {
+    "org": "Kingston and Richmond councils",
+    "url": "https://www.richmond.gov.uk/news/news_november_2026/efficient_homes_show",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "richmond-upon-thames-efficient-homes-ham",
+        "venue": "Grey Court School, Ham Street, Ham, Richmond TW10 7HN",
+        "name": "Kingston and Richmond Efficient Homes Show",
+        "category": "skills",
+        "dates": [
+          "2027-01-23"
+        ],
+        "start": "11:30",
+        "end": "15:00",
+        "description": "Ask about draughts, insulation and ways to keep your home warm on a budget. There are talks and time to speak with exhibitors.",
+        "who": "Residents of Richmond and Kingston.",
+        "price": 0,
+        "booking": "book",
+        "join": "Reserve a free ticket through Eventbrite.",
+        "link": "https://www.eventbrite.co.uk/e/kingston-richmond-efficient-homes-show-tickets-2002299935006?aff=oddtdtcreator",
+        "contact": "climate@kingston.gov.uk"
+      }
+    ]
+  },
+  {
+    "org": "Orleans House Gallery",
+    "url": "https://orleanshousegallery.org/events/playmakeconnect/2027-01-29/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "richmond-upon-thames-play-make-connect",
+        "venue": "Active Hampton, Hampton TW12 3YH",
+        "name": "Play, Make, Connect in Hampton",
+        "category": "art",
+        "dates": [
+          "2027-01-29",
+          "2027-02-12",
+          "2027-02-26",
+          "2027-03-12"
+        ],
+        "start": "10:30",
+        "end": "12:30",
+        "description": "Make art alongside people of different generations with artist Abigail Hunt. There is time to chat over tea and biscuits.",
+        "price": 6,
+        "cost": "£6 for a child and parent or carer, £4 concessions. Older adults pay £3.",
+        "who": "Children aged 2 to 5 with an adult. People aged 60 and over can come without children.",
+        "tags": [
+          "older",
+          "children",
+          "family"
+        ],
+        "booking": "book",
+        "join": "The gallery recommends reserving your place in advance.",
+        "link": "https://www.ticketsource.com/richmond-arts-service/e-kmlvqzl",
+        "contact": "020 8831 6000 • info@orleanshousegallery.org"
+      }
+    ]
+  },
+  {
+    "org": "Orleans House Gallery",
+    "url": "https://orleanshousegallery.org/events/play-make-art-2/2027-02-05/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "richmond-upon-thames-play-make-art",
+        "venue": "Orleans House Gallery, Orleans Road, Twickenham TW1 3BL",
+        "name": "Play, Make, Art in Twickenham",
+        "category": "art",
+        "dates": [
+          "2027-02-05",
+          "2027-02-19",
+          "2027-03-05",
+          "2027-03-19",
+          "2027-04-02",
+          "2027-04-16",
+          "2027-04-30"
+        ],
+        "start": "10:30",
+        "end": "12:30",
+        "description": "Let your child choose how to roll, tear, thread or draw with the materials on offer. Artist Abigail Hunt is there to help.",
+        "price": 6,
+        "cost": "£4 concessions.",
+        "who": "Children aged 2 to 5 with an adult.",
+        "tags": [
+          "children",
+          "family"
+        ],
+        "booking": "drop",
+        "join": "Tickets are available on the gallery page. Arrive any time from 10.30am to noon.",
+        "contact": "020 8831 6000 • info@orleanshousegallery.org"
+      }
+    ]
+  },
+  {
+    "org": "Orleans House Gallery",
+    "url": "https://orleanshousegallery.org/events/curious-tots-6/2027-02-09/",
+    "checked": "2026-12-18",
+    "venue": "Orleans House Gallery, Orleans Road, Twickenham TW1 3BL",
+    "category": "music",
+    "booking": "book",
+    "price": 6,
+    "cost": "£4 concessions. One ticket covers one child and an accompanying adult.",
+    "who": "Babies from birth to early walkers with a parent or carer.",
+    "tags": [
+      "children",
+      "family"
+    ],
+    "join": "Choose individual dates and book in advance.",
+    "contact": "020 8831 6000 • info@orleanshousegallery.org",
+    "dates": [
+      "2027-02-09",
+      "2027-02-23",
+      "2027-03-09",
+      "2027-03-23",
+      "2027-04-06",
+      "2027-04-20"
+    ],
+    "events": [
+      {
+        "id": "richmond-upon-thames-curious-tots-early",
+        "name": "Curious Tots",
+        "start": "10:15",
+        "end": "11:00",
+        "description": "Explore sounds, songs, instruments and puppets with your baby in a sensory music session led by Finn Chatwyn-Ros.",
+        "link": "https://www.ticketsource.com/richmond-arts-service/curious-tots/e-kmlvqol"
+      },
+      {
+        "id": "richmond-upon-thames-curious-tots-late",
+        "name": "Curious Tots",
+        "start": "11:30",
+        "end": "12:15",
+        "description": "Explore sounds, songs, instruments and puppets with your baby in a sensory music session led by Finn Chatwyn-Ros.",
+        "link": "https://www.ticketsource.com/richmond-arts-service/curious-tots/e-kmlvqol"
+      }
+    ]
+  },
+  {
+    "org": "Borough of Twickenham Local History Society",
+    "url": "https://botlhs.co.uk/2026/08/programme-of-talks-oct-2026-may-2027/",
+    "checked": "2026-12-18",
+    "venue": "St Mary’s Church Hall, Church Street, Twickenham",
+    "price": 4,
+    "cost": "£4 for visitors. You do not need to be a member.",
+    "start": "20:00",
+    "events": [
+      {
+        "id": "richmond-upon-thames-history-seasonal-surprise",
+        "name": "January social • A Seasonal Surprise",
+        "category": "social",
+        "dates": [
+          "2027-01-04"
+        ],
+        "description": "Spend an evening with members and visitors at the Twickenham local history society’s winter social."
+      },
+      {
+        "id": "richmond-upon-thames-history-prince-george",
+        "name": "Prince George and Master Frederick",
+        "category": "culture",
+        "dates": [
+          "2027-02-01"
+        ],
+        "description": "Join local history enthusiasts for an illustrated evening talk by Rosalind Freeborn."
+      },
+      {
+        "id": "richmond-upon-thames-history-turner-middlesex",
+        "name": "Turner’s life and painting in Middlesex",
+        "category": "culture",
+        "dates": [
+          "2027-03-01"
+        ],
+        "description": "Hear Ricky Pound from Twickenham Museum discuss the life and work of artist J. M. W. Turner in Middlesex."
       }
     ]
   }

@@ -343,8 +343,7 @@
           "adults",
           "mental-health",
           "carers"
-        ],
-        "notes": "Registration opens nearer the meeting."
+        ]
       },
       {
         "id": "wider-ocd-teens",
@@ -359,7 +358,8 @@
         "tags": [
           "young",
           "mental-health"
-        ]
+        ],
+        "notes": "First visit? Log in at 5.30pm for the ID check. The group starts at 6pm."
       },
       {
         "id": "wider-ocd-family",
@@ -702,7 +702,12 @@
         "access": "FoodCycle lists a level venue. No accessible toilet. No designated disabled parking.",
         "tags": [
           "family"
-        ]
+        ],
+        "dates": [
+          "2026-12-26",
+          "2027-01-02"
+        ],
+        "link": "https://foodcycle.org.uk/community-meals-during-the-festive-period/"
       }
     ]
   },
@@ -732,7 +737,12 @@
         "access": "FoodCycle lists a level venue. No accessible toilet. No designated disabled parking.",
         "tags": [
           "family"
-        ]
+        ],
+        "dates": [
+          "2026-12-23",
+          "2026-12-30"
+        ],
+        "link": "https://foodcycle.org.uk/community-meals-during-the-festive-period/"
       }
     ]
   },
@@ -780,7 +790,7 @@
     "events": [
       {
         "id": "wider-foodcycle-london-new-cross",
-        "name": "FoodCycle Saturday meal in Lewisham New Cross",
+        "name": "FoodCycle Thursday meal in New Cross",
         "description": "Sit down for a hot vegetarian meal prepared by volunteers and meet neighbours in Lewisham New Cross.",
         "category": "food",
         "rule": {
@@ -899,8 +909,7 @@
           "skip": [
             "2026-12-26",
             "2027-01-02"
-          ],
-          "until": "2026-12-26"
+          ]
         },
         "start": "17:00",
         "price": 0,
@@ -908,12 +917,13 @@
         "who": "Everyone is welcome, including families. No booking needed.",
         "expect": "Volunteers serve the meal at shared tables. Tell them about allergies when you arrive. Alternative dishes may not be available.",
         "venue": "Roehampton Methodist Church, Minstead Gardens, Roehampton, London, SW15 4EB",
-        "notes": "Closed 26 December. Check directly for January dates as the reopening day and date on the website differ.",
+        "notes": "Closed on 26 December. FoodCycle gives conflicting dates for the first January meal. Check with the branch before travelling.",
         "join": "Look for the single-storey building on your left in Minstead Gardens.",
         "access": "FoodCycle lists a level venue. Accessible toilet available. No designated disabled parking.",
         "tags": [
           "family"
-        ]
+        ],
+        "link": "https://foodcycle.org.uk/community-meals-during-the-festive-period/"
       }
     ]
   },
@@ -1522,7 +1532,10 @@
           "days": [
             1
           ],
-          "nth": 2
+          "nth": [
+            2,
+            4
+          ]
         },
         "start": "12:30",
         "end": "13:30",
@@ -1538,7 +1551,7 @@
           "women",
           "together"
         ],
-        "notes": "The group also meets on the fourth Monday. See the organiser’s page to register for that session.",
+        "notes": "The group misses the second Monday in December.",
         "venue": "Online",
         "mode": "online",
         "resourceId": "wider-bipolar-groups"
@@ -2210,7 +2223,7 @@
         "start": "12:00",
         "end": "14:00",
         "booking": "book",
-        "join": "Book using the Ace Inclusive Walk link on the council page.",
+        "join": "Book through the link on the council page. If no dates appear, contact the Feel Good team before travelling.",
         "venue": "Outside Lee Valley Ice Centre, Lea Bridge Road, London E10 7QL"
       }
     ]
@@ -2264,14 +2277,15 @@
         "access": "Step-free access via a ramp.",
         "price": 0,
         "booking": "drop",
-        "join": "No ticket needed.",
+        "join": "No ticket needed. The Southbank Centre lists a 1.30pm start and SwingDanceUK lists 1pm. Check with the venue before setting out.",
         "who": "All ages. Under-12s need an adult with them.",
         "expect": "Classes start at 1.30pm and 3.30pm with live music and time for dancing in between.",
-        "notes": "The venue may take photos or film. Speak to staff about any concerns.",
+        "notes": "The two organisers give different times for the first class, 1pm or 1.30pm. The venue may take photos or film. Speak to staff if you have concerns.",
         "tags": [
           "family",
           "beginner"
-        ]
+        ],
+        "link": "https://swingdanceuk.com/socials/special-events/"
       }
     ]
   },
@@ -2534,7 +2548,9 @@
         },
         "dates": [
           "2026-12-21",
-          "2026-12-28"
+          "2026-12-28",
+          "2027-01-04",
+          "2027-01-11"
         ],
         "start": "18:45",
         "end": "19:45",
@@ -2619,7 +2635,13 @@
         "who": "For people who have or think they may have bulimia. Beat recommends ages 12 and over.",
         "contact": "help@beateatingdisorders.org.uk",
         "venue": "Online",
-        "mode": "online"
+        "mode": "online",
+        "dates": [
+          "2026-12-23",
+          "2026-12-30",
+          "2027-01-06",
+          "2027-01-13"
+        ]
       }
     ]
   },
@@ -2753,7 +2775,8 @@
         "description": "Meet other people who are grieving the death of a partner from cancer.",
         "category": "peer",
         "dates": [
-          "2027-01-06"
+          "2027-01-06",
+          "2027-01-28"
         ],
         "start": "19:00",
         "end": "20:30",
@@ -2770,7 +2793,16 @@
         "join": "Register for the date you want. Places are limited. Check for an email with joining details.",
         "expect": "A trained volunteer leads the group. You can just listen or leave early.",
         "venue": "Online",
-        "mode": "online"
+        "mode": "online",
+        "url": "https://thelossfoundation.org/grief-support-groups/",
+        "changes": {
+          "2027-01-06": {
+            "link": "https://thelossfoundation.org/event/online-support-group-partner-loss-to-cancer-39/"
+          },
+          "2027-01-28": {
+            "link": "https://thelossfoundation.org/event/online-support-group-partner-loss-to-cancer-40/"
+          }
+        }
       }
     ]
   },
@@ -2785,7 +2817,8 @@
         "description": "Connect with others in the same age group after losing a partner to cancer.",
         "category": "peer",
         "dates": [
-          "2027-01-07"
+          "2027-01-07",
+          "2027-02-04"
         ],
         "start": "19:00",
         "end": "20:30",
@@ -2803,7 +2836,16 @@
         "join": "Register for the date you want. Places are limited. Check for an email with joining details.",
         "expect": "A trained volunteer leads the group. You can just listen or leave early.",
         "venue": "Online",
-        "mode": "online"
+        "mode": "online",
+        "url": "https://thelossfoundation.org/grief-support-groups/",
+        "changes": {
+          "2027-01-07": {
+            "link": "https://thelossfoundation.org/event/online-support-group-partner-loss-to-cancer-for-adults-50-7/"
+          },
+          "2027-02-04": {
+            "link": "https://thelossfoundation.org/event/online-support-group-partner-loss-to-cancer-for-adults-50-8/"
+          }
+        }
       }
     ]
   },
@@ -2994,7 +3036,10 @@
         "tags": [
           "young"
         ],
-        "join": "Sign in to The Mix Support Groups and verify your age on your first visit. Use the join button when the chat room opens."
+        "join": "Sign in to The Mix Support Groups and verify your age on your first visit. Use the join button when the chat room opens.",
+        "dates": [
+          "2026-12-20"
+        ]
       },
       {
         "id": "wider-mix-support-eve",
@@ -3158,6 +3203,7 @@
             1
           ],
           "skip": [
+            "2026-12-21",
             "2026-12-28"
           ]
         },
@@ -3165,7 +3211,7 @@
         "end": "11:30",
         "who": "Parents who would like some extra support.",
         "expect": "Once registered you can drop in for as long or as little as you like.",
-        "notes": "No session on bank holidays."
+        "notes": "No calls on 21 or 28 December. Calls do not run on bank holidays."
       },
       {
         "id": "wider-pandas-dads",
@@ -3175,11 +3221,15 @@
           "days": [
             1
           ],
-          "nth": -1
+          "nth": -1,
+          "skip": [
+            "2026-12-28"
+          ]
         },
         "start": "20:00",
         "end": "21:00",
-        "who": "Dads and non-birthing parents looking for support."
+        "who": "Dads and non-birthing parents looking for support.",
+        "notes": "No call on 28 December during the Christmas closure."
       }
     ]
   },
@@ -3717,6 +3767,603 @@
         "tags": [
           "wheelchair"
         ]
+      }
+    ]
+  },
+  {
+    "org": "Mind in Bexley Recovery College",
+    "url": "https://mindinbexley.org.uk/services/recovery/january-to-march-2027-recovery-timetable/",
+    "checked": "2026-12-18",
+    "venue": "Online",
+    "mode": "online",
+    "booking": "book",
+    "price": 0,
+    "who": "For people aged 18+ who live, work, volunteer or have a GP in the London Borough of Bexley.",
+    "join": "Register with Mind in Bexley Recovery Services first, then use the January to March registration form on the timetable.",
+    "contact": "020 8303 8932, option 2 or recovery@mindinbexley.org.uk",
+    "events": [
+      {
+        "id": "wider-bexley-challenges",
+        "name": "27 Challenges for 2027",
+        "category": "wellbeing",
+        "start": "17:00",
+        "end": "18:00",
+        "description": "Choose a small challenge that fits your interests and energy. Swap ideas and share how it went with the group.",
+        "tags": [
+          "adults",
+          "mental-health"
+        ],
+        "dates": [
+          "2027-01-04",
+          "2027-02-01",
+          "2027-03-01"
+        ]
+      },
+      {
+        "id": "wider-bexley-anxiety",
+        "name": "Understanding anxiety and panic",
+        "category": "wellbeing",
+        "start": "10:00",
+        "end": "12:00",
+        "description": "Explore how anxiety and panic can feel and discuss ways of managing them in everyday life.",
+        "tags": [
+          "adults",
+          "mental-health"
+        ],
+        "dates": [
+          "2027-01-05",
+          "2027-02-02",
+          "2027-03-09"
+        ]
+      },
+      {
+        "id": "wider-bexley-awareness",
+        "name": "Suicide awareness",
+        "category": "learn",
+        "start": "10:00",
+        "end": "12:00",
+        "description": "A workshop about suicidal feelings, common misconceptions and where to find support.",
+        "tags": [
+          "adults",
+          "mental-health"
+        ],
+        "dates": [
+          "2027-01-06",
+          "2027-02-24",
+          "2027-03-31"
+        ]
+      },
+      {
+        "id": "wider-bexley-work",
+        "name": "Mental health in the workplace",
+        "category": "skills",
+        "start": "17:00",
+        "end": "19:00",
+        "description": "Discuss how to support colleagues, look after yourself and find local help with mental health.",
+        "tags": [
+          "adults",
+          "mental-health"
+        ],
+        "dates": [
+          "2027-01-07",
+          "2027-02-23",
+          "2027-03-23"
+        ],
+        "changes": {
+          "2027-02-23": {
+            "start": "10:00",
+            "end": "12:00"
+          },
+          "2027-03-23": {
+            "start": "10:00",
+            "end": "12:00"
+          }
+        }
+      },
+      {
+        "id": "wider-bexley-budget",
+        "name": "Money management",
+        "category": "skills",
+        "start": "17:00",
+        "end": "18:00",
+        "description": "Look at everyday spending, practise making a budget and find out where to get help with debt.",
+        "tags": [
+          "adults",
+          "mental-health"
+        ],
+        "dates": [
+          "2027-01-11",
+          "2027-03-08"
+        ]
+      },
+      {
+        "id": "wider-bexley-nd",
+        "name": "Neurodivergent peer support group in Bexley",
+        "category": "peer",
+        "start": "14:30",
+        "end": "16:00",
+        "description": "Meet other neurodivergent people and help decide what the group will talk about. A staff member supports these peer-led sessions.",
+        "tags": [
+          "adults",
+          "neurodivergent",
+          "mental-health"
+        ],
+        "dates": [
+          "2027-01-11"
+        ],
+        "rule": {
+          "days": [
+            1
+          ],
+          "interval": 2,
+          "from": "2027-01-11",
+          "until": "2027-03-31"
+        },
+        "expect": "You can join if you identify as neurodivergent, with or without a formal diagnosis."
+      },
+      {
+        "id": "wider-bexley-low-mood",
+        "name": "Low mood and depression",
+        "category": "wellbeing",
+        "start": "10:00",
+        "end": "12:00",
+        "description": "Talk about the differences between low mood and depression and explore ways of coping day to day.",
+        "tags": [
+          "adults",
+          "mental-health"
+        ],
+        "dates": [
+          "2027-01-13",
+          "2027-02-09",
+          "2027-03-04"
+        ],
+        "changes": {
+          "2027-03-04": {
+            "start": "17:00",
+            "end": "19:00"
+          }
+        }
+      },
+      {
+        "id": "wider-bexley-autism",
+        "name": "Autism awareness",
+        "category": "learn",
+        "start": "17:00",
+        "end": "19:00",
+        "description": "Explore different ways autistic people experience the world, communicate and relate to others.",
+        "tags": [
+          "adults",
+          "mental-health"
+        ],
+        "dates": [
+          "2027-01-14",
+          "2027-02-17"
+        ],
+        "changes": {
+          "2027-02-17": {
+            "start": "10:00",
+            "end": "12:00"
+          }
+        }
+      },
+      {
+        "id": "wider-bexley-routine",
+        "name": "Routine builders",
+        "category": "wellbeing",
+        "start": "17:00",
+        "end": "18:00",
+        "description": "Share ideas for setting up a daily routine that works for you. You can come back to the workshop as you try things out.",
+        "tags": [
+          "adults",
+          "mental-health"
+        ],
+        "dates": [
+          "2027-01-18",
+          "2027-03-15"
+        ]
+      },
+      {
+        "id": "wider-bexley-alcohol",
+        "name": "Alcohol awareness",
+        "category": "learn",
+        "start": "10:00",
+        "end": "12:00",
+        "description": "Learn about alcohol units and discuss ways to reduce harm, for yourself or someone you support.",
+        "tags": [
+          "adults",
+          "mental-health"
+        ],
+        "dates": [
+          "2027-01-19",
+          "2027-03-11"
+        ],
+        "changes": {
+          "2027-03-11": {
+            "start": "17:00",
+            "end": "19:00"
+          }
+        }
+      },
+      {
+        "id": "wider-bexley-self-harm",
+        "name": "Understanding self-harm",
+        "category": "learn",
+        "start": "10:00",
+        "end": "12:00",
+        "description": "Talk about why people self-harm, explore common misconceptions and share ways of coping.",
+        "tags": [
+          "adults",
+          "mental-health"
+        ],
+        "dates": [
+          "2027-01-20",
+          "2027-03-25"
+        ],
+        "changes": {
+          "2027-03-25": {
+            "start": "17:00",
+            "end": "19:00"
+          }
+        }
+      },
+      {
+        "id": "wider-bexley-emotions",
+        "name": "Emotional intelligence",
+        "category": "wellbeing",
+        "start": "17:00",
+        "end": "19:00",
+        "description": "Explore how thoughts affect emotions and discuss ways to understand other people’s perspectives.",
+        "tags": [
+          "adults",
+          "mental-health"
+        ],
+        "dates": [
+          "2027-01-21",
+          "2027-03-10"
+        ],
+        "changes": {
+          "2027-03-10": {
+            "start": "10:00",
+            "end": "12:00"
+          }
+        }
+      },
+      {
+        "id": "wider-bexley-online-safety",
+        "name": "Online safety and avoiding scams",
+        "category": "skills",
+        "start": "13:00",
+        "end": "14:30",
+        "description": "Practise spotting the warning signs of a scam and find out where to get help if something goes wrong.",
+        "tags": [
+          "adults",
+          "beginner"
+        ],
+        "dates": [
+          "2027-01-22",
+          "2027-03-15"
+        ],
+        "changes": {
+          "2027-03-15": {
+            "start": "10:00",
+            "end": "11:30"
+          }
+        }
+      },
+      {
+        "id": "wider-bexley-vision",
+        "name": "See It, Believe It, Become It",
+        "category": "wellbeing",
+        "start": "17:00",
+        "end": "18:00",
+        "description": "Use creative activities to picture something you want to change and work out a first step towards it.",
+        "tags": [
+          "adults",
+          "mental-health"
+        ],
+        "dates": [
+          "2027-01-25",
+          "2027-02-22",
+          "2027-03-22"
+        ]
+      },
+      {
+        "id": "wider-bexley-body-image",
+        "name": "Body image workshop",
+        "category": "wellbeing",
+        "start": "10:00",
+        "end": "12:00",
+        "description": "Explore how images in the media can shape how you feel about your body. This workshop runs over two mornings.",
+        "tags": [
+          "adults",
+          "mental-health"
+        ],
+        "dates": [
+          "2027-01-27",
+          "2027-02-03"
+        ],
+        "notes": "Book for both sessions. Part one is on 27 January and part two is on 3 February."
+      },
+      {
+        "id": "wider-bexley-setbacks",
+        "name": "Blips, Dips and Slips",
+        "category": "wellbeing",
+        "start": "17:00",
+        "end": "18:00",
+        "description": "Join a conversation about setbacks, the small things that go well and what helps you get going again.",
+        "tags": [
+          "adults",
+          "mental-health"
+        ],
+        "dates": [
+          "2027-02-08"
+        ]
+      },
+      {
+        "id": "wider-bexley-sleep",
+        "name": "Sleep and relaxation techniques",
+        "category": "wellbeing",
+        "start": "17:00",
+        "end": "19:00",
+        "description": "Talk about what can get in the way of sleeping and try relaxation techniques you can use at home.",
+        "tags": [
+          "adults",
+          "mental-health"
+        ],
+        "dates": [
+          "2027-02-11",
+          "2027-03-17"
+        ],
+        "changes": {
+          "2027-03-17": {
+            "start": "10:00",
+            "end": "12:00"
+          }
+        }
+      },
+      {
+        "id": "wider-bexley-balance",
+        "name": "Healthy mind and body",
+        "category": "wellbeing",
+        "start": "17:00",
+        "end": "18:00",
+        "description": "Discuss how movement, meals, rest and time for yourself can fit into your everyday routine.",
+        "tags": [
+          "adults",
+          "mental-health"
+        ],
+        "dates": [
+          "2027-02-15"
+        ]
+      },
+      {
+        "id": "wider-bexley-anger",
+        "name": "Anger management",
+        "category": "wellbeing",
+        "start": "17:00",
+        "end": "19:00",
+        "description": "Explore what triggers anger, how it can affect relationships and ways of handling difficult situations.",
+        "tags": [
+          "adults",
+          "mental-health"
+        ],
+        "dates": [
+          "2027-02-18",
+          "2027-03-24"
+        ],
+        "changes": {
+          "2027-03-24": {
+            "start": "10:00",
+            "end": "12:00"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "org": "PoTS UK",
+    "url": "https://www.eventbrite.co.uk/e/pots-uk-online-peer-support-group-for-the-neurodivergent-community-tickets-2005633764580",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "wider-pots-neurodivergent",
+        "venue": "Online",
+        "mode": "online",
+        "booking": "book",
+        "join": "Book on Eventbrite and read the group guidelines before joining.",
+        "who": "Neurodivergent adults aged 18 or over affected by PoTS.",
+        "name": "PoTS UK peer group for neurodivergent adults",
+        "category": "peer",
+        "start": "19:00",
+        "end": "20:15",
+        "description": "Meet others affected by PoTS in a session run by volunteers with personal experience of the condition.",
+        "tags": [
+          "adults",
+          "neurodivergent",
+          "observe"
+        ],
+        "dates": [
+          "2027-01-04"
+        ],
+        "expect": "You can listen with your camera and microphone off. Introduce yourself in the chat at the start and say you would like to observe."
+      }
+    ]
+  },
+  {
+    "org": "Keep Your Marbles",
+    "url": "https://www.eventbrite.co.uk/e/keep-your-marbles-mental-health-support-group-tickets-2006503462871",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "wider-keep-your-marbles",
+        "venue": "Online via Zoom",
+        "mode": "online",
+        "booking": "book",
+        "price": 0,
+        "join": "Register on Eventbrite and look out for the link by email. Sign in to your Zoom account before joining.",
+        "who": "Adults aged 18 and over.",
+        "name": "Keep Your Marbles mental health support group",
+        "category": "peer",
+        "start": "19:00",
+        "end": "20:30",
+        "description": "Join a discussion about mental health and share experiences and coping strategies with other adults.",
+        "tags": [
+          "adults",
+          "mental-health"
+        ],
+        "dates": [
+          "2027-01-21"
+        ]
+      }
+    ]
+  },
+  {
+    "org": "Neuk Collective",
+    "url": "https://events.humanitix.com/body-doubling-with-neuk-collective-2025?hxchl=hex-pfl",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "wider-neuk-co-working",
+        "venue": "Online via Zoom",
+        "mode": "online",
+        "booking": "book",
+        "price": 0,
+        "join": "Book on Humanitix for the Zoom link.",
+        "who": "Neurodivergent artists and creatives.",
+        "contact": "neuk@doorinthewall.co.uk",
+        "name": "Body doubling for neurodivergent creatives",
+        "category": "art",
+        "start": "11:00",
+        "end": "13:00",
+        "description": "Share your plan in the chat, then work on mute alongside others. Bring a creative project, a household task or some admin.",
+        "tags": [
+          "neurodivergent"
+        ],
+        "dates": [
+          "2027-01-12",
+          "2027-01-19",
+          "2027-01-26",
+          "2027-02-02",
+          "2027-02-09"
+        ],
+        "access": "Closed captions are available. Email the organiser about any other access needs."
+      }
+    ]
+  },
+  {
+    "org": "Neuk Collective",
+    "url": "https://events.humanitix.com/silent-body-doubling-with-neuk-collective?hxchl=hex-pfl",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "wider-neuk-silent",
+        "venue": "Online via Zoom",
+        "mode": "online",
+        "booking": "book",
+        "price": 0,
+        "join": "Book on Humanitix for the Zoom link.",
+        "who": "Neurodivergent artists and creatives.",
+        "contact": "neuk@doorinthewall.co.uk",
+        "name": "Silent body doubling for neurodivergent creatives",
+        "category": "art",
+        "start": "14:00",
+        "end": "15:30",
+        "description": "Work quietly alongside other people with cameras and microphones off. You can study, rest or tackle a job at home.",
+        "tags": [
+          "neurodivergent",
+          "quiet"
+        ],
+        "dates": [
+          "2027-01-14",
+          "2027-01-21",
+          "2027-01-28",
+          "2027-02-04",
+          "2027-02-11",
+          "2027-02-18",
+          "2027-02-25",
+          "2027-03-04",
+          "2027-03-11",
+          "2027-03-18",
+          "2027-03-25"
+        ],
+        "access": "Closed captions are available. Email the organiser about any other access needs.",
+        "expect": "Come and go as you need. Sharing your plans in the chat is optional."
+      }
+    ]
+  },
+  {
+    "org": "Neuk Collective",
+    "url": "https://events.humanitix.com/nd-writers-group-monthly-w7br3373?hxchl=hex-pfl",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "wider-neuk-writers",
+        "venue": "Online via Zoom",
+        "mode": "online",
+        "booking": "book",
+        "join": "Register for your chosen date on Humanitix.",
+        "who": "Neurodivergent writers.",
+        "contact": "neuk@doorinthewall.co.uk",
+        "name": "Neurodivergent writers group",
+        "category": "art",
+        "start": "15:00",
+        "end": "16:15",
+        "description": "Discuss a reading, then spend 45 minutes writing quietly together. Use a prompt or work on your own piece. Sharing at the end is optional.",
+        "tags": [
+          "neurodivergent"
+        ],
+        "dates": [
+          "2027-01-10",
+          "2027-02-14",
+          "2027-03-14",
+          "2027-04-11",
+          "2027-05-09",
+          "2027-06-13",
+          "2027-07-11",
+          "2027-08-08",
+          "2027-09-12",
+          "2027-10-10",
+          "2027-11-14",
+          "2027-12-12"
+        ],
+        "access": "Closed captions are available. Email the organiser about any other access needs."
+      }
+    ]
+  },
+  {
+    "org": "Neuk Collective",
+    "url": "https://events.humanitix.com/neuk-nd-artist-meet-up-january-2027?hxchl=hex-pfl",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "wider-neuk-artists",
+        "venue": "Online via Zoom",
+        "mode": "online",
+        "booking": "book",
+        "price": 0,
+        "join": "Book on Humanitix for the Zoom link.",
+        "who": "UK neurodivergent artists working towards or in professional or semi-professional practice. No formal diagnosis needed.",
+        "contact": "neuk@doorinthewall.co.uk",
+        "name": "Neurodivergent artists’ meet-up",
+        "category": "art",
+        "start": "18:00",
+        "end": "19:15",
+        "description": "In January, bring something you have been working on to share. February’s conversation is about dealing with rejection as an artist.",
+        "tags": [
+          "neurodivergent"
+        ],
+        "dates": [
+          "2027-01-31",
+          "2027-02-28"
+        ],
+        "access": "Closed captions are available. Email the organiser about any other access needs.",
+        "expect": "Stay for as much of the session as you like.",
+        "changes": {
+          "2027-02-28": {
+            "link": "https://events.humanitix.com/neuk-nd-artist-meet-up-february-2027?hxchl=hex-pfl",
+            "join": "Use Joining information below for the February session. The main listing covers January."
+          }
+        }
       }
     ]
   }

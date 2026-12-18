@@ -13,20 +13,25 @@
         "end": "11:30",
         "category": "learn",
         "description": "Spend an hour practising Spanish at the library.",
-        "rule": {
-          "days": [
-            6
-          ],
-          "skip": [
-            "2026-12-26"
-          ]
-        },
         "price": 0,
         "access": "There is a lift to the library on the first floor, a hearing loop and accessible toilets.",
         "tags": [
           "hearing"
         ],
-        "resourceId": "ealing-libraries"
+        "resourceId": "ealing-libraries",
+        "dates": [
+          "2026-12-19",
+          "2027-01-02",
+          "2027-01-09",
+          "2027-01-16",
+          "2027-01-23",
+          "2027-01-30",
+          "2027-02-06",
+          "2027-02-13",
+          "2027-02-20",
+          "2027-02-27",
+          "2027-03-06"
+        ]
       }
     ]
   },
@@ -44,21 +49,26 @@
         "end": "17:00",
         "category": "skills",
         "description": "Try computer coding with the Monday library club.",
-        "rule": {
-          "days": [
-            1
-          ],
-          "skip": [
-            "2026-12-28"
-          ]
-        },
         "price": 0,
         "access": "There is a lift to the library on the first floor, a hearing loop and accessible toilets.",
         "tags": [
           "hearing"
         ],
         "join": "Check which age groups can join before your visit.",
-        "resourceId": "ealing-libraries"
+        "resourceId": "ealing-libraries",
+        "dates": [
+          "2026-12-21",
+          "2027-01-04",
+          "2027-01-11",
+          "2027-01-18",
+          "2027-01-25",
+          "2027-02-01",
+          "2027-02-08",
+          "2027-02-15",
+          "2027-02-22",
+          "2027-03-01",
+          "2027-03-08"
+        ]
       }
     ]
   },
@@ -76,20 +86,25 @@
         "end": "15:00",
         "category": "social",
         "description": "Meet people over coffee at the library on Tuesdays.",
-        "rule": {
-          "days": [
-            2
-          ],
-          "skip": [
-            "2026-12-29"
-          ]
-        },
         "price": 0,
         "access": "There is a lift to the library on the first floor, a hearing loop and accessible toilets.",
         "tags": [
           "hearing"
         ],
-        "resourceId": "ealing-libraries"
+        "resourceId": "ealing-libraries",
+        "dates": [
+          "2026-12-22",
+          "2027-01-05",
+          "2027-01-12",
+          "2027-01-19",
+          "2027-01-26",
+          "2027-02-02",
+          "2027-02-09",
+          "2027-02-16",
+          "2027-02-23",
+          "2027-03-02",
+          "2027-03-09"
+        ]
       }
     ]
   },
@@ -107,20 +122,25 @@
         "end": "11:15",
         "category": "art",
         "description": "Spend 45 minutes knitting with other local people.",
-        "rule": {
-          "days": [
-            2
-          ],
-          "skip": [
-            "2026-12-29"
-          ]
-        },
         "price": 0,
         "access": "There is a lift to the library on the first floor, a hearing loop and accessible toilets.",
         "tags": [
           "hearing"
         ],
-        "resourceId": "ealing-libraries"
+        "resourceId": "ealing-libraries",
+        "dates": [
+          "2026-12-22",
+          "2027-01-05",
+          "2027-01-12",
+          "2027-01-19",
+          "2027-01-26",
+          "2027-02-02",
+          "2027-02-09",
+          "2027-02-16",
+          "2027-02-23",
+          "2027-03-02",
+          "2027-03-09"
+        ]
       }
     ]
   },
@@ -138,21 +158,26 @@
         "end": "15:00",
         "category": "skills",
         "description": "Drop in with a question about using your phone.",
-        "rule": {
-          "days": [
-            2
-          ],
-          "skip": [
-            "2026-12-29"
-          ]
-        },
         "price": 0,
         "access": "There is a lift to the library on the first floor, a hearing loop and accessible toilets.",
         "tags": [
           "hearing"
         ],
         "booking": "drop",
-        "resourceId": "ealing-libraries"
+        "resourceId": "ealing-libraries",
+        "dates": [
+          "2026-12-22",
+          "2027-01-05",
+          "2027-01-12",
+          "2027-01-19",
+          "2027-01-26",
+          "2027-02-02",
+          "2027-02-09",
+          "2027-02-16",
+          "2027-02-23",
+          "2027-03-02",
+          "2027-03-09"
+        ]
       }
     ]
   },
@@ -170,14 +195,6 @@
         "end": "16:00",
         "category": "social",
         "description": "A social club for older people who would like some company.",
-        "rule": {
-          "days": [
-            3
-          ],
-          "skip": [
-            "2026-12-30"
-          ]
-        },
         "price": 0,
         "access": "There is a lift to the library on the first floor, a hearing loop and accessible toilets.",
         "tags": [
@@ -186,7 +203,20 @@
         ],
         "expect": "There are talks and games, plus tea and biscuits.",
         "who": "Older people.",
-        "resourceId": "ealing-libraries"
+        "resourceId": "ealing-libraries",
+        "dates": [
+          "2026-12-23",
+          "2027-01-06",
+          "2027-01-13",
+          "2027-01-20",
+          "2027-01-27",
+          "2027-02-03",
+          "2027-02-10",
+          "2027-02-17",
+          "2027-02-24",
+          "2027-03-03",
+          "2027-03-10"
+        ]
       }
     ]
   },
@@ -204,25 +234,21 @@
         "end": "14:30",
         "category": "learn",
         "description": "Practise English in a library class for people who speak another language.",
-        "rule": {
-          "days": [
-            4,
-            5
-          ],
-          "skip": [
-            "2026-12-24",
-            "2026-12-25",
-            "2026-12-31",
-            "2027-01-01"
-          ],
-          "until": "2027-01-22"
-        },
         "price": 0,
         "access": "There is a lift to the library on the first floor, a hearing loop and accessible toilets.",
         "tags": [
           "hearing"
         ],
-        "resourceId": "ealing-libraries"
+        "resourceId": "ealing-libraries",
+        "dates": [
+          "2027-01-07",
+          "2027-01-08",
+          "2027-01-14",
+          "2027-01-15",
+          "2027-01-21",
+          "2027-01-22",
+          "2027-01-28"
+        ]
       }
     ]
   },
@@ -240,21 +266,24 @@
         "end": "14:30",
         "category": "art",
         "description": "Spend an afternoon sewing with others at the library.",
-        "rule": {
-          "days": [
-            4
-          ],
-          "skip": [
-            "2026-12-24",
-            "2026-12-31"
-          ]
-        },
         "price": 0,
         "access": "There is a lift to the library on the first floor, a hearing loop and accessible toilets.",
         "tags": [
           "hearing"
         ],
-        "resourceId": "ealing-libraries"
+        "resourceId": "ealing-libraries",
+        "dates": [
+          "2027-01-07",
+          "2027-01-14",
+          "2027-01-21",
+          "2027-01-28",
+          "2027-02-04",
+          "2027-02-11",
+          "2027-02-18",
+          "2027-02-25",
+          "2027-03-04",
+          "2027-03-11"
+        ]
       }
     ]
   },
@@ -272,21 +301,26 @@
         "end": "15:45",
         "category": "games",
         "description": "Challenge someone to a game of chess at this open session.",
-        "rule": {
-          "days": [
-            7
-          ],
-          "skip": [
-            "2026-12-27"
-          ]
-        },
         "price": 0,
         "access": "Lifts to the library and upper mezzanine, hearing loop, accessible toilet and baby changing facilities.",
         "tags": [
           "hearing"
         ],
         "who": "Open to everyone.",
-        "resourceId": "ealing-libraries"
+        "resourceId": "ealing-libraries",
+        "dates": [
+          "2026-12-20",
+          "2027-01-03",
+          "2027-01-10",
+          "2027-01-17",
+          "2027-01-24",
+          "2027-01-31",
+          "2027-02-07",
+          "2027-02-14",
+          "2027-02-21",
+          "2027-02-28",
+          "2027-03-07"
+        ]
       }
     ]
   },
@@ -330,14 +364,6 @@
         "end": "19:00",
         "category": "music",
         "description": "Sing with other adults at the library on Tuesday evenings.",
-        "rule": {
-          "days": [
-            2
-          ],
-          "skip": [
-            "2026-12-29"
-          ]
-        },
         "price": 0,
         "access": "Lifts to the library and upper mezzanine, hearing loop, accessible toilet and baby changing facilities.",
         "tags": [
@@ -345,7 +371,20 @@
           "adults"
         ],
         "who": "Adults.",
-        "resourceId": "ealing-libraries"
+        "resourceId": "ealing-libraries",
+        "dates": [
+          "2026-12-22",
+          "2027-01-05",
+          "2027-01-12",
+          "2027-01-19",
+          "2027-01-26",
+          "2027-02-02",
+          "2027-02-09",
+          "2027-02-16",
+          "2027-02-23",
+          "2027-03-02",
+          "2027-03-09"
+        ]
       }
     ]
   },
@@ -363,14 +402,6 @@
         "end": "11:30",
         "category": "music",
         "description": "Join in with nursery rhymes with your toddler.",
-        "rule": {
-          "days": [
-            3
-          ],
-          "skip": [
-            "2026-12-30"
-          ]
-        },
         "price": 0,
         "access": "Lifts to the library and upper mezzanine, hearing loop, accessible toilet and baby changing facilities.",
         "tags": [
@@ -379,7 +410,20 @@
           "family"
         ],
         "who": "For toddlers with a grown-up.",
-        "resourceId": "ealing-libraries"
+        "resourceId": "ealing-libraries",
+        "dates": [
+          "2026-12-23",
+          "2027-01-06",
+          "2027-01-13",
+          "2027-01-20",
+          "2027-01-27",
+          "2027-02-03",
+          "2027-02-10",
+          "2027-02-17",
+          "2027-02-24",
+          "2027-03-03",
+          "2027-03-10"
+        ]
       }
     ]
   },
@@ -397,14 +441,6 @@
         "end": "18:00",
         "category": "games",
         "description": "Practise your chess strategy and share ideas with other players.",
-        "rule": {
-          "days": [
-            3
-          ],
-          "skip": [
-            "2026-12-30"
-          ]
-        },
         "price": 0,
         "access": "Lifts to the library and upper mezzanine, hearing loop, accessible toilet and baby changing facilities.",
         "tags": [
@@ -412,7 +448,20 @@
           "beginner"
         ],
         "who": "All skill levels.",
-        "resourceId": "ealing-libraries"
+        "resourceId": "ealing-libraries",
+        "dates": [
+          "2026-12-23",
+          "2027-01-06",
+          "2027-01-13",
+          "2027-01-20",
+          "2027-01-27",
+          "2027-02-03",
+          "2027-02-10",
+          "2027-02-17",
+          "2027-02-24",
+          "2027-03-03",
+          "2027-03-10"
+        ]
       }
     ]
   },
@@ -430,14 +479,6 @@
         "end": "18:45",
         "category": "art",
         "description": "Set aside time for making art with other adults.",
-        "rule": {
-          "days": [
-            3
-          ],
-          "skip": [
-            "2026-12-30"
-          ]
-        },
         "price": 0,
         "access": "Lifts to the library and upper mezzanine, hearing loop, accessible toilet and baby changing facilities.",
         "tags": [
@@ -445,7 +486,20 @@
           "adults"
         ],
         "who": "Adults.",
-        "resourceId": "ealing-libraries"
+        "resourceId": "ealing-libraries",
+        "dates": [
+          "2026-12-23",
+          "2027-01-06",
+          "2027-01-13",
+          "2027-01-20",
+          "2027-01-27",
+          "2027-02-03",
+          "2027-02-10",
+          "2027-02-17",
+          "2027-02-24",
+          "2027-03-03",
+          "2027-03-10"
+        ]
       }
     ]
   },
@@ -463,20 +517,25 @@
         "end": "16:00",
         "category": "art",
         "description": "Meet other knitters for conversation while you work on your knitting.",
-        "rule": {
-          "days": [
-            2
-          ],
-          "skip": [
-            "2026-12-29"
-          ]
-        },
         "price": 0,
         "access": "Step-free public areas, hearing loop and accessible parking. The council says the accessible toilet is closed for refurbishment.",
         "tags": [
           "hearing"
         ],
-        "resourceId": "ealing-libraries"
+        "resourceId": "ealing-libraries",
+        "dates": [
+          "2026-12-22",
+          "2027-01-05",
+          "2027-01-12",
+          "2027-01-19",
+          "2027-01-26",
+          "2027-02-02",
+          "2027-02-09",
+          "2027-02-16",
+          "2027-02-23",
+          "2027-03-02",
+          "2027-03-09"
+        ]
       }
     ]
   },
@@ -494,14 +553,6 @@
         "end": "16:00",
         "category": "games",
         "description": "Play the Chinese tile game with other adults.",
-        "rule": {
-          "days": [
-            3
-          ],
-          "skip": [
-            "2026-12-30"
-          ]
-        },
         "price": 0,
         "access": "Step-free public areas, hearing loop and accessible parking. The council says the accessible toilet is closed for refurbishment.",
         "tags": [
@@ -509,7 +560,20 @@
           "adults"
         ],
         "who": "Adults.",
-        "resourceId": "ealing-libraries"
+        "resourceId": "ealing-libraries",
+        "dates": [
+          "2026-12-23",
+          "2027-01-06",
+          "2027-01-13",
+          "2027-01-20",
+          "2027-01-27",
+          "2027-02-03",
+          "2027-02-10",
+          "2027-02-17",
+          "2027-02-24",
+          "2027-03-03",
+          "2027-03-10"
+        ]
       }
     ]
   },
@@ -527,15 +591,6 @@
         "end": "11:30",
         "category": "books",
         "description": "Share a short story session with your little one.",
-        "rule": {
-          "days": [
-            5
-          ],
-          "skip": [
-            "2026-12-25",
-            "2027-01-01"
-          ]
-        },
         "price": 0,
         "access": "Step-free public areas, hearing loop and accessible parking. The council says the accessible toilet is closed for refurbishment.",
         "tags": [
@@ -544,7 +599,19 @@
           "family"
         ],
         "who": "Children under five.",
-        "resourceId": "ealing-libraries"
+        "resourceId": "ealing-libraries",
+        "dates": [
+          "2027-01-08",
+          "2027-01-15",
+          "2027-01-22",
+          "2027-01-29",
+          "2027-02-05",
+          "2027-02-12",
+          "2027-02-19",
+          "2027-02-26",
+          "2027-03-05",
+          "2027-03-12"
+        ]
       }
     ]
   },
@@ -562,20 +629,25 @@
         "end": "12:00",
         "category": "art",
         "description": "Join the Saturday morning craft activity linked to storytime.",
-        "rule": {
-          "days": [
-            6
-          ],
-          "skip": [
-            "2026-12-26"
-          ]
-        },
         "price": 0,
         "access": "Step-free public areas, hearing loop and accessible parking. The council says the accessible toilet is closed for refurbishment.",
         "tags": [
           "hearing"
         ],
-        "resourceId": "ealing-libraries"
+        "resourceId": "ealing-libraries",
+        "dates": [
+          "2026-12-19",
+          "2027-01-02",
+          "2027-01-09",
+          "2027-01-16",
+          "2027-01-23",
+          "2027-01-30",
+          "2027-02-06",
+          "2027-02-13",
+          "2027-02-20",
+          "2027-02-27",
+          "2027-03-06"
+        ]
       }
     ]
   },
@@ -593,20 +665,25 @@
         "end": "11:30",
         "category": "music",
         "description": "Join in with rhymes at Northolt Library on Monday mornings.",
-        "rule": {
-          "days": [
-            1
-          ],
-          "skip": [
-            "2026-12-28"
-          ]
-        },
         "price": 0,
         "access": "Step-free public areas, hearing loop and accessible parking. The council says the accessible toilet is closed for refurbishment.",
         "tags": [
           "hearing"
         ],
-        "resourceId": "ealing-libraries"
+        "resourceId": "ealing-libraries",
+        "dates": [
+          "2026-12-21",
+          "2027-01-04",
+          "2027-01-11",
+          "2027-01-18",
+          "2027-01-25",
+          "2027-02-01",
+          "2027-02-08",
+          "2027-02-15",
+          "2027-02-22",
+          "2027-03-01",
+          "2027-03-08"
+        ]
       }
     ]
   },
@@ -624,14 +701,6 @@
         "end": "13:00",
         "category": "art",
         "description": "Children can spend an hour making crafts at the library.",
-        "rule": {
-          "days": [
-            6
-          ],
-          "skip": [
-            "2026-12-26"
-          ]
-        },
         "price": 0,
         "access": "Step-free public areas, hearing loop and accessible toilets.",
         "tags": [
@@ -639,7 +708,20 @@
           "children"
         ],
         "who": "Children.",
-        "resourceId": "ealing-libraries"
+        "resourceId": "ealing-libraries",
+        "dates": [
+          "2026-12-19",
+          "2027-01-02",
+          "2027-01-09",
+          "2027-01-16",
+          "2027-01-23",
+          "2027-01-30",
+          "2027-02-06",
+          "2027-02-13",
+          "2027-02-20",
+          "2027-02-27",
+          "2027-03-06"
+        ]
       }
     ]
   },
@@ -657,21 +739,26 @@
         "end": "17:00",
         "category": "games",
         "description": "Find someone to play chess with on Saturday afternoons.",
-        "rule": {
-          "days": [
-            6
-          ],
-          "skip": [
-            "2026-12-26"
-          ]
-        },
         "price": 0,
         "access": "Step-free public areas, hearing loop and accessible toilets.",
         "tags": [
           "hearing"
         ],
         "who": "Open to everyone.",
-        "resourceId": "ealing-libraries"
+        "resourceId": "ealing-libraries",
+        "dates": [
+          "2026-12-19",
+          "2027-01-02",
+          "2027-01-09",
+          "2027-01-16",
+          "2027-01-23",
+          "2027-01-30",
+          "2027-02-06",
+          "2027-02-13",
+          "2027-02-20",
+          "2027-02-27",
+          "2027-03-06"
+        ]
       }
     ]
   },
@@ -689,21 +776,26 @@
         "end": "16:30",
         "category": "games",
         "description": "Play games with other library visitors.",
-        "rule": {
-          "days": [
-            2
-          ],
-          "skip": [
-            "2026-12-29"
-          ]
-        },
         "price": 0,
         "access": "Step-free public areas, hearing loop and accessible toilets.",
         "tags": [
           "hearing"
         ],
         "who": "Open to everyone.",
-        "resourceId": "ealing-libraries"
+        "resourceId": "ealing-libraries",
+        "dates": [
+          "2026-12-22",
+          "2027-01-05",
+          "2027-01-12",
+          "2027-01-19",
+          "2027-01-26",
+          "2027-02-02",
+          "2027-02-09",
+          "2027-02-16",
+          "2027-02-23",
+          "2027-03-02",
+          "2027-03-09"
+        ]
       }
     ]
   },
@@ -721,23 +813,30 @@
         "end": "14:00",
         "category": "art",
         "description": "Spend an hour knitting and getting to know other people in Southall.",
-        "rule": {
-          "days": [
-            1,
-            4
-          ],
-          "skip": [
-            "2026-12-24",
-            "2026-12-28",
-            "2026-12-31"
-          ]
-        },
         "price": 0,
         "access": "There are steps at the main entrance, automatic doors, a hearing loop and accessible toilets.",
         "tags": [
           "hearing"
         ],
-        "resourceId": "ealing-libraries"
+        "resourceId": "ealing-libraries",
+        "dates": [
+          "2026-12-21",
+          "2026-12-24",
+          "2027-01-04",
+          "2027-01-07",
+          "2027-01-11",
+          "2027-01-14",
+          "2027-01-18",
+          "2027-01-21",
+          "2027-01-25",
+          "2027-01-28"
+        ],
+        "changes": {
+          "2026-12-24": {
+            "notes": "The library closes at 2pm on Christmas Eve.",
+            "link": "https://ealingculture.org/whatson/knit-and-natter/2026-12-24/"
+          }
+        }
       }
     ]
   },
@@ -755,22 +854,25 @@
         "end": "13:00",
         "category": "art",
         "description": "Join a weekly art class in the foyer.",
-        "rule": {
-          "days": [
-            5
-          ],
-          "skip": [
-            "2026-12-25",
-            "2027-01-01"
-          ]
-        },
         "price": 0,
         "access": "The centre has a lift, a hearing loop and an accessible toilet.",
         "tags": [
           "hearing"
         ],
         "expect": "Art materials are provided.",
-        "resourceId": "ealing-dominion-centre-groups"
+        "resourceId": "ealing-dominion-centre-groups",
+        "dates": [
+          "2027-01-08",
+          "2027-01-15",
+          "2027-01-22",
+          "2027-01-29",
+          "2027-02-05",
+          "2027-02-12",
+          "2027-02-19",
+          "2027-02-26",
+          "2027-03-05"
+        ],
+        "url": "https://ealingculture.org/series/lets-go-southall-art-club/"
       }
     ]
   },
@@ -788,15 +890,6 @@
         "end": "17:00",
         "category": "music",
         "description": "Listen to records with others on Friday afternoons.",
-        "rule": {
-          "days": [
-            5
-          ],
-          "skip": [
-            "2026-12-25",
-            "2027-01-01"
-          ]
-        },
         "price": 0,
         "access": "The centre has a lift, a hearing loop and an accessible toilet.",
         "tags": [
@@ -806,7 +899,19 @@
         ],
         "who": "All ages.",
         "expect": "Bring a vinyl record for the group to play or just listen to the selection in the foyer.",
-        "resourceId": "ealing-dominion-centre-groups"
+        "resourceId": "ealing-dominion-centre-groups",
+        "dates": [
+          "2027-01-08",
+          "2027-01-15",
+          "2027-01-22",
+          "2027-01-29",
+          "2027-02-05",
+          "2027-02-12",
+          "2027-02-19",
+          "2027-02-26",
+          "2027-03-05"
+        ],
+        "url": "https://ealingculture.org/series/the-dominion-vinyl-club/"
       }
     ]
   },
@@ -1213,6 +1318,223 @@
           "beginner"
         ],
         "who": "No previous experience needed."
+      }
+    ]
+  },
+  {
+    "org": "Friends of Grove Farm",
+    "url": "https://www.eventbrite.co.uk/e/grove-farm-winter-nature-walk-with-john-wells-tickets-2005419208838",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "ealing-grove-winter-walk",
+        "name": "Winter nature walk at Grove Farm",
+        "venue": "Grove Farm Local Nature Reserve, entrance between 492A and 490 Whitton Avenue West, Greenford UB6 0EG",
+        "description": "Take a gentle woodland walk with naturalist John Wells. Stop to look at mosses, lichens and trees preparing for spring.",
+        "category": "walk",
+        "start": "14:00",
+        "end": "16:00",
+        "dates": [
+          "2027-01-16"
+        ],
+        "price": 0,
+        "cost": "Optional donation tickets are also available.",
+        "booking": "book",
+        "join": "Reserve a place on Eventbrite. Please cancel if you can no longer come.",
+        "access": "Paths are uneven and unlit, with slopes and narrow sections. Wear wellies or sturdy shoes for slippery ground.",
+        "who": "Children must be with a parent or guardian.",
+        "tags": [
+          "family",
+          "children"
+        ]
+      }
+    ]
+  },
+  {
+    "org": "Ealing Wildlife Group",
+    "url": "https://ealingwildlifegroup.com/2026/11/16/harvest-mice-nest-survey-horsenden-west-meadows/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "ealing-harvest-mice",
+        "name": "Harvest mouse nest survey",
+        "venue": "Horsenden Farm, Horsenden Lane North, Greenford UB6 7PQ",
+        "description": "Help the group look for nests in Horsenden West Meadows to see how the reintroduced harvest mice are getting on.",
+        "category": "volunteer",
+        "start": "10:00",
+        "end": "13:00",
+        "dates": [
+          "2027-01-10"
+        ],
+        "price": 0,
+        "link": "https://www.eventbrite.co.uk/e/harvest-mice-nest-survey-horsenden-west-meadows-tickets-2004873915852",
+        "booking": "book",
+        "join": "Reserve a free ticket on Eventbrite. Check for weather cancellations on the day.",
+        "tags": [
+          "family",
+          "children",
+          "beginner"
+        ],
+        "who": "Children over 6 are welcome. Anyone under 18 needs a parent or legal guardian with them.",
+        "expect": "No experience needed. Wear walking boots and bring gardening gloves and a long stick if you have them.",
+        "notes": "Tell the team at the start if you would prefer to stay out of photos and videos."
+      }
+    ]
+  },
+  {
+    "org": "GoodGym Ealing",
+    "url": "https://www.goodgym.org/happenings/horsenden-farm-volunteering-animals-pizza-craft-beer-green-task-e82f82ae-216f-4ab4-9384-03c24ec9f977",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "ealing-goodgym-farm",
+        "name": "Volunteer at Horsenden Farm",
+        "venue": "Courtyard, Horsenden Farm, Horsenden Lane North, Greenford UB6 7PQ",
+        "description": "Help care for a local farm and orchard. Jobs vary with the weather and may include trimming hedges or spreading woodchips.",
+        "category": "volunteer",
+        "start": "10:00",
+        "end": "12:00",
+        "dates": [
+          "2027-01-02"
+        ],
+        "resourceId": "ealing-goodgym-ealing",
+        "price": 0,
+        "tags": [
+          "adults",
+          "beginner"
+        ],
+        "who": "Ages 18 and over. Beginners welcome.",
+        "booking": "book",
+        "join": "Sign up through GoodGym and meet at the venue.",
+        "expect": "Tools and guidance provided. Bring gardening gloves if you have them.",
+        "notes": "You can stay for lunch afterwards. Bring food or buy it on site. Volunteers get free tea."
+      }
+    ]
+  },
+  {
+    "org": "GoodGym Ealing",
+    "url": "https://www.goodgym.org/happenings/rescue-the-runaway-gazebo-other-jobs-at-blondin-park-high-chances-of-hot-chocolate",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "ealing-goodgym-blondin",
+        "name": "Help put up a shelter at Blondin Park",
+        "venue": "Ealing Broadway station, The Broadway, London W5 2NU",
+        "description": "Help the community pavilion team put a gazebo back together for local gardening and football groups.",
+        "category": "volunteer",
+        "start": "18:45",
+        "end": "20:15",
+        "dates": [
+          "2027-01-05"
+        ],
+        "resourceId": "ealing-goodgym-ealing",
+        "price": 0,
+        "tags": [
+          "adults",
+          "beginner"
+        ],
+        "who": "Ages 18 and over. Beginners welcome.",
+        "booking": "book",
+        "join": "Sign up with GoodGym. Meet outside the station for the run or go straight to Blondin Park Community Pavilion at 7.10pm.",
+        "notes": "Bring gardening gloves if you have them. There is no bag storage for runners."
+      }
+    ]
+  },
+  {
+    "org": "GoodGym Ealing",
+    "url": "https://www.goodgym.org/happenings/food-forest-january-bixley-field-allotments",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "ealing-goodgym-bixley",
+        "name": "Grow food at Bixley Field Allotments",
+        "venue": "Bixley Field Allotments, Merrick Road, Southall UB2 4NY",
+        "description": "Help Southall Transition prepare community plots for planting. Jobs may include weeding, watering or harvesting.",
+        "category": "garden",
+        "start": "14:00",
+        "end": "16:00",
+        "dates": [
+          "2027-01-10"
+        ],
+        "resourceId": "ealing-goodgym-ealing",
+        "price": 0,
+        "tags": [
+          "adults",
+          "beginner"
+        ],
+        "who": "Ages 18 and over. Beginners welcome.",
+        "booking": "book",
+        "join": "Sign up through GoodGym and meet at the venue.",
+        "notes": "Bring gardening gloves if you have them. The allotments are about a 15-minute walk from Southall station."
+      }
+    ]
+  },
+  {
+    "org": "GoodGym Ealing",
+    "url": "https://www.goodgym.org/happenings/january-conservation-day-at-grove-farm-nature-reserve",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "ealing-goodgym-grove",
+        "name": "Grove Farm conservation mornings",
+        "venue": "Roundabout next to David Lloyd Sudbury Hill, Greenford Road, Greenford UB6 0HX",
+        "description": "Join Friends of Grove Farm to look after the nature reserve. The team will confirm the jobs for each morning.",
+        "category": "volunteer",
+        "start": "11:00",
+        "end": "13:00",
+        "dates": [
+          "2027-01-23",
+          "2027-02-27"
+        ],
+        "resourceId": "ealing-goodgym-ealing",
+        "price": 0,
+        "tags": [
+          "adults",
+          "beginner"
+        ],
+        "who": "Ages 18 and over. Beginners welcome.",
+        "booking": "book",
+        "join": "Sign up through GoodGym and meet at the venue.",
+        "access": "Uneven, muddy paths with exposed roots and brambles.",
+        "notes": "Tools provided. Cover arms and legs and bring gardening gloves if possible.",
+        "changes": {
+          "2027-02-27": {
+            "start": "10:00",
+            "end": "11:30",
+            "link": "https://www.goodgym.org/happenings/february-conservation-day-at-grove-farm-nature-reserve",
+            "join": "Use the February GoodGym booking link and meet at the roundabout at 10am."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "org": "GoodGym Ealing",
+    "url": "https://www.goodgym.org/happenings/upcycling-workshop-with-ealing-repair-cafe-join-us-for-3km-run-to-hanwell-or-meet-at-the-task",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "ealing-goodgym-sew",
+        "name": "Upcycling with Ealing Repair Café",
+        "venue": "Ealing Broadway station, The Broadway, London W5 2NU",
+        "description": "Learn to reuse textiles to make useful items such as draught excluders or drawstring bags for others.",
+        "category": "skills",
+        "start": "18:30",
+        "end": "20:15",
+        "dates": [
+          "2027-01-26"
+        ],
+        "resourceId": "ealing-goodgym-ealing",
+        "price": 0,
+        "tags": [
+          "adults",
+          "beginner"
+        ],
+        "who": "Ages 18 and over. Beginners welcome.",
+        "booking": "book",
+        "join": "Sign up with GoodGym. Join the run from the station or meet at the William Hobbayne Centre in Hanwell at 6.55pm. Leave a comment on the event page if going directly.",
+        "contact": "getinvolved@goodgym.org",
+        "expect": "No sewing experience needed."
       }
     ]
   }

@@ -170,6 +170,7 @@
         "name": "Kensington Central reading group",
         "category": "books",
         "dates": [
+          "2026-12-21",
           "2027-01-18",
           "2027-02-15",
           "2027-03-15"
@@ -454,6 +455,7 @@
         "name": "Brompton chess club",
         "category": "games",
         "dates": [
+          "2026-12-22",
           "2027-01-05",
           "2027-01-12",
           "2027-01-19",
@@ -465,7 +467,8 @@
           "2027-03-02",
           "2027-03-09",
           "2027-03-16",
-          "2027-03-23"
+          "2027-03-23",
+          "2027-03-30"
         ],
         "start": "17:00",
         "end": "18:30",
@@ -492,6 +495,7 @@
         "name": "Grenfell Memorial Quilt sewing bee",
         "category": "art",
         "dates": [
+          "2026-12-22",
           "2027-01-05",
           "2027-01-12",
           "2027-01-19",
@@ -563,6 +567,8 @@
         "name": "Baby rhyme time at Kensington Central",
         "category": "music",
         "dates": [
+          "2026-12-21",
+          "2027-01-04",
           "2027-01-11",
           "2027-01-18",
           "2027-01-25",
@@ -599,6 +605,7 @@
         "name": "Baby rhyme time at Brompton",
         "category": "music",
         "dates": [
+          "2026-12-22",
           "2027-01-05",
           "2027-01-07",
           "2027-01-12",
@@ -636,6 +643,7 @@
         "name": "Story and craft at Kensal",
         "category": "art",
         "dates": [
+          "2026-12-22",
           "2027-01-05",
           "2027-01-12",
           "2027-01-19",
@@ -647,7 +655,8 @@
           "2027-03-02",
           "2027-03-09",
           "2027-03-16",
-          "2027-03-23"
+          "2027-03-23",
+          "2027-03-30"
         ],
         "start": "15:30",
         "end": "16:30",
@@ -684,7 +693,8 @@
           "2027-02-25",
           "2027-03-04",
           "2027-03-11",
-          "2027-03-18"
+          "2027-03-18",
+          "2027-03-25"
         ],
         "start": "10:30",
         "end": "11:30",
@@ -763,7 +773,8 @@
           "2027-03-02",
           "2027-03-09",
           "2027-03-16",
-          "2027-03-23"
+          "2027-03-23",
+          "2027-03-30"
         ],
         "start": "10:30",
         "end": "11:30",
@@ -1114,6 +1125,187 @@
         "start": "12:30",
         "end": "15:00",
         "description": "Volunteer to care for habitats in the park. The team will confirm the task nearer the time."
+      }
+    ]
+  },
+  {
+    "org": "V&A South Kensington",
+    "url": "https://www.vam.ac.uk/event/VA8J24j0kZ7/make-and-meet-a-moment-in-time-display-jan-2027",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "kc-vam-make-meet-moment",
+        "name": "A Moment in Time photography display",
+        "description": "See how 11 young artists have photographed the times they live in, from personal moments to political change.",
+        "category": "culture",
+        "venue": "The Dome, V&A South Kensington, Cromwell Road, London SW7 2RL",
+        "dates": [
+          "2027-01-22"
+        ],
+        "start": "17:30",
+        "price": 0,
+        "who": "Make and Meet is for young people aged 16–26. Check with the museum if you are 26, as the activity page says under 26.",
+        "contact": "020 7942 2000",
+        "tags": [
+          "young"
+        ],
+        "end": "21:00"
+      }
+    ]
+  },
+  {
+    "org": "V&A South Kensington",
+    "url": "https://www.vam.ac.uk/event/4woO3LqJna/make-and-meet-the-sound-of-us-workshop-jan-2027",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "kc-vam-make-meet-sound",
+        "name": "The Sound of Us with Amrit Kaur",
+        "description": "Listen, use your voice and make a group recording in a workshop inspired by Indian classical music. No singing experience needed.",
+        "category": "music",
+        "venue": "The Globe, Europe Room 4, V&A South Kensington, Cromwell Road, London SW7 2RL",
+        "dates": [
+          "2027-01-22"
+        ],
+        "start": "18:00",
+        "price": 0,
+        "who": "Make and Meet is for young people aged 16–26. Check with the museum if you are 26, as the activity page says under 26.",
+        "contact": "020 7942 2000",
+        "tags": [
+          "young",
+          "beginner"
+        ],
+        "booking": "book",
+        "join": "Choose a session at 18:00, 19:00 or 20:00. Register in person at Learning Centre reception from 17:30. Places go in order of arrival."
+      }
+    ]
+  },
+  {
+    "org": "V&A South Kensington",
+    "url": "https://www.vam.ac.uk/event/bZmXyjmkJe/make-and-meet-fragments-into-form-jan-2027",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "kc-vam-make-meet-sculpture",
+        "name": "Fragments into Form",
+        "description": "Join Shanti Bell to turn small pieces of wood and veneer into a textured tile or wall sculpture.",
+        "category": "art",
+        "venue": "Design Studio, Learning Centre, V&A South Kensington, Cromwell Road, London SW7 2RL",
+        "dates": [
+          "2027-01-22"
+        ],
+        "start": "17:30",
+        "price": 0,
+        "who": "Make and Meet is for young people aged 16–26. Check with the museum if you are 26, as the activity page says under 26.",
+        "contact": "020 7942 2000",
+        "tags": [
+          "young"
+        ],
+        "end": "21:00",
+        "booking": "drop"
+      }
+    ]
+  },
+  {
+    "org": "V&A South Kensington",
+    "url": "https://www.vam.ac.uk/event/N1m7ARV6Abx/make-and-meet-cyanotype-portraits-jan-2027",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "kc-vam-make-meet-cyanotype",
+        "name": "Cyanotype portraits",
+        "description": "Experiment with photography and make a blue portrait print to take home with guidance from Michael Akuagwu and Jude Amponsah.",
+        "category": "art",
+        "venue": "Art Studio, Learning Centre, V&A South Kensington, Cromwell Road, London SW7 2RL",
+        "dates": [
+          "2027-01-22"
+        ],
+        "start": "17:30",
+        "price": 0,
+        "who": "Make and Meet is for young people aged 16–26. Check with the museum if you are 26, as the activity page says under 26.",
+        "contact": "020 7942 2000",
+        "tags": [
+          "young"
+        ],
+        "end": "21:00"
+      }
+    ]
+  },
+  {
+    "org": "V&A South Kensington",
+    "url": "https://www.vam.ac.uk/event/7wWdXlajop6/make-and-meet-create-a-craft-flower-bouquet-jan-2027",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "kc-vam-make-meet-flowers",
+        "name": "Make a craft flower bouquet",
+        "description": "Make a flower with Fatimah Mujtaba, then swap it with someone or add it to a group bouquet.",
+        "category": "art",
+        "venue": "John Lyons Community Gallery, Learning Centre, V&A South Kensington, Cromwell Road, London SW7 2RL",
+        "dates": [
+          "2027-01-22"
+        ],
+        "start": "17:30",
+        "price": 0,
+        "who": "Make and Meet is for young people aged 16–26. Check with the museum if you are 26, as the activity page says under 26.",
+        "contact": "020 7942 2000",
+        "tags": [
+          "young"
+        ],
+        "end": "21:00",
+        "booking": "drop",
+        "join": "Places go in order of arrival."
+      }
+    ]
+  },
+  {
+    "org": "V&A South Kensington",
+    "url": "https://www.vam.ac.uk/event/GWl5D4pMx3y/make-and-meet-capture-your-portrait-jan-2027",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "kc-vam-make-meet-collage",
+        "name": "Portrait collage with Jasprit Singh",
+        "description": "Have your portrait taken and printed, then choose words to turn the photograph into a collage.",
+        "category": "art",
+        "venue": "The Kusuma Gallery, Room 98, Photography Centre, V&A South Kensington, Cromwell Road, London SW7 2RL",
+        "dates": [
+          "2027-01-22"
+        ],
+        "start": "17:30",
+        "price": 0,
+        "who": "Make and Meet is for young people aged 16–26. Check with the museum if you are 26, as the activity page says under 26.",
+        "contact": "020 7942 2000",
+        "tags": [
+          "young"
+        ],
+        "end": "21:00"
+      }
+    ]
+  },
+  {
+    "org": "V&A South Kensington",
+    "url": "https://www.vam.ac.uk/event/oPXlJOarkO/make-and-meet-inwrds-the-gothic-and-grotesque-jan-2027",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "kc-vam-make-meet-inwrds",
+        "name": "Inwrds – The Gothic and Grotesque",
+        "description": "Hear young poets perform pieces inspired by objects in the Daylit Gallery.",
+        "category": "culture",
+        "venue": "Daylit Gallery, Room 64b, Level 1, V&A South Kensington, Cromwell Road, London SW7 2RL",
+        "dates": [
+          "2027-01-22"
+        ],
+        "start": "18:50",
+        "price": 0,
+        "who": "Make and Meet is for young people aged 16–26. Check with the museum if you are 26, as the activity page says under 26.",
+        "contact": "020 7942 2000",
+        "tags": [
+          "young"
+        ],
+        "booking": "drop",
+        "join": "Performances start at 18:50 and 20:00 and last about 35 minutes. Audience places go in order of arrival."
       }
     ]
   }

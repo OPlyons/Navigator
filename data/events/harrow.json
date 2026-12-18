@@ -337,7 +337,17 @@
         },
         "description": "Listen to children’s stories together at Greenhill Library.",
         "contact": "greenhill.library@harrowlibraries.org.uk",
-        "who": "For children. Check the age range with the branch."
+        "who": "For children. Check the age range with the branch.",
+        "dates": [
+          "2026-12-19"
+        ],
+        "changes": {
+          "2026-12-19": {
+            "booking": "drop",
+            "link": "https://www.harrow.gov.uk/libraries/childrens-library-service/2",
+            "notes": "This interactive session is for children aged 4 and over."
+          }
+        }
       },
       {
         "id": "harrow-pinner-story-time",
@@ -565,7 +575,16 @@
           "from": "2027-01-05"
         },
         "description": "Talk to the team about feeling isolated, caring for someone or finding activities near home.",
-        "notes": "Registration closes at noon. Free parking is available."
+        "notes": "Registration closes at noon. Free parking is available.",
+        "dates": [
+          "2027-01-05",
+          "2027-01-19"
+        ],
+        "changes": {
+          "2027-01-19": {
+            "notes": "The Bigger Conversation is also on today. Registration closes at noon."
+          }
+        }
       },
       {
         "id": "harrow-conversation-cafe-3",
@@ -795,7 +814,8 @@
           "beginner"
         ],
         "contact": "07769 251339 or info@niazmalekniaphotography.com",
-        "join": "Contact Niaz or use the booking link for the three-day programme."
+        "join": "Contact Niaz or use the booking link for the three-day programme.",
+        "link": "https://youngharrowfoundation.org/projects/details/haf-winter2026-refocus-collective"
       }
     ]
   },
@@ -855,6 +875,702 @@
           "adults",
           "young"
         ]
+      }
+    ]
+  },
+  {
+    "org": "Little Lionhearts Nursery School",
+    "url": "https://www.harrow.gov.uk/events/event/11225/little-lionhearts-winter-fair",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "harrow-lionhearts-winter-fair",
+        "name": "Little Lionhearts Winter Fair",
+        "category": "community",
+        "dates": [
+          "2026-12-19"
+        ],
+        "start": "10:00",
+        "end": "16:00",
+        "description": "Meet Santa, play games and browse the stalls at this family fair. There’s also a bouncy castle and refreshments.",
+        "venue": "Little Lionhearts Nursery School, 103–105 Greenford Road, Harrow, HA1 3QF",
+        "price": 1,
+        "cost": "Per adult. Children enter free.",
+        "tags": [
+          "family",
+          "children",
+          "together"
+        ],
+        "who": "Families and friends are welcome."
+      }
+    ]
+  },
+  {
+    "org": "Heath Robinson Museum",
+    "url": "https://www.harrow.gov.uk/events/event/11226/christmas-trail-2026",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "harrow-pinner-christmas-trail",
+        "name": "Christmas trail in Pinner Memorial Park",
+        "category": "games",
+        "dates": [
+          "2026-12-20"
+        ],
+        "start": "11:00",
+        "end": "14:30",
+        "description": "Follow a map to find the hidden elves and answer their questions. Take your answers back for a prize.",
+        "venue": "Heath Robinson Museum, Pinner Memorial Park, 50 West End Lane, Pinner, HA5 1AE",
+        "price": 5,
+        "cost": "Per child. An accompanying adult goes free.",
+        "notes": "Start any time from 11am to 2.30pm. Allow about 30 minutes.",
+        "who": "Prizes suit children aged 3 to 10.",
+        "tags": [
+          "family",
+          "children"
+        ],
+        "booking": "book",
+        "join": "Get tickets online or from the museum.",
+        "link": "https://www.heathrobinsonmuseum.org/whats-on/christmas-trail-2026/"
+      }
+    ]
+  },
+  {
+    "org": "Breast Cancer Support Group at North Harrow Community Library",
+    "url": "https://www.harrow.gov.uk/events/event/11168/breast-cancer-support-group",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "harrow-breast-cancer-library",
+        "name": "Breast cancer support group",
+        "category": "peer",
+        "dates": [
+          "2027-01-19"
+        ],
+        "start": "14:00",
+        "end": "16:00",
+        "description": "Meet others affected by breast cancer in a small group. Share experiences and everyday tips for getting through treatment.",
+        "venue": "North Harrow Community Library, 429–433 Pinner Road, North Harrow, HA1 4HN",
+        "who": "For people affected by breast cancer.",
+        "booking": "drop",
+        "price": 0
+      }
+    ]
+  },
+  {
+    "org": "Voluntary Action Harrow",
+    "url": "https://www.eventbrite.com/e/lgbtq-people-of-harrow-meetup-tickets-2005090482609",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "harrow-lgbtq-people-meetup",
+        "name": "LGBTQ+ People of Harrow Meetup",
+        "category": "social",
+        "dates": [
+          "2027-01-27"
+        ],
+        "start": "18:00",
+        "end": "19:30",
+        "description": "Meet other LGBTQ+ people over tea. You can chat, play board games, get creative or settle in with a book.",
+        "venue": "The Lodge, 64 Pinner Road, Harrow, HA1 4HZ",
+        "who": "LGBTQ+ people aged 18 and over.",
+        "tags": [
+          "lgbtq",
+          "adults",
+          "wheelchair"
+        ],
+        "booking": "book",
+        "price": 0,
+        "contact": "contact@vah.org.uk",
+        "access": "The venue is wheelchair accessible."
+      }
+    ]
+  },
+  {
+    "org": "Churches Together in North Harrow and Voluntary Action Harrow",
+    "url": "https://www.tickettailor.com/events/voluntaryactionharrow/2517748",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "harrow-north-harrow-climate-screening",
+        "name": "The People’s Emergency Briefing and local discussion",
+        "category": "community",
+        "dates": [
+          "2027-01-23"
+        ],
+        "start": "15:00",
+        "end": "17:00",
+        "description": "Watch a 50-minute film about how changes to climate and nature affect daily life. Stay for a discussion about what people in Harrow can do together.",
+        "venue": "St Alban’s, North Harrow, HA2 7PF",
+        "booking": "book",
+        "join": "Book ahead as seats are limited.",
+        "expect": "Doors open at 2.30pm. Bring a friend, neighbour or family member if you like.",
+        "tags": [
+          "together"
+        ],
+        "price": 0
+      }
+    ]
+  },
+  {
+    "org": "Harrow Health Walks",
+    "url": "https://www.harrow.gov.uk/events/event/11212/harrow-health-walks-volunteer-training-for-healthy-walks",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "harrow-walk-volunteer-training",
+        "name": "Learn to lead or assist a Harrow Health Walk",
+        "category": "volunteer",
+        "dates": [
+          "2027-02-06"
+        ],
+        "start": "10:00",
+        "end": "13:30",
+        "description": "Find out how to support local wellbeing walks and try a short walk as part of the training.",
+        "resourceId": "harrow-health-walks",
+        "venue": "The Lodge, 64 Pinner Road, Harrow, HA1 4HZ",
+        "booking": "book",
+        "link": "https://docs.google.com/forms/d/e/1FAIpQLScwis0qafzRrKjB-qwSyaP9AYcztZJOvy6ET-vQHLRa3O6XoA/viewform",
+        "price": 0,
+        "who": "Aged 18 and over. No experience needed.",
+        "expect": "Wear shoes and clothes for the weather. To volunteer afterwards you’ll also need a reference and two short online modules.",
+        "contact": "healthyharrow@vah.org.uk",
+        "tags": [
+          "beginner",
+          "adults"
+        ]
+      }
+    ]
+  },
+  {
+    "org": "Friends of Headstone Manor Park",
+    "url": "https://www.headstonemanorpark.org/naturewalks",
+    "checked": "2026-12-18",
+    "resourceId": "harrow-headstone-park-friends",
+    "venue": "Outside the Moat Café, Headstone Manor Park, Pinner View, Harrow, HA2 6PX",
+    "category": "walk",
+    "booking": "book",
+    "price": 0,
+    "join": "Book a place through Eventbrite.",
+    "contact": "fohmrg@gmail.com",
+    "notes": "Grass can be muddy. Dress for the weather and bring a drink or snack.",
+    "start": "10:30",
+    "end": "12:30",
+    "events": [
+      {
+        "id": "harrow-headstone-new-year",
+        "name": "New Year nature walk at Headstone Manor",
+        "dates": [
+          "2027-01-13"
+        ],
+        "description": "Take a gentle winter stroll around the park with local naturalist Margaret Huitson.",
+        "tags": [
+          "adults",
+          "children"
+        ],
+        "who": "Aimed at adults. Children aged 8 or over can come with an adult.",
+        "link": "https://www.eventbrite.co.uk/e/wednesday-wander-welcome-to-2027-tickets-2006131637732"
+      },
+      {
+        "id": "harrow-headstone-wetland",
+        "name": "Explore the wetlands at Headstone Manor",
+        "dates": [
+          "2027-02-10"
+        ],
+        "description": "See how the wetland filters water before it reaches the moat and have a go at monitoring the water.",
+        "tags": [
+          "adults"
+        ],
+        "who": "Adults only.",
+        "link": "https://www.eventbrite.co.uk/e/wednesday-wander-wetlands-tickets-2006132145250"
+      },
+      {
+        "id": "harrow-headstone-winter-copse",
+        "name": "Winter sensory walk in the Copse",
+        "dates": [
+          "2027-02-24"
+        ],
+        "description": "Take time to notice the texture of bark, the smell of woodland and the sounds of birds in the Copse.",
+        "tags": [
+          "adults"
+        ],
+        "who": "Adults only.",
+        "access": "Woodland paths can be uneven and muddy. Wear sturdy shoes.",
+        "link": "https://www.eventbrite.co.uk/e/the-copse-at-headstone-manor-park-winter-adults-only-tickets-2006307447584"
+      },
+      {
+        "id": "harrow-headstone-birdwatch",
+        "name": "Birdwatching at Headstone Manor",
+        "dates": [
+          "2027-03-10"
+        ],
+        "description": "Spot and record birds around the park and wetland with Ian Jackson from the local RSPB group.",
+        "tags": [
+          "adults",
+          "children"
+        ],
+        "who": "Aimed at adults. Children aged 8 or over can come with an adult.",
+        "expect": "Bring binoculars if you have them. Arrive early if you’d like to borrow a pair.",
+        "link": "https://www.eventbrite.co.uk/e/wednesday-wander-bird-watching-tickets-2006132306733"
+      }
+    ]
+  },
+  {
+    "org": "ParkBathe",
+    "url": "https://www.eventbrite.co.uk/e/forest-bathing-natures-hidden-patterns-in-west-harrow-park-tickets-2002913669703",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "harrow-west-harrow-forest-bathing",
+        "name": "Forest bathing in West Harrow Park",
+        "category": "wellbeing",
+        "dates": [
+          "2027-01-09"
+        ],
+        "start": "11:00",
+        "end": "12:30",
+        "description": "Spend an hour walking slowly in silence with a guide, noticing patterns and shapes in the trees and plants.",
+        "venue": "Syd’s Pizzeria & Coffee Shop, Butler Road, Harrow, HA1 4DX",
+        "booking": "book",
+        "who": "Adults aged 18 and over.",
+        "tags": [
+          "adults",
+          "quiet"
+        ],
+        "notes": "Arrival from 10.50am. Check the meeting point when booking."
+      }
+    ]
+  },
+  {
+    "org": "ParkBathe",
+    "url": "https://www.eventbrite.co.uk/e/forest-bathing-natures-hidden-patterns-in-kenton-recreation-ground-tickets-2003699426924",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "harrow-kenton-forest-bathing",
+        "name": "Forest bathing in Kenton Recreation Ground",
+        "category": "wellbeing",
+        "dates": [
+          "2027-01-24"
+        ],
+        "start": "11:00",
+        "end": "12:30",
+        "description": "Spend an hour walking slowly in silence with a guide, noticing patterns and shapes in the trees and plants.",
+        "venue": "Kenton Recreation Ground, Carlton Avenue, Harrow, HA3 8AX",
+        "booking": "book",
+        "who": "Adults aged 18 and over.",
+        "tags": [
+          "adults",
+          "quiet"
+        ],
+        "notes": "Arrival from 10.50am. Check the meeting point when booking."
+      }
+    ]
+  },
+  {
+    "org": "The Conservation Volunteers",
+    "url": "https://www2.tcv.org.uk/cgi-bin/volunteer/local-activities?o=55&r=5",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "harrow-tcv-green-gym",
+        "name": "Harrow Green Gym at Roxbourne Park",
+        "category": "garden",
+        "dates": [
+          "2026-12-23",
+          "2026-12-30",
+          "2027-01-06",
+          "2027-01-13",
+          "2027-01-20",
+          "2027-01-27",
+          "2027-02-03",
+          "2027-02-10",
+          "2027-02-17",
+          "2027-02-24",
+          "2027-03-03"
+        ],
+        "start": "10:30",
+        "description": "Get active outdoors with other volunteers looking after the banks of Yeading Brook. Work at your own pace and take breaks when you need them.",
+        "venue": "The Pavilion, Roxbourne Park, Cannon Lane, Pinner, HA5 1JF",
+        "join": "Check your date and reserve a place through Eventbrite, or call the team.",
+        "contact": "07483 045713",
+        "link": "https://www.eventbrite.co.uk/e/harrow-green-gym-tickets-1997975635911",
+        "price": 0,
+        "resourceId": "harrow-green-gym",
+        "who": "Adults aged 18 and over. No experience needed.",
+        "tags": [
+          "adults",
+          "beginner"
+        ],
+        "notes": "Check the finish time before travelling. The volunteer calendar says 2.30pm and Eventbrite says 2pm.",
+        "expect": "A leader shows you how to use the tools. All equipment and hot drinks are provided.",
+        "booking": "book"
+      }
+    ]
+  },
+  {
+    "org": "The Conservation Volunteers",
+    "url": "https://www2.tcv.org.uk/cgi-bin/volunteer/local-activities?g=4428",
+    "checked": "2026-12-18",
+    "category": "volunteer",
+    "join": "Contact the team before setting out to check the meeting point, spaces and what to bring.",
+    "contact": "07483 045713",
+    "start": "10:00",
+    "end": "15:00",
+    "events": [
+      {
+        "id": "harrow-tcv-bentley-priory",
+        "name": "Woodland care at Bentley Priory",
+        "dates": [
+          "2027-01-04",
+          "2027-01-11"
+        ],
+        "description": "Join the woodland team to clear brambles and cut back trees so that new shoots can grow.",
+        "venue": "Bentley Priory, Old Lodge Way, Stanmore, HA7 3LY",
+        "link": "https://www.tcv.org.uk/london/biodiversity-action-teams/kings-cross-bat-north/"
+      },
+      {
+        "id": "harrow-tcv-stanmore-marsh",
+        "name": "Volunteer at Stanmore Marsh",
+        "dates": [
+          "2027-01-07",
+          "2027-02-04",
+          "2027-03-04"
+        ],
+        "description": "Help the team keep the channel clear so water can flow through the marsh during floods.",
+        "venue": "Stanmore Marsh, Marsh Lane, Stanmore, HA7 2SL",
+        "link": "https://www.tcv.org.uk/london/biodiversity-action-teams/kings-cross-bat-north/"
+      },
+      {
+        "id": "harrow-tcv-newton-west",
+        "name": "Wetland care at Newton Park West",
+        "dates": [
+          "2027-01-14",
+          "2027-02-11",
+          "2027-03-11"
+        ],
+        "description": "Spend time outdoors with volunteers looking after the small wetland in Newton Park West.",
+        "venue": "Newton Park West, Malvern Avenue, Harrow, HA2 9DX",
+        "link": "https://www.tcv.org.uk/london/biodiversity-action-teams/kings-cross-bat-north/"
+      },
+      {
+        "id": "harrow-tcv-headstone-brook",
+        "name": "Brookside volunteering at Headstone Manor",
+        "dates": [
+          "2027-01-21",
+          "2027-02-18",
+          "2027-03-18"
+        ],
+        "description": "Work alongside other volunteers to trim back plants growing along the brook in the park.",
+        "venue": "Headstone Manor Park, Pinner View, Harrow, HA2 6PX",
+        "link": "https://www.tcv.org.uk/london/biodiversity-action-teams/kings-cross-bat-north/"
+      },
+      {
+        "id": "harrow-tcv-queensbury-brook",
+        "name": "Help care for Kenton Brook at Queensbury Park",
+        "dates": [
+          "2027-01-28",
+          "2027-02-25",
+          "2027-03-25"
+        ],
+        "description": "Help remove reed mace from the brook to make space for other plants and keep the water moving.",
+        "venue": "Queensbury Park, Clifton Road, Kenton, Harrow, HA3 9PD",
+        "link": "https://www.tcv.org.uk/london/biodiversity-action-teams/kings-cross-bat-north/"
+      }
+    ]
+  },
+  {
+    "org": "Headstone Manor & Museum",
+    "url": "https://headstonemanor.org/events/twinkle-trail/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "harrow-headstone-twinkle-trail",
+        "name": "Twinkle Trail at Headstone Manor",
+        "category": "games",
+        "dates": [
+          "2026-12-19",
+          "2026-12-20",
+          "2026-12-24",
+          "2027-01-02",
+          "2027-01-03"
+        ],
+        "start": "11:00",
+        "end": "15:00",
+        "description": "Search the Manor House with your family for hidden festive decorations.",
+        "contact": "020 8863 6720",
+        "venue": "The Manor House, Headstone Manor & Museum, Pinner View, Harrow, HA2 6PX",
+        "tags": [
+          "family",
+          "children"
+        ],
+        "price": 0,
+        "link": "https://headstonemanor.org/visit/",
+        "changes": {
+          "2026-12-24": {
+            "start": "10:00"
+          }
+        },
+        "access": "There are uneven floors and small steps in some rooms. Two upstairs rooms can only be reached by stairs.",
+        "notes": "Available during museum opening hours. The museum closes from 25 December to 1 January inclusive."
+      }
+    ]
+  },
+  {
+    "org": "Headstone Manor & Museum",
+    "url": "https://headstonemanor.org/events/bill-the-duck-week/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "harrow-headstone-bill-week",
+        "name": "Bill the Duck Week",
+        "category": "art",
+        "dates": [
+          "2027-02-13",
+          "2027-02-14",
+          "2027-02-16",
+          "2027-02-17",
+          "2027-02-18",
+          "2027-02-19",
+          "2027-02-20",
+          "2027-02-21"
+        ],
+        "start": "10:00",
+        "end": "16:00",
+        "description": "Look for the museum’s duck mascot around the grounds and try a creative activity from the art cart.",
+        "contact": "020 8863 6720",
+        "venue": "Museum grounds, Headstone Manor & Museum, Pinner View, Harrow, HA2 6PX",
+        "tags": [
+          "family",
+          "children"
+        ],
+        "price": 0,
+        "booking": "drop",
+        "who": "All ages welcome.",
+        "link": "https://headstonemanor.org/visit/",
+        "changes": {
+          "2027-02-13": {
+            "start": "11:00",
+            "end": "15:00"
+          },
+          "2027-02-14": {
+            "start": "11:00",
+            "end": "15:00"
+          }
+        },
+        "notes": "Visit during museum opening hours. Closed on Monday."
+      }
+    ]
+  },
+  {
+    "org": "Headstone Manor & Museum",
+    "url": "https://headstonemanor.org/events/harrow-litter-pickers/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "harrow-headstone-litter-pickers",
+        "name": "Harrow Litter Pickers – What Have We Found?",
+        "category": "learn",
+        "dates": [
+          "2027-01-12"
+        ],
+        "start": "14:00",
+        "end": "15:00",
+        "description": "Hear about the surprising things local volunteers have found in Harrow and how neighbours came together to tackle litter.",
+        "contact": "020 8863 6720",
+        "venue": "The Granary, Headstone Manor & Museum, Pinner View, Harrow, HA2 6PX",
+        "booking": "book",
+        "price": 4.5,
+        "cost": "Online bookings have a £1 non-refundable fee per transaction.",
+        "tags": [
+          "adults"
+        ],
+        "who": "Aged 18 and over.",
+        "access": "The Granary’s ground floor is wheelchair accessible. Contact the museum to check which floor the talk is on."
+      }
+    ]
+  },
+  {
+    "org": "Headstone Manor & Museum",
+    "url": "https://headstonemanor.org/events/the-kerley-collection/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "harrow-headstone-railway",
+        "name": "The Kerley Collection and Harrow’s railway history",
+        "category": "learn",
+        "dates": [
+          "2027-02-09"
+        ],
+        "start": "14:00",
+        "end": "15:00",
+        "description": "Explore historic photos of the Metropolitan line with museum volunteers. Look for clues in old signs, adverts and station buildings.",
+        "contact": "020 8863 6720",
+        "venue": "The Granary, Headstone Manor & Museum, Pinner View, Harrow, HA2 6PX",
+        "booking": "book",
+        "price": 4.5,
+        "cost": "Online bookings have a £1 non-refundable fee per transaction.",
+        "tags": [
+          "adults"
+        ],
+        "who": "Aged 18 and over.",
+        "access": "The Granary’s ground floor is wheelchair accessible. Contact the museum to check which floor the talk is on."
+      }
+    ]
+  },
+  {
+    "org": "Headstone Manor & Museum",
+    "url": "https://headstonemanor.org/events/mini-museum-explorers-winter-at-the-manor/",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "harrow-mini-museum-explorers",
+        "name": "Mini Museum Explorers – Winter at the Manor",
+        "category": "art",
+        "dates": [
+          "2027-01-14",
+          "2027-01-28",
+          "2027-02-11",
+          "2027-02-25"
+        ],
+        "start": "10:00",
+        "end": "11:00",
+        "description": "Explore winter wildlife and daily life in the past through stories, crafts and sensory play.",
+        "contact": "education@headstonemanor.org",
+        "who": "For under-fives with an adult. Up to two children per parent.",
+        "tags": [
+          "family",
+          "children"
+        ],
+        "venue": "The Granary and Great Hall, Headstone Manor & Museum, Pinner View, Harrow, HA2 6PX",
+        "booking": "book",
+        "join": "Book the four sessions together with Learn Harrow.",
+        "link": "https://learnharrow.ac.uk/course/mini-museum-explorers-winter-at-the-manor/",
+        "price": 28,
+        "cost": "For all four sessions. £16 for concessions.",
+        "notes": "Some activities are outdoors. Wear clothes that can get messy.",
+        "access": "The Granary has baby changing facilities."
+      }
+    ]
+  },
+  {
+    "org": "Pinner Local History Society",
+    "url": "https://www.pinnerlhs.org.uk/programme/",
+    "checked": "2026-12-18",
+    "venue": "Pinner Village Hall, Chapel Lane Car Park, Pinner, HA5 1AA",
+    "category": "culture",
+    "cost": "£3 suggested donation for visitors",
+    "who": "Visitors welcome.",
+    "start": "20:00",
+    "events": [
+      {
+        "id": "harrow-pinner-kodak",
+        "name": "History of Kodak in Harrow",
+        "dates": [
+          "2027-02-04"
+        ],
+        "description": "Join Tony Earle for a local history talk about Kodak’s story in Harrow."
+      },
+      {
+        "id": "harrow-pinner-research",
+        "name": "Pinner Local History Society research evening",
+        "dates": [
+          "2027-03-04"
+        ],
+        "description": "Hear the society’s research group present their work on local history."
+      },
+      {
+        "id": "harrow-pinner-letters",
+        "name": "From Boxes to Stories – Letters to Heath Robinson",
+        "dates": [
+          "2027-04-01"
+        ],
+        "description": "Hear Vanessa Cheung explore letters sent to the illustrator Heath Robinson."
+      },
+      {
+        "id": "harrow-pinner-grenvilles",
+        "name": "The Grenvilles of Pinner revisited",
+        "dates": [
+          "2027-05-06"
+        ],
+        "description": "Join Thamar MacIver for a talk looking back at the Grenville family in Pinner."
+      }
+    ]
+  },
+  {
+    "org": "Music in Pinner Series",
+    "url": "https://www.musicinpinner.org.uk/scott-hamilton-quartet-105",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "harrow-pinner-hamilton",
+        "name": "Scott Hamilton Quartet",
+        "category": "music",
+        "dates": [
+          "2027-01-09"
+        ],
+        "start": "20:00",
+        "end": "22:30",
+        "description": "An evening of jazz with tenor saxophone, keyboard, double bass and drums at Pinner United Synagogue.",
+        "venue": "Pinner United Synagogue, 1 Cecil Park, Pinner, HA5 5HJ",
+        "booking": "book",
+        "link": "https://www.musicinpinner.org.uk/buy-tickets",
+        "price": 18,
+        "cost": "Under-19s attend free with a paying adult.",
+        "notes": "Doors open 30 minutes before the concert.",
+        "tags": [
+          "hearing",
+          "wheelchair"
+        ],
+        "access": "The synagogue lists wheelchair seating, an induction loop and an accessible toilet. Check concert arrangements when booking."
+      }
+    ]
+  },
+  {
+    "org": "Music in Pinner Series",
+    "url": "https://www.musicinpinner.org.uk/paul-higgs-quartet-106",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "harrow-pinner-higgs",
+        "name": "Paul Higgs Quartet – Shades of Miles",
+        "category": "music",
+        "dates": [
+          "2027-02-13"
+        ],
+        "start": "13:00",
+        "end": "14:15",
+        "description": "A lunchtime concert tracing the music of Miles Davis from bebop to jazz fusion.",
+        "venue": "Pinner Parish Church, Church Lane, Pinner, HA5 3AA",
+        "booking": "book",
+        "link": "https://www.musicinpinner.org.uk/buy-tickets",
+        "price": 18,
+        "cost": "Under-19s attend free with a paying adult.",
+        "notes": "Doors open 30 minutes before the concert."
+      }
+    ]
+  },
+  {
+    "org": "Music in Pinner Series",
+    "url": "https://www.musicinpinner.org.uk/eleanor-gus-107",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "harrow-pinner-eleanor",
+        "name": "Eleanor & Gus – Seasons in Time",
+        "category": "music",
+        "dates": [
+          "2027-03-06"
+        ],
+        "start": "19:30",
+        "end": "22:00",
+        "description": "Hear Eleanor Grant and Gus McQuade play folk, jazz and classical music with voice, guitar and double bass.",
+        "venue": "Pinner Parish Church, Church Lane, Pinner, HA5 3AA",
+        "booking": "book",
+        "link": "https://www.musicinpinner.org.uk/buy-tickets",
+        "price": 18,
+        "cost": "Under-19s attend free with a paying adult.",
+        "notes": "Doors open 30 minutes before the concert."
       }
     ]
   }

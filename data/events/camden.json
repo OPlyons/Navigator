@@ -38,6 +38,10 @@
         "rule": {
           "days": [
             1
+          ],
+          "skip": [
+            "2026-12-21",
+            "2027-01-04"
           ]
         },
         "start": "12:15",
@@ -71,6 +75,9 @@
         "rule": {
           "days": [
             2
+          ],
+          "skip": [
+            "2026-12-22"
           ]
         },
         "start": "15:00",
@@ -106,6 +113,10 @@
         "rule": {
           "days": [
             1
+          ],
+          "skip": [
+            "2026-12-21",
+            "2027-01-04"
           ]
         },
         "start": "19:00",
@@ -562,13 +573,20 @@
         "rule": {
           "days": [
             1
+          ],
+          "skip": [
+            "2026-12-21"
           ]
         },
         "start": "13:00",
         "end": "15:00",
         "description": "Choose badminton, short tennis, pickleball or table tennis. There are board games too.",
         "who": "People over 60.",
-        "expect": "Staff can help you get started. Refreshments are available."
+        "expect": "Staff can help you get started. Refreshments are available.",
+        "dates": [
+          "2027-01-04"
+        ],
+        "notes": "Better lists two one-hour booking slots from 1pm and 2pm."
       },
       {
         "access": "The centre has wheelchair adaptations, accessible parking, an accessible toilet and changing facilities.",
@@ -590,7 +608,11 @@
         "end": "14:00",
         "description": "Choose badminton, short tennis, pickleball or table tennis. There are board games too.",
         "who": "People over 60.",
-        "expect": "Staff can help you get started. Refreshments are available."
+        "expect": "Staff can help you get started. Refreshments are available.",
+        "dates": [
+          "2027-01-07"
+        ],
+        "notes": "Better lists two one-hour booking slots from noon and 1pm."
       },
       {
         "access": "The centre has wheelchair adaptations, accessible parking, an accessible toilet and changing facilities.",
@@ -611,7 +633,13 @@
         "start": "11:00",
         "end": "13:00",
         "description": "Play a game on the outdoor pitch and chat over tea or coffee.",
-        "who": "People aged 50 and over, including new players."
+        "who": "People aged 50 and over, including new players.",
+        "dates": [
+          "2026-12-20",
+          "2026-12-27",
+          "2027-01-03"
+        ],
+        "notes": "Better lists two one-hour booking slots from 11am and noon."
       },
       {
         "access": "The centre has wheelchair adaptations, accessible parking, an accessible toilet and changing facilities.",
@@ -626,12 +654,18 @@
         "rule": {
           "days": [
             1
+          ],
+          "skip": [
+            "2026-12-21"
           ]
         },
         "start": "15:15",
         "end": "16:15",
         "description": "Join a group for strength training and balance exercises.",
-        "who": "Women going through or beyond menopause."
+        "who": "Women going through or beyond menopause.",
+        "dates": [
+          "2027-01-04"
+        ]
       },
       {
         "access": "The centre has wheelchair adaptations, accessible parking, an accessible toilet and changing facilities.",
@@ -652,7 +686,17 @@
         "start": "14:00",
         "end": "15:00",
         "description": "Spend an hour doing Pilates with others in Studio 2.",
-        "who": "Listed on the centre’s programme for older adults. Check eligibility with the centre."
+        "who": "Listed on the centre’s programme for older adults. Check eligibility with the centre.",
+        "dates": [
+          "2026-12-22",
+          "2026-12-29",
+          "2027-01-05"
+        ],
+        "changes": {
+          "2026-12-22": {
+            "notes": "Better listed this session as full on 18 December. Check the waiting list before going."
+          }
+        }
       },
       {
         "access": "The centre has wheelchair adaptations, accessible parking, an accessible toilet and changing facilities.",
@@ -673,7 +717,12 @@
         "start": "19:30",
         "end": "20:30",
         "description": "Join a group circuit session after work in Studio 1.",
-        "who": "Listed on the centre’s programme for older adults. Check eligibility with the centre."
+        "who": "Listed on the centre’s programme for older adults. Check eligibility with the centre.",
+        "dates": [
+          "2026-12-22",
+          "2026-12-29",
+          "2027-01-05"
+        ]
       },
       {
         "access": "The centre has wheelchair adaptations, accessible parking, an accessible toilet and changing facilities.",
@@ -694,7 +743,17 @@
         "start": "12:30",
         "end": "13:15",
         "description": "Try a lunchtime exercise class in the teaching pool.",
-        "who": "Listed on the centre’s programme for older adults. Check eligibility with the centre."
+        "who": "Listed on the centre’s programme for older adults. Check eligibility with the centre.",
+        "dates": [
+          "2026-12-23",
+          "2026-12-30",
+          "2027-01-06"
+        ],
+        "changes": {
+          "2026-12-23": {
+            "notes": "Better listed this session as full on 18 December. Check the waiting list before going."
+          }
+        }
       },
       {
         "access": "The centre has wheelchair adaptations, accessible parking, an accessible toilet and changing facilities.",
@@ -715,7 +774,10 @@
         "start": "14:30",
         "end": "15:30",
         "description": "Practise tai chi with a group in Studio 1.",
-        "who": "Listed on the centre’s programme for older adults. Check eligibility with the centre."
+        "who": "Listed on the centre’s programme for older adults. Check eligibility with the centre.",
+        "dates": [
+          "2027-01-07"
+        ]
       },
       {
         "access": "The centre has wheelchair adaptations, accessible parking, an accessible toilet and changing facilities.",
@@ -723,6 +785,7 @@
         "join": "Check the timetable and book through Better.",
         "tags": [
           "older",
+          "women",
           "wheelchair"
         ],
         "id": "camden-swiss-strength",
@@ -736,7 +799,7 @@
         "start": "09:30",
         "end": "10:30",
         "description": "Meet for a morning strength class in Studio 1.",
-        "who": "Listed on the centre’s programme for older adults. Check eligibility with the centre."
+        "who": "Better lists this strength class for women only. Check eligibility with the centre."
       }
     ]
   },
@@ -770,7 +833,13 @@
         "end": "12:00",
         "description": "Use the weekday morning swimming offer for older Camden residents.",
         "who": "Camden residents over 60 with senior membership.",
-        "cost": "The swim is included for eligible members. Check membership costs before attending."
+        "cost": "The swim is included for eligible members. Check membership costs before attending.",
+        "changes": {
+          "2026-12-21": {
+            "end": "11:00",
+            "notes": "The pools close at 11am today."
+          }
+        }
       },
       {
         "access": "Accessible toilet and changing facilities. The main entrance is on High Holborn.",
@@ -786,7 +855,8 @@
         "start": "19:00",
         "end": "20:00",
         "description": "Join the Monday evening yoga class in Covent Garden.",
-        "who": "Listed on the centre’s programme for older adults. Check eligibility with the centre."
+        "who": "Listed on the centre’s programme for older adults. Check eligibility with the centre.",
+        "status": "paused"
       },
       {
         "access": "Accessible toilet and changing facilities. The main entrance is on High Holborn.",
@@ -802,7 +872,10 @@
         "start": "17:30",
         "end": "18:30",
         "description": "Join an early evening Pilates session in Covent Garden.",
-        "who": "Listed on the centre’s programme for older adults. Check eligibility with the centre."
+        "who": "Listed on the centre’s programme for older adults. Check eligibility with the centre.",
+        "dates": [
+          "2027-01-07"
+        ]
       },
       {
         "access": "Accessible toilet and changing facilities. The main entrance is on High Holborn.",
@@ -864,12 +937,18 @@
         "rule": {
           "days": [
             2
+          ],
+          "skip": [
+            "2026-12-22"
           ]
         },
         "start": "18:15",
         "end": "19:15",
         "description": "Take an evening Pilates class with Arvin.",
-        "who": "Listed on the centre’s programme for older adults. Check eligibility with the centre."
+        "who": "Listed on the centre’s programme for older adults. Check eligibility with the centre.",
+        "dates": [
+          "2027-01-05"
+        ]
       },
       {
         "access": "The centre has wheelchair adaptations, a lift and accessible changing facilities.",
@@ -885,7 +964,8 @@
         "start": "10:15",
         "end": "11:15",
         "description": "Join Arvin for a morning group exercise session.",
-        "who": "Listed on the centre’s programme for older adults. Check eligibility with the centre."
+        "who": "Listed on the centre’s programme for older adults. Check eligibility with the centre.",
+        "status": "paused"
       },
       {
         "access": "The centre has wheelchair adaptations, a lift and accessible changing facilities.",
@@ -896,12 +976,19 @@
         "rule": {
           "days": [
             3
+          ],
+          "skip": [
+            "2026-12-23"
           ]
         },
         "start": "09:15",
         "end": "10:15",
         "description": "Practise tai chi in a group with Sean.",
-        "who": "Listed on the centre’s programme for older adults. Check eligibility with the centre."
+        "who": "Listed on the centre’s programme for older adults. Check eligibility with the centre.",
+        "dates": [
+          "2026-12-30",
+          "2027-01-06"
+        ]
       },
       {
         "access": "The centre has wheelchair adaptations, a lift and accessible changing facilities.",
@@ -917,7 +1004,8 @@
         "start": "16:15",
         "end": "17:00",
         "description": "Join Rhian for a Saturday exercise class in the pool.",
-        "who": "Listed on the centre’s programme for older adults. Check eligibility with the centre."
+        "who": "Listed on the centre’s programme for older adults. Check eligibility with the centre.",
+        "status": "paused"
       },
       {
         "access": "The centre has wheelchair adaptations, a lift and accessible changing facilities.",
@@ -932,8 +1020,12 @@
         },
         "start": "09:00",
         "end": "10:00",
-        "description": "Start Sunday with a yoga session led by Susann.",
-        "who": "Listed on the centre’s programme for older adults. Check eligibility with the centre."
+        "description": "Start Sunday with a morning yoga session at Kentish Town.",
+        "who": "Listed on the centre’s programme for older adults. Check eligibility with the centre.",
+        "dates": [
+          "2026-12-20",
+          "2027-01-03"
+        ]
       }
     ]
   },
@@ -992,31 +1084,33 @@
         "join": "Check the timetable and book through Better.",
         "id": "camden-pancras-yoga",
         "name": "Weekend yoga at Pancras Square",
-        "rule": {
-          "days": [
-            6
-          ]
-        },
         "start": "11:00",
-        "end": "12:00",
+        "end": "11:55",
         "description": "Join a Saturday yoga class in Studio 2 near King’s Cross.",
-        "who": "Listed on the centre’s programme for older adults. Check eligibility with the centre."
+        "who": "Listed on the centre’s programme for older adults. Check eligibility with the centre.",
+        "dates": [
+          "2027-01-02"
+        ],
+        "url": "https://www.better.org.uk/leisure-centre/london/camden/pancras-square/timetable?timetables_items_date=2027-01-02"
       },
       {
         "access": "The centre has wheelchair adaptations, a lift and accessible changing facilities.",
         "booking": "book",
         "join": "Check the timetable and book through Better.",
         "id": "camden-pancras-tai-chi",
-        "name": "Tai chi for over-55s at Pancras Square",
-        "rule": {
-          "days": [
-            3
-          ]
-        },
-        "start": "11:15",
-        "end": "12:10",
+        "name": "Tai chi at Pancras Square",
+        "start": "11:00",
+        "end": "11:55",
         "description": "Try a group tai chi class in Studio 2.",
-        "who": "Adults aged 55 and over."
+        "who": "Check eligibility with the centre before booking.",
+        "dates": [
+          "2026-12-30",
+          "2027-01-06"
+        ],
+        "url": "https://www.better.org.uk/leisure-centre/london/camden/pancras-square/timetable?timetables_items_date=2026-12-30",
+        "tags": [
+          "wheelchair"
+        ]
       },
       {
         "access": "The centre has wheelchair adaptations, a lift and accessible changing facilities.",
@@ -1024,15 +1118,20 @@
         "join": "Check the timetable and book through Better.",
         "id": "camden-pancras-pilates",
         "name": "Weekend Pilates at Pancras Square",
-        "rule": {
-          "days": [
-            7
-          ]
-        },
-        "start": "13:00",
-        "end": "13:55",
-        "description": "Join the group in Studio 1 on Sunday afternoons.",
-        "who": "Listed on the centre’s programme for older adults. Check eligibility with the centre."
+        "start": "12:30",
+        "end": "13:25",
+        "description": "Join a women’s Pilates class in Studio 1 on Sunday afternoons.",
+        "who": "Women only.",
+        "dates": [
+          "2026-12-20",
+          "2026-12-27",
+          "2027-01-03"
+        ],
+        "url": "https://www.better.org.uk/leisure-centre/london/camden/pancras-square/timetable?timetables_items_date=2026-12-20",
+        "tags": [
+          "women",
+          "wheelchair"
+        ]
       }
     ]
   },
@@ -1225,7 +1324,9 @@
         "name": "Bengali women’s social club",
         "category": "social",
         "dates": [
-          "2027-01-13"
+          "2027-01-13",
+          "2027-01-20",
+          "2027-01-27"
         ],
         "start": "10:00",
         "end": "12:00",
@@ -1467,6 +1568,337 @@
           "2027-01-12"
         ],
         "link": "https://www.spca.org.uk/community-kitchen-warm-space"
+      }
+    ]
+  },
+  {
+    "org": "Wellcome Collection",
+    "url": "https://wellcomecollection.org/events/audio-described-tour-of-the-audrey-amiss-and-rudy-loewe-exhibitions",
+    "checked": "2026-12-18",
+    "venue": "Gallery 2, level 1, Wellcome Collection, 183 Euston Road, London NW1 2BE",
+    "category": "culture",
+    "price": 0,
+    "contact": "access@wellcomecollection.org",
+    "dates": [
+      "2027-01-17"
+    ],
+    "events": [
+      {
+        "id": "camden-wellcome-lights-up",
+        "name": "Lights Up – Audrey Amiss and Rudy Loewe",
+        "description": "Visit both exhibitions at your own pace with brighter, more even lighting and staff on hand to help.",
+        "start": "10:00",
+        "end": "14:00",
+        "booking": "drop",
+        "join": "Drop in at any time. The guided tour at 11.30am has separate booking.",
+        "access": "Lift to the gallery. Sensory maps, large print, digital audio description and BSL videos are available.",
+        "tags": [
+          "hearing"
+        ]
+      },
+      {
+        "id": "camden-wellcome-amiss-loewe-audio",
+        "name": "Audrey Amiss and Rudy Loewe – audio-described tour",
+        "description": "Join a small group for a guided look at highlights from both exhibitions during the brighter Lights Up session.",
+        "start": "11:30",
+        "end": "12:30",
+        "booking": "book",
+        "join": "Reserve a ticket and arrive 15 minutes early to keep your place. The waiting list opens 30 minutes before the start.",
+        "access": "The guide describes the artworks aloud. A lift goes to the gallery."
+      }
+    ]
+  },
+  {
+    "org": "Wellcome Collection",
+    "url": "https://wellcomecollection.org/events/audrey-amiss-rudy-loewe-relaxed-openings",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "camden-wellcome-amiss-loewe-relaxed",
+        "name": "Audrey Amiss and Rudy Loewe – relaxed opening",
+        "venue": "Gallery 2, level 1, Wellcome Collection, 183 Euston Road, London NW1 2BE",
+        "description": "Visit two exhibitions with fewer people and extra staff to help. You can move around, make noise and take breaks outside the gallery.",
+        "category": "culture",
+        "start": "10:00",
+        "end": "14:00",
+        "dates": [
+          "2027-01-24"
+        ],
+        "price": 0,
+        "booking": "book",
+        "join": "Reserve a ticket and arrive 15 minutes early to keep your place. The waiting list opens 30 minutes before the start.",
+        "contact": "access@wellcomecollection.org",
+        "access": "Lift access, ear defenders, weighted lap pads and a low-lit rest space are available.",
+        "tags": [
+          "quiet"
+        ],
+        "notes": "Booking opens at 2pm on 24 December 2026."
+      }
+    ]
+  },
+  {
+    "org": "Heath Hands",
+    "url": "https://www.heath-hands.org.uk/whatson/forestbathing-19012027",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "camden-parliament-forest-bathing",
+        "name": "Forest bathing at Parliament Hill",
+        "venue": "Parliament Hill, Hampstead Heath, London",
+        "description": "Take a gentle walk on Hampstead Heath and try mindfulness exercises that help you notice the natural world around you.",
+        "category": "wellbeing",
+        "start": "10:30",
+        "end": "12:30",
+        "dates": [
+          "2027-01-19"
+        ],
+        "price": 5,
+        "cost": "Suggested £5 donation. Contact Heath Hands if this is unaffordable.",
+        "booking": "book",
+        "join": "Book to receive the exact meeting point.",
+        "who": "For ages 12 and over. Children must come with a responsible adult.",
+        "contact": "info@heath-hands.org.uk",
+        "expect": "The walk lasts between 90 minutes and two hours."
+      }
+    ]
+  },
+  {
+    "org": "Daisy Green",
+    "url": "https://www.heath-hands.org.uk/whatson/parlihillcafecafecraft100127",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "camden-parliament-cafe-mini-trees",
+        "name": "Mini tree crafts at Parliament Hill Café",
+        "venue": "Parliament Hill Café, Highgate Road, London NW5 1QR",
+        "description": "Children can make miniature trees at a craft and play day with the café team.",
+        "category": "art",
+        "start": "10:00",
+        "end": "16:00",
+        "dates": [
+          "2027-01-10"
+        ],
+        "booking": "book",
+        "join": "Use the booking link on the Heath Hands page.",
+        "who": "For children.",
+        "tags": [
+          "children",
+          "family"
+        ]
+      }
+    ]
+  },
+  {
+    "org": "British Library",
+    "url": "https://events.bl.uk/events/family-under-5s-workshops-thats-not-my",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "camden-bl-winter-stories",
+        "name": "That’s Not My… winter storytelling",
+        "venue": "H M Weinrebe Learning Centre, British Library, 96 Euston Road, London NW1 2DB",
+        "description": "Explore colours and textures as author George Hoyle brings the picture books to life through stories and play.",
+        "category": "books",
+        "start": "09:45",
+        "end": "10:15",
+        "dates": [
+          "2027-01-15"
+        ],
+        "price": 0,
+        "booking": "book",
+        "join": "Book a free place in advance.",
+        "who": "For children under five and their families.",
+        "tags": [
+          "family",
+          "children"
+        ],
+        "access": "Step-free access is available.",
+        "contact": "customer@bl.uk",
+        "link": "https://events.bl.uk/whats-on/family-activities"
+      }
+    ]
+  },
+  {
+    "org": "British Library",
+    "url": "https://events.bl.uk/events/family-workshop-the-great-race",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "camden-bl-great-race",
+        "name": "The Great Race – Lunar New Year storytelling",
+        "venue": "H M Weinrebe Learning Centre, British Library, 96 Euston Road, London NW1 2DB",
+        "description": "Draw your zodiac animal and hear storyteller Haruka Kuroda tell the tale of the race that decided the order of the animal calendar.",
+        "category": "books",
+        "start": "09:45",
+        "end": "10:45",
+        "dates": [
+          "2027-02-05"
+        ],
+        "price": 0,
+        "booking": "book",
+        "join": "Book a free place in advance.",
+        "who": "Suitable for families with children aged three and over.",
+        "tags": [
+          "family",
+          "children"
+        ],
+        "access": "Step-free access is available.",
+        "contact": "customer@bl.uk",
+        "link": "https://events.bl.uk/whats-on/family-activities"
+      }
+    ]
+  },
+  {
+    "org": "British Library",
+    "url": "https://events.bl.uk/events/family-festival-who-dunnit",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "camden-bl-who-dunnit",
+        "name": "Who Dunnit? Family festival",
+        "venue": "Entrance Hall, British Library, 96 Euston Road, London NW1 2DB",
+        "description": "Solve mysteries together at a festival inspired by Agatha Christie. Make a detective hat, try an escape room or follow a story through dance.",
+        "category": "games",
+        "start": "12:00",
+        "end": "16:00",
+        "dates": [
+          "2027-02-27"
+        ],
+        "price": 0,
+        "booking": "book",
+        "join": "Book a free place in advance.",
+        "who": "Designed for ages 2 to 11. All ages are welcome.",
+        "tags": [
+          "family",
+          "children",
+          "hearing"
+        ],
+        "access": "Step-free access and British Sign Language interpretation are available.",
+        "contact": "customer@bl.uk"
+      }
+    ]
+  },
+  {
+    "org": "British Library",
+    "url": "https://events.bl.uk/events/america-now-new-york-state-of-mind",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "camden-bl-new-york",
+        "name": "America Now! New York State of Mind",
+        "venue": "H M Weinrebe Learning Centre, British Library, 96 Euston Road, London NW1 2DB",
+        "description": "Join a poet, a music writer and researchers to hear how New York’s streets and sounds shape the way we imagine city life.",
+        "category": "culture",
+        "start": "18:30",
+        "end": "19:30",
+        "dates": [
+          "2027-01-27"
+        ],
+        "price": 0,
+        "booking": "book",
+        "join": "Book a free ticket in advance. Doors open at 6.15pm.",
+        "access": "Step-free access is available.",
+        "contact": "customer@bl.uk"
+      }
+    ]
+  },
+  {
+    "org": "British Library",
+    "url": "https://events.bl.uk/events/lunchtime-lecture-meet-the-christie-curators-3",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "camden-bl-christie-curators",
+        "name": "Meet the Agatha Christie curators",
+        "venue": "Pigott Theatre, Knowledge Centre, British Library, 96 Euston Road, London NW1 2DB",
+        "description": "Hear how the curators put the Agatha Christie exhibition together and discover which objects they most enjoyed working with.",
+        "category": "books",
+        "start": "12:30",
+        "end": "13:30",
+        "dates": [
+          "2027-02-01"
+        ],
+        "price": 0,
+        "booking": "book",
+        "join": "Book a free ticket in advance. Doors open at noon. Please arrive by 12.15pm.",
+        "access": "Step-free access, accessible seating, a hearing loop and MobileConnect are available.",
+        "contact": "customer@bl.uk",
+        "tags": [
+          "hearing"
+        ]
+      }
+    ]
+  },
+  {
+    "org": "Wellcome Collection",
+    "url": "https://wellcomecollection.org/events/audio-described-tours-tenderness-and-rage",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "camden-wellcome-rage-audio",
+        "name": "Tenderness and Rage – audio-described tour",
+        "venue": "Information Point, level 0, Wellcome Collection, 183 Euston Road, London NW1 2BE",
+        "description": "Hear a guide describe exhibits about HIV and AIDS, from protests in the 1980s to experiences of care today.",
+        "category": "culture",
+        "start": "11:30",
+        "end": "12:30",
+        "dates": [
+          "2027-01-23",
+          "2027-02-17",
+          "2027-03-16",
+          "2027-04-24",
+          "2027-05-19"
+        ],
+        "price": 0,
+        "booking": "book",
+        "join": "Reserve a ticket and arrive 15 minutes early to keep your place. The waiting list opens 30 minutes before the start.",
+        "contact": "access@wellcomecollection.org",
+        "access": "Audio description throughout. A lift goes to Gallery 3 on level 1.",
+        "changes": {
+          "2027-02-17": {
+            "start": "15:30",
+            "end": "16:30"
+          },
+          "2027-04-24": {
+            "start": "15:30",
+            "end": "16:30"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "org": "Wellcome Collection",
+    "url": "https://wellcomecollection.org/events/bsl-interpreted-tours-of-tenderness-and-rage",
+    "checked": "2026-12-18",
+    "events": [
+      {
+        "id": "camden-wellcome-rage-bsl",
+        "name": "Tenderness and Rage – BSL-interpreted tour",
+        "venue": "Gallery 3, level 1, Wellcome Collection, 183 Euston Road, London NW1 2BE",
+        "description": "Explore the exhibition about HIV and AIDS with a guide. A British Sign Language interpreter supports the tour and group discussion.",
+        "category": "culture",
+        "start": "11:30",
+        "end": "12:30",
+        "dates": [
+          "2027-01-09",
+          "2027-02-09",
+          "2027-03-25"
+        ],
+        "price": 0,
+        "booking": "book",
+        "join": "Reserve a ticket and arrive 15 minutes early to keep your place. The waiting list opens 30 minutes before the start.",
+        "contact": "access@wellcomecollection.org",
+        "access": "British Sign Language interpretation. There is a lift to level 1.",
+        "tags": [
+          "hearing"
+        ],
+        "changes": {
+          "2027-02-09": {
+            "start": "14:30",
+            "end": "15:30"
+          }
+        }
       }
     ]
   }

@@ -1,7 +1,7 @@
 import {AREAS,namedLocalAreas,sensitiveInput} from './shared.js';
-import {today,add,weekday,monday,dateText,days,occurrences,soon,regular} from './dates.js';
+import {today,add,weekday,monday,dateText,days,occurrences,soon,regular,calendarHold,diaryLink} from './dates.js';
 import {choices,fields,matches,parse,categories} from './search.js';
-import {esc,card,permalink,download} from './cards.js';
+import {esc,card,permalink,download,timeLabel} from './cards.js';
 
 const $=id=>document.getElementById(id);
 const areas={...AREAS,'wider-support':'Wider London & online'};
@@ -246,6 +246,44 @@ guided.addEventListener('submit',event=>{
 function openDialog(dialog){
   dialog.returnValue='';dialog.showModal();
 }
+const diary=$('diary');
+function currentDate(key){
+  const row=byKey.get(key),now=Date.now();
+  if(row && row.date>=today(now) && (!row.at || row.at>now) && (!row.deadline || Date.parse(row.deadline)>now))return row;
+  diary.close();
+  refresh();render();notice('That date or its booking deadline has passed. Please choose another date.');
+  $('heading').focus();
+}
+function openDiary(key){
+  const e=currentDate(key);
+  if(!e)return;
+  diary.dataset.key=key;
+  $('diary-name').textContent=e.name;
+  $('diary-when').textContent=dateText(e.date)+(e.at?' · '+timeLabel(e)+' UK time':'');
+  $('diary-where').textContent=e.venue;
+  $('diary-notes').textContent=e.notes||'';
+  $('diary-notes').hidden=!e.notes;
+  $('diary-web-help').hidden=!e.at;
+  $('diary-status').textContent=!e.at?'Check the time with the organiser. This adds a date-only reminder and leaves your day free.':
+    e.status==='check'?'Check the date and time with the organiser before making plans.':
+    e.confirmed?'The organiser has published this date. Check availability before you go.':'Check first. This date follows the usual timetable and may change.';
+  $('duration-label').hidden=!e.at || !!e.finish;
+  $('duration').value='60';
+  $('diary-neutral').checked=false;
+  for(const button of diary.querySelectorAll('[data-provider]'))button.hidden=!e.at;
+  openDialog(diary);
+}
+$('diary-close').addEventListener('click',()=>diary.close());
+diary.addEventListener('click',event=>{
+  const button=event.target.closest('#diary-ics,[data-provider]');
+  if(!button)return;
+  const e=currentDate(diary.dataset.key);
+  if(!e)return;
+  const hold=calendarHold(e,Number($('duration').value),$('diary-neutral').checked);
+  if(button.id==='diary-ics')download([hold],'activity-'+e.date);
+  else window.open(diaryLink(hold,button.dataset.provider),'_blank','noopener,noreferrer');
+  diary.close();
+});
 $('finder').addEventListener('close',()=>{
   if($('finder').returnValue!=='go')return;
   resetFilters();
@@ -308,7 +346,7 @@ document.addEventListener('click',async event=>{
     else control(clear).value='';
     delete lastQuery[clear];edit();$('heading').focus();return;
   }
-  if(key){download([byKey.get(key)],'activity-'+byKey.get(key).date);return;}
+  if(key){openDiary(key);return;}
   if(copy){
     const url=new URL(permalink(byKey.get(copy)),location.href).href;
     try{await navigator.clipboard.writeText(url);b.textContent='Link copied';}
