@@ -109,3 +109,18 @@ test('add a single date to a personal calendar without saving a plan',async({pag
   await page.keyboard.press('Escape');
   await expect(later).toBeFocused();
 });
+
+test('returning browsers load the current calendar controls with their styles',async({page})=>{
+  const previous=[];
+  await page.route(/\/whats-on\/[^/]+\.(?:js|css)(?:\?.*)?$/,route=>{
+    previous.push(route.request().url());
+    return route.fulfill({status:200,contentType:'text/plain',body:''});
+  });
+  await page.reload();
+  const script=await page.locator('script[type=module]').getAttribute('src');
+  expect(script).toMatch(/^\.\/ui-[a-f0-9]{16}\/app\.js$/);
+  await expect(page.locator('link[rel=stylesheet]')).toHaveAttribute('href',script.replace('app.js','calendar.css'));
+  await page.locator('.card > .date-actions .diary').first().click();
+  await expect(page.locator('#diary')).toBeVisible();
+  expect(previous).toEqual([]);
+});
