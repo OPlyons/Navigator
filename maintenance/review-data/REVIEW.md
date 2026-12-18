@@ -9,6 +9,15 @@ Automated source checks do not confirm availability. Evidence-backed factual upd
 
 ## Findings
 
+### Brent Hubs — help in one place — brent
+Field: **check** · **Priority review**
+- Current: Free. Partners and sessions differ by venue; some use tickets or appointments.
+- Suggested: Support is free. At Brent Hubs, Citizens Advice general and debt advice are unavailable from 21 December 2026 to 3 January 2027. NWLLC and BHCAC are also unavailable from 28 December 2026 to 3 January 2027. Check the partner timetable before travelling.
+- Why: Flag the Christmas interruption to these partner services without implying that the hubs are closed.
+- Evidence summary: Brent lists general and debt advice for 21–27 December and again for 28 December–3 January, when it also lists NWLLC and BHCAC.
+- Source: <https://www.brent.gov.uk/brent-hubs>
+- First found: 2026-12-18; last seen: 2026-12-18.
+
 ### Ealing Foodbank — ealing
 Field: **access** · **Priority review**
 - Current: Contact an Ealing Community Hub or call Ealing Advice Service on 020 8579 8429 to discuss food support. The foodbank website lists organisations that can issue vouchers.
@@ -18,58 +27,103 @@ Field: **access** · **Priority review**
 - Source: <https://ealing.foodbank.org.uk/get-help/extra-help-and-foodbank-vouchers/>
 - First found: 2026-12-15; last seen: 2026-12-15.
 
-### Brent Cycling Campaign — brent
-Field: **access**
-- Current: Use the council page to contact Brent Cycling Campaign.
-- Suggested: Use the email address on the council page to ask about rides or joining the group’s online meeting. The group meets online at 7pm on the first Tuesday of each month.
-- Why: Give people a way to get involved even if they are not ready to join a ride.
-- Evidence summary: The council lists an email contact and an online meeting on the first Tuesday of each month at 7pm.
-- Source: <https://www.brent.gov.uk/parks-leisure-and-healthy-living/sports-clubs-and-activities/sport-activity-finder/brent-cycling-campaign-formerly-brent-cyclists>
+### Ashford Place — Keep Well discharge support — brent
+Field: **who**
+- Current: People in Brent; the service particularly focuses on mental health, learning disability and dementia needs.
+- Suggested: People in Brent, with a particular focus on people with milder mental health difficulties, learning disabilities or dementia.
+- Why: Describe the stated focus without making it an exclusive eligibility rule.
+- Evidence summary: Ashford Place highlights low-severity mental health concerns, learning disabilities and dementia.
+- Source: <https://www.ashfordplace.org.uk/our-work/supporting-health-wellbeing/keep-well-discharge-support>
 - First found: 2026-12-18; last seen: 2026-12-18.
 
-### Diya — South Asian peer support — brent
+### Ashford Place — Keep Well discharge support — brent
+Field: **access**
+- Current: Contact Ashford Place yourself or ask a professional to refer you.
+- Suggested: You can contact Ashford Place yourself or ask an organisation to refer you on your behalf.
+- Why: Explain both routes as described by the provider.
+- Evidence summary: Ashford Place accepts self-referrals or referrals by an organisation acting for the person.
+- Source: <https://www.ashfordplace.org.uk/our-work/supporting-health-wellbeing/keep-well-discharge-support>
+- First found: 2026-12-18; last seen: 2026-12-18.
+
+### Brent Healthy Walks — brent
+Field: **description**
+- Current: Gentle group walks in Brent parks, with a shorter walk option.
+- Suggested: Join a group walk in a Brent park at a gentle to moderate pace. Walks last an hour, with a 30-minute option.
+- Why: Give the shorter walk length for people planning their activity.
+- Evidence summary: The council describes hour-long walks and a 30-minute option.
+- Source: <https://www.brent.gov.uk/parks-leisure-and-healthy-living/sports-clubs-and-activities/sport-activity-finder/healthy-walks-in-brent>
+- First found: 2026-12-18; last seen: 2026-12-18.
+
+### Brent Healthy Walks — brent
 Field: **check**
-- Current: Free. Group meets in Harrow; check the next date and any access or language needs.
-- Suggested: The group is free and usually meets at Harrow Baptist Church in central Harrow. Ask the team to confirm the next date, venue and any language or access needs.
-- Why: Identify the usual venue without predicting the next session from an older list of dates.
-- Evidence summary: Mind in Harrow names Harrow Baptist Church, confirms the group is free and lists several monthly sessions there.
-- Source: <https://www.mindinharrow.org.uk/services/diya-south-asian-group/>
+- Current: Free; no booking. Walk at your own pace and check holiday or weather changes.
+- Suggested: Free, with no need to book. Walk at your own pace. There are no walks on bank holidays.
+- Why: Make the bank holiday exception clear.
+- Evidence summary: Brent Council explicitly excludes bank holidays and confirms free participation without booking.
+- Source: <https://www.brent.gov.uk/parks-leisure-and-healthy-living/sports-clubs-and-activities/sport-activity-finder/healthy-walks-in-brent>
 - First found: 2026-12-18; last seen: 2026-12-18.
 
-### Elders Voice — social and creative activities — brent
+### Brent Hubs — help in one place — brent
 Field: **access**
-- Current: Phone the activities team to choose a session and check places.
-- Suggested: Call the activities team to choose a session. Book yoga and weight training in advance. If you want to go to the retirees’ drop-in, phone ahead.
-- Why: Distinguish sessions with explicit advance booking from the drop-in.
-- Evidence summary: The activities page asks people to book yoga and weight training by phone and to ring ahead for the retirees’ drop-in.
-- Source: <https://www.eldersvoice.org.uk/what-we-do/wellbeing-centre/activities/>
+- Current: Choose a local hub and check its drop-in timetable.
+- Suggested: Check your hub’s opening times and whether you need a ticket or an appointment. Bring any relevant documents and reference numbers.
+- Why: Help visitors prepare for the ticket system and bring relevant paperwork.
+- Evidence summary: Brent’s visit guide asks visitors to check opening hours and ticket arrangements and bring relevant documents and reference numbers.
+- Source: <https://www.brent.gov.uk/brent-hubs/plan-your-visit>
 - First found: 2026-12-18; last seen: 2026-12-18.
 
-### Elders Voice — social and creative activities — brent
+### Brent Indian Association — brent
+Field: **description**
+- Current: Community advice, social and education activities in Wembley.
+- Suggested: Community advice, advocacy and education in Wembley, including English classes taught by Brent Start tutors.
+- Why: Name a specific learning opportunity.
+- Evidence summary: Brent Council lists advice and advocacy and identifies Brent Start tutors for its English classes.
+- Source: <https://www.brent.gov.uk/neighbourhoods-and-communities/community-directory/brent-indian-association>
+- First found: 2026-12-18; last seen: 2026-12-18.
+
+### Brent Indian Community Centre — brent
+Field: **description**
+- Current: Social events, trips and digital skills activities at SWAGAT Hall.
+- Suggested: Social events and trips, plus help for older people to use smartphones and tablets, at SWAGAT Hall.
+- Why: Explain what the digital skills activities cover.
+- Evidence summary: The council lists smartphone and tablet training for older people alongside outings and social events.
+- Source: <https://www.brent.gov.uk/neighbourhoods-and-communities/community-directory/brent-indian-community-centre>
+- First found: 2026-12-18; last seen: 2026-12-18.
+
+### GoodGym Brent — brent
 Field: **check**
-- Current: Prices vary: singing is listed as free, art £2 and movement classes £4. Confirm current costs.
-- Suggested: Singing is free and donations are welcome. Art costs £2 a session. Yoga, chair yoga, Zumba Gold and weight training cost £4 a session. The free drop-in for retirees is for people over 65.
-- Why: Specify the class prices and which activity has a higher age requirement.
-- Evidence summary: The provider gives these individual prices and lists a free Thursday drop-in for retirees over 65, with optional donations.
-- Source: <https://www.eldersvoice.org.uk/what-we-do/wellbeing-centre/activities/>
+- Current: Tasks differ in physical effort and access. Check each listing; some roles need extra checks.
+- Suggested: Taking part is free. Donations are optional. Check each task’s physical demands, accessibility and any extra checks before signing up.
+- Why: Distinguish a donation from a participation fee.
+- Evidence summary: GoodGym says people can sign up and take part without paying or donating.
+- Source: <https://www.goodgym.org/>
 - First found: 2026-12-18; last seen: 2026-12-18.
 
-### Gladstone parkrun — brent
-Field: **access**
-- Current: Follow the registration link on the council page and read the event information.
-- Suggested: Use the registration link on the council page before your first parkrun. You only need to register once. Bring a scannable copy of your barcode if you want a recorded time.
-- Why: Explain the one-off registration and what the barcode is for.
-- Evidence summary: Brent Council specifies one registration before the first visit and says a barcode is needed to receive a time.
-- Source: <https://www.brent.gov.uk/events-in-brent/regular-events/park-run>
+### Hayaan — Somali mental wellbeing support — brent
+Field: **who**
+- Current: Somali adults aged 18+ in Harrow and Brent affected by mental health difficulties, including carers.
+- Suggested: Hayaan outreach is for Somali adults aged 18 or over in North West London affected by mental health difficulties, including carers and family members.
+- Why: Describe the outreach audience without extending eligibility for all project services.
+- Evidence summary: The outreach section names the Somali community aged 18+ in North West London and support for carers and families.
+- Source: <https://www.mindinharrow.org.uk/services/somali-hayaan-project/>
 - First found: 2026-12-18; last seen: 2026-12-18.
 
-### Global Co-operation House — meditation in Willesden Green — brent
+### Hayaan — Somali mental wellbeing support — brent
 Field: **access**
-- Current: Browse the current programme or contact the centre about beginner courses and visiting.
-- Suggested: For the Quiet Room, ask at reception. It is open daily from 8am to 8pm and you do not need to book. For meditation courses, check the programme or contact the centre.
-- Why: Distinguish visiting the Quiet Room from joining a course.
-- Evidence summary: The meditation page says the Quiet Room is open every day from 8am to 8pm, with no booking required, and directs visitors to reception.
-- Source: <https://gch.brahmakumaris.uk/meditation>
+- Current: Contact Mind in Harrow to ask about local outreach or an appointment.
+- Suggested: Mind in Harrow lists outreach at Chalkhill Community Centre in Wembley Park on Mondays from noon to 2pm. Contact the team before travelling.
+- Why: Give the published Brent venue and usual time.
+- Evidence summary: The Brent outreach listing gives Chalkhill Community Centre every Monday from noon to 2pm.
+- Source: <https://www.mindinharrow.org.uk/services/somali-hayaan-project/>
+- First found: 2026-12-18; last seen: 2026-12-18.
+
+### Hayaan — Somali mental wellbeing support — brent
+Field: **check**
+- Current: Contact the team to confirm your nearest venue and the current outreach timetable.
+- Suggested: The wider project lists Harrow residents. If you live in Brent, ask which support you can use and confirm the next outreach date.
+- Why: Avoid suggesting all services have the same catchment.
+- Evidence summary: The general eligibility section names Harrow, while outreach explicitly includes Brent.
+- Source: <https://www.mindinharrow.org.uk/services/somali-hayaan-project/>
 - First found: 2026-12-18; last seen: 2026-12-18.
 
 ### Hillingdon Citizens Advice — hillingdon

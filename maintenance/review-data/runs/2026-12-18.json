@@ -1656,6 +1656,367 @@
       ],
       "kind": "regular",
       "fingerprint": "2361d09706921ba8d353abf660a4da69c4b88b40b69519d7e141f7af8dbd66c6"
+    },
+    {
+      "id": "brent-goodgym-community",
+      "status": "changes_found",
+      "summary": "Brent Council lists local activities. GoodGym confirms free participation and optional donations. Check individual task requirements.",
+      "checkedFields": [
+        "name",
+        "description",
+        "access",
+        "check",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://brent.gov.uk/parks-leisure-and-healthy-living/sports-clubs-and-activities/sport-activity-finder/goodgym-brent",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "Brent lists practical volunteering on foot or by bike and links to GoodGym."
+        },
+        {
+          "url": "https://www.goodgym.org/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "GoodGym explains how to find sessions and join without donating."
+        },
+        {
+          "url": "https://www.goodgym.org/v3/frequently-asked-questions",
+          "ownerType": "provider",
+          "retrieval": "link_only",
+          "note": "Only question headings were visible for age and extra checks. No rule inferred."
+        }
+      ],
+      "findings": [
+        {
+          "field": "check",
+          "currentValue": "Tasks differ in physical effort and access. Check each listing; some roles need extra checks.",
+          "proposedValue": "Taking part is free. Donations are optional. Check each task’s physical demands, accessibility and any extra checks before signing up.",
+          "reason": "Distinguish a donation from a participation fee.",
+          "sourceUrl": "https://www.goodgym.org/",
+          "evidence": "GoodGym says people can sign up and take part without paying or donating.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "eb1c9d93045f6ffdff8bea795c8ee8cfa3284a64584b6e951479272bcf04cb41"
+    },
+    {
+      "id": "brent-granville-community-kitchen",
+      "status": "no_change_found",
+      "summary": "Brent Council lists the South Kilburn food hub and its contact number. The kitchen separates food aid from community activities. Check meal dates, venue and costs before visiting.",
+      "checkedFields": [
+        "name",
+        "description",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.brent.gov.uk/neighbourhoods-and-communities/community-directory/granville-community-kitchen",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "Council entry confirms the kitchen, food activities and phone contact."
+        },
+        {
+          "url": "https://granvillecommunitykitchen.org.uk/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The kitchen links separately to emergency food aid."
+        },
+        {
+          "url": "https://granvillecommunitykitchen.org.uk/friday-community-meals-are-changing/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "An earlier notice reports a break in Friday meals at the former venue. It does not establish the present timetable or a closure of the kitchen."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "a594fa385a3aaf19b432f46ef7121b02b2af889f966f6a2a5bd336ee745f8c00"
+    },
+    {
+      "id": "brent-hayaan",
+      "status": "changes_found",
+      "summary": "Mind in Harrow lists Brent outreach separately from the wider project. Check the next session and which support is available to you.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.mindinharrow.org.uk/services/somali-hayaan-project/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Hayaan provides family support and workshops. The provider lists Harrow in general eligibility and North West London for outreach, including a Monday session in Brent. Main phone matches."
+        }
+      ],
+      "findings": [
+        {
+          "field": "who",
+          "currentValue": "Somali adults aged 18+ in Harrow and Brent affected by mental health difficulties, including carers.",
+          "proposedValue": "Hayaan outreach is for Somali adults aged 18 or over in North West London affected by mental health difficulties, including carers and family members.",
+          "reason": "Describe the outreach audience without extending eligibility for all project services.",
+          "sourceUrl": "https://www.mindinharrow.org.uk/services/somali-hayaan-project/",
+          "evidence": "The outreach section names the Somali community aged 18+ in North West London and support for carers and families.",
+          "priority": "normal"
+        },
+        {
+          "field": "access",
+          "currentValue": "Contact Mind in Harrow to ask about local outreach or an appointment.",
+          "proposedValue": "Mind in Harrow lists outreach at Chalkhill Community Centre in Wembley Park on Mondays from noon to 2pm. Contact the team before travelling.",
+          "reason": "Give the published Brent venue and usual time.",
+          "sourceUrl": "https://www.mindinharrow.org.uk/services/somali-hayaan-project/",
+          "evidence": "The Brent outreach listing gives Chalkhill Community Centre every Monday from noon to 2pm.",
+          "priority": "normal"
+        },
+        {
+          "field": "check",
+          "currentValue": "Contact the team to confirm your nearest venue and the current outreach timetable.",
+          "proposedValue": "The wider project lists Harrow residents. If you live in Brent, ask which support you can use and confirm the next outreach date.",
+          "reason": "Avoid suggesting all services have the same catchment.",
+          "sourceUrl": "https://www.mindinharrow.org.uk/services/somali-hayaan-project/",
+          "evidence": "The general eligibility section names Harrow, while outreach explicitly includes Brent.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "a0768a4e497630a3759333b9e797e9f2d4248e1edaa80e4e67e5eee4800624b3"
+    },
+    {
+      "id": "brent-healthy-walks",
+      "status": "changes_found",
+      "summary": "Brent Council confirms free, led walks for all, including beginners. Check the meeting point for your chosen walk.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.brent.gov.uk/parks-leisure-and-healthy-living/sports-clubs-and-activities/sport-activity-finder/healthy-walks-in-brent",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "Walks last an hour with a shorter option. No booking is required. The council rules out bank holiday walks."
+        }
+      ],
+      "findings": [
+        {
+          "field": "description",
+          "currentValue": "Gentle group walks in Brent parks, with a shorter walk option.",
+          "proposedValue": "Join a group walk in a Brent park at a gentle to moderate pace. Walks last an hour, with a 30-minute option.",
+          "reason": "Give the shorter walk length for people planning their activity.",
+          "sourceUrl": "https://www.brent.gov.uk/parks-leisure-and-healthy-living/sports-clubs-and-activities/sport-activity-finder/healthy-walks-in-brent",
+          "evidence": "The council describes hour-long walks and a 30-minute option.",
+          "priority": "normal"
+        },
+        {
+          "field": "check",
+          "currentValue": "Free; no booking. Walk at your own pace and check holiday or weather changes.",
+          "proposedValue": "Free, with no need to book. Walk at your own pace. There are no walks on bank holidays.",
+          "reason": "Make the bank holiday exception clear.",
+          "sourceUrl": "https://www.brent.gov.uk/parks-leisure-and-healthy-living/sports-clubs-and-activities/sport-activity-finder/healthy-walks-in-brent",
+          "evidence": "Brent Council explicitly excludes bank holidays and confirms free participation without booking.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "908554975eca4bb1b514c191f3d01f16652a725c545fa449089217cb4b0c6d90"
+    },
+    {
+      "id": "brent-hubs",
+      "status": "changes_found",
+      "summary": "Brent Council confirms free practical help. Its Christmas notice applies to named partner services. Check the timetable for the hub you plan to visit.",
+      "checkedFields": [
+        "name",
+        "description",
+        "access",
+        "check",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.brent.gov.uk/brent-hubs",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "The council lists free help with housing, benefits, work, food, money and digital skills, and gives two weeks of partner exceptions over Christmas."
+        },
+        {
+          "url": "https://www.brent.gov.uk/brent-hubs/plan-your-visit",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "The visit guide explains tickets, timing and what to bring."
+        },
+        {
+          "url": "https://www.brent.gov.uk/brent-hubs/brent-hubs-partner-directory",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "The partner directory landing page did not give more information on individual holiday sessions."
+        }
+      ],
+      "findings": [
+        {
+          "field": "access",
+          "currentValue": "Choose a local hub and check its drop-in timetable.",
+          "proposedValue": "Check your hub’s opening times and whether you need a ticket or an appointment. Bring any relevant documents and reference numbers.",
+          "reason": "Help visitors prepare for the ticket system and bring relevant paperwork.",
+          "sourceUrl": "https://www.brent.gov.uk/brent-hubs/plan-your-visit",
+          "evidence": "Brent’s visit guide asks visitors to check opening hours and ticket arrangements and bring relevant documents and reference numbers.",
+          "priority": "normal"
+        },
+        {
+          "field": "check",
+          "currentValue": "Free. Partners and sessions differ by venue; some use tickets or appointments.",
+          "proposedValue": "Support is free. At Brent Hubs, Citizens Advice general and debt advice are unavailable from 21 December 2026 to 3 January 2027. NWLLC and BHCAC are also unavailable from 28 December 2026 to 3 January 2027. Check the partner timetable before travelling.",
+          "reason": "Flag the Christmas interruption to these partner services without implying that the hubs are closed.",
+          "sourceUrl": "https://www.brent.gov.uk/brent-hubs",
+          "evidence": "Brent lists general and debt advice for 21–27 December and again for 28 December–3 January, when it also lists NWLLC and BHCAC.",
+          "priority": "urgent"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "56b253d717c2b87f61286f09ba1984281c2cca5b0cb4dc569308c2472a7432ad"
+    },
+    {
+      "id": "brent-indian-association",
+      "status": "changes_found",
+      "summary": "Brent Council lists advice and English classes in Wembley and gives the contact number. Only indexed provider text supported the membership note. Confirm fees and booking with the association.",
+      "checkedFields": [
+        "name",
+        "description",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.brent.gov.uk/neighbourhoods-and-communities/community-directory/brent-indian-association",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "Council confirms community advice, advocacy and English classes with Brent Start tutors, and the Wembley contact number."
+        },
+        {
+          "url": "https://www.biauk.com/",
+          "ownerType": "provider",
+          "retrieval": "failed",
+          "note": "The linked website was not readable."
+        },
+        {
+          "url": "https://biauk.com/",
+          "ownerType": "provider",
+          "retrieval": "official_indexed",
+          "note": "Indexed provider text mentions membership for some services. It does not establish fees or current places."
+        }
+      ],
+      "findings": [
+        {
+          "field": "description",
+          "currentValue": "Community advice, social and education activities in Wembley.",
+          "proposedValue": "Community advice, advocacy and education in Wembley, including English classes taught by Brent Start tutors.",
+          "reason": "Name a specific learning opportunity.",
+          "sourceUrl": "https://www.brent.gov.uk/neighbourhoods-and-communities/community-directory/brent-indian-association",
+          "evidence": "Brent Council lists advice and advocacy and identifies Brent Start tutors for its English classes.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "cc555c3a827638aaeb676d8aa52c41f0478d595c214ee8f435c97c7adb58e40d"
+    },
+    {
+      "id": "brent-indian-community-centre",
+      "status": "changes_found",
+      "summary": "Brent Council confirms activities at SWAGAT Hall and the centre’s phone number. The linked provider site was unreadable and no indexed provider result was found. Check costs and availability with the centre.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.brent.gov.uk/neighbourhoods-and-communities/community-directory/brent-indian-community-centre",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "Council confirms the focus on older residents, digital training, social events and trips, and the contact route."
+        },
+        {
+          "url": "https://www.bi-cc.org.uk/",
+          "ownerType": "provider",
+          "retrieval": "failed",
+          "note": "Provider page unavailable to this check and no matching indexed page found."
+        }
+      ],
+      "findings": [
+        {
+          "field": "description",
+          "currentValue": "Social events, trips and digital skills activities at SWAGAT Hall.",
+          "proposedValue": "Social events and trips, plus help for older people to use smartphones and tablets, at SWAGAT Hall.",
+          "reason": "Explain what the digital skills activities cover.",
+          "sourceUrl": "https://www.brent.gov.uk/neighbourhoods-and-communities/community-directory/brent-indian-community-centre",
+          "evidence": "The council lists smartphone and tablet training for older people alongside outings and social events.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "0105432c8c8ae764b8d5874393c3bd251b4c171c373418e5b97d8328be87a518"
+    },
+    {
+      "id": "brent-keep-well",
+      "status": "changes_found",
+      "summary": "Ashford Place confirms support after discharge, its particular areas of focus and how to contact Keep Well. Costs and current availability were not confirmed.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.ashfordplace.org.uk/our-work/supporting-health-wellbeing/keep-well-discharge-support",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Keep Well supports community discharges and access to wellbeing groups and health checks in Brent. Self-referral, referral by an organisation, the phone and extension are listed."
+        }
+      ],
+      "findings": [
+        {
+          "field": "who",
+          "currentValue": "People in Brent; the service particularly focuses on mental health, learning disability and dementia needs.",
+          "proposedValue": "People in Brent, with a particular focus on people with milder mental health difficulties, learning disabilities or dementia.",
+          "reason": "Describe the stated focus without making it an exclusive eligibility rule.",
+          "sourceUrl": "https://www.ashfordplace.org.uk/our-work/supporting-health-wellbeing/keep-well-discharge-support",
+          "evidence": "Ashford Place highlights low-severity mental health concerns, learning disabilities and dementia.",
+          "priority": "normal"
+        },
+        {
+          "field": "access",
+          "currentValue": "Contact Ashford Place yourself or ask a professional to refer you.",
+          "proposedValue": "You can contact Ashford Place yourself or ask an organisation to refer you on your behalf.",
+          "reason": "Explain both routes as described by the provider.",
+          "sourceUrl": "https://www.ashfordplace.org.uk/our-work/supporting-health-wellbeing/keep-well-discharge-support",
+          "evidence": "Ashford Place accepts self-referrals or referrals by an organisation acting for the person.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "80f4ac4aef8adb524097265cfa5abe1e8ff657b0c8438694c10646440ff76689"
     }
   ]
 }

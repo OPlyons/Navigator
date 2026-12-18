@@ -3335,13 +3335,32 @@
       "sourceUrls": [
         "https://neurodivergenttherapists.wordpress.com/directory/"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-18",
+      "nextEligibleCheck": "2027-01-08",
+      "dueOn": "2027-01-15",
+      "lastAttempt": "2026-12-18",
+      "lastOutcome": "source_confirmed",
+      "evidence": "The association’s direct directory lists neurodivergent counsellors and psychotherapists by UK and Ireland region and explains online work. Fees and availability not confirmed.",
+      "attempts": [
+        {
+          "day": "2026-12-18",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://neurodivergenttherapists.wordpress.com/directory/"
+          ],
+          "evidence": "The association’s direct directory lists neurodivergent counsellors and psychotherapists by UK and Ireland region and explains online work. Fees and availability not confirmed.",
+          "findings": [
+            {
+              "field": "description",
+              "currentValue": "Find information about a network of neurodivergent therapists and its advocacy work.",
+              "proposedValue": "Search by region for a neurodivergent counsellor or psychotherapist in the UK or Ireland. Ask individual therapists about online sessions and fees.",
+              "sourceUrls": [
+                "https://neurodivergenttherapists.wordpress.com/directory/"
+              ]
+            }
+          ]
+        }
+      ]
     },
     "B6DA37eU": {
       "title": "Hillingdon young adult skills and employment",
@@ -3357,13 +3376,32 @@
       "sourceUrls": [
         "https://www.hacs.org.uk/skills-and-employment"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-18",
+      "nextEligibleCheck": "2027-01-08",
+      "dueOn": "2027-01-15",
+      "lastAttempt": "2026-12-18",
+      "lastOutcome": "source_confirmed",
+      "evidence": "HACS describes help to find and keep employment, including mentoring, supported placements and travel training. The age criteria for a specific internship are not general eligibility rules. No places assumed.",
+      "attempts": [
+        {
+          "day": "2026-12-18",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://www.hacs.org.uk/skills-and-employment"
+          ],
+          "evidence": "HACS describes help to find and keep employment, including mentoring, supported placements and travel training. The age criteria for a specific internship are not general eligibility rules. No places assumed.",
+          "findings": [
+            {
+              "field": "description",
+              "currentValue": "Find information on local skills and employment opportunities from Hillingdon Autistic Care and Support.",
+              "proposedValue": "Hillingdon Autistic Care and Support helps autistic and other neurodivergent people find or keep a job. Support can include mentoring, work placements and travel training.",
+              "sourceUrls": [
+                "https://www.hacs.org.uk/skills-and-employment"
+              ]
+            }
+          ]
+        }
+      ]
     },
     "BHn921j2": {
       "title": "ARC Hounslow",
@@ -3379,13 +3417,32 @@
       "sourceUrls": [
         "https://www.cnwl.nhs.uk/services/addictions/arc-hounslow"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-18",
+      "nextEligibleCheck": "2027-01-08",
+      "dueOn": "2027-01-15",
+      "lastAttempt": "2026-12-18",
+      "lastOutcome": "source_confirmed",
+      "evidence": "CNWL lists free and confidential drug and alcohol assessment and treatment for Hounslow adults. Its ARC Hounslow page describes self-referral in person, by phone or by online form.",
+      "attempts": [
+        {
+          "day": "2026-12-18",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://www.cnwl.nhs.uk/services/addictions/arc-hounslow"
+          ],
+          "evidence": "CNWL lists free and confidential drug and alcohol assessment and treatment for Hounslow adults. Its ARC Hounslow page describes self-referral in person, by phone or by online form.",
+          "findings": [
+            {
+              "field": "description",
+              "currentValue": "Local NHS drug and alcohol support for adults. Check how to contact the team or seek an assessment.",
+              "proposedValue": "Free, confidential NHS drug and alcohol support for adults who live in Hounslow. You can refer yourself in person, by phone or through the online form on the NHS page.",
+              "sourceUrls": [
+                "https://www.cnwl.nhs.uk/services/addictions/arc-hounslow"
+              ]
+            }
+          ]
+        }
+      ]
     },
     "BHvNEbSS": {
       "title": "The Little Book of Big Scams",
@@ -8494,12 +8551,12 @@
     "asOf": "2026-12-18",
     "total": 293,
     "sourceChecksOverdue": 0,
-    "eligibleRemaining": 225,
+    "eligibleRemaining": 222,
     "firstDueOn": "2026-12-22",
-    "remainingDueByFirstDeadline": 229,
-    "remainingCapacityByFirstDeadline": 75,
+    "remainingDueByFirstDeadline": 226,
+    "remainingCapacityByFirstDeadline": 72,
     "minimumShortfallByFirstDeadline": 154,
     "capacitySufficient": false,
-    "note": "292 resources shared the 24 November baseline. Of 69 attempts since 15 December, 63 were confirmed. The Ealing group, Neurodiversity App and UNITY+ are due for retry on 19 December and Autism Links on 21 December. Further failures may reduce coverage. Harrow Talking Therapies GP eligibility wording is held for review because CNWL pages disagree."
+    "note": "292 resources shared the 24 November baseline. Of 72 attempts since 15 December, 66 were confirmed. The Ealing group, Neurodiversity App and UNITY+ are due for retry on 19 December and Autism Links on 21 December. Further failures may reduce coverage. Harrow Talking Therapies GP eligibility wording is held for review because CNWL pages disagree."
   }
 }
