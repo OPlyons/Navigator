@@ -1958,18 +1958,23 @@
     "brent-our-parks-library-yoga": {
       "name": "Our Parks — Willesden Library yoga",
       "area": "brent",
-      "fingerprint": "c5a5b8dcbf98b2ee0914301e49ad50c71717841230096d418ec25ebf19adbf95",
-      "lastAttempt": "2026-12-16",
+      "fingerprint": "4e7e0a125b8f2504272e80469ec224e3fc06b623d7d14ce2a80f9ef939841fe5",
+      "lastAttempt": "2026-12-18",
       "lastRegularAttempt": "2026-12-12",
-      "lastSourceRead": null,
-      "lastOutcome": "unable_to_verify",
-      "lastSummary": "Indexed Our Parks class results mention Willesden Library yoga on 11 January 2027. The retrieved provider list showed July and August 2026 classes instead. No current booking, price or session could be verified.",
+      "lastSourceRead": "2026-12-18",
+      "lastOutcome": "changes_found",
+      "lastSummary": "Our Parks links its Brent timetable to a public booking page. Both Willesden Library yoga options are listed as free and suitable for all levels. No specific future date or place was confirmed.",
       "checkedFields": [
-        "name"
+        "name",
+        "url",
+        "description",
+        "who",
+        "access",
+        "check"
       ],
-      "consecutiveFailures": 7,
-      "retryCount": 2,
-      "nextRetry": "2026-12-23"
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
     },
     "milton-keynes-moon-stars-yoga": {
       "name": "Moon and Stars Yoga — Stony Stratford",
@@ -6691,10 +6696,11 @@
       "sourceUrl": "https://ourparks.org.uk/borough/willesden-library",
       "priority": "normal",
       "key": "e2fcc22f5218926573d465d5baf69f537a71854520f6edeb1ca3034b54fb0825",
-      "status": "open",
+      "status": "source_access_restored",
       "firstSeen": "2026-11-24",
       "lastSeen": "2026-12-16",
-      "occurrences": 7
+      "occurrences": 7,
+      "closedOn": "2026-12-18"
     },
     {
       "kind": "change",
@@ -7132,10 +7138,11 @@
       "evidence": "The notice mentions 23 December to 2 January and a response by 6 January, with no year attached. The footer copyright does not date this notice.",
       "priority": "normal",
       "key": "323112b050aeba1133170a24f76b60ce134681c1c4158bb85319d2d0f535e3f2",
-      "status": "open",
+      "status": "superseded",
       "firstSeen": "2026-12-14",
       "lastSeen": "2026-12-16",
-      "occurrences": 2
+      "occurrences": 2,
+      "closedOn": "2026-12-18"
     },
     {
       "kind": "change",
@@ -7302,10 +7309,11 @@
       "evidence": "New Horizon welcomes ages 16 to 24 and offers advice for 16 and 17 year olds. It describes the Gateway as 18 to 25, whereas the Gateway help page addresses ages 16 to 25. No exclusion inferred.",
       "priority": "normal",
       "key": "1aeb9201a14d4bedadc3eca71991e12442c8c59e9f103c802da307ce4b8aa482",
-      "status": "open",
+      "status": "superseded",
       "firstSeen": "2026-12-14",
       "lastSeen": "2026-12-16",
-      "occurrences": 2
+      "occurrences": 2,
+      "closedOn": "2026-12-18"
     },
     {
       "kind": "change",
@@ -7529,10 +7537,11 @@
       "evidence": "The centre page lists crisis support for people sleeping rough or homeless from 8am to 10.30am on Christmas and New Year bank holidays without specifying a year. Do not assume these times apply this winter.",
       "priority": "normal",
       "key": "f3b06b3f0451651c8ec27c8e234669aa1153bda14fbc56fbfeadc7fa8d6654b3",
-      "status": "open",
+      "status": "superseded",
       "firstSeen": "2026-12-14",
       "lastSeen": "2026-12-14",
-      "occurrences": 1
+      "occurrences": 1,
+      "closedOn": "2026-12-18"
     },
     {
       "kind": "change",
@@ -8060,10 +8069,11 @@
       "evidence": "The voucher page names the hub and advice service, limits the latter’s vouchers to clients and says the first visit to a foodbank is exempt. The locations page conflicts.",
       "priority": "urgent",
       "key": "326af5bf18bda5c87ceabf42c003204eebc20e48737d27f82fec4104da625b52",
-      "status": "open",
+      "status": "superseded",
       "firstSeen": "2026-12-15",
       "lastSeen": "2026-12-15",
-      "occurrences": 1
+      "occurrences": 1,
+      "closedOn": "2026-12-18"
     },
     {
       "kind": "change",
@@ -8990,10 +9000,11 @@
       "evidence": "The national Uxbridge entry lists phone hours for just two days and no public drop-in. The provider contact page lists five weekdays.",
       "priority": "normal",
       "key": "aae25549cebf01d2d563f7f0b40d3dd52b5c7c24d268c7f84096db4dbe743993",
-      "status": "open",
+      "status": "superseded",
       "firstSeen": "2026-12-16",
       "lastSeen": "2026-12-16",
-      "occurrences": 1
+      "occurrences": 1,
+      "closedOn": "2026-12-18"
     },
     {
       "kind": "change",
@@ -10908,10 +10919,11 @@
       "evidence": "GoodGym says people can sign up and take part without paying or donating.",
       "priority": "normal",
       "key": "699f99774581b3a440f087af24851e967746aa20909f2df914655b6adf9cad59",
-      "status": "open",
+      "status": "applied",
       "firstSeen": "2026-12-18",
       "lastSeen": "2026-12-18",
-      "occurrences": 1
+      "occurrences": 1,
+      "closedOn": "2026-12-18"
     },
     {
       "kind": "change",
@@ -10926,10 +10938,11 @@
       "evidence": "The outreach section names the Somali community aged 18+ in North West London and support for carers and families.",
       "priority": "normal",
       "key": "ae5a8615db554793b4b48e12e5d6b45b08d2259b4e4556d8855a6b07c2fd071d",
-      "status": "open",
+      "status": "applied",
       "firstSeen": "2026-12-18",
       "lastSeen": "2026-12-18",
-      "occurrences": 1
+      "occurrences": 1,
+      "closedOn": "2026-12-18"
     },
     {
       "kind": "change",
@@ -10944,10 +10957,11 @@
       "evidence": "The Brent outreach listing gives Chalkhill Community Centre every Monday from noon to 2pm.",
       "priority": "normal",
       "key": "e885697f169453d554d49d873e645d534bcf5b5b68dfafd058ec4b71ad079a8e",
-      "status": "open",
+      "status": "applied",
       "firstSeen": "2026-12-18",
       "lastSeen": "2026-12-18",
-      "occurrences": 1
+      "occurrences": 1,
+      "closedOn": "2026-12-18"
     },
     {
       "kind": "change",
@@ -10962,10 +10976,11 @@
       "evidence": "The general eligibility section names Harrow, while outreach explicitly includes Brent.",
       "priority": "normal",
       "key": "dfc4a942e60ad422341656a58ad1c798aa3af6b4da4f8168c38ccbf793c025e0",
-      "status": "open",
+      "status": "applied",
       "firstSeen": "2026-12-18",
       "lastSeen": "2026-12-18",
-      "occurrences": 1
+      "occurrences": 1,
+      "closedOn": "2026-12-18"
     },
     {
       "kind": "change",
@@ -10980,10 +10995,11 @@
       "evidence": "The council describes hour-long walks and a 30-minute option.",
       "priority": "normal",
       "key": "80cfeb09b0f3c87ee733110ec3f5d271052ebde7a866b1d09ee465c70c10abf7",
-      "status": "open",
+      "status": "applied",
       "firstSeen": "2026-12-18",
       "lastSeen": "2026-12-18",
-      "occurrences": 1
+      "occurrences": 1,
+      "closedOn": "2026-12-18"
     },
     {
       "kind": "change",
@@ -10998,10 +11014,11 @@
       "evidence": "Brent Council explicitly excludes bank holidays and confirms free participation without booking.",
       "priority": "normal",
       "key": "9627f8e565f252ca968860ae215902ef632ef70be679c649380a50c489f7bf99",
-      "status": "open",
+      "status": "applied",
       "firstSeen": "2026-12-18",
       "lastSeen": "2026-12-18",
-      "occurrences": 1
+      "occurrences": 1,
+      "closedOn": "2026-12-18"
     },
     {
       "kind": "change",
@@ -11016,10 +11033,11 @@
       "evidence": "Brent’s visit guide asks visitors to check opening hours and ticket arrangements and bring relevant documents and reference numbers.",
       "priority": "normal",
       "key": "89c6f572c333698ad489185ae9a3fcc214c15b0ccba9193c22dbc87d459f9629",
-      "status": "open",
+      "status": "applied",
       "firstSeen": "2026-12-18",
       "lastSeen": "2026-12-18",
-      "occurrences": 1
+      "occurrences": 1,
+      "closedOn": "2026-12-18"
     },
     {
       "kind": "change",
@@ -11034,10 +11052,11 @@
       "evidence": "Brent lists general and debt advice for 21–27 December and again for 28 December–3 January, when it also lists NWLLC and BHCAC.",
       "priority": "urgent",
       "key": "87c53f96b8f8f8a93fa933ef4624701a78a730ff9373ed772eba9bbf3b136511",
-      "status": "open",
+      "status": "applied",
       "firstSeen": "2026-12-18",
       "lastSeen": "2026-12-18",
-      "occurrences": 1
+      "occurrences": 1,
+      "closedOn": "2026-12-18"
     },
     {
       "kind": "change",
@@ -11052,10 +11071,11 @@
       "evidence": "Brent Council lists advice and advocacy and identifies Brent Start tutors for its English classes.",
       "priority": "normal",
       "key": "73274705df1af7074ec7942f5698f2aa57a604890a0aabeb7086b31477298fe0",
-      "status": "open",
+      "status": "applied",
       "firstSeen": "2026-12-18",
       "lastSeen": "2026-12-18",
-      "occurrences": 1
+      "occurrences": 1,
+      "closedOn": "2026-12-18"
     },
     {
       "kind": "change",
@@ -11070,10 +11090,11 @@
       "evidence": "The council lists smartphone and tablet training for older people alongside outings and social events.",
       "priority": "normal",
       "key": "289904bb3f08f276d1ff76cbf8bfda3f4118e656692b1f7614674e26033e5f04",
-      "status": "open",
+      "status": "applied",
       "firstSeen": "2026-12-18",
       "lastSeen": "2026-12-18",
-      "occurrences": 1
+      "occurrences": 1,
+      "closedOn": "2026-12-18"
     },
     {
       "kind": "change",
@@ -11088,10 +11109,11 @@
       "evidence": "Ashford Place highlights low-severity mental health concerns, learning disabilities and dementia.",
       "priority": "normal",
       "key": "2505c06adf5b4fc64ccc813ea21cf43fb733b964a19dda5049163fddad314d81",
-      "status": "open",
+      "status": "applied",
       "firstSeen": "2026-12-18",
       "lastSeen": "2026-12-18",
-      "occurrences": 1
+      "occurrences": 1,
+      "closedOn": "2026-12-18"
     },
     {
       "kind": "change",
@@ -11106,10 +11128,11 @@
       "evidence": "Ashford Place accepts self-referrals or referrals by an organisation acting for the person.",
       "priority": "normal",
       "key": "7798f7a138126b6697ead49780d6ac357b1fb2c85087b49388bed06b1b0e150a",
-      "status": "open",
+      "status": "applied",
       "firstSeen": "2026-12-18",
       "lastSeen": "2026-12-18",
-      "occurrences": 1
+      "occurrences": 1,
+      "closedOn": "2026-12-18"
     }
   ]
 }
