@@ -97,6 +97,11 @@
   });
   $('after-hospital-choices').append(b);return b;
  });
+ const hospitalShortcut=document.querySelector('.start-hospital');
+ let fromHome=false;
+ hospitalShortcut.addEventListener('click',event=>{
+  if(!event.ctrlKey&&!event.metaKey&&!event.shiftKey&&!event.altKey)fromHome=true;
+ });
  function openHospitalGuide(){
   if(hospitalDialog.open)return;
   hospitalDialog.returnValue='';
@@ -106,10 +111,11 @@
  $('after-hospital-close').addEventListener('click',()=>hospitalDialog.close());
  hospitalDialog.addEventListener('keydown',event=>{if(event.key!=='Tab')return;const first=$('after-hospital-close'),last=hospitalButtons.at(-1);if(event.shiftKey&&document.activeElement===first){event.preventDefault();last.focus();}else if(!event.shiftKey&&document.activeElement===last){event.preventDefault();first.focus();}});
  hospitalDialog.addEventListener('close',()=>{
+  const trigger=fromHome?hospitalShortcut:null;
+  fromHome=false;
   if(!/^#after-hospital(?:\/|$)/.test(location.hash))return;
   history.replaceState(history.state,'','#support');
   if(hospitalDialog.returnValue==='choice'){showResults();return;}
-  const trigger=document.querySelector('.start-hospital');
   (trigger||guideLinks.find(link=>link.getClientRects().length)||$('menu-toggle')).focus();
  });
  hospitalDialog.addEventListener('click',event=>{if(event.target!==hospitalDialog)return;const r=hospitalDialog.getBoundingClientRect();if(event.clientX<r.left||event.clientX>r.right||event.clientY<r.top||event.clientY>r.bottom)hospitalDialog.close();});
