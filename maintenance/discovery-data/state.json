@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-12-18",
+  "updatedOn": "2026-12-19",
   "cells": {
     "[\"brent\",\"Legal advice and rights\"]": {
       "directoryId": "brent",
@@ -829,6 +829,42 @@
       "category": "Carers and family",
       "lastAttempt": "2026-12-18",
       "outcome": "completed"
+    },
+    "[\"wider-support\",\"Urgent help\"]": {
+      "directoryId": "wider-support",
+      "category": "Urgent help",
+      "lastAttempt": "2026-12-19",
+      "outcome": "completed"
+    },
+    "[\"wider-support\",\"Arts and creativity\"]": {
+      "directoryId": "wider-support",
+      "category": "Arts and creativity",
+      "lastAttempt": "2026-12-19",
+      "outcome": "completed"
+    },
+    "[\"wider-support\",\"Learning, work and volunteering\"]": {
+      "directoryId": "wider-support",
+      "category": "Learning, work and volunteering",
+      "lastAttempt": "2026-12-19",
+      "outcome": "completed"
+    },
+    "[\"kensington-chelsea\",\"Physical health and care\"]": {
+      "directoryId": "kensington-chelsea",
+      "category": "Physical health and care",
+      "lastAttempt": "2026-12-19",
+      "outcome": "completed"
+    },
+    "[\"kensington-chelsea\",\"Disability and neurodiversity\"]": {
+      "directoryId": "kensington-chelsea",
+      "category": "Disability and neurodiversity",
+      "lastAttempt": "2026-12-19",
+      "outcome": "completed"
+    },
+    "[\"kensington-chelsea\",\"Food and essentials\"]": {
+      "directoryId": "kensington-chelsea",
+      "category": "Food and essentials",
+      "lastAttempt": "2026-12-19",
+      "outcome": "completed"
     }
   },
   "days": {
@@ -1192,6 +1228,22 @@
         "discovery-d2918967c2b680eead0c",
         "discovery-e7f0ea6687e1fc0a33f9",
         "discovery-f88e610511ff53253d41"
+      ]
+    },
+    "2026-12-19": {
+      "cells": [
+        "[\"wider-support\",\"Urgent help\"]",
+        "[\"wider-support\",\"Arts and creativity\"]",
+        "[\"wider-support\",\"Learning, work and volunteering\"]",
+        "[\"kensington-chelsea\",\"Physical health and care\"]",
+        "[\"kensington-chelsea\",\"Disability and neurodiversity\"]",
+        "[\"kensington-chelsea\",\"Food and essentials\"]"
+      ],
+      "candidateIds": [
+        "discovery-60138474e2237814ccd6",
+        "discovery-e2698e7258eafe873f54",
+        "discovery-45aa33d073b33bfeb555",
+        "discovery-be788f31e5c30fcc62fc"
       ]
     }
   },
@@ -5876,6 +5928,184 @@
       "publishedResourceId": "harrow-discovered-726a4819ef46",
       "publishedCommit": "9c7a6e3fef91cf02839d9f8c354b78940c66e09b",
       "publishedOn": "2026-12-18"
+    },
+    {
+      "id": "discovery-60138474e2237814ccd6",
+      "status": "proposed",
+      "firstSeen": "2026-12-19",
+      "sourceCheckedOn": "2026-12-19",
+      "resource": {
+        "name": "Sense inclusive arts for disabled people",
+        "directoryId": "wider-support",
+        "category": "Arts and creativity",
+        "description": "Inclusive art, music and dance activities designed to help disabled people with complex needs create, connect with others and explore accessible creative practice.",
+        "who": "People who are deafblind or have complex needs; families are also welcome to join sessions.",
+        "access": "Use the provider page to explore art, music and dance options, find a virtual session or contact the Sense team about a suitable activity and venue.",
+        "check": "Most activities are described as free with an optional donation. Ask about current sessions, suitability and accessibility before joining.",
+        "url": "https://www.sense.org.uk/our-services/activities-for-disabled-people/art-for-disabled-people/",
+        "sourceUrl": "https://www.sense.org.uk/our-services/activities-for-disabled-people/art-for-disabled-people/",
+        "sourceOwner": "Sense",
+        "coverage": "Virtual sessions and selected accessible venues across the UK, including Barnet in London."
+      },
+      "sources": [
+        {
+          "url": "https://www.sense.org.uk/our-services/activities-for-disabled-people/art-for-disabled-people/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The current provider page confirms the audience, inclusive art, music and dance offer, family participation, most activities being free with an optional donation, nine UK venues and a route to virtual sessions."
+        }
+      ],
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "sourceUrl",
+        "sourceOwner",
+        "coverage"
+      ],
+      "evidence": "Sense's current service page establishes accessible creative activities for people who are deafblind or have complex needs, how to explore or enquire about sessions, and delivery through selected UK venues and online activity.",
+      "limitations": "The page does not establish a single timetable, capacity, eligibility decision or accessibility arrangements for every activity. Venue and virtual-session availability should be checked with Sense."
+    },
+    {
+      "id": "discovery-e2698e7258eafe873f54",
+      "status": "proposed",
+      "firstSeen": "2026-12-19",
+      "sourceCheckedOn": "2026-12-19",
+      "resource": {
+        "name": "DWP Careers Service — careers advice in England",
+        "directoryId": "wider-support",
+        "category": "Learning, work and volunteering",
+        "description": "Free careers information, advice and guidance to help with finding work, changing career, progressing in work, choosing learning or building job-search skills.",
+        "who": "Adults aged 18 or over living in England; some young people under 18 who are not in education or training may also be eligible.",
+        "access": "Use the official help page to contact a DWP careers adviser or follow its link to the Jobs and Careers Service for digital careers and job-search tools.",
+        "check": "The service changed in October 2026. Use the current official page for contact hours, eligibility and the available support before relying on older National Careers Service information.",
+        "url": "https://nationalcareers.service.gov.uk/help-and-support",
+        "sourceUrl": "https://nationalcareers.service.gov.uk/help-and-support",
+        "sourceOwner": "Department for Work and Pensions",
+        "coverage": "England."
+      },
+      "sources": [
+        {
+          "url": "https://nationalcareers.service.gov.uk/help-and-support",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "The current government service page confirms DWP careers-adviser access for adults aged 18 or over in England, possible access for eligible younger people and a link to the Jobs and Careers Service."
+        },
+        {
+          "url": "https://nationalcareers.service.gov.uk/service-is-changing",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "The official transition page confirms the October 2026 move to DWP careers advisers, continuing digital tools and the types of work and career help available."
+        }
+      ],
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "sourceUrl",
+        "sourceOwner",
+        "coverage"
+      ],
+      "evidence": "Two current government pages establish the post-October 2026 careers service, its England coverage, adult access route, eligible younger audience and support for work, career and learning decisions.",
+      "limitations": "The pages do not guarantee an appointment, a particular outcome or face-to-face availability at every Jobcentre. Current opening hours and eligibility should be checked on the official page."
+    },
+    {
+      "id": "discovery-45aa33d073b33bfeb555",
+      "status": "proposed",
+      "firstSeen": "2026-12-19",
+      "sourceCheckedOn": "2026-12-19",
+      "resource": {
+        "name": "One You Kensington and Chelsea — healthy lifestyle coaching",
+        "directoryId": "kensington-chelsea",
+        "category": "Physical health and care",
+        "description": "Free health coaching and group support to help adults make practical changes around eating, movement, weight, smoking, alcohol use and mental wellbeing.",
+        "who": "Adults living in Kensington and Chelsea or Westminster, including people living with a long-term health condition or wanting to reduce future health risks.",
+        "access": "Refer yourself using the online form linked from the council page, or ask a GP or other professional to refer you.",
+        "check": "The council describes a free 12-week one-to-one coaching offer alongside weight-management and physical-activity programmes. Check current programme availability and suitability before signing up.",
+        "url": "https://www.rbkc.gov.uk/kb5/rbkc/fis/service.page?id=iwp-UXpggTA",
+        "sourceUrl": "https://www.rbkc.gov.uk/kb5/rbkc/fis/service.page?id=iwp-UXpggTA",
+        "sourceOwner": "Royal Borough of Kensington and Chelsea / One You",
+        "coverage": "Residents of Kensington and Chelsea and Westminster."
+      },
+      "sources": [
+        {
+          "url": "https://www.rbkc.gov.uk/kb5/rbkc/fis/service.page?id=iwp-UXpggTA",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "Kensington and Chelsea's current directory confirms a free adult service for people living in the area, personal coaching, group sessions, the health topics covered and a public sign-up route."
+        },
+        {
+          "url": "https://www.westminster.gov.uk/health-and-social-care/find-mental-health-support-and-resources-our-wellbeing-hub/one-you-westminster-and-kensington-chelsea",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "Westminster Council independently confirms shared borough coverage, free 12-week coaching, weight-management and activity programmes, long-term-condition support and self- or professional referral."
+        }
+      ],
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "sourceUrl",
+        "sourceOwner",
+        "coverage"
+      ],
+      "evidence": "Two current council pages establish the free healthy-lifestyle service, its adult audience, two-borough coverage, coaching and group offer, and a public self-referral route.",
+      "limitations": "The sources do not establish current waiting times, accessibility adjustments, capacity or whether every programme is open at the time of enquiry."
+    },
+    {
+      "id": "discovery-be788f31e5c30fcc62fc",
+      "status": "proposed",
+      "firstSeen": "2026-12-19",
+      "sourceCheckedOn": "2026-12-19",
+      "resource": {
+        "name": "Kensington and Chelsea Community Learning Disability Team",
+        "directoryId": "kensington-chelsea",
+        "category": "Disability and neurodiversity",
+        "description": "Specialist advice and support for adults with a learning disability and their carers, covering health, independence, skills, activities and access to local health and social services.",
+        "who": "People aged 18 or over, or moving from children's to adult services, who have a learning disability and a GP in Kensington and Chelsea.",
+        "access": "For a health-related concern connected with a learning disability, refer yourself through the published Single Point of Access route or ask a family member, friend, GP, social worker or other professional to refer you.",
+        "check": "Contact the team to confirm whether the concern is within its remit, the current referral process and any accessibility or communication adjustments needed.",
+        "url": "https://www.rbkc.gov.uk/community-learning-disability-team-cldt-people-learning-disabilities",
+        "sourceUrl": "https://www.rbkc.gov.uk/community-learning-disability-team-cldt-people-learning-disabilities",
+        "sourceOwner": "Royal Borough of Kensington and Chelsea / Central London Community Healthcare NHS Trust",
+        "coverage": "People with a Kensington and Chelsea GP who meet the stated learning-disability and age criteria."
+      },
+      "sources": [
+        {
+          "url": "https://www.rbkc.gov.uk/community-learning-disability-team-cldt-people-learning-disabilities",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "The council page confirms the team's support, age and Kensington and Chelsea GP criteria, self- and supported-referral routes, availability and public contact route."
+        },
+        {
+          "url": "https://www.chelwest.nhs.uk/your-visit/advice-and-support/learning-disabilities/local-services/",
+          "ownerType": "nhs",
+          "retrieval": "page",
+          "note": "The NHS page confirms that community learning disability teams provide specialist support to people with learning disabilities and carers and identifies the Kensington and Chelsea local team."
+        }
+      ],
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "sourceUrl",
+        "sourceOwner",
+        "coverage"
+      ],
+      "evidence": "Current council and NHS pages establish a local multidisciplinary learning-disability service, its specialist support, Kensington and Chelsea coverage and the public route for self- or supported referral.",
+      "limitations": "The sources do not establish waiting times, acceptance of every referral, costs for any later social-care support or the adjustments available in each setting."
     }
   ]
 }
