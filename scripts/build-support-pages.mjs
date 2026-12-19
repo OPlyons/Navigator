@@ -133,7 +133,7 @@ function page(template,title,content,winter){
 </head><body><a class="skip-link" href="#main">Skip to content</a>
 ${winter?header.replace(' aria-current="page"',''):header}
 <main id="main" class="support-guide">${content}</main>
-<footer class="support-footer"><a href="/">Find support</a><a href="/guides/">Practical guides</a>${winter?'<a href="/guides/pets/">Help with pets</a>':''}<a href="/#urgent">Crisis help</a><button type="button" id="print-page">Print this page</button></footer>
+<footer class="support-footer"><span class="navigator-credit"><!-- project credit --></span><a href="/">Find support</a><a href="/guides/">Practical guides</a>${winter?'<a href="/guides/pets/">Help with pets</a>':''}<a href="/#urgent">Crisis help</a><button type="button" id="print-page">Print this page</button></footer>
 </body></html>`;
 }
 export async function buildSupportPages({root,out,template,directory}){

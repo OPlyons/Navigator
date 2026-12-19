@@ -3,11 +3,37 @@ import {JSDOM} from 'jsdom';
 const root=path.resolve(import.meta.dirname,'../..'),read=p=>fs.readFileSync(path.join(root,p));
 test('original directory identities and branding assets are preserved during evidenced updates',()=>{
  const hashes=JSON.parse(read('tests/fixtures/asset-sha256.json'));
- for(const [file,hash] of Object.entries(hashes))if(file!=='assets/directory.json')assert.equal(createHash('sha256').update(read('dist/'+file)).digest('hex'),hash,file);
+ const archived=['assets/CNWL_Logo.png','assets/Lived_Experience_Logo.png'];
+ for(const file of archived)assert.ok(!fs.existsSync(path.join(root,'dist',file)),file+' should stay out of the website');
+ for(const [file,hash] of Object.entries(hashes)){
+  if(file==='assets/directory.json')continue;
+  const source=archived.includes(file)?'public/':'dist/';
+  assert.equal(createHash('sha256').update(read(source+file)).digest('hex'),hash,file);
+ }
  const baseline=JSON.parse(read('tests/fixtures/directory-baseline.json')),directory=JSON.parse(read('dist/assets/directory.json'));
  assert.equal(createHash('sha256').update(JSON.stringify(directory.resources.slice(0,baseline.recordCount).map(r=>r.id))).digest('hex'),baseline.resourceIdsSha256);
  assert.deepEqual(directory,JSON.parse(read('data/directory.json')));
  assert.equal(JSON.parse(read('dist/build-info.json')).resources,directory.resources.length);
+});
+test('public pages credit independent development and route site feedback to the project',()=>{
+ const pages=fs.readdirSync(path.join(root,'dist'),{recursive:true}).filter(file=>file.endsWith('.html'));
+ assert.ok(pages.includes('index.html'));
+ for(const page of pages){
+  const {window}=new JSDOM(read('dist/'+page).toString());
+  const doc=window.document;
+  assert.equal(doc.querySelector('meta[name="author"]')?.content,'Oscar Patton-Lyons',page);
+  assert.ok(doc.body.textContent.includes('Independently developed and funded by Oscar Patton-Lyons'),page);
+  assert.ok(!doc.querySelector('meta[name="cnwl-build"]'),page);
+  if(page==='index.html'){
+   const contact=doc.querySelector('#contact a[href^="mailto:"]');
+   assert.ok(contact);
+   assert.equal(contact.getAttribute('href'),'mailto:'+contact.textContent.trim());
+   assert.ok(!doc.querySelector('#contact a[href*="@nhs." i]'));
+   assert.ok(doc.querySelector('#resource-suggestion-privacy a[href="#contact"]'));
+   assert.ok(doc.querySelector('#contact a[href="#urgent"]'));
+  }
+  window.close();
+ }
 });
 test('every area PDF is built from the current catalogue with all local listings',()=>{
  const directory=JSON.parse(read('data/directory.json')),manifest=JSON.parse(read('dist/assets/directory-pdfs.json'));
@@ -21,6 +47,7 @@ test('every area PDF is built from the current catalogue with all local listings
   assert.deepEqual([...entry.ids].sort(),directory.resources.filter(r=>r.directoryId===area).map(r=>r.id).sort());
   assert.equal(entry.count,entry.ids.length);
   assert.equal(pdf.subarray(0,5).toString(),'%PDF-');
+  assert.ok(pdf.includes(Buffer.from('(Oscar Patton-Lyons)')),filename+' missing PDF author');
   assert.equal(createHash('sha256').update(pdf).digest('hex'),entry.sha256);
  }
 });

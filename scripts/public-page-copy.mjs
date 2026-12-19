@@ -1,3 +1,13 @@
+// Shared attribution for the website and downloadable directories.
+export const projectAuthor = 'Oscar Patton-Lyons';
+export const projectCredit = 'Independently developed and funded by ' + projectAuthor;
+
+export function creditPage(html) {
+  if (!html.includes('<!-- project credit -->')) throw Error('Missing Navigator credit');
+  return html.replace('<head>', '<head><meta name="author" content="' + projectAuthor + '">')
+    .replaceAll('<!-- project credit -->', projectCredit);
+}
+
 // Update the shared public pages before the guide and directory markup is emitted.
 export function editPublicPageCopy(template) {
   return template

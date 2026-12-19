@@ -2,7 +2,9 @@
 
 Public site: https://navigator.lxportal.space/
 
-A standalone community support directory from the CNWL Peer and Lived Experience Workforce. It includes area maps, support and audience filters, ordinary search, optional AI interpretation, provider contact routes and printable directories. It does not make referrals or confirm eligibility or available places.
+Oscar Patton-Lyons developed Community Navigator independently in his own time and pays its running costs. CNWL did not commission or fund the project. Listings identify the organisations providing individual services.
+
+The directory includes area maps, support and audience filters, ordinary search, optional AI interpretation, provider contact routes and printable directories. It does not make referrals or confirm eligibility or available places.
 
 ## One directory to maintain
 
@@ -12,7 +14,7 @@ A standalone community support directory from the CNWL Peer and Lived Experience
 
 ## Development and deployment
 
-Use Node 24. Run `npm ci`, `npm run build`, `npm run check`, and `npm test`. GitHub Actions runs Playwright and axe for desktop and phone. Cloudflare Pages project `cnwl-community-navigator` builds main with `npm run build && npm run check`, output `dist`. Preview branch deployments are disabled so review records are not deployed.
+Use Node 24. Run `npm ci`, `npm run build`, `npm run check`, and `npm test`. GitHub Actions runs Playwright and axe for desktop and phone. The Cloudflare Pages project (technical identifier `cnwl-community-navigator`) builds main with `npm run build && npm run check`, output `dist`. Preview branch deployments are disabled so review records are not deployed.
 
 The Pages `/api/navigate` function uses the existing `NAVIGATOR_API` service binding to Worker `discharge-community-navigator`. Its source now lives in this repository under `navigator/`. The legacy internal Worker name is retained to avoid breaking cached discharge pages. Worker updates use `npm run deploy:api`; ordinary directory updates only require the Pages build. No browser API key is needed.
 

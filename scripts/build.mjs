@@ -1,4 +1,5 @@
 import {createHash} from 'node:crypto';
+import {creditPage} from './public-page-copy.mjs';
 import {buildSupportPages} from './build-support-pages.mjs';
 import {calendarNavigation,buildWhatsOn} from './build-whats-on.mjs';
 import fs from 'node:fs/promises';
@@ -16,7 +17,10 @@ const directory=JSON.parse(await read('data/directory.json'));
 let commit=process.env.CF_PAGES_COMMIT_SHA||process.env.GITHUB_SHA||'local';
 if(commit==='local'){try{commit=execFileSync('git',['rev-parse','--verify','HEAD'],{cwd:root,stdio:['ignore','pipe','ignore']}).toString().trim();}catch{}}
 const release='community-navigator@'+commit;
-await fs.rm(out,{recursive:true,force:true});await fs.cp(path.join(root,'public'),out,{recursive:true});
+await fs.rm(out,{recursive:true,force:true});
+// Keep the original artwork in the repository without publishing Trust branding.
+const legacyLogos=new Set(['CNWL_Logo.png','Lived_Experience_Logo.png']);
+await fs.cp(path.join(root,'public'),out,{recursive:true,filter:src=>!legacyLogos.has(path.basename(src))});
 await fs.copyFile(path.join(root,'data/directory.json'),path.join(out,'assets/directory.json'));
 const pdfManifest=await buildDirectoryPdfs({root,out,directory});
 const moduleSource=async p=>(await read(p)).replace(/^import .*?;\n/gm,'').replace(/\bexport /g,'');
@@ -75,7 +79,7 @@ for(const route of ['whats-on','guides','neurodiversity','christmas','guides/pet
  const file=path.join(out,route,'index.html');
  let html=await fs.readFile(file,'utf8');
  for(const [url,versioned] of versions)html=html.replaceAll('"'+url+'"','"'+versioned+'"');
- await fs.writeFile(file,html);
+ await fs.writeFile(file,creditPage(html));
 }
 
 const homeStart=await read('site/home-start.html');
@@ -87,7 +91,7 @@ template=template.replace(/(<style\b[^>]*>)([\s\S]*?)(<\/style>)/g,
  (_match,open,css,close)=>open+'@layer original {\n'+css+'\n}'+close);
 const design=await read('site/community-design.css');
 template=template.replace('</head>',()=>'<style id="community-design">'+design+'</style></head>');
-await fs.writeFile(path.join(out,'index.html'),template);
+await fs.writeFile(path.join(out,'index.html'),creditPage(template));
 await fs.writeFile(path.join(out,'_routes.json'),JSON.stringify({version:1,include:['/api/*'],exclude:[]}));
 await fs.writeFile(path.join(out,'build-info.json'),JSON.stringify({release,commit,resources:directory.resources.length}));
 console.log(JSON.stringify({release,resources:directory.resources.length,output:'dist'}));
