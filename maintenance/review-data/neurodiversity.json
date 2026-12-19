@@ -3802,12 +3802,25 @@
         "https://eachcounselling.org.uk/"
       ],
       "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
+      "nextEligibleCheck": "2026-12-20",
       "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastAttempt": "2026-12-19",
+      "lastOutcome": "unable_to_verify",
+      "evidence": "The provider homepage was readable only through current official indexing and did not identify the named employment offer. The direct page was blocked by a verification screen. Retain the listing and retry; no closure is inferred.",
+      "attempts": [
+        {
+          "day": "2026-12-19",
+          "outcome": "unable_to_verify",
+          "sourceUrls": [
+            "https://eachcounselling.org.uk/"
+          ],
+          "evidence": "The provider homepage was readable only through current official indexing and did not identify the named employment offer. The direct page was blocked by a verification screen. Retain the listing and retry; no closure is inferred.",
+          "nextRetry": "2026-12-20"
+        }
+      ],
+      "nextRetry": "2026-12-20",
+      "retryCount": 0,
+      "consecutiveFailures": 1
     },
     "DrjBVCLX": {
       "title": "22 Things a Woman with Asperger’s Syndrome Wants Her Partner to Know",
@@ -4170,13 +4183,22 @@
       "sourceUrls": [
         "https://www.disabilityrightsuk.org/resources/adjustments-disabled-students-and-apprentices"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-19",
+      "nextEligibleCheck": "2027-01-09",
+      "dueOn": "2027-01-16",
+      "lastAttempt": "2026-12-19",
+      "lastOutcome": "source_confirmed",
+      "evidence": "The current Disability Rights UK page remains a detailed guide to reasonable adjustments for disabled students, trainees and apprentices, including study, training and assessment arrangements.",
+      "attempts": [
+        {
+          "day": "2026-12-19",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://www.disabilityrightsuk.org/resources/adjustments-disabled-students-and-apprentices"
+          ],
+          "evidence": "The current Disability Rights UK page remains a detailed guide to reasonable adjustments for disabled students, trainees and apprentices, including study, training and assessment arrangements."
+        }
+      ]
     },
     "FtIGmetY": {
       "title": "Galop",
@@ -7870,13 +7892,22 @@
       "sourceUrls": [
         "https://talkingtherapies.cnwl.nhs.uk/harrow"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-19",
+      "nextEligibleCheck": "2027-01-09",
+      "dueOn": "2027-01-16",
+      "lastAttempt": "2026-12-19",
+      "lastOutcome": "source_confirmed",
+      "evidence": "The current CNWL page confirms Harrow NHS Talking Therapies for anxiety and depression, the Harrow eligibility route and self-referral or professional referral options. The displayed service destination remains current.",
+      "attempts": [
+        {
+          "day": "2026-12-19",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://talkingtherapies.cnwl.nhs.uk/harrow"
+          ],
+          "evidence": "The current CNWL page confirms Harrow NHS Talking Therapies for anxiety and depression, the Harrow eligibility route and self-referral or professional referral options. The displayed service destination remains current."
+        }
+      ]
     },
     "eLCyLGuf": {
       "title": "Full ADHD and ADHD and You",
@@ -10281,12 +10312,12 @@
     "asOf": "2026-12-19",
     "total": 293,
     "sourceChecksOverdue": 0,
-    "eligibleRemaining": 56,
+    "eligibleRemaining": 53,
     "firstDueOn": "2026-12-22",
-    "remainingDueByFirstDeadline": 61,
-    "remainingCapacityByFirstDeadline": 63,
+    "remainingDueByFirstDeadline": 59,
+    "remainingCapacityByFirstDeadline": 60,
     "minimumShortfallByFirstDeadline": 0,
     "capacitySufficient": true,
-    "note": "A supplementary review on 18 December matched 160 named resources to their linked content. It is separate from the 81 routine attempts since 15 December. 61 remain due by 22 December, including five unresolved retries. Additional failures can still affect coverage. Harrow Talking Therapies GP eligibility remains unconfirmed."
+    "note": "A supplementary review on 18 December matched 160 named resources to their linked content. It is separate from the 84 routine attempts since 15 December. 59 remain due by 22 December, including six unresolved retries. Additional failures can still affect coverage. The named EACH employment offer remains unconfirmed."
   }
 }

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "day": "2026-12-19",
-  "catalogueCount": 1047,
+  "catalogueCount": 1055,
   "results": [
     {
       "id": "camden-board-game-club",
@@ -669,6 +669,225 @@
       "findings": [],
       "kind": "regular",
       "fingerprint": "7a1f5c43a4981c7c989a18601847c8bd654a3d8396d8a8eb4d75f780d1580919"
+    },
+    {
+      "id": "harrow-cycle-hub",
+      "status": "no_change_found",
+      "summary": "Current indexed provider content confirms Harrow Cycle Hub’s learn-to-ride courses for teenagers and adults, free led rides, bike hire, and its Kenton Recreation Ground base. The provider page was not directly readable, so this is a limited indexed check.",
+      "checkedFields": [
+        "name",
+        "description",
+        "access",
+        "check",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.harrowcyclehub.org/",
+          "ownerType": "provider",
+          "retrieval": "official_indexed",
+          "note": "Current official indexed content described the courses, free led rides, bike hire and Kenton Recreation Ground location; the page could not be opened directly."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "edf78f5de13845852eea2a40e1f6271fa5e497867754189d81447ee71ae5b83f"
+    },
+    {
+      "id": "harrow-green-gym",
+      "status": "no_change_found",
+      "summary": "TCV’s readable Green Gym pages confirm Harrow Green Gym, its conservation-volunteering purpose, its current provider route and the listed telephone number.",
+      "checkedFields": [
+        "name",
+        "description",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www2.tcv.org.uk/cgi-bin/greengym/green_gyms?r=5",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "TCV’s London list names Harrow Green Gym and gives the current telephone number and TCV website route."
+        },
+        {
+          "url": "https://www.tcv.org.uk/greengym/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "TCV describes Green Gyms as free outdoor volunteering sessions involving gardening and conservation work."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "0bc9ec2f238c15dcb113411dc4cdec209a46312171cb3cab55fe97f3839a7420"
+    },
+    {
+      "id": "harrow-kol-chai-community",
+      "status": "no_change_found",
+      "summary": "Kol Chai’s current website confirms the Hatch End Reform Jewish community, its social and learning groups, visitor invitation, special subscription arrangements and listed telephone number.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.kolchai.org/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The provider describes its inclusive, multi-generational Jewish community, current activities, visiting invitation and special subscription rates."
+        },
+        {
+          "url": "https://www.kolchai.org/contact/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The provider contact page confirms the listed telephone number and Hatch End address."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "38b80feb8f719c599127d7f52a5aba665045761370f376b21b598f83c637db77"
+    },
+    {
+      "id": "harrow-parkrun",
+      "status": "unable_to_verify",
+      "summary": "The official parkrun event page could not be read. A Harrow Council guide confirms the name, free Saturday activity and official URL, but it does not provide enough current primary detail to complete the listing review.",
+      "checkedFields": [
+        "name",
+        "check",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.harrow.gov.uk/stayactive#page=10",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "The council guide lists Harrow parkrun as free, on Saturdays at Harrow Recreation Ground, and links to the current official event URL."
+        },
+        {
+          "url": "https://www.parkrun.org.uk/harrow/",
+          "ownerType": "provider",
+          "retrieval": "failed",
+          "note": "The official event page could not be read by the research tool during this check."
+        }
+      ],
+      "findings": [],
+      "failureReason": "The provider page was inaccessible and the readable council guide did not verify the full current description or access details.",
+      "kind": "regular",
+      "fingerprint": "50e2345eed1d2fc746267663e0ddb3e45b2092fc4dbcc8766010e0b8523f2c7d"
+    },
+    {
+      "id": "harrow-wheels-for-all",
+      "status": "no_change_found",
+      "summary": "Current indexed provider content confirms the Wheels for All offer at Kenton Recreation Ground, adapted cycles, supported sessions and the listed session price. The provider page was not directly readable, so this is a limited indexed check.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.harrowcyclehub.org/",
+          "ownerType": "provider",
+          "retrieval": "official_indexed",
+          "note": "Current official indexed content describes adapted trikes and hand cycles, supported Tuesday and Saturday sessions at Kenton Recreation Ground, booking and the £7.50 price; the page could not be opened directly."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "7cee578f33b5839ffd2ad49c932c2611bd2cf1c49c03a72735bd9a15c81490d9"
+    },
+    {
+      "id": "hillingdon-athletic-club-adults",
+      "status": "no_change_found",
+      "summary": "Current indexed club content confirms adult running and athletics in Ruislip and Uxbridge, the free four-week coaching trial and possible stadium entry fees. The page was not directly readable, so this is a limited indexed check.",
+      "checkedFields": [
+        "name",
+        "description",
+        "access",
+        "check",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://hillingdonac.co.uk/hillingdon-athletic-club-adults-information/",
+          "ownerType": "provider",
+          "retrieval": "official_indexed",
+          "note": "Current official indexed content confirms the adult offer, Ruislip and Uxbridge locations, four-week free trial, membership route and stadium entry fees; the page could not be opened directly."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "637a65ba92e233014ff24965c96e07eba60a8a590ca2c6fbe4615c8fef6ec26f"
+    },
+    {
+      "id": "hillingdon-mind-carers",
+      "status": "no_change_found",
+      "summary": "Mind in Hillingdon’s current page confirms practical, emotional and psychological support for adult carers of someone with a mental health issue living in Hillingdon, including individual, group and family support by appointment.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.mindinhillingdon.org.uk/our-services/the-mental-health-carers-project/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The provider page confirms the offer, eligibility, appointment-only access, support formats and telephone number."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "f2b12e5e46524b31f97cfc2f5361114814d051d12b639aaaa26fb163a1c5c044"
+    },
+    {
+      "id": "hillingdon-mind-counselling",
+      "status": "no_change_found",
+      "summary": "Mind in Hillingdon’s current counselling pages confirm in-person and online counselling, the free route’s age, residency, GP and income criteria, self-referral, and the £40 paid assessment and weekly session fees.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.mindinhillingdon.org.uk/our-services/counselling/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The provider overview confirms in-person Uxbridge and online counselling, the two access routes and telephone number."
+        },
+        {
+          "url": "https://www.mindinhillingdon.org.uk/our-services/counselling/the-free-counselling-service/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The provider confirms age 18+, Hillingdon residency and GP registration, the low-income threshold, up to 12 sessions and self-referral."
+        },
+        {
+          "url": "https://www.mindinhillingdon.org.uk/our-services/counselling/low-cost-private-counselling/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The provider confirms age 18+, no Hillingdon residency requirement, self-referral, and £40 for both assessment and weekly sessions."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "93f3c4f3c25e609551b77e5db9cda76e4c3fe039cb8c12839ba05f69519e0aa7"
     }
   ]
 }

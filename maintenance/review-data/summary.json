@@ -1,9 +1,9 @@
 {
   "asOf": "2026-12-19",
-  "total": 1047,
-  "attempted": 1047,
-  "attemptedInLast28Days": 1047,
-  "sourceReadInLast28Days": 1046,
+  "total": 1055,
+  "attempted": 1055,
+  "attemptedInLast28Days": 1055,
+  "sourceReadInLast28Days": 1054,
   "lastRecordedRun": "2026-12-19",
   "monthlySourceChecksOverdue": [
     {
@@ -15,44 +15,7 @@
   ],
   "monthlyRoutineCapacity": 1344,
   "capacitySufficient": true,
-  "openChanges": [
-    {
-      "kind": "change",
-      "resourceId": "ealing-solace-centre",
-      "name": "The Solace Centre",
-      "area": "ealing",
-      "field": "check",
-      "currentValue": "Professional referral and induction are required; it is not a drop-in. Membership is £20 a year. Confirm the current timetable.",
-      "proposedValue": "Professional referral and induction are required; it is not a drop-in. Membership is £20 a year. Open Monday to Friday, 3–7pm, including bank holidays that fall on a weekday.",
-      "reason": "The current NHS page gives the opening timetable explicitly.",
-      "sourceUrl": "https://www.westlondon.nhs.uk/our-services/adult/mental-health-services/solace-centre",
-      "evidence": "West London NHS Trust states that the centre opens 3pm to 7pm, Monday to Friday, and remains open on bank holidays that fall on a weekday.",
-      "priority": "normal",
-      "key": "f1d90f96824988a1965160bfa2a54943372327887f9efc1073b1f0f2515ba868",
-      "status": "open",
-      "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-19",
-      "occurrences": 1
-    },
-    {
-      "kind": "change",
-      "resourceId": "ealing-talking-therapies",
-      "name": "Ealing NHS Talking Therapies",
-      "area": "ealing",
-      "field": "who",
-      "currentValue": "Adults aged 18+ in Ealing. Check the GP registration requirements when referring.",
-      "proposedValue": "Adults aged 18+ who live in Ealing or have a GP in the London Borough of Ealing.",
-      "reason": "The NHS page gives two alternative eligibility routes: living in Ealing or having an Ealing GP.",
-      "sourceUrl": "https://www.westlondon.nhs.uk/Ealing-talking-therapies",
-      "evidence": "The current NHS service page says people can use the service from age 18 if they live in Ealing or have a GP in the London Borough of Ealing.",
-      "priority": "normal",
-      "key": "5c030f1c616f094b8be3897a251a7394fee69940ff17d695fc9c85c73906b262",
-      "status": "open",
-      "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-19",
-      "occurrences": 1
-    }
-  ],
+  "openChanges": [],
   "unableToVerify": [
     {
       "kind": "verification",
@@ -105,6 +68,20 @@
       "sourceUrl": "https://www.parkrun.org.uk/canonspark/",
       "priority": "normal",
       "key": "07bd091bc9dd0deae92665a1c797ce8b63e710084f98ba618b28de57bc85d976",
+      "status": "open",
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "occurrences": 1
+    },
+    {
+      "kind": "verification",
+      "resourceId": "harrow-parkrun",
+      "name": "Harrow parkrun",
+      "area": "harrow",
+      "reason": "The provider page was inaccessible and the readable council guide did not verify the full current description or access details.",
+      "sourceUrl": "https://www.parkrun.org.uk/harrow/",
+      "priority": "normal",
+      "key": "ee1e1fc62a71f6a18c1214d3e91947eaec320462564905bf7344e91cbc0a797c",
       "status": "open",
       "firstSeen": "2026-12-19",
       "lastSeen": "2026-12-19",
@@ -4344,6 +4321,44 @@
       "lastSeen": "2026-12-19",
       "occurrences": 1,
       "closedOn": "2026-12-19"
+    },
+    {
+      "kind": "change",
+      "resourceId": "ealing-solace-centre",
+      "name": "The Solace Centre",
+      "area": "ealing",
+      "field": "check",
+      "currentValue": "Professional referral and induction are required; it is not a drop-in. Membership is £20 a year. Confirm the current timetable.",
+      "proposedValue": "Professional referral and induction are required; it is not a drop-in. Membership is £20 a year. Open Monday to Friday, 3–7pm, including bank holidays that fall on a weekday.",
+      "reason": "The current NHS page gives the opening timetable explicitly.",
+      "sourceUrl": "https://www.westlondon.nhs.uk/our-services/adult/mental-health-services/solace-centre",
+      "evidence": "West London NHS Trust states that the centre opens 3pm to 7pm, Monday to Friday, and remains open on bank holidays that fall on a weekday.",
+      "priority": "normal",
+      "key": "f1d90f96824988a1965160bfa2a54943372327887f9efc1073b1f0f2515ba868",
+      "status": "applied",
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "occurrences": 1,
+      "closedOn": "2026-12-19"
+    },
+    {
+      "kind": "change",
+      "resourceId": "ealing-talking-therapies",
+      "name": "Ealing NHS Talking Therapies",
+      "area": "ealing",
+      "field": "who",
+      "currentValue": "Adults aged 18+ in Ealing. Check the GP registration requirements when referring.",
+      "proposedValue": "Adults aged 18+ who live in Ealing or have a GP in the London Borough of Ealing.",
+      "reason": "The NHS page gives two alternative eligibility routes: living in Ealing or having an Ealing GP.",
+      "sourceUrl": "https://www.westlondon.nhs.uk/Ealing-talking-therapies",
+      "evidence": "The current NHS service page says people can use the service from age 18 if they live in Ealing or have a GP in the London Borough of Ealing.",
+      "priority": "normal",
+      "key": "5c030f1c616f094b8be3897a251a7394fee69940ff17d695fc9c85c73906b262",
+      "status": "applied",
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "occurrences": 1,
+      "closedOn": "2026-12-19"
     }
   ],
   "runsInLast7Days": [
@@ -4384,7 +4399,7 @@
     },
     {
       "day": "2026-12-19",
-      "regular": 24,
+      "regular": 32,
       "retries": 0
     }
   ]
