@@ -5931,7 +5931,7 @@
     },
     {
       "id": "discovery-60138474e2237814ccd6",
-      "status": "proposed",
+      "status": "added",
       "firstSeen": "2026-12-19",
       "sourceCheckedOn": "2026-12-19",
       "resource": {
@@ -5967,11 +5967,14 @@
         "coverage"
       ],
       "evidence": "Sense's current service page establishes accessible creative activities for people who are deafblind or have complex needs, how to explore or enquire about sessions, and delivery through selected UK venues and online activity.",
-      "limitations": "The page does not establish a single timetable, capacity, eligibility decision or accessibility arrangements for every activity. Venue and virtual-session availability should be checked with Sense."
+      "limitations": "The page does not establish a single timetable, capacity, eligibility decision or accessibility arrangements for every activity. Venue and virtual-session availability should be checked with Sense.",
+      "publishedResourceId": "wider-support-discovered-b087875e17da",
+      "publishedCommit": "87dee3cb402d7975bbb89d7574c18c37904e430e",
+      "publishedOn": "2026-12-19"
     },
     {
       "id": "discovery-e2698e7258eafe873f54",
-      "status": "proposed",
+      "status": "added",
       "firstSeen": "2026-12-19",
       "sourceCheckedOn": "2026-12-19",
       "resource": {
@@ -6013,11 +6016,14 @@
         "coverage"
       ],
       "evidence": "Two current government pages establish the post-October 2026 careers service, its England coverage, adult access route, eligible younger audience and support for work, career and learning decisions.",
-      "limitations": "The pages do not guarantee an appointment, a particular outcome or face-to-face availability at every Jobcentre. Current opening hours and eligibility should be checked on the official page."
+      "limitations": "The pages do not guarantee an appointment, a particular outcome or face-to-face availability at every Jobcentre. Current opening hours and eligibility should be checked on the official page.",
+      "publishedResourceId": "wider-support-discovered-05c62f5becd4",
+      "publishedCommit": "87dee3cb402d7975bbb89d7574c18c37904e430e",
+      "publishedOn": "2026-12-19"
     },
     {
       "id": "discovery-45aa33d073b33bfeb555",
-      "status": "proposed",
+      "status": "added",
       "firstSeen": "2026-12-19",
       "sourceCheckedOn": "2026-12-19",
       "resource": {
@@ -6059,11 +6065,14 @@
         "coverage"
       ],
       "evidence": "Two current council pages establish the free healthy-lifestyle service, its adult audience, two-borough coverage, coaching and group offer, and a public self-referral route.",
-      "limitations": "The sources do not establish current waiting times, accessibility adjustments, capacity or whether every programme is open at the time of enquiry."
+      "limitations": "The sources do not establish current waiting times, accessibility adjustments, capacity or whether every programme is open at the time of enquiry.",
+      "publishedResourceId": "kensington-chelsea-discovered-de9897487e3e",
+      "publishedCommit": "87dee3cb402d7975bbb89d7574c18c37904e430e",
+      "publishedOn": "2026-12-19"
     },
     {
       "id": "discovery-be788f31e5c30fcc62fc",
-      "status": "proposed",
+      "status": "added",
       "firstSeen": "2026-12-19",
       "sourceCheckedOn": "2026-12-19",
       "resource": {
@@ -6105,7 +6114,10 @@
         "coverage"
       ],
       "evidence": "Current council and NHS pages establish a local multidisciplinary learning-disability service, its specialist support, Kensington and Chelsea coverage and the public route for self- or supported referral.",
-      "limitations": "The sources do not establish waiting times, acceptance of every referral, costs for any later social-care support or the adjustments available in each setting."
+      "limitations": "The sources do not establish waiting times, acceptance of every referral, costs for any later social-care support or the adjustments available in each setting.",
+      "publishedResourceId": "kensington-chelsea-discovered-2e91b0853f81",
+      "publishedCommit": "87dee3cb402d7975bbb89d7574c18c37904e430e",
+      "publishedOn": "2026-12-19"
     }
   ]
 }

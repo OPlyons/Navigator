@@ -1,7 +1,7 @@
 # New resource suggestions
 
 Last saved search: 2026-12-19. 144 of 300 area/category combinations attempted.
-31 resources await publication. Search coverage is limited, not exhaustive.
+27 resources await publication. Search coverage is limited, not exhaustive.
 
 Candidates are public-source research only. They have not been added to the public directory. Eligible additions publish automatically after the normal quality checks; uncertain cases remain flagged. Existing listing reviews have their own progress and limits.
 
@@ -372,59 +372,4 @@ Category: Culture, identity and belonging
 - Evidence: Westminster Council's current page establishes an open community venue with a clear address, hours and drop-in route, plus regular creative, cultural and social activities intended to connect local residents.
 - Limitations: The current page does not state that every activity is free or publish complete booking, age and accessibility details for each session. People should check the latest programme before attending.
 - Source: <https://www.westminster.gov.uk/leisure-libraries-and-community/community-hubs/lilestone-street-community-hub> — The current council page describes the Church Street location, regular public opening hours, drop-in access, community café, free creative sessions, social groups, cultural events, family activity and current contact route.
-
-## Sense inclusive arts for disabled people — wider-support
-Candidate: discovery-60138474e2237814ccd6. Source checked: 2026-12-19.
-Category: Arts and creativity
-- What it offers: Inclusive art, music and dance activities designed to help disabled people with complex needs create, connect with others and explore accessible creative practice.
-- Who: People who are deafblind or have complex needs; families are also welcome to join sessions.
-- Access: Use the provider page to explore art, music and dance options, find a virtual session or contact the Sense team about a suitable activity and venue.
-- Costs/checks: Most activities are described as free with an optional donation. Ask about current sessions, suitability and accessibility before joining.
-- Coverage: Virtual sessions and selected accessible venues across the UK, including Barnet in London.
-- Website: <https://www.sense.org.uk/our-services/activities-for-disabled-people/art-for-disabled-people/>
-- Evidence: Sense's current service page establishes accessible creative activities for people who are deafblind or have complex needs, how to explore or enquire about sessions, and delivery through selected UK venues and online activity.
-- Limitations: The page does not establish a single timetable, capacity, eligibility decision or accessibility arrangements for every activity. Venue and virtual-session availability should be checked with Sense.
-- Source: <https://www.sense.org.uk/our-services/activities-for-disabled-people/art-for-disabled-people/> — The current provider page confirms the audience, inclusive art, music and dance offer, family participation, most activities being free with an optional donation, nine UK venues and a route to virtual sessions.
-
-## DWP Careers Service — careers advice in England — wider-support
-Candidate: discovery-e2698e7258eafe873f54. Source checked: 2026-12-19.
-Category: Learning, work and volunteering
-- What it offers: Free careers information, advice and guidance to help with finding work, changing career, progressing in work, choosing learning or building job-search skills.
-- Who: Adults aged 18 or over living in England; some young people under 18 who are not in education or training may also be eligible.
-- Access: Use the official help page to contact a DWP careers adviser or follow its link to the Jobs and Careers Service for digital careers and job-search tools.
-- Costs/checks: The service changed in October 2026. Use the current official page for contact hours, eligibility and the available support before relying on older National Careers Service information.
-- Coverage: England.
-- Website: <https://nationalcareers.service.gov.uk/help-and-support>
-- Evidence: Two current government pages establish the post-October 2026 careers service, its England coverage, adult access route, eligible younger audience and support for work, career and learning decisions.
-- Limitations: The pages do not guarantee an appointment, a particular outcome or face-to-face availability at every Jobcentre. Current opening hours and eligibility should be checked on the official page.
-- Source: <https://nationalcareers.service.gov.uk/help-and-support> — The current government service page confirms DWP careers-adviser access for adults aged 18 or over in England, possible access for eligible younger people and a link to the Jobs and Careers Service.
-- Source: <https://nationalcareers.service.gov.uk/service-is-changing> — The official transition page confirms the October 2026 move to DWP careers advisers, continuing digital tools and the types of work and career help available.
-
-## One You Kensington and Chelsea — healthy lifestyle coaching — kensington-chelsea
-Candidate: discovery-45aa33d073b33bfeb555. Source checked: 2026-12-19.
-Category: Physical health and care
-- What it offers: Free health coaching and group support to help adults make practical changes around eating, movement, weight, smoking, alcohol use and mental wellbeing.
-- Who: Adults living in Kensington and Chelsea or Westminster, including people living with a long-term health condition or wanting to reduce future health risks.
-- Access: Refer yourself using the online form linked from the council page, or ask a GP or other professional to refer you.
-- Costs/checks: The council describes a free 12-week one-to-one coaching offer alongside weight-management and physical-activity programmes. Check current programme availability and suitability before signing up.
-- Coverage: Residents of Kensington and Chelsea and Westminster.
-- Website: <https://www.rbkc.gov.uk/kb5/rbkc/fis/service.page?id=iwp-UXpggTA>
-- Evidence: Two current council pages establish the free healthy-lifestyle service, its adult audience, two-borough coverage, coaching and group offer, and a public self-referral route.
-- Limitations: The sources do not establish current waiting times, accessibility adjustments, capacity or whether every programme is open at the time of enquiry.
-- Source: <https://www.rbkc.gov.uk/kb5/rbkc/fis/service.page?id=iwp-UXpggTA> — Kensington and Chelsea's current directory confirms a free adult service for people living in the area, personal coaching, group sessions, the health topics covered and a public sign-up route.
-- Source: <https://www.westminster.gov.uk/health-and-social-care/find-mental-health-support-and-resources-our-wellbeing-hub/one-you-westminster-and-kensington-chelsea> — Westminster Council independently confirms shared borough coverage, free 12-week coaching, weight-management and activity programmes, long-term-condition support and self- or professional referral.
-
-## Kensington and Chelsea Community Learning Disability Team — kensington-chelsea
-Candidate: discovery-be788f31e5c30fcc62fc. Source checked: 2026-12-19.
-Category: Disability and neurodiversity
-- What it offers: Specialist advice and support for adults with a learning disability and their carers, covering health, independence, skills, activities and access to local health and social services.
-- Who: People aged 18 or over, or moving from children's to adult services, who have a learning disability and a GP in Kensington and Chelsea.
-- Access: For a health-related concern connected with a learning disability, refer yourself through the published Single Point of Access route or ask a family member, friend, GP, social worker or other professional to refer you.
-- Costs/checks: Contact the team to confirm whether the concern is within its remit, the current referral process and any accessibility or communication adjustments needed.
-- Coverage: People with a Kensington and Chelsea GP who meet the stated learning-disability and age criteria.
-- Website: <https://www.rbkc.gov.uk/community-learning-disability-team-cldt-people-learning-disabilities>
-- Evidence: Current council and NHS pages establish a local multidisciplinary learning-disability service, its specialist support, Kensington and Chelsea coverage and the public route for self- or supported referral.
-- Limitations: The sources do not establish waiting times, acceptance of every referral, costs for any later social-care support or the adjustments available in each setting.
-- Source: <https://www.rbkc.gov.uk/community-learning-disability-team-cldt-people-learning-disabilities> — The council page confirms the team's support, age and Kensington and Chelsea GP criteria, self- and supported-referral routes, availability and public contact route.
-- Source: <https://www.chelwest.nhs.uk/your-visit/advice-and-support/learning-disabilities/local-services/> — The NHS page confirms that community learning disability teams provide specialist support to people with learning disabilities and carers and identifies the Kensington and Chelsea local team.
 
