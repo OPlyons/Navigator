@@ -31,11 +31,12 @@ export function indexResource(r){
 }
 // Short, explicit queries can otherwise confuse pet food with household food
 // or vet bills with debt. Leave mixed requests to the usual needs search.
+export const petLabels={all:'Pet support',food:'Pet food',vet:'Vet bills and care',loss:'Pet loss'};
 export function petTopic(raw){
  const q=fold(raw);
  if(/^(?:help (?:with|for) |support for )?(?:my )?(?:pets?|pet support|pet care|pet help|pet services)$/.test(q))return 'all';
- if(/^(?:help with )?(?:pet|dog|cat) food(?: banks?)?$/.test(q))return 'food';
- if(/^(?:help with )?(?:vets?|vet bills?|veterinary care)$/.test(q))return 'vet';
+ if(/^(?:help with )?(?:my )?(?:pet|dog|cat) food(?: banks?)?$/.test(q))return 'food';
+ if(/^(?:help with )?(?:my )?(?:vets?|vet bills?|veterinary care)$/.test(q))return 'vet';
  if(/^(?:pet|dog|cat) (?:loss|bereavement)$/.test(q))return 'loss';
  return '';
 }
@@ -57,7 +58,7 @@ export function searchDirectory(catalog,intent,choices={},raw=''){
   // This provider name would otherwise match unrelated London friendship groups.
   if(query==='london friend'&&r.sourceOwner!=='London Friend')continue;
   if(pet){
-   if(r.petSupport&&(pet==='all'||r.petSupport===pet))matches.push({id:r.id,score:0,matchedNeeds:[],keywordHits:['pets'],audienceHits:[],matchedPreferences:[]});
+   if(r.petSupport&&(pet==='all'||r.petSupport===pet))matches.push({id:r.id,score:0,matchedNeeds:[],keywordHits:[petLabels[pet].toLowerCase()],audienceHits:[],matchedPreferences:[]});
    continue;
   }
   const x=r.navigatorIndex||indexResource(r);

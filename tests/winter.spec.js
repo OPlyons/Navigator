@@ -71,4 +71,11 @@ test('pet support is available from the guides, directory and search',async({pag
  await page.locator('#service-search').fill('pet food');
  await page.locator('#navigator-submit').click();
  await expect(page.locator('#navigator-results')).toContainText('Blue Cross');
+ await expect(page.locator('#navigator-missing')).toBeHidden();
+ await page.goto('/');await page.reload();
+ await page.locator('#service-search').fill('help with my vet bills');
+ await page.locator('#navigator-submit').click();
+ await expect(page.locator('#navigator-result-summary')).toContainText('vet bills and care');
+ await expect(page.locator('#navigator-results')).toContainText('PDSA');
+ await expect(page.locator('#navigator-missing')).toBeHidden();
 });

@@ -19,7 +19,7 @@ await fs.rm(out,{recursive:true,force:true});await fs.cp(path.join(root,'public'
 await fs.copyFile(path.join(root,'data/directory.json'),path.join(out,'assets/directory.json'));
 const pdfManifest=await buildDirectoryPdfs({root,out,directory});
 const moduleSource=async p=>(await read(p)).replace(/^import .*?;\n/gm,'').replace(/\bexport /g,'');
-const core='window.CNWLNavigatorCore=(()=>{\n'+await moduleSource('navigator/shared.mjs')+'\n'+await moduleSource('navigator/retrieve.mjs')+'\nreturn {RELEASE,AREAS,NEEDS,AUDIENCES,PREFERENCES,PRACTICAL_NEEDS,practicalNeeds,practicalResourceNeeds,serviceNotice,unresolvedSourceNotice,fold,petTopic,sensitiveInput,urgentSafetyInput,localIntent,normaliseIntent,indexResource,searchDirectory};\n})();';
+const core='window.CNWLNavigatorCore=(()=>{\n'+await moduleSource('navigator/shared.mjs')+'\n'+await moduleSource('navigator/retrieve.mjs')+'\nreturn {RELEASE,AREAS,NEEDS,AUDIENCES,PREFERENCES,PRACTICAL_NEEDS,practicalNeeds,practicalResourceNeeds,serviceNotice,unresolvedSourceNotice,fold,petTopic,petLabels,sensitiveInput,urgentSafetyInput,localIntent,normaliseIntent,indexResource,searchDirectory};\n})();';
 let template=calendarNavigation(await read('site/template.html'));
 const activityUntil=await buildWhatsOn({root,out,template,directory});
 await buildNeurodiversity({root,out,template});
