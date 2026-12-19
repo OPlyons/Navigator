@@ -8,7 +8,7 @@ test('Practical guides opens the whole collection and its two interactive wizard
  const guides=page.getByRole('main');
  await expect(guides.getByRole('link')).toHaveText([
   'Benefits advice','Open a bank account','Get ID','Free legal advice',
-  'Get ready for work','Find a course','Recently left hospital?','Support wizard'
+  'Get ready for work','Find a course','Recently left hospital?','Help with pets','Support wizard'
  ]);
  const audit=await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21a','wcag21aa','best-practice']).analyze();
  expect(audit.violations).toEqual([]);
