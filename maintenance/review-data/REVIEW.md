@@ -1,7 +1,7 @@
 # Directory review queue
 
-Updated: 2026-12-19. 1055 of 1055 listings attempted in the last 28 days.
-1054 listings had provider or official source content read in that period.
+Updated: 2026-12-19. 1059 of 1059 listings attempted in the last 28 days.
+1058 listings had provider or official source content read in that period.
 Last recorded run: 2026-12-19.
 1 listings are overdue for a source check. Routine capacity: 1344 per 28 days.
 
@@ -9,7 +9,24 @@ Automated source checks do not confirm availability. Evidence-backed factual upd
 
 ## Findings
 
-No suggested corrections awaiting review.
+### Hounslow Wellbeing Network — hounslow
+Field: **phone**
+- Current: 
+- Suggested: 07466 736718
+- Why: The current NHS Trust service page publishes this general telephone number for the Hounslow Wellbeing Network.
+- Evidence summary: The NHS Trust page's contact section lists the named network, its service email and the telephone number 07466 736718.
+- Source: <https://www.westlondon.nhs.uk/our-services/adult/mental-health-services/hounslow>
+- First found: 2026-12-19; last seen: 2026-12-19.
+
+### Mind in Hillingdon: recovery and wellbeing — hillingdon
+Field: **who**
+- Current: Hillingdon residents aged 18 and over who want support with their mental health and recovery.
+- Suggested: Hillingdon residents aged 18 or over who are motivated and well enough to engage with the service and work towards recovery-focused goals.
+- Why: The provider states all of these eligibility conditions explicitly, while the current wording omits the engagement and recovery-goal conditions.
+- Evidence summary: The provider's eligibility section says the person must live in Hillingdon, be aged 18 or over, be motivated and well enough to engage, and work towards recovery-focused goals.
+- Source: <https://www.mindinhillingdon.org.uk/our-services/adult-mental-health-recovery-and-wellbeing-service/>
+- First found: 2026-12-19; last seen: 2026-12-19.
+
 
 ## Could not verify
 
@@ -18,3 +35,4 @@ No suggested corrections awaiting review.
 - **Ealing Community Advice Programme — free legal advice** (ealing): The current programme detail route does not expose the named programme information needed to verify the listing beyond its name. [Source](<https://www.wlec.net/>). Last attempt: 2026-12-19.
 - **Canons Park parkrun** (harrow): The current official page was inaccessible and no readable authoritative page within the source limit confirmed the named event details. No closure is inferred. [Source](<https://www.parkrun.org.uk/canonspark/>). Last attempt: 2026-12-19.
 - **Harrow parkrun** (harrow): The provider page was inaccessible and the readable council guide did not verify the full current description or access details. [Source](<https://www.parkrun.org.uk/harrow/>). Last attempt: 2026-12-19.
+- **Stockley Country parkrun** (hillingdon): The official event page was inaccessible and current official searches produced no readable event-specific evidence. Retain the listing and retry without changing its public check date. [Source](<https://www.parkrun.org.uk/stockleycountry/>). Last attempt: 2026-12-19.

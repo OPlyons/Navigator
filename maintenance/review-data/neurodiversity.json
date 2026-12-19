@@ -4129,13 +4129,22 @@
       "sourceUrls": [
         "https://www.youtube.com/user/neurowonderful"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-19",
+      "nextEligibleCheck": "2027-01-09",
+      "dueOn": "2027-01-16",
+      "lastAttempt": "2026-12-19",
+      "lastOutcome": "source_confirmed",
+      "evidence": "Current official YouTube indexing confirms the @neurowonderful channel and its Ask an Autistic series. The displayed channel remains the current route. The channel page exposed little readable text, so this is a limited official-index check rather than a full content review.",
+      "attempts": [
+        {
+          "day": "2026-12-19",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://www.youtube.com/user/neurowonderful"
+          ],
+          "evidence": "Current official YouTube indexing confirms the @neurowonderful channel and its Ask an Autistic series. The displayed channel remains the current route. The channel page exposed little readable text, so this is a limited official-index check rather than a full content review."
+        }
+      ]
     },
     "FPXZJTSx": {
       "title": "Looking After Your Autistic Self",
@@ -8117,15 +8126,26 @@
         }
       ],
       "sourceUrls": [
-        "https://jointlyapp.com/#about-section"
+        "https://jointlyapp.com/#about-section",
+        "https://www.carersuk.org/help-and-advice/technology-and-equipment/jointly-app-for-carers"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-19",
+      "nextEligibleCheck": "2027-01-09",
+      "dueOn": "2027-01-16",
+      "lastAttempt": "2026-12-19",
+      "lastOutcome": "source_confirmed",
+      "evidence": "The displayed Jointly destination loaded only its current application shell. A readable current Carers UK page confirms Jointly as its mobile and online care-coordination tool, the circle-of-care model and the jointlyapp.com route. The page states a one-off purchase price; the collection makes no cost claim.",
+      "attempts": [
+        {
+          "day": "2026-12-19",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://jointlyapp.com/#about-section",
+            "https://www.carersuk.org/help-and-advice/technology-and-equipment/jointly-app-for-carers"
+          ],
+          "evidence": "The displayed Jointly destination loaded only its current application shell. A readable current Carers UK page confirms Jointly as its mobile and online care-coordination tool, the circle-of-care model and the jointlyapp.com route. The page states a one-off purchase price; the collection makes no cost claim."
+        }
+      ]
     },
     "g1U6v9Bi": {
       "title": "Find your MP",
@@ -8203,15 +8223,26 @@
         }
       ],
       "sourceUrls": [
-        "https://habitica.com/static/home"
+        "https://habitica.com/static/home",
+        "https://habitica.com/"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-19",
+      "nextEligibleCheck": "2027-01-09",
+      "dueOn": "2027-01-16",
+      "lastAttempt": "2026-12-19",
+      "lastOutcome": "source_confirmed",
+      "evidence": "Current official Habitica indexing confirms the named free habit-building and productivity app, with habits, daily goals and to-do lists presented through game features. The displayed destination remains current, although its directly rendered page contained no readable text.",
+      "attempts": [
+        {
+          "day": "2026-12-19",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://habitica.com/static/home",
+            "https://habitica.com/"
+          ],
+          "evidence": "Current official Habitica indexing confirms the named free habit-building and productivity app, with habits, daily goals and to-do lists presented through game features. The displayed destination remains current, although its directly rendered page contained no readable text."
+        }
+      ]
     },
     "h9TMBMcZ": {
       "title": "Paige Layle on TikTok",
@@ -10312,12 +10343,12 @@
     "asOf": "2026-12-19",
     "total": 293,
     "sourceChecksOverdue": 0,
-    "eligibleRemaining": 53,
+    "eligibleRemaining": 50,
     "firstDueOn": "2026-12-22",
-    "remainingDueByFirstDeadline": 59,
-    "remainingCapacityByFirstDeadline": 60,
+    "remainingDueByFirstDeadline": 56,
+    "remainingCapacityByFirstDeadline": 57,
     "minimumShortfallByFirstDeadline": 0,
     "capacitySufficient": true,
-    "note": "A supplementary review on 18 December matched 160 named resources to their linked content. It is separate from the 84 routine attempts since 15 December. 59 remain due by 22 December, including six unresolved retries. Additional failures can still affect coverage. The named EACH employment offer remains unconfirmed."
+    "note": "A supplementary review on 18 December matched 160 named resources to their linked content. It is separate from the 87 routine attempts since 15 December. 56 remain due by 22 December, including six unresolved retries. Additional failures can still affect coverage. The named EACH employment offer remains unconfirmed."
   }
 }

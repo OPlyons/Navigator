@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "day": "2026-12-19",
-  "catalogueCount": 1055,
+  "catalogueCount": 1059,
   "results": [
     {
       "id": "camden-board-game-club",
@@ -888,6 +888,218 @@
       "findings": [],
       "kind": "regular",
       "fingerprint": "93f3c4f3c25e609551b77e5db9cda76e4c3fe039cb8c12839ba05f69519e0aa7"
+    },
+    {
+      "id": "hillingdon-mind-recovery",
+      "status": "changes_found",
+      "summary": "The current Mind in Hillingdon page confirms the recovery service, assessment-led activities, self-referral and third-party referral, the service phone and appointment-only visits. It states a narrower eligibility condition than the directory currently shows: residents must be aged 18 or over, motivated and well enough to engage, and working towards recovery-focused goals.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://www.mindinhillingdon.org.uk/our-services/adult-mental-health-recovery-and-wellbeing-service/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable current provider page. It lists recovery activities, eligibility, assessment, referral routes, the service phone and appointment-only hub access. Activity costs were not stated."
+        }
+      ],
+      "findings": [
+        {
+          "field": "who",
+          "currentValue": "Hillingdon residents aged 18 and over who want support with their mental health and recovery.",
+          "proposedValue": "Hillingdon residents aged 18 or over who are motivated and well enough to engage with the service and work towards recovery-focused goals.",
+          "reason": "The provider states all of these eligibility conditions explicitly, while the current wording omits the engagement and recovery-goal conditions.",
+          "sourceUrl": "https://www.mindinhillingdon.org.uk/our-services/adult-mental-health-recovery-and-wellbeing-service/",
+          "evidence": "The provider's eligibility section says the person must live in Hillingdon, be aged 18 or over, be motivated and well enough to engage, and work towards recovery-focused goals.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "966141e73f6ef60ec9e9d5a50893e0fb71d3060df848ca09c82be8374057001c"
+    },
+    {
+      "id": "hillingdon-reap-english-community",
+      "status": "no_change_found",
+      "summary": "Current official REAP indexing confirms free term-time Thursday English groups in Yiewsley, open registration, the published joining contact and separately advertised community lunches. The provider page itself was not readable in the research tool, so this was a limited indexed check; lunch cost and accessibility were not confirmed.",
+      "checkedFields": [
+        "name",
+        "description",
+        "access",
+        "check",
+        "phone",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://reap.org.uk/",
+          "ownerType": "provider",
+          "retrieval": "official_indexed",
+          "note": "Current official provider indexing confirms free English groups, term-time registration, Yiewsley location, joining contact and dated community lunches. Direct page retrieval failed, so lunch cost and accessibility remain unverified."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "8b35a9e90c639fb9e77f8e0a31e76043ede5cdc24fe2904f57aa295d0a0e23fc"
+    },
+    {
+      "id": "hillingdon-stockley-country-parkrun",
+      "status": "unable_to_verify",
+      "summary": "The named official parkrun page could not be read and current searches did not return usable official content for this specific event. A working route alone would not verify the offer, so the existing source-check date must remain unchanged.",
+      "checkedFields": [],
+      "sources": [
+        {
+          "url": "https://www.parkrun.org.uk/stockleycountry/",
+          "ownerType": "provider",
+          "retrieval": "failed",
+          "note": "The official event page was inaccessible to the research tool and no usable current official event content was indexed. No closure or service change is inferred."
+        }
+      ],
+      "findings": [],
+      "failureReason": "The official event page was inaccessible and current official searches produced no readable event-specific evidence. Retain the listing and retry without changing its public check date.",
+      "kind": "regular",
+      "fingerprint": "1f9a7ef72d228f91bbbf5030268b300164a7e68a31c0552baecc1c6ee224c9d3"
+    },
+    {
+      "id": "hounslow-discovered-723bbafdaf50",
+      "status": "changes_found",
+      "summary": "The current West London NHS Trust page confirms the Hounslow Wellbeing Network's social and community purpose, local venues, email and a service telephone number. It does not state that the offer is free or limited to adults, so those published details were not treated as verified. The missing general service phone can be added from the readable NHS page.",
+      "checkedFields": [
+        "name",
+        "description",
+        "access",
+        "phone",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://www.westlondon.nhs.uk/our-services/adult/mental-health-services/hounslow",
+          "ownerType": "nhs",
+          "retrieval": "page",
+          "note": "Readable current NHS Trust page confirming the network, Hounslow venues, published email and service telephone. It does not state a cost or an age threshold."
+        }
+      ],
+      "findings": [
+        {
+          "field": "phone",
+          "currentValue": "",
+          "proposedValue": "07466 736718",
+          "reason": "The current NHS Trust service page publishes this general telephone number for the Hounslow Wellbeing Network.",
+          "sourceUrl": "https://www.westlondon.nhs.uk/our-services/adult/mental-health-services/hounslow",
+          "evidence": "The NHS Trust page's contact section lists the named network, its service email and the telephone number 07466 736718.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "1cb625c63ee073b23673e867c4dbb9b5de5c9a5eead0dc19602f450505a59834"
+    },
+    {
+      "id": "islington-discovered-581335e8a072",
+      "status": "no_change_found",
+      "summary": "The current North London NHS page confirms Islington Better Lives, free and confidential support for people and families affected by drug or alcohol problems, its assessment and recovery support, self-referral and professional or family referral, site contacts and Islington coverage. The directory's listed phone remains a current service-site number.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://drugandalcohol.northlondonmentalhealth.nhs.uk/islington/",
+          "ownerType": "nhs",
+          "retrieval": "page",
+          "note": "Readable current NHS service page confirming the named service, free confidential support, referral routes, site contacts, service activities and Islington location."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "c1caca349a953ba2c375176d3050f815524a96439423b19234fc7677779a5e21"
+    },
+    {
+      "id": "islington-discovered-9cbdb1b4173c",
+      "status": "no_change_found",
+      "summary": "The current Islington Mind page confirms Outcome as its community-led LGBTQI+ mental health project, welcoming LGBTQI+ people from across London, with an online or in-person Tuesday offer and self-referral by form, phone or email. The detailed activity list and lunch charge were not re-confirmed from this page.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://www.islingtonmind.org.uk/our-services/outcome/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable current provider page confirming the LGBTQI+ mental health project, London-wide audience, Tuesday in-person and online offer and joining routes. It did not state the lunch charge."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "01469a3955a2693692d596ad3f9897471a693f61aef9d01e3d80d0770ffdddf6"
+    },
+    {
+      "id": "islington-hand-in-hand-peer-travel",
+      "status": "no_change_found",
+      "summary": "The current Islington Mind page confirms peer travel buddies with lived experience for appointments, activities, shopping and local walks; eligibility for Islington residents or people with an Islington GP; weekday availability; the referral form; an initial assessment for new service users; and the request for one week's notice where possible. Staff personal numbers were not copied into the directory.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://www.islingtonmind.org.uk/hand-in-hand-service/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable current provider page confirming the offer, eligibility, weekday hours, referral process, assessment and notice guidance. Personal staff contact details were deliberately not republished."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "bef3d6c5c1986ac5f075a9218d25669d5c1db58e279061a4b6f798237b93d56a"
+    },
+    {
+      "id": "islington-mind-recovery-pathway",
+      "status": "no_change_found",
+      "summary": "The current Islington Mind page confirms the Mental Health Recovery Pathway for people aged 18 or over who live in Islington or have an Islington GP, with or without a diagnosis. It confirms individual practical and emotional support, day-centre peer support, group activities and an on-page referral form.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://www.islingtonmind.org.uk/mental-health-recovery-pathway/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable current provider page confirming the named pathway, age and area eligibility, diagnosis position, support types and referral form."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "bed080088df9ee26deec18ef434257d0ed9a9e7cc4cb6abe4c3aabad412c2552"
     }
   ]
 }
