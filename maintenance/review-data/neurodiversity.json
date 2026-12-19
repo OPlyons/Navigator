@@ -3733,12 +3733,25 @@
         "https://adhdandautism.org/services/adult-services/adult-social-groups/"
       ],
       "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
+      "nextEligibleCheck": "2026-12-20",
       "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastAttempt": "2026-12-19",
+      "lastOutcome": "unable_to_verify",
+      "evidence": "The current CAAS page confirms adult social groups and registration or waiting-list routes, but it did not expose enough readable content to confirm the named women’s forum. Retain the current listing and retry; no closure is inferred.",
+      "attempts": [
+        {
+          "day": "2026-12-19",
+          "outcome": "unable_to_verify",
+          "sourceUrls": [
+            "https://adhdandautism.org/services/adult-services/adult-social-groups/"
+          ],
+          "evidence": "The current CAAS page confirms adult social groups and registration or waiting-list routes, but it did not expose enough readable content to confirm the named women’s forum. Retain the current listing and retry; no closure is inferred.",
+          "nextRetry": "2026-12-20"
+        }
+      ],
+      "nextRetry": "2026-12-20",
+      "retryCount": 0,
+      "consecutiveFailures": 1
     },
     "Co9iUXuW": {
       "title": "Sensa",
@@ -7564,13 +7577,22 @@
       "sourceUrls": [
         "https://passio.co.uk/"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-19",
+      "nextEligibleCheck": "2027-01-09",
+      "dueOn": "2027-01-16",
+      "lastAttempt": "2026-12-19",
+      "lastOutcome": "source_confirmed",
+      "evidence": "The current passio.co.uk domain displays unrelated school sports content. Indexed official text from the former Passio site says the company ceased trading. Keep ASK as a historical item, remove the misleading current-domain link and do not imply current UK app availability.",
+      "attempts": [
+        {
+          "day": "2026-12-19",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://passio.co.uk/"
+          ],
+          "evidence": "The current passio.co.uk domain displays unrelated school sports content. Indexed official text from the former Passio site says the company ceased trading. Keep ASK as a historical item, remove the misleading current-domain link and do not imply current UK app availability."
+        }
+      ]
     },
     "bwNGfbHv": {
       "title": "Helplines and listening services",
@@ -7587,13 +7609,23 @@
         "https://www.mind.org.uk/information-support/guides-to-support-and-services/seeking-help-for-a-mental-health-problem/mental-health-helplines/",
         "https://www.cnwl.nhs.uk/patients-and-carers/check-chat"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-19",
+      "nextEligibleCheck": "2027-01-09",
+      "dueOn": "2027-01-16",
+      "lastAttempt": "2026-12-19",
+      "lastOutcome": "source_confirmed",
+      "evidence": "Mind maintains a current guide to emotional support and listening services. CNWL says Check In & Chat is a free non-clinical listening service for eligible adult carers and is currently closed to new referrals until further notice.",
+      "attempts": [
+        {
+          "day": "2026-12-19",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://www.mind.org.uk/information-support/guides-to-support-and-services/seeking-help-for-a-mental-health-problem/mental-health-helplines/",
+            "https://www.cnwl.nhs.uk/patients-and-carers/check-chat"
+          ],
+          "evidence": "Mind maintains a current guide to emotional support and listening services. CNWL says Check In & Chat is a free non-clinical listening service for eligible adult carers and is currently closed to new referrals until further notice."
+        }
+      ]
     },
     "cDOIoDav": {
       "title": "Brent Autism Care Navigation Service",
@@ -10249,12 +10281,12 @@
     "asOf": "2026-12-19",
     "total": 293,
     "sourceChecksOverdue": 0,
-    "eligibleRemaining": 59,
+    "eligibleRemaining": 56,
     "firstDueOn": "2026-12-22",
-    "remainingDueByFirstDeadline": 63,
-    "remainingCapacityByFirstDeadline": 66,
+    "remainingDueByFirstDeadline": 61,
+    "remainingCapacityByFirstDeadline": 63,
     "minimumShortfallByFirstDeadline": 0,
     "capacitySufficient": true,
-    "note": "A supplementary review on 18 December matched 160 named resources to their linked content. It is separate from the 78 routine attempts since 15 December. 63 remain due by 22 December, including four unresolved retries. Additional failures can still affect coverage. Harrow Talking Therapies GP eligibility remains unconfirmed."
+    "note": "A supplementary review on 18 December matched 160 named resources to their linked content. It is separate from the 81 routine attempts since 15 December. 61 remain due by 22 December, including five unresolved retries. Additional failures can still affect coverage. Harrow Talking Therapies GP eligibility remains unconfirmed."
   }
 }

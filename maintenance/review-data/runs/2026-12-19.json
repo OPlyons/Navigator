@@ -455,6 +455,220 @@
       "findings": [],
       "kind": "regular",
       "fingerprint": "e9f056f05fba50062be278d204a2a96dc201d16483b2c896aac2e27163040e7d"
+    },
+    {
+      "id": "ealing-solace-centre",
+      "status": "changes_found",
+      "summary": "The current NHS page confirms the Solace Centre offer, Ealing eligibility, professional referral and induction, annual membership charge, weekday opening hours and contact details. The timetable note can be made specific.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.westlondon.nhs.uk/our-services/adult/mental-health-services/solace-centre",
+          "ownerType": "nhs",
+          "retrieval": "page",
+          "note": "West London NHS Trust describes the service, referral route, induction, membership charge, opening hours and contact details."
+        }
+      ],
+      "findings": [
+        {
+          "field": "check",
+          "currentValue": "Professional referral and induction are required; it is not a drop-in. Membership is £20 a year. Confirm the current timetable.",
+          "proposedValue": "Professional referral and induction are required; it is not a drop-in. Membership is £20 a year. Open Monday to Friday, 3–7pm, including bank holidays that fall on a weekday.",
+          "reason": "The current NHS page gives the opening timetable explicitly.",
+          "sourceUrl": "https://www.westlondon.nhs.uk/our-services/adult/mental-health-services/solace-centre",
+          "evidence": "West London NHS Trust states that the centre opens 3pm to 7pm, Monday to Friday, and remains open on bank holidays that fall on a weekday.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "89ec2f9e3f20e9e87f4281c7455cb869ad77933db0f264fd9d4ce3f57a40e83a"
+    },
+    {
+      "id": "ealing-st-marys-church",
+      "status": "no_change_found",
+      "summary": "The provider homepage continues to describe an Anglican church community with worship, streamed services, a calendar, a welcome for visitors and the listed office contact.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://stmarysealing.org.uk/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The church homepage confirms the current community, service and contact information."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "9be5f07cec66a1784f69a97d4bef7f94913f3511d4d55f112fc8ac5403a76733"
+    },
+    {
+      "id": "ealing-talking-therapies",
+      "status": "changes_found",
+      "summary": "The current NHS page confirms free talking therapies for adults who either live in Ealing or have an Ealing GP, with self-referral available. The existing eligibility wording is less precise than the source.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.westlondon.nhs.uk/Ealing-talking-therapies",
+          "ownerType": "nhs",
+          "retrieval": "page",
+          "note": "West London NHS Trust states the adult age threshold, residence-or-GP eligibility and self-referral route."
+        }
+      ],
+      "findings": [
+        {
+          "field": "who",
+          "currentValue": "Adults aged 18+ in Ealing. Check the GP registration requirements when referring.",
+          "proposedValue": "Adults aged 18+ who live in Ealing or have a GP in the London Borough of Ealing.",
+          "reason": "The NHS page gives two alternative eligibility routes: living in Ealing or having an Ealing GP.",
+          "sourceUrl": "https://www.westlondon.nhs.uk/Ealing-talking-therapies",
+          "evidence": "The current NHS service page says people can use the service from age 18 if they live in Ealing or have a GP in the London Borough of Ealing.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "c673bc7e0122b3b6b4cd766f95aaac5bc17ffa98ebd998c2a9f048b855bd7809"
+    },
+    {
+      "id": "ealing-wellbeing-directory",
+      "status": "no_change_found",
+      "summary": "The current provider page continues to offer a West London mental health and wellbeing directory searchable by location and type of support, with most services aimed at adults.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.wlmind.org.uk/wellbeing-west-london/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "West London Mind describes the directory, its filters and its mainly adult coverage."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "82e69c3997500109f7d4bede1c2f759512efcf6fe32ce1aa5138c8b409275999"
+    },
+    {
+      "id": "gamcare",
+      "status": "no_change_found",
+      "summary": "GamCare continues to provide free gambling support for people affected directly and for family or friends, using the listed web, chat and telephone routes.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.gamcare.org.uk/get-support/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "GamCare confirms its support audiences, routes, free 24-hour service and listed contact details."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "f3bb6693430bd5938f392befb32cc99b029b679d8326c7782b29389a1fcfe0aa"
+    },
+    {
+      "id": "gp-register",
+      "status": "no_change_found",
+      "summary": "The current NHS guidance continues to say that anyone in England can register with a GP for free, online or with a paper form, without the documents listed in Navigator.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.nhs.uk/nhs-services/gps/how-to-register-with-a-gp-surgery/",
+          "ownerType": "nhs",
+          "retrieval": "page",
+          "note": "The NHS page confirms eligibility, application routes, cost and document requirements."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "c0785f0f5497bddca213c56c3383cb544e32132f897dc6f89c470e4a1973c421"
+    },
+    {
+      "id": "harrow-canons-park-parkrun",
+      "status": "unable_to_verify",
+      "summary": "The official event page was not readable in this check, and the limited indexed search did not provide enough current official detail to verify the listing.",
+      "checkedFields": [],
+      "sources": [
+        {
+          "url": "https://www.parkrun.org.uk/canonspark/",
+          "ownerType": "provider",
+          "retrieval": "failed",
+          "note": "The official page could not be read during this bounded check. A working or indexed link alone would not verify the current event details."
+        }
+      ],
+      "findings": [],
+      "failureReason": "The current official page was inaccessible and no readable authoritative page within the source limit confirmed the named event details. No closure is inferred.",
+      "kind": "regular",
+      "fingerprint": "cb6e9acb38098b9ec6a7e3e2f7e5de9a44da5ddc4a6ba655197b4c8dd7416dbf"
+    },
+    {
+      "id": "harrow-community-connex",
+      "status": "no_change_found",
+      "summary": "A current Ealing Council directory entry and a current local voluntary-sector network page confirm Community ConneX, its activities and support, relevant audiences, website and listed telephone contact. Individual services have different arrangements.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://dosomethinggood.ealing.gov.uk/community-support/community-connex/",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "Ealing Council's directory entry, updated 2 December 2026, confirms the organisation, activities, care and support, website and telephone contact."
+        },
+        {
+          "url": "https://youngharrowfoundation.org/organisations/community-connex",
+          "ownerType": "official_network",
+          "retrieval": "page",
+          "note": "Young Harrow Foundation confirms support for autistic people, people with learning disabilities and families, and describes Youth ConneX activities and local coverage."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "7a1f5c43a4981c7c989a18601847c8bd654a3d8396d8a8eb4d75f780d1580919"
     }
   ]
 }
