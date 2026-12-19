@@ -5,6 +5,7 @@ import {linkGuideIndex,renderMasthead} from './render-masthead.mjs';
 import {editPublicPageCopy} from './public-page-copy.mjs';
 const escape=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const symbols={
+ pets:'<path d="M5 18c0-2 4-8 7-8s7 6 7 8c0 4-4 2-7 2s-7 2-7-2Z"/><ellipse cx="4" cy="10" rx="1.6" ry="2.3"/><ellipse cx="9" cy="5.5" rx="1.6" ry="2.5"/><ellipse cx="15" cy="5.5" rx="1.6" ry="2.5"/><ellipse cx="20" cy="10" rx="1.6" ry="2.3"/>',
  benefits:'<path d="M4 7h16v12H4zM4 10h16"/><circle cx="15.5" cy="14.5" r="1"/>',
  'bank-account':'<path d="m3 8 9-5 9 5H3Zm2 12h14M7 11v6m5-6v6m5-6v6"/>',
  identification:'<rect x="2" y="5" width="20" height="14" rx="2"/><circle cx="8" cy="11" r="2"/><path d="M5 16q3-4 6 0m3-6h4m-4 4h4"/>',
@@ -54,6 +55,7 @@ export async function buildPracticalGuides({root,out,template}){
  }))));
  sections.push(indexGroup('Everyday support',[
   {id:'hospital',title:'Recently left hospital?',href:'/#after-hospital'},
+  {id:'pets',title:'Help with pets',href:'/guides/pets/'},
   {id:'wizard',title:'Support wizard',href:'/#service-search'}
  ]));
  const index=await fs.readFile(path.join(root,'site/guides.html'),'utf8');

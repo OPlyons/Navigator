@@ -1,3 +1,4 @@
+import {buildSupportPages} from './build-support-pages.mjs';
 import {calendarNavigation,buildWhatsOn} from './build-whats-on.mjs';
 import fs from 'node:fs/promises';
 import {buildPracticalGuides} from './render-practical-guides.mjs';
@@ -18,7 +19,7 @@ await fs.rm(out,{recursive:true,force:true});await fs.cp(path.join(root,'public'
 await fs.copyFile(path.join(root,'data/directory.json'),path.join(out,'assets/directory.json'));
 const pdfManifest=await buildDirectoryPdfs({root,out,directory});
 const moduleSource=async p=>(await read(p)).replace(/^import .*?;\n/gm,'').replace(/\bexport /g,'');
-const core='window.CNWLNavigatorCore=(()=>{\n'+await moduleSource('navigator/shared.mjs')+'\n'+await moduleSource('navigator/retrieve.mjs')+'\nreturn {RELEASE,AREAS,NEEDS,AUDIENCES,PREFERENCES,PRACTICAL_NEEDS,practicalNeeds,practicalResourceNeeds,serviceNotice,unresolvedSourceNotice,fold,sensitiveInput,urgentSafetyInput,localIntent,normaliseIntent,indexResource,searchDirectory};\n})();';
+const core='window.CNWLNavigatorCore=(()=>{\n'+await moduleSource('navigator/shared.mjs')+'\n'+await moduleSource('navigator/retrieve.mjs')+'\nreturn {RELEASE,AREAS,NEEDS,AUDIENCES,PREFERENCES,PRACTICAL_NEEDS,practicalNeeds,practicalResourceNeeds,serviceNotice,unresolvedSourceNotice,fold,petTopic,petLabels,sensitiveInput,urgentSafetyInput,localIntent,normaliseIntent,indexResource,searchDirectory};\n})();';
 let template=calendarNavigation(await read('site/template.html'));
 const activityUntil=await buildWhatsOn({root,out,template,directory});
 await buildNeurodiversity({root,out,template});
@@ -57,6 +58,7 @@ template=template.replace('</head>','<style>'+await read('site/crisis-help.css')
 template=template.replace('</body>','<script>'+await read('site/crisis-help.js')+'</script></body>');
 
 template=await buildPracticalGuides({root,out,template});
+template=await buildSupportPages({root,out,template,directory});
 const homeStart=await read('site/home-start.html');
 const jumps=template.match(/<nav class="mobile-jumps"[\s\S]*?<\/nav>/)?.[0];
 if(!jumps)throw Error('Missing homepage shortcuts');

@@ -218,12 +218,20 @@
   if(r.nextReview&&r.nextReview<today)details.append(make('p','Review due — check current details with the service.','review-due'));
   card.append(details);return card;
  }
- function terms(){return engine.parse(search.value);}
+ function terms(){
+  const query=engine.parse(search.value),core=window.CNWLNavigatorCore,pet=core.petTopic(query.normal);
+  return pet?{...query,pet,needIds:[],label:core.petLabels[pet]}:query;
+ }
  function withNational(query){return query.needIds.length>0||groups.find(g=>g.id===activity)?.includeNational||['Housing and homelessness','Money and benefits','Food and essentials','Legal advice and rights'].includes(topic.value);}
  // Browsing a borough alone shows its own directory. A more specific
  // search can also find London services that cover the selected borough.
  function includeRegional(query){return !!(query.raw||topic.value||audience.value||activity!=='all');}
  function matches(r,query,ignoreArea=false){
+  const pet=query.pet;
+  if(pet){
+   return !!r.petSupport&&(pet==='all'||pet===r.petSupport)&&(!r.servesAreas||!area.value||['all','wider-support'].includes(area.value)||r.servesAreas.includes(area.value))
+    &&matchesGroup(r,groups.find(g=>g.id===activity)||groups[0])&&(!topic.value||r.category===topic.value)&&(!audience.value||(r.audiences||[]).includes(audience.value));
+  }
   if(query.normal==='london friend'&&r.sourceOwner!=='London Friend')return false;
   const g=groups.find(g=>g.id===activity)||groups[0];
   const sameArea=ignoreArea||!area.value||area.value==='all'||r.directoryId===area.value||(includeRegional(query)&&r.servesAreas?.includes(area.value));
@@ -302,7 +310,7 @@
   $('nd-directory-link').hidden=!(audience.value==='neurodivergent'||(search.value.trim()&&window.CNWLNavigatorCore.localIntent(search.value).audiences.includes('neurodivergent')));
   document.dispatchEvent(new CustomEvent('directorychoiceschange',{detail:{started}}));
   const widerCount=data.resources.filter(r=>r.directoryId==='wider-support'&&!(includeRegional(words)&&r.servesAreas?.includes(area.value))&&matches(r,words,true)&&!(withNational(words)&&r.national)).length;
-  $('wider-results-hint').hidden=!dir||dir.id==='wider-support'||!widerCount;
+  $('wider-results-hint').hidden=!!words.pet||!dir||dir.id==='wider-support'||!widerCount;
   $('matching-wider-support').textContent='Explore '+widerCount+' '+(widerCount===1?'option':'options')+' from wider support';
   $('area-intro').replaceChildren();if(started)$('area-intro').append(make('p',dir?.name||'Across all areas'));
   const shortcut=hospitalChoices.find(choice=>choice[4]===words.raw);

@@ -87,7 +87,7 @@
   last.result=core.searchDirectory(window.CNWLResourceDirectory.getSearchCatalog(),last.intent,choices(),last.query);const result=last.result;
   $('directory-explorer').hidden=true;$('support-start').hidden=true;$('view-matches').hidden=false;
   $('navigator-results').hidden=false;$('navigator-more-list').replaceChildren();shownMore=0;$('navigator-more').open=false;
-  const labels=last.intent.needs.map(id=>core.NEEDS[id].label.toLowerCase());
+  const labels=last.intent.petLabel?[last.intent.petLabel]:last.intent.needs.map(id=>core.NEEDS[id].label.toLowerCase());
   $('nd-ai-link').hidden=!(last.intent.audiences.includes('neurodivergent')||$('audience').value==='neurodivergent');
   $('navigator-result-heading').textContent=result.count?'Where you could start':'No close matches yet';
   const scope=result.area?' in '+result.areaLabel:' across local and wider services';
@@ -127,7 +127,9 @@
    catalog=await window.CNWLResourceDirectory.getData();if(!catalog)throw new Error('directory');
    for(const r of catalog.resources)r.navigatorIndex||=core.indexResource(r);
    let intent;
-   try{
+   const pet=core.petTopic(query);
+   if(pet)intent={...core.localIntent(query),needs:[],petLabel:core.petLabels[pet].toLowerCase()};
+   else try{
     timeout=setTimeout(()=>currentController.abort(),12000);
     const response=await fetch(config.endpoint,{method:'POST',mode:'cors',credentials:'omit',cache:'no-store',referrerPolicy:'no-referrer',headers:{'Content-Type':'application/json','X-Navigator-Client':client},body:JSON.stringify({query}),signal:currentController.signal});
     const payload=await response.json();

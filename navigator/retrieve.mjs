@@ -29,12 +29,24 @@ export function indexResource(r){
  if((r.needs||[]).includes('energy-support')&&!(r.needs||[]).includes('benefits'))needs.delete('benefits');
  return {text,own,name:fold(r.name),needs};
 }
+// Short, explicit queries can otherwise confuse pet food with household food
+// or vet bills with debt. Leave mixed requests to the usual needs search.
+export const petLabels={all:'Pet support',food:'Pet food',vet:'Vet bills and care',loss:'Pet loss'};
+export function petTopic(raw){
+ const q=fold(raw);
+ if(/^(?:help (?:with|for) |support for )?(?:my )?(?:pets?|pet support|pet care|pet help|pet services)$/.test(q))return 'all';
+ if(/^(?:help with )?(?:my )?(?:pet|dog|cat) food(?: banks?)?$/.test(q))return 'food';
+ if(/^(?:help with )?(?:my )?(?:vets?|vet bills?|veterinary care)$/.test(q))return 'vet';
+ if(/^(?:pet|dog|cat) (?:loss|bereavement)$/.test(q))return 'loss';
+ return '';
+}
 export function searchDirectory(catalog,intent,choices={},raw=''){
  const selectedArea=Object.hasOwn(AREAS,choices.area)?choices.area:'';
  const area=selectedArea||(choices.area==='all'?'':intent.area);
  const requiredAudience=Object.hasOwn(AUDIENCES,choices.audience)?choices.audience:'';
  const query=fold(raw),urgent=intent.urgency==='tonight',eviction=/\beviction|\bevicted|\bpossession|\brent arrears|\blandlord\b.*\b(?:out|leave|notice)\b/.test(query);
  const longTerm=/\bcouncil housing|\bhousing register|\bhousing association|\bwaiting list/.test(query)&&!urgent;
+ const pet=petTopic(raw);
  const keywords=intent.keywords.filter(k=>!intent.exclude.includes(k));
  const matches=[];
  for(const r of catalog.resources){
@@ -45,6 +57,10 @@ export function searchDirectory(catalog,intent,choices={},raw=''){
   if(choices.topic&&r.category!==choices.topic)continue;
   // This provider name would otherwise match unrelated London friendship groups.
   if(query==='london friend'&&r.sourceOwner!=='London Friend')continue;
+  if(pet){
+   if(r.petSupport&&(pet==='all'||r.petSupport===pet))matches.push({id:r.id,score:0,matchedNeeds:[],keywordHits:[petLabels[pet].toLowerCase()],audienceHits:[],matchedPreferences:[]});
+   continue;
+  }
   const x=r.navigatorIndex||indexResource(r);
   if(urgent&&r.housingRoute==='long-term')continue;
   if(intent.preferences.includes('gentle')&&/intermediate.{0,20}advanced|intermediate or above|experienced players/.test(x.text))continue;

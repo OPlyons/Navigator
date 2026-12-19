@@ -10,13 +10,16 @@
  const energy=document.createElement('button');
  energy.type='button';
  energy.className='energy-toggle';
- energy.innerHTML='<svg aria-hidden="true" viewBox="0 0 28 22" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="1" y="4" width="22" height="14" rx="2"/><path d="M26 8v6"/><path fill="currentColor" stroke="none" d="M4 7h5v8H4z"/></svg>Low energy mode<span aria-hidden="true"></span>';
+ energy.innerHTML='<svg aria-hidden="true" viewBox="0 0 40 28" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="1.5" y="2" width="32" height="24" rx="3"/><path d="M37 10v8" stroke-width="3.5"/><path d="M6 6v16" stroke-width="3.2"/><path d="M15 10v1m10-1v1M15 20q5-7 10 0"/></svg>Low energy mode<span aria-hidden="true"></span>';
  const switches=[energy];
  panel.insertBefore(energy,panel.querySelector('p'));
- if(intro){
-  const shortcut=energy.cloneNode(true);
+ const crisis=$('crisis-help-button');
+ if(crisis){
+  const shortcut=energy.cloneNode(true),pair=document.createElement('div');
   shortcut.id='energy-toggle';
-  if(intro.classList.contains('support-heading-actions'))intro.append(shortcut);else intro.prepend(shortcut);
+  pair.className='support-shortcuts';
+  crisis.before(pair);
+  pair.append(shortcut,crisis);
   switches.push(shortcut);
  }
  const hint=document.createElement('p');
