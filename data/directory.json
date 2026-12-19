@@ -3288,8 +3288,8 @@
         "care",
         "families"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-19",
+      "nextReview": "2027-01-16",
       "sourceUrl": "https://communityconnex.co.uk/",
       "sourceOwner": "Community ConneX",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -3298,7 +3298,7 @@
         "disabled"
       ],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-19",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -3308,9 +3308,10 @@
           "phone",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "A current Ealing Council directory entry and a current local voluntary-sector network page confirm Community ConneX, its activities and support, relevant audiences, website and listed telephone contact. Individual services have different arrangements.",
         "evidenceUrls": [
-          "https://communityconnex.co.uk/"
+          "https://dosomethinggood.ealing.gov.uk/community-support/community-connex/",
+          "https://youngharrowfoundation.org/organisations/community-connex"
         ]
       }
     },
@@ -24694,7 +24695,7 @@
       "name": "Ealing NHS Talking Therapies",
       "category": "Mental health and wellbeing",
       "description": "Free talking therapies for difficulties such as anxiety, low mood and stress.",
-      "who": "Adults aged 18+ in Ealing. Check the GP registration requirements when referring.",
+      "who": "Adults aged 18+ who live in Ealing or have a GP in the London Borough of Ealing.",
       "access": "Refer yourself online or call the team. A GP can also refer.",
       "check": "An assessment helps decide the support offered. This is not an urgent crisis service.",
       "url": "https://www.westlondon.nhs.uk/Ealing-talking-therapies",
@@ -24706,21 +24707,25 @@
         "therapy",
         "self-referral"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-19",
+      "nextReview": "2027-01-16",
       "sourceUrl": "https://www.westlondon.nhs.uk/Ealing-talking-therapies",
       "sourceOwner": "West London NHS Trust",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-19",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
+          "who",
+          "access",
+          "check",
+          "phone",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "The current NHS page confirms free talking therapies for adults who either live in Ealing or have an Ealing GP, with self-referral available. The existing eligibility wording is less precise than the source.",
         "evidenceUrls": [
           "https://www.westlondon.nhs.uk/Ealing-talking-therapies"
         ]
@@ -25688,8 +25693,8 @@
         "worship",
         "community"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-19",
+      "nextReview": "2027-01-16",
       "sourceUrl": "https://stmarysealing.org.uk/",
       "sourceOwner": "St Mary’s Ealing",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -25697,13 +25702,17 @@
         "culture-faith"
       ],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-19",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "phone",
+          "url"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "The provider homepage continues to describe an Anglican church community with worship, streamed services, a calendar, a welcome for visitors and the listed office contact.",
         "evidenceUrls": [
           "https://stmarysealing.org.uk/"
         ]
@@ -25752,7 +25761,7 @@
       "description": "A community space for friendship, activities and support with mental health and wellbeing.",
       "who": "People in Ealing with a mental health diagnosis.",
       "access": "Ask a mental health practitioner, occupational therapist, social prescriber or GP to refer.",
-      "check": "Professional referral and induction are required; it is not a drop-in. Membership is £20 a year. Confirm the current timetable.",
+      "check": "Professional referral and induction are required; it is not a drop-in. Membership is £20 a year. Open Monday to Friday, 3–7pm, including bank holidays that fall on a weekday.",
       "url": "https://www.westlondon.nhs.uk/our-services/adult/mental-health-services/solace-centre",
       "phone": "020 8567 6189",
       "picture": "community",
@@ -25762,21 +25771,25 @@
         "activities",
         "peer support"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-19",
+      "nextReview": "2027-01-16",
       "sourceUrl": "https://www.westlondon.nhs.uk/our-services/adult/mental-health-services/solace-centre",
       "sourceOwner": "West London NHS Trust",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-19",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
+          "who",
+          "access",
+          "check",
+          "phone",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "The current NHS page confirms the Solace Centre offer, Ealing eligibility, professional referral and induction, annual membership charge, weekday opening hours and contact details. The timetable note can be made specific.",
         "evidenceUrls": [
           "https://www.westlondon.nhs.uk/our-services/adult/mental-health-services/solace-centre"
         ]
@@ -25835,20 +25848,23 @@
         "wellbeing",
         "local groups"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-19",
+      "nextReview": "2027-01-16",
       "sourceUrl": "https://www.wlmind.org.uk/wellbeing-west-london/",
       "sourceOwner": "West London Mind / West London NHS Trust",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-19",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "url"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "The current provider page continues to offer a West London mental health and wellbeing directory searchable by location and type of support, with most services aimed at adults.",
         "evidenceUrls": [
           "https://www.wlmind.org.uk/wellbeing-west-london/"
         ]
@@ -27912,21 +27928,25 @@
         "family",
         "24 hours"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-19",
+      "nextReview": "2027-01-16",
       "sourceUrl": "https://www.gamcare.org.uk/get-support/",
       "sourceOwner": "GamCare",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-19",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
+          "who",
+          "access",
+          "check",
+          "phone",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "GamCare continues to provide free gambling support for people affected directly and for family or friends, using the listed web, chat and telephone routes.",
         "evidenceUrls": [
           "https://www.gamcare.org.uk/get-support/"
         ]
@@ -29540,21 +29560,24 @@
         "physical health",
         "prescriptions"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-19",
+      "nextReview": "2027-01-16",
       "sourceUrl": "https://www.nhs.uk/nhs-services/gps/how-to-register-with-a-gp-surgery/",
       "sourceOwner": "NHS",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-19",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
+          "who",
+          "access",
+          "check",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "The current NHS guidance continues to say that anyone in England can register with a GP for free, online or with a paper form, without the documents listed in Navigator.",
         "evidenceUrls": [
           "https://www.nhs.uk/nhs-services/gps/how-to-register-with-a-gp-surgery/"
         ]

@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "kind": "source_reviews",
+  "sourceDay": "2026-12-19",
+  "applied": [
+    {
+      "id": "ealing-solace-centre",
+      "checkedOn": "2026-12-19",
+      "fields": [
+        "check"
+      ],
+      "beforeFingerprint": "89ec2f9e3f20e9e87f4281c7455cb869ad77933db0f264fd9d4ce3f57a40e83a",
+      "afterFingerprint": "a25044d5e674ec4c1e2fc9f2e84d1ae3223597c22a07451c5984926e753c216a"
+    },
+    {
+      "id": "ealing-st-marys-church",
+      "checkedOn": "2026-12-19",
+      "fields": [],
+      "beforeFingerprint": "9be5f07cec66a1784f69a97d4bef7f94913f3511d4d55f112fc8ac5403a76733",
+      "afterFingerprint": "9be5f07cec66a1784f69a97d4bef7f94913f3511d4d55f112fc8ac5403a76733"
+    },
+    {
+      "id": "ealing-talking-therapies",
+      "checkedOn": "2026-12-19",
+      "fields": [
+        "who"
+      ],
+      "beforeFingerprint": "c673bc7e0122b3b6b4cd766f95aaac5bc17ffa98ebd998c2a9f048b855bd7809",
+      "afterFingerprint": "e5aed6fe57f5cbe8ba45ef2161c168e2ef84f1ae75657d8c89d60341b83a35d5"
+    },
+    {
+      "id": "ealing-wellbeing-directory",
+      "checkedOn": "2026-12-19",
+      "fields": [],
+      "beforeFingerprint": "82e69c3997500109f7d4bede1c2f759512efcf6fe32ce1aa5138c8b409275999",
+      "afterFingerprint": "82e69c3997500109f7d4bede1c2f759512efcf6fe32ce1aa5138c8b409275999"
+    },
+    {
+      "id": "gamcare",
+      "checkedOn": "2026-12-19",
+      "fields": [],
+      "beforeFingerprint": "f3bb6693430bd5938f392befb32cc99b029b679d8326c7782b29389a1fcfe0aa",
+      "afterFingerprint": "f3bb6693430bd5938f392befb32cc99b029b679d8326c7782b29389a1fcfe0aa"
+    },
+    {
+      "id": "gp-register",
+      "checkedOn": "2026-12-19",
+      "fields": [],
+      "beforeFingerprint": "c0785f0f5497bddca213c56c3383cb544e32132f897dc6f89c470e4a1973c421",
+      "afterFingerprint": "c0785f0f5497bddca213c56c3383cb544e32132f897dc6f89c470e4a1973c421"
+    },
+    {
+      "id": "harrow-community-connex",
+      "checkedOn": "2026-12-19",
+      "fields": [],
+      "beforeFingerprint": "7a1f5c43a4981c7c989a18601847c8bd654a3d8396d8a8eb4d75f780d1580919",
+      "afterFingerprint": "7a1f5c43a4981c7c989a18601847c8bd654a3d8396d8a8eb4d75f780d1580919"
+    }
+  ],
+  "skipped": []
+}
