@@ -1,0 +1,249 @@
+{
+  "schemaVersion": 1,
+  "day": "2026-12-19",
+  "catalogueCount": 1047,
+  "results": [
+    {
+      "id": "camden-board-game-club",
+      "status": "changes_found",
+      "summary": "The provider currently lists no bookable event and asks people to watch for its return in 2027. Its monthly games nights are described as free and open to people without previous experience.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.boardgameclub.net/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The current provider page describes free monthly games nights for grown-ups and says 2027 return details are still to come."
+        }
+      ],
+      "findings": [
+        {
+          "field": "access",
+          "currentValue": "Book the free ticket linked from the provider’s website for the next Lyttelton Arms, Camden event.",
+          "proposedValue": "Join the mailing list or check the website for details of the club’s planned return in 2027. No bookable event is currently listed.",
+          "reason": "Replace instructions to book a Camden event that is no longer listed.",
+          "sourceUrl": "https://www.boardgameclub.net/",
+          "evidence": "The current upcoming-events section says to watch for details of the club’s return in 2027 and provides a mailing-list route.",
+          "priority": "urgent"
+        },
+        {
+          "field": "check",
+          "currentValue": "Event admission is advertised as free; refreshments may cost extra. Check the current venue, date, age rules and access before attending.",
+          "proposedValue": "The club describes its games nights as free. Check the next date, venue, age rules and access when 2027 events are announced.",
+          "reason": "Keep the free-admission evidence while making clear that the next arrangements are not yet published.",
+          "sourceUrl": "https://www.boardgameclub.net/",
+          "evidence": "The provider describes the club as a free monthly games night for grown-ups and currently gives no next venue or date.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "59b7d253976821af322dd0aee06884be7d7d31c54cc51f0330fed69568a22b7a"
+    },
+    {
+      "id": "camden-cindex",
+      "status": "no_change_found",
+      "summary": "Camden Council’s live directory confirms a searchable collection of services, organisations and groups in Camden. Individual entries still need checking with their providers.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://cindex.camden.gov.uk/kb5/camden/cd/home.page",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "The live Cindex home page offers keyword and category searches across Camden services, groups and organisations."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "9b620220494caf73359d0b882be6f925e905fd98f3d208db0c3e42ef556d53fa"
+    },
+    {
+      "id": "camden-drug-alcohol",
+      "status": "no_change_found",
+      "summary": "Change Grow Live confirms free open-access support for Camden adults, self-referral, professional referral with permission, multiple appointment locations and the published phone number.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://www.changegrowlive.org/service/camden-drug-alcohol",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The service page confirms free open access for people over 18 in Camden, locations and phone contact."
+        },
+        {
+          "url": "https://www.changegrowlive.org/service/camden-drug-alcohol/referrals",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The self-referral questions lead to contact to arrange an appointment."
+        },
+        {
+          "url": "https://www.changegrowlive.org/service/camden-drug-alcohol/refer-someone-else",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The professional route requires the person’s permission before information is sent."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "f268e3643026e1b9bb46f663471503eec8c574192de7e9327b5a29ef6dc17c20"
+    },
+    {
+      "id": "camden-talking-therapies",
+      "status": "changes_found",
+      "summary": "The original appointment page was not readable in this check. The current North London NHS Foundation Trust page confirms the Camden service, phone and referral routes, and says Camden residents may also use it when their GP is elsewhere.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://www.camdenandislingtontalkingtherapies.nhs.uk/request-an-appointment/",
+          "ownerType": "nhs",
+          "retrieval": "failed",
+          "note": "The listed appointment URL was not readable by the research tool. No failure was treated as closure."
+        },
+        {
+          "url": "https://www.northlondonmentalhealth.nhs.uk/service-details/service/nhs-talking-therapies-service-south-camden-141/",
+          "ownerType": "nhs",
+          "retrieval": "page",
+          "note": "The NHS trust service page confirms Camden access, eligibility, self-referral, professional referral, phone and appointment formats."
+        }
+      ],
+      "findings": [
+        {
+          "field": "who",
+          "currentValue": "Adults aged 18+ registered with a Camden GP.",
+          "proposedValue": "Adults aged 18+ who live in Camden or are registered with a Camden GP.",
+          "reason": "The current wording omits Camden residents whose GP is outside the borough.",
+          "sourceUrl": "https://www.northlondonmentalhealth.nhs.uk/service-details/service/nhs-talking-therapies-service-south-camden-141/",
+          "evidence": "The NHS trust states that adults registered with a Camden or Islington GP are eligible and that residents of either borough with a GP elsewhere are also accepted.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "ed48fd4745e823da2fd2a211e1d0cac5ff8313ba87d0b3ae7ca60427c25bfaf9"
+    },
+    {
+      "id": "camden-west-hampstead-community-activities",
+      "status": "no_change_found",
+      "summary": "The community centre’s live booking page confirms monthly adult events and courses, including films, talks, lunches, quizzes and wellbeing activities. First-time adult-course participants complete a registration form; prices and booking vary.",
+      "checkedFields": [
+        "name",
+        "description",
+        "access",
+        "check",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://cawh.org.uk/page/activities-for-adults",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The current event page lists the programme, booking links and the first-time adult activity registration form."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "c45174bca7227302bc98638111ec438ef17898906ddda6114e030f226dd30c7e"
+    },
+    {
+      "id": "ealing-artification-acton",
+      "status": "no_change_found",
+      "summary": "Indexed official content confirms ARTification’s Acton exhibitions, community projects and events at North Acton Pavilion, including a current free exhibition. The direct events page exposed only navigation to this checker, so this is a limited indexed check.",
+      "checkedFields": [
+        "name",
+        "description",
+        "access",
+        "check",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://artification.org.uk/events/",
+          "ownerType": "provider",
+          "retrieval": "official_indexed",
+          "note": "Current indexed provider content lists exhibitions and community events at North Acton Pavilion and ways to get involved; the direct page body was not readable."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "bd0aba23a8f0eef4ced8ed31e8f7e5d3543bd9588cc264918ff42f6ab81da040"
+    },
+    {
+      "id": "ealing-autistic-community-cafe",
+      "status": "no_change_found",
+      "summary": "The charity confirms the Ealing café at St Andrew’s Church on the first Saturday each month, for autistic people and carers without a formal diagnosis. Its current page did not explicitly reconfirm the existing free-cost note.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.londonautismgroupcharity.org/community-cafes",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The provider page gives the Ealing venue, monthly timing, audience, no-diagnosis route and attendance guidelines."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "835a37419fb725be5bee758feced8e6d5a75186d9748a3a81af4d212609a22ff"
+    },
+    {
+      "id": "ealing-bereft-counselling",
+      "status": "no_change_found",
+      "summary": "Bereft confirms counselling enquiries for Ealing residents aged 16+, self-assessment and contact routes, its phone number and a per-session donation based on what a person can afford. Current availability still requires provider confirmation.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://bereftbereavementsupport.co.uk/contact-us/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The current contact page states age and borough eligibility, referral routes, phone contact, allocation process and donation policy."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "e56462314cb13cbc55e774f338368581121b7ba715a579f00464751f7e94a10f"
+    }
+  ]
+}

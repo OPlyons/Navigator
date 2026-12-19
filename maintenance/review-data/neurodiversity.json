@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-12-18",
+  "updatedOn": "2026-12-19",
   "sourceSnapshot": {
     "url": "https://trello.com/b/qVjC7adv",
     "publisher": "Centre for ADHD & Autism Support (CAAS)",
@@ -10,7 +10,7 @@
     "publishedOutboundLinksReviewed": 375
   },
   "board": {
-    "lastComparedOn": "2026-12-18",
+    "lastComparedOn": "2026-12-19",
     "status": "active_cards_compared",
     "activePublishedCardIds": [
       "0IRkC4Om",
@@ -342,7 +342,7 @@
       }
     ],
     "archivedCards": [],
-    "evidence": "On 18 December, 337 active cards on 30 open lists matched 310 published IDs and 27 known navigation cards. No additions or newly missing cards. The previously missing study card remains absent; neither archival nor recruitment is confirmed.",
+    "evidence": "On 19 December, 337 active cards on 30 open lists matched 310 published IDs and 27 known navigation cards. No additions or newly missing cards. The previously missing study card remains absent; neither archival nor recruitment is confirmed.",
     "boardLastActivity": "2026-12-14T10:19:30.395Z",
     "activeCardCount": 337,
     "ignoredNavigationCardIds": [
@@ -501,6 +501,17 @@
         "missingPublishedCards": [
           "8XkMEmWG"
         ]
+      },
+      {
+        "day": "2026-12-19",
+        "activeCards": 337,
+        "publishedCards": 311,
+        "unseenCards": 27,
+        "ignoredNavigationCards": 27,
+        "newResourceCards": [],
+        "missingPublishedCards": [
+          "8XkMEmWG"
+        ]
       }
     ],
     "missingCards": [
@@ -509,9 +520,9 @@
         "title": "Research on cognition in older autistic adults",
         "topic": "research",
         "sourceCardUrl": "https://trello.com/c/8XkMEmWG",
-        "checkedOn": "2026-12-15",
+        "checkedOn": "2026-12-19",
         "status": "missing_from_public_board",
-        "evidence": "Also absent from the public all-cards response. Card metadata returned HTTP 404. Neither archival nor study recruitment status is confirmed."
+        "evidence": "Still absent from the public all-cards response on 19 December. Card metadata previously returned HTTP 404. Neither archival nor study recruitment status is confirmed."
       }
     ]
   },
@@ -884,15 +895,14 @@
       ],
       "sourceUrls": [
         "https://www.rbkc.gov.uk/kb5/rbkc/fis/service.page?id=VBn3dIQmVq0",
-        "https://www.ealing.gov.uk/download/downloads/id/13869/autistic_spectrum_disorders_-_jsna_2017.pdf#page=36",
         "https://www.rbkc.gov.uk/assist-autism-support-signposting-information-services-team"
       ],
       "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-19",
+      "nextEligibleCheck": "2026-12-26",
       "dueOn": "2026-12-22",
-      "lastAttempt": "2026-12-16",
+      "lastAttempt": "2026-12-19",
       "lastOutcome": "unable_to_verify",
-      "evidence": "The displayed council route was not readable. An indexed 2017 Ealing report mentions a women’s group; the current council overview describes ASSIST groups in other boroughs. Neither confirms this named Ealing group is meeting. No closure inferred.",
+      "evidence": "The Ealing listing remains unreadable. The current council ASSIST page describes groups for adults in Hammersmith and Fulham, Kensington and Chelsea and Westminster, but does not confirm the named Ealing women’s group. The 2017 Ealing reference remains historical. No closure inferred.",
       "attempts": [
         {
           "day": "2026-12-15",
@@ -913,11 +923,21 @@
           ],
           "evidence": "The displayed council route was not readable. An indexed 2017 Ealing report mentions a women’s group; the current council overview describes ASSIST groups in other boroughs. Neither confirms this named Ealing group is meeting. No closure inferred.",
           "nextRetry": "2026-12-19"
+        },
+        {
+          "day": "2026-12-19",
+          "outcome": "unable_to_verify",
+          "sourceUrls": [
+            "https://www.rbkc.gov.uk/kb5/rbkc/fis/service.page?id=VBn3dIQmVq0",
+            "https://www.rbkc.gov.uk/assist-autism-support-signposting-information-services-team"
+          ],
+          "evidence": "The Ealing listing remains unreadable. The current council ASSIST page describes groups for adults in Hammersmith and Fulham, Kensington and Chelsea and Westminster, but does not confirm the named Ealing women’s group. The 2017 Ealing reference remains historical. No closure inferred.",
+          "nextRetry": "2026-12-26"
         }
       ],
-      "consecutiveFailures": 2,
-      "retryCount": 1,
-      "nextRetry": "2026-12-19"
+      "consecutiveFailures": 3,
+      "retryCount": 2,
+      "nextRetry": "2026-12-26"
     },
     "27uLdKM6": {
       "title": "CEA cinema card",
@@ -3077,14 +3097,15 @@
         }
       ],
       "sourceUrls": [
-        "https://trello.com/c/AOykKwhG"
+        "https://trello.com/c/AOykKwhG",
+        "https://apps.apple.com/gb/app/neurodiversity-app-nd-app/id1445757527"
       ],
       "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-19",
+      "nextEligibleCheck": "2026-12-22",
       "dueOn": "2026-12-22",
-      "lastAttempt": "2026-12-18",
+      "lastAttempt": "2026-12-19",
       "lastOutcome": "unable_to_verify",
-      "evidence": "No direct destination is displayed. The public card was not readable here and search results for similar app names did not establish the exact product or current UK availability. Keep the existing caution and retry.",
+      "evidence": "The public board card displays a UK Apple App Store destination, but Apple’s current UK lookup returned no matching app. This does not establish whether the product moved or ended. Keep the existing unavailable-in-the-UK caution and retry.",
       "attempts": [
         {
           "day": "2026-12-18",
@@ -3094,11 +3115,21 @@
           ],
           "evidence": "No direct destination is displayed. The public card was not readable here and search results for similar app names did not establish the exact product or current UK availability. Keep the existing caution and retry.",
           "nextRetry": "2026-12-19"
+        },
+        {
+          "day": "2026-12-19",
+          "outcome": "unable_to_verify",
+          "sourceUrls": [
+            "https://trello.com/c/AOykKwhG",
+            "https://apps.apple.com/gb/app/neurodiversity-app-nd-app/id1445757527"
+          ],
+          "evidence": "The public board card displays a UK Apple App Store destination, but Apple’s current UK lookup returned no matching app. This does not establish whether the product moved or ended. Keep the existing unavailable-in-the-UK caution and retry.",
+          "nextRetry": "2026-12-22"
         }
       ],
-      "consecutiveFailures": 1,
-      "retryCount": 0,
-      "nextRetry": "2026-12-19"
+      "consecutiveFailures": 2,
+      "retryCount": 1,
+      "nextRetry": "2026-12-22"
     },
     "Agz14rXk": {
       "title": "Harrow Jobcentre",
@@ -3298,14 +3329,15 @@
         }
       ],
       "sourceUrls": [
-        "https://www.harrow.gov.uk/childrens-social-care/wealdstone-youth-centre"
+        "https://www.harrow.gov.uk/childrens-social-care/wealdstone-youth-centre",
+        "https://www.harrow.gov.uk/earlysupport"
       ],
       "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-19",
+      "nextEligibleCheck": "2026-12-22",
       "dueOn": "2026-12-22",
-      "lastAttempt": "2026-12-18",
+      "lastAttempt": "2026-12-19",
       "lastOutcome": "unable_to_verify",
-      "evidence": "Harrow Council confirms Wealdstone Youth Centre and how to contact the hub. The term-time timetable does not name UNITY+ and searches did not locate a current authoritative programme for this group. Retain the enquiry link and retry; no closure or age criteria inferred.",
+      "evidence": "Harrow Council currently lists a generic LGBT group through its family hub network, but the detailed Wealdstone timetable still does not name UNITY+. The evidence does not confirm that the named group is running or establish its schedule. Keep the enquiry route; no closure or age criteria inferred.",
       "attempts": [
         {
           "day": "2026-12-18",
@@ -3315,11 +3347,21 @@
           ],
           "evidence": "Harrow Council confirms Wealdstone Youth Centre and how to contact the hub. The term-time timetable does not name UNITY+ and searches did not locate a current authoritative programme for this group. Retain the enquiry link and retry; no closure or age criteria inferred.",
           "nextRetry": "2026-12-19"
+        },
+        {
+          "day": "2026-12-19",
+          "outcome": "unable_to_verify",
+          "sourceUrls": [
+            "https://www.harrow.gov.uk/childrens-social-care/wealdstone-youth-centre",
+            "https://www.harrow.gov.uk/earlysupport"
+          ],
+          "evidence": "Harrow Council currently lists a generic LGBT group through its family hub network, but the detailed Wealdstone timetable still does not name UNITY+. The evidence does not confirm that the named group is running or establish its schedule. Keep the enquiry route; no closure or age criteria inferred.",
+          "nextRetry": "2026-12-22"
         }
       ],
-      "consecutiveFailures": 1,
-      "retryCount": 0,
-      "nextRetry": "2026-12-19"
+      "consecutiveFailures": 2,
+      "retryCount": 1,
+      "nextRetry": "2026-12-22"
     },
     "B3gzvjts": {
       "title": "Association of Neurodivergent Therapists",
@@ -10177,15 +10219,15 @@
     }
   },
   "summary": {
-    "asOf": "2026-12-18",
+    "asOf": "2026-12-19",
     "total": 293,
     "sourceChecksOverdue": 0,
     "eligibleRemaining": 62,
     "firstDueOn": "2026-12-22",
     "remainingDueByFirstDeadline": 66,
-    "remainingCapacityByFirstDeadline": 72,
+    "remainingCapacityByFirstDeadline": 69,
     "minimumShortfallByFirstDeadline": 0,
     "capacitySufficient": true,
-    "note": "A supplementary review on 18 December matched 160 named resources to their linked content. It is separate from the 72 routine attempts since 15 December. 66 remain due by 22 December, including four unresolved retries. Additional failures can still affect coverage. Harrow Talking Therapies GP eligibility remains unconfirmed."
+    "note": "A supplementary review on 18 December matched 160 named resources to their linked content. It is separate from the 75 routine attempts since 15 December. 66 remain due by 22 December, including four unresolved retries. Additional failures can still affect coverage. Harrow Talking Therapies GP eligibility remains unconfirmed."
   }
 }

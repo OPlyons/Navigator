@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-12-18",
+  "updatedOn": "2026-12-19",
   "entries": {
     "acas": {
       "name": "Acas employment advice",
@@ -1271,16 +1271,18 @@
       "name": "Cindex: Camden community directory",
       "area": "camden",
       "fingerprint": "9b620220494caf73359d0b882be6f925e905fd98f3d208db0c3e42ef556d53fa",
-      "lastAttempt": "2026-11-21",
-      "lastRegularAttempt": "2026-11-21",
-      "lastSourceRead": "2026-11-21",
+      "lastAttempt": "2026-12-19",
+      "lastRegularAttempt": "2026-12-19",
+      "lastSourceRead": "2026-12-19",
       "lastOutcome": "no_change_found",
-      "lastSummary": "Camden lists services, organisations and local groups in a directory searchable by keyword or topic. Its directory homepage does not establish individual providers’ eligibility, fees, contact details or opening times.",
+      "lastSummary": "Camden Council’s live directory confirms a searchable collection of services, organisations and groups in Camden. Individual entries still need checking with their providers.",
       "checkedFields": [
         "name",
         "description",
+        "who",
         "access",
-        "url"
+        "url",
+        "coverage"
       ],
       "consecutiveFailures": 0,
       "retryCount": 0,
@@ -1355,12 +1357,12 @@
     "camden-drug-alcohol": {
       "name": "Camden drug and alcohol service",
       "area": "camden",
-      "fingerprint": "4b7c637bb2c16fe9dbc2d63973f0525cc4ccf650c95ae20d9028c2cd0c7c1490",
-      "lastAttempt": "2026-11-21",
-      "lastRegularAttempt": "2026-11-21",
-      "lastSourceRead": "2026-11-21",
-      "lastOutcome": "changes_found",
-      "lastSummary": "Change Grow Live confirms free drug and alcohol support for people over 18 in Camden, family support, telephone enquiries and appointments at several sites. It distinguishes the self-referral form from the professional route, which requires the person’s permission. Waiting times were not established.",
+      "fingerprint": "f268e3643026e1b9bb46f663471503eec8c574192de7e9327b5a29ef6dc17c20",
+      "lastAttempt": "2026-12-19",
+      "lastRegularAttempt": "2026-12-19",
+      "lastSourceRead": "2026-12-19",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "Change Grow Live confirms free open-access support for Camden adults, self-referral, professional referral with permission, multiple appointment locations and the published phone number.",
       "checkedFields": [
         "name",
         "description",
@@ -1368,7 +1370,8 @@
         "access",
         "check",
         "phone",
-        "url"
+        "url",
+        "coverage"
       ],
       "consecutiveFailures": 0,
       "retryCount": 0,
@@ -1670,17 +1673,20 @@
       "name": "Camden NHS Talking Therapies",
       "area": "camden",
       "fingerprint": "ed48fd4745e823da2fd2a211e1d0cac5ff8313ba87d0b3ae7ca60427c25bfaf9",
-      "lastAttempt": "2026-11-21",
-      "lastRegularAttempt": "2026-11-21",
-      "lastSourceRead": "2026-11-21",
-      "lastOutcome": "no_change_found",
-      "lastSummary": "The NHS confirms online self-referral, phone alternatives, GP referral and assessment. The referral page does not establish individual eligibility or current appointment availability.",
+      "lastAttempt": "2026-12-19",
+      "lastRegularAttempt": "2026-12-19",
+      "lastSourceRead": "2026-12-19",
+      "lastOutcome": "changes_found",
+      "lastSummary": "The original appointment page was not readable in this check. The current North London NHS Foundation Trust page confirms the Camden service, phone and referral routes, and says Camden residents may also use it when their GP is elsewhere.",
       "checkedFields": [
         "name",
+        "description",
+        "who",
         "access",
         "check",
+        "phone",
         "url",
-        "phone"
+        "coverage"
       ],
       "consecutiveFailures": 0,
       "retryCount": 0,
@@ -5476,6 +5482,110 @@
       "consecutiveFailures": 0,
       "retryCount": 0,
       "nextRetry": null
+    },
+    "camden-board-game-club": {
+      "name": "Board Game Club — social games nights",
+      "area": "camden",
+      "fingerprint": "59b7d253976821af322dd0aee06884be7d7d31c54cc51f0330fed69568a22b7a",
+      "lastAttempt": "2026-12-19",
+      "lastRegularAttempt": "2026-12-19",
+      "lastSourceRead": "2026-12-19",
+      "lastOutcome": "changes_found",
+      "lastSummary": "The provider currently lists no bookable event and asks people to watch for its return in 2027. Its monthly games nights are described as free and open to people without previous experience.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "camden-west-hampstead-community-activities": {
+      "name": "West Hampstead Community Centre adult activities",
+      "area": "camden",
+      "fingerprint": "c45174bca7227302bc98638111ec438ef17898906ddda6114e030f226dd30c7e",
+      "lastAttempt": "2026-12-19",
+      "lastRegularAttempt": "2026-12-19",
+      "lastSourceRead": "2026-12-19",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "The community centre’s live booking page confirms monthly adult events and courses, including films, talks, lunches, quizzes and wellbeing activities. First-time adult-course participants complete a registration form; prices and booking vary.",
+      "checkedFields": [
+        "name",
+        "description",
+        "access",
+        "check",
+        "url"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "ealing-artification-acton": {
+      "name": "ARTification community arts",
+      "area": "ealing",
+      "fingerprint": "bd0aba23a8f0eef4ced8ed31e8f7e5d3543bd9588cc264918ff42f6ab81da040",
+      "lastAttempt": "2026-12-19",
+      "lastRegularAttempt": "2026-12-19",
+      "lastSourceRead": "2026-12-19",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "Indexed official content confirms ARTification’s Acton exhibitions, community projects and events at North Acton Pavilion, including a current free exhibition. The direct events page exposed only navigation to this checker, so this is a limited indexed check.",
+      "checkedFields": [
+        "name",
+        "description",
+        "access",
+        "check",
+        "url"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "ealing-autistic-community-cafe": {
+      "name": "London Autism Group Charity — Ealing Community Café",
+      "area": "ealing",
+      "fingerprint": "835a37419fb725be5bee758feced8e6d5a75186d9748a3a81af4d212609a22ff",
+      "lastAttempt": "2026-12-19",
+      "lastRegularAttempt": "2026-12-19",
+      "lastSourceRead": "2026-12-19",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "The charity confirms the Ealing café at St Andrew’s Church on the first Saturday each month, for autistic people and carers without a formal diagnosis. Its current page did not explicitly reconfirm the existing free-cost note.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "url"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "ealing-bereft-counselling": {
+      "name": "Bereft — bereavement counselling",
+      "area": "ealing",
+      "fingerprint": "e56462314cb13cbc55e774f338368581121b7ba715a579f00464751f7e94a10f",
+      "lastAttempt": "2026-12-19",
+      "lastRegularAttempt": "2026-12-19",
+      "lastSourceRead": "2026-12-19",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "Bereft confirms counselling enquiries for Ealing residents aged 16+, self-assessment and contact routes, its phone number and a per-session donation based on what a person can afford. Current availability still requires provider confirmation.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url",
+        "coverage"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
     }
   },
   "days": {
@@ -5939,6 +6049,19 @@
         "brent-indian-association",
         "brent-indian-community-centre",
         "brent-keep-well"
+      ],
+      "retry": []
+    },
+    "2026-12-19": {
+      "regular": [
+        "camden-board-game-club",
+        "camden-cindex",
+        "camden-drug-alcohol",
+        "camden-talking-therapies",
+        "camden-west-hampstead-community-activities",
+        "ealing-artification-acton",
+        "ealing-autistic-community-cafe",
+        "ealing-bereft-counselling"
       ],
       "retry": []
     }
@@ -11133,6 +11256,60 @@
       "lastSeen": "2026-12-18",
       "occurrences": 1,
       "closedOn": "2026-12-18"
+    },
+    {
+      "kind": "change",
+      "resourceId": "camden-board-game-club",
+      "name": "Board Game Club — social games nights",
+      "area": "camden",
+      "field": "access",
+      "currentValue": "Book the free ticket linked from the provider’s website for the next Lyttelton Arms, Camden event.",
+      "proposedValue": "Join the mailing list or check the website for details of the club’s planned return in 2027. No bookable event is currently listed.",
+      "reason": "Replace instructions to book a Camden event that is no longer listed.",
+      "sourceUrl": "https://www.boardgameclub.net/",
+      "evidence": "The current upcoming-events section says to watch for details of the club’s return in 2027 and provides a mailing-list route.",
+      "priority": "urgent",
+      "key": "c4345dda19a512cd2de3614d77a04c24afc5a1e06ae0919dbb8b5c91e8efa06f",
+      "status": "open",
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "occurrences": 1
+    },
+    {
+      "kind": "change",
+      "resourceId": "camden-board-game-club",
+      "name": "Board Game Club — social games nights",
+      "area": "camden",
+      "field": "check",
+      "currentValue": "Event admission is advertised as free; refreshments may cost extra. Check the current venue, date, age rules and access before attending.",
+      "proposedValue": "The club describes its games nights as free. Check the next date, venue, age rules and access when 2027 events are announced.",
+      "reason": "Keep the free-admission evidence while making clear that the next arrangements are not yet published.",
+      "sourceUrl": "https://www.boardgameclub.net/",
+      "evidence": "The provider describes the club as a free monthly games night for grown-ups and currently gives no next venue or date.",
+      "priority": "normal",
+      "key": "ec6e20bb8ed05144913f002b01166a0ee06ecea79d74124596d4ced210cef686",
+      "status": "open",
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "occurrences": 1
+    },
+    {
+      "kind": "change",
+      "resourceId": "camden-talking-therapies",
+      "name": "Camden NHS Talking Therapies",
+      "area": "camden",
+      "field": "who",
+      "currentValue": "Adults aged 18+ registered with a Camden GP.",
+      "proposedValue": "Adults aged 18+ who live in Camden or are registered with a Camden GP.",
+      "reason": "The current wording omits Camden residents whose GP is outside the borough.",
+      "sourceUrl": "https://www.northlondonmentalhealth.nhs.uk/service-details/service/nhs-talking-therapies-service-south-camden-141/",
+      "evidence": "The NHS trust states that adults registered with a Camden or Islington GP are eligible and that residents of either borough with a GP elsewhere are also accepted.",
+      "priority": "normal",
+      "key": "9b962167815dc14844a9f679620f9ce8c2069f52c69ae10d80ecb8c4ce571116",
+      "status": "open",
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "occurrences": 1
     }
   ]
 }

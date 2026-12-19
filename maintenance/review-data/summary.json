@@ -1,10 +1,10 @@
 {
-  "asOf": "2026-12-18",
+  "asOf": "2026-12-19",
   "total": 1047,
   "attempted": 1047,
   "attemptedInLast28Days": 1047,
   "sourceReadInLast28Days": 1046,
-  "lastRecordedRun": "2026-12-18",
+  "lastRecordedRun": "2026-12-19",
   "monthlySourceChecksOverdue": [
     {
       "id": "harrow-discovered-5b9ab492f902",
@@ -15,7 +15,62 @@
   ],
   "monthlyRoutineCapacity": 1344,
   "capacitySufficient": true,
-  "openChanges": [],
+  "openChanges": [
+    {
+      "kind": "change",
+      "resourceId": "camden-board-game-club",
+      "name": "Board Game Club — social games nights",
+      "area": "camden",
+      "field": "access",
+      "currentValue": "Book the free ticket linked from the provider’s website for the next Lyttelton Arms, Camden event.",
+      "proposedValue": "Join the mailing list or check the website for details of the club’s planned return in 2027. No bookable event is currently listed.",
+      "reason": "Replace instructions to book a Camden event that is no longer listed.",
+      "sourceUrl": "https://www.boardgameclub.net/",
+      "evidence": "The current upcoming-events section says to watch for details of the club’s return in 2027 and provides a mailing-list route.",
+      "priority": "urgent",
+      "key": "c4345dda19a512cd2de3614d77a04c24afc5a1e06ae0919dbb8b5c91e8efa06f",
+      "status": "open",
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "occurrences": 1
+    },
+    {
+      "kind": "change",
+      "resourceId": "camden-board-game-club",
+      "name": "Board Game Club — social games nights",
+      "area": "camden",
+      "field": "check",
+      "currentValue": "Event admission is advertised as free; refreshments may cost extra. Check the current venue, date, age rules and access before attending.",
+      "proposedValue": "The club describes its games nights as free. Check the next date, venue, age rules and access when 2027 events are announced.",
+      "reason": "Keep the free-admission evidence while making clear that the next arrangements are not yet published.",
+      "sourceUrl": "https://www.boardgameclub.net/",
+      "evidence": "The provider describes the club as a free monthly games night for grown-ups and currently gives no next venue or date.",
+      "priority": "normal",
+      "key": "ec6e20bb8ed05144913f002b01166a0ee06ecea79d74124596d4ced210cef686",
+      "status": "open",
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "occurrences": 1
+    },
+    {
+      "kind": "change",
+      "resourceId": "camden-talking-therapies",
+      "name": "Camden NHS Talking Therapies",
+      "area": "camden",
+      "field": "who",
+      "currentValue": "Adults aged 18+ registered with a Camden GP.",
+      "proposedValue": "Adults aged 18+ who live in Camden or are registered with a Camden GP.",
+      "reason": "The current wording omits Camden residents whose GP is outside the borough.",
+      "sourceUrl": "https://www.northlondonmentalhealth.nhs.uk/service-details/service/nhs-talking-therapies-service-south-camden-141/",
+      "evidence": "The NHS trust states that adults registered with a Camden or Islington GP are eligible and that residents of either borough with a GP elsewhere are also accepted.",
+      "priority": "normal",
+      "key": "9b962167815dc14844a9f679620f9ce8c2069f52c69ae10d80ecb8c4ce571116",
+      "status": "open",
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "occurrences": 1
+    }
+  ],
   "unableToVerify": [
     {
       "kind": "verification",
@@ -4220,6 +4275,11 @@
     {
       "day": "2026-12-18",
       "regular": 48,
+      "retries": 0
+    },
+    {
+      "day": "2026-12-19",
+      "regular": 8,
       "retries": 0
     }
   ]
