@@ -5924,19 +5924,23 @@
       "audiences": [
         "culture-faith"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-19",
+      "nextReview": "2027-01-16",
       "sourceUrl": "https://www.almanaar.org.uk/",
       "sourceOwner": "Al-Manaar Muslim Cultural Heritage Centre",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-19",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "phone",
+          "url"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "Current indexed content from Al-Manaar's official site confirms the North Kensington mosque and community centre, daily prayers, learning, pastoral care, community activities, contact route and published phone number. The page itself was not readable, so this is a limited indexed check.",
         "evidenceUrls": [
           "https://www.almanaar.org.uk/"
         ]
@@ -5961,20 +5965,24 @@
         "training",
         "mental health"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-19",
+      "nextReview": "2027-01-16",
       "sourceUrl": "https://allkind.org.uk/adult-services/allkind-skills-development/",
       "sourceOwner": "Allkind",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-19",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "check",
+          "url"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "Allkind's current page confirms supported digital, horticulture, employability and other skills training for eligible Kensington and Chelsea adults with severe or enduring mental health needs, using healthcare referral routes.",
         "evidenceUrls": [
           "https://allkind.org.uk/adult-services/allkind-skills-development/"
         ]
@@ -5987,7 +5995,7 @@
       "category": "Mental health and wellbeing",
       "description": "Peer groups and one-to-one support for living with intense emotions and relationship difficulties.",
       "who": "Adults 18+ living in K&C or Westminster; no diagnosis is required.",
-      "access": "Ask a healthcare professional to refer you.",
+      "access": "Ask a healthcare professional or a community or voluntary organisation to refer you. Self-enquiries are welcome, though a professional referral may still be needed depending on your needs.",
       "check": "A referral must be accepted before attending groups.",
       "url": "https://allkind.org.uk/adult-services/cen-peer-support/",
       "phone": "",
@@ -5999,8 +6007,8 @@
         "relationships",
         "trauma"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-19",
+      "nextReview": "2027-01-16",
       "sourceUrl": "https://allkind.org.uk/adult-services/cen-peer-support/",
       "sourceOwner": "Allkind",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -6008,13 +6016,17 @@
         "relationships"
       ],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-19",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "check",
+          "url"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "Allkind confirms the current peer groups, one-to-one support, eligibility and requirement for an accepted referral before joining groups. The current access wording is too narrow because referrals can also come from community or voluntary organisations, and self-enquiries are welcome although a professional referral may still be needed.",
         "evidenceUrls": [
           "https://allkind.org.uk/adult-services/cen-peer-support/"
         ]
@@ -6882,8 +6894,8 @@
         "daily living",
         "disability"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-19",
+      "nextReview": "2027-01-16",
       "sourceUrl": "https://www.rbkc.gov.uk/kensington-and-chelsea-adult-social-care-team",
       "sourceOwner": "Royal Borough of Kensington and Chelsea",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -6891,13 +6903,16 @@
         "disabled"
       ],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-19",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "access",
+          "phone",
+          "url"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "The council page confirms that people needing care and support can contact the Adult Social Care team to request a Needs Assessment, and it confirms the published daytime phone number.",
         "evidenceUrls": [
           "https://www.rbkc.gov.uk/kensington-and-chelsea-adult-social-care-team"
         ]
@@ -7083,8 +7098,8 @@
         "respite",
         "wellbeing"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-19",
+      "nextReview": "2027-01-16",
       "sourceUrl": "https://www.rbkc.gov.uk/health-and-social-care/adult-social-care/support-carers",
       "sourceOwner": "Royal Borough of Kensington and Chelsea",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -7092,14 +7107,17 @@
         "carers"
       ],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-19",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
+          "who",
+          "access",
+          "check",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "The council page confirms that unpaid carers can have a carer's assessment about the impact of caring on their wellbeing and daily life, and that it may be carried out separately from the assessment of the person they support.",
         "evidenceUrls": [
           "https://www.rbkc.gov.uk/health-and-social-care/adult-social-care/support-carers"
         ]
@@ -7124,8 +7142,8 @@
         "dance",
         "disability sport"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-19",
+      "nextReview": "2027-01-16",
       "sourceUrl": "https://www.rbkc.gov.uk/parks-leisure-and-culture/sports-and-leisure/activities-adults-parks-and-leisure-centres",
       "sourceOwner": "Royal Borough of Kensington and Chelsea",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -7133,13 +7151,16 @@
         "disabled"
       ],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-19",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "url"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "The council's current adult activities page still links to sport, dance, disability sport, fitness, swimming, walking and outdoor activities in borough parks and leisure centres, with venue or organiser links for the selected activity.",
         "evidenceUrls": [
           "https://www.rbkc.gov.uk/parks-leisure-and-culture/sports-and-leisure/activities-adults-parks-and-leisure-centres"
         ]
@@ -7386,7 +7407,7 @@
       "name": "Little Wormwood Scrubs — all ability cycling",
       "category": "Sport and movement",
       "description": "Try adapted cycles, tricycles and tandems in an off-road setting.",
-      "who": "Disabled adults and people who need extra support to cycle, including carers.",
+      "who": "People of any age or physical ability; the club is designed for people with learning, physical or sensory disabilities, and family members and carers are welcome.",
       "access": "Contact Bikeworks to check the next all ability cycling session.",
       "check": "Free sessions with cycles and helmets provided. Confirm times and which cycle suits your needs before travelling.",
       "url": "https://www.rbkc.gov.uk/streets-and-transport/getting-around/cycling-e-scooters-and-walking/all-ability-cycling-club",
@@ -7398,8 +7419,8 @@
         "disability",
         "carers"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-19",
+      "nextReview": "2027-01-16",
       "sourceUrl": "https://www.rbkc.gov.uk/streets-and-transport/getting-around/cycling-e-scooters-and-walking/all-ability-cycling-club",
       "sourceOwner": "Royal Borough of Kensington and Chelsea",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -7408,14 +7429,18 @@
         "carers"
       ],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-19",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
+          "who",
+          "access",
+          "check",
+          "phone",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "The council confirms that the free all-ability cycling club remains available with adapted cycles, helmets, trained instructors and Bikeworks contact details. Its eligibility is wider than the current directory wording: it is open to people of any age or physical ability, while being designed around disabled participants and welcoming family members and carers.",
         "evidenceUrls": [
           "https://www.rbkc.gov.uk/streets-and-transport/getting-around/cycling-e-scooters-and-walking/all-ability-cycling-club"
         ]
@@ -7440,21 +7465,24 @@
         "18+",
         "outdoors"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-19",
+      "nextReview": "2027-01-16",
       "sourceUrl": "https://www.londonsportstrust.org/single-project",
       "sourceOwner": "London Sports Trust",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-19",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
+          "who",
+          "access",
+          "check",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "London Sports Trust's current Active Tideway page confirms adult kayaking and paddle-fitness sessions at Cremorne, adult eligibility from age 18, paid adult bookings, and the requirement to complete a waiver and wear suitable footwear.",
         "evidenceUrls": [
           "https://www.londonsportstrust.org/single-project"
         ]
