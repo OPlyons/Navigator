@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "kind": "source_reviews",
+  "sourceDay": "2026-12-19",
+  "applied": [
+    {
+      "id": "camden-board-game-club",
+      "checkedOn": "2026-12-19",
+      "fields": [
+        "access",
+        "check"
+      ],
+      "beforeFingerprint": "59b7d253976821af322dd0aee06884be7d7d31c54cc51f0330fed69568a22b7a",
+      "afterFingerprint": "7e5229a82240af2f00b8949d56bb622e5ce98588a42514f0441a0850f95ec170"
+    },
+    {
+      "id": "camden-cindex",
+      "checkedOn": "2026-12-19",
+      "fields": [],
+      "beforeFingerprint": "9b620220494caf73359d0b882be6f925e905fd98f3d208db0c3e42ef556d53fa",
+      "afterFingerprint": "9b620220494caf73359d0b882be6f925e905fd98f3d208db0c3e42ef556d53fa"
+    },
+    {
+      "id": "camden-drug-alcohol",
+      "checkedOn": "2026-12-19",
+      "fields": [],
+      "beforeFingerprint": "f268e3643026e1b9bb46f663471503eec8c574192de7e9327b5a29ef6dc17c20",
+      "afterFingerprint": "f268e3643026e1b9bb46f663471503eec8c574192de7e9327b5a29ef6dc17c20"
+    },
+    {
+      "id": "camden-talking-therapies",
+      "checkedOn": "2026-12-19",
+      "fields": [
+        "who"
+      ],
+      "beforeFingerprint": "ed48fd4745e823da2fd2a211e1d0cac5ff8313ba87d0b3ae7ca60427c25bfaf9",
+      "afterFingerprint": "e945fd76e1eacb1d754f8fe6113f6e49a5fd7402ca7bf7f8c2141b77b2701106"
+    },
+    {
+      "id": "camden-west-hampstead-community-activities",
+      "checkedOn": "2026-12-19",
+      "fields": [],
+      "beforeFingerprint": "c45174bca7227302bc98638111ec438ef17898906ddda6114e030f226dd30c7e",
+      "afterFingerprint": "c45174bca7227302bc98638111ec438ef17898906ddda6114e030f226dd30c7e"
+    },
+    {
+      "id": "ealing-artification-acton",
+      "checkedOn": "2026-12-19",
+      "fields": [],
+      "beforeFingerprint": "bd0aba23a8f0eef4ced8ed31e8f7e5d3543bd9588cc264918ff42f6ab81da040",
+      "afterFingerprint": "bd0aba23a8f0eef4ced8ed31e8f7e5d3543bd9588cc264918ff42f6ab81da040"
+    },
+    {
+      "id": "ealing-autistic-community-cafe",
+      "checkedOn": "2026-12-19",
+      "fields": [],
+      "beforeFingerprint": "835a37419fb725be5bee758feced8e6d5a75186d9748a3a81af4d212609a22ff",
+      "afterFingerprint": "835a37419fb725be5bee758feced8e6d5a75186d9748a3a81af4d212609a22ff"
+    },
+    {
+      "id": "ealing-bereft-counselling",
+      "checkedOn": "2026-12-19",
+      "fields": [],
+      "beforeFingerprint": "e56462314cb13cbc55e774f338368581121b7ba715a579f00464751f7e94a10f",
+      "afterFingerprint": "e56462314cb13cbc55e774f338368581121b7ba715a579f00464751f7e94a10f"
+    }
+  ],
+  "skipped": []
+}
