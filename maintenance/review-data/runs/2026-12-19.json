@@ -244,6 +244,217 @@
       "findings": [],
       "kind": "regular",
       "fingerprint": "e56462314cb13cbc55e774f338368581121b7ba715a579f00464751f7e94a10f"
+    },
+    {
+      "id": "ealing-bloom",
+      "status": "changes_found",
+      "summary": "The provider confirms the Bloom offer, participating-hotel access and eligibility, and now publishes a Monday-to-Wednesday 12–4pm session window.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.wlmind.org.uk/get-support/bloom-assylum-seeker-support-ealing/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable West London Mind service page confirms the offer, hotel access, eligibility and published session window."
+        }
+      ],
+      "findings": [
+        {
+          "field": "check",
+          "currentValue": "This is a hotel-based service. Check whether the person’s accommodation is taking part and the current session times.",
+          "proposedValue": "This is a hotel-based service. Check whether the person’s accommodation is taking part. The provider lists sessions Monday to Wednesday, 12–4pm.",
+          "reason": "The current provider page now publishes a session window while retaining the participating-hotel restriction.",
+          "sourceUrl": "https://www.wlmind.org.uk/get-support/bloom-assylum-seeker-support-ealing/",
+          "evidence": "West London Mind states that Bloom runs Monday to Wednesday from 12–4pm and is delivered directly at participating sanctuary seeker hotels in Ealing.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "60dfe2a548eb5781f5c3c0aab0d818b425ea4c9c55568e6f7d2898fb9ca22a01"
+    },
+    {
+      "id": "ealing-community-health",
+      "status": "no_change_found",
+      "summary": "The NHS page continues to describe Ealing Community Partners community nursing, rehabilitation, long-term-condition and independence services, with access through service pages and the referral hub.",
+      "checkedFields": [
+        "name",
+        "description",
+        "access",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.westlondon.nhs.uk/our-services/adult/ealing-community-partners",
+          "ownerType": "nhs",
+          "retrieval": "page",
+          "note": "Readable NHS page confirms the service name, service groups and referral-hub route."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "94ffcb35ce57c8f2c7e1a79c5711401f58962a08d9979e4ac62452d76d26bb46"
+    },
+    {
+      "id": "ealing-discovered-67b573fba6fa",
+      "status": "unable_to_verify",
+      "summary": "The provider homepage confirms the Community Advice Programme name, but the programme detail link redirects to unrelated content and current scope, eligibility, appointment and cost details could not be verified.",
+      "checkedFields": [
+        "name"
+      ],
+      "sources": [
+        {
+          "url": "https://www.wlec.net/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable provider homepage confirms the Community Advice Programme and website; the programme detail link did not provide current programme specifics."
+        }
+      ],
+      "findings": [],
+      "failureReason": "The current programme detail route does not expose the named programme information needed to verify the listing beyond its name.",
+      "kind": "regular",
+      "fingerprint": "853032a91add17b8bfbe74fa85d168a08936d1ad51a6ce5b4f4a57bc8fa2cdfb"
+    },
+    {
+      "id": "ealing-health-complaints-advocacy",
+      "status": "no_change_found",
+      "summary": "The provider confirms the Ealing health complaints advocacy offer, adult/Ealing eligibility, self and professional referral routes, office hours and phone.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.wlmind.org.uk/get-support/independent-health-complaints-advocacy-ealing/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable West London Mind page confirms the offer, eligibility, access, hours and contact route."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "ff15954341051bc054ce93aee3a0c358b62c3fea4a973c0e77646bf444d155e8"
+    },
+    {
+      "id": "ealing-mental-health-advocacy",
+      "status": "no_change_found",
+      "summary": "The provider confirms the free Ealing IMHA offer, named inpatient settings and statutory eligibility, self/professional referral routes, office hours and phone.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.wlmind.org.uk/get-support/imha-independent-mental-health-advocacy/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable West London Mind page confirms service scope, free status, eligibility, access, hours and contact route."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "236d0e61da1a869dce115c8d5a438965b2d3f142df1d59766d7b9bb0a27b029e"
+    },
+    {
+      "id": "ealing-mind-pathways",
+      "status": "no_change_found",
+      "summary": "The provider confirms Ealing Pathways practical support, adult and Ealing/GP eligibility, detailed mental-health criteria, self/professional referral and phone route.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.wlmind.org.uk/get-support/out-of-hospitals-pathways/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable West London Mind page confirms the offer, detailed eligibility and referral routes."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "d922b4f1fedc482c8a9c472026b0cdb35f184cb456d4850e117b21bec7f891ed"
+    },
+    {
+      "id": "ealing-recovery-college",
+      "status": "changes_found",
+      "summary": "The NHS page confirms the free co-produced college and enrolment route, and explicitly states that it is for people aged 18 and over.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.westlondon.nhs.uk/our-services/adult/mental-health-services/recovery-college",
+          "ownerType": "nhs",
+          "retrieval": "page",
+          "note": "Readable NHS page confirms the free course offer, age/catchment, online enrolment, booking route, adjustments and phone."
+        }
+      ],
+      "findings": [
+        {
+          "field": "who",
+          "currentValue": "People living, working or studying in Ealing, Hounslow or Hammersmith and Fulham, including carers and families.",
+          "proposedValue": "People aged 18+ living, working or studying in Ealing, Hounslow or Hammersmith and Fulham, including carers and families.",
+          "reason": "The current NHS page explicitly states an age threshold of 18 and over.",
+          "sourceUrl": "https://www.westlondon.nhs.uk/our-services/adult/mental-health-services/recovery-college",
+          "evidence": "West London NHS Trust states that the college is for people aged 18 and over who live, work or study in the three named boroughs.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "3dab7d2456879cac01383ec1fd10a7928a3e374e48694213d97af472ed9f65f4"
+    },
+    {
+      "id": "ealing-rise",
+      "status": "no_change_found",
+      "summary": "The provider confirms the free confidential drug and alcohol offer, over-18 W/UB eligibility, self/professional access, Southall relocation and current phone route.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.changegrowlive.org/service/ealing-rise/our-hubs",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable Change Grow Live page confirms the offer, eligibility, access, Southall relocation, hours and phone."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "e9f056f05fba50062be278d204a2a96dc201d16483b2c896aac2e27163040e7d"
     }
   ]
 }

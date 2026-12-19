@@ -3603,13 +3603,22 @@
       "sourceUrls": [
         "https://www.moneyhelper.org.uk/en"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-19",
+      "nextEligibleCheck": "2027-01-09",
+      "dueOn": "2027-01-16",
+      "lastAttempt": "2026-12-19",
+      "lastOutcome": "source_confirmed",
+      "evidence": "MoneyHelper currently provides free, impartial, government-backed guidance across benefits, everyday money, debt, pensions, savings and work, with online tools and contact options.",
+      "attempts": [
+        {
+          "day": "2026-12-19",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://www.moneyhelper.org.uk/en"
+          ],
+          "evidence": "MoneyHelper currently provides free, impartial, government-backed guidance across benefits, everyday money, debt, pensions, savings and work, with online tools and contact options."
+        }
+      ]
     },
     "C5W5SyoI": {
       "title": "Spectrum Women",
@@ -7427,15 +7436,24 @@
         }
       ],
       "sourceUrls": [
-        "https://autangel.org.uk/"
+        "https://autangel.org.uk/our-community/our-groups/"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-19",
+      "nextEligibleCheck": "2027-01-09",
+      "dueOn": "2027-01-16",
+      "lastAttempt": "2026-12-19",
+      "lastOutcome": "source_confirmed",
+      "evidence": "AutAngel currently lists autistic-led peer, social and interest groups. Most groups are for people in and around Reading; its Queer and Young Adults online groups are open more widely. The page states the joining process and membership contributions, with support where payment is unaffordable.",
+      "attempts": [
+        {
+          "day": "2026-12-19",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://autangel.org.uk/our-community/our-groups/"
+          ],
+          "evidence": "AutAngel currently lists autistic-led peer, social and interest groups. Most groups are for people in and around Reading; its Queer and Young Adults online groups are open more widely. The page states the joining process and membership contributions, with support where payment is unaffordable."
+        }
+      ]
     },
     "ajsU0eny": {
       "title": "Understanding demand avoidance",
@@ -7451,13 +7469,22 @@
       "sourceUrls": [
         "https://www.pdasociety.org.uk/what-is-PDA/"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-19",
+      "nextEligibleCheck": "2027-01-09",
+      "dueOn": "2027-01-16",
+      "lastAttempt": "2026-12-19",
+      "lastOutcome": "source_confirmed",
+      "evidence": "The PDA Society currently explains demand avoidance and PDA as a profile found within some autistic people, with traits, lived-experience context and links to support approaches.",
+      "attempts": [
+        {
+          "day": "2026-12-19",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://www.pdasociety.org.uk/what-is-PDA/"
+          ],
+          "evidence": "The PDA Society currently explains demand avoidance and PDA as a profile found within some autistic people, with traits, lived-experience context and links to support approaches."
+        }
+      ]
     },
     "bbgGJd8Z": {
       "title": "Talk to Frank",
@@ -10222,12 +10249,12 @@
     "asOf": "2026-12-19",
     "total": 293,
     "sourceChecksOverdue": 0,
-    "eligibleRemaining": 62,
+    "eligibleRemaining": 59,
     "firstDueOn": "2026-12-22",
-    "remainingDueByFirstDeadline": 66,
-    "remainingCapacityByFirstDeadline": 69,
+    "remainingDueByFirstDeadline": 63,
+    "remainingCapacityByFirstDeadline": 66,
     "minimumShortfallByFirstDeadline": 0,
     "capacitySufficient": true,
-    "note": "A supplementary review on 18 December matched 160 named resources to their linked content. It is separate from the 75 routine attempts since 15 December. 66 remain due by 22 December, including four unresolved retries. Additional failures can still affect coverage. Harrow Talking Therapies GP eligibility remains unconfirmed."
+    "note": "A supplementary review on 18 December matched 160 named resources to their linked content. It is separate from the 78 routine attempts since 15 December. 63 remain due by 22 December, including four unresolved retries. Additional failures can still affect coverage. Harrow Talking Therapies GP eligibility remains unconfirmed."
   }
 }

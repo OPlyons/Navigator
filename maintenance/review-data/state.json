@@ -5586,6 +5586,172 @@
       "consecutiveFailures": 0,
       "retryCount": 0,
       "nextRetry": null
+    },
+    "ealing-bloom": {
+      "name": "Bloom: Sanctuary Seeker Support",
+      "area": "ealing",
+      "fingerprint": "60dfe2a548eb5781f5c3c0aab0d818b425ea4c9c55568e6f7d2898fb9ca22a01",
+      "lastAttempt": "2026-12-19",
+      "lastRegularAttempt": "2026-12-19",
+      "lastSourceRead": "2026-12-19",
+      "lastOutcome": "changes_found",
+      "lastSummary": "The provider confirms the Bloom offer, participating-hotel access and eligibility, and now publishes a Monday-to-Wednesday 12–4pm session window.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "ealing-community-health": {
+      "name": "Ealing Community Partners",
+      "area": "ealing",
+      "fingerprint": "94ffcb35ce57c8f2c7e1a79c5711401f58962a08d9979e4ac62452d76d26bb46",
+      "lastAttempt": "2026-12-19",
+      "lastRegularAttempt": "2026-12-19",
+      "lastSourceRead": "2026-12-19",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "The NHS page continues to describe Ealing Community Partners community nursing, rehabilitation, long-term-condition and independence services, with access through service pages and the referral hub.",
+      "checkedFields": [
+        "name",
+        "description",
+        "access",
+        "url"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "ealing-discovered-67b573fba6fa": {
+      "name": "Ealing Community Advice Programme — free legal advice",
+      "area": "ealing",
+      "fingerprint": "853032a91add17b8bfbe74fa85d168a08936d1ad51a6ce5b4f4a57bc8fa2cdfb",
+      "lastAttempt": "2026-12-19",
+      "lastRegularAttempt": "2026-12-19",
+      "lastSourceRead": null,
+      "lastOutcome": "unable_to_verify",
+      "lastSummary": "The provider homepage confirms the Community Advice Programme name, but the programme detail link redirects to unrelated content and current scope, eligibility, appointment and cost details could not be verified.",
+      "checkedFields": [
+        "name"
+      ],
+      "consecutiveFailures": 1,
+      "retryCount": 0,
+      "nextRetry": "2026-12-20"
+    },
+    "ealing-health-complaints-advocacy": {
+      "name": "Independent Health Complaints Advocacy: Ealing",
+      "area": "ealing",
+      "fingerprint": "ff15954341051bc054ce93aee3a0c358b62c3fea4a973c0e77646bf444d155e8",
+      "lastAttempt": "2026-12-19",
+      "lastRegularAttempt": "2026-12-19",
+      "lastSourceRead": "2026-12-19",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "The provider confirms the Ealing health complaints advocacy offer, adult/Ealing eligibility, self and professional referral routes, office hours and phone.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "ealing-mental-health-advocacy": {
+      "name": "Independent Mental Health Advocacy: Ealing",
+      "area": "ealing",
+      "fingerprint": "236d0e61da1a869dce115c8d5a438965b2d3f142df1d59766d7b9bb0a27b029e",
+      "lastAttempt": "2026-12-19",
+      "lastRegularAttempt": "2026-12-19",
+      "lastSourceRead": "2026-12-19",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "The provider confirms the free Ealing IMHA offer, named inpatient settings and statutory eligibility, self/professional referral routes, office hours and phone.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "ealing-mind-pathways": {
+      "name": "West London Mind: Ealing Pathways",
+      "area": "ealing",
+      "fingerprint": "d922b4f1fedc482c8a9c472026b0cdb35f184cb456d4850e117b21bec7f891ed",
+      "lastAttempt": "2026-12-19",
+      "lastRegularAttempt": "2026-12-19",
+      "lastSourceRead": "2026-12-19",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "The provider confirms Ealing Pathways practical support, adult and Ealing/GP eligibility, detailed mental-health criteria, self/professional referral and phone route.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "ealing-recovery-college": {
+      "name": "West London Wellbeing & Recovery College",
+      "area": "ealing",
+      "fingerprint": "3dab7d2456879cac01383ec1fd10a7928a3e374e48694213d97af472ed9f65f4",
+      "lastAttempt": "2026-12-19",
+      "lastRegularAttempt": "2026-12-19",
+      "lastSourceRead": "2026-12-19",
+      "lastOutcome": "changes_found",
+      "lastSummary": "The NHS page confirms the free co-produced college and enrolment route, and explicitly states that it is for people aged 18 and over.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "ealing-rise": {
+      "name": "Ealing RISE: drug and alcohol support",
+      "area": "ealing",
+      "fingerprint": "e9f056f05fba50062be278d204a2a96dc201d16483b2c896aac2e27163040e7d",
+      "lastAttempt": "2026-12-19",
+      "lastRegularAttempt": "2026-12-19",
+      "lastSourceRead": "2026-12-19",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "The provider confirms the free confidential drug and alcohol offer, over-18 W/UB eligibility, self/professional access, Southall relocation and current phone route.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
     }
   },
   "days": {
@@ -6061,7 +6227,15 @@
         "camden-west-hampstead-community-activities",
         "ealing-artification-acton",
         "ealing-autistic-community-cafe",
-        "ealing-bereft-counselling"
+        "ealing-bereft-counselling",
+        "ealing-bloom",
+        "ealing-community-health",
+        "ealing-discovered-67b573fba6fa",
+        "ealing-health-complaints-advocacy",
+        "ealing-mental-health-advocacy",
+        "ealing-mind-pathways",
+        "ealing-recovery-college",
+        "ealing-rise"
       ],
       "retry": []
     }
@@ -11270,10 +11444,11 @@
       "evidence": "The current upcoming-events section says to watch for details of the club’s return in 2027 and provides a mailing-list route.",
       "priority": "urgent",
       "key": "c4345dda19a512cd2de3614d77a04c24afc5a1e06ae0919dbb8b5c91e8efa06f",
-      "status": "open",
+      "status": "applied",
       "firstSeen": "2026-12-19",
       "lastSeen": "2026-12-19",
-      "occurrences": 1
+      "occurrences": 1,
+      "closedOn": "2026-12-19"
     },
     {
       "kind": "change",
@@ -11288,10 +11463,11 @@
       "evidence": "The provider describes the club as a free monthly games night for grown-ups and currently gives no next venue or date.",
       "priority": "normal",
       "key": "ec6e20bb8ed05144913f002b01166a0ee06ecea79d74124596d4ced210cef686",
-      "status": "open",
+      "status": "applied",
       "firstSeen": "2026-12-19",
       "lastSeen": "2026-12-19",
-      "occurrences": 1
+      "occurrences": 1,
+      "closedOn": "2026-12-19"
     },
     {
       "kind": "change",
@@ -11306,6 +11482,57 @@
       "evidence": "The NHS trust states that adults registered with a Camden or Islington GP are eligible and that residents of either borough with a GP elsewhere are also accepted.",
       "priority": "normal",
       "key": "9b962167815dc14844a9f679620f9ce8c2069f52c69ae10d80ecb8c4ce571116",
+      "status": "applied",
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "occurrences": 1,
+      "closedOn": "2026-12-19"
+    },
+    {
+      "kind": "change",
+      "resourceId": "ealing-bloom",
+      "name": "Bloom: Sanctuary Seeker Support",
+      "area": "ealing",
+      "field": "check",
+      "currentValue": "This is a hotel-based service. Check whether the person’s accommodation is taking part and the current session times.",
+      "proposedValue": "This is a hotel-based service. Check whether the person’s accommodation is taking part. The provider lists sessions Monday to Wednesday, 12–4pm.",
+      "reason": "The current provider page now publishes a session window while retaining the participating-hotel restriction.",
+      "sourceUrl": "https://www.wlmind.org.uk/get-support/bloom-assylum-seeker-support-ealing/",
+      "evidence": "West London Mind states that Bloom runs Monday to Wednesday from 12–4pm and is delivered directly at participating sanctuary seeker hotels in Ealing.",
+      "priority": "normal",
+      "key": "a5e529a92ea5e8447bdea82cde18ba495250f97d7a7c263a11d739bae30a82e1",
+      "status": "open",
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "occurrences": 1
+    },
+    {
+      "kind": "verification",
+      "resourceId": "ealing-discovered-67b573fba6fa",
+      "name": "Ealing Community Advice Programme — free legal advice",
+      "area": "ealing",
+      "reason": "The current programme detail route does not expose the named programme information needed to verify the listing beyond its name.",
+      "sourceUrl": "https://www.wlec.net/",
+      "priority": "normal",
+      "key": "43035a9d013e8ff4b149df1290109b3272ec4d13565441efa0eb84ef2a329523",
+      "status": "open",
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "occurrences": 1
+    },
+    {
+      "kind": "change",
+      "resourceId": "ealing-recovery-college",
+      "name": "West London Wellbeing & Recovery College",
+      "area": "ealing",
+      "field": "who",
+      "currentValue": "People living, working or studying in Ealing, Hounslow or Hammersmith and Fulham, including carers and families.",
+      "proposedValue": "People aged 18+ living, working or studying in Ealing, Hounslow or Hammersmith and Fulham, including carers and families.",
+      "reason": "The current NHS page explicitly states an age threshold of 18 and over.",
+      "sourceUrl": "https://www.westlondon.nhs.uk/our-services/adult/mental-health-services/recovery-college",
+      "evidence": "West London NHS Trust states that the college is for people aged 18 and over who live, work or study in the three named boroughs.",
+      "priority": "normal",
+      "key": "3193038294194371169014b126bb9d11906a7073720313bd908808e2899d847f",
       "status": "open",
       "firstSeen": "2026-12-19",
       "lastSeen": "2026-12-19",
