@@ -4186,20 +4186,23 @@
         "group rides",
         "Kenton"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-19",
+      "nextReview": "2027-01-16",
       "sourceUrl": "https://www.harrowcyclehub.org/",
       "sourceOwner": "Harrow Cycle Hub",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-19",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "access",
+          "check",
+          "url"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "Current indexed provider content confirms Harrow Cycle Hub’s learn-to-ride courses for teenagers and adults, free led rides, bike hire, and its Kenton Recreation Ground base. The provider page was not directly readable, so this is a limited indexed check.",
         "evidenceUrls": [
           "https://www.harrowcyclehub.org/"
         ]
@@ -4224,8 +4227,8 @@
         "trikes",
         "Kenton"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-19",
+      "nextReview": "2027-01-16",
       "sourceUrl": "https://www.harrowcyclehub.org/",
       "sourceOwner": "Harrow Cycle Hub",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -4233,15 +4236,19 @@
         "disabled"
       ],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-19",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "check",
+          "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "Current indexed provider content confirms the Wheels for All offer at Kenton Recreation Ground, adapted cycles, supported sessions and the listed session price. The provider page was not directly readable, so this is a limited indexed check.",
         "evidenceUrls": [
-          "https://wheelsforall.org.uk/locations/harrow-wheels-for-all"
+          "https://www.harrowcyclehub.org/"
         ]
       }
     },
@@ -4354,22 +4361,22 @@
         "gardening",
         "outdoors"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-19",
+      "nextReview": "2027-01-16",
       "sourceUrl": "https://www2.tcv.org.uk/cgi-bin/greengym/green_gyms?r=5",
       "sourceOwner": "The Conservation Volunteers",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-19",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
-          "access",
+          "phone",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "TCV’s readable Green Gym pages confirm Harrow Green Gym, its conservation-volunteering purpose, its current provider route and the listed telephone number.",
         "evidenceUrls": [
           "https://www2.tcv.org.uk/cgi-bin/greengym/green_gyms?r=5",
           "https://www.tcv.org.uk/greengym/"
@@ -5138,8 +5145,8 @@
         "Hatch End",
         "community"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-19",
+      "nextReview": "2027-01-16",
       "sourceUrl": "https://www.kolchai.org/",
       "sourceOwner": "Kol Chai Reform Jewish Community",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -5147,16 +5154,21 @@
         "culture-faith"
       ],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-19",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
+          "who",
+          "access",
+          "check",
+          "phone",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "Kol Chai’s current website confirms the Hatch End Reform Jewish community, its social and learning groups, visitor invitation, special subscription arrangements and listed telephone number.",
         "evidenceUrls": [
-          "https://www.kolchai.org/"
+          "https://www.kolchai.org/",
+          "https://www.kolchai.org/contact/"
         ]
       }
     },
@@ -14572,20 +14584,23 @@
         "Ruislip",
         "Uxbridge"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-19",
+      "nextReview": "2027-01-16",
       "sourceUrl": "https://hillingdonac.co.uk/hillingdon-athletic-club-adults-information/",
       "sourceOwner": "Hillingdon Athletic Club",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-19",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "access",
+          "check",
+          "url"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "Current indexed club content confirms adult running and athletics in Ruislip and Uxbridge, the free four-week coaching trial and possible stadium entry fees. The page was not directly readable, so this is a limited indexed check.",
         "evidenceUrls": [
           "https://hillingdonac.co.uk/hillingdon-athletic-club-adults-information/"
         ]
@@ -15520,8 +15535,8 @@
         "mental health",
         "emotional support"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-19",
+      "nextReview": "2027-01-16",
       "sourceUrl": "https://www.mindinhillingdon.org.uk/our-services/the-mental-health-carers-project/",
       "sourceOwner": "Mind in Hillingdon",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -15529,13 +15544,18 @@
         "carers"
       ],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-19",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "check",
+          "phone",
+          "url"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "Mind in Hillingdon’s current page confirms practical, emotional and psychological support for adult carers of someone with a mental health issue living in Hillingdon, including individual, group and family support by appointment.",
         "evidenceUrls": [
           "https://www.mindinhillingdon.org.uk/our-services/the-mental-health-carers-project/"
         ]
@@ -33457,8 +33477,8 @@
         "free",
         "paid"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-19",
+      "nextReview": "2027-01-16",
       "sourceUrl": "https://www.mindinhillingdon.org.uk/our-services/counselling/",
       "sourceOwner": "Mind in Hillingdon",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -33467,15 +33487,22 @@
         "talking-therapies"
       ],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-19",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "check",
+          "phone",
+          "url"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "Mind in Hillingdon’s current counselling pages confirm in-person and online counselling, the free route’s age, residency, GP and income criteria, self-referral, and the £40 paid assessment and weekly session fees.",
         "evidenceUrls": [
-          "https://www.mindinhillingdon.org.uk/our-services/counselling/"
+          "https://www.mindinhillingdon.org.uk/our-services/counselling/",
+          "https://www.mindinhillingdon.org.uk/our-services/counselling/the-free-counselling-service/",
+          "https://www.mindinhillingdon.org.uk/our-services/counselling/low-cost-private-counselling/"
         ]
       }
     },
