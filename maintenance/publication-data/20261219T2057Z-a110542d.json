@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "kind": "source_reviews",
+  "sourceDay": "2026-12-19",
+  "applied": [
+    {
+      "id": "kensington-chelsea-active-tideway",
+      "checkedOn": "2026-12-19",
+      "fields": [],
+      "beforeFingerprint": "d5250b1608937cbbc151c68c9039eb72d9741c345631f4a6b11922839ae4d584",
+      "afterFingerprint": "d5250b1608937cbbc151c68c9039eb72d9741c345631f4a6b11922839ae4d584"
+    },
+    {
+      "id": "kensington-chelsea-adult-active-finder",
+      "checkedOn": "2026-12-19",
+      "fields": [],
+      "beforeFingerprint": "d6a9ad650c757882e6c5d422b88bae73ea70aef9402d85d0f19bc60bfff83e52",
+      "afterFingerprint": "d6a9ad650c757882e6c5d422b88bae73ea70aef9402d85d0f19bc60bfff83e52"
+    },
+    {
+      "id": "kensington-chelsea-adult-social-care",
+      "checkedOn": "2026-12-19",
+      "fields": [],
+      "beforeFingerprint": "e3a3d7a52840c0c997c192c1f188de5bbf52859b34b37fb7382e31fa9b1682f2",
+      "afterFingerprint": "e3a3d7a52840c0c997c192c1f188de5bbf52859b34b37fb7382e31fa9b1682f2"
+    },
+    {
+      "id": "kensington-chelsea-all-ability-cycling",
+      "checkedOn": "2026-12-19",
+      "fields": [
+        "who"
+      ],
+      "beforeFingerprint": "1897068bb8a6abecd6e4b0eba7048bd44ef139ac0e1e235974964b7cc84ed5b7",
+      "afterFingerprint": "1bd69b434ac23313d78f063e22004039d1dde8b1a9ea9cf43ed8e940a9ae6fb8"
+    },
+    {
+      "id": "kensington-chelsea-allkind-skills",
+      "checkedOn": "2026-12-19",
+      "fields": [],
+      "beforeFingerprint": "6832bd87d87a275ffb24d1a5e141c277b8610c045e205e9f95719cdb43d8d60d",
+      "afterFingerprint": "6832bd87d87a275ffb24d1a5e141c277b8610c045e205e9f95719cdb43d8d60d"
+    },
+    {
+      "id": "kensington-chelsea-almanaar-faith",
+      "checkedOn": "2026-12-19",
+      "fields": [],
+      "beforeFingerprint": "d3f698cc05c419e95c308e305bd933c785cad635596308693e7501530ef31dfd",
+      "afterFingerprint": "d3f698cc05c419e95c308e305bd933c785cad635596308693e7501530ef31dfd"
+    },
+    {
+      "id": "kensington-chelsea-carer-assessment",
+      "checkedOn": "2026-12-19",
+      "fields": [],
+      "beforeFingerprint": "2db4cf124d620b17841a45d40382e8fd8b5d12a9ceb6793090471feddd4e9f21",
+      "afterFingerprint": "2db4cf124d620b17841a45d40382e8fd8b5d12a9ceb6793090471feddd4e9f21"
+    },
+    {
+      "id": "kensington-chelsea-cen-peer",
+      "checkedOn": "2026-12-19",
+      "fields": [
+        "access"
+      ],
+      "beforeFingerprint": "1c99a9a07dce6a162f44408d94c3f8cd8a8a50595080f5a46f522b74a05e9187",
+      "afterFingerprint": "80a0ec549b99b4db5fbff0b88b5e26e5f45ec37915146c71229b6f5231a3e498"
+    }
+  ],
+  "skipped": []
+}
