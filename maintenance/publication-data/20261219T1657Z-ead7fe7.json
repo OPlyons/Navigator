@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "kind": "source_reviews",
+  "sourceDay": "2026-12-19",
+  "applied": [
+    {
+      "id": "hillingdon-mind-recovery",
+      "checkedOn": "2026-12-19",
+      "fields": [
+        "who"
+      ],
+      "beforeFingerprint": "966141e73f6ef60ec9e9d5a50893e0fb71d3060df848ca09c82be8374057001c",
+      "afterFingerprint": "73391502f80ea947d1d5cbb919e59c98e5ee02a7a62856590d718f8f637b7829"
+    },
+    {
+      "id": "hillingdon-reap-english-community",
+      "checkedOn": "2026-12-19",
+      "fields": [],
+      "beforeFingerprint": "8b35a9e90c639fb9e77f8e0a31e76043ede5cdc24fe2904f57aa295d0a0e23fc",
+      "afterFingerprint": "8b35a9e90c639fb9e77f8e0a31e76043ede5cdc24fe2904f57aa295d0a0e23fc"
+    },
+    {
+      "id": "hounslow-discovered-723bbafdaf50",
+      "checkedOn": "2026-12-19",
+      "fields": [
+        "phone"
+      ],
+      "beforeFingerprint": "1cb625c63ee073b23673e867c4dbb9b5de5c9a5eead0dc19602f450505a59834",
+      "afterFingerprint": "316b0f0c67f3630cfeb7765459a8acea828a9379f5c4f4c9e9aa8dc9d6f65abe"
+    },
+    {
+      "id": "islington-discovered-581335e8a072",
+      "checkedOn": "2026-12-19",
+      "fields": [],
+      "beforeFingerprint": "c1caca349a953ba2c375176d3050f815524a96439423b19234fc7677779a5e21",
+      "afterFingerprint": "c1caca349a953ba2c375176d3050f815524a96439423b19234fc7677779a5e21"
+    },
+    {
+      "id": "islington-discovered-9cbdb1b4173c",
+      "checkedOn": "2026-12-19",
+      "fields": [],
+      "beforeFingerprint": "01469a3955a2693692d596ad3f9897471a693f61aef9d01e3d80d0770ffdddf6",
+      "afterFingerprint": "01469a3955a2693692d596ad3f9897471a693f61aef9d01e3d80d0770ffdddf6"
+    },
+    {
+      "id": "islington-hand-in-hand-peer-travel",
+      "checkedOn": "2026-12-19",
+      "fields": [],
+      "beforeFingerprint": "bef3d6c5c1986ac5f075a9218d25669d5c1db58e279061a4b6f798237b93d56a",
+      "afterFingerprint": "bef3d6c5c1986ac5f075a9218d25669d5c1db58e279061a4b6f798237b93d56a"
+    },
+    {
+      "id": "islington-mind-recovery-pathway",
+      "checkedOn": "2026-12-19",
+      "fields": [],
+      "beforeFingerprint": "bed080088df9ee26deec18ef434257d0ed9a9e7cc4cb6abe4c3aabad412c2552",
+      "afterFingerprint": "bed080088df9ee26deec18ef434257d0ed9a9e7cc4cb6abe4c3aabad412c2552"
+    }
+  ],
+  "skipped": []
+}

@@ -15567,7 +15567,7 @@
       "name": "Mind in Hillingdon: recovery and wellbeing",
       "category": "Mental health and wellbeing",
       "description": "One-to-one support, social activities and help to build confidence and connections.",
-      "who": "Hillingdon residents aged 18 and over who want support with their mental health and recovery.",
+      "who": "Hillingdon residents aged 18 or over who are motivated and well enough to engage with the service and work towards recovery-focused goals.",
       "access": "Complete the online referral form yourself, ask someone to help, or call Mind.",
       "check": "An assessment is needed. Referral processing can take five working days. Visits are by appointment; ask about activity costs.",
       "url": "https://www.mindinhillingdon.org.uk/our-services/adult-mental-health-recovery-and-wellbeing-service/",
@@ -15580,20 +15580,26 @@
         "confidence",
         "self-referral"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-19",
+      "nextReview": "2027-01-16",
       "sourceUrl": "https://www.mindinhillingdon.org.uk/our-services/adult-mental-health-recovery-and-wellbeing-service/",
       "sourceOwner": "Mind in Hillingdon",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-19",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "check",
+          "phone",
+          "url",
+          "coverage"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "The current Mind in Hillingdon page confirms the recovery service, assessment-led activities, self-referral and third-party referral, the service phone and appointment-only visits. It states a narrower eligibility condition than the directory currently shows: residents must be aged 18 or over, motivated and well enough to engage, and working towards recovery-focused goals.",
         "evidenceUrls": [
           "https://www.mindinhillingdon.org.uk/our-services/adult-mental-health-recovery-and-wellbeing-service/"
         ]
@@ -15709,19 +15715,24 @@
       "audiences": [
         "culture-faith"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-19",
+      "nextReview": "2027-01-16",
       "sourceUrl": "https://reap.org.uk/",
       "sourceOwner": "Refugees in Effective & Active Partnership — REAP",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-19",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "access",
+          "check",
+          "phone",
+          "url",
+          "coverage"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "Current official REAP indexing confirms free term-time Thursday English groups in Yiewsley, open registration, the published joining contact and separately advertised community lunches. The provider page itself was not readable in the research tool, so this was a limited indexed check; lunch cost and accessibility were not confirmed.",
         "evidenceUrls": [
           "https://reap.org.uk/"
         ]
@@ -38090,18 +38101,21 @@
       ],
       "audiences": [],
       "sourceUrl": "https://www.islingtonmind.org.uk/mental-health-recovery-pathway/",
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-19",
+      "nextReview": "2027-01-16",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-19",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
-          "url"
+          "who",
+          "access",
+          "url",
+          "coverage"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "The current Islington Mind page confirms the Mental Health Recovery Pathway for people aged 18 or over who live in Islington or have an Islington GP, with or without a diagnosis. It confirms individual practical and emotional support, day-centre peer support, group activities and an on-page referral form.",
         "evidenceUrls": [
           "https://www.islingtonmind.org.uk/mental-health-recovery-pathway/"
         ]
@@ -38172,18 +38186,22 @@
       ],
       "audiences": [],
       "sourceUrl": "https://www.islingtonmind.org.uk/hand-in-hand-service/",
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-19",
+      "nextReview": "2027-01-16",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-19",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
-          "url"
+          "who",
+          "access",
+          "check",
+          "url",
+          "coverage"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "The current Islington Mind page confirms peer travel buddies with lived experience for appointments, activities, shopping and local walks; eligibility for Islington residents or people with an Islington GP; weekday availability; the referral form; an initial assessment for new service users; and the request for one week's notice where possible. Staff personal numbers were not copied into the directory.",
         "evidenceUrls": [
           "https://www.islingtonmind.org.uk/hand-in-hand-service/"
         ]
@@ -39579,7 +39597,7 @@
       "url": "https://www.westlondon.nhs.uk/our-services/adult/mental-health-services/hounslow",
       "sourceUrl": "https://www.westlondon.nhs.uk/our-services/adult/mental-health-services/hounslow",
       "sourceOwner": "West London NHS Trust",
-      "phone": "",
+      "phone": "07466 736718",
       "picture": "community",
       "tags": [
         "Hounslow Wellbeing Network",
@@ -39592,19 +39610,23 @@
         "crafts"
       ],
       "audiences": [],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-19",
+      "nextReview": "2027-01-16",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-19",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "access",
+          "phone",
+          "url",
+          "coverage"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "The current West London NHS Trust page confirms the Hounslow Wellbeing Network's social and community purpose, local venues, email and a service telephone number. It does not state that the offer is free or limited to adults, so those published details were not treated as verified. The missing general service phone can be added from the readable NHS page.",
         "evidenceUrls": [
-          "https://www.hounslowhealthandcare.org/news-and-campaigns/news/free-hounslow-wellbeing-network-residents"
+          "https://www.westlondon.nhs.uk/our-services/adult/mental-health-services/hounslow"
         ]
       }
     },
@@ -40043,18 +40065,21 @@
         "lgbtq",
         "trans"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-19",
+      "nextReview": "2027-01-16",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-19",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
-          "url"
+          "who",
+          "access",
+          "url",
+          "coverage"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "The current Islington Mind page confirms Outcome as its community-led LGBTQI+ mental health project, welcoming LGBTQI+ people from across London, with an online or in-person Tuesday offer and self-referral by form, phone or email. The detailed activity list and lunch charge were not re-confirmed from this page.",
         "evidenceUrls": [
           "https://www.islingtonmind.org.uk/our-services/outcome/"
         ]
@@ -40268,19 +40293,25 @@
         "self-referral"
       ],
       "audiences": [],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-19",
+      "nextReview": "2027-01-16",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-19",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "check",
+          "phone",
+          "url",
+          "coverage"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "The current North London NHS page confirms Islington Better Lives, free and confidential support for people and families affected by drug or alcohol problems, its assessment and recovery support, self-referral and professional or family referral, site contacts and Islington coverage. The directory's listed phone remains a current service-site number.",
         "evidenceUrls": [
-          "https://www.islington.gov.uk/social-care-and-health/health-services-in-islington/drugs-and-alcohol/get-help/treatment"
+          "https://drugandalcohol.northlondonmentalhealth.nhs.uk/islington/"
         ]
       }
     },
