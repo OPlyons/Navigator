@@ -11353,8 +11353,8 @@
       "category": "Social connection and activities",
       "description": "A monthly grown-ups’ games night with party, trivia and sociable tabletop games.",
       "who": "Adults, including people new to board games or attending on their own.",
-      "access": "Book the free ticket linked from the provider’s website for the next Lyttelton Arms, Camden event.",
-      "check": "Event admission is advertised as free; refreshments may cost extra. Check the current venue, date, age rules and access before attending.",
+      "access": "Join the mailing list or check the website for details of the club’s planned return in 2027. No bookable event is currently listed.",
+      "check": "The club describes its games nights as free. Check the next date, venue, age rules and access when 2027 events are announced.",
       "url": "https://www.boardgameclub.net/",
       "phone": "",
       "picture": "community",
@@ -11368,20 +11368,23 @@
         "free admission"
       ],
       "audiences": [],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-19",
+      "nextReview": "2027-01-16",
       "sourceUrl": "https://www.boardgameclub.net/",
       "sourceOwner": "Board Game Club",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-19",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
+          "who",
+          "access",
+          "check",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "The provider currently lists no bookable event and asks people to watch for its return in 2027. Its monthly games nights are described as free and open to people without previous experience.",
         "evidenceUrls": [
           "https://www.boardgameclub.net/"
         ]
@@ -11761,21 +11764,29 @@
         "recovery",
         "families"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-19",
+      "nextReview": "2027-01-16",
       "sourceUrl": "https://www.changegrowlive.org/service/camden-drug-alcohol",
       "sourceOwner": "Change Grow Live",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-19",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "check",
+          "phone",
+          "url",
+          "coverage"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "Change Grow Live confirms free open-access support for Camden adults, self-referral, professional referral with permission, multiple appointment locations and the published phone number.",
         "evidenceUrls": [
+          "https://www.changegrowlive.org/service/camden-drug-alcohol",
+          "https://www.changegrowlive.org/service/camden-drug-alcohol/referrals",
           "https://www.changegrowlive.org/service/camden-drug-alcohol/refer-someone-else"
         ]
       }
@@ -11986,7 +11997,7 @@
       "name": "Camden NHS Talking Therapies",
       "category": "Mental health and wellbeing",
       "description": "Free talking therapy for difficulties such as anxiety, depression, stress and sleep problems.",
-      "who": "Adults aged 18+ registered with a Camden GP.",
+      "who": "Adults aged 18+ who live in Camden or are registered with a Camden GP.",
       "access": "Request an appointment online, call the Camden team or ask your GP to refer.",
       "check": "The team will assess which support fits your needs. This is not an urgent crisis service.",
       "url": "https://www.camdenandislingtontalkingtherapies.nhs.uk/request-an-appointment/",
@@ -11999,23 +12010,28 @@
         "sleep",
         "self-referral"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-19",
+      "nextReview": "2027-01-16",
       "sourceUrl": "https://www.camdenandislingtontalkingtherapies.nhs.uk/request-an-appointment/",
       "sourceOwner": "Camden and Islington NHS Talking Therapies",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-19",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
-          "url"
+          "who",
+          "access",
+          "check",
+          "phone",
+          "url",
+          "coverage"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "The original appointment page was not readable in this check. The current North London NHS Foundation Trust page confirms the Camden service, phone and referral routes, and says Camden residents may also use it when their GP is elsewhere.",
         "evidenceUrls": [
-          "https://www.camdenandislingtontalkingtherapies.nhs.uk/request-an-appointment/"
+          "https://www.northlondonmentalhealth.nhs.uk/service-details/service/nhs-talking-therapies-service-south-camden-141/"
         ]
       }
     },
@@ -12118,21 +12134,24 @@
         "community",
         "support"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-19",
+      "nextReview": "2027-01-16",
       "sourceUrl": "https://cindex.camden.gov.uk/kb5/camden/cd/home.page",
       "sourceOwner": "Camden Council / Cindex",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-19",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
-          "url"
+          "who",
+          "access",
+          "url",
+          "coverage"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "Camden Council’s live directory confirms a searchable collection of services, organisations and groups in Camden. Individual entries still need checking with their providers.",
         "evidenceUrls": [
           "https://cindex.camden.gov.uk/kb5/camden/cd/home.page"
         ]
@@ -13550,21 +13569,23 @@
         "west hampstead community activities",
         "Social connection and activities"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-19",
+      "nextReview": "2027-01-16",
       "sourceUrl": "https://cawh.org.uk/page/activities-for-adults",
       "sourceOwner": "Community Association for West Hampstead",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-19",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
+          "access",
+          "check",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "The community centre’s live booking page confirms monthly adult events and courses, including films, talks, lunches, quizzes and wellbeing activities. First-time adult-course participants complete a registration form; prices and booking vary.",
         "evidenceUrls": [
           "https://cawh.org.uk/page/activities-for-adults"
         ]
@@ -23511,21 +23532,23 @@
         "artification acton",
         "Arts and creativity"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-19",
+      "nextReview": "2027-01-16",
       "sourceUrl": "https://artification.org.uk/events/",
       "sourceOwner": "ARTification",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-19",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
+          "access",
+          "check",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "Indexed official content confirms ARTification’s Acton exhibitions, community projects and events at North Acton Pavilion, including a current free exhibition. The direct events page exposed only navigation to this checker, so this is a limited indexed check.",
         "evidenceUrls": [
           "https://artification.org.uk/events/"
         ]
@@ -25441,8 +25464,8 @@
         "drop-in",
         "no diagnosis needed"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-19",
+      "nextReview": "2027-01-16",
       "sourceUrl": "https://www.londonautismgroupcharity.org/community-cafes",
       "sourceOwner": "London Autism Group Charity",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -25451,7 +25474,7 @@
         "carers"
       ],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-19",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -25460,7 +25483,7 @@
           "access",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "The charity confirms the Ealing café at St Andrew’s Church on the first Saturday each month, for autistic people and carers without a formal diagnosis. Its current page did not explicitly reconfirm the existing free-cost note.",
         "evidenceUrls": [
           "https://www.londonautismgroupcharity.org/community-cafes"
         ]
@@ -33868,8 +33891,8 @@
         "Ealing",
         "donation"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-19",
+      "nextReview": "2027-01-16",
       "sourceUrl": "https://bereftbereavementsupport.co.uk/contact-us/",
       "sourceOwner": "Bereft Bereavement Support",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -33878,13 +33901,19 @@
         "talking-therapies"
       ],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-19",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "check",
+          "phone",
+          "url",
+          "coverage"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "Bereft confirms counselling enquiries for Ealing residents aged 16+, self-assessment and contact routes, its phone number and a per-session donation based on what a person can afford. Current availability still requires provider confirmation.",
         "evidenceUrls": [
           "https://bereftbereavementsupport.co.uk/contact-us/"
         ]
