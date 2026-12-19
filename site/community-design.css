@@ -322,7 +322,7 @@ main>.page:not(#support) p{font-size:1rem;line-height:1.48}
  .large .neo-brand{grid-row:1;grid-column:1}
  .large #reading-options{grid-row:1;grid-column:2}
  .large #menu-toggle{grid-row:1;grid-column:3}
- .large #crisis-help-button{grid-row:2;grid-column:1/-1;justify-content:center}
+ .large .support-shortcuts{grid-row:2;grid-column:1/-1}
  .large #primary-nav{grid-row:3;grid-column:1/-1}
  .large #support .activity-choices{grid-template-columns:repeat(2,minmax(0,1fr))}
  .large #support .other-areas{grid-template-columns:1fr}
@@ -394,7 +394,7 @@ html:not(.js) #menu-toggle{display:none}
  .neo-bar:has(#reading-options[open]) #primary-nav{grid-area:1 / 2;margin-left:0;justify-content:flex-end;flex-wrap:wrap;gap:0 1rem}
  #reading-options[open]::details-content{display:block;grid-area:2 / 1 / 3 / -1;min-width:0}
  #reading-options[open]>summary{grid-area:1 / 3}
- .neo-bar:has(#reading-options[open]) #crisis-help-button{grid-area:1 / 4}
+ .neo-bar:has(#reading-options[open]) .support-shortcuts{grid-area:1 / 4}
  #reading-options[open] .reading-controls{
   position:static;
   grid-area:2 / 1 / 3 / -1;
@@ -444,16 +444,16 @@ main>.page .info-panel,.crisis-page .crisis-borough-card,.crisis-page details,.d
 }
 
 /* The same reading preference follows the directory, guides and calendar. */
-#support #energy-toggle,.events main #energy-toggle,
+#energy-toggle,
 #reading-options .energy-toggle{
  display:inline-flex;align-items:center;justify-content:center;gap:.42rem;border-radius:0;transition:none;
  min-height:2.75rem;border:var(--stroke);padding:.35rem .68rem;background:var(--mint);
  color:var(--ink);font:760 .93rem/1.22 var(--body);box-shadow:2px 2px 0 var(--ink);text-decoration:none
 }
-.energy-toggle svg{width:1.48rem;flex:none}
+.energy-toggle svg{width:2.25rem;flex:none}
 .energy-toggle span{flex:none;white-space:nowrap}
 .energy-toggle span:empty{display:none}
-#support #energy-toggle[aria-pressed=true],.events main #energy-toggle[aria-pressed=true],
+#energy-toggle[aria-pressed=true],
 #reading-options .energy-toggle[aria-pressed=true]{background:var(--ink);color:var(--white)}
 .energy-toggle[aria-pressed=true] span{font-size:.84rem;background:var(--mint);color:var(--ink);padding:.12rem .34rem}
 .energy-toggle:hover{text-decoration:underline!important;text-underline-offset:.22em}
@@ -513,7 +513,6 @@ main>.page .info-panel,.crisis-page .crisis-borough-card,.crisis-page details,.d
  .no-pictures #support .home-start>*::after{display:none}
 }
 @media(max-width:30rem){
- #support #energy-toggle{order:-1}
  #support .support-intro-links{gap:.3rem .8rem}
 }
 @media screen{
@@ -559,4 +558,75 @@ main>.page .info-panel,.crisis-page .crisis-borough-card,.crisis-page details,.d
  #support .support-search-section{grid-template-columns:minmax(0,1fr) 13rem}
  #support .wizard-panel{grid-template-columns:minmax(0,.9fr) minmax(0,1.4fr)}
  #support .wizard-panel #search-help{font-size:.96rem}
+}
+
+/* One-off Christmas shortcut. The guide can remain available by direct link. */
+#support .winter-link{
+ display:inline-flex;align-items:center;justify-content:center;gap:.48rem;
+ border:var(--stroke);box-shadow:3px 3px 0 var(--ink);background:#075543;color:var(--white);
+ font:800 1rem/1.15 var(--body);min-height:2.75rem;padding:.22rem .75rem;text-decoration:none
+}
+#support .winter-link:is(:hover,:focus-visible){text-decoration:underline;text-underline-offset:.18em}
+#support .winter-link svg{width:2rem;height:2rem}
+#support .winter-link~.directory-coverage,.no-pictures #support .winter-link svg{display:none}
+.reduced-colours #support .winter-link{background:var(--ink)}
+.reduced-colours #support .winter-link svg{filter:grayscale(1)}
+.low-energy #support .winter-link{box-shadow:none}
+@media(max-width:43rem){
+ #support .winter-link{order:-2;min-height:3rem;font-size:1.08rem}
+}
+@media print{#support .winter-link{display:none}}
+
+/* Keep both shortcuts together, including when navigation is collapsed. */
+.support-shortcuts{display:flex;align-items:stretch;gap:.6rem}
+.support-shortcuts #crisis-help-button{justify-content:center;min-height:2.75rem}
+.support-shortcuts #energy-toggle{white-space:nowrap;flex:none}
+@media(min-width:1150px){
+ .neo-bar{gap:1rem}
+ .neo-utility{gap:.5rem}
+ .reading-name{display:none}
+ #primary-nav{column-gap:1rem}
+ #primary-nav a:is([data-nav=resources],[data-nav=contact]){white-space:normal;text-align:center;line-height:1.12;overflow-wrap:normal;max-width:min-content}
+}
+@media(min-width:1150px) and (max-width:1330px){
+ .neo-bar{gap:.65rem}
+ #primary-nav{column-gap:.8rem}
+ #primary-nav a:is([data-nav=support],[data-nav=guides]){white-space:normal;text-align:center;line-height:1.12;overflow-wrap:normal;max-width:min-content}
+ #energy-toggle,#crisis-help-button{font-size:.88rem;padding-inline:.49rem}
+}
+@media(min-width:55.01rem) and (max-width:1149px){
+ .neo-bar:has(#reading-options[open]) #menu-toggle{grid-area:1 / 5}
+ .neo-bar:has(#reading-options[open]) #primary-nav{grid-area:3 / 1 / 4 / -1}
+}
+@media(max-width:48rem){
+ .neo-bar:has(.support-shortcuts){display:grid;grid-template-columns:1fr auto auto;gap:.55rem;padding-bottom:.65rem}
+ .neo-utility:has(.support-shortcuts){display:contents}
+ .neo-brand{grid-area:1 / 1;min-width:0}
+ #reading-options{grid-area:1 / 2}
+ #menu-toggle{grid-area:1 / 3}
+ .support-shortcuts{grid-row:2;grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)}
+ .neo-bar #primary-nav{grid-row:3;grid-column:1/-1}
+ .support-shortcuts #energy-toggle,.support-shortcuts #crisis-help-button{white-space:normal;min-width:0;text-align:center;gap:.3rem;padding:.32rem .35rem;font-size:.9rem;line-height:1.08}
+ .support-shortcuts #energy-toggle svg{width:2rem}
+}
+@media(max-width:22rem){
+ .support-shortcuts #energy-toggle svg{width:1.85rem}
+ .support-shortcuts #energy-toggle,.support-shortcuts #crisis-help-button{font-size:.86rem}
+}
+@media(min-width:1581px){
+ .reading-name{display:inline;overflow-wrap:normal;min-width:min-content}
+ #primary-nav a:is([data-nav=resources],[data-nav=contact]){max-width:none;white-space:nowrap}
+}
+
+@media(min-width:1150px) and (max-width:1840px){
+ .large .reading-name{display:none}
+ .large #primary-nav a:is([data-nav=resources],[data-nav=contact]){white-space:normal;max-width:min-content}
+}
+@media(min-width:1150px) and (max-width:1500px){
+ .large .neo-bar{padding-block:.4rem}
+ .large #primary-nav{row-gap:.4rem}
+}
+@media(min-width:1150px){
+ #primary-nav{align-items:stretch}
+ #primary-nav a[data-nav=contact]{min-width:4.45em}
 }

@@ -127,7 +127,8 @@
    catalog=await window.CNWLResourceDirectory.getData();if(!catalog)throw new Error('directory');
    for(const r of catalog.resources)r.navigatorIndex||=core.indexResource(r);
    let intent;
-   try{
+   if(core.petTopic(query))intent=core.localIntent(query);
+   else try{
     timeout=setTimeout(()=>currentController.abort(),12000);
     const response=await fetch(config.endpoint,{method:'POST',mode:'cors',credentials:'omit',cache:'no-store',referrerPolicy:'no-referrer',headers:{'Content-Type':'application/json','X-Navigator-Client':client},body:JSON.stringify({query}),signal:currentController.signal});
     const payload=await response.json();

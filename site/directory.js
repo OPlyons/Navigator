@@ -224,6 +224,11 @@
  // search can also find London services that cover the selected borough.
  function includeRegional(query){return !!(query.raw||topic.value||audience.value||activity!=='all');}
  function matches(r,query,ignoreArea=false){
+  const pet=window.CNWLNavigatorCore.petTopic(query.normal);
+  if(pet){
+   return !!r.petSupport&&(pet==='all'||pet===r.petSupport)&&(!r.servesAreas||ignoreArea||!area.value||['all','wider-support'].includes(area.value)||r.servesAreas.includes(area.value))
+    &&matchesGroup(r,groups.find(g=>g.id===activity)||groups[0])&&(!topic.value||r.category===topic.value)&&(!audience.value||(r.audiences||[]).includes(audience.value));
+  }
   if(query.normal==='london friend'&&r.sourceOwner!=='London Friend')return false;
   const g=groups.find(g=>g.id===activity)||groups[0];
   const sameArea=ignoreArea||!area.value||area.value==='all'||r.directoryId===area.value||(includeRegional(query)&&r.servesAreas?.includes(area.value));

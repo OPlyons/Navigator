@@ -45027,6 +45027,433 @@
           "https://londonfriend.org.uk/counselling/"
         ]
       }
+    },
+    {
+      "id": "wider-blue-cross-pet-food",
+      "directoryId": "wider-support",
+      "name": "Blue Cross — pet food banks",
+      "category": "Food and essentials",
+      "description": "Find food for your pet if you are struggling to afford it. Most donations are wet or dry food for cats and dogs.",
+      "who": "People who need help feeding a pet. Local partners set their own rules.",
+      "access": "Use the map to find a collection point. Call before travelling to check stock, opening hours and whether you need a referral.",
+      "check": "Ask about special diets or food for other animals. Donations vary and supplies can run out.",
+      "coverage": "UK locations and partner organisations.",
+      "url": "https://www.bluecross.org.uk/help-and-support/our-pet-food-banks",
+      "phone": "",
+      "picture": "home",
+      "tags": [
+        "pet support",
+        "pets",
+        "pet care",
+        "cat food",
+        "dog food",
+        "pet food",
+        "animals"
+      ],
+      "audiences": [],
+      "lastChecked": "2026-12-19",
+      "nextReview": "2027-01-16",
+      "sourceUrl": "https://www.bluecross.org.uk/help-and-support/our-pet-food-banks",
+      "sourceOwner": "Blue Cross",
+      "petSupport": "food",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-12-19",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "coverage",
+          "url",
+          "sourceUrl",
+          "sourceOwner"
+        ],
+        "notes": "Provider guidance checked for scope and how to ask for help. Confirm local availability with the service.",
+        "evidenceUrls": [
+          "https://www.bluecross.org.uk/help-and-support/our-pet-food-banks"
+        ]
+      }
+    },
+    {
+      "id": "wider-pdsa-vet-care",
+      "directoryId": "wider-support",
+      "name": "PDSA — help with vet bills",
+      "category": "Money and benefits",
+      "description": "Check whether you can get free or lower-cost vet care for a pet.",
+      "who": "Pet owners aged 18 or over. Eligibility depends on your postcode, benefits and local scheme.",
+      "access": "Use the PDSA eligibility checker. Have your postcode and benefit details handy. If eligible, follow the link to register.",
+      "check": "Check which treatments and charges apply. For urgent care, call a vet straight away instead of waiting for registration.",
+      "coverage": "UK. Only some postcodes are covered.",
+      "url": "https://www.pdsa.org.uk/pet-help-and-advice/eligibility",
+      "phone": "",
+      "picture": "choice",
+      "tags": [
+        "pet support",
+        "pets",
+        "pet care",
+        "vets",
+        "vet bills",
+        "veterinary costs",
+        "dog",
+        "cat",
+        "pet hospital"
+      ],
+      "audiences": [],
+      "lastChecked": "2026-12-19",
+      "nextReview": "2027-01-16",
+      "sourceUrl": "https://www.pdsa.org.uk/pet-help-and-advice/eligibility",
+      "sourceOwner": "PDSA",
+      "petSupport": "vet",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-12-19",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "coverage",
+          "url",
+          "sourceUrl",
+          "sourceOwner"
+        ],
+        "notes": "Provider guidance checked for scope and how to ask for help. Confirm local availability with the service.",
+        "evidenceUrls": [
+          "https://www.pdsa.org.uk/pet-help-and-advice/eligibility"
+        ]
+      }
+    },
+    {
+      "id": "wider-mayhew-pet-refuge",
+      "directoryId": "wider-support",
+      "name": "Mayhew Pet Refuge — temporary care for pets",
+      "category": "Carers and family",
+      "description": "Ask about a temporary place for your pet if you need to go into hospital, start residential treatment or deal with a short-term crisis.",
+      "who": "People living inside the M25 who need short-term help.",
+      "access": "Call 020 8962 8000. Explain what your pet needs and how long you expect to be away.",
+      "check": "Ask about spaces and any costs. If you are between homes, Mayhew needs written confirmation of a move-in date within three months and permission to keep pets.",
+      "coverage": "Inside the M25 only.",
+      "url": "https://themayhew.org/how-we-help/in-our-home/pet-refuge/",
+      "phone": "020 8962 8000",
+      "picture": "home",
+      "tags": [
+        "pet support",
+        "pets",
+        "pet care",
+        "dog",
+        "cat",
+        "temporary fostering",
+        "hospital admission",
+        "rehab",
+        "boarding",
+        "pet refuge"
+      ],
+      "audiences": [],
+      "lastChecked": "2026-12-19",
+      "nextReview": "2027-01-16",
+      "sourceUrl": "https://themayhew.org/how-we-help/in-our-home/pet-refuge/",
+      "sourceOwner": "Mayhew",
+      "petSupport": "care",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "servesAreas": [
+        "brent",
+        "harrow",
+        "kensington-chelsea",
+        "westminster",
+        "camden",
+        "hillingdon",
+        "ealing",
+        "barnet",
+        "islington",
+        "hammersmith-fulham",
+        "hounslow",
+        "richmond-upon-thames",
+        "surrey"
+      ],
+      "sourceCheck": {
+        "date": "2026-12-19",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "coverage",
+          "url",
+          "sourceUrl",
+          "sourceOwner",
+          "phone"
+        ],
+        "notes": "Provider guidance checked for scope and how to ask for help. Confirm local availability with the service.",
+        "evidenceUrls": [
+          "https://themayhew.org/how-we-help/in-our-home/pet-refuge/"
+        ]
+      }
+    },
+    {
+      "id": "wider-cinnamon-trust-pets",
+      "directoryId": "wider-support",
+      "name": "The Cinnamon Trust — help looking after a pet",
+      "category": "Carers and family",
+      "description": "Volunteers can walk dogs or look after pets during a hospital stay.",
+      "who": "Older pet owners and people of any age with a terminal illness. The team checks eligibility for the whole household.",
+      "access": "Call 01736 757900 to ask about registering and what volunteers can offer in your area.",
+      "check": "Ask as early as possible. Temporary fostering covers hospital admissions. It does not cover appointments or holidays.",
+      "coverage": "UK. Depends on local volunteers.",
+      "url": "https://cinnamon.org.uk/",
+      "phone": "01736 757900",
+      "picture": "people",
+      "tags": [
+        "pet support",
+        "pets",
+        "pet care",
+        "dog walking",
+        "cat",
+        "temporary fostering",
+        "hospital stay",
+        "older people"
+      ],
+      "audiences": [
+        "older"
+      ],
+      "lastChecked": "2026-12-19",
+      "nextReview": "2027-01-16",
+      "sourceUrl": "https://cinnamon.org.uk/",
+      "sourceOwner": "The Cinnamon Trust",
+      "petSupport": "care",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-12-19",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "coverage",
+          "url",
+          "sourceUrl",
+          "sourceOwner",
+          "phone"
+        ],
+        "notes": "Provider guidance checked for scope and how to ask for help. Confirm local availability with the service.",
+        "evidenceUrls": [
+          "https://cinnamon.org.uk/",
+          "https://cinnamon.org.uk/faqs/"
+        ]
+      }
+    },
+    {
+      "id": "wider-dogs-trust-hope",
+      "directoryId": "wider-support",
+      "name": "Dogs Trust — Together Through Homelessness",
+      "category": "Housing and homelessness",
+      "description": "Find dog-friendly homelessness services or help with vet bills while you are homeless.",
+      "who": "People who are homeless and have a dog.",
+      "access": "Ask a participating homelessness service to apply for the veterinary scheme. Use the Dogs Trust directory to find services that welcome dogs.",
+      "check": "The scheme covers some vet treatments in participating areas. Contact the service to check availability and what is covered.",
+      "coverage": "UK. The scheme runs through participating services.",
+      "url": "https://www.dogstrust.org.uk/get-help/hope-project",
+      "phone": "",
+      "picture": "home",
+      "tags": [
+        "pet support",
+        "pets",
+        "pet care",
+        "dog",
+        "vet bills",
+        "dog-friendly hostels",
+        "Hope Project",
+        "rough sleeping",
+        "homelessness"
+      ],
+      "audiences": [],
+      "lastChecked": "2026-12-19",
+      "nextReview": "2027-01-16",
+      "sourceUrl": "https://www.dogstrust.org.uk/get-help/hope-project",
+      "sourceOwner": "Dogs Trust",
+      "petSupport": "vet",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-12-19",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "coverage",
+          "url",
+          "sourceUrl",
+          "sourceOwner"
+        ],
+        "notes": "Provider guidance checked for scope and how to ask for help. Confirm local availability with the service.",
+        "evidenceUrls": [
+          "https://www.dogstrust.org.uk/get-help/hope-project"
+        ]
+      }
+    },
+    {
+      "id": "wider-dogs-trust-freedom",
+      "directoryId": "wider-support",
+      "name": "Dogs Trust Freedom — fostering for dogs",
+      "category": "Safety and abuse support",
+      "description": "Free, confidential foster care for your dog while you find somewhere safe to live.",
+      "who": "People escaping domestic abuse who cannot take their dog with them.",
+      "access": "If it is safe to do so, choose “Contact us for support” on the Dogs Trust page to reach your local team.",
+      "check": "Ask about availability and a safe way for the team to contact you. Use a device someone else cannot monitor if possible.",
+      "coverage": "UK regional teams. Check your area with Dogs Trust.",
+      "url": "https://www.dogstrust.org.uk/get-help/freedom",
+      "phone": "",
+      "picture": "lock",
+      "tags": [
+        "pet support",
+        "pets",
+        "pet care",
+        "dogs",
+        "safety",
+        "temporary fostering",
+        "domestic violence",
+        "abuse"
+      ],
+      "audiences": [],
+      "lastChecked": "2026-12-19",
+      "nextReview": "2027-01-16",
+      "sourceUrl": "https://www.dogstrust.org.uk/get-help/freedom",
+      "sourceOwner": "Dogs Trust",
+      "petSupport": "safety",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-12-19",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "coverage",
+          "url",
+          "sourceUrl",
+          "sourceOwner"
+        ],
+        "notes": "Provider guidance checked for scope and how to ask for help. Confirm local availability with the service.",
+        "evidenceUrls": [
+          "https://www.dogstrust.org.uk/get-help/freedom"
+        ]
+      }
+    },
+    {
+      "id": "wider-cats-protection-lifeline",
+      "directoryId": "wider-support",
+      "name": "Cats Protection Lifeline — fostering for cats",
+      "category": "Safety and abuse support",
+      "description": "Free, confidential foster care for your cat while you get away from domestic abuse.",
+      "who": "People escaping domestic abuse who cannot take their cat with them.",
+      "access": "If it is safe to call, contact the London and South East team on 0345 260 1280. The website also lists email contacts.",
+      "check": "Ask about availability and a safe way for the team to contact you. Use a device someone else cannot monitor if possible.",
+      "coverage": "London, Buckinghamshire and Surrey are covered by the South East team.",
+      "url": "https://www.cats.org.uk/what-we-do/cp-lifeline/accessing-lifeline",
+      "phone": "0345 260 1280",
+      "picture": "lock",
+      "tags": [
+        "pet support",
+        "pets",
+        "pet care",
+        "cats",
+        "safety",
+        "Paws Protect",
+        "temporary fostering",
+        "domestic violence",
+        "abuse"
+      ],
+      "audiences": [],
+      "lastChecked": "2026-12-19",
+      "nextReview": "2027-01-16",
+      "sourceUrl": "https://www.cats.org.uk/what-we-do/cp-lifeline/accessing-lifeline",
+      "sourceOwner": "Cats Protection",
+      "petSupport": "safety",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-12-19",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "coverage",
+          "url",
+          "sourceUrl",
+          "sourceOwner",
+          "phone"
+        ],
+        "notes": "Provider guidance checked for scope and how to ask for help. Confirm local availability with the service.",
+        "evidenceUrls": [
+          "https://www.cats.org.uk/what-we-do/cp-lifeline/accessing-lifeline"
+        ]
+      }
+    },
+    {
+      "id": "wider-blue-cross-pet-loss",
+      "directoryId": "wider-support",
+      "name": "Blue Cross — pet loss support",
+      "category": "Mental health and wellbeing",
+      "description": "Talk to a trained volunteer if your pet has died, gone missing or been stolen, or if you have had to part with them.",
+      "who": "Anyone coping with the loss of a pet.",
+      "access": "Call 0800 096 6606 or use the live chat every day from 8.30am to 8.30pm. There is also an email form.",
+      "check": "Free and confidential. Volunteers cannot return calls. If chat is busy, try the phone or email.",
+      "coverage": "UK telephone and online support.",
+      "url": "https://www.bluecross.org.uk/pet-loss-support",
+      "phone": "0800 096 6606",
+      "picture": "talk",
+      "tags": [
+        "pet support",
+        "pets",
+        "pet care",
+        "pet bereavement",
+        "grief",
+        "loss",
+        "dog",
+        "cat",
+        "online"
+      ],
+      "audiences": [],
+      "lastChecked": "2026-12-19",
+      "nextReview": "2027-01-16",
+      "sourceUrl": "https://www.bluecross.org.uk/pet-loss-support",
+      "sourceOwner": "Blue Cross",
+      "petSupport": "loss",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-12-19",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "coverage",
+          "url",
+          "sourceUrl",
+          "sourceOwner",
+          "phone"
+        ],
+        "notes": "Provider guidance checked for scope and how to ask for help. Confirm local availability with the service.",
+        "evidenceUrls": [
+          "https://www.bluecross.org.uk/pet-loss-support"
+        ]
+      }
     }
   ],
   "areaDownloads": {
