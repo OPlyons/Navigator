@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "kind": "source_reviews",
+  "sourceDay": "2026-12-19",
+  "applied": [
+    {
+      "id": "ealing-bloom",
+      "checkedOn": "2026-12-19",
+      "fields": [
+        "check"
+      ],
+      "beforeFingerprint": "60dfe2a548eb5781f5c3c0aab0d818b425ea4c9c55568e6f7d2898fb9ca22a01",
+      "afterFingerprint": "2059b5ac01903788e9755b1bc1a05e56d09ebc2fdaa9add5468279c627a5907d"
+    },
+    {
+      "id": "ealing-community-health",
+      "checkedOn": "2026-12-19",
+      "fields": [],
+      "beforeFingerprint": "94ffcb35ce57c8f2c7e1a79c5711401f58962a08d9979e4ac62452d76d26bb46",
+      "afterFingerprint": "94ffcb35ce57c8f2c7e1a79c5711401f58962a08d9979e4ac62452d76d26bb46"
+    },
+    {
+      "id": "ealing-health-complaints-advocacy",
+      "checkedOn": "2026-12-19",
+      "fields": [],
+      "beforeFingerprint": "ff15954341051bc054ce93aee3a0c358b62c3fea4a973c0e77646bf444d155e8",
+      "afterFingerprint": "ff15954341051bc054ce93aee3a0c358b62c3fea4a973c0e77646bf444d155e8"
+    },
+    {
+      "id": "ealing-mental-health-advocacy",
+      "checkedOn": "2026-12-19",
+      "fields": [],
+      "beforeFingerprint": "236d0e61da1a869dce115c8d5a438965b2d3f142df1d59766d7b9bb0a27b029e",
+      "afterFingerprint": "236d0e61da1a869dce115c8d5a438965b2d3f142df1d59766d7b9bb0a27b029e"
+    },
+    {
+      "id": "ealing-mind-pathways",
+      "checkedOn": "2026-12-19",
+      "fields": [],
+      "beforeFingerprint": "d922b4f1fedc482c8a9c472026b0cdb35f184cb456d4850e117b21bec7f891ed",
+      "afterFingerprint": "d922b4f1fedc482c8a9c472026b0cdb35f184cb456d4850e117b21bec7f891ed"
+    },
+    {
+      "id": "ealing-recovery-college",
+      "checkedOn": "2026-12-19",
+      "fields": [
+        "who"
+      ],
+      "beforeFingerprint": "3dab7d2456879cac01383ec1fd10a7928a3e374e48694213d97af472ed9f65f4",
+      "afterFingerprint": "70dfa7b596592b65e9a27fedbfb93a78934e597d450214ca5daacb579d825892"
+    },
+    {
+      "id": "ealing-rise",
+      "checkedOn": "2026-12-19",
+      "fields": [],
+      "beforeFingerprint": "e9f056f05fba50062be278d204a2a96dc201d16483b2c896aac2e27163040e7d",
+      "afterFingerprint": "e9f056f05fba50062be278d204a2a96dc201d16483b2c896aac2e27163040e7d"
+    }
+  ],
+  "skipped": []
+}
