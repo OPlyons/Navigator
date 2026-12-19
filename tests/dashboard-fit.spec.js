@@ -9,7 +9,7 @@ const controls = [
   '#search-help', '#area', '#borough-map', '#support-more-filters > summary',
   '#activity-choices > button', '#browse-all-areas',
   '#reading-options > summary', '#area-map-panel .map-credit > summary',
-  '#print-page', '.footer-workforce-name', 'footer nav a'
+  '#print-page', '.navigator-credit', 'footer nav a'
 ];
 
 // Measure from the top of the actual landing page. Playwright clicks or focus can

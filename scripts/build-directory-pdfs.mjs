@@ -1,4 +1,5 @@
 import PDFDocument from 'pdfkit';
+import {projectAuthor,projectCredit} from './public-page-copy.mjs';
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import {createHash} from 'node:crypto';
@@ -28,7 +29,7 @@ export async function buildDirectoryPdfs({root,out,directory,compiledOn = new Da
       size:'A4', margins:{top:55,bottom:55,left:48,right:48}, bufferPages:true,
       info:{
         Title:name+' - local support directory',
-        Author:'CNWL Community Navigator',
+        Author:projectAuthor,
         Subject:'Compiled '+compiledOn+'; source-check dates are shown per listing',
         CreationDate:new Date(compiledOn+'T00:00:00Z'),
       },
@@ -40,6 +41,7 @@ export async function buildDirectoryPdfs({root,out,directory,compiledOn = new Da
     const line=(text,size=12,color='#29272c',font='Body',options={})=>doc.font(font).fontSize(size).fillColor(color).text(text,{width,lineGap:3,...options});
     line('COMMUNITY NAVIGATOR',10,'#604970');doc.moveDown(.7);
     line(name,25,'#392c46','Heading');line('Local support directory',18);doc.moveDown(.6);
+    line(projectCredit,12,'#392c46');doc.moveDown(.35);
     line('Compiled '+date(compiledOn)+' | '+resources.length+' listings',11);
     doc.moveDown(.5);line('This PDF uses the current website catalogue at the time it is compiled. Compilation is not a new check of every service. Source-check dates and any unresolved warnings appear with each listing.');
     doc.moveDown(.5);line('Check current opening times, eligibility, costs and availability with the service before travelling or applying.');

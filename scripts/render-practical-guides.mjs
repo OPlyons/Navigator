@@ -2,7 +2,7 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import {linkGuideIndex,renderMasthead} from './render-masthead.mjs';
-import {editPublicPageCopy} from './public-page-copy.mjs';
+import {creditPage,editPublicPageCopy} from './public-page-copy.mjs';
 const escape=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const symbols={
  pets:'<path d="M5 18c0-2 4-8 7-8s7 6 7 8c0 4-4 2-7 2s-7 2-7-2Z"/><ellipse cx="4" cy="10" rx="1.6" ry="2.3"/><ellipse cx="9" cy="5.5" rx="1.6" ry="2.5"/><ellipse cx="15" cy="5.5" rx="1.6" ry="2.5"/><ellipse cx="20" cy="10" rx="1.6" ry="2.3"/>',
@@ -47,8 +47,8 @@ export async function buildPracticalGuides({root,out,template}){
  for(const [id,g] of Object.entries(guides)){
   if(!/^[a-z-]+$/.test(id)||!symbols[id])throw Error('Unknown guide: '+id);
   const folder=path.join(out,'guides',id);await fs.mkdir(folder,{recursive:true});
-  const page='<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>'+escape(g.title)+' | Community Navigator</title><link rel="icon" href="/assets/favicon-64.png"><link rel="stylesheet" href="/assets/practical-guides.css"></head><body class="pg-standalone"><main><a href="/guides/">All practical guides</a><h1>'+escape(g.title)+'</h1><p>'+escape(g.question)+'</p>'+g.routes.map(r=>'<details><summary>'+escape(r.title)+'</summary>'+routeBody(r)+'</details>').join('')+privacy+'<a href="/#support">Back to Community Navigator</a></main></body></html>';
-  await fs.writeFile(path.join(folder,'index.html'),page);
+  const page='<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>'+escape(g.title)+' | Community Navigator</title><link rel="icon" href="/assets/favicon-64.png"><link rel="stylesheet" href="/assets/practical-guides.css"></head><body class="pg-standalone"><main><a href="/guides/">All practical guides</a><h1>'+escape(g.title)+'</h1><p>'+escape(g.question)+'</p>'+g.routes.map(r=>'<details><summary>'+escape(r.title)+'</summary>'+routeBody(r)+'</details>').join('')+privacy+'<a href="/#support">Back to Community Navigator</a><p><small><!-- project credit --></small></p></main></body></html>';
+  await fs.writeFile(path.join(folder,'index.html'),creditPage(page));
  }
  const sections=groups.map(group=>indexGroup(group.title,group.guides.map(id=>({
   id,title:guides[id].title,href:'/guides/'+id+'/',walkthrough:true
