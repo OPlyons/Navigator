@@ -23597,7 +23597,7 @@
       "description": "Group activities, everyday English practice and one-to-one wellbeing support in participating asylum accommodation.",
       "who": "Adults aged 18+ living in participating sanctuary seeker hotels in Ealing.",
       "access": "Speak with the Bloom team during hotel sessions. Professionals can use the contact link on the website.",
-      "check": "This is a hotel-based service. Check whether the person’s accommodation is taking part and the current session times.",
+      "check": "This is a hotel-based service. Check whether the person’s accommodation is taking part. The provider lists sessions Monday to Wednesday, 12–4pm.",
       "url": "https://www.wlmind.org.uk/get-support/bloom-assylum-seeker-support-ealing/",
       "phone": "",
       "picture": "community",
@@ -23608,8 +23608,8 @@
         "wellbeing",
         "culture"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-19",
+      "nextReview": "2027-01-16",
       "sourceUrl": "https://www.wlmind.org.uk/get-support/bloom-assylum-seeker-support-ealing/",
       "sourceOwner": "West London Mind",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -23617,13 +23617,17 @@
         "culture-faith"
       ],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-19",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "check",
+          "url"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "The provider confirms the Bloom offer, participating-hotel access and eligibility, and now publishes a Monday-to-Wednesday 12–4pm session window.",
         "evidenceUrls": [
           "https://www.wlmind.org.uk/get-support/bloom-assylum-seeker-support-ealing/"
         ]
@@ -24256,20 +24260,22 @@
         "rehabilitation",
         "long-term conditions"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-19",
+      "nextReview": "2027-01-16",
       "sourceUrl": "https://www.westlondon.nhs.uk/our-services/adult/ealing-community-partners",
       "sourceOwner": "West London NHS Trust / Ealing Community Partners",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-19",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "access",
+          "url"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "The NHS page continues to describe Ealing Community Partners community nursing, rehabilitation, long-term-condition and independence services, with access through service pages and the referral hub.",
         "evidenceUrls": [
           "https://www.westlondon.nhs.uk/our-services/adult/ealing-community-partners"
         ]
@@ -24852,21 +24858,25 @@
         "recovery",
         "discharge"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-19",
+      "nextReview": "2027-01-16",
       "sourceUrl": "https://www.changegrowlive.org/service/ealing-rise/our-hubs",
       "sourceOwner": "Change Grow Live",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-19",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
+          "who",
+          "access",
+          "check",
+          "phone",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "The provider confirms the free confidential drug and alcohol offer, over-18 W/UB eligibility, self/professional access, Southall relocation and current phone route.",
         "evidenceUrls": [
           "https://www.changegrowlive.org/service/ealing-rise/our-hubs"
         ]
@@ -25278,20 +25288,25 @@
         "rights",
         "feedback"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-19",
+      "nextReview": "2027-01-16",
       "sourceUrl": "https://www.wlmind.org.uk/get-support/independent-health-complaints-advocacy-ealing/",
       "sourceOwner": "West London Mind",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-19",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "check",
+          "phone",
+          "url"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "The provider confirms the Ealing health complaints advocacy offer, adult/Ealing eligibility, self and professional referral routes, office hours and phone.",
         "evidenceUrls": [
           "https://www.wlmind.org.uk/get-support/independent-health-complaints-advocacy-ealing/"
         ]
@@ -25316,20 +25331,25 @@
         "ward",
         "advocacy"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-19",
+      "nextReview": "2027-01-16",
       "sourceUrl": "https://www.wlmind.org.uk/get-support/imha-independent-mental-health-advocacy/",
       "sourceOwner": "West London Mind",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-19",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "check",
+          "phone",
+          "url"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "The provider confirms the free Ealing IMHA offer, named inpatient settings and statutory eligibility, self/professional referral routes, office hours and phone.",
         "evidenceUrls": [
           "https://www.wlmind.org.uk/get-support/imha-independent-mental-health-advocacy/"
         ]
@@ -25853,20 +25873,25 @@
         "benefits",
         "mental health"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-19",
+      "nextReview": "2027-01-16",
       "sourceUrl": "https://www.wlmind.org.uk/get-support/out-of-hospitals-pathways/",
       "sourceOwner": "West London Mind",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-19",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "check",
+          "phone",
+          "url"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "The provider confirms Ealing Pathways practical support, adult and Ealing/GP eligibility, detailed mental-health criteria, self/professional referral and phone route.",
         "evidenceUrls": [
           "https://www.wlmind.org.uk/get-support/out-of-hospitals-pathways/"
         ]
@@ -25966,7 +25991,7 @@
       "name": "West London Wellbeing & Recovery College",
       "category": "Learning, work and volunteering",
       "description": "Free courses created and taught with people who bring lived experience and professional knowledge.",
-      "who": "People living, working or studying in Ealing, Hounslow or Hammersmith and Fulham, including carers and families.",
+      "who": "People aged 18+ living, working or studying in Ealing, Hounslow or Hammersmith and Fulham, including carers and families.",
       "access": "Enrol online, then book courses with the college. Call for help or an orientation appointment.",
       "check": "Check the latest prospectus, available places and any learning or access adjustments you would like.",
       "url": "https://www.westlondon.nhs.uk/our-services/adult/mental-health-services/recovery-college",
@@ -25979,8 +26004,8 @@
         "carers",
         "wellbeing"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-19",
+      "nextReview": "2027-01-16",
       "sourceUrl": "https://www.westlondon.nhs.uk/our-services/adult/mental-health-services/recovery-college",
       "sourceOwner": "West London NHS Trust",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -25988,13 +26013,18 @@
         "carers"
       ],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-19",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "check",
+          "phone",
+          "url"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "The NHS page confirms the free co-produced college and enrolment route, and explicitly states that it is for people aged 18 and over.",
         "evidenceUrls": [
           "https://www.westlondon.nhs.uk/our-services/adult/mental-health-services/recovery-college"
         ]
