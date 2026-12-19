@@ -1,3 +1,4 @@
+import {createHash} from 'node:crypto';
 import {buildSupportPages} from './build-support-pages.mjs';
 import {calendarNavigation,buildWhatsOn} from './build-whats-on.mjs';
 import fs from 'node:fs/promises';
@@ -59,6 +60,24 @@ template=template.replace('</body>','<script>'+await read('site/crisis-help.js')
 
 template=await buildPracticalGuides({root,out,template});
 template=await buildSupportPages({root,out,template,directory});
+// A returning browser may have an old header script even on a brand new page.
+// Keep the original files for old tabs, and use content-specific URLs in new HTML.
+const headerAssets=['reading-navigation.js','guides.css','neurodiversity.css','support-pages.css'];
+const versions=new Map();
+for(const file of headerAssets){
+ const content=await fs.readFile(path.join(out,'assets',file));
+ const version=createHash('sha256').update(content).digest('hex').slice(0,16);
+ const name=file.replace(/(\.[^.]+)$/,'-'+version+'$1');
+ await fs.writeFile(path.join(out,'assets',name),content);
+ versions.set('/assets/'+file,'/assets/'+name);
+}
+for(const route of ['whats-on','guides','neurodiversity','christmas','guides/pets']){
+ const file=path.join(out,route,'index.html');
+ let html=await fs.readFile(file,'utf8');
+ for(const [url,versioned] of versions)html=html.replaceAll('"'+url+'"','"'+versioned+'"');
+ await fs.writeFile(file,html);
+}
+
 const homeStart=await read('site/home-start.html');
 const jumps=template.match(/<nav class="mobile-jumps"[\s\S]*?<\/nav>/)?.[0];
 if(!jumps)throw Error('Missing homepage shortcuts');

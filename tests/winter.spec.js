@@ -79,3 +79,16 @@ test('pet support is available from the guides, directory and search',async({pag
  await expect(page.locator('#navigator-results')).toContainText('PDSA');
  await expect(page.locator('#navigator-missing')).toBeHidden();
 });
+test('returning visitors get the current Low energy shortcut across sections',async({page})=>{
+ const old=[];
+ await page.route(/\/assets\/(?:reading-navigation\.js|(?:guides|neurodiversity|support-pages)\.css)(?:\?.*)?$/,route=>{
+  old.push(route.request().url());
+  return route.fulfill({status:200,contentType:'text/plain',body:''});
+ });
+ for(const path of ['/christmas/','/guides/pets/','/whats-on/','/guides/','/neurodiversity/']){
+  await page.goto(path);
+  await expect(page.locator('#energy-toggle + #crisis-help-button')).toBeVisible();
+  await noOverflow(page);
+ }
+ expect(old).toEqual([]);
+});
