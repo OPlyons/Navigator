@@ -4349,15 +4349,26 @@
         }
       ],
       "sourceUrls": [
-        "https://hive.evenbreak.co.uk/"
+        "https://hive.evenbreak.co.uk/",
+        "https://resources.careersandenterprise.co.uk/resources/evenbreak-career-advice-and-resources"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-19",
+      "nextEligibleCheck": "2027-01-09",
+      "dueOn": "2027-01-16",
+      "lastAttempt": "2026-12-19",
+      "lastOutcome": "source_confirmed",
+      "evidence": "The direct Career Hive route still loads as a JavaScript application. Current Careers & Enterprise Company directory content confirms Evenbreak Career Hive as free, accessible UK-focused careers support and resources for disabled candidates and their supporters; this was a limited official-network check because the destination was not text-readable.",
+      "attempts": [
+        {
+          "day": "2026-12-19",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://hive.evenbreak.co.uk/",
+            "https://resources.careersandenterprise.co.uk/resources/evenbreak-career-advice-and-resources"
+          ],
+          "evidence": "The direct Career Hive route still loads as a JavaScript application. Current Careers & Enterprise Company directory content confirms Evenbreak Career Hive as free, accessible UK-focused careers support and resources for disabled candidates and their supporters; this was a limited official-network check because the destination was not text-readable."
+        }
+      ]
     },
     "Guw9fzgb": {
       "title": "Neurodiversity in Business",
@@ -8258,13 +8269,22 @@
       "sourceUrls": [
         "https://linktr.ee/paigelayle"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-19",
+      "nextEligibleCheck": "2027-01-09",
+      "dueOn": "2027-01-16",
+      "lastAttempt": "2026-12-19",
+      "lastOutcome": "source_confirmed",
+      "evidence": "Paige Layle’s current public Linktree identifies the creator and displays direct TikTok, YouTube, Instagram and other current destinations, alongside autism-related resources. The collection continues to label this as one creator’s perspective.",
+      "attempts": [
+        {
+          "day": "2026-12-19",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://linktr.ee/paigelayle"
+          ],
+          "evidence": "Paige Layle’s current public Linktree identifies the creator and displays direct TikTok, YouTube, Instagram and other current destinations, alongside autism-related resources. The collection continues to label this as one creator’s perspective."
+        }
+      ]
     },
     "hNp0tRBy": {
       "title": "Dr Pooky Knightsmith",
@@ -8280,13 +8300,22 @@
       "sourceUrls": [
         "https://www.youtube.com/channel/UCouKr8JeXinK6v_nf5dWA1A"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-19",
+      "nextEligibleCheck": "2027-01-09",
+      "dueOn": "2027-01-16",
+      "lastAttempt": "2026-12-19",
+      "lastOutcome": "source_confirmed",
+      "evidence": "Current indexed YouTube results identify the channel as “Pooky Knightsmith: Neurodivergence & Mental Health” and show videos about autism and neurodivergence. The channel page itself exposed only minimal readable text, so this was a limited official-index check.",
+      "attempts": [
+        {
+          "day": "2026-12-19",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://www.youtube.com/channel/UCouKr8JeXinK6v_nf5dWA1A"
+          ],
+          "evidence": "Current indexed YouTube results identify the channel as “Pooky Knightsmith: Neurodivergence & Mental Health” and show videos about autism and neurodivergence. The channel page itself exposed only minimal readable text, so this was a limited official-index check."
+        }
+      ]
     },
     "hPwqPb1t": {
       "title": "Brain in Hand",
@@ -10343,12 +10372,12 @@
     "asOf": "2026-12-19",
     "total": 293,
     "sourceChecksOverdue": 0,
-    "eligibleRemaining": 50,
+    "eligibleRemaining": 47,
     "firstDueOn": "2026-12-22",
-    "remainingDueByFirstDeadline": 56,
-    "remainingCapacityByFirstDeadline": 57,
+    "remainingDueByFirstDeadline": 53,
+    "remainingCapacityByFirstDeadline": 54,
     "minimumShortfallByFirstDeadline": 0,
     "capacitySufficient": true,
-    "note": "A supplementary review on 18 December matched 160 named resources to their linked content. It is separate from the 87 routine attempts since 15 December. 56 remain due by 22 December, including six unresolved retries. Additional failures can still affect coverage. The named EACH employment offer remains unconfirmed."
+    "note": "A supplementary review on 18 December matched 160 named resources to their linked content. It is separate from the 90 routine attempts since 15 December. 53 remain due by 22 December, including six unresolved retries. Additional failures can still affect coverage. The named EACH employment offer remains unconfirmed."
   }
 }

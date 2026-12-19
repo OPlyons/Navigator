@@ -6246,6 +6246,173 @@
       "consecutiveFailures": 0,
       "retryCount": 0,
       "nextRetry": null
+    },
+    "kensington-chelsea-active-tideway": {
+      "name": "London Sports Trust — adult kayaking at Cremorne",
+      "area": "kensington-chelsea",
+      "fingerprint": "d5250b1608937cbbc151c68c9039eb72d9741c345631f4a6b11922839ae4d584",
+      "lastAttempt": "2026-12-19",
+      "lastRegularAttempt": "2026-12-19",
+      "lastSourceRead": "2026-12-19",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "London Sports Trust's current Active Tideway page confirms adult kayaking and paddle-fitness sessions at Cremorne, adult eligibility from age 18, paid adult bookings, and the requirement to complete a waiver and wear suitable footwear.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "kensington-chelsea-adult-active-finder": {
+      "name": "Kensington and Chelsea — adult activity finder",
+      "area": "kensington-chelsea",
+      "fingerprint": "d6a9ad650c757882e6c5d422b88bae73ea70aef9402d85d0f19bc60bfff83e52",
+      "lastAttempt": "2026-12-19",
+      "lastRegularAttempt": "2026-12-19",
+      "lastSourceRead": "2026-12-19",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "The council's current adult activities page still links to sport, dance, disability sport, fitness, swimming, walking and outdoor activities in borough parks and leisure centres, with venue or organiser links for the selected activity.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "url"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "kensington-chelsea-adult-social-care": {
+      "name": "Kensington & Chelsea Adult Social Care",
+      "area": "kensington-chelsea",
+      "fingerprint": "e3a3d7a52840c0c997c192c1f188de5bbf52859b34b37fb7382e31fa9b1682f2",
+      "lastAttempt": "2026-12-19",
+      "lastRegularAttempt": "2026-12-19",
+      "lastSourceRead": "2026-12-19",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "The council page confirms that people needing care and support can contact the Adult Social Care team to request a Needs Assessment, and it confirms the published daytime phone number.",
+      "checkedFields": [
+        "name",
+        "description",
+        "access",
+        "phone",
+        "url"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "kensington-chelsea-all-ability-cycling": {
+      "name": "Little Wormwood Scrubs — all ability cycling",
+      "area": "kensington-chelsea",
+      "fingerprint": "1897068bb8a6abecd6e4b0eba7048bd44ef139ac0e1e235974964b7cc84ed5b7",
+      "lastAttempt": "2026-12-19",
+      "lastRegularAttempt": "2026-12-19",
+      "lastSourceRead": "2026-12-19",
+      "lastOutcome": "changes_found",
+      "lastSummary": "The council confirms that the free all-ability cycling club remains available with adapted cycles, helmets, trained instructors and Bikeworks contact details. Its eligibility is wider than the current directory wording: it is open to people of any age or physical ability, while being designed around disabled participants and welcoming family members and carers.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "kensington-chelsea-allkind-skills": {
+      "name": "Allkind Skills Development",
+      "area": "kensington-chelsea",
+      "fingerprint": "6832bd87d87a275ffb24d1a5e141c277b8610c045e205e9f95719cdb43d8d60d",
+      "lastAttempt": "2026-12-19",
+      "lastRegularAttempt": "2026-12-19",
+      "lastSourceRead": "2026-12-19",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "Allkind's current page confirms supported digital, horticulture, employability and other skills training for eligible Kensington and Chelsea adults with severe or enduring mental health needs, using healthcare referral routes.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "kensington-chelsea-almanaar-faith": {
+      "name": "Al-Manaar — mosque and community centre",
+      "area": "kensington-chelsea",
+      "fingerprint": "d3f698cc05c419e95c308e305bd933c785cad635596308693e7501530ef31dfd",
+      "lastAttempt": "2026-12-19",
+      "lastRegularAttempt": "2026-12-19",
+      "lastSourceRead": "2026-12-19",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "Current indexed content from Al-Manaar's official site confirms the North Kensington mosque and community centre, daily prayers, learning, pastoral care, community activities, contact route and published phone number. The page itself was not readable, so this is a limited indexed check.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "phone",
+        "url"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "kensington-chelsea-carer-assessment": {
+      "name": "Kensington & Chelsea — carer’s assessment",
+      "area": "kensington-chelsea",
+      "fingerprint": "2db4cf124d620b17841a45d40382e8fd8b5d12a9ceb6793090471feddd4e9f21",
+      "lastAttempt": "2026-12-19",
+      "lastRegularAttempt": "2026-12-19",
+      "lastSourceRead": "2026-12-19",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "The council page confirms that unpaid carers can have a carer's assessment about the impact of caring on their wellbeing and daily life, and that it may be carried out separately from the assessment of the person they support.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "kensington-chelsea-cen-peer": {
+      "name": "Allkind — peer support for complex emotional needs",
+      "area": "kensington-chelsea",
+      "fingerprint": "1c99a9a07dce6a162f44408d94c3f8cd8a8a50595080f5a46f522b74a05e9187",
+      "lastAttempt": "2026-12-19",
+      "lastRegularAttempt": "2026-12-19",
+      "lastSourceRead": "2026-12-19",
+      "lastOutcome": "changes_found",
+      "lastSummary": "Allkind confirms the current peer groups, one-to-one support, eligibility and requirement for an accepted referral before joining groups. The current access wording is too narrow because referrals can also come from community or voluntary organisations, and self-enquiries are welcome although a professional referral may still be needed.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
     }
   },
   "days": {
@@ -6753,7 +6920,15 @@
         "islington-discovered-581335e8a072",
         "islington-discovered-9cbdb1b4173c",
         "islington-hand-in-hand-peer-travel",
-        "islington-mind-recovery-pathway"
+        "islington-mind-recovery-pathway",
+        "kensington-chelsea-active-tideway",
+        "kensington-chelsea-adult-active-finder",
+        "kensington-chelsea-adult-social-care",
+        "kensington-chelsea-all-ability-cycling",
+        "kensington-chelsea-allkind-skills",
+        "kensington-chelsea-almanaar-faith",
+        "kensington-chelsea-carer-assessment",
+        "kensington-chelsea-cen-peer"
       ],
       "retry": []
     }
@@ -12137,10 +12312,11 @@
       "evidence": "The provider's eligibility section says the person must live in Hillingdon, be aged 18 or over, be motivated and well enough to engage, and work towards recovery-focused goals.",
       "priority": "normal",
       "key": "632ad5cabbe7bb68ff964c31ffda57c7e135143698710f8185b167e81ae741bc",
-      "status": "open",
+      "status": "applied",
       "firstSeen": "2026-12-19",
       "lastSeen": "2026-12-19",
-      "occurrences": 1
+      "occurrences": 1,
+      "closedOn": "2026-12-19"
     },
     {
       "kind": "verification",
@@ -12169,6 +12345,43 @@
       "evidence": "The NHS Trust page's contact section lists the named network, its service email and the telephone number 07466 736718.",
       "priority": "normal",
       "key": "ff1e0e47258b1ee16a51005e649929a9a5c5a1fe31910ed421d9a06dfdc8cc48",
+      "status": "applied",
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "occurrences": 1,
+      "closedOn": "2026-12-19"
+    },
+    {
+      "kind": "change",
+      "resourceId": "kensington-chelsea-all-ability-cycling",
+      "name": "Little Wormwood Scrubs — all ability cycling",
+      "area": "kensington-chelsea",
+      "field": "who",
+      "currentValue": "Disabled adults and people who need extra support to cycle, including carers.",
+      "proposedValue": "People of any age or physical ability; the club is designed for people with learning, physical or sensory disabilities, and family members and carers are welcome.",
+      "reason": "The current wording is narrower than the council's stated eligibility.",
+      "sourceUrl": "https://www.rbkc.gov.uk/streets-and-transport/getting-around/cycling-e-scooters-and-walking/all-ability-cycling-club",
+      "evidence": "The council says the club is open to all whatever their age or physical ability, describes the disabled audiences it is designed for, and says family members and carers are welcome.",
+      "priority": "normal",
+      "key": "3f3b425c6c63537913859f7a8d8f587105cc4457fa8258cf9c83331c5b398771",
+      "status": "open",
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "occurrences": 1
+    },
+    {
+      "kind": "change",
+      "resourceId": "kensington-chelsea-cen-peer",
+      "name": "Allkind — peer support for complex emotional needs",
+      "area": "kensington-chelsea",
+      "field": "access",
+      "currentValue": "Ask a healthcare professional to refer you.",
+      "proposedValue": "Ask a healthcare professional or a community or voluntary organisation to refer you. Self-enquiries are welcome, though a professional referral may still be needed depending on your needs.",
+      "reason": "The provider's current access routes are broader than the directory wording.",
+      "sourceUrl": "https://allkind.org.uk/adult-services/cen-peer-support/",
+      "evidence": "Allkind lists referrals from its pathway team, local mental health hubs, GPs, and community or voluntary organisations, and says self-enquiries are welcome although a professional referral may be needed depending on need.",
+      "priority": "normal",
+      "key": "fff3d0de398487fca5871517cb5ef1f0350a80ca2f2ce0cacecf6aebaf3f4f2b",
       "status": "open",
       "firstSeen": "2026-12-19",
       "lastSeen": "2026-12-19",

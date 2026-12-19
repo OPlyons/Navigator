@@ -9,22 +9,22 @@ Automated source checks do not confirm availability. Evidence-backed factual upd
 
 ## Findings
 
-### Hounslow Wellbeing Network — hounslow
-Field: **phone**
-- Current: 
-- Suggested: 07466 736718
-- Why: The current NHS Trust service page publishes this general telephone number for the Hounslow Wellbeing Network.
-- Evidence summary: The NHS Trust page's contact section lists the named network, its service email and the telephone number 07466 736718.
-- Source: <https://www.westlondon.nhs.uk/our-services/adult/mental-health-services/hounslow>
+### Allkind — peer support for complex emotional needs — kensington-chelsea
+Field: **access**
+- Current: Ask a healthcare professional to refer you.
+- Suggested: Ask a healthcare professional or a community or voluntary organisation to refer you. Self-enquiries are welcome, though a professional referral may still be needed depending on your needs.
+- Why: The provider's current access routes are broader than the directory wording.
+- Evidence summary: Allkind lists referrals from its pathway team, local mental health hubs, GPs, and community or voluntary organisations, and says self-enquiries are welcome although a professional referral may be needed depending on need.
+- Source: <https://allkind.org.uk/adult-services/cen-peer-support/>
 - First found: 2026-12-19; last seen: 2026-12-19.
 
-### Mind in Hillingdon: recovery and wellbeing — hillingdon
+### Little Wormwood Scrubs — all ability cycling — kensington-chelsea
 Field: **who**
-- Current: Hillingdon residents aged 18 and over who want support with their mental health and recovery.
-- Suggested: Hillingdon residents aged 18 or over who are motivated and well enough to engage with the service and work towards recovery-focused goals.
-- Why: The provider states all of these eligibility conditions explicitly, while the current wording omits the engagement and recovery-goal conditions.
-- Evidence summary: The provider's eligibility section says the person must live in Hillingdon, be aged 18 or over, be motivated and well enough to engage, and work towards recovery-focused goals.
-- Source: <https://www.mindinhillingdon.org.uk/our-services/adult-mental-health-recovery-and-wellbeing-service/>
+- Current: Disabled adults and people who need extra support to cycle, including carers.
+- Suggested: People of any age or physical ability; the club is designed for people with learning, physical or sensory disabilities, and family members and carers are welcome.
+- Why: The current wording is narrower than the council's stated eligibility.
+- Evidence summary: The council says the club is open to all whatever their age or physical ability, describes the disabled audiences it is designed for, and says family members and carers are welcome.
+- Source: <https://www.rbkc.gov.uk/streets-and-transport/getting-around/cycling-e-scooters-and-walking/all-ability-cycling-club>
 - First found: 2026-12-19; last seen: 2026-12-19.
 
 
