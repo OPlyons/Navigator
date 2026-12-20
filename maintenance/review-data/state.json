@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-12-19",
+  "updatedOn": "2026-12-20",
   "entries": {
     "acas": {
       "name": "Acas employment advice",
@@ -5631,17 +5631,20 @@
       "name": "Ealing Community Advice Programme — free legal advice",
       "area": "ealing",
       "fingerprint": "853032a91add17b8bfbe74fa85d168a08936d1ad51a6ce5b4f4a57bc8fa2cdfb",
-      "lastAttempt": "2026-12-19",
+      "lastAttempt": "2026-12-20",
       "lastRegularAttempt": "2026-12-19",
-      "lastSourceRead": null,
-      "lastOutcome": "unable_to_verify",
-      "lastSummary": "The provider homepage confirms the Community Advice Programme name, but the programme detail link redirects to unrelated content and current scope, eligibility, appointment and cost details could not be verified.",
+      "lastSourceRead": "2026-12-20",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "Current official indexed content confirms the Community Advice Programme, free legal advice, appointment route and the listed core legal areas. The JavaScript-protected page limited this to an indexed-content check, so audience and wider coverage were not reasserted.",
       "checkedFields": [
-        "name"
+        "name",
+        "description",
+        "access",
+        "url"
       ],
-      "consecutiveFailures": 1,
+      "consecutiveFailures": 0,
       "retryCount": 0,
-      "nextRetry": "2026-12-20"
+      "nextRetry": null
     },
     "ealing-health-complaints-advocacy": {
       "name": "Independent Health Complaints Advocacy: Ealing",
@@ -6413,6 +6416,177 @@
       "consecutiveFailures": 0,
       "retryCount": 0,
       "nextRetry": null
+    },
+    "kensington-chelsea-clw-peer": {
+      "name": "Community Living Well — peer support (Allkind)",
+      "area": "kensington-chelsea",
+      "fingerprint": "edc672caeb45adf49e377c041386a9207f08dcf3016a45c136da4a329dfe7b21",
+      "lastAttempt": "2026-12-20",
+      "lastRegularAttempt": "2026-12-20",
+      "lastSourceRead": "2026-12-20",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "The current Community Living Well page confirms the Allkind peer-support offer, eligibility, self-referral route, groups and one-to-one support.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "kensington-chelsea-cycle-connect": {
+      "name": "Bikeworks Cycle Connect — supported cycle rides",
+      "area": "kensington-chelsea",
+      "fingerprint": "523f0db4624209027d1228ae390228f082c8cbe438928186ee81164895e913f7",
+      "lastAttempt": "2026-12-20",
+      "lastRegularAttempt": "2026-12-20",
+      "lastSourceRead": "2026-12-20",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "The council page confirms the free adult door-to-door side-by-side cycle service for Kensington and Chelsea residents, its booking route and phone number.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "kensington-chelsea-games-library": {
+      "name": "Kensington Central Library — tabletop games",
+      "area": "kensington-chelsea",
+      "fingerprint": "68bccbc73e66d14b368e36f944323f7d89b9ee743443102901b25bece1f89c84",
+      "lastAttempt": "2026-12-20",
+      "lastRegularAttempt": "2026-12-20",
+      "lastSourceRead": "2026-12-20",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "The council page confirms tabletop-game borrowing from age 11, free reservations across borough libraries and weekly games events at Kensington Central Library.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "kensington-chelsea-holland-park-synagogue": {
+      "name": "Holland Park Synagogue",
+      "area": "kensington-chelsea",
+      "fingerprint": "6f2fb2f8cf0da384966b97a822ce7c4071f0832edf15c35dee10b7ce8cf591bc",
+      "lastAttempt": "2026-12-20",
+      "lastRegularAttempt": "2026-12-20",
+      "lastSourceRead": "2026-12-20",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "The provider page confirms Sephardi Shabbat services, a Kiddush after the morning service and advance notice for guests; its displayed timetable content is dated, so the listing remains cautious.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "kensington-chelsea-holland-park-volunteers": {
+      "name": "Holland Park — conservation volunteers",
+      "area": "kensington-chelsea",
+      "fingerprint": "f9e263be9afdf0c38d1b5ed1b70e5027735f5a7d812b92c2786836198b12b2aa",
+      "lastAttempt": "2026-12-20",
+      "lastRegularAttempt": "2026-12-20",
+      "lastSourceRead": "2026-12-20",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "The council page confirms practical conservation work in Holland Park, no specialist-skills requirement, supplied tools and gloves, and the ecology-team contact number; its listed workday dates are from 2025.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "kensington-chelsea-housing-employment": {
+      "name": "Kensington & Chelsea Housing and Employment Service",
+      "area": "kensington-chelsea",
+      "fingerprint": "cf729d923d18ea7fe2b0e53d89ebc6f99b8fb52ab6b1f272247cc7b593320775",
+      "lastAttempt": "2026-12-20",
+      "lastRegularAttempt": "2026-12-20",
+      "lastSourceRead": "2026-12-20",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "The council page confirms employment and training support for all Kensington and Chelsea residents, including help with housing, benefits, money and specialist services.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "kensington-chelsea-kitchen-gardens": {
+      "name": "Kensington and Chelsea — community kitchen gardens",
+      "area": "kensington-chelsea",
+      "fingerprint": "7f2c315e5cdc72603ba9d22579b075475669d0d20eeef72ed9bf5d28a261eef9",
+      "lastAttempt": "2026-12-20",
+      "lastRegularAttempt": "2026-12-20",
+      "lastSourceRead": "2026-12-20",
+      "lastOutcome": "changes_found",
+      "lastSummary": "The council page confirms free community kitchen-garden plots and support, and states that every garden has a waiting list; some estate gardens are reserved for estate residents.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "kensington-chelsea-libraries": {
+      "name": "Kensington & Chelsea libraries",
+      "area": "kensington-chelsea",
+      "fingerprint": "2332562aca92991bb7c1143e36d05e3bafa416653d9ed2a86c1cb71e3b7206f7",
+      "lastAttempt": "2026-12-20",
+      "lastRegularAttempt": "2026-12-20",
+      "lastSourceRead": "2026-12-20",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "The council page confirms six borough libraries, joining, local opening-hours information, events, collections and inclusive library services.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
     }
   },
   "days": {
@@ -6931,6 +7105,21 @@
         "kensington-chelsea-cen-peer"
       ],
       "retry": []
+    },
+    "2026-12-20": {
+      "regular": [
+        "kensington-chelsea-clw-peer",
+        "kensington-chelsea-cycle-connect",
+        "kensington-chelsea-games-library",
+        "kensington-chelsea-holland-park-synagogue",
+        "kensington-chelsea-holland-park-volunteers",
+        "kensington-chelsea-housing-employment",
+        "kensington-chelsea-kitchen-gardens",
+        "kensington-chelsea-libraries"
+      ],
+      "retry": [
+        "ealing-discovered-67b573fba6fa"
+      ]
     }
   },
   "queue": [
@@ -12209,10 +12398,11 @@
       "sourceUrl": "https://www.wlec.net/",
       "priority": "normal",
       "key": "43035a9d013e8ff4b149df1290109b3272ec4d13565441efa0eb84ef2a329523",
-      "status": "open",
+      "status": "source_access_restored",
       "firstSeen": "2026-12-19",
       "lastSeen": "2026-12-19",
-      "occurrences": 1
+      "occurrences": 1,
+      "closedOn": "2026-12-20"
     },
     {
       "kind": "change",
@@ -12364,10 +12554,11 @@
       "evidence": "The council says the club is open to all whatever their age or physical ability, describes the disabled audiences it is designed for, and says family members and carers are welcome.",
       "priority": "normal",
       "key": "3f3b425c6c63537913859f7a8d8f587105cc4457fa8258cf9c83331c5b398771",
-      "status": "open",
+      "status": "applied",
       "firstSeen": "2026-12-19",
       "lastSeen": "2026-12-19",
-      "occurrences": 1
+      "occurrences": 1,
+      "closedOn": "2026-12-20"
     },
     {
       "kind": "change",
@@ -12382,9 +12573,28 @@
       "evidence": "Allkind lists referrals from its pathway team, local mental health hubs, GPs, and community or voluntary organisations, and says self-enquiries are welcome although a professional referral may be needed depending on need.",
       "priority": "normal",
       "key": "fff3d0de398487fca5871517cb5ef1f0350a80ca2f2ce0cacecf6aebaf3f4f2b",
-      "status": "open",
+      "status": "applied",
       "firstSeen": "2026-12-19",
       "lastSeen": "2026-12-19",
+      "occurrences": 1,
+      "closedOn": "2026-12-20"
+    },
+    {
+      "kind": "change",
+      "resourceId": "kensington-chelsea-kitchen-gardens",
+      "name": "Kensington and Chelsea — community kitchen gardens",
+      "area": "kensington-chelsea",
+      "field": "check",
+      "currentValue": "Plots may have a waiting list or be restricted to an estate. Ask about eligibility, charges and workshops.",
+      "proposedValue": "Each garden has a waiting list. Some estate gardens are reserved for residents of that estate; other plots are open to all borough residents. Plots, gardening support, advice and training are free.",
+      "reason": "The current council page explicitly confirms a waiting list for every garden, the estate restriction and that plots and gardening support are free.",
+      "sourceUrl": "https://www.rbkc.gov.uk/environment/ecology-biodiversity-and-nature-conservation/community-gardens",
+      "evidence": "The council states that each garden has a waiting list, some social-housing gardens are restricted to estate residents, other gardens accept all borough residents, and plots plus gardening support are free.",
+      "priority": "normal",
+      "key": "33eb13f0b01ed0220409b5355198c939afc4c0c4f602ae8ad9419162d7baa9a0",
+      "status": "open",
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-20",
       "occurrences": 1
     }
   ]

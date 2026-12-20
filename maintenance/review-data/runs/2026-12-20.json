@@ -1,0 +1,240 @@
+{
+  "schemaVersion": 1,
+  "day": "2026-12-20",
+  "catalogueCount": 1059,
+  "results": [
+    {
+      "id": "kensington-chelsea-clw-peer",
+      "status": "no_change_found",
+      "summary": "The current Community Living Well page confirms the Allkind peer-support offer, eligibility, self-referral route, groups and one-to-one support.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://communitylivingwell.co.uk/how-we-can-help-mental-health/peer-support-kensington-chelsea-westminster/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable current provider page confirmed the offer, GP catchment, age threshold and routes into support."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "edc672caeb45adf49e377c041386a9207f08dcf3016a45c136da4a329dfe7b21"
+    },
+    {
+      "id": "kensington-chelsea-cycle-connect",
+      "status": "no_change_found",
+      "summary": "The council page confirms the free adult door-to-door side-by-side cycle service for Kensington and Chelsea residents, its booking route and phone number.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.rbkc.gov.uk/cycle-connect",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "Readable council page confirmed the service, adult eligibility, area, free cost, collection model, booking and contact number."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "523f0db4624209027d1228ae390228f082c8cbe438928186ee81164895e913f7"
+    },
+    {
+      "id": "kensington-chelsea-games-library",
+      "status": "no_change_found",
+      "summary": "The council page confirms tabletop-game borrowing from age 11, free reservations across borough libraries and weekly games events at Kensington Central Library.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.rbkc.gov.uk/libraries-0/special-collections/games-library",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "Readable council page confirmed the games collection, borrowing rules, free reservations and event route."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "68bccbc73e66d14b368e36f944323f7d89b9ee743443102901b25bece1f89c84"
+    },
+    {
+      "id": "kensington-chelsea-holland-park-synagogue",
+      "status": "no_change_found",
+      "summary": "The provider page confirms Sephardi Shabbat services, a Kiddush after the morning service and advance notice for guests; its displayed timetable content is dated, so the listing remains cautious.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.hollandparksynagogue.co.uk/services",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable provider page confirmed the named worship offer and guest arrangements, but displayed dated 2025 timetable material; current event details were not asserted."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "6f2fb2f8cf0da384966b97a822ce7c4071f0832edf15c35dee10b7ce8cf591bc"
+    },
+    {
+      "id": "kensington-chelsea-holland-park-volunteers",
+      "status": "no_change_found",
+      "summary": "The council page confirms practical conservation work in Holland Park, no specialist-skills requirement, supplied tools and gloves, and the ecology-team contact number; its listed workday dates are from 2025.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.rbkc.gov.uk/environment/ecology-biodiversity-and-nature-conservation/volunteer-us",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "Readable council page confirmed the standing offer, practical arrangements and contact details; dated workday notices were treated as historical."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "f9e263be9afdf0c38d1b5ed1b70e5027735f5a7d812b92c2786836198b12b2aa"
+    },
+    {
+      "id": "kensington-chelsea-housing-employment",
+      "status": "no_change_found",
+      "summary": "The council page confirms employment and training support for all Kensington and Chelsea residents, including help with housing, benefits, money and specialist services.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.rbkc.gov.uk/councils-housing-and-employment-service",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "Readable council page confirmed scope, resident eligibility, access route, weekday availability and phone number."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "cf729d923d18ea7fe2b0e53d89ebc6f99b8fb52ab6b1f272247cc7b593320775"
+    },
+    {
+      "id": "kensington-chelsea-kitchen-gardens",
+      "status": "changes_found",
+      "summary": "The council page confirms free community kitchen-garden plots and support, and states that every garden has a waiting list; some estate gardens are reserved for estate residents.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.rbkc.gov.uk/environment/ecology-biodiversity-and-nature-conservation/community-gardens",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "Readable council page last updated 27 January 2026 confirmed free plots, waiting lists, estate restrictions, workshops and the application route."
+        }
+      ],
+      "findings": [
+        {
+          "field": "check",
+          "currentValue": "Plots may have a waiting list or be restricted to an estate. Ask about eligibility, charges and workshops.",
+          "proposedValue": "Each garden has a waiting list. Some estate gardens are reserved for residents of that estate; other plots are open to all borough residents. Plots, gardening support, advice and training are free.",
+          "reason": "The current council page explicitly confirms a waiting list for every garden, the estate restriction and that plots and gardening support are free.",
+          "sourceUrl": "https://www.rbkc.gov.uk/environment/ecology-biodiversity-and-nature-conservation/community-gardens",
+          "evidence": "The council states that each garden has a waiting list, some social-housing gardens are restricted to estate residents, other gardens accept all borough residents, and plots plus gardening support are free.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "7f2c315e5cdc72603ba9d22579b075475669d0d20eeef72ed9bf5d28a261eef9"
+    },
+    {
+      "id": "kensington-chelsea-libraries",
+      "status": "no_change_found",
+      "summary": "The council page confirms six borough libraries, joining, local opening-hours information, events, collections and inclusive library services.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.rbkc.gov.uk/libraries-0",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "Readable council page confirmed the borough library network and routes to joining, branches, opening hours and events."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "2332562aca92991bb7c1143e36d05e3bafa416653d9ed2a86c1cb71e3b7206f7"
+    },
+    {
+      "id": "ealing-discovered-67b573fba6fa",
+      "status": "no_change_found",
+      "summary": "Current official indexed content confirms the Community Advice Programme, free legal advice, appointment route and the listed core legal areas. The JavaScript-protected page limited this to an indexed-content check, so audience and wider coverage were not reasserted.",
+      "checkedFields": [
+        "name",
+        "description",
+        "access",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.wlec.net/",
+          "ownerType": "provider",
+          "retrieval": "official_indexed",
+          "note": "Current provider-domain indexing confirmed the named programme, free legal advice, appointment-only route and core subject areas; the page itself required JavaScript and did not expose readable body content."
+        },
+        {
+          "url": "https://www.wlec.net/what-we-do/",
+          "ownerType": "provider",
+          "retrieval": "official_indexed",
+          "note": "Current provider-domain indexing confirmed the programme and appointment route. This did not support a coverage or eligibility correction."
+        }
+      ],
+      "findings": [],
+      "kind": "retry",
+      "fingerprint": "853032a91add17b8bfbe74fa85d168a08936d1ad51a6ce5b4f4a57bc8fa2cdfb"
+    }
+  ]
+}

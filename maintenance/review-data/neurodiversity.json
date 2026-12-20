@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-12-19",
+  "updatedOn": "2026-12-20",
   "sourceSnapshot": {
     "url": "https://trello.com/b/qVjC7adv",
     "publisher": "Centre for ADHD & Autism Support (CAAS)",
@@ -10,7 +10,7 @@
     "publishedOutboundLinksReviewed": 375
   },
   "board": {
-    "lastComparedOn": "2026-12-19",
+    "lastComparedOn": "2026-12-20",
     "status": "active_cards_compared",
     "activePublishedCardIds": [
       "0IRkC4Om",
@@ -342,7 +342,7 @@
       }
     ],
     "archivedCards": [],
-    "evidence": "On 19 December, 337 active cards on 30 open lists matched 310 published IDs and 27 known navigation cards. No additions or newly missing cards. The previously missing study card remains absent; neither archival nor recruitment is confirmed.",
+    "evidence": "On 20 December, the public board still had 337 active cards on 30 open lists, matching 310 published IDs and 27 known navigation cards. No new resource cards appeared. The board JSON confirms that card 8XkMEmWG was deleted on 14 December; the published collection already labels the study as no longer on the public board and leaves recruitment unconfirmed.",
     "boardLastActivity": "2026-12-14T10:19:30.395Z",
     "activeCardCount": 337,
     "ignoredNavigationCardIds": [
@@ -512,6 +512,17 @@
         "missingPublishedCards": [
           "8XkMEmWG"
         ]
+      },
+      {
+        "day": "2026-12-20",
+        "activeCards": 337,
+        "publishedCards": 311,
+        "unseenCards": 27,
+        "ignoredNavigationCards": 27,
+        "newResourceCards": [],
+        "missingPublishedCards": [
+          "8XkMEmWG"
+        ]
       }
     ],
     "missingCards": [
@@ -520,9 +531,9 @@
         "title": "Research on cognition in older autistic adults",
         "topic": "research",
         "sourceCardUrl": "https://trello.com/c/8XkMEmWG",
-        "checkedOn": "2026-12-19",
-        "status": "missing_from_public_board",
-        "evidence": "Still absent from the public all-cards response on 19 December. Card metadata previously returned HTTP 404. Neither archival nor study recruitment status is confirmed."
+        "checkedOn": "2026-12-20",
+        "status": "deleted_from_public_board",
+        "evidence": "The 20 December public board JSON confirms a deleteCard action for this card dated 14 December 2026. The card is absent from the active-card set. This confirms deletion from the board, not whether the research was archived or recruiting; recruitment remains unconfirmed."
       }
     ]
   },
@@ -3732,12 +3743,12 @@
       "sourceUrls": [
         "https://adhdandautism.org/services/adult-services/adult-social-groups/"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-20",
-      "dueOn": "2026-12-22",
-      "lastAttempt": "2026-12-19",
-      "lastOutcome": "unable_to_verify",
-      "evidence": "The current CAAS page confirms adult social groups and registration or waiting-list routes, but it did not expose enough readable content to confirm the named women’s forum. Retain the current listing and retry; no closure is inferred.",
+      "lastSuccessfulCheck": "2026-12-20",
+      "nextEligibleCheck": "2027-01-10",
+      "dueOn": "2027-01-17",
+      "lastAttempt": "2026-12-20",
+      "lastOutcome": "source_confirmed",
+      "evidence": "The current CAAS adult social-groups page names the Women’s Forum, describes it as a safe discussion space, gives its North-West London and autism eligibility, and says groups require registration and usually operate a waiting list.",
       "attempts": [
         {
           "day": "2026-12-19",
@@ -3747,11 +3758,16 @@
           ],
           "evidence": "The current CAAS page confirms adult social groups and registration or waiting-list routes, but it did not expose enough readable content to confirm the named women’s forum. Retain the current listing and retry; no closure is inferred.",
           "nextRetry": "2026-12-20"
+        },
+        {
+          "day": "2026-12-20",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://adhdandautism.org/services/adult-services/adult-social-groups/"
+          ],
+          "evidence": "The current CAAS adult social-groups page names the Women’s Forum, describes it as a safe discussion space, gives its North-West London and autism eligibility, and says groups require registration and usually operate a waiting list."
         }
-      ],
-      "nextRetry": "2026-12-20",
-      "retryCount": 0,
-      "consecutiveFailures": 1
+      ]
     },
     "Co9iUXuW": {
       "title": "Sensa",
@@ -3802,11 +3818,11 @@
         "https://eachcounselling.org.uk/"
       ],
       "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-20",
+      "nextEligibleCheck": "2026-12-23",
       "dueOn": "2026-12-22",
-      "lastAttempt": "2026-12-19",
+      "lastAttempt": "2026-12-20",
       "lastOutcome": "unable_to_verify",
-      "evidence": "The provider homepage was readable only through current official indexing and did not identify the named employment offer. The direct page was blocked by a verification screen. Retain the listing and retry; no closure is inferred.",
+      "evidence": "The current EACH homepage and provider-domain search results list counselling, domestic-abuse, housing, substance-misuse and peer-support services, but do not identify the board’s named CV-writing, courses or job-club offer. Retain the historical listing and retry; no closure is inferred.",
       "attempts": [
         {
           "day": "2026-12-19",
@@ -3816,11 +3832,20 @@
           ],
           "evidence": "The provider homepage was readable only through current official indexing and did not identify the named employment offer. The direct page was blocked by a verification screen. Retain the listing and retry; no closure is inferred.",
           "nextRetry": "2026-12-20"
+        },
+        {
+          "day": "2026-12-20",
+          "outcome": "unable_to_verify",
+          "sourceUrls": [
+            "https://eachcounselling.org.uk/"
+          ],
+          "evidence": "The current EACH homepage and provider-domain search results list counselling, domestic-abuse, housing, substance-misuse and peer-support services, but do not identify the board’s named CV-writing, courses or job-club offer. Retain the historical listing and retry; no closure is inferred.",
+          "nextRetry": "2026-12-23"
         }
       ],
-      "nextRetry": "2026-12-20",
-      "retryCount": 0,
-      "consecutiveFailures": 1
+      "nextRetry": "2026-12-23",
+      "retryCount": 1,
+      "consecutiveFailures": 2
     },
     "DrjBVCLX": {
       "title": "22 Things a Woman with Asperger’s Syndrome Wants Her Partner to Know",
@@ -4711,13 +4736,22 @@
       "sourceUrls": [
         "https://www.open.edu/openlearn/mod/oucontent/view.php?id=100872"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-20",
+      "nextEligibleCheck": "2027-01-10",
+      "dueOn": "2027-01-17",
+      "lastAttempt": "2026-12-20",
+      "lastOutcome": "source_confirmed",
+      "evidence": "The Open University’s current OpenLearn page identifies MSE’s Academy of Money and exposes the course content on spending, budgeting, borrowing, mortgages, savings, investments and pensions.",
+      "attempts": [
+        {
+          "day": "2026-12-20",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://www.open.edu/openlearn/mod/oucontent/view.php?id=100872"
+          ],
+          "evidence": "The Open University’s current OpenLearn page identifies MSE’s Academy of Money and exposes the course content on spending, budgeting, borrowing, mortgages, savings, investments and pensions."
+        }
+      ]
     },
     "InX95zRU": {
       "title": "PIP self-check tool",
@@ -10369,15 +10403,15 @@
     }
   },
   "summary": {
-    "asOf": "2026-12-19",
+    "asOf": "2026-12-20",
     "total": 293,
     "sourceChecksOverdue": 0,
-    "eligibleRemaining": 47,
+    "eligibleRemaining": 46,
     "firstDueOn": "2026-12-22",
-    "remainingDueByFirstDeadline": 53,
-    "remainingCapacityByFirstDeadline": 54,
+    "remainingDueByFirstDeadline": 51,
+    "remainingCapacityByFirstDeadline": 51,
     "minimumShortfallByFirstDeadline": 0,
     "capacitySufficient": true,
-    "note": "A supplementary review on 18 December matched 160 named resources to their linked content. It is separate from the 90 routine attempts since 15 December. 53 remain due by 22 December, including six unresolved retries. Additional failures can still affect coverage. The named EACH employment offer remains unconfirmed."
+    "note": "A supplementary review on 18 December matched 160 named resources to their linked content. It is separate from the 93 routine attempts since 15 December. 51 remain due by 22 December, including five unresolved retries. Capacity is exactly sufficient if the remaining scheduled batches run; additional failures can still affect coverage. The named EACH employment offer remains unconfirmed."
   }
 }
