@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "kind": "source_reviews",
+  "sourceDay": "2026-12-20",
+  "applied": [
+    {
+      "id": "kensington-chelsea-clw-peer",
+      "checkedOn": "2026-12-20",
+      "fields": [],
+      "beforeFingerprint": "edc672caeb45adf49e377c041386a9207f08dcf3016a45c136da4a329dfe7b21",
+      "afterFingerprint": "edc672caeb45adf49e377c041386a9207f08dcf3016a45c136da4a329dfe7b21"
+    },
+    {
+      "id": "kensington-chelsea-cycle-connect",
+      "checkedOn": "2026-12-20",
+      "fields": [],
+      "beforeFingerprint": "523f0db4624209027d1228ae390228f082c8cbe438928186ee81164895e913f7",
+      "afterFingerprint": "523f0db4624209027d1228ae390228f082c8cbe438928186ee81164895e913f7"
+    },
+    {
+      "id": "kensington-chelsea-games-library",
+      "checkedOn": "2026-12-20",
+      "fields": [],
+      "beforeFingerprint": "68bccbc73e66d14b368e36f944323f7d89b9ee743443102901b25bece1f89c84",
+      "afterFingerprint": "68bccbc73e66d14b368e36f944323f7d89b9ee743443102901b25bece1f89c84"
+    },
+    {
+      "id": "kensington-chelsea-holland-park-synagogue",
+      "checkedOn": "2026-12-20",
+      "fields": [],
+      "beforeFingerprint": "6f2fb2f8cf0da384966b97a822ce7c4071f0832edf15c35dee10b7ce8cf591bc",
+      "afterFingerprint": "6f2fb2f8cf0da384966b97a822ce7c4071f0832edf15c35dee10b7ce8cf591bc"
+    },
+    {
+      "id": "kensington-chelsea-holland-park-volunteers",
+      "checkedOn": "2026-12-20",
+      "fields": [],
+      "beforeFingerprint": "f9e263be9afdf0c38d1b5ed1b70e5027735f5a7d812b92c2786836198b12b2aa",
+      "afterFingerprint": "f9e263be9afdf0c38d1b5ed1b70e5027735f5a7d812b92c2786836198b12b2aa"
+    },
+    {
+      "id": "kensington-chelsea-housing-employment",
+      "checkedOn": "2026-12-20",
+      "fields": [],
+      "beforeFingerprint": "cf729d923d18ea7fe2b0e53d89ebc6f99b8fb52ab6b1f272247cc7b593320775",
+      "afterFingerprint": "cf729d923d18ea7fe2b0e53d89ebc6f99b8fb52ab6b1f272247cc7b593320775"
+    },
+    {
+      "id": "kensington-chelsea-kitchen-gardens",
+      "checkedOn": "2026-12-20",
+      "fields": [
+        "check"
+      ],
+      "beforeFingerprint": "7f2c315e5cdc72603ba9d22579b075475669d0d20eeef72ed9bf5d28a261eef9",
+      "afterFingerprint": "b2900b9b95aaa9d7e7cbf483f06ddf477bae05488e5b4e070ff9f7c9319175ca"
+    },
+    {
+      "id": "kensington-chelsea-libraries",
+      "checkedOn": "2026-12-20",
+      "fields": [],
+      "beforeFingerprint": "2332562aca92991bb7c1143e36d05e3bafa416653d9ed2a86c1cb71e3b7206f7",
+      "afterFingerprint": "2332562aca92991bb7c1143e36d05e3bafa416653d9ed2a86c1cb71e3b7206f7"
+    },
+    {
+      "id": "ealing-discovered-67b573fba6fa",
+      "checkedOn": "2026-12-20",
+      "fields": [],
+      "beforeFingerprint": "853032a91add17b8bfbe74fa85d168a08936d1ad51a6ce5b4f4a57bc8fa2cdfb",
+      "afterFingerprint": "853032a91add17b8bfbe74fa85d168a08936d1ad51a6ce5b4f4a57bc8fa2cdfb"
+    }
+  ],
+  "skipped": []
+}

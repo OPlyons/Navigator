@@ -6133,8 +6133,8 @@
         "home collection",
         "carers"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-20",
+      "nextReview": "2027-01-17",
       "sourceUrl": "https://www.rbkc.gov.uk/cycle-connect",
       "sourceOwner": "Royal Borough of Kensington and Chelsea",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -6142,13 +6142,18 @@
         "carers"
       ],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-20",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "check",
+          "phone",
+          "url"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "The council page confirms the free adult door-to-door side-by-side cycle service for Kensington and Chelsea residents, its booking route and phone number.",
         "evidenceUrls": [
           "https://www.rbkc.gov.uk/cycle-connect"
         ]
@@ -6611,8 +6616,8 @@
         "online",
         "groups"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-20",
+      "nextReview": "2027-01-17",
       "sourceUrl": "https://communitylivingwell.co.uk/how-we-can-help-mental-health/peer-support-kensington-chelsea-westminster/",
       "sourceOwner": "Community Living Well",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -6621,13 +6626,17 @@
         "lgbtq"
       ],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-20",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "check",
+          "url"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "The current Community Living Well page confirms the Allkind peer-support offer, eligibility, self-referral route, groups and one-to-one support.",
         "evidenceUrls": [
           "https://communitylivingwell.co.uk/how-we-can-help-mental-health/peer-support-kensington-chelsea-westminster/"
         ]
@@ -6820,20 +6829,23 @@
       "audiences": [
         "culture-faith"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-20",
+      "nextReview": "2027-01-17",
       "sourceUrl": "https://www.hollandparksynagogue.co.uk/services",
       "sourceOwner": "Holland Park Synagogue",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-20",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
+          "who",
+          "access",
+          "check",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "The provider page confirms Sephardi Shabbat services, a Kiddush after the morning service and advance notice for guests; its displayed timetable content is dated, so the listing remains cautious.",
         "evidenceUrls": [
           "https://www.hollandparksynagogue.co.uk/services"
         ]
@@ -6857,20 +6869,25 @@
         "Holland Park",
         "outdoors"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-20",
+      "nextReview": "2027-01-17",
       "sourceUrl": "https://www.rbkc.gov.uk/environment/ecology-biodiversity-and-nature-conservation/volunteer-us",
       "sourceOwner": "Royal Borough of Kensington and Chelsea",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-20",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "check",
+          "phone",
+          "url"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "The council page confirms practical conservation work in Holland Park, no specialist-skills requirement, supplied tools and gloves, and the ecology-team contact number; its listed workday dates are from 2025.",
         "evidenceUrls": [
           "https://www.rbkc.gov.uk/environment/ecology-biodiversity-and-nature-conservation/volunteer-us"
         ]
@@ -6981,20 +6998,25 @@
         "benefits",
         "debt"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-20",
+      "nextReview": "2027-01-17",
       "sourceUrl": "https://www.rbkc.gov.uk/councils-housing-and-employment-service",
       "sourceOwner": "Royal Borough of Kensington and Chelsea",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-20",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "check",
+          "phone",
+          "url"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "The council page confirms employment and training support for all Kensington and Chelsea residents, including help with housing, benefits, money and specialist services.",
         "evidenceUrls": [
           "https://www.rbkc.gov.uk/councils-housing-and-employment-service"
         ]
@@ -7060,21 +7082,24 @@
         "events",
         "learning"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-20",
+      "nextReview": "2027-01-17",
       "sourceUrl": "https://www.rbkc.gov.uk/libraries-0",
       "sourceOwner": "Royal Borough of Kensington and Chelsea",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-20",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
+          "who",
+          "access",
+          "check",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "The council page confirms six borough libraries, joining, local opening-hours information, events, collections and inclusive library services.",
         "evidenceUrls": [
           "https://www.rbkc.gov.uk/libraries-0"
         ]
@@ -7174,7 +7199,7 @@
       "description": "Grow food locally through community plots and gardening support.",
       "who": "Borough residents, particularly people without their own garden.",
       "access": "Contact the council community gardens team through the page to ask about a nearby garden.",
-      "check": "Plots may have a waiting list or be restricted to an estate. Ask about eligibility, charges and workshops.",
+      "check": "Each garden has a waiting list. Some estate gardens are reserved for residents of that estate; other plots are open to all borough residents. Plots, gardening support, advice and training are free.",
       "url": "https://www.rbkc.gov.uk/environment/ecology-biodiversity-and-nature-conservation/community-gardens",
       "phone": "",
       "picture": "community",
@@ -7184,20 +7209,24 @@
         "community plots",
         "residents"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-20",
+      "nextReview": "2027-01-17",
       "sourceUrl": "https://www.rbkc.gov.uk/environment/ecology-biodiversity-and-nature-conservation/community-gardens",
       "sourceOwner": "Royal Borough of Kensington and Chelsea",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-20",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "check",
+          "url"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "The council page confirms free community kitchen-garden plots and support, and states that every garden has a waiting list; some estate gardens are reserved for estate residents.",
         "evidenceUrls": [
           "https://www.rbkc.gov.uk/environment/ecology-biodiversity-and-nature-conservation/community-gardens"
         ]
@@ -7224,20 +7253,23 @@
         "free"
       ],
       "audiences": [],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-20",
+      "nextReview": "2027-01-17",
       "sourceUrl": "https://www.rbkc.gov.uk/libraries-0/special-collections/games-library",
       "sourceOwner": "Royal Borough of Kensington and Chelsea",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-20",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
+          "who",
+          "access",
+          "check",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "The council page confirms tabletop-game borrowing from age 11, free reservations across borough libraries and weekly games events at Kensington Central Library.",
         "evidenceUrls": [
           "https://www.rbkc.gov.uk/libraries-0/special-collections/games-library"
         ]
@@ -40486,20 +40518,22 @@
         "Legal advice and rights"
       ],
       "audiences": [],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-20",
+      "nextReview": "2027-01-17",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-20",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
+          "access",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "Current official indexed content confirms the Community Advice Programme, free legal advice, appointment route and the listed core legal areas. The JavaScript-protected page limited this to an indexed-content check, so audience and wider coverage were not reasserted.",
         "evidenceUrls": [
-          "https://www.wlec.net/"
+          "https://www.wlec.net/",
+          "https://www.wlec.net/what-we-do/"
         ]
       }
     },
