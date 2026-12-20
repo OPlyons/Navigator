@@ -1,7 +1,7 @@
 # New resource suggestions
 
 Last saved search: 2026-12-20. 150 of 300 area/category combinations attempted.
-31 resources await publication. Search coverage is limited, not exhaustive.
+27 resources await publication. Search coverage is limited, not exhaustive.
 
 Candidates are public-source research only. They have not been added to the public directory. Eligible additions publish automatically after the normal quality checks; uncertain cases remain flagged. Existing listing reviews have their own progress and limits.
 
@@ -373,59 +373,4 @@ Category: Culture, identity and belonging
 - Limitations: The current page does not state that every activity is free or publish complete booking, age and accessibility details for each session. People should check the latest programme before attending.
 - Source: <https://www.westminster.gov.uk/leisure-libraries-and-community/community-hubs/lilestone-street-community-hub> — The current council page describes the Church Street location, regular public opening hours, drop-in access, community café, free creative sessions, social groups, cultural events, family activity and current contact route.
 
-## Westminster Chapel Foodbank — westminster
-Candidate: discovery-48df8217722ca767eb8d. Source checked: 2026-12-20.
-Category: Food and essentials
-- What it offers: Referral-based food parcels with three days of nutritionally balanced non-perishable food, with links to other support where appropriate.
-- Who: Westminster residents experiencing financial crisis who can obtain a referral from a registered agency. The provider says it cannot support people who are street homeless.
-- Access: Ask a registered referral agency to issue a voucher. The foodbank then contacts you or your representative to arrange an appointment for collection.
-- Costs/checks: Referral and an appointment are required. The provider currently lists client sessions on Monday afternoons and Thursday mornings; confirm the appointment before travelling.
-- Coverage: Residents of the City of Westminster experiencing financial crisis.
-- Website: <https://westminsterchapel.org.uk/foodbank/>
-- Evidence: The provider and Westminster City Council both describe a current referral-only foodbank for Westminster residents. The provider explains the parcel, access route, collection arrangement and local eligibility.
-- Limitations: Current appointment capacity and the full live list of referral agencies were not independently confirmed. People who are street homeless are directed by the provider to council support instead.
-- Source: <https://westminsterchapel.org.uk/foodbank/> — The provider confirms three-day food parcels, Westminster residency, referral and appointment access, current client-session times and the exclusion for people who are street homeless.
-- Source: <https://www.westminster.gov.uk/cost-of-living-support/food-support-services> — Westminster City Council lists the foodbank as a current local food-support service and confirms referral-only, appointment-based access.
-
-## Queen's Park Gardens — community gardening — westminster
-Candidate: discovery-e0da6eb9f24852052cf4. Source checked: 2026-12-20.
-Category: Nature and outdoors
-- What it offers: Weekly community gardening where volunteers help maintain the garden, connect with nature and meet other local people.
-- Who: Local residents who would like to take part in community gardening. Family growing and greening sessions also run during some school holidays.
-- Access: Email volunteering@hcga.org.uk or use the provider's expression-of-interest form to ask about joining.
-- Costs/checks: The provider currently lists Thursday sessions from 10.30am to 12.30pm. Confirm the next session before travelling because the council page lists a different weekly time.
-- Coverage: Queen's Park Gardens in Westminster, with weekly sessions for local residents.
-- Website: <https://hcga.org.uk/queens-park-gardens/>
-- Evidence: The current provider page describes the weekly volunteer programme, local audience and how to join. Westminster City Council independently includes the activity in its local nature guidance.
-- Limitations: The provider and council pages list different weekly session times, so the listing tells people to confirm before attending. Accessibility and any task-specific requirements were not established.
-- Source: <https://hcga.org.uk/queens-park-gardens/> — The provider identifies Queen's Park Gardens as a Westminster location and confirms weekly volunteer gardening, local-resident participation and the current enquiry route.
-- Source: <https://www.westminster.gov.uk/environment-hub/take-environmental-action-resident/how-we-protect-nature> — Westminster City Council lists the community-gardening activity at Queen's Park Gardens and gives its Westminster location and provider contact.
-
-## Westminster Employment Service — westminster
-Candidate: discovery-84ab09a774a678e7b0bb. Source checked: 2026-12-20.
-Category: Learning, work and volunteering
-- What it offers: Employment, training and skills support, including help finding work, local opportunities, career tools and routes to specialist support.
-- Who: Westminster residents looking for work or training. The service lists routes for adults aged 18 and over, young people aged 17 to 25 and residents needing supported employment.
-- Access: Register as a resident through Work Westminster. A person supporting a resident can also make a referral through the site.
-- Costs/checks: Choose the route that fits your age and support needs. Eligibility and support differ between the general, young-person and supported-employment services.
-- Coverage: Residents of the City of Westminster.
-- Website: <https://work.westminster.gov.uk/>
-- Evidence: Work Westminster is the council's current registration and information portal. It substantiates the employment, training and supported-employment routes and provides a direct resident access route.
-- Limitations: The full eligibility rules, waiting times and availability of individual vacancies or courses vary by route and were not established.
-- Source: <https://work.westminster.gov.uk/> — The current council employment portal confirms resident registration, employment and training support, separate age routes, supported employment and online skills resources.
-- Source: <https://www.westminster.gov.uk/westminster-employment-service-residents> — The indexed official council page describes the service as support for Westminster residents and lists careers advice, vacancies, training, apprenticeships and in-work support.
-
-## Camden Outreach Service — camden
-Candidate: discovery-8cc85322868df80bddc7. Source checked: 2026-12-20.
-Category: Housing and homelessness
-- What it offers: Seven-day outreach and a weekday hub offering assessment, practical support and connections to housing and other services for people sleeping rough.
-- Who: People sleeping rough in Camden who have a local connection to Camden. The provider can also offer advice to people worried they may soon sleep rough.
-- Access: Visit the weekday hub at 6 Greenland Street, Camden Town, NW1 0ND, contact the team, or use StreetLink to alert the outreach service about someone sleeping rough.
-- Costs/checks: The service cannot provide immediate accommodation. The provider says people outside Camden, or people at risk of homelessness who are not sleeping rough, should approach their own council for housing support.
-- Coverage: People sleeping rough in the London Borough of Camden with a local connection to Camden.
-- Website: <https://www.shp.org.uk/camden-outreach/>
-- Evidence: The provider page and Camden Council both confirm a current Camden-specific outreach service. The provider gives a readable access route, hub location, local-connection criteria and clear limits on immediate accommodation.
-- Limitations: Immediate accommodation is not available through the service and the outcome of any housing assessment is not guaranteed. Current hub capacity was not confirmed.
-- Source: <https://www.shp.org.uk/camden-outreach/> — The provider confirms Camden local-connection coverage, seven-day outreach, weekday hub access, assessment and housing-support connections, and that it does not provide immediate accommodation.
-- Source: <https://www.camden.gov.uk/en/rough-sleeping> — Camden Council identifies this as its dedicated borough rough-sleeping outreach service, run by Single Homeless Project, and confirms seven-day borough coverage and the StreetLink route.
 

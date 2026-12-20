@@ -6173,7 +6173,7 @@
     },
     {
       "id": "discovery-48df8217722ca767eb8d",
-      "status": "proposed",
+      "status": "added",
       "firstSeen": "2026-12-20",
       "sourceCheckedOn": "2026-12-20",
       "resource": {
@@ -6212,11 +6212,14 @@
         "coverage"
       ],
       "evidence": "The provider and Westminster City Council both describe a current referral-only foodbank for Westminster residents. The provider explains the parcel, access route, collection arrangement and local eligibility.",
-      "limitations": "Current appointment capacity and the full live list of referral agencies were not independently confirmed. People who are street homeless are directed by the provider to council support instead."
+      "limitations": "Current appointment capacity and the full live list of referral agencies were not independently confirmed. People who are street homeless are directed by the provider to council support instead.",
+      "publishedResourceId": "westminster-discovered-9229b32350b0",
+      "publishedCommit": "a7f117c8005182edfa62fa6e1032002b42183e8a",
+      "publishedOn": "2026-12-20"
     },
     {
       "id": "discovery-e0da6eb9f24852052cf4",
-      "status": "proposed",
+      "status": "added",
       "firstSeen": "2026-12-20",
       "sourceCheckedOn": "2026-12-20",
       "resource": {
@@ -6255,11 +6258,14 @@
         "coverage"
       ],
       "evidence": "The current provider page describes the weekly volunteer programme, local audience and how to join. Westminster City Council independently includes the activity in its local nature guidance.",
-      "limitations": "The provider and council pages list different weekly session times, so the listing tells people to confirm before attending. Accessibility and any task-specific requirements were not established."
+      "limitations": "The provider and council pages list different weekly session times, so the listing tells people to confirm before attending. Accessibility and any task-specific requirements were not established.",
+      "publishedResourceId": "westminster-discovered-e1d4aabf5d50",
+      "publishedCommit": "a7f117c8005182edfa62fa6e1032002b42183e8a",
+      "publishedOn": "2026-12-20"
     },
     {
       "id": "discovery-84ab09a774a678e7b0bb",
-      "status": "proposed",
+      "status": "added",
       "firstSeen": "2026-12-20",
       "sourceCheckedOn": "2026-12-20",
       "resource": {
@@ -6298,11 +6304,14 @@
         "coverage"
       ],
       "evidence": "Work Westminster is the council's current registration and information portal. It substantiates the employment, training and supported-employment routes and provides a direct resident access route.",
-      "limitations": "The full eligibility rules, waiting times and availability of individual vacancies or courses vary by route and were not established."
+      "limitations": "The full eligibility rules, waiting times and availability of individual vacancies or courses vary by route and were not established.",
+      "publishedResourceId": "westminster-discovered-cd4b8fd156bf",
+      "publishedCommit": "a7f117c8005182edfa62fa6e1032002b42183e8a",
+      "publishedOn": "2026-12-20"
     },
     {
       "id": "discovery-8cc85322868df80bddc7",
-      "status": "proposed",
+      "status": "added",
       "firstSeen": "2026-12-20",
       "sourceCheckedOn": "2026-12-20",
       "resource": {
@@ -6341,7 +6350,10 @@
         "coverage"
       ],
       "evidence": "The provider page and Camden Council both confirm a current Camden-specific outreach service. The provider gives a readable access route, hub location, local-connection criteria and clear limits on immediate accommodation.",
-      "limitations": "Immediate accommodation is not available through the service and the outcome of any housing assessment is not guaranteed. Current hub capacity was not confirmed."
+      "limitations": "Immediate accommodation is not available through the service and the outcome of any housing assessment is not guaranteed. Current hub capacity was not confirmed.",
+      "publishedResourceId": "camden-discovered-df9be8209432",
+      "publishedCommit": "a7f117c8005182edfa62fa6e1032002b42183e8a",
+      "publishedOn": "2026-12-20"
     }
   ]
 }
