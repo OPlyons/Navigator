@@ -5984,19 +5984,15 @@
       "name": "Harrow parkrun",
       "area": "harrow",
       "fingerprint": "50e2345eed1d2fc746267663e0ddb3e45b2092fc4dbcc8766010e0b8523f2c7d",
-      "lastAttempt": "2026-12-19",
+      "lastAttempt": "2026-12-20",
       "lastRegularAttempt": "2026-12-19",
       "lastSourceRead": null,
       "lastOutcome": "unable_to_verify",
-      "lastSummary": "The official parkrun event page could not be read. A Harrow Council guide confirms the name, free Saturday activity and official URL, but it does not provide enough current primary detail to complete the listing review.",
-      "checkedFields": [
-        "name",
-        "check",
-        "url"
-      ],
-      "consecutiveFailures": 1,
-      "retryCount": 0,
-      "nextRetry": "2026-12-20"
+      "lastSummary": "The official Harrow parkrun page remained unreadable. Current council park information confirms Harrow Recreation Ground, while indexed council material mentioning Harrow parkrun is older and does not establish current event, registration or cancellation details.",
+      "checkedFields": [],
+      "consecutiveFailures": 2,
+      "retryCount": 1,
+      "nextRetry": "2026-12-23"
     },
     "harrow-wheels-for-all": {
       "name": "Harrow Cycle Hub — Wheels for All",
@@ -6748,6 +6744,172 @@
       "consecutiveFailures": 1,
       "retryCount": 0,
       "nextRetry": "2026-12-21"
+    },
+    "milton-keynes-mind-carers": {
+      "name": "Mind BLMK: MK carers support",
+      "area": "milton-keynes",
+      "fingerprint": "cf9c530ae3aa708213054988d5d574857a1c9e34d0101913c8652d717f3aa0b8",
+      "lastAttempt": "2026-12-20",
+      "lastRegularAttempt": "2026-12-20",
+      "lastSourceRead": "2026-12-20",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "The current Mind BLMK page confirms the MK carers service for unpaid carers supporting an adult with mental health, addiction or dual-diagnosis needs, the 18+ support position, self and consented third-party referral routes, one-to-one support formats and the published organisation phone number.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "milton-keynes-mind-cen": {
+      "name": "Mind BLMK: complex emotional needs peer group",
+      "area": "milton-keynes",
+      "fingerprint": "283adeb7c9e3afbc707df8bba73465cb36a827b22c49cc450466b92bad6217db",
+      "lastAttempt": "2026-12-20",
+      "lastRegularAttempt": "2026-12-20",
+      "lastSourceRead": "2026-12-20",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "The current Mind BLMK page confirms the peer group for Milton Keynes residents aged 18+ who identify with complex emotional needs, including people without a diagnosis, and confirms self and third-party referral routes. The page gives differing response-time wording, so no waiting-time value was added.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "phone",
+        "url"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "milton-keynes-mind-peer-support": {
+      "name": "Mind BLMK: Milton Keynes peer support",
+      "area": "milton-keynes",
+      "fingerprint": "76439eee048ec7b5f59d1852f0e87c4759a2da97b1e9dbd8f5f75453862ed1d3",
+      "lastAttempt": "2026-12-20",
+      "lastRegularAttempt": "2026-12-20",
+      "lastSourceRead": "2026-12-20",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "The current Mind BLMK page confirms peer support based on shared lived experience, the referral and recovery-worker conversation before joining, current online and face-to-face group formats, and the published service contact routes.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "milton-keynes-parkrun": {
+      "name": "Milton Keynes parkrun",
+      "area": "milton-keynes",
+      "fingerprint": "b14ad9875c0fa54bd5c60dc2b00cdf85d2417de4330c6c685f44ee13c3f1a228",
+      "lastAttempt": "2026-12-20",
+      "lastRegularAttempt": "2026-12-20",
+      "lastSourceRead": "2026-12-20",
+      "lastOutcome": "changes_found",
+      "lastSummary": "The official parkrun event page was unreadable, but the current Parks Trust page confirms Milton Keynes parkrun as a free weekly timed 5km event from Willen Lake South for people of all ages who walk, jog, run or volunteer. The directory's adults-only audience is too narrow.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "check",
+        "url"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "milton-keynes-suicide-bereavement": {
+      "name": "Mind BLMK: support after a suicide",
+      "area": "milton-keynes",
+      "fingerprint": "8e8d8a897ee2611eb4365d2249731820cc57c52d20eb740b6fe1dea5488167c5",
+      "lastAttempt": "2026-12-20",
+      "lastRegularAttempt": "2026-12-20",
+      "lastSourceRead": "2026-12-20",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "The current Mind BLMK page confirms emotional and practical support after a death by suicide, information about Milton Keynes services, self and consented third-party referral routes, prompt telephone contact and the option to hear more without committing to support. No helpline number was reproduced.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "mind-information": {
+      "name": "Mind: information and support",
+      "area": "wider-support",
+      "fingerprint": "be8438d21c98bc5549c319c3377a5239aab7c2f5b315b8891326aff84d140c43",
+      "lastAttempt": "2026-12-20",
+      "lastRegularAttempt": "2026-12-20",
+      "lastSourceRead": "2026-12-20",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "The current national Mind page confirms mental-health information for people experiencing difficulties and people supporting someone else, including everyday life, treatments, rights, local Mind services and peer-support routes.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "url"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "richmond-upon-thames-discovered-04f15c0a9783": {
+      "name": "Richmond Borough Mind — Peer Group Network",
+      "area": "richmond-upon-thames",
+      "fingerprint": "d1143cbf912ff76a50b5ca508d04115cd0a4eaa650d9f87e8db1bb77de7f4a66",
+      "lastAttempt": "2026-12-20",
+      "lastRegularAttempt": "2026-12-20",
+      "lastSourceRead": "2026-12-20",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "The current Richmond Borough Mind page confirms the Peer Group Network's lived-experience-led social and activity groups, its over-18 Richmond and surrounding-area audience, self-referral route, online and in-person activities and service email.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "url",
+        "coverage"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "surrey-activate-community-learning": {
+      "name": "Activate Learning Surrey Community Learning",
+      "area": "surrey",
+      "fingerprint": "f50cb0b1015a2441cb75f1c448b7e59eb978fca2ad8026d6bb41ce2aa9b2fcfd",
+      "lastAttempt": "2026-12-20",
+      "lastRegularAttempt": "2026-12-20",
+      "lastSourceRead": "2026-12-20",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "The current Activate Learning page confirms free government-funded Surrey Community Learning courses for adults aged 19+, focused on skills, confidence and mental wellbeing, with enquiries made through individual course pages followed by team contact. Exact funding thresholds shown in an older 2023–24 section were not treated as current.",
+      "checkedFields": [
+        "name",
+        "description",
+        "access",
+        "check",
+        "url"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
     }
   },
   "days": {
@@ -7284,11 +7446,20 @@
         "milton-keynes-broughton-cycling",
         "milton-keynes-discovered-0a9db21de312",
         "milton-keynes-libraries",
-        "milton-keynes-linford-wood-parkrun"
+        "milton-keynes-linford-wood-parkrun",
+        "milton-keynes-mind-carers",
+        "milton-keynes-mind-cen",
+        "milton-keynes-mind-peer-support",
+        "milton-keynes-parkrun",
+        "milton-keynes-suicide-bereavement",
+        "mind-information",
+        "richmond-upon-thames-discovered-04f15c0a9783",
+        "surrey-activate-community-learning"
       ],
       "retry": [
         "ealing-discovered-67b573fba6fa",
-        "harrow-canons-park-parkrun"
+        "harrow-canons-park-parkrun",
+        "harrow-parkrun"
       ]
     }
   },
@@ -12650,14 +12821,14 @@
       "resourceId": "harrow-parkrun",
       "name": "Harrow parkrun",
       "area": "harrow",
-      "reason": "The provider page was inaccessible and the readable council guide did not verify the full current description or access details.",
+      "reason": "No readable current provider or authoritative page confirmed enough event-specific fields for a successful source check.",
       "sourceUrl": "https://www.parkrun.org.uk/harrow/",
       "priority": "normal",
       "key": "ee1e1fc62a71f6a18c1214d3e91947eaec320462564905bf7344e91cbc0a797c",
       "status": "open",
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-19",
-      "occurrences": 1
+      "lastSeen": "2026-12-20",
+      "occurrences": 2
     },
     {
       "kind": "change",
@@ -12781,10 +12952,11 @@
       "evidence": "The provider homepage is active and identifies The SPACE with current service navigation and an organisational contact route.",
       "priority": "normal",
       "key": "af0b3aa50a37ab85d52219952e918d537443e3276335f6dde6c2c8dd314c4354",
-      "status": "open",
+      "status": "applied",
       "firstSeen": "2026-12-20",
       "lastSeen": "2026-12-20",
-      "occurrences": 1
+      "occurrences": 1,
+      "closedOn": "2026-12-20"
     },
     {
       "kind": "verification",
@@ -12795,6 +12967,24 @@
       "sourceUrl": "https://www.parkrun.org.uk/linfordwood/",
       "priority": "normal",
       "key": "cc8353e57b337aa42df53a728edf0be27df76c84bc6666f460080372dab247ae",
+      "status": "open",
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-20",
+      "occurrences": 1
+    },
+    {
+      "kind": "change",
+      "resourceId": "milton-keynes-parkrun",
+      "name": "Milton Keynes parkrun",
+      "area": "milton-keynes",
+      "field": "who",
+      "currentValue": "Adults wanting a sociable outdoor activity.",
+      "proposedValue": "People of all ages who want to walk, jog, run or volunteer at a sociable outdoor event.",
+      "reason": "The current audience wording excludes younger people, while the authoritative local network explicitly says parkrun welcomes all ages.",
+      "sourceUrl": "https://www.theparkstrust.com/activities/running-clubs-events/",
+      "evidence": "The Parks Trust describes parkrun as welcoming people of all ages to walk, run, jog or volunteer and identifies Milton Keynes parkrun from Willen Lake South.",
+      "priority": "normal",
+      "key": "f50776a1a61ef4d0d4ccb96401884baff209cde9215c03cb162df83e2b258a67",
       "status": "open",
       "firstSeen": "2026-12-20",
       "lastSeen": "2026-12-20",

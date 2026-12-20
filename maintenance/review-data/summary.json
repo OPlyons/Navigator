@@ -18,17 +18,17 @@
   "openChanges": [
     {
       "kind": "change",
-      "resourceId": "kensington-chelsea-space-hub",
-      "name": "The SPACE — North Kensington community hub",
-      "area": "kensington-chelsea",
-      "field": "url",
-      "currentValue": "https://www.rbkc.gov.uk/grenfell-response-and-recovery/progress-grenfell-recovery/grenfell-recovery-strategy/curve-legacy",
-      "proposedValue": "https://www.214space.org/",
-      "reason": "The current council URL is a Curve-closure page and no longer routes people to The SPACE. The active provider homepage is the appropriate current public destination.",
-      "sourceUrl": "https://www.214space.org/",
-      "evidence": "The provider homepage is active and identifies The SPACE with current service navigation and an organisational contact route.",
+      "resourceId": "milton-keynes-parkrun",
+      "name": "Milton Keynes parkrun",
+      "area": "milton-keynes",
+      "field": "who",
+      "currentValue": "Adults wanting a sociable outdoor activity.",
+      "proposedValue": "People of all ages who want to walk, jog, run or volunteer at a sociable outdoor event.",
+      "reason": "The current audience wording excludes younger people, while the authoritative local network explicitly says parkrun welcomes all ages.",
+      "sourceUrl": "https://www.theparkstrust.com/activities/running-clubs-events/",
+      "evidence": "The Parks Trust describes parkrun as welcoming people of all ages to walk, run, jog or volunteer and identifies Milton Keynes parkrun from Willen Lake South.",
       "priority": "normal",
-      "key": "af0b3aa50a37ab85d52219952e918d537443e3276335f6dde6c2c8dd314c4354",
+      "key": "f50776a1a61ef4d0d4ccb96401884baff209cde9215c03cb162df83e2b258a67",
       "status": "open",
       "firstSeen": "2026-12-20",
       "lastSeen": "2026-12-20",
@@ -83,14 +83,14 @@
       "resourceId": "harrow-parkrun",
       "name": "Harrow parkrun",
       "area": "harrow",
-      "reason": "The provider page was inaccessible and the readable council guide did not verify the full current description or access details.",
+      "reason": "No readable current provider or authoritative page confirmed enough event-specific fields for a successful source check.",
       "sourceUrl": "https://www.parkrun.org.uk/harrow/",
       "priority": "normal",
       "key": "ee1e1fc62a71f6a18c1214d3e91947eaec320462564905bf7344e91cbc0a797c",
       "status": "open",
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-19",
-      "occurrences": 1
+      "lastSeen": "2026-12-20",
+      "occurrences": 2
     },
     {
       "kind": "verification",
@@ -4502,6 +4502,25 @@
       "lastSeen": "2026-12-20",
       "occurrences": 1,
       "closedOn": "2026-12-20"
+    },
+    {
+      "kind": "change",
+      "resourceId": "kensington-chelsea-space-hub",
+      "name": "The SPACE — North Kensington community hub",
+      "area": "kensington-chelsea",
+      "field": "url",
+      "currentValue": "https://www.rbkc.gov.uk/grenfell-response-and-recovery/progress-grenfell-recovery/grenfell-recovery-strategy/curve-legacy",
+      "proposedValue": "https://www.214space.org/",
+      "reason": "The current council URL is a Curve-closure page and no longer routes people to The SPACE. The active provider homepage is the appropriate current public destination.",
+      "sourceUrl": "https://www.214space.org/",
+      "evidence": "The provider homepage is active and identifies The SPACE with current service navigation and an organisational contact route.",
+      "priority": "normal",
+      "key": "af0b3aa50a37ab85d52219952e918d537443e3276335f6dde6c2c8dd314c4354",
+      "status": "applied",
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-20",
+      "occurrences": 1,
+      "closedOn": "2026-12-20"
     }
   ],
   "runsInLast7Days": [
@@ -4542,8 +4561,8 @@
     },
     {
       "day": "2026-12-20",
-      "regular": 16,
-      "retries": 2
+      "regular": 24,
+      "retries": 3
     }
   ]
 }
