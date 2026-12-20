@@ -6128,15 +6128,22 @@
       "name": "Stockley Country parkrun",
       "area": "hillingdon",
       "fingerprint": "1f9a7ef72d228f91bbbf5030268b300164a7e68a31c0552baecc1c6ee224c9d3",
-      "lastAttempt": "2026-12-19",
+      "lastAttempt": "2026-12-20",
       "lastRegularAttempt": "2026-12-19",
-      "lastSourceRead": null,
-      "lastOutcome": "unable_to_verify",
-      "lastSummary": "The named official parkrun page could not be read and current searches did not return usable official content for this specific event. A working route alone would not verify the offer, so the existing source-check date must remain unchanged.",
-      "checkedFields": [],
-      "consecutiveFailures": 1,
+      "lastSourceRead": "2026-12-20",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "The official parkrun page remained unreadable, but Hillingdon Council's current jogging page confirms Stockley Country parkrun as a free weekly 5km community event at Stockley Country Park on Saturdays at 9am, with walking, jogging and supporter participation and registration through parkrun. The council page does not state an age range, so the listing's adults-only audience was not verified or changed.",
+      "checkedFields": [
+        "name",
+        "description",
+        "access",
+        "check",
+        "url",
+        "coverage"
+      ],
+      "consecutiveFailures": 0,
       "retryCount": 0,
-      "nextRetry": "2026-12-20"
+      "nextRetry": null
     },
     "hounslow-discovered-723bbafdaf50": {
       "name": "Hounslow Wellbeing Network",
@@ -6910,6 +6917,169 @@
       "consecutiveFailures": 0,
       "retryCount": 0,
       "nextRetry": null
+    },
+    "surrey-care-trust": {
+      "name": "Surrey Care Trust",
+      "area": "surrey",
+      "fingerprint": "7bb7d6917c111ad3b9eb4411cb81ab7879148fe8eb512c9f060582a526cb1b6d",
+      "lastAttempt": "2026-12-20",
+      "lastRegularAttempt": "2026-12-20",
+      "lastSourceRead": "2026-12-20",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "Current indexed Surrey Care Trust provider content confirms the organisation, its mentoring and skills work, nature-based wellbeing activity, and support for young people, adults and families across Surrey. The main page was not directly readable, so phone, access details, programme-specific eligibility and availability were not checked.",
+      "checkedFields": [
+        "name",
+        "description",
+        "url"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "surrey-dolphins-swim-club": {
+      "name": "Dolphins Swim Club",
+      "area": "surrey",
+      "fingerprint": "395f9d8dbb3580141315ad289bb950df02ea29bea66031f68e5a7b4f34878f04",
+      "lastAttempt": "2026-12-20",
+      "lastRegularAttempt": "2026-12-20",
+      "lastSourceRead": "2026-12-20",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "Active Surrey currently lists Dolphins Swim Club as supported swimming for people recovering from illness or with physical or learning needs, welcomes carers, gives sessions in Tandridge, Woking and Guildford, links the club website and confirms the directory phone number. The provider site was not readable, so adult eligibility, charges and current support arrangements were not checked.",
+      "checkedFields": [
+        "name",
+        "description",
+        "access",
+        "phone",
+        "url",
+        "coverage"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "surrey-east-connections": {
+      "name": "Waythrough: East Surrey Community Connections",
+      "area": "surrey",
+      "fingerprint": "1cb9e7c8ceb6492ac36a531a4920d95f0ba9a9c10b3aae34c63b61346d0fde07",
+      "lastAttempt": "2026-12-20",
+      "lastRegularAttempt": "2026-12-20",
+      "lastSourceRead": "2026-12-20",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "The current East Surrey Community Connections page confirms its Redhill-based mental wellbeing support, one-to-one guidance, free workshops, peer support and group activities, plus self-referral or referral for someone else. Age, exact postcode coverage and the listed phone were not stated on the readable page and were not checked.",
+      "checkedFields": [
+        "name",
+        "description",
+        "access",
+        "url"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "surrey-halow-social-activities": {
+      "name": "halow social activities",
+      "area": "surrey",
+      "fingerprint": "35c1eb8f7ec1e3790b9e10925b023614be86930687ce3bf9390e490364424a90",
+      "lastAttempt": "2026-12-20",
+      "lastRegularAttempt": "2026-12-20",
+      "lastSourceRead": "2026-12-20",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "Current halow pages confirm social activities designed with young people, the enquiry form's Social Activities option, young-adult support for people with learning disabilities and autism, the Guildford contact base and the published phone number. Current indexed provider content also describes projects in Guildford, Woking and across Surrey. Exact age thresholds, charges and funding requirements were not readable and were not inferred.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "phone",
+        "url",
+        "coverage"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "surrey-lionsheart-woking-games": {
+      "name": "Lionsheart Bookshop — Woking games and events",
+      "area": "surrey",
+      "fingerprint": "c225af6eb5ae3a2fe8d12d8b2efa9a8202a71f99eac5dd6873f340fabd46a065",
+      "lastAttempt": "2026-12-20",
+      "lastRegularAttempt": "2026-12-20",
+      "lastSourceRead": "2026-12-20",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "Current indexed Lionsheart Bookshop content confirms the Woking bookshop still advertises events and gives the listed phone number for event enquiries. The events page itself had no readable content, so specific board-game or trading-card sessions, dates, charges, age rules and booking arrangements were not checked.",
+      "checkedFields": [
+        "name",
+        "access",
+        "phone"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "surrey-reigate-priory-athletic": {
+      "name": "Reigate Priory Athletic Club",
+      "area": "surrey",
+      "fingerprint": "cb7feb7ebd73c0f5a67cb33361187a575e035288920062a0d755f0b1ee04c7fd",
+      "lastAttempt": "2026-12-20",
+      "lastRegularAttempt": "2026-12-20",
+      "lastSourceRead": "2026-12-20",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "The current Reigate Priory Athletic Club joining page confirms qualified coaching, social running opportunities, a linked Couch to 5K programme, adult senior membership, a month-long free trial, registration through its membership system and annual subscription fees after the trial. The linked programme pages were not readable, so current session and beginner-course timing were not checked.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "surrey-talking-tree": {
+      "name": "Talking Tree community projects in Staines",
+      "area": "surrey",
+      "fingerprint": "16fccf5a0964d41a98e4343e263be0d2eb881f6e759769fa31cbd803ec0964d7",
+      "lastAttempt": "2026-12-20",
+      "lastRegularAttempt": "2026-12-20",
+      "lastSourceRead": "2026-12-20",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "Spelthorne Borough Council's current page confirms Talking Tree's volunteer-led café, bike repair, community food growing, nature walks and other environmental projects, along with the listed phone and provider website. The provider site was not readable, so current places, charges and detailed access arrangements were not checked.",
+      "checkedFields": [
+        "name",
+        "description",
+        "access",
+        "phone",
+        "url",
+        "coverage"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "westminster-allkind-rise": {
+      "name": "Allkind RISE — low-cost counselling",
+      "area": "westminster",
+      "fingerprint": "af00e8cc18653eecfa920f7891b50dce7001ad9cc1762a0b441e66d3fad5f90d",
+      "lastAttempt": "2026-12-20",
+      "lastRegularAttempt": "2026-12-20",
+      "lastSourceRead": "2026-12-20",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "The current Allkind page confirms RISE as paid counselling for adults aged 18+ across London, with face-to-face appointments in Westminster or online, self-referral and assessment for suitability. It confirms the £50 assessment, £45 standard or £35 reduced session fees, published contact routes and stated limits including current or historical psychosis, specialist or crisis needs, therapy elsewhere, active addictions, severe eating disorders, PTSD and couples counselling.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url",
+        "coverage"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
     }
   },
   "days": {
@@ -7454,12 +7624,21 @@
         "milton-keynes-suicide-bereavement",
         "mind-information",
         "richmond-upon-thames-discovered-04f15c0a9783",
-        "surrey-activate-community-learning"
+        "surrey-activate-community-learning",
+        "surrey-care-trust",
+        "surrey-dolphins-swim-club",
+        "surrey-east-connections",
+        "surrey-halow-social-activities",
+        "surrey-lionsheart-woking-games",
+        "surrey-reigate-priory-athletic",
+        "surrey-talking-tree",
+        "westminster-allkind-rise"
       ],
       "retry": [
         "ealing-discovered-67b573fba6fa",
         "harrow-canons-park-parkrun",
-        "harrow-parkrun"
+        "harrow-parkrun",
+        "hillingdon-stockley-country-parkrun"
       ]
     }
   },
@@ -12858,10 +13037,11 @@
       "sourceUrl": "https://www.parkrun.org.uk/stockleycountry/",
       "priority": "normal",
       "key": "0404b570cdc11da82257459d1555a3303a3599343f9aafbdd0b70272b715d057",
-      "status": "open",
+      "status": "source_access_restored",
       "firstSeen": "2026-12-19",
       "lastSeen": "2026-12-19",
-      "occurrences": 1
+      "occurrences": 1,
+      "closedOn": "2026-12-20"
     },
     {
       "kind": "change",
@@ -12985,10 +13165,11 @@
       "evidence": "The Parks Trust describes parkrun as welcoming people of all ages to walk, run, jog or volunteer and identifies Milton Keynes parkrun from Willen Lake South.",
       "priority": "normal",
       "key": "f50776a1a61ef4d0d4ccb96401884baff209cde9215c03cb162df83e2b258a67",
-      "status": "open",
+      "status": "applied",
       "firstSeen": "2026-12-20",
       "lastSeen": "2026-12-20",
-      "occurrences": 1
+      "occurrences": 1,
+      "closedOn": "2026-12-20"
     }
   ]
 }

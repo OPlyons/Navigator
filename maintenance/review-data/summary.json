@@ -15,26 +15,7 @@
   ],
   "monthlyRoutineCapacity": 1344,
   "capacitySufficient": true,
-  "openChanges": [
-    {
-      "kind": "change",
-      "resourceId": "milton-keynes-parkrun",
-      "name": "Milton Keynes parkrun",
-      "area": "milton-keynes",
-      "field": "who",
-      "currentValue": "Adults wanting a sociable outdoor activity.",
-      "proposedValue": "People of all ages who want to walk, jog, run or volunteer at a sociable outdoor event.",
-      "reason": "The current audience wording excludes younger people, while the authoritative local network explicitly says parkrun welcomes all ages.",
-      "sourceUrl": "https://www.theparkstrust.com/activities/running-clubs-events/",
-      "evidence": "The Parks Trust describes parkrun as welcoming people of all ages to walk, run, jog or volunteer and identifies Milton Keynes parkrun from Willen Lake South.",
-      "priority": "normal",
-      "key": "f50776a1a61ef4d0d4ccb96401884baff209cde9215c03cb162df83e2b258a67",
-      "status": "open",
-      "firstSeen": "2026-12-20",
-      "lastSeen": "2026-12-20",
-      "occurrences": 1
-    }
-  ],
+  "openChanges": [],
   "unableToVerify": [
     {
       "kind": "verification",
@@ -91,20 +72,6 @@
       "firstSeen": "2026-12-19",
       "lastSeen": "2026-12-20",
       "occurrences": 2
-    },
-    {
-      "kind": "verification",
-      "resourceId": "hillingdon-stockley-country-parkrun",
-      "name": "Stockley Country parkrun",
-      "area": "hillingdon",
-      "reason": "The official event page was inaccessible and current official searches produced no readable event-specific evidence. Retain the listing and retry without changing its public check date.",
-      "sourceUrl": "https://www.parkrun.org.uk/stockleycountry/",
-      "priority": "normal",
-      "key": "0404b570cdc11da82257459d1555a3303a3599343f9aafbdd0b70272b715d057",
-      "status": "open",
-      "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-19",
-      "occurrences": 1
     },
     {
       "kind": "verification",
@@ -4428,6 +4395,21 @@
       "closedOn": "2026-12-19"
     },
     {
+      "kind": "verification",
+      "resourceId": "hillingdon-stockley-country-parkrun",
+      "name": "Stockley Country parkrun",
+      "area": "hillingdon",
+      "reason": "The official event page was inaccessible and current official searches produced no readable event-specific evidence. Retain the listing and retry without changing its public check date.",
+      "sourceUrl": "https://www.parkrun.org.uk/stockleycountry/",
+      "priority": "normal",
+      "key": "0404b570cdc11da82257459d1555a3303a3599343f9aafbdd0b70272b715d057",
+      "status": "source_access_restored",
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "occurrences": 1,
+      "closedOn": "2026-12-20"
+    },
+    {
       "kind": "change",
       "resourceId": "hounslow-discovered-723bbafdaf50",
       "name": "Hounslow Wellbeing Network",
@@ -4521,6 +4503,25 @@
       "lastSeen": "2026-12-20",
       "occurrences": 1,
       "closedOn": "2026-12-20"
+    },
+    {
+      "kind": "change",
+      "resourceId": "milton-keynes-parkrun",
+      "name": "Milton Keynes parkrun",
+      "area": "milton-keynes",
+      "field": "who",
+      "currentValue": "Adults wanting a sociable outdoor activity.",
+      "proposedValue": "People of all ages who want to walk, jog, run or volunteer at a sociable outdoor event.",
+      "reason": "The current audience wording excludes younger people, while the authoritative local network explicitly says parkrun welcomes all ages.",
+      "sourceUrl": "https://www.theparkstrust.com/activities/running-clubs-events/",
+      "evidence": "The Parks Trust describes parkrun as welcoming people of all ages to walk, run, jog or volunteer and identifies Milton Keynes parkrun from Willen Lake South.",
+      "priority": "normal",
+      "key": "f50776a1a61ef4d0d4ccb96401884baff209cde9215c03cb162df83e2b258a67",
+      "status": "applied",
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-20",
+      "occurrences": 1,
+      "closedOn": "2026-12-20"
     }
   ],
   "runsInLast7Days": [
@@ -4561,8 +4562,8 @@
     },
     {
       "day": "2026-12-20",
-      "regular": 24,
-      "retries": 3
+      "regular": 32,
+      "retries": 4
     }
   ]
 }
