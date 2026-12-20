@@ -16142,20 +16142,24 @@
         "volunteering",
         "Stockley"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-20",
+      "nextReview": "2027-01-17",
       "sourceUrl": "https://www.parkrun.org.uk/stockleycountry/",
       "sourceOwner": "parkrun",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-20",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "access",
+          "check",
+          "url",
+          "coverage"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "The official parkrun page remained unreadable, but Hillingdon Council's current jogging page confirms Stockley Country parkrun as a free weekly 5km community event at Stockley Country Park on Saturdays at 9am, with walking, jogging and supporter participation and registration through parkrun. The council page does not state an age range, so the listing's adults-only audience was not verified or changed.",
         "evidenceUrls": [
           "https://pre.hillingdon.gov.uk/keeping-active/jogging"
         ]
@@ -20072,8 +20076,8 @@
         "Tandridge",
         "carers"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-20",
+      "nextReview": "2027-01-17",
       "sourceUrl": "https://www.activesurrey.com/health/public/inclusive",
       "sourceOwner": "Active Surrey",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -20082,13 +20086,17 @@
         "carers"
       ],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-20",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "access",
+          "phone",
+          "url",
+          "coverage"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "Active Surrey currently lists Dolphins Swim Club as supported swimming for people recovering from illness or with physical or learning needs, welcomes carers, gives sessions in Tandridge, Woking and Guildford, links the club website and confirms the directory phone number. The provider site was not readable, so adult eligibility, charges and current support arrangements were not checked.",
         "evidenceUrls": [
           "https://www.activesurrey.com/health/public/inclusive"
         ]
@@ -20830,8 +20838,8 @@
         "social activities",
         "outings"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-20",
+      "nextReview": "2027-01-17",
       "sourceUrl": "https://www.halowproject.org.uk/contact-to-get-support",
       "sourceOwner": "halow",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -20840,19 +20848,22 @@
         "disabled"
       ],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-20",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
+          "who",
           "access",
           "phone",
-          "url"
+          "url",
+          "coverage"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "Current halow pages confirm social activities designed with young people, the enquiry form's Social Activities option, young-adult support for people with learning disabilities and autism, the Guildford contact base and the published phone number. Current indexed provider content also describes projects in Guildford, Woking and across Surrey. Exact age thresholds, charges and funding requirements were not readable and were not inferred.",
         "evidenceUrls": [
+          "https://www.halowproject.org.uk/what-we-do/social-activities",
           "https://www.halowproject.org.uk/contact-to-get-support",
-          "https://www.halowproject.org.uk/what-we-do/social-activities"
+          "https://www.halowproject.org.uk/what-we-do"
         ]
       }
     },
@@ -21115,20 +21126,21 @@
         "bookshop",
         "Woking"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-20",
+      "nextReview": "2027-01-17",
       "sourceUrl": "https://www.lionsheartbookshop.co.uk/events",
       "sourceOwner": "Lionsheart Bookshop",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-20",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "access",
+          "phone"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "Current indexed Lionsheart Bookshop content confirms the Woking bookshop still advertises events and gives the listed phone number for event enquiries. The events page itself had no readable content, so specific board-game or trading-card sessions, dates, charges, age rules and booking arrangements were not checked.",
         "evidenceUrls": [
           "https://www.lionsheartbookshop.co.uk/"
         ]
@@ -21768,20 +21780,24 @@
         "Couch to 5K",
         "social sport"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-20",
+      "nextReview": "2027-01-17",
       "sourceUrl": "https://www.rpac.org.uk/about-rpac/becoming-a-member",
       "sourceOwner": "Reigate Priory Athletic Club",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-20",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "check",
+          "url"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "The current Reigate Priory Athletic Club joining page confirms qualified coaching, social running opportunities, a linked Couch to 5K programme, adult senior membership, a month-long free trial, registration through its membership system and annual subscription fees after the trial. The linked programme pages were not readable, so current session and beginner-course timing were not checked.",
         "evidenceUrls": [
           "https://www.rpac.org.uk/about-rpac/becoming-a-member"
         ]
@@ -22278,8 +22294,8 @@
         "families",
         "employment"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-20",
+      "nextReview": "2027-01-17",
       "sourceUrl": "https://www.surreycaretrust.org.uk/",
       "sourceOwner": "Surrey Care Trust",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -22287,14 +22303,14 @@
         "young-adults"
       ],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-20",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "Current indexed Surrey Care Trust provider content confirms the organisation, its mentoring and skills work, nature-based wellbeing activity, and support for young people, adults and families across Surrey. The main page was not directly readable, so phone, access details, programme-specific eligibility and availability were not checked.",
         "evidenceUrls": [
           "https://www.surreycaretrust.org.uk/"
         ]
@@ -22686,20 +22702,24 @@
         "community cafe",
         "volunteering"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-20",
+      "nextReview": "2027-01-17",
       "sourceUrl": "https://www.spelthorne.gov.uk/page/1128/community-environmental-groups",
       "sourceOwner": "Spelthorne Borough Council",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-20",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "access",
+          "phone",
+          "url",
+          "coverage"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "Spelthorne Borough Council's current page confirms Talking Tree's volunteer-led café, bike repair, community food growing, nature walks and other environmental projects, along with the listed phone and provider website. The provider site was not readable, so current places, charges and detailed access arrangements were not checked.",
         "evidenceUrls": [
           "https://www.spelthorne.gov.uk/page/1128/community-environmental-groups"
         ]
@@ -23097,20 +23117,22 @@
         "Reigate",
         "Horley"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-20",
+      "nextReview": "2027-01-17",
       "sourceUrl": "https://ccwaythrough.org.uk/",
       "sourceOwner": "Waythrough / East Surrey Community Connections",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-20",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "access",
+          "url"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "The current East Surrey Community Connections page confirms its Redhill-based mental wellbeing support, one-to-one guidance, free workshops, peer support and group activities, plus self-referral or referral for someone else. Age, exact postcode coverage and the listed phone were not stated on the readable page and were not checked.",
         "evidenceUrls": [
           "https://ccwaythrough.org.uk/"
         ]
@@ -34890,8 +34912,8 @@
         "online",
         "Westminster"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-20",
+      "nextReview": "2027-01-17",
       "sourceUrl": "https://allkind.org.uk/adult-services/rise-low-cost-counselling/",
       "sourceOwner": "Allkind",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -34900,13 +34922,19 @@
         "talking-therapies"
       ],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-20",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "check",
+          "phone",
+          "url",
+          "coverage"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "The current Allkind page confirms RISE as paid counselling for adults aged 18+ across London, with face-to-face appointments in Westminster or online, self-referral and assessment for suitability. It confirms the £50 assessment, £45 standard or £35 reduced session fees, published contact routes and stated limits including current or historical psychosis, specialist or crisis needs, therapy elsewhere, active addictions, severe eating disorders, PTSD and couples counselling.",
         "evidenceUrls": [
           "https://allkind.org.uk/adult-services/rise-low-cost-counselling/"
         ]
