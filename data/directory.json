@@ -18001,7 +18001,7 @@
       "name": "Milton Keynes parkrun",
       "category": "Sport and movement",
       "description": "A weekly 5km community event for walking, jogging, running or volunteering.",
-      "who": "Adults wanting a sociable outdoor activity.",
+      "who": "People of all ages who want to walk, jog, run or volunteer at a sociable outdoor event.",
       "access": "Use the official event page for registration, course details and volunteering.",
       "check": "Free. Check the course and cancellations before travelling.",
       "url": "https://www.parkrun.org.uk/miltonkeynes/",
@@ -18014,23 +18014,25 @@
         "volunteering",
         "5km"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-20",
+      "nextReview": "2027-01-17",
       "sourceUrl": "https://www.parkrun.org.uk/miltonkeynes/",
       "sourceOwner": "parkrun",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-20",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
+          "who",
+          "check",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "The official parkrun event page was unreadable, but the current Parks Trust page confirms Milton Keynes parkrun as a free weekly timed 5km event from Willen Lake South for people of all ages who walk, jog, run or volunteer. The directory's adults-only audience is too narrow.",
         "evidenceUrls": [
-          "https://www.parkrun.org.uk/miltonkeynes/"
+          "https://www.theparkstrust.com/activities/running-clubs-events/"
         ]
       }
     },
@@ -18170,8 +18172,8 @@
         "peer support",
         "no diagnosis needed"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-20",
+      "nextReview": "2027-01-17",
       "sourceUrl": "https://www.mind-blmk.org.uk/how-we-can-help/milton-keynes/complex-emotional-needs-peer-support-group/",
       "sourceOwner": "Mind BLMK",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -18179,14 +18181,16 @@
         "relationships"
       ],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-20",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
+          "who",
+          "phone",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "The current Mind BLMK page confirms the peer group for Milton Keynes residents aged 18+ who identify with complex emotional needs, including people without a diagnosis, and confirms self and third-party referral routes. The page gives differing response-time wording, so no waiting-time value was added.",
         "evidenceUrls": [
           "https://www.mind-blmk.org.uk/how-we-can-help/milton-keynes/complex-emotional-needs-peer-support-group/"
         ]
@@ -18210,21 +18214,25 @@
         "loneliness",
         "online"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-20",
+      "nextReview": "2027-01-17",
       "sourceUrl": "https://www.mind-blmk.org.uk/how-we-can-help/milton-keynes/milton-keynes-peer-support/",
       "sourceOwner": "Mind BLMK",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-20",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
+          "who",
+          "access",
+          "check",
+          "phone",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "The current Mind BLMK page confirms peer support based on shared lived experience, the referral and recovery-worker conversation before joining, current online and face-to-face group formats, and the published service contact routes.",
         "evidenceUrls": [
           "https://www.mind-blmk.org.uk/how-we-can-help/milton-keynes/milton-keynes-peer-support/"
         ]
@@ -18249,8 +18257,8 @@
         "addiction",
         "one-to-one"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-20",
+      "nextReview": "2027-01-17",
       "sourceUrl": "https://www.mind-blmk.org.uk/how-we-can-help/milton-keynes/mk-carers-support-service/",
       "sourceOwner": "Mind BLMK",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -18258,14 +18266,18 @@
         "carers"
       ],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-20",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
+          "who",
+          "access",
+          "check",
+          "phone",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "The current Mind BLMK page confirms the MK carers service for unpaid carers supporting an adult with mental health, addiction or dual-diagnosis needs, the 18+ support position, self and consented third-party referral routes, one-to-one support formats and the published organisation phone number.",
         "evidenceUrls": [
           "https://www.mind-blmk.org.uk/how-we-can-help/milton-keynes/mk-carers-support-service/"
         ]
@@ -18289,21 +18301,24 @@
         "grief",
         "family"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-20",
+      "nextReview": "2027-01-17",
       "sourceUrl": "https://www.mind-blmk.org.uk/how-we-can-help/milton-keynes/milton-keynes-bereavement-by-suicide-support-service/",
       "sourceOwner": "Mind BLMK",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-20",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
+          "who",
+          "access",
+          "check",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "The current Mind BLMK page confirms emotional and practical support after a death by suicide, information about Milton Keynes services, self and consented third-party referral routes, prompt telephone contact and the option to hear more without committing to support. No helpline number was reproduced.",
         "evidenceUrls": [
           "https://www.mind-blmk.org.uk/how-we-can-help/milton-keynes/milton-keynes-bereavement-by-suicide-support-service/"
         ]
@@ -19313,20 +19328,23 @@
         "confidence",
         "Surrey"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-20",
+      "nextReview": "2027-01-17",
       "sourceUrl": "https://adult.activatelearning.ac.uk/find-a-course/surrey-community-learning/",
       "sourceOwner": "Activate Learning",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-20",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "access",
+          "check",
+          "url"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "The current Activate Learning page confirms free government-funded Surrey Community Learning courses for adults aged 19+, focused on skills, confidence and mental wellbeing, with enquiries made through individual course pages followed by team contact. Exact funding thresholds shown in an older 2023–24 section were not treated as current.",
         "evidenceUrls": [
           "https://adult.activatelearning.ac.uk/find-a-course/surrey-community-learning/"
         ]
@@ -28879,21 +28897,23 @@
         "local support",
         "peer support"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-20",
+      "nextReview": "2027-01-17",
       "sourceUrl": "https://www.mind.org.uk/information-support/",
       "sourceOwner": "Mind",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-20",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
+          "who",
+          "access",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "The current national Mind page confirms mental-health information for people experiencing difficulties and people supporting someone else, including everyday life, treatments, rights, local Mind services and peer-support routes.",
         "evidenceUrls": [
           "https://www.mind.org.uk/information-support/"
         ]
@@ -39826,18 +39846,21 @@
         "loneliness"
       ],
       "audiences": [],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-20",
+      "nextReview": "2027-01-17",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-20",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
-          "url"
+          "who",
+          "access",
+          "url",
+          "coverage"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "The current Richmond Borough Mind page confirms the Peer Group Network's lived-experience-led social and activity groups, its over-18 Richmond and surrounding-area audience, self-referral route, online and in-person activities and service email.",
         "evidenceUrls": [
           "https://www.rbmind.org/support-for-adults/peer-group-activities/"
         ]

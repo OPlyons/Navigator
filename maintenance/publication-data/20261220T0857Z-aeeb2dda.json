@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "kind": "source_reviews",
+  "sourceDay": "2026-12-20",
+  "applied": [
+    {
+      "id": "milton-keynes-mind-carers",
+      "checkedOn": "2026-12-20",
+      "fields": [],
+      "beforeFingerprint": "cf9c530ae3aa708213054988d5d574857a1c9e34d0101913c8652d717f3aa0b8",
+      "afterFingerprint": "cf9c530ae3aa708213054988d5d574857a1c9e34d0101913c8652d717f3aa0b8"
+    },
+    {
+      "id": "milton-keynes-mind-cen",
+      "checkedOn": "2026-12-20",
+      "fields": [],
+      "beforeFingerprint": "283adeb7c9e3afbc707df8bba73465cb36a827b22c49cc450466b92bad6217db",
+      "afterFingerprint": "283adeb7c9e3afbc707df8bba73465cb36a827b22c49cc450466b92bad6217db"
+    },
+    {
+      "id": "milton-keynes-mind-peer-support",
+      "checkedOn": "2026-12-20",
+      "fields": [],
+      "beforeFingerprint": "76439eee048ec7b5f59d1852f0e87c4759a2da97b1e9dbd8f5f75453862ed1d3",
+      "afterFingerprint": "76439eee048ec7b5f59d1852f0e87c4759a2da97b1e9dbd8f5f75453862ed1d3"
+    },
+    {
+      "id": "milton-keynes-parkrun",
+      "checkedOn": "2026-12-20",
+      "fields": [
+        "who"
+      ],
+      "beforeFingerprint": "b14ad9875c0fa54bd5c60dc2b00cdf85d2417de4330c6c685f44ee13c3f1a228",
+      "afterFingerprint": "9c16c164bb0cc48a3435bbfa9b2157dc6e5720aa3541cb2e4c6537da2e232e1e"
+    },
+    {
+      "id": "milton-keynes-suicide-bereavement",
+      "checkedOn": "2026-12-20",
+      "fields": [],
+      "beforeFingerprint": "8e8d8a897ee2611eb4365d2249731820cc57c52d20eb740b6fe1dea5488167c5",
+      "afterFingerprint": "8e8d8a897ee2611eb4365d2249731820cc57c52d20eb740b6fe1dea5488167c5"
+    },
+    {
+      "id": "mind-information",
+      "checkedOn": "2026-12-20",
+      "fields": [],
+      "beforeFingerprint": "be8438d21c98bc5549c319c3377a5239aab7c2f5b315b8891326aff84d140c43",
+      "afterFingerprint": "be8438d21c98bc5549c319c3377a5239aab7c2f5b315b8891326aff84d140c43"
+    },
+    {
+      "id": "richmond-upon-thames-discovered-04f15c0a9783",
+      "checkedOn": "2026-12-20",
+      "fields": [],
+      "beforeFingerprint": "d1143cbf912ff76a50b5ca508d04115cd0a4eaa650d9f87e8db1bb77de7f4a66",
+      "afterFingerprint": "d1143cbf912ff76a50b5ca508d04115cd0a4eaa650d9f87e8db1bb77de7f4a66"
+    },
+    {
+      "id": "surrey-activate-community-learning",
+      "checkedOn": "2026-12-20",
+      "fields": [],
+      "beforeFingerprint": "f50cb0b1015a2441cb75f1c448b7e59eb978fca2ad8026d6bb41ce2aa9b2fcfd",
+      "afterFingerprint": "f50cb0b1015a2441cb75f1c448b7e59eb978fca2ad8026d6bb41ce2aa9b2fcfd"
+    }
+  ],
+  "skipped": []
+}
