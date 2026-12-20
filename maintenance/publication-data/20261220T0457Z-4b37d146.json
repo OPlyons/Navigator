@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "kind": "source_reviews",
+  "sourceDay": "2026-12-20",
+  "applied": [
+    {
+      "id": "kensington-chelsea-space-hub",
+      "checkedOn": "2026-12-20",
+      "fields": [
+        "url"
+      ],
+      "beforeFingerprint": "2e881e21f8468848709e61dafeb04db97e42d6739ee9af482fc92e24b07f41a0",
+      "afterFingerprint": "1331a601cb3953c42084f4930bb9a070b7a71f9e0dee52edfaf39f959a31a167"
+    },
+    {
+      "id": "kensington-chelsea-talking-therapies",
+      "checkedOn": "2026-12-20",
+      "fields": [],
+      "beforeFingerprint": "a648bf029d88229d52a6d7af036253b90d3324eca0be724704d439d96e24aeb8",
+      "afterFingerprint": "a648bf029d88229d52a6d7af036253b90d3324eca0be724704d439d96e24aeb8"
+    },
+    {
+      "id": "kensington-chelsea-volunteer-centre",
+      "checkedOn": "2026-12-20",
+      "fields": [],
+      "beforeFingerprint": "5d1325ea1d9595e3dd3a3bded89359d867f49f11693d1ec942cdf125274c18b2",
+      "afterFingerprint": "5d1325ea1d9595e3dd3a3bded89359d867f49f11693d1ec942cdf125274c18b2"
+    },
+    {
+      "id": "kensington-chelsea-young-adult-navigator",
+      "checkedOn": "2026-12-20",
+      "fields": [],
+      "beforeFingerprint": "9423da263150eeed079162c148edf38ea0c947ca25ae3987b648629d26d4e00d",
+      "afterFingerprint": "9423da263150eeed079162c148edf38ea0c947ca25ae3987b648629d26d4e00d"
+    },
+    {
+      "id": "milton-keynes-broughton-cycling",
+      "checkedOn": "2026-12-20",
+      "fields": [],
+      "beforeFingerprint": "ff2bff1ea03fc08b284b3f8106d1cec53bb3d99ea2fcd9a6e15ba781d6e927b2",
+      "afterFingerprint": "ff2bff1ea03fc08b284b3f8106d1cec53bb3d99ea2fcd9a6e15ba781d6e927b2"
+    },
+    {
+      "id": "milton-keynes-discovered-0a9db21de312",
+      "checkedOn": "2026-12-20",
+      "fields": [],
+      "beforeFingerprint": "597d0521ac79db01fca12d4295ad3b62be41007d10190b50be5c08caaafdbe7f",
+      "afterFingerprint": "597d0521ac79db01fca12d4295ad3b62be41007d10190b50be5c08caaafdbe7f"
+    },
+    {
+      "id": "milton-keynes-libraries",
+      "checkedOn": "2026-12-20",
+      "fields": [],
+      "beforeFingerprint": "f0e355c66b16c0a3611a42147f0b1eed995e9f1d0880200c3f48845bb6cf6b48",
+      "afterFingerprint": "f0e355c66b16c0a3611a42147f0b1eed995e9f1d0880200c3f48845bb6cf6b48"
+    }
+  ],
+  "skipped": []
+}

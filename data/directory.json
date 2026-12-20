@@ -6576,21 +6576,25 @@
         "therapy",
         "self-referral"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-20",
+      "nextReview": "2027-01-17",
       "sourceUrl": "https://communitylivingwell.co.uk/how-we-can-help-mental-health/psychological-therapies-kensington-chelsea-westminster/",
       "sourceOwner": "Community Living Well",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-20",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
+          "who",
+          "access",
+          "check",
+          "phone",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "The current Community Living Well page confirms the free NHS Talking Therapies offer, age and GP-registration eligibility, self-referral and GP/professional routes, the published phone number and the initial assessment process.",
         "evidenceUrls": [
           "https://communitylivingwell.co.uk/how-we-can-help-mental-health/psychological-therapies-kensington-chelsea-westminster/"
         ]
@@ -8147,7 +8151,7 @@
       "who": "People in North Kensington, including Grenfell-affected communities.",
       "access": "Contact The SPACE at 214 Freston Road to ask what support or adult activities are currently available.",
       "check": "Check current sessions, eligibility, costs and opening times before visiting.",
-      "url": "https://www.rbkc.gov.uk/grenfell-response-and-recovery/progress-grenfell-recovery/grenfell-recovery-strategy/curve-legacy",
+      "url": "https://www.214space.org/",
       "phone": "0800 047 8161",
       "picture": "community",
       "tags": [
@@ -8156,23 +8160,27 @@
         "community hub",
         "practical support"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-20",
+      "nextReview": "2027-01-17",
       "sourceUrl": "https://www.rbkc.gov.uk/grenfell-response-and-recovery/progress-grenfell-recovery/grenfell-recovery-strategy/curve-legacy",
       "sourceOwner": "Royal Borough of Kensington and Chelsea",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-20",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
+          "access",
+          "phone",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "The current provider website confirms The SPACE as an active community-led hub with services at 214 Freston Road and the published phone number. The existing council destination now describes the permanently closed Curve centre and no longer provides the current SPACE route, so the public destination should point to the provider homepage.",
         "evidenceUrls": [
-          "https://www.rbkc.gov.uk/grenfell-response-and-recovery/progress-grenfell-recovery/grenfell-recovery-strategy/curve-legacy"
+          "https://www.rbkc.gov.uk/grenfell-response-and-recovery/progress-grenfell-recovery/grenfell-recovery-strategy/curve-legacy",
+          "https://www.214space.org/",
+          "https://www.214space.org/copy-of-available-services"
         ]
       }
     },
@@ -8276,20 +8284,24 @@
         "community",
         "skills"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-20",
+      "nextReview": "2027-01-17",
       "sourceUrl": "https://www.voluntarywork.org.uk/",
       "sourceOwner": "Volunteer Centre Kensington & Chelsea",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-20",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "phone",
+          "url"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "The current Volunteer Centre page confirms volunteering support in Kensington and Chelsea, live opportunity browsing, volunteer registration, appointment booking and the published phone number.",
         "evidenceUrls": [
           "https://www.voluntarywork.org.uk/"
         ]
@@ -8436,8 +8448,8 @@
         "benefits",
         "navigation"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-20",
+      "nextReview": "2027-01-17",
       "sourceUrl": "https://communitylivingwell.co.uk/how-we-can-help-mental-health/young-adult-navigators/",
       "sourceOwner": "Community Living Well / SMART",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -8445,13 +8457,16 @@
         "young-adults"
       ],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-20",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "url"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "The current Community Living Well page confirms tailored emotional and practical support, the 16–25 and K&C GP eligibility, self-referral, GP and professional referral routes, and the listed areas of support.",
         "evidenceUrls": [
           "https://communitylivingwell.co.uk/how-we-can-help-mental-health/young-adult-navigators/"
         ]
@@ -16767,20 +16782,23 @@
         "Broughton",
         "social"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-20",
+      "nextReview": "2027-01-17",
       "sourceUrl": "https://getaroundmk.org.uk/cycling/groups-and-rides",
       "sourceOwner": "Get Around MK / Milton Keynes City Council",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-20",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "check",
+          "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "The current council cycling page confirms Broughton Cycling Group as a free inclusive local group with shorter and longer rides and welcomes beginners and families. The linked group website loaded but did not expose readable ride details, so access arrangements were not rechecked.",
         "evidenceUrls": [
           "https://getaroundmk.org.uk/cycling/groups-and-rides"
         ]
@@ -17916,21 +17934,24 @@
         "activities",
         "local spaces"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-20",
+      "nextReview": "2027-01-17",
       "sourceUrl": "https://www.milton-keynes.gov.uk/libraries",
       "sourceOwner": "Milton Keynes City Council",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-20",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
+          "access",
+          "check",
+          "phone",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "The current council page confirms Milton Keynes Libraries, branch and joining routes, books and digital resources, study and IT services, events, opening-hours and charges information, and the published phone number.",
         "evidenceUrls": [
           "https://www.milton-keynes.gov.uk/libraries"
         ]
@@ -37883,19 +37904,23 @@
         "Culture, identity and belonging"
       ],
       "audiences": [],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-20",
+      "nextReview": "2027-01-17",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-20",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "url",
+          "coverage"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "The current Newcomers MK provider page confirms its Milton Keynes community-connection purpose, support for newcomers, events, online community, buddy route and the published organisational email.",
         "evidenceUrls": [
-          "https://www.milton-keynes.gov.uk/libraries/coin/newcomers-mk"
+          "https://www.newcomersmk.org.uk/"
         ]
       }
     },
