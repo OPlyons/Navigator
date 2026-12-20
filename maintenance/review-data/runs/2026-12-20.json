@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "day": "2026-12-20",
-  "catalogueCount": 1059,
+  "catalogueCount": 1063,
   "results": [
     {
       "id": "kensington-chelsea-clw-peer",
@@ -968,6 +968,227 @@
       "findings": [],
       "kind": "retry",
       "fingerprint": "1f9a7ef72d228f91bbbf5030268b300164a7e68a31c0552baecc1c6ee224c9d3"
+    },
+    {
+      "id": "westminster-buddhist-society",
+      "status": "no_change_found",
+      "summary": "The current provider page confirms public beginner meditation and Buddhism classes, free introductory options, online and in-person formats, and the published contact number.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.thebuddhistsociety.org/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable current provider pages confirmed public beginner sessions, free introductory options, in-person and online formats, some members-only classes, the address and phone number."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "15878c28dfe5b51067cc24d96e0c9e16d6752521a7ab55af66ab8ad815728ea2"
+    },
+    {
+      "id": "westminster-cen-peer",
+      "status": "changes_found",
+      "summary": "The current Allkind page confirms the complex-emotional-needs peer offer and shows broader referral routes than the listing currently states, including referrals from community or voluntary organisations and welcomed self-enquiries.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://allkind.org.uk/adult-services/cen-peer-support/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable current provider page confirmed the offer, age and borough eligibility, no-diagnosis requirement, referral sources, self-enquiries and the acceptance requirement for group attendance."
+        }
+      ],
+      "findings": [
+        {
+          "field": "access",
+          "currentValue": "Ask a healthcare professional to refer you.",
+          "proposedValue": "Ask a healthcare professional or a community or voluntary organisation to refer you. Self-enquiries are welcome, though a professional referral may still be needed depending on your needs.",
+          "reason": "The provider now explicitly lists referrals from local mental-health services, GPs and community or voluntary organisations, and says self-enquiries are welcome while a professional referral may still be required.",
+          "sourceUrl": "https://allkind.org.uk/adult-services/cen-peer-support/",
+          "evidence": "Allkind lists referrals from the CEN Pathway Team, local mental-health hubs, GPs and community or voluntary organisations, and welcomes self-enquiries subject to possible professional referral.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "9776cd310a9b413c00259559ef9dc2181541899935ace50a107c0d885f07cecb"
+    },
+    {
+      "id": "westminster-charing-cross-boardgames",
+      "status": "no_change_found",
+      "summary": "Current indexed council content confirms the free Board Games Lounge at Charing Cross Library, its all-ages and all-skill-level offer, and the drop-in or Eventbrite access route.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.westminster.gov.uk/event/board-games-lounge",
+          "ownerType": "council",
+          "retrieval": "official_indexed",
+          "note": "The live council page was not readable, but a current official indexed result published three weeks ago confirmed the named event, free price, Charing Cross Library location, all-ages and all-skill-level audience, current dated sessions, and drop-in or Eventbrite access."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "95d75b04469ac85bbbcfd2729086416d51260c2a7f835c3074b6bd9f902d16e5"
+    },
+    {
+      "id": "westminster-clw-peer",
+      "status": "no_change_found",
+      "summary": "The current Community Living Well page confirms Allkind peer groups, activities and one-to-one support, the age and GP catchment, and self-referral or GP access.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://communitylivingwell.co.uk/how-we-can-help-mental-health/peer-support-kensington-chelsea-westminster/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable current provider page confirmed the peer offer, age threshold, GP catchment, group and one-to-one formats, and self-referral, email or GP routes."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "c5289de7138abb10927daeda30c22ba6442a7a283f4a81bed498f25f82a967dd"
+    },
+    {
+      "id": "westminster-inner-space",
+      "status": "no_change_found",
+      "summary": "The current provider page confirms free meditation and talks in Covent Garden and online, a quiet room for reflection, and that Brahma Kumaris volunteers run the centre.",
+      "checkedFields": [
+        "name",
+        "description",
+        "access",
+        "check",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.innerspace.org.uk/inner-space/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable current provider page confirmed free live and online activities, the Covent Garden centre, quiet room, What's On route, opening information and volunteer operation."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "0a2529668a0cbfbb6676df708077e4c389ae3325b9458c20445542619013a1ff"
+    },
+    {
+      "id": "westminster-marylebone-psychodynamic",
+      "status": "no_change_found",
+      "summary": "Current indexed provider content confirms the low-cost training clinic, supervised trainee therapists, self-referrals, telephone triage, weekly one-year therapy, online options and income-related fees.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://marylebonepsychodynamic.org/training-clinic/",
+          "ownerType": "provider",
+          "retrieval": "official_indexed",
+          "note": "The live provider page was not readable, but current official indexed content crawled three months ago confirmed the training clinic, supervised trainees, self-referrals, telephone triage, weekly therapy, online consultations, sliding-scale fees and phone number."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "a68da23880cd83f8df159022cda9fc82e55a9bbba5c01c688634e5d2ec718610"
+    },
+    {
+      "id": "westminster-wech-gardening",
+      "status": "changes_found",
+      "summary": "The current HCGA page confirms the Watson Gardens community-gardening offer and publishes a Wednesday 2–4pm volunteer session plus a direct email or form for joining.",
+      "checkedFields": [
+        "name",
+        "description",
+        "access",
+        "check",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://hcga.org.uk/wech/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable current provider page confirmed gardening at Watson Gardens, the Wednesday 2–4pm volunteer session, the local community offer, and the volunteering email and form. It did not state a cost."
+        }
+      ],
+      "findings": [
+        {
+          "field": "access",
+          "currentValue": "Contact HCGA through the page to arrange joining the group.",
+          "proposedValue": "Email volunteering@hcga.org.uk or complete the volunteer form on the provider’s page to join.",
+          "reason": "The provider now gives a specific volunteering email and online form for joining.",
+          "sourceUrl": "https://hcga.org.uk/wech/",
+          "evidence": "HCGA directs prospective volunteers to volunteering@hcga.org.uk or its volunteer form.",
+          "priority": "normal"
+        },
+        {
+          "field": "check",
+          "currentValue": "Confirm the next session, any cost, access arrangements and what to bring.",
+          "proposedValue": "The volunteer gardening session runs every Wednesday, 2–4pm, at Watson Gardens, Maida Hill. Confirm access arrangements and what to bring before attending.",
+          "reason": "The provider gives a current recurring day, time and location. It does not publish a cost, so no cost claim is made.",
+          "sourceUrl": "https://hcga.org.uk/wech/",
+          "evidence": "HCGA states that people can volunteer every Wednesday from 2pm to 4pm at Watson Gardens, W9 3RU.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "b3ac74a41ae8f6317198e69e8d03d1b534ef82fb353db28fc14a212ba4174546"
+    },
+    {
+      "id": "wider-adhdadult-community",
+      "status": "no_change_found",
+      "summary": "Current indexed provider content confirms ADHDadultUK as an adult ADHD charity and peer-support group with a Discord community forum for meeting other adults with ADHD.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.adhdadult.uk/",
+          "ownerType": "provider",
+          "retrieval": "official_indexed",
+          "note": "The original live route was not initially readable, but current official indexed provider content confirmed the charity, adult ADHD audience, peer-led purpose, Community Forum route and Discord format. The limited check did not assess membership rules or clinical suitability."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "a2a0f1c18d55abfed85df23d0a0a9cf72af70ca8990cf66d1fab931b35f18ca9"
     }
   ]
 }

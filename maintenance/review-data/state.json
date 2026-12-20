@@ -7080,6 +7080,174 @@
       "consecutiveFailures": 0,
       "retryCount": 0,
       "nextRetry": null
+    },
+    "westminster-buddhist-society": {
+      "name": "The Buddhist Society — public classes and meditation",
+      "area": "westminster",
+      "fingerprint": "15878c28dfe5b51067cc24d96e0c9e16d6752521a7ab55af66ab8ad815728ea2",
+      "lastAttempt": "2026-12-20",
+      "lastRegularAttempt": "2026-12-20",
+      "lastSourceRead": "2026-12-20",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "The current provider page confirms public beginner meditation and Buddhism classes, free introductory options, online and in-person formats, and the published contact number.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "westminster-cen-peer": {
+      "name": "Allkind — peer support for complex emotional needs",
+      "area": "westminster",
+      "fingerprint": "9776cd310a9b413c00259559ef9dc2181541899935ace50a107c0d885f07cecb",
+      "lastAttempt": "2026-12-20",
+      "lastRegularAttempt": "2026-12-20",
+      "lastSourceRead": "2026-12-20",
+      "lastOutcome": "changes_found",
+      "lastSummary": "The current Allkind page confirms the complex-emotional-needs peer offer and shows broader referral routes than the listing currently states, including referrals from community or voluntary organisations and welcomed self-enquiries.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "westminster-charing-cross-boardgames": {
+      "name": "Charing Cross Library — Board Games Lounge",
+      "area": "westminster",
+      "fingerprint": "95d75b04469ac85bbbcfd2729086416d51260c2a7f835c3074b6bd9f902d16e5",
+      "lastAttempt": "2026-12-20",
+      "lastRegularAttempt": "2026-12-20",
+      "lastSourceRead": "2026-12-20",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "Current indexed council content confirms the free Board Games Lounge at Charing Cross Library, its all-ages and all-skill-level offer, and the drop-in or Eventbrite access route.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "westminster-clw-peer": {
+      "name": "Community Living Well — peer support (Allkind)",
+      "area": "westminster",
+      "fingerprint": "c5289de7138abb10927daeda30c22ba6442a7a283f4a81bed498f25f82a967dd",
+      "lastAttempt": "2026-12-20",
+      "lastRegularAttempt": "2026-12-20",
+      "lastSourceRead": "2026-12-20",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "The current Community Living Well page confirms Allkind peer groups, activities and one-to-one support, the age and GP catchment, and self-referral or GP access.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "westminster-inner-space": {
+      "name": "Inner Space — meditation in Covent Garden",
+      "area": "westminster",
+      "fingerprint": "0a2529668a0cbfbb6676df708077e4c389ae3325b9458c20445542619013a1ff",
+      "lastAttempt": "2026-12-20",
+      "lastRegularAttempt": "2026-12-20",
+      "lastSourceRead": "2026-12-20",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "The current provider page confirms free meditation and talks in Covent Garden and online, a quiet room for reflection, and that Brahma Kumaris volunteers run the centre.",
+      "checkedFields": [
+        "name",
+        "description",
+        "access",
+        "check",
+        "url"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "westminster-marylebone-psychodynamic": {
+      "name": "Marylebone Psychodynamic — low-cost clinic",
+      "area": "westminster",
+      "fingerprint": "a68da23880cd83f8df159022cda9fc82e55a9bbba5c01c688634e5d2ec718610",
+      "lastAttempt": "2026-12-20",
+      "lastRegularAttempt": "2026-12-20",
+      "lastSourceRead": "2026-12-20",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "Current indexed provider content confirms the low-cost training clinic, supervised trainee therapists, self-referrals, telephone triage, weekly one-year therapy, online options and income-related fees.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "westminster-wech-gardening": {
+      "name": "Watson Gardens — WECH community gardening",
+      "area": "westminster",
+      "fingerprint": "b3ac74a41ae8f6317198e69e8d03d1b534ef82fb353db28fc14a212ba4174546",
+      "lastAttempt": "2026-12-20",
+      "lastRegularAttempt": "2026-12-20",
+      "lastSourceRead": "2026-12-20",
+      "lastOutcome": "changes_found",
+      "lastSummary": "The current HCGA page confirms the Watson Gardens community-gardening offer and publishes a Wednesday 2–4pm volunteer session plus a direct email or form for joining.",
+      "checkedFields": [
+        "name",
+        "description",
+        "access",
+        "check",
+        "url"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "wider-adhdadult-community": {
+      "name": "ADHDadultUK — adult ADHD community",
+      "area": "wider-support",
+      "fingerprint": "a2a0f1c18d55abfed85df23d0a0a9cf72af70ca8990cf66d1fab931b35f18ca9",
+      "lastAttempt": "2026-12-20",
+      "lastRegularAttempt": "2026-12-20",
+      "lastSourceRead": "2026-12-20",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "Current indexed provider content confirms ADHDadultUK as an adult ADHD charity and peer-support group with a Discord community forum for meeting other adults with ADHD.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
     }
   },
   "days": {
@@ -7632,7 +7800,15 @@
         "surrey-lionsheart-woking-games",
         "surrey-reigate-priory-athletic",
         "surrey-talking-tree",
-        "westminster-allkind-rise"
+        "westminster-allkind-rise",
+        "westminster-buddhist-society",
+        "westminster-cen-peer",
+        "westminster-charing-cross-boardgames",
+        "westminster-clw-peer",
+        "westminster-inner-space",
+        "westminster-marylebone-psychodynamic",
+        "westminster-wech-gardening",
+        "wider-adhdadult-community"
       ],
       "retry": [
         "ealing-discovered-67b573fba6fa",
@@ -13170,6 +13346,60 @@
       "lastSeen": "2026-12-20",
       "occurrences": 1,
       "closedOn": "2026-12-20"
+    },
+    {
+      "kind": "change",
+      "resourceId": "westminster-cen-peer",
+      "name": "Allkind — peer support for complex emotional needs",
+      "area": "westminster",
+      "field": "access",
+      "currentValue": "Ask a healthcare professional to refer you.",
+      "proposedValue": "Ask a healthcare professional or a community or voluntary organisation to refer you. Self-enquiries are welcome, though a professional referral may still be needed depending on your needs.",
+      "reason": "The provider now explicitly lists referrals from local mental-health services, GPs and community or voluntary organisations, and says self-enquiries are welcome while a professional referral may still be required.",
+      "sourceUrl": "https://allkind.org.uk/adult-services/cen-peer-support/",
+      "evidence": "Allkind lists referrals from the CEN Pathway Team, local mental-health hubs, GPs and community or voluntary organisations, and welcomes self-enquiries subject to possible professional referral.",
+      "priority": "normal",
+      "key": "6cc3adc2c9c53a1b796b3cbad7af08cae8fdf8d372573f107b24ca53be28ce46",
+      "status": "open",
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-20",
+      "occurrences": 1
+    },
+    {
+      "kind": "change",
+      "resourceId": "westminster-wech-gardening",
+      "name": "Watson Gardens — WECH community gardening",
+      "area": "westminster",
+      "field": "access",
+      "currentValue": "Contact HCGA through the page to arrange joining the group.",
+      "proposedValue": "Email volunteering@hcga.org.uk or complete the volunteer form on the provider’s page to join.",
+      "reason": "The provider now gives a specific volunteering email and online form for joining.",
+      "sourceUrl": "https://hcga.org.uk/wech/",
+      "evidence": "HCGA directs prospective volunteers to volunteering@hcga.org.uk or its volunteer form.",
+      "priority": "normal",
+      "key": "2170c3a2492c001296a1300044d084b9bd9f4dc788b4193047543b77ccee8332",
+      "status": "open",
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-20",
+      "occurrences": 1
+    },
+    {
+      "kind": "change",
+      "resourceId": "westminster-wech-gardening",
+      "name": "Watson Gardens — WECH community gardening",
+      "area": "westminster",
+      "field": "check",
+      "currentValue": "Confirm the next session, any cost, access arrangements and what to bring.",
+      "proposedValue": "The volunteer gardening session runs every Wednesday, 2–4pm, at Watson Gardens, Maida Hill. Confirm access arrangements and what to bring before attending.",
+      "reason": "The provider gives a current recurring day, time and location. It does not publish a cost, so no cost claim is made.",
+      "sourceUrl": "https://hcga.org.uk/wech/",
+      "evidence": "HCGA states that people can volunteer every Wednesday from 2pm to 4pm at Watson Gardens, W9 3RU.",
+      "priority": "normal",
+      "key": "fb323b490d445390174430dfb0d1ad54f59f13c59fd387faced040772d65b0d6",
+      "status": "open",
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-20",
+      "occurrences": 1
     }
   ]
 }

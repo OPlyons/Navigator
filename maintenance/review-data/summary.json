@@ -1,9 +1,9 @@
 {
   "asOf": "2026-12-20",
-  "total": 1059,
-  "attempted": 1059,
-  "attemptedInLast28Days": 1059,
-  "sourceReadInLast28Days": 1058,
+  "total": 1063,
+  "attempted": 1063,
+  "attemptedInLast28Days": 1063,
+  "sourceReadInLast28Days": 1062,
   "lastRecordedRun": "2026-12-20",
   "monthlySourceChecksOverdue": [
     {
@@ -15,7 +15,62 @@
   ],
   "monthlyRoutineCapacity": 1344,
   "capacitySufficient": true,
-  "openChanges": [],
+  "openChanges": [
+    {
+      "kind": "change",
+      "resourceId": "westminster-cen-peer",
+      "name": "Allkind — peer support for complex emotional needs",
+      "area": "westminster",
+      "field": "access",
+      "currentValue": "Ask a healthcare professional to refer you.",
+      "proposedValue": "Ask a healthcare professional or a community or voluntary organisation to refer you. Self-enquiries are welcome, though a professional referral may still be needed depending on your needs.",
+      "reason": "The provider now explicitly lists referrals from local mental-health services, GPs and community or voluntary organisations, and says self-enquiries are welcome while a professional referral may still be required.",
+      "sourceUrl": "https://allkind.org.uk/adult-services/cen-peer-support/",
+      "evidence": "Allkind lists referrals from the CEN Pathway Team, local mental-health hubs, GPs and community or voluntary organisations, and welcomes self-enquiries subject to possible professional referral.",
+      "priority": "normal",
+      "key": "6cc3adc2c9c53a1b796b3cbad7af08cae8fdf8d372573f107b24ca53be28ce46",
+      "status": "open",
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-20",
+      "occurrences": 1
+    },
+    {
+      "kind": "change",
+      "resourceId": "westminster-wech-gardening",
+      "name": "Watson Gardens — WECH community gardening",
+      "area": "westminster",
+      "field": "access",
+      "currentValue": "Contact HCGA through the page to arrange joining the group.",
+      "proposedValue": "Email volunteering@hcga.org.uk or complete the volunteer form on the provider’s page to join.",
+      "reason": "The provider now gives a specific volunteering email and online form for joining.",
+      "sourceUrl": "https://hcga.org.uk/wech/",
+      "evidence": "HCGA directs prospective volunteers to volunteering@hcga.org.uk or its volunteer form.",
+      "priority": "normal",
+      "key": "2170c3a2492c001296a1300044d084b9bd9f4dc788b4193047543b77ccee8332",
+      "status": "open",
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-20",
+      "occurrences": 1
+    },
+    {
+      "kind": "change",
+      "resourceId": "westminster-wech-gardening",
+      "name": "Watson Gardens — WECH community gardening",
+      "area": "westminster",
+      "field": "check",
+      "currentValue": "Confirm the next session, any cost, access arrangements and what to bring.",
+      "proposedValue": "The volunteer gardening session runs every Wednesday, 2–4pm, at Watson Gardens, Maida Hill. Confirm access arrangements and what to bring before attending.",
+      "reason": "The provider gives a current recurring day, time and location. It does not publish a cost, so no cost claim is made.",
+      "sourceUrl": "https://hcga.org.uk/wech/",
+      "evidence": "HCGA states that people can volunteer every Wednesday from 2pm to 4pm at Watson Gardens, W9 3RU.",
+      "priority": "normal",
+      "key": "fb323b490d445390174430dfb0d1ad54f59f13c59fd387faced040772d65b0d6",
+      "status": "open",
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-20",
+      "occurrences": 1
+    }
+  ],
   "unableToVerify": [
     {
       "kind": "verification",
@@ -4562,7 +4617,7 @@
     },
     {
       "day": "2026-12-20",
-      "regular": 32,
+      "regular": 40,
       "retries": 4
     }
   ]
