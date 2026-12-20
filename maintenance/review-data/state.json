@@ -7248,6 +7248,172 @@
       "consecutiveFailures": 0,
       "retryCount": 0,
       "nextRetry": null
+    },
+    "wider-alcoholics-anonymous": {
+      "name": "Alcoholics Anonymous — AA meetings",
+      "area": "wider-support",
+      "fingerprint": "cb1858151c09edbc154189ecfbe5a152ab73684f272854863e3e6ddb0d3c7ec2",
+      "lastAttempt": "2026-12-20",
+      "lastRegularAttempt": "2026-12-20",
+      "lastSourceRead": "2026-12-20",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "The current Alcoholics Anonymous Great Britain meeting finder confirms local and online meeting searches, open meetings for non-alcoholics including family and friends, closed meetings for people who think or know they have a drinking problem, accessibility filters and the published support phone number.",
+      "checkedFields": [
+        "name",
+        "who",
+        "access",
+        "phone",
+        "url"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "wider-badminton": {
+      "name": "Badminton England adult play and No Strings",
+      "area": "wider-support",
+      "fingerprint": "03700d4e5347ae31b04bc2be25fbcd558efb1fcaa7510807ff28226cb11516d3",
+      "lastAttempt": "2026-12-20",
+      "lastRegularAttempt": "2026-12-20",
+      "lastSourceRead": "2026-12-20",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "The current Badminton England play page and a current official No Strings session confirm the club and programme routes, adult pay-and-play format, inclusive beginner-to-improver participation, booking and session-specific fees. The listing correctly tells people to check the chosen session rather than presenting one local fee as universal.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "wider-beat-online-groups": {
+      "name": "Beat — eating-disorder online support groups",
+      "area": "wider-support",
+      "fingerprint": "a702bdf3362505de3897e13d23689955bd45308aa195bde32b05e239ddc7d53a",
+      "lastAttempt": "2026-12-20",
+      "lastRegularAttempt": "2026-12-20",
+      "lastSourceRead": "2026-12-20",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "The current Beat page confirms moderated, anonymous, chat-based online eating-disorder groups, no formal-diagnosis requirement, the five named experience-specific groups, the current weekly timetable and UK service scope.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "url",
+        "coverage"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "wider-boccia": {
+      "name": "Boccia England club finder",
+      "area": "wider-support",
+      "fingerprint": "e1c6175094adafeae7ff4898c1adaa63344da1b3543132e17b9b459b4b496b76",
+      "lastAttempt": "2026-12-20",
+      "lastRegularAttempt": "2026-12-20",
+      "lastSourceRead": "2026-12-20",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "The current Boccia England page confirms its club finder and inclusive boccia offer in England, from beginner to expert, for children and adults with disabilities.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "url"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "wider-combat-stress-peer-network": {
+      "name": "Combat Stress — veterans’ peer-support network",
+      "area": "wider-support",
+      "fingerprint": "59c356a7497c3c645f18cfe792b31868b5f965293e3821919d5d9704962656c0",
+      "lastAttempt": "2026-12-20",
+      "lastRegularAttempt": "2026-12-20",
+      "lastSourceRead": "2026-12-20",
+      "lastOutcome": "changes_found",
+      "lastSummary": "The current Combat Stress page confirms the UK Veterans Recovery Network, veteran-led local and virtual peer groups, current in-person and online events, participation without Combat Stress treatment, and a requirement to confirm veteran status.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "coverage"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "wider-every-body-moves": {
+      "name": "Every Body Moves inclusive activity finder",
+      "area": "wider-support",
+      "fingerprint": "241ef79cc52e24cf881525be683ec365f8d0dec0d374068c597fc0989b52ff0c",
+      "lastAttempt": "2026-12-20",
+      "lastRegularAttempt": "2026-12-20",
+      "lastSourceRead": "2026-12-20",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "The current ParalympicsGB page confirms Every Body Moves as a UK-wide online destination connecting disabled people with thousands of inclusive sports and physical activities and local opportunities. The linked activity site itself was not readable, so individual listings, prices and accessibility arrangements were not checked.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "url",
+        "coverage"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "wider-family-rights-group": {
+      "name": "Family Rights Group — children’s services advice",
+      "area": "wider-support",
+      "fingerprint": "f1a97199f8a8885fc86ebe5f498c1e315c9a866a6a0a596412e30d12722838ca",
+      "lastAttempt": "2026-12-20",
+      "lastRegularAttempt": "2026-12-20",
+      "lastSourceRead": "2026-12-20",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "The current Family Rights Group page confirms free, independent and confidential advice for parents, kinship carers, relatives and friends dealing with children's services in England, with a phone line, enquiry form, advice pages, forums, webchat and interpreters.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url",
+        "coverage"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "wider-hidayah-community": {
+      "name": "Hidayah — LGBTQ+ Muslim community",
+      "area": "wider-support",
+      "fingerprint": "8bb03fe16299a10a5289964a4f1ddaf50da86b9899ba21de503a0f805ea73c39",
+      "lastAttempt": "2026-12-20",
+      "lastRegularAttempt": "2026-12-20",
+      "lastSourceRead": "2026-12-20",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "Current indexed Hidayah provider content confirms an LGBTQ+ Muslim community, a membership programme, a secure Discord community and events. The live pages were not readable, so membership fees and detailed joining conditions were not rechecked.",
+      "checkedFields": [
+        "name",
+        "description",
+        "url"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
     }
   },
   "days": {
@@ -7808,7 +7974,15 @@
         "westminster-inner-space",
         "westminster-marylebone-psychodynamic",
         "westminster-wech-gardening",
-        "wider-adhdadult-community"
+        "wider-adhdadult-community",
+        "wider-alcoholics-anonymous",
+        "wider-badminton",
+        "wider-beat-online-groups",
+        "wider-boccia",
+        "wider-combat-stress-peer-network",
+        "wider-every-body-moves",
+        "wider-family-rights-group",
+        "wider-hidayah-community"
       ],
       "retry": [
         "ealing-discovered-67b573fba6fa",
@@ -13360,10 +13534,11 @@
       "evidence": "Allkind lists referrals from the CEN Pathway Team, local mental-health hubs, GPs and community or voluntary organisations, and welcomes self-enquiries subject to possible professional referral.",
       "priority": "normal",
       "key": "6cc3adc2c9c53a1b796b3cbad7af08cae8fdf8d372573f107b24ca53be28ce46",
-      "status": "open",
+      "status": "applied",
       "firstSeen": "2026-12-20",
       "lastSeen": "2026-12-20",
-      "occurrences": 1
+      "occurrences": 1,
+      "closedOn": "2026-12-20"
     },
     {
       "kind": "change",
@@ -13378,10 +13553,11 @@
       "evidence": "HCGA directs prospective volunteers to volunteering@hcga.org.uk or its volunteer form.",
       "priority": "normal",
       "key": "2170c3a2492c001296a1300044d084b9bd9f4dc788b4193047543b77ccee8332",
-      "status": "open",
+      "status": "applied",
       "firstSeen": "2026-12-20",
       "lastSeen": "2026-12-20",
-      "occurrences": 1
+      "occurrences": 1,
+      "closedOn": "2026-12-20"
     },
     {
       "kind": "change",
@@ -13396,6 +13572,25 @@
       "evidence": "HCGA states that people can volunteer every Wednesday from 2pm to 4pm at Watson Gardens, W9 3RU.",
       "priority": "normal",
       "key": "fb323b490d445390174430dfb0d1ad54f59f13c59fd387faced040772d65b0d6",
+      "status": "applied",
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-20",
+      "occurrences": 1,
+      "closedOn": "2026-12-20"
+    },
+    {
+      "kind": "change",
+      "resourceId": "wider-combat-stress-peer-network",
+      "name": "Combat Stress — veterans’ peer-support network",
+      "area": "wider-support",
+      "field": "access",
+      "currentValue": "Email peersupport@combatstress.org.uk to ask about current groups, or browse the Veterans Recovery Network page.",
+      "proposedValue": "Browse the Veterans Recovery Network page or email peersupport@combatstress.org.uk to ask about current groups and register. Veteran status will need to be confirmed.",
+      "reason": "The provider now gives current group and event registration routes and explicitly states that veteran status must be confirmed.",
+      "sourceUrl": "https://combatstress.org.uk/get-help/get-support/peer-support/veterans-recovery-network/",
+      "evidence": "Combat Stress directs people to the Veterans Recovery Network event links or PeerSupport@combatstress.org.uk and states that veteran status will need to be confirmed.",
+      "priority": "normal",
+      "key": "5555e6b3af6ed59128c2e1c303133e1d6fe6c3a30eec590fe069a72ba9ccf126",
       "status": "open",
       "firstSeen": "2026-12-20",
       "lastSeen": "2026-12-20",

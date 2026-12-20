@@ -9,31 +9,13 @@ Automated source checks do not confirm availability. Evidence-backed factual upd
 
 ## Findings
 
-### Allkind — peer support for complex emotional needs — westminster
+### Combat Stress — veterans’ peer-support network — wider-support
 Field: **access**
-- Current: Ask a healthcare professional to refer you.
-- Suggested: Ask a healthcare professional or a community or voluntary organisation to refer you. Self-enquiries are welcome, though a professional referral may still be needed depending on your needs.
-- Why: The provider now explicitly lists referrals from local mental-health services, GPs and community or voluntary organisations, and says self-enquiries are welcome while a professional referral may still be required.
-- Evidence summary: Allkind lists referrals from the CEN Pathway Team, local mental-health hubs, GPs and community or voluntary organisations, and welcomes self-enquiries subject to possible professional referral.
-- Source: <https://allkind.org.uk/adult-services/cen-peer-support/>
-- First found: 2026-12-20; last seen: 2026-12-20.
-
-### Watson Gardens — WECH community gardening — westminster
-Field: **access**
-- Current: Contact HCGA through the page to arrange joining the group.
-- Suggested: Email volunteering@hcga.org.uk or complete the volunteer form on the provider’s page to join.
-- Why: The provider now gives a specific volunteering email and online form for joining.
-- Evidence summary: HCGA directs prospective volunteers to volunteering@hcga.org.uk or its volunteer form.
-- Source: <https://hcga.org.uk/wech/>
-- First found: 2026-12-20; last seen: 2026-12-20.
-
-### Watson Gardens — WECH community gardening — westminster
-Field: **check**
-- Current: Confirm the next session, any cost, access arrangements and what to bring.
-- Suggested: The volunteer gardening session runs every Wednesday, 2–4pm, at Watson Gardens, Maida Hill. Confirm access arrangements and what to bring before attending.
-- Why: The provider gives a current recurring day, time and location. It does not publish a cost, so no cost claim is made.
-- Evidence summary: HCGA states that people can volunteer every Wednesday from 2pm to 4pm at Watson Gardens, W9 3RU.
-- Source: <https://hcga.org.uk/wech/>
+- Current: Email peersupport@combatstress.org.uk to ask about current groups, or browse the Veterans Recovery Network page.
+- Suggested: Browse the Veterans Recovery Network page or email peersupport@combatstress.org.uk to ask about current groups and register. Veteran status will need to be confirmed.
+- Why: The provider now gives current group and event registration routes and explicitly states that veteran status must be confirmed.
+- Evidence summary: Combat Stress directs people to the Veterans Recovery Network event links or PeerSupport@combatstress.org.uk and states that veteran status will need to be confirmed.
+- Source: <https://combatstress.org.uk/get-help/get-support/peer-support/veterans-recovery-network/>
 - First found: 2026-12-20; last seen: 2026-12-20.
 
 

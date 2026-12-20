@@ -1189,6 +1189,224 @@
       "findings": [],
       "kind": "regular",
       "fingerprint": "a2a0f1c18d55abfed85df23d0a0a9cf72af70ca8990cf66d1fab931b35f18ca9"
+    },
+    {
+      "id": "wider-alcoholics-anonymous",
+      "status": "no_change_found",
+      "summary": "The current Alcoholics Anonymous Great Britain meeting finder confirms local and online meeting searches, open meetings for non-alcoholics including family and friends, closed meetings for people who think or know they have a drinking problem, accessibility filters and the published support phone number.",
+      "checkedFields": [
+        "name",
+        "who",
+        "access",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.alcoholics-anonymous.org.uk/find-a-meeting/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable current provider page confirmed the meeting finder, local and online routes, open and closed meeting audiences, accessibility filters and phone number. It did not establish the cost of every meeting."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "cb1858151c09edbc154189ecfbe5a152ab73684f272854863e3e6ddb0d3c7ec2"
+    },
+    {
+      "id": "wider-badminton",
+      "status": "no_change_found",
+      "summary": "The current Badminton England play page and a current official No Strings session confirm the club and programme routes, adult pay-and-play format, inclusive beginner-to-improver participation, booking and session-specific fees. The listing correctly tells people to check the chosen session rather than presenting one local fee as universal.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.badmintonengland.co.uk/play/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable current provider page confirmed the affiliated club finder, official programmes and adult play route."
+        },
+        {
+          "url": "https://play.badmintonengland.co.uk/Badminton/Coaching/Summary/175a568f-715e-410e-be4c-7d69df48a6f4",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable current official session page confirmed No Strings as inclusive adult pay-and-play for ages 18 to 99, with beginner, improver and intermediate levels, booking and a session-specific price."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "03700d4e5347ae31b04bc2be25fbcd558efb1fcaa7510807ff28226cb11516d3"
+    },
+    {
+      "id": "wider-beat-online-groups",
+      "status": "no_change_found",
+      "summary": "The current Beat page confirms moderated, anonymous, chat-based online eating-disorder groups, no formal-diagnosis requirement, the five named experience-specific groups, the current weekly timetable and UK service scope.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://www.beateatingdisorders.org.uk/get-information-and-support/get-help-for-myself/support-now/online-support-groups/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable current provider page confirmed the group format, audiences, no-diagnosis requirement, weekly timetable, joining guidance and UK scope."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "a702bdf3362505de3897e13d23689955bd45308aa195bde32b05e239ddc7d53a"
+    },
+    {
+      "id": "wider-boccia",
+      "status": "no_change_found",
+      "summary": "The current Boccia England page confirms its club finder and inclusive boccia offer in England, from beginner to expert, for children and adults with disabilities.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://bocciaengland.org.uk/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable current provider page confirmed Boccia England's role, disability audience, beginner-to-expert participation and nearest-club route."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "e1c6175094adafeae7ff4898c1adaa63344da1b3543132e17b9b459b4b496b76"
+    },
+    {
+      "id": "wider-combat-stress-peer-network",
+      "status": "changes_found",
+      "summary": "The current Combat Stress page confirms the UK Veterans Recovery Network, veteran-led local and virtual peer groups, current in-person and online events, participation without Combat Stress treatment, and a requirement to confirm veteran status.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://combatstress.org.uk/get-help/get-support/peer-support/veterans-recovery-network/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable current provider page confirmed the network, UK coverage, no-treatment requirement, current local and online groups, registration route and veteran-status confirmation requirement."
+        }
+      ],
+      "findings": [
+        {
+          "field": "access",
+          "currentValue": "Email peersupport@combatstress.org.uk to ask about current groups, or browse the Veterans Recovery Network page.",
+          "proposedValue": "Browse the Veterans Recovery Network page or email peersupport@combatstress.org.uk to ask about current groups and register. Veteran status will need to be confirmed.",
+          "reason": "The provider now gives current group and event registration routes and explicitly states that veteran status must be confirmed.",
+          "sourceUrl": "https://combatstress.org.uk/get-help/get-support/peer-support/veterans-recovery-network/",
+          "evidence": "Combat Stress directs people to the Veterans Recovery Network event links or PeerSupport@combatstress.org.uk and states that veteran status will need to be confirmed.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "59c356a7497c3c645f18cfe792b31868b5f965293e3821919d5d9704962656c0"
+    },
+    {
+      "id": "wider-every-body-moves",
+      "status": "no_change_found",
+      "summary": "The current ParalympicsGB page confirms Every Body Moves as a UK-wide online destination connecting disabled people with thousands of inclusive sports and physical activities and local opportunities. The linked activity site itself was not readable, so individual listings, prices and accessibility arrangements were not checked.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://paralympics.org.uk/articles/every-body-moves",
+          "ownerType": "official_network",
+          "retrieval": "page",
+          "note": "Readable current ParalympicsGB page confirmed the programme name, disabled audience, UK coverage, inclusive activity purpose and linked current destination."
+        },
+        {
+          "url": "https://everybodymoves.org.uk/",
+          "ownerType": "provider",
+          "retrieval": "failed",
+          "note": "The linked activity site could not be read, so no individual activity details were treated as verified."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "241ef79cc52e24cf881525be683ec365f8d0dec0d374068c597fc0989b52ff0c"
+    },
+    {
+      "id": "wider-family-rights-group",
+      "status": "no_change_found",
+      "summary": "The current Family Rights Group page confirms free, independent and confidential advice for parents, kinship carers, relatives and friends dealing with children's services in England, with a phone line, enquiry form, advice pages, forums, webchat and interpreters.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://frg.org.uk/get-help-and-advice/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable current provider page confirmed the audience, England scope, free and confidential terms, advice routes, interpreter availability, phone number and service focus."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "f1a97199f8a8885fc86ebe5f498c1e315c9a866a6a0a596412e30d12722838ca"
+    },
+    {
+      "id": "wider-hidayah-community",
+      "status": "no_change_found",
+      "summary": "Current indexed Hidayah provider content confirms an LGBTQ+ Muslim community, a membership programme, a secure Discord community and events. The live pages were not readable, so membership fees and detailed joining conditions were not rechecked.",
+      "checkedFields": [
+        "name",
+        "description",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://hidayahlgbt.com/",
+          "ownerType": "provider",
+          "retrieval": "official_indexed",
+          "note": "Current official indexed provider content confirmed the LGBTQ+ Muslim community, membership, secure Discord and events. The live page could not be opened, limiting the check to those fields."
+        },
+        {
+          "url": "https://www.hidayahlgbt.com/membership/",
+          "ownerType": "provider",
+          "retrieval": "official_indexed",
+          "note": "Current official indexed membership content confirmed that membership gives access to events and the community Discord, but did not expose a reliable current fee."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "8bb03fe16299a10a5289964a4f1ddaf50da86b9899ba21de503a0f805ea73c39"
     }
   ]
 }
