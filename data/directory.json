@@ -26659,21 +26659,23 @@
         "online",
         "self-referral"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-20",
+      "nextReview": "2027-01-17",
       "sourceUrl": "https://www.alcoholics-anonymous.org.uk/find-a-meeting/",
       "sourceOwner": "Alcoholics Anonymous Great Britain",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-20",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description",
+          "who",
+          "access",
+          "phone",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "The current Alcoholics Anonymous Great Britain meeting finder confirms local and online meeting searches, open meetings for non-alcoholics including family and friends, closed meetings for people who think or know they have a drinking problem, accessibility filters and the published support phone number.",
         "evidenceUrls": [
           "https://www.alcoholics-anonymous.org.uk/find-a-meeting/"
         ]
@@ -26835,22 +26837,27 @@
         "social sport",
         "clubs"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-20",
+      "nextReview": "2027-01-17",
       "sourceUrl": "https://www.badmintonengland.co.uk/play/",
       "sourceOwner": "Badminton England",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-20",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "check",
+          "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "The current Badminton England play page and a current official No Strings session confirm the club and programme routes, adult pay-and-play format, inclusive beginner-to-improver participation, booking and session-specific fees. The listing correctly tells people to check the chosen session rather than presenting one local fee as universal.",
         "evidenceUrls": [
-          "https://nostringsbadminton.co.uk/session_map.asp?section=186&sectionTitle=Find+a+session"
+          "https://www.badmintonengland.co.uk/play/",
+          "https://play.badmintonengland.co.uk/Badminton/Coaching/Summary/175a568f-715e-410e-be4c-7d69df48a6f4"
         ]
       }
     },
@@ -26999,8 +27006,8 @@
         "target sport",
         "beginner"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-20",
+      "nextReview": "2027-01-17",
       "sourceUrl": "https://bocciaengland.org.uk/",
       "sourceOwner": "Boccia England",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -27008,13 +27015,16 @@
         "disabled"
       ],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-20",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "url"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "The current Boccia England page confirms its club finder and inclusive boccia offer in England, from beginner to expert, for children and adults with disabilities.",
         "evidenceUrls": [
           "https://bocciaengland.org.uk/"
         ]
@@ -27849,8 +27859,8 @@
         "activity finder",
         "all abilities"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-20",
+      "nextReview": "2027-01-17",
       "sourceUrl": "https://paralympics.org.uk/articles/every-body-moves",
       "sourceOwner": "ParalympicsGB",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -27858,13 +27868,17 @@
         "disabled"
       ],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-20",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "url",
+          "coverage"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "The current ParalympicsGB page confirms Every Body Moves as a UK-wide online destination connecting disabled people with thousands of inclusive sports and physical activities and local opportunities. The linked activity site itself was not readable, so individual listings, prices and accessibility arrangements were not checked.",
         "evidenceUrls": [
           "https://paralympics.org.uk/articles/every-body-moves"
         ]
@@ -28372,22 +28386,23 @@
         "lgbtq",
         "culture-faith"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-20",
+      "nextReview": "2027-01-17",
       "sourceUrl": "https://hidayahlgbt.com/",
       "sourceOwner": "Hidayah",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-20",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "Current indexed Hidayah provider content confirms an LGBTQ+ Muslim community, a membership programme, a secure Discord community and events. The live pages were not readable, so membership fees and detailed joining conditions were not rechecked.",
         "evidenceUrls": [
-          "https://hidayahlgbt.com/"
+          "https://hidayahlgbt.com/",
+          "https://www.hidayahlgbt.com/membership/"
         ]
       }
     },
@@ -32992,8 +33007,8 @@
         "relationships",
         "carers"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-20",
+      "nextReview": "2027-01-17",
       "sourceUrl": "https://frg.org.uk/get-help-and-advice/",
       "sourceOwner": "Family Rights Group",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -33007,14 +33022,19 @@
         "rights"
       ],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-20",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
-          "url"
+          "who",
+          "access",
+          "check",
+          "phone",
+          "url",
+          "coverage"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "The current Family Rights Group page confirms free, independent and confidential advice for parents, kinship carers, relatives and friends dealing with children's services in England, with a phone line, enquiry form, advice pages, forums, webchat and interpreters.",
         "evidenceUrls": [
           "https://frg.org.uk/get-help-and-advice/"
         ]
@@ -36459,8 +36479,8 @@
         "online",
         "text chat"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-20",
+      "nextReview": "2027-01-17",
       "sourceUrl": "https://www.beateatingdisorders.org.uk/get-information-and-support/get-help-for-myself/support-now/online-support-groups/",
       "sourceOwner": "Beat",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -36471,14 +36491,17 @@
       "national": true,
       "coverage": "UK-wide online or directory access; check the chosen service.",
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-20",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
-          "url"
+          "who",
+          "access",
+          "url",
+          "coverage"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "The current Beat page confirms moderated, anonymous, chat-based online eating-disorder groups, no formal-diagnosis requirement, the five named experience-specific groups, the current weekly timetable and UK service scope.",
         "evidenceUrls": [
           "https://www.beateatingdisorders.org.uk/get-information-and-support/get-help-for-myself/support-now/online-support-groups/"
         ]
@@ -36954,7 +36977,7 @@
       "category": "Mental health and wellbeing",
       "description": "A developing network of veteran-led online and in-person peer groups for connection and shared recovery experiences.",
       "who": "Veterans seeking connection around mental health, including those not receiving Combat Stress treatment.",
-      "access": "Email peersupport@combatstress.org.uk to ask about current groups, or browse the Veterans Recovery Network page.",
+      "access": "Browse the Veterans Recovery Network page or email peersupport@combatstress.org.uk to ask about current groups and register. Veteran status will need to be confirmed.",
       "check": "Combat Stress treatment is not required. The network is developing and event listings are being planned; ask the team what is currently available and about any costs.",
       "url": "https://combatstress.org.uk/get-help/get-support/peer-support/veterans-recovery-network/",
       "phone": "",
@@ -36967,8 +36990,8 @@
         "mental health",
         "recovery network"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-20",
+      "nextReview": "2027-01-17",
       "sourceUrl": "https://combatstress.org.uk/get-help/get-support/peer-support/veterans-recovery-network/",
       "sourceOwner": "Combat Stress",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -36979,14 +37002,18 @@
       "national": true,
       "coverage": "UK-wide online or directory access; check the chosen service.",
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-20",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
-          "url"
+          "who",
+          "access",
+          "check",
+          "url",
+          "coverage"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "The current Combat Stress page confirms the UK Veterans Recovery Network, veteran-led local and virtual peer groups, current in-person and online events, participation without Combat Stress treatment, and a requirement to confirm veteran status.",
         "evidenceUrls": [
           "https://combatstress.org.uk/get-help/get-support/peer-support/veterans-recovery-network/"
         ]

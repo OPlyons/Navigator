@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "kind": "source_reviews",
+  "sourceDay": "2026-12-20",
+  "applied": [
+    {
+      "id": "wider-alcoholics-anonymous",
+      "checkedOn": "2026-12-20",
+      "fields": [],
+      "beforeFingerprint": "cb1858151c09edbc154189ecfbe5a152ab73684f272854863e3e6ddb0d3c7ec2",
+      "afterFingerprint": "cb1858151c09edbc154189ecfbe5a152ab73684f272854863e3e6ddb0d3c7ec2"
+    },
+    {
+      "id": "wider-badminton",
+      "checkedOn": "2026-12-20",
+      "fields": [],
+      "beforeFingerprint": "03700d4e5347ae31b04bc2be25fbcd558efb1fcaa7510807ff28226cb11516d3",
+      "afterFingerprint": "03700d4e5347ae31b04bc2be25fbcd558efb1fcaa7510807ff28226cb11516d3"
+    },
+    {
+      "id": "wider-beat-online-groups",
+      "checkedOn": "2026-12-20",
+      "fields": [],
+      "beforeFingerprint": "a702bdf3362505de3897e13d23689955bd45308aa195bde32b05e239ddc7d53a",
+      "afterFingerprint": "a702bdf3362505de3897e13d23689955bd45308aa195bde32b05e239ddc7d53a"
+    },
+    {
+      "id": "wider-boccia",
+      "checkedOn": "2026-12-20",
+      "fields": [],
+      "beforeFingerprint": "e1c6175094adafeae7ff4898c1adaa63344da1b3543132e17b9b459b4b496b76",
+      "afterFingerprint": "e1c6175094adafeae7ff4898c1adaa63344da1b3543132e17b9b459b4b496b76"
+    },
+    {
+      "id": "wider-combat-stress-peer-network",
+      "checkedOn": "2026-12-20",
+      "fields": [
+        "access"
+      ],
+      "beforeFingerprint": "59c356a7497c3c645f18cfe792b31868b5f965293e3821919d5d9704962656c0",
+      "afterFingerprint": "dbea5ba0e855774290df39b31457ace77977b08a3dac1015211e4c6eaf0f8700"
+    },
+    {
+      "id": "wider-every-body-moves",
+      "checkedOn": "2026-12-20",
+      "fields": [],
+      "beforeFingerprint": "241ef79cc52e24cf881525be683ec365f8d0dec0d374068c597fc0989b52ff0c",
+      "afterFingerprint": "241ef79cc52e24cf881525be683ec365f8d0dec0d374068c597fc0989b52ff0c"
+    },
+    {
+      "id": "wider-family-rights-group",
+      "checkedOn": "2026-12-20",
+      "fields": [],
+      "beforeFingerprint": "f1a97199f8a8885fc86ebe5f498c1e315c9a866a6a0a596412e30d12722838ca",
+      "afterFingerprint": "f1a97199f8a8885fc86ebe5f498c1e315c9a866a6a0a596412e30d12722838ca"
+    },
+    {
+      "id": "wider-hidayah-community",
+      "checkedOn": "2026-12-20",
+      "fields": [],
+      "beforeFingerprint": "8bb03fe16299a10a5289964a4f1ddaf50da86b9899ba21de503a0f805ea73c39",
+      "afterFingerprint": "8bb03fe16299a10a5289964a4f1ddaf50da86b9899ba21de503a0f805ea73c39"
+    }
+  ],
+  "skipped": []
+}
