@@ -849,7 +849,7 @@
         "booking": "book",
         "who": "Surrey residents aged 16+ looking for mental health or wellbeing support. You don’t need a diagnosis.",
         "join": "Register with Mary Frances Trust and have an initial appointment. Then contact the team to book and check the meeting point.",
-        "notes": "The Trust’s Christmas timetable omits the usual Walton walk. Check the next date and meeting point before setting off.",
+        "notes": "The Christmas timetable lists an 11am walk in Elmbridge on 24 December and links to Walton. The usual programme gives 1pm. Call to confirm the time and meeting point.",
         "tags": [
           "mental-health",
           "no-referral"
@@ -969,7 +969,16 @@
         "dates": [
           "2026-12-24"
         ],
-        "link": "https://www.maryfrancestrust.org.uk/calendar/"
+        "link": "https://www.maryfrancestrust.org.uk/calendar/",
+        "status": "check",
+        "changes": {
+          "2026-12-24": {
+            "venue": "Contact Mary Frances Trust before travelling. The Christmas programme points to Walton, not the usual Epsom meeting point.",
+            "join": "Call 01372 375400 to check whether the Epsom walk is running. Do not go to Tattenham Corner without confirmation.",
+            "notes": "The holiday calendar shows one walk at 11am in Elmbridge and links to the Walton poster. The usual Epsom walk is unconfirmed.",
+            "link": "https://mft-wp.s3.eu-west-2.amazonaws.com/content/uploads/2026/12/09115957/MFT-calendar-Christmas-2026.pdf"
+          }
+        }
       },
       {
         "id": "surrey-mft-circuits",
@@ -1627,10 +1636,11 @@
           "2027-01-07"
         ],
         "booking": "book",
-        "join": "Check price and book the course through the organiser. This listing shows the first session only.",
+        "join": "Check price and book the course through the organiser. This listing shows the first session only. Booking closes at 10am on 6 January.",
         "access": "There are stairs with a handrail up to the first-floor classroom.",
         "notes": "Thursday mornings until 22 April with breaks for half term and Easter. The cathedral session meets at the cathedral.",
-        "contact": "Guildford Museum 01483 444751"
+        "contact": "Guildford Museum 01483 444751",
+        "deadline": "2027-01-06T10:00:00Z"
       }
     ]
   },

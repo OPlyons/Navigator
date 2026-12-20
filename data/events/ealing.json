@@ -1369,7 +1369,7 @@
         "price": 0,
         "link": "https://www.eventbrite.co.uk/e/harvest-mice-nest-survey-horsenden-west-meadows-tickets-2004873915852",
         "booking": "book",
-        "join": "Reserve a free ticket on Eventbrite. Check for weather cancellations on the day.",
+        "join": "Reserve a free ticket on Eventbrite. Check for weather cancellations on the day. Booking closes at 9:30am on 10 January.",
         "tags": [
           "family",
           "children",
@@ -1377,7 +1377,8 @@
         ],
         "who": "Children over 6 are welcome. Anyone under 18 needs a parent or legal guardian with them.",
         "expect": "No experience needed. Wear walking boots and bring gardening gloves and a long stick if you have them.",
-        "notes": "Tell the team at the start if you would prefer to stay out of photos and videos."
+        "notes": "Tell the team at the start if you would prefer to stay out of photos and videos.",
+        "deadline": "2027-01-10T09:30:00Z"
       }
     ]
   },
@@ -1820,7 +1821,10 @@
             "deadline": "2027-01-02T12:00:00Z",
             "notes": "Bookings open at noon on 27 December."
           }
-        }
+        },
+        "cancelled": [
+          "2027-01-02"
+        ]
       }
     ]
   },
@@ -1848,6 +1852,64 @@
         "booking": "book",
         "expect": "Wear non-marking trainers or indoor court shoes. You can stay for food or a drink afterwards.",
         "join": "Bookings open on Meetup at noon on 29 December. Only attend if you are on the Going list. Cancellations after 2pm on Monday are charged."
+      }
+    ]
+  },
+  {
+    "org": "GoodGym Ealing",
+    "url": "https://www.goodgym.org/happenings/woodchipping-moving-logs-or-building-hibernaculum-for-hedgehogs-at-costons-lane-nature-reserve",
+    "checked": "2026-12-20",
+    "events": [
+      {
+        "id": "ealing-goodgym-costons-paths",
+        "name": "Winter jobs at Costons Lane Nature Reserve",
+        "category": "garden",
+        "venue": "Costons Lane Nature Reserve, Greenford UB6 8RS",
+        "description": "Help spread woodchip on the paths or move logs for seating. The group may also build a winter shelter for hedgehogs.",
+        "start": "09:00",
+        "end": "11:00",
+        "dates": [
+          "2026-12-30"
+        ],
+        "resourceId": "ealing-goodgym-ealing",
+        "price": 0,
+        "booking": "book",
+        "join": "Sign up with GoodGym and meet at the task location.",
+        "tags": [
+          "adults",
+          "beginner"
+        ],
+        "who": "Ages 18 and over. Beginners welcome.",
+        "expect": "Wear clothes and shoes that can get muddy. Tasks can involve shovelling and moving logs."
+      }
+    ]
+  },
+  {
+    "org": "GoodGym Ealing",
+    "url": "https://www.goodgym.org/happenings/nature-needs-you-bash-the-trash-at-grove-farm-nature-reserve-75529853-9657-499f-bc4d-527493e6f596",
+    "checked": "2026-12-20",
+    "events": [
+      {
+        "id": "ealing-goodgym-grove-litter",
+        "name": "Woodland litter pick at Grove Farm",
+        "category": "volunteer",
+        "venue": "Roundabout next to David Lloyd Sudbury Hill, Greenford Road, Greenford UB6 0HX",
+        "description": "Join Friends of Grove Farm and LAGER Can to clear litter from the woods around Sudbury Hill.",
+        "start": "10:00",
+        "end": "11:30",
+        "dates": [
+          "2027-01-09"
+        ],
+        "resourceId": "ealing-goodgym-ealing",
+        "price": 0,
+        "booking": "book",
+        "join": "Sign up with GoodGym and meet at the task location.",
+        "tags": [
+          "adults",
+          "beginner"
+        ],
+        "who": "Ages 18 and over. Beginners welcome.",
+        "expect": "Bring gardening gloves and cover your arms and legs. The ground is uneven with exposed roots and brambles. Toilets are outside Sudbury Hill station."
       }
     ]
   }

@@ -206,10 +206,11 @@
         ],
         "link": "https://www.eventbrite.co.uk/e/lgbtq-community-christmas-eve-dinner-tickets-2005630897003",
         "booking": "book",
-        "join": "Follow the Eventbrite link on the centre’s event page and check ticket availability.",
+        "join": "Eventbrite closed bookings on 19 December. If you have a ticket and cannot go, please return it so someone on the waiting list can attend.",
         "notes": "Check the menu with the centre. Return your ticket if plans change so someone else can go.",
         "resourceId": "wider-london-lgbtq-centre",
-        "who": "All ages. Under-16s must come with a responsible adult."
+        "who": "All ages. Under-16s must come with a responsible adult.",
+        "deadline": "2026-12-19T00:00:00Z"
       }
     ]
   },
@@ -327,7 +328,9 @@
           "adults",
           "mental-health",
           "carers"
-        ]
+        ],
+        "status": "check",
+        "notes": "Zoom showed this group was full on 20 December. Check the registration link for places released after cancellations."
       },
       {
         "id": "wider-ocd-thu",
@@ -2534,7 +2537,7 @@
   {
     "org": "Beat",
     "url": "https://www.beateatingdisorders.org.uk/get-information-and-support/get-help-for-myself/support-now/online-support-groups/anorexia-online-support-group/",
-    "checked": "2026-12-18",
+    "checked": "2026-12-20",
     "events": [
       {
         "id": "wider-beat-anorexia",
@@ -2556,13 +2559,13 @@
         "end": "19:45",
         "resourceId": "wider-beat-online-groups",
         "expect": "Type a message or just read along. There’s a themed discussion followed by time for questions about recovery.",
-        "join": "Use the chat room link on the group page.",
+        "join": "Use the chat room link on the group page. First time? Sign up with your email, a password and a username that does not identify you or mention food.",
         "tags": [
           "mental-health",
           "observe",
           "young"
         ],
-        "who": "For people who have or think they may have anorexia. Beat recommends ages 12 and over.",
+        "who": "For people in the UK who have or think they may have anorexia. Beat recommends ages 12 and over.",
         "contact": "help@beateatingdisorders.org.uk",
         "venue": "Online",
         "mode": "online"
@@ -2572,7 +2575,7 @@
   {
     "org": "Beat",
     "url": "https://www.beateatingdisorders.org.uk/get-information-and-support/get-help-for-myself/support-now/online-support-groups/eating-disorder-online-support-group/",
-    "checked": "2026-12-18",
+    "checked": "2026-12-20",
     "events": [
       {
         "id": "wider-beat-eating",
@@ -2594,13 +2597,13 @@
         "end": "19:45",
         "resourceId": "wider-beat-online-groups",
         "expect": "Type a message or just read along. There’s a themed discussion followed by time for questions about recovery.",
-        "join": "Use the chat room link on the group page.",
+        "join": "Use the chat room link on the group page. First time? Sign up with your email, a password and a username that does not identify you or mention food.",
         "tags": [
           "mental-health",
           "observe",
           "young"
         ],
-        "who": "For people who have or think they may have an eating disorder. Beat recommends ages 12 and over.",
+        "who": "For people in the UK who have or think they may have an eating disorder. Beat recommends ages 12 and over.",
         "contact": "help@beateatingdisorders.org.uk",
         "venue": "Online",
         "mode": "online"
@@ -2610,7 +2613,7 @@
   {
     "org": "Beat",
     "url": "https://www.beateatingdisorders.org.uk/get-information-and-support/get-help-for-myself/support-now/online-support-groups/bulimia-online-support-group/",
-    "checked": "2026-12-18",
+    "checked": "2026-12-20",
     "events": [
       {
         "id": "wider-beat-bulimia",
@@ -2626,13 +2629,13 @@
         "end": "19:45",
         "resourceId": "wider-beat-online-groups",
         "expect": "Type a message or just read along. There’s a themed discussion followed by time for questions about recovery.",
-        "join": "Use the chat room link on the group page.",
+        "join": "Use the chat room link on the group page. First time? Sign up with your email, a password and a username that does not identify you or mention food.",
         "tags": [
           "mental-health",
           "observe",
           "young"
         ],
-        "who": "For people who have or think they may have bulimia. Beat recommends ages 12 and over.",
+        "who": "For people in the UK who have or think they may have bulimia. Beat recommends ages 12 and over.",
         "contact": "help@beateatingdisorders.org.uk",
         "venue": "Online",
         "mode": "online",
@@ -2648,7 +2651,7 @@
   {
     "org": "Beat",
     "url": "https://www.beateatingdisorders.org.uk/get-information-and-support/get-help-for-myself/support-now/online-support-groups/arfid-support-group/",
-    "checked": "2026-12-18",
+    "checked": "2026-12-20",
     "events": [
       {
         "id": "wider-beat-arfid",
@@ -2669,13 +2672,13 @@
         "end": "19:45",
         "resourceId": "wider-beat-online-groups",
         "expect": "Type a message or just read along. There’s a themed discussion followed by time for questions about recovery.",
-        "join": "Use the chat room link on the group page.",
+        "join": "Use the chat room link on the group page. First time? Sign up with your email, a password and a username that does not identify you or mention food.",
         "tags": [
           "mental-health",
           "observe",
           "young"
         ],
-        "who": "For people who have or think they may have avoidant/restrictive food intake disorder (ARFID). Beat recommends ages 12 and over.",
+        "who": "For people in the UK who have or think they may have avoidant/restrictive food intake disorder (ARFID). Beat recommends ages 12 and over.",
         "contact": "help@beateatingdisorders.org.uk",
         "venue": "Online",
         "mode": "online"
@@ -2685,7 +2688,7 @@
   {
     "org": "Beat",
     "url": "https://www.beateatingdisorders.org.uk/get-information-and-support/get-help-for-myself/support-now/online-support-groups/binge-eating-online-support-group/",
-    "checked": "2026-12-18",
+    "checked": "2026-12-20",
     "events": [
       {
         "id": "wider-beat-binge",
@@ -2707,13 +2710,13 @@
         "end": "19:45",
         "resourceId": "wider-beat-online-groups",
         "expect": "Type a message or just read along. There’s a themed discussion followed by time for questions about recovery.",
-        "join": "Use the chat room link on the group page.",
+        "join": "Use the chat room link on the group page. First time? Sign up with your email, a password and a username that does not identify you or mention food.",
         "tags": [
           "mental-health",
           "observe",
           "young"
         ],
-        "who": "For people who have or think they may have binge eating disorder. Beat recommends ages 12 and over.",
+        "who": "For people in the UK who have or think they may have binge eating disorder. Beat recommends ages 12 and over.",
         "notes": "Beat lists a quiz for the Christmas Day session.",
         "venue": "Online",
         "mode": "online"
@@ -3414,7 +3417,9 @@
         "price": 0,
         "link": "https://www.eventbrite.co.uk/e/the-90s-art-and-fashion-tickets-2005531283055?aff=ebdsoporgprofile",
         "mode": "hybrid",
-        "expect": "Enter the library from Aldermanbury or join online. The library sends a YouTube link a day before the talk."
+        "expect": "Enter the library from Aldermanbury or join online. The library sends a YouTube link a day before the talk.",
+        "deadline": "2027-01-12T12:00:00Z",
+        "join": "Book on Eventbrite by 12pm on 12 January."
       },
       {
         "id": "wider-gh-monsters",
@@ -3430,7 +3435,9 @@
         "price": 0,
         "link": "https://www.eventbrite.co.uk/e/the-history-of-londons-monsters-tickets-2005531439523",
         "mode": "hybrid",
-        "expect": "Enter the library from Aldermanbury or join online. The library sends a YouTube link a day before the talk."
+        "expect": "Enter the library from Aldermanbury or join online. The library sends a YouTube link a day before the talk.",
+        "deadline": "2027-01-14T12:00:00Z",
+        "join": "Book on Eventbrite by 12pm on 14 January."
       },
       {
         "id": "wider-gh-hauntings",
@@ -3445,7 +3452,9 @@
         "venue": "Beside Queen Anne’s statue, west end of St Paul’s Cathedral, London EC4M 8AD",
         "price": 10,
         "link": "https://www.eventbrite.co.uk/e/walk-hangings-burnings-and-hauntings-tickets-2005782327937",
-        "cost": "£10 plus a booking fee."
+        "cost": "£10 plus a booking fee.",
+        "deadline": "2027-01-15T14:00:00Z",
+        "join": "Book on Eventbrite by 2pm on 15 January."
       },
       {
         "id": "wider-gh-elizabeth",
@@ -3461,7 +3470,9 @@
         "price": 0,
         "link": "https://www.eventbrite.co.uk/e/elizabeth-to-elizabeth-five-centuries-of-british-art-tickets-2005531729390?aff=ebdsoporgprofile",
         "mode": "hybrid",
-        "expect": "Enter the library from Aldermanbury or join online. The library sends a YouTube link a day before the talk."
+        "expect": "Enter the library from Aldermanbury or join online. The library sends a YouTube link a day before the talk.",
+        "deadline": "2027-01-21T12:00:00Z",
+        "join": "Book on Eventbrite by 12pm on 21 January."
       },
       {
         "id": "wider-gh-tea",
@@ -3477,7 +3488,9 @@
         "price": 0,
         "link": "https://www.eventbrite.co.uk/e/tea-and-coffee-in-the-city-tickets-2005531981143?aff=ebdsoporgprofile",
         "mode": "hybrid",
-        "expect": "Enter the library from Aldermanbury or join online. The library sends a YouTube link a day before the talk."
+        "expect": "Enter the library from Aldermanbury or join online. The library sends a YouTube link a day before the talk.",
+        "deadline": "2027-01-25T12:00:00Z",
+        "join": "Book on Eventbrite by 12pm on 25 January."
       },
       {
         "id": "wider-gh-guildhall",
@@ -3491,7 +3504,9 @@
         "end": "15:00",
         "venue": "Guildhall Library, Aldermanbury, London EC2V 7HH",
         "price": 0,
-        "link": "https://www.eventbrite.co.uk/e/in-person-only-history-and-treasures-of-guildhall-library-tickets-2005787605723?aff=ebdsoporgprofile"
+        "link": "https://www.eventbrite.co.uk/e/in-person-only-history-and-treasures-of-guildhall-library-tickets-2005787605723?aff=ebdsoporgprofile",
+        "deadline": "2027-01-28T12:00:00Z",
+        "join": "Book on Eventbrite by 12pm on 28 January."
       },
       {
         "id": "wider-gh-temple",
@@ -3507,7 +3522,9 @@
         "price": 0,
         "link": "https://www.eventbrite.co.uk/e/the-remarkable-history-of-temple-bar-tickets-2005532623063?aff=ebdsoporgprofile",
         "mode": "hybrid",
-        "expect": "Enter the library from Aldermanbury or join online. The library sends a YouTube link a day before the talk."
+        "expect": "Enter the library from Aldermanbury or join online. The library sends a YouTube link a day before the talk.",
+        "deadline": "2027-02-03T12:00:00Z",
+        "join": "Book on Eventbrite by 12pm on 3 February."
       },
       {
         "id": "wider-gh-other-city",
@@ -3521,7 +3538,11 @@
         "end": "15:00",
         "venue": "Guildhall Library, Aldermanbury, London EC2V 7HH",
         "price": 0,
-        "link": "https://www.eventbrite.co.uk/e/londons-other-city-westminster-tickets-2005532742420?aff=ebdsoporgprofile"
+        "link": "https://www.eventbrite.co.uk/e/londons-other-city-westminster-tickets-2005532742420?aff=ebdsoporgprofile",
+        "mode": "hybrid",
+        "expect": "Use the Aldermanbury entrance for the talk in person. For online bookings the library sends a YouTube link 24 hours before the talk.",
+        "deadline": "2027-02-09T12:00:00Z",
+        "join": "Book on Eventbrite by 12pm on 9 February."
       },
       {
         "id": "wider-gh-schiaparelli",
@@ -3537,7 +3558,9 @@
         "price": 0,
         "link": "https://www.eventbrite.co.uk/e/shocking-schiaparelli-tickets-2005533415433?aff=ebdsoporgprofile",
         "mode": "hybrid",
-        "expect": "Enter the library from Aldermanbury or join online. The library sends a YouTube link a day before the talk."
+        "expect": "Enter the library from Aldermanbury or join online. The library sends a YouTube link a day before the talk.",
+        "deadline": "2027-02-11T12:00:00Z",
+        "join": "Book on Eventbrite by 12pm on 11 February."
       }
     ]
   },
@@ -4968,7 +4991,7 @@
   {
     "org": "Hikes to Remember",
     "url": "https://www.meetup.com/hikes-to-remember/events/317785860/",
-    "checked": "2026-12-18",
+    "checked": "2026-12-20",
     "events": [
       {
         "id": "wider-vauxhall-borough-market",
@@ -4978,8 +5001,8 @@
         "dates": [
           "2026-12-20"
         ],
-        "start": "10:00",
-        "end": "12:30",
+        "start": "11:00",
+        "end": "13:30",
         "venue": "Outside Pret A Manger, 21 St George Wharf, London SW8 2FH",
         "price": 0,
         "tags": [
@@ -4987,7 +5010,8 @@
           "beginner"
         ],
         "who": "For people aged 18 and over.",
-        "join": "Check the event terms on Meetup. Take exit 1 at Vauxhall and look left for the group on the pavement."
+        "join": "Check the event terms on Meetup. Take exit 1 at Vauxhall and look left for the group on the pavement.",
+        "notes": "The organiser now gives an 11am start. The finish time is approximate and depends on the weather, pace and breaks."
       }
     ]
   },
@@ -5926,6 +5950,64 @@
         "join": "Open the CMA UK online timetable and choose this meeting for current Zoom details. No registration needed.",
         "mode": "online",
         "notes": "The group can provide proof of attendance."
+      }
+    ]
+  },
+  {
+    "org": "Bromley Well",
+    "url": "https://www.bromleywell.org.uk/events/item/62793810",
+    "checked": "2026-12-20",
+    "events": [
+      {
+        "id": "wider-bromley-carers-jan-2027",
+        "name": "Online peer support for unpaid carers",
+        "category": "peer",
+        "venue": "Online",
+        "description": "Talk with other carers about what’s on your mind. The January session is an open discussion with time for questions.",
+        "start": "11:00",
+        "end": "12:00",
+        "dates": [
+          "2027-01-08"
+        ],
+        "mode": "online",
+        "price": 0,
+        "tags": [
+          "carers",
+          "adults"
+        ],
+        "who": "For unpaid carers aged 19 and over who cannot attend in person and are registered with Bromley Well’s Adult Carers team. Carers living elsewhere can use the service if they care for someone in Bromley.",
+        "contact": "carers@bromleywell.org.uk",
+        "join": "Register with the team in advance on 0808 278 7898 or through the referral page. Email the team to request the meeting link. No separate ticket is needed.",
+        "link": "https://www.bromleywell.org.uk/make-a-referral/"
+      }
+    ]
+  },
+  {
+    "org": "OCD-UK",
+    "url": "https://www.ocduk.org/support-groups/online/",
+    "checked": "2026-12-20",
+    "events": [
+      {
+        "id": "wider-ocd-50-plus-jan-2027",
+        "name": "OCD-UK support group for people aged 50 and over",
+        "category": "peer",
+        "venue": "Online on Zoom",
+        "description": "Share experiences of living with obsessive compulsive disorder with others aged 50 and over.",
+        "start": "18:00",
+        "dates": [
+          "2027-01-13"
+        ],
+        "mode": "online",
+        "resourceId": "wider-ocduk-online-groups",
+        "contact": "groups@ocduk.org",
+        "price": 0,
+        "booking": "book",
+        "tags": [
+          "mental-health"
+        ],
+        "who": "People aged 50 and over with OCD.",
+        "join": "Sign in to Zoom and register in advance through OCD-UK. Zoom will email you a joining link. Registration closes when the group is full.",
+        "expect": "Allow about 90 minutes. You do not need to be an OCD-UK member."
       }
     ]
   }
