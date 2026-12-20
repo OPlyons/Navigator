@@ -45825,6 +45825,170 @@
           "https://www.chelwest.nhs.uk/your-visit/advice-and-support/learning-disabilities/local-services/"
         ]
       }
+    },
+    {
+      "id": "westminster-discovered-9229b32350b0",
+      "directoryId": "westminster",
+      "name": "Westminster Chapel Foodbank",
+      "category": "Food and essentials",
+      "description": "Referral-based food parcels with three days of nutritionally balanced non-perishable food, with links to other support where appropriate.",
+      "who": "Westminster residents experiencing financial crisis who can obtain a referral from a registered agency. The provider says it cannot support people who are street homeless.",
+      "access": "Ask a registered referral agency to issue a voucher. The foodbank then contacts you or your representative to arrange an appointment for collection.",
+      "check": "Referral and an appointment are required. The provider currently lists client sessions on Monday afternoons and Thursday mornings; confirm the appointment before travelling.",
+      "coverage": "Residents of the City of Westminster experiencing financial crisis.",
+      "url": "https://westminsterchapel.org.uk/foodbank/",
+      "sourceUrl": "https://westminsterchapel.org.uk/foodbank/",
+      "sourceOwner": "Westminster Chapel",
+      "phone": "",
+      "picture": "help",
+      "tags": [
+        "Westminster Chapel Foodbank",
+        "Food and essentials"
+      ],
+      "audiences": [],
+      "lastChecked": "2026-12-20",
+      "nextReview": "2027-01-17",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-12-20",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "coverage"
+        ],
+        "notes": "Current appointment capacity and the full live list of referral agencies were not independently confirmed. People who are street homeless are directed by the provider to council support instead.",
+        "evidenceUrls": [
+          "https://westminsterchapel.org.uk/foodbank/",
+          "https://www.westminster.gov.uk/cost-of-living-support/food-support-services"
+        ]
+      }
+    },
+    {
+      "id": "westminster-discovered-e1d4aabf5d50",
+      "directoryId": "westminster",
+      "name": "Queen's Park Gardens — community gardening",
+      "category": "Nature and outdoors",
+      "description": "Weekly community gardening where volunteers help maintain the garden, connect with nature and meet other local people.",
+      "who": "Local residents who would like to take part in community gardening. Family growing and greening sessions also run during some school holidays.",
+      "access": "Email volunteering@hcga.org.uk or use the provider's expression-of-interest form to ask about joining.",
+      "check": "The provider currently lists Thursday sessions from 10.30am to 12.30pm. Confirm the next session before travelling because the council page lists a different weekly time.",
+      "coverage": "Queen's Park Gardens in Westminster, with weekly sessions for local residents.",
+      "url": "https://hcga.org.uk/queens-park-gardens/",
+      "sourceUrl": "https://hcga.org.uk/queens-park-gardens/",
+      "sourceOwner": "Hammersmith Community Gardens Association",
+      "phone": "",
+      "picture": "community",
+      "tags": [
+        "Queen's Park Gardens — community gardening",
+        "Nature and outdoors"
+      ],
+      "audiences": [],
+      "lastChecked": "2026-12-20",
+      "nextReview": "2027-01-17",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-12-20",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "coverage"
+        ],
+        "notes": "The provider and council pages list different weekly session times, so the listing tells people to confirm before attending. Accessibility and any task-specific requirements were not established.",
+        "evidenceUrls": [
+          "https://hcga.org.uk/queens-park-gardens/",
+          "https://www.westminster.gov.uk/environment-hub/take-environmental-action-resident/how-we-protect-nature"
+        ]
+      }
+    },
+    {
+      "id": "westminster-discovered-cd4b8fd156bf",
+      "directoryId": "westminster",
+      "name": "Westminster Employment Service",
+      "category": "Learning, work and volunteering",
+      "description": "Employment, training and skills support, including help finding work, local opportunities, career tools and routes to specialist support.",
+      "who": "Westminster residents looking for work or training. The service lists routes for adults aged 18 and over, young people aged 17 to 25 and residents needing supported employment.",
+      "access": "Register as a resident through Work Westminster. A person supporting a resident can also make a referral through the site.",
+      "check": "Choose the route that fits your age and support needs. Eligibility and support differ between the general, young-person and supported-employment services.",
+      "coverage": "Residents of the City of Westminster.",
+      "url": "https://work.westminster.gov.uk/",
+      "sourceUrl": "https://work.westminster.gov.uk/",
+      "sourceOwner": "Westminster City Council",
+      "phone": "",
+      "picture": "book",
+      "tags": [
+        "Westminster Employment Service",
+        "Learning, work and volunteering"
+      ],
+      "audiences": [],
+      "lastChecked": "2026-12-20",
+      "nextReview": "2027-01-17",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-12-20",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "coverage"
+        ],
+        "notes": "The full eligibility rules, waiting times and availability of individual vacancies or courses vary by route and were not established.",
+        "evidenceUrls": [
+          "https://work.westminster.gov.uk/",
+          "https://www.westminster.gov.uk/westminster-employment-service-residents"
+        ]
+      }
+    },
+    {
+      "id": "camden-discovered-df9be8209432",
+      "directoryId": "camden",
+      "name": "Camden Outreach Service",
+      "category": "Housing and homelessness",
+      "description": "Seven-day outreach and a weekday hub offering assessment, practical support and connections to housing and other services for people sleeping rough.",
+      "who": "People sleeping rough in Camden who have a local connection to Camden. The provider can also offer advice to people worried they may soon sleep rough.",
+      "access": "Visit the weekday hub at 6 Greenland Street, Camden Town, NW1 0ND, contact the team, or use StreetLink to alert the outreach service about someone sleeping rough.",
+      "check": "The service cannot provide immediate accommodation. The provider says people outside Camden, or people at risk of homelessness who are not sleeping rough, should approach their own council for housing support.",
+      "coverage": "People sleeping rough in the London Borough of Camden with a local connection to Camden.",
+      "url": "https://www.shp.org.uk/camden-outreach/",
+      "sourceUrl": "https://www.shp.org.uk/camden-outreach/",
+      "sourceOwner": "Single Homeless Project",
+      "phone": "",
+      "picture": "home",
+      "tags": [
+        "Camden Outreach Service",
+        "Housing and homelessness"
+      ],
+      "audiences": [],
+      "lastChecked": "2026-12-20",
+      "nextReview": "2027-01-17",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-12-20",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "coverage"
+        ],
+        "notes": "Immediate accommodation is not available through the service and the outcome of any housing assessment is not guaranteed. Current hub capacity was not confirmed.",
+        "evidenceUrls": [
+          "https://www.shp.org.uk/camden-outreach/",
+          "https://www.camden.gov.uk/en/rough-sleeping"
+        ]
+      }
     }
   ],
   "areaDownloads": {
