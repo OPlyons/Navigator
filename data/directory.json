@@ -8602,7 +8602,7 @@
       "category": "Mental health and wellbeing",
       "description": "Peer groups and one-to-one support for living with intense emotions and relationship difficulties.",
       "who": "Adults 18+ living in K&C or Westminster; no diagnosis is required.",
-      "access": "Ask a healthcare professional to refer you.",
+      "access": "Ask a healthcare professional or a community or voluntary organisation to refer you. Self-enquiries are welcome, though a professional referral may still be needed depending on your needs.",
       "check": "A referral must be accepted before attending groups.",
       "url": "https://allkind.org.uk/adult-services/cen-peer-support/",
       "phone": "",
@@ -8614,8 +8614,8 @@
         "relationships",
         "trauma"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-20",
+      "nextReview": "2027-01-17",
       "sourceUrl": "https://allkind.org.uk/adult-services/cen-peer-support/",
       "sourceOwner": "Allkind",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -8623,13 +8623,17 @@
         "relationships"
       ],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-20",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "check",
+          "url"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "The current Allkind page confirms the complex-emotional-needs peer offer and shows broader referral routes than the listing currently states, including referrals from community or voluntary organisations and welcomed self-enquiries.",
         "evidenceUrls": [
           "https://allkind.org.uk/adult-services/cen-peer-support/"
         ]
@@ -8951,20 +8955,23 @@
         "drop-in"
       ],
       "audiences": [],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-20",
+      "nextReview": "2027-01-17",
       "sourceUrl": "https://www.westminster.gov.uk/event/board-games-lounge",
       "sourceOwner": "Westminster City Council",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-20",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
+          "who",
+          "access",
+          "check",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "Current indexed council content confirms the free Board Games Lounge at Charing Cross Library, its all-ages and all-skill-level offer, and the drop-in or Eventbrite access route.",
         "evidenceUrls": [
           "https://www.westminster.gov.uk/event/board-games-lounge"
         ]
@@ -9033,8 +9040,8 @@
         "online",
         "groups"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-20",
+      "nextReview": "2027-01-17",
       "sourceUrl": "https://communitylivingwell.co.uk/how-we-can-help-mental-health/peer-support-kensington-chelsea-westminster/",
       "sourceOwner": "Community Living Well",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -9043,13 +9050,17 @@
         "lgbtq"
       ],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-20",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "check",
+          "url"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "The current Community Living Well page confirms Allkind peer groups, activities and one-to-one support, the age and GP catchment, and self-referral or GP access.",
         "evidenceUrls": [
           "https://communitylivingwell.co.uk/how-we-can-help-mental-health/peer-support-kensington-chelsea-westminster/"
         ]
@@ -9448,21 +9459,23 @@
         "Brahma Kumaris",
         "quiet reflection"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-20",
+      "nextReview": "2027-01-17",
       "sourceUrl": "https://www.innerspace.org.uk/inner-space/",
       "sourceOwner": "Inner Space",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-20",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
+          "access",
+          "check",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "The current provider page confirms free meditation and talks in Covent Garden and online, a quiet room for reflection, and that Brahma Kumaris volunteers run the centre.",
         "evidenceUrls": [
           "https://www.innerspace.org.uk/inner-space/"
         ]
@@ -10580,21 +10593,26 @@
       "audiences": [
         "culture-faith"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-20",
+      "nextReview": "2027-01-17",
       "sourceUrl": "https://www.thebuddhistsociety.org/",
       "sourceOwner": "The Buddhist Society",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-20",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "check",
+          "phone",
+          "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "The current provider page confirms public beginner meditation and Buddhism classes, free introductory options, online and in-person formats, and the published contact number.",
         "evidenceUrls": [
-          "https://www.thebuddhistsociety.org/page/classes"
+          "https://www.thebuddhistsociety.org/"
         ]
       }
     },
@@ -10769,8 +10787,8 @@
       "category": "Nature and outdoors",
       "description": "Grow flowers, fruit and vegetables with a friendly community gardening group.",
       "who": "Adults interested in local gardening and meeting neighbours.",
-      "access": "Contact HCGA through the page to arrange joining the group.",
-      "check": "Confirm the next session, any cost, access arrangements and what to bring.",
+      "access": "Email volunteering@hcga.org.uk or complete the volunteer form on the provider’s page to join.",
+      "check": "The volunteer gardening session runs every Wednesday, 2–4pm, at Watson Gardens, Maida Hill. Confirm access arrangements and what to bring before attending.",
       "url": "https://hcga.org.uk/wech/",
       "phone": "",
       "picture": "community",
@@ -10780,20 +10798,23 @@
         "volunteering",
         "food growing"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-20",
+      "nextReview": "2027-01-17",
       "sourceUrl": "https://hcga.org.uk/wech/",
       "sourceOwner": "Hammersmith Community Gardens Association",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-20",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "access",
+          "check",
+          "url"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "The current HCGA page confirms the Watson Gardens community-gardening offer and publishes a Wednesday 2–4pm volunteer session plus a direct email or form for joining.",
         "evidenceUrls": [
           "https://hcga.org.uk/wech/"
         ]
@@ -26551,22 +26572,23 @@
       "audiences": [
         "neurodivergent"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-20",
+      "nextReview": "2027-01-17",
       "sourceUrl": "https://www.adhdadult.uk/",
       "sourceOwner": "ADHDadultUK",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-20",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
           "who",
           "access",
+          "check",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "Current indexed provider content confirms ADHDadultUK as an adult ADHD charity and peer-support group with a Discord community forum for meeting other adults with ADHD.",
         "evidenceUrls": [
           "https://www.adhdadult.uk/"
         ]
@@ -34870,8 +34892,8 @@
         "low cost",
         "online"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-20",
+      "nextReview": "2027-01-17",
       "sourceUrl": "https://marylebonepsychodynamic.org/training-clinic/",
       "sourceOwner": "Marylebone Psychodynamic",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -34880,13 +34902,18 @@
         "talking-therapies"
       ],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-20",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "check",
+          "phone",
+          "url"
         ],
-        "notes": "The provider or official directory described the service in indexed information. Contact the provider about current details.",
+        "notes": "Current indexed provider content confirms the low-cost training clinic, supervised trainee therapists, self-referrals, telephone triage, weekly one-year therapy, online options and income-related fees.",
         "evidenceUrls": [
           "https://marylebonepsychodynamic.org/training-clinic/"
         ]
