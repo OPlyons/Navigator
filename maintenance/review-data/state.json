@@ -5888,15 +5888,15 @@
       "name": "Canons Park parkrun",
       "area": "harrow",
       "fingerprint": "cb6e9acb38098b9ec6a7e3e2f7e5de9a44da5ddc4a6ba655197b4c8dd7416dbf",
-      "lastAttempt": "2026-12-19",
+      "lastAttempt": "2026-12-20",
       "lastRegularAttempt": "2026-12-19",
       "lastSourceRead": null,
       "lastOutcome": "unable_to_verify",
-      "lastSummary": "The official event page was not readable in this check, and the limited indexed search did not provide enough current official detail to verify the listing.",
+      "lastSummary": "The official parkrun event page remained unreadable. The current Harrow council page confirms Canons Park and its access points, but does not confirm the named parkrun event, schedule, registration route or free-cost note.",
       "checkedFields": [],
-      "consecutiveFailures": 1,
-      "retryCount": 0,
-      "nextRetry": "2026-12-20"
+      "consecutiveFailures": 2,
+      "retryCount": 1,
+      "nextRetry": "2026-12-23"
     },
     "harrow-community-connex": {
       "name": "Community ConneX",
@@ -6587,6 +6587,167 @@
       "consecutiveFailures": 0,
       "retryCount": 0,
       "nextRetry": null
+    },
+    "kensington-chelsea-space-hub": {
+      "name": "The SPACE — North Kensington community hub",
+      "area": "kensington-chelsea",
+      "fingerprint": "2e881e21f8468848709e61dafeb04db97e42d6739ee9af482fc92e24b07f41a0",
+      "lastAttempt": "2026-12-20",
+      "lastRegularAttempt": "2026-12-20",
+      "lastSourceRead": "2026-12-20",
+      "lastOutcome": "changes_found",
+      "lastSummary": "The current provider website confirms The SPACE as an active community-led hub with services at 214 Freston Road and the published phone number. The existing council destination now describes the permanently closed Curve centre and no longer provides the current SPACE route, so the public destination should point to the provider homepage.",
+      "checkedFields": [
+        "name",
+        "description",
+        "access",
+        "phone",
+        "url"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "kensington-chelsea-talking-therapies": {
+      "name": "Community Living Well — NHS Talking Therapies",
+      "area": "kensington-chelsea",
+      "fingerprint": "a648bf029d88229d52a6d7af036253b90d3324eca0be724704d439d96e24aeb8",
+      "lastAttempt": "2026-12-20",
+      "lastRegularAttempt": "2026-12-20",
+      "lastSourceRead": "2026-12-20",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "The current Community Living Well page confirms the free NHS Talking Therapies offer, age and GP-registration eligibility, self-referral and GP/professional routes, the published phone number and the initial assessment process.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "kensington-chelsea-volunteer-centre": {
+      "name": "Volunteer Centre Kensington & Chelsea",
+      "area": "kensington-chelsea",
+      "fingerprint": "5d1325ea1d9595e3dd3a3bded89359d867f49f11693d1ec942cdf125274c18b2",
+      "lastAttempt": "2026-12-20",
+      "lastRegularAttempt": "2026-12-20",
+      "lastSourceRead": "2026-12-20",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "The current Volunteer Centre page confirms volunteering support in Kensington and Chelsea, live opportunity browsing, volunteer registration, appointment booking and the published phone number.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "phone",
+        "url"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "kensington-chelsea-young-adult-navigator": {
+      "name": "Young Adult Community Navigators",
+      "area": "kensington-chelsea",
+      "fingerprint": "9423da263150eeed079162c148edf38ea0c947ca25ae3987b648629d26d4e00d",
+      "lastAttempt": "2026-12-20",
+      "lastRegularAttempt": "2026-12-20",
+      "lastSourceRead": "2026-12-20",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "The current Community Living Well page confirms tailored emotional and practical support, the 16–25 and K&C GP eligibility, self-referral, GP and professional referral routes, and the listed areas of support.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "url"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "milton-keynes-broughton-cycling": {
+      "name": "Broughton Cycling Group",
+      "area": "milton-keynes",
+      "fingerprint": "ff2bff1ea03fc08b284b3f8106d1cec53bb3d99ea2fcd9a6e15ba781d6e927b2",
+      "lastAttempt": "2026-12-20",
+      "lastRegularAttempt": "2026-12-20",
+      "lastSourceRead": "2026-12-20",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "The current council cycling page confirms Broughton Cycling Group as a free inclusive local group with shorter and longer rides and welcomes beginners and families. The linked group website loaded but did not expose readable ride details, so access arrangements were not rechecked.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "check",
+        "url"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "milton-keynes-discovered-0a9db21de312": {
+      "name": "Newcomers MK — community connection",
+      "area": "milton-keynes",
+      "fingerprint": "597d0521ac79db01fca12d4295ad3b62be41007d10190b50be5c08caaafdbe7f",
+      "lastAttempt": "2026-12-20",
+      "lastRegularAttempt": "2026-12-20",
+      "lastSourceRead": "2026-12-20",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "The current Newcomers MK provider page confirms its Milton Keynes community-connection purpose, support for newcomers, events, online community, buddy route and the published organisational email.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "url",
+        "coverage"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "milton-keynes-libraries": {
+      "name": "Milton Keynes Libraries",
+      "area": "milton-keynes",
+      "fingerprint": "f0e355c66b16c0a3611a42147f0b1eed995e9f1d0880200c3f48845bb6cf6b48",
+      "lastAttempt": "2026-12-20",
+      "lastRegularAttempt": "2026-12-20",
+      "lastSourceRead": "2026-12-20",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "The current council page confirms Milton Keynes Libraries, branch and joining routes, books and digital resources, study and IT services, events, opening-hours and charges information, and the published phone number.",
+      "checkedFields": [
+        "name",
+        "description",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "milton-keynes-linford-wood-parkrun": {
+      "name": "Linford Wood parkrun",
+      "area": "milton-keynes",
+      "fingerprint": "c19c26c330b92181d857511853eef319ec1c48323939cf2813f36c7f3b481f15",
+      "lastAttempt": "2026-12-20",
+      "lastRegularAttempt": "2026-12-20",
+      "lastSourceRead": null,
+      "lastOutcome": "unable_to_verify",
+      "lastSummary": "The official parkrun destination could not be read. The Parks Trust currently identifies Linford Wood parkrun and its location, but does not provide enough detail to verify the public description, eligibility, joining route or free-cost note.",
+      "checkedFields": [
+        "name"
+      ],
+      "consecutiveFailures": 1,
+      "retryCount": 0,
+      "nextRetry": "2026-12-21"
     }
   },
   "days": {
@@ -7115,10 +7276,19 @@
         "kensington-chelsea-holland-park-volunteers",
         "kensington-chelsea-housing-employment",
         "kensington-chelsea-kitchen-gardens",
-        "kensington-chelsea-libraries"
+        "kensington-chelsea-libraries",
+        "kensington-chelsea-space-hub",
+        "kensington-chelsea-talking-therapies",
+        "kensington-chelsea-volunteer-centre",
+        "kensington-chelsea-young-adult-navigator",
+        "milton-keynes-broughton-cycling",
+        "milton-keynes-discovered-0a9db21de312",
+        "milton-keynes-libraries",
+        "milton-keynes-linford-wood-parkrun"
       ],
       "retry": [
-        "ealing-discovered-67b573fba6fa"
+        "ealing-discovered-67b573fba6fa",
+        "harrow-canons-park-parkrun"
       ]
     }
   },
@@ -12466,14 +12636,14 @@
       "resourceId": "harrow-canons-park-parkrun",
       "name": "Canons Park parkrun",
       "area": "harrow",
-      "reason": "The current official page was inaccessible and no readable authoritative page within the source limit confirmed the named event details. No closure is inferred.",
+      "reason": "No readable current provider or authoritative-network page confirmed enough fields for the named parkrun event.",
       "sourceUrl": "https://www.parkrun.org.uk/canonspark/",
       "priority": "normal",
       "key": "07bd091bc9dd0deae92665a1c797ce8b63e710084f98ba618b28de57bc85d976",
       "status": "open",
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-19",
-      "occurrences": 1
+      "lastSeen": "2026-12-20",
+      "occurrences": 2
     },
     {
       "kind": "verification",
@@ -12592,6 +12762,39 @@
       "evidence": "The council states that each garden has a waiting list, some social-housing gardens are restricted to estate residents, other gardens accept all borough residents, and plots plus gardening support are free.",
       "priority": "normal",
       "key": "33eb13f0b01ed0220409b5355198c939afc4c0c4f602ae8ad9419162d7baa9a0",
+      "status": "applied",
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-20",
+      "occurrences": 1,
+      "closedOn": "2026-12-20"
+    },
+    {
+      "kind": "change",
+      "resourceId": "kensington-chelsea-space-hub",
+      "name": "The SPACE — North Kensington community hub",
+      "area": "kensington-chelsea",
+      "field": "url",
+      "currentValue": "https://www.rbkc.gov.uk/grenfell-response-and-recovery/progress-grenfell-recovery/grenfell-recovery-strategy/curve-legacy",
+      "proposedValue": "https://www.214space.org/",
+      "reason": "The current council URL is a Curve-closure page and no longer routes people to The SPACE. The active provider homepage is the appropriate current public destination.",
+      "sourceUrl": "https://www.214space.org/",
+      "evidence": "The provider homepage is active and identifies The SPACE with current service navigation and an organisational contact route.",
+      "priority": "normal",
+      "key": "af0b3aa50a37ab85d52219952e918d537443e3276335f6dde6c2c8dd314c4354",
+      "status": "open",
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-20",
+      "occurrences": 1
+    },
+    {
+      "kind": "verification",
+      "resourceId": "milton-keynes-linford-wood-parkrun",
+      "name": "Linford Wood parkrun",
+      "area": "milton-keynes",
+      "reason": "The provider event page was unreadable and the current authoritative-network page did not cover enough listing fields for a successful check.",
+      "sourceUrl": "https://www.parkrun.org.uk/linfordwood/",
+      "priority": "normal",
+      "key": "cc8353e57b337aa42df53a728edf0be27df76c84bc6666f460080372dab247ae",
       "status": "open",
       "firstSeen": "2026-12-20",
       "lastSeen": "2026-12-20",

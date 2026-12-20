@@ -18,17 +18,17 @@
   "openChanges": [
     {
       "kind": "change",
-      "resourceId": "kensington-chelsea-kitchen-gardens",
-      "name": "Kensington and Chelsea — community kitchen gardens",
+      "resourceId": "kensington-chelsea-space-hub",
+      "name": "The SPACE — North Kensington community hub",
       "area": "kensington-chelsea",
-      "field": "check",
-      "currentValue": "Plots may have a waiting list or be restricted to an estate. Ask about eligibility, charges and workshops.",
-      "proposedValue": "Each garden has a waiting list. Some estate gardens are reserved for residents of that estate; other plots are open to all borough residents. Plots, gardening support, advice and training are free.",
-      "reason": "The current council page explicitly confirms a waiting list for every garden, the estate restriction and that plots and gardening support are free.",
-      "sourceUrl": "https://www.rbkc.gov.uk/environment/ecology-biodiversity-and-nature-conservation/community-gardens",
-      "evidence": "The council states that each garden has a waiting list, some social-housing gardens are restricted to estate residents, other gardens accept all borough residents, and plots plus gardening support are free.",
+      "field": "url",
+      "currentValue": "https://www.rbkc.gov.uk/grenfell-response-and-recovery/progress-grenfell-recovery/grenfell-recovery-strategy/curve-legacy",
+      "proposedValue": "https://www.214space.org/",
+      "reason": "The current council URL is a Curve-closure page and no longer routes people to The SPACE. The active provider homepage is the appropriate current public destination.",
+      "sourceUrl": "https://www.214space.org/",
+      "evidence": "The provider homepage is active and identifies The SPACE with current service navigation and an organisational contact route.",
       "priority": "normal",
-      "key": "33eb13f0b01ed0220409b5355198c939afc4c0c4f602ae8ad9419162d7baa9a0",
+      "key": "af0b3aa50a37ab85d52219952e918d537443e3276335f6dde6c2c8dd314c4354",
       "status": "open",
       "firstSeen": "2026-12-20",
       "lastSeen": "2026-12-20",
@@ -69,14 +69,14 @@
       "resourceId": "harrow-canons-park-parkrun",
       "name": "Canons Park parkrun",
       "area": "harrow",
-      "reason": "The current official page was inaccessible and no readable authoritative page within the source limit confirmed the named event details. No closure is inferred.",
+      "reason": "No readable current provider or authoritative-network page confirmed enough fields for the named parkrun event.",
       "sourceUrl": "https://www.parkrun.org.uk/canonspark/",
       "priority": "normal",
       "key": "07bd091bc9dd0deae92665a1c797ce8b63e710084f98ba618b28de57bc85d976",
       "status": "open",
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-19",
-      "occurrences": 1
+      "lastSeen": "2026-12-20",
+      "occurrences": 2
     },
     {
       "kind": "verification",
@@ -104,6 +104,20 @@
       "status": "open",
       "firstSeen": "2026-12-19",
       "lastSeen": "2026-12-19",
+      "occurrences": 1
+    },
+    {
+      "kind": "verification",
+      "resourceId": "milton-keynes-linford-wood-parkrun",
+      "name": "Linford Wood parkrun",
+      "area": "milton-keynes",
+      "reason": "The provider event page was unreadable and the current authoritative-network page did not cover enough listing fields for a successful check.",
+      "sourceUrl": "https://www.parkrun.org.uk/linfordwood/",
+      "priority": "normal",
+      "key": "cc8353e57b337aa42df53a728edf0be27df76c84bc6666f460080372dab247ae",
+      "status": "open",
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-20",
       "occurrences": 1
     }
   ],
@@ -4469,6 +4483,25 @@
       "lastSeen": "2026-12-19",
       "occurrences": 1,
       "closedOn": "2026-12-20"
+    },
+    {
+      "kind": "change",
+      "resourceId": "kensington-chelsea-kitchen-gardens",
+      "name": "Kensington and Chelsea — community kitchen gardens",
+      "area": "kensington-chelsea",
+      "field": "check",
+      "currentValue": "Plots may have a waiting list or be restricted to an estate. Ask about eligibility, charges and workshops.",
+      "proposedValue": "Each garden has a waiting list. Some estate gardens are reserved for residents of that estate; other plots are open to all borough residents. Plots, gardening support, advice and training are free.",
+      "reason": "The current council page explicitly confirms a waiting list for every garden, the estate restriction and that plots and gardening support are free.",
+      "sourceUrl": "https://www.rbkc.gov.uk/environment/ecology-biodiversity-and-nature-conservation/community-gardens",
+      "evidence": "The council states that each garden has a waiting list, some social-housing gardens are restricted to estate residents, other gardens accept all borough residents, and plots plus gardening support are free.",
+      "priority": "normal",
+      "key": "33eb13f0b01ed0220409b5355198c939afc4c0c4f602ae8ad9419162d7baa9a0",
+      "status": "applied",
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-20",
+      "occurrences": 1,
+      "closedOn": "2026-12-20"
     }
   ],
   "runsInLast7Days": [
@@ -4509,8 +4542,8 @@
     },
     {
       "day": "2026-12-20",
-      "regular": 8,
-      "retries": 1
+      "regular": 16,
+      "retries": 2
     }
   ]
 }

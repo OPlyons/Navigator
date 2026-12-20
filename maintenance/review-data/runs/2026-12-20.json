@@ -235,6 +235,250 @@
       "findings": [],
       "kind": "retry",
       "fingerprint": "853032a91add17b8bfbe74fa85d168a08936d1ad51a6ce5b4f4a57bc8fa2cdfb"
+    },
+    {
+      "id": "kensington-chelsea-space-hub",
+      "status": "changes_found",
+      "summary": "The current provider website confirms The SPACE as an active community-led hub with services at 214 Freston Road and the published phone number. The existing council destination now describes the permanently closed Curve centre and no longer provides the current SPACE route, so the public destination should point to the provider homepage.",
+      "checkedFields": [
+        "name",
+        "description",
+        "access",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.rbkc.gov.uk/grenfell-response-and-recovery/progress-grenfell-recovery/grenfell-recovery-strategy/curve-legacy",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "The current council page is about the permanently closed Curve centre and does not provide the current SPACE service destination."
+        },
+        {
+          "url": "https://www.214space.org/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The current provider homepage identifies The SPACE, links its service areas and provides its organisational contact route."
+        },
+        {
+          "url": "https://www.214space.org/copy-of-available-services",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The provider services page confirms current services at 214 Freston Road and the published phone number."
+        }
+      ],
+      "findings": [
+        {
+          "field": "url",
+          "currentValue": "https://www.rbkc.gov.uk/grenfell-response-and-recovery/progress-grenfell-recovery/grenfell-recovery-strategy/curve-legacy",
+          "proposedValue": "https://www.214space.org/",
+          "reason": "The current council URL is a Curve-closure page and no longer routes people to The SPACE. The active provider homepage is the appropriate current public destination.",
+          "sourceUrl": "https://www.214space.org/",
+          "evidence": "The provider homepage is active and identifies The SPACE with current service navigation and an organisational contact route.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "2e881e21f8468848709e61dafeb04db97e42d6739ee9af482fc92e24b07f41a0"
+    },
+    {
+      "id": "kensington-chelsea-talking-therapies",
+      "status": "no_change_found",
+      "summary": "The current Community Living Well page confirms the free NHS Talking Therapies offer, age and GP-registration eligibility, self-referral and GP/professional routes, the published phone number and the initial assessment process.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://communitylivingwell.co.uk/how-we-can-help-mental-health/psychological-therapies-kensington-chelsea-westminster/",
+          "ownerType": "nhs",
+          "retrieval": "page",
+          "note": "The current service page provides the named offer, eligibility, access routes, phone number and assessment information."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "a648bf029d88229d52a6d7af036253b90d3324eca0be724704d439d96e24aeb8"
+    },
+    {
+      "id": "kensington-chelsea-volunteer-centre",
+      "status": "no_change_found",
+      "summary": "The current Volunteer Centre page confirms volunteering support in Kensington and Chelsea, live opportunity browsing, volunteer registration, appointment booking and the published phone number.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.voluntarywork.org.uk/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The provider page confirms the local volunteering service, opportunity and appointment routes, and current phone number."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "5d1325ea1d9595e3dd3a3bded89359d867f49f11693d1ec942cdf125274c18b2"
+    },
+    {
+      "id": "kensington-chelsea-young-adult-navigator",
+      "status": "no_change_found",
+      "summary": "The current Community Living Well page confirms tailored emotional and practical support, the 16–25 and K&C GP eligibility, self-referral, GP and professional referral routes, and the listed areas of support.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://communitylivingwell.co.uk/how-we-can-help-mental-health/young-adult-navigators/",
+          "ownerType": "nhs",
+          "retrieval": "page",
+          "note": "The current service page confirms the named offer, eligibility, support scope and referral routes."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "9423da263150eeed079162c148edf38ea0c947ca25ae3987b648629d26d4e00d"
+    },
+    {
+      "id": "milton-keynes-broughton-cycling",
+      "status": "no_change_found",
+      "summary": "The current council cycling page confirms Broughton Cycling Group as a free inclusive local group with shorter and longer rides and welcomes beginners and families. The linked group website loaded but did not expose readable ride details, so access arrangements were not rechecked.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "check",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://getaroundmk.org.uk/cycling/groups-and-rides",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "The council page confirms the group name, free status, inclusive purpose, ride lengths and beginner/family audience, and links to the group website."
+        },
+        {
+          "url": "https://www.bcgmk.com/",
+          "ownerType": "provider",
+          "retrieval": "link_only",
+          "note": "The linked provider destination loaded, but the readable extraction did not expose current ride or joining information."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "ff2bff1ea03fc08b284b3f8106d1cec53bb3d99ea2fcd9a6e15ba781d6e927b2"
+    },
+    {
+      "id": "milton-keynes-discovered-0a9db21de312",
+      "status": "no_change_found",
+      "summary": "The current Newcomers MK provider page confirms its Milton Keynes community-connection purpose, support for newcomers, events, online community, buddy route and the published organisational email.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://www.newcomersmk.org.uk/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The provider page confirms the named Milton Keynes offer, newcomer audience, community activities, online joining route and organisational email."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "597d0521ac79db01fca12d4295ad3b62be41007d10190b50be5c08caaafdbe7f"
+    },
+    {
+      "id": "milton-keynes-libraries",
+      "status": "no_change_found",
+      "summary": "The current council page confirms Milton Keynes Libraries, branch and joining routes, books and digital resources, study and IT services, events, opening-hours and charges information, and the published phone number.",
+      "checkedFields": [
+        "name",
+        "description",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.milton-keynes.gov.uk/libraries",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "The council page confirms library services, branch and joining routes, events, IT and study resources, enquiries and the phone number."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "f0e355c66b16c0a3611a42147f0b1eed995e9f1d0880200c3f48845bb6cf6b48"
+    },
+    {
+      "id": "milton-keynes-linford-wood-parkrun",
+      "status": "unable_to_verify",
+      "summary": "The official parkrun destination could not be read. The Parks Trust currently identifies Linford Wood parkrun and its location, but does not provide enough detail to verify the public description, eligibility, joining route or free-cost note.",
+      "checkedFields": [
+        "name"
+      ],
+      "sources": [
+        {
+          "url": "https://www.parkrun.org.uk/linfordwood/",
+          "ownerType": "provider",
+          "retrieval": "failed",
+          "note": "The official event page was not readable through the current research provider."
+        },
+        {
+          "url": "https://www.theparkstrust.com/activities/running-clubs-events/",
+          "ownerType": "official_network",
+          "retrieval": "page",
+          "note": "The current Parks Trust page confirms the named Linford Wood parkrun and its location, but not enough of the listing fields for a successful source check."
+        }
+      ],
+      "findings": [],
+      "failureReason": "The provider event page was unreadable and the current authoritative-network page did not cover enough listing fields for a successful check.",
+      "kind": "regular",
+      "fingerprint": "c19c26c330b92181d857511853eef319ec1c48323939cf2813f36c7f3b481f15"
+    },
+    {
+      "id": "harrow-canons-park-parkrun",
+      "status": "unable_to_verify",
+      "summary": "The official parkrun event page remained unreadable. The current Harrow council page confirms Canons Park and its access points, but does not confirm the named parkrun event, schedule, registration route or free-cost note.",
+      "checkedFields": [],
+      "sources": [
+        {
+          "url": "https://www.parkrun.org.uk/canonspark/",
+          "ownerType": "provider",
+          "retrieval": "failed",
+          "note": "The official event page was not readable through the current research provider."
+        },
+        {
+          "url": "https://www.harrow.gov.uk/environment-parks/canons-park",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "The council page confirms the park and access points, but not the parkrun offer or its joining details."
+        }
+      ],
+      "findings": [],
+      "failureReason": "No readable current provider or authoritative-network page confirmed enough fields for the named parkrun event.",
+      "kind": "retry",
+      "fingerprint": "cb6e9acb38098b9ec6a7e3e2f7e5de9a44da5ddc4a6ba655197b4c8dd7416dbf"
     }
   ]
 }
