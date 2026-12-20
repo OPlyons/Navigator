@@ -424,13 +424,13 @@
   },
   {
     "org": "Hounslow Council",
-    "url": "https://hounslowconnect.com/events/rhymetime-at-chiswick-community-hub-and-library-11",
-    "checked": "2026-12-18",
+    "url": "https://hounslowconnect.com/services/rhymetime-at-chiswick-community-hub-and-library-1",
+    "checked": "2026-12-20",
     "events": [
       {
         "id": "hounslow-chiswick-rhymes",
         "name": "Rhymetime",
-        "venue": "Chiswick Community Hub and Library, Duke’s Avenue, Chiswick W4 2AB",
+        "venue": "Chiswick Community Hub and Library, 1 Duke’s Avenue, Chiswick W4 2AB",
         "contact": "020 8583 5551",
         "start": "11:00",
         "end": "11:30",
@@ -441,7 +441,13 @@
             5
           ],
           "from": "2027-01-04",
-          "until": "2027-02-12"
+          "until": "2027-02-12",
+          "terms": [
+            [
+              "2027-01-04",
+              "2027-02-12"
+            ]
+          ]
         },
         "price": 0,
         "who": "Children aged 0–5 with a grown-up.",
@@ -449,9 +455,11 @@
           "children",
           "family"
         ],
-        "booking": "drop",
+        "booking": "book",
         "notes": "Term time only. Check the January restart with the library.",
-        "resourceId": "hounslow-community-hubs"
+        "resourceId": "hounslow-community-hubs",
+        "join": "Call Chiswick Library to book a place. Spaces are limited.",
+        "access": "No on-site parking. There are metered bays on the street."
       }
     ]
   },
@@ -1360,9 +1368,10 @@
           "lgbtq"
         ],
         "booking": "book",
-        "join": "Reserve a ticket through Eventbrite.",
+        "join": "Book on Eventbrite by 1pm on 4 February.",
         "contact": "Equalities@hounslow.gov.uk",
-        "access": "Email the council in advance to discuss access needs."
+        "access": "Email the council in advance to discuss access needs.",
+        "deadline": "2027-02-04T13:00:00Z"
       }
     ]
   },
@@ -1787,6 +1796,63 @@
         "tags": [
           "beginner"
         ]
+      }
+    ]
+  },
+  {
+    "org": "Hounslow Council",
+    "url": "https://hounslowconnect.com/services/book-club-at-chiswick-community-hub-and-library",
+    "checked": "2026-12-20",
+    "events": [
+      {
+        "id": "hounslow-chiswick-reading",
+        "name": "Chiswick Library reading group",
+        "category": "books",
+        "venue": "Chiswick Community Hub and Library, 1 Duke’s Avenue, Chiswick W4 2AB",
+        "description": "Meet other readers to talk about books on the second Thursday of the month.",
+        "start": "14:00",
+        "end": "15:30",
+        "rule": {
+          "days": [
+            4
+          ],
+          "nth": 2
+        },
+        "who": "Adults aged 18 and over.",
+        "tags": [
+          "adults"
+        ],
+        "join": "Call the library to ask how to join and what the group is reading.",
+        "resourceId": "hounslow-community-hubs",
+        "price": 0,
+        "contact": "020 8583 5551"
+      }
+    ]
+  },
+  {
+    "org": "Chiswick Community Hub & Library",
+    "url": "https://hounslowconnect.com/services/colouring-at-chiswick-community-hub-and-library",
+    "checked": "2026-12-20",
+    "events": [
+      {
+        "id": "hounslow-chiswick-colouring",
+        "name": "Saturday colouring and puzzles in Chiswick",
+        "category": "art",
+        "venue": "Chiswick Community Hub and Library, 1 Duke’s Avenue, Chiswick W4 2AB",
+        "description": "Spend a Saturday afternoon colouring, doing dot-to-dots or trying word searches and crosswords.",
+        "start": "12:30",
+        "end": "16:00",
+        "rule": {
+          "days": [
+            6
+          ]
+        },
+        "who": "Everyone is welcome.",
+        "booking": "drop",
+        "join": "Drop in at the library. No registration needed.",
+        "resourceId": "hounslow-community-hubs",
+        "price": 0,
+        "contact": "020 8583 5551"
       }
     ]
   }

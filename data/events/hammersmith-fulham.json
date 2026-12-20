@@ -438,7 +438,7 @@
   {
     "org": "FoodCycle",
     "url": "https://foodcycle.org.uk/location/foodcycle-fulham-court/",
-    "checked": "2026-12-18",
+    "checked": "2026-12-20",
     "events": [
       {
         "id": "hammersmith-fulham-foodcycle",
@@ -463,6 +463,9 @@
           "family",
           "together",
           "no-referral"
+        ],
+        "dates": [
+          "2027-01-04"
         ]
       }
     ]
@@ -1462,7 +1465,7 @@
   },
   {
     "org": "Social Chess @ Hammersmith",
-    "url": "https://www.meetup.com/social-chess-hammersmith/events/317157543/",
+    "url": "https://www.meetup.com/social-chess-hammersmith/",
     "checked": "2026-12-18",
     "events": [
       {
@@ -1473,7 +1476,9 @@
           "2026-12-19",
           "2027-01-02",
           "2027-01-09",
-          "2027-01-16"
+          "2027-01-16",
+          "2027-01-23",
+          "2027-01-30"
         ],
         "start": "11:00",
         "venue": "245 Hammersmith Road, London W6 8PW",
@@ -1485,15 +1490,24 @@
         "join": "Reserve a place using Attend on Meetup. Check any costs and the finish time with the host. The description says 2pm and the calendar says 3pm.",
         "changes": {
           "2027-01-02": {
-            "link": "https://www.meetup.com/social-chess-hammersmith/events/317157547/"
+            "link": "https://www.meetup.com/social-chess-hammersmith/",
+            "notes": "The 2 January booking page has gone and the next listing is 9 January. Do not travel on 2 January without confirmation from the host.",
+            "join": "Check with the host first. The 2 January session is no longer listed."
           },
           "2027-01-09": {
             "link": "https://www.meetup.com/social-chess-hammersmith/events/317157548/"
           },
           "2027-01-16": {
-            "link": "https://www.meetup.com/social-chess-hammersmith/events/zxfwntykccbvb/"
+            "link": "https://www.meetup.com/social-chess-hammersmith/events/317157549/"
+          },
+          "2027-01-23": {
+            "link": "https://www.meetup.com/social-chess-hammersmith/events/317157552/"
+          },
+          "2027-01-30": {
+            "link": "https://www.meetup.com/social-chess-hammersmith/events/317157555/"
           }
-        }
+        },
+        "status": "check"
       }
     ]
   },

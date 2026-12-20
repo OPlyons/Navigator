@@ -1147,7 +1147,7 @@
   {
     "org": "FoodCycle",
     "url": "https://foodcycle.org.uk/location/foodcycle-marylebone/",
-    "checked": "2026-12-18",
+    "checked": "2026-12-20",
     "events": [
       {
         "id": "westminster-foodcycle-marylebone",
@@ -1169,7 +1169,12 @@
         "access": "FoodCycle lists a level venue. Accessible toilet available. No designated disabled parking.",
         "tags": [
           "family"
-        ]
+        ],
+        "dates": [
+          "2026-12-23",
+          "2026-12-30"
+        ],
+        "link": "https://foodcycle.org.uk/community-meals-during-the-festive-period/"
       }
     ]
   },
@@ -1191,11 +1196,12 @@
         "venue": "Westminster Underground station booking hall, London SW1A 2DG",
         "contact": "ghlevents@cityoflondon.gov.uk",
         "booking": "book",
-        "join": "Book a ticket through Guildhall Library’s Eventbrite page.",
+        "join": "Book on Eventbrite by 2pm on 12 February.",
         "price": 10,
         "link": "https://www.eventbrite.co.uk/e/walk-westminster-women-tickets-2005784676963",
         "cost": "£10 plus a booking fee.",
-        "url": "https://newsite.cityoflondon.gov.uk/assets/Things-to-do/guildhall-library-events-exhibitions-january-april-2027.pdf"
+        "url": "https://newsite.cityoflondon.gov.uk/assets/Things-to-do/guildhall-library-events-exhibitions-january-april-2027.pdf",
+        "deadline": "2027-02-12T14:00:00Z"
       }
     ]
   },
@@ -2125,7 +2131,11 @@
         "description": "Walk past Buckingham Palace and along the South Bank, crossing Tower Bridge to finish at St Katharine Docks.",
         "price": 7,
         "cost": "Pay by cash or contactless. The optional jazz event afterwards needs a separate ticket.",
-        "join": "Check Meetup for arrangements before meeting the group at Green Park station."
+        "join": "Check Meetup for arrangements before meeting the group at Green Park station.",
+        "cancelled": [
+          "2026-12-20"
+        ],
+        "status": "cancelled"
       }
     ]
   },
@@ -2276,7 +2286,11 @@
         "price": 0,
         "join": "Look for the host’s description on Meetup an hour beforehand.",
         "notes": "The organiser takes photos and videos. Speak to the host if you would prefer to stay out of them.",
-        "cost": "Free discussion. Allow for café purchases."
+        "cost": "Free discussion. Allow for café purchases.",
+        "cancelled": [
+          "2026-12-20"
+        ],
+        "status": "cancelled"
       }
     ]
   },
