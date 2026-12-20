@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "kind": "source_reviews",
+  "sourceDay": "2026-12-20",
+  "applied": [
+    {
+      "id": "westminster-buddhist-society",
+      "checkedOn": "2026-12-20",
+      "fields": [],
+      "beforeFingerprint": "15878c28dfe5b51067cc24d96e0c9e16d6752521a7ab55af66ab8ad815728ea2",
+      "afterFingerprint": "15878c28dfe5b51067cc24d96e0c9e16d6752521a7ab55af66ab8ad815728ea2"
+    },
+    {
+      "id": "westminster-cen-peer",
+      "checkedOn": "2026-12-20",
+      "fields": [
+        "access"
+      ],
+      "beforeFingerprint": "9776cd310a9b413c00259559ef9dc2181541899935ace50a107c0d885f07cecb",
+      "afterFingerprint": "5bdf821b2eb3d0f2f4bba651904bf53c02506d99111f88f5cac277db650e72ed"
+    },
+    {
+      "id": "westminster-charing-cross-boardgames",
+      "checkedOn": "2026-12-20",
+      "fields": [],
+      "beforeFingerprint": "95d75b04469ac85bbbcfd2729086416d51260c2a7f835c3074b6bd9f902d16e5",
+      "afterFingerprint": "95d75b04469ac85bbbcfd2729086416d51260c2a7f835c3074b6bd9f902d16e5"
+    },
+    {
+      "id": "westminster-clw-peer",
+      "checkedOn": "2026-12-20",
+      "fields": [],
+      "beforeFingerprint": "c5289de7138abb10927daeda30c22ba6442a7a283f4a81bed498f25f82a967dd",
+      "afterFingerprint": "c5289de7138abb10927daeda30c22ba6442a7a283f4a81bed498f25f82a967dd"
+    },
+    {
+      "id": "westminster-inner-space",
+      "checkedOn": "2026-12-20",
+      "fields": [],
+      "beforeFingerprint": "0a2529668a0cbfbb6676df708077e4c389ae3325b9458c20445542619013a1ff",
+      "afterFingerprint": "0a2529668a0cbfbb6676df708077e4c389ae3325b9458c20445542619013a1ff"
+    },
+    {
+      "id": "westminster-marylebone-psychodynamic",
+      "checkedOn": "2026-12-20",
+      "fields": [],
+      "beforeFingerprint": "a68da23880cd83f8df159022cda9fc82e55a9bbba5c01c688634e5d2ec718610",
+      "afterFingerprint": "a68da23880cd83f8df159022cda9fc82e55a9bbba5c01c688634e5d2ec718610"
+    },
+    {
+      "id": "westminster-wech-gardening",
+      "checkedOn": "2026-12-20",
+      "fields": [
+        "access",
+        "check"
+      ],
+      "beforeFingerprint": "b3ac74a41ae8f6317198e69e8d03d1b534ef82fb353db28fc14a212ba4174546",
+      "afterFingerprint": "d0fb7f8d63be0709c53f3f8dc866b1e5b508ea9705f32ba4271f91929de4a9aa"
+    },
+    {
+      "id": "wider-adhdadult-community",
+      "checkedOn": "2026-12-20",
+      "fields": [],
+      "beforeFingerprint": "a2a0f1c18d55abfed85df23d0a0a9cf72af70ca8990cf66d1fab931b35f18ca9",
+      "afterFingerprint": "a2a0f1c18d55abfed85df23d0a0a9cf72af70ca8990cf66d1fab931b35f18ca9"
+    }
+  ],
+  "skipped": []
+}
