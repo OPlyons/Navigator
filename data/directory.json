@@ -2091,21 +2091,22 @@
         "information",
         "signposting"
       ],
-      "lastChecked": "2026-11-26",
-      "nextReview": "2026-12-24",
+      "lastChecked": "2026-12-21",
+      "nextReview": "2027-01-18",
       "sourceUrl": "https://www.advocacyproject.org.uk/service/healthwatch-brent/",
       "sourceOwner": "The Advocacy Project",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-26",
+        "date": "2026-12-21",
         "method": "automated",
         "checkedFields": [
           "name",
-          "url",
-          "description"
+          "description",
+          "who",
+          "url"
         ],
-        "notes": "Replaced a repeatedly unavailable local website with a readable official service information page. Only the named fields were rechecked. Other details retain their earlier evidence; this does not establish current response times or availability.",
+        "notes": "The readable provider page still identifies Healthwatch Brent in Brent and describes its role listening to residents and shaping health and social care. The linked local site was not readable here, so phone, detailed access and current response arrangements were not checked.",
         "evidenceUrls": [
           "https://www.advocacyproject.org.uk/service/healthwatch-brent/"
         ]
@@ -6787,8 +6788,8 @@
         "health",
         "care"
       ],
-      "lastChecked": "2026-11-26",
-      "nextReview": "2026-12-24",
+      "lastChecked": "2026-12-21",
+      "nextReview": "2027-01-18",
       "sourceUrl": "https://www.advocacyproject.org.uk/service/healthwatch-kensington-chelsea/",
       "sourceOwner": "The Advocacy Project",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -6796,14 +6797,14 @@
         "carers"
       ],
       "sourceCheck": {
-        "date": "2026-11-26",
+        "date": "2026-12-21",
         "method": "automated",
         "checkedFields": [
           "name",
-          "url",
-          "description"
+          "description",
+          "url"
         ],
-        "notes": "Replaced a repeatedly unavailable local website with a readable official service information page. Only the named fields were rechecked. Other details retain their earlier evidence; this does not establish current response times or availability.",
+        "notes": "The readable provider page still identifies Healthwatch Kensington & Chelsea and its local role listening to residents about health and social care. The linked local site was not readable here, so detailed access and contact arrangements were not checked.",
         "evidenceUrls": [
           "https://www.advocacyproject.org.uk/service/healthwatch-kensington-chelsea/"
         ]
@@ -14555,9 +14556,9 @@
       "category": "Voice and advocacy",
       "description": "Share your experience of health and social care, or get information about finding support and raising concerns.",
       "who": "People using or looking for health and social care services in Hillingdon, including families and carers.",
-      "access": "Use the official information page for contact details and ways to get involved. The local Healthwatch website was unavailable at this check.",
+      "access": "Use the Healthwatch Hillingdon website to share feedback, find advice or information, get help making a complaint, or find ways to get involved.",
       "check": "Healthwatch gathers experiences and provides information. Check the separate route for a formal complaint or urgent care.",
-      "url": "https://www.cnwl.nhs.uk/patients-and-carers/patient-and-carer-involvement/support-and-involvement-organisations",
+      "url": "https://healthwatchhillingdon.org.uk/",
       "phone": "",
       "picture": "talk",
       "tags": [
@@ -14567,8 +14568,8 @@
         "social care",
         "complaints"
       ],
-      "lastChecked": "2026-11-26",
-      "nextReview": "2026-12-24",
+      "lastChecked": "2026-12-21",
+      "nextReview": "2027-01-18",
       "sourceUrl": "https://www.cnwl.nhs.uk/patients-and-carers/patient-and-carer-involvement/support-and-involvement-organisations",
       "sourceOwner": "CNWL NHS Foundation Trust",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -14576,15 +14577,18 @@
         "carers"
       ],
       "sourceCheck": {
-        "date": "2026-11-26",
+        "date": "2026-12-21",
         "method": "automated",
         "checkedFields": [
           "name",
+          "description",
+          "access",
           "url"
         ],
-        "notes": "Replaced a repeatedly unavailable local website with a readable official service information page. Only the named fields were rechecked. Other details retain their earlier evidence; this does not establish current response times or availability.",
+        "notes": "Healthwatch Hillingdon's own website is readable again and provides current routes for feedback, advice, complaints information and involvement. Replace the older NHS directory route and remove the statement that the local website is unavailable.",
         "evidenceUrls": [
-          "https://www.cnwl.nhs.uk/patients-and-carers/patient-and-carer-involvement/support-and-involvement-organisations"
+          "https://www.cnwl.nhs.uk/patients-and-carers/patient-and-carer-involvement/support-and-involvement-organisations",
+          "https://healthwatchhillingdon.org.uk/"
         ]
       }
     },
@@ -17119,10 +17123,10 @@
       "category": "Voice and advocacy",
       "description": "Share experiences of health and social care, or ask for help finding information about local services.",
       "who": "People using health or social care in Milton Keynes, including families and carers.",
-      "access": "Call 01908 736005 or email info@healthwatchmiltonkeynes.co.uk. The council page provides contact details while the local Healthwatch website is unavailable.",
+      "access": "Call 01908 698800 or email info@healthwatchmiltonkeynes.co.uk. The council page links to the local Healthwatch website and provides current contact details.",
       "check": "Healthwatch listens and signposts; it is not a clinical or emergency service. Ask about help with your particular concern.",
       "url": "https://www.milton-keynes.gov.uk/adult-social-care/adult-social-care-directory/healthwatch-milton-keynes",
-      "phone": "01908 736005",
+      "phone": "01908 698800",
       "picture": "talk",
       "tags": [
         "feedback",
@@ -17131,8 +17135,8 @@
         "signposting",
         "voice"
       ],
-      "lastChecked": "2026-11-26",
-      "nextReview": "2026-12-24",
+      "lastChecked": "2026-12-21",
+      "nextReview": "2027-01-18",
       "sourceUrl": "https://www.milton-keynes.gov.uk/adult-social-care/adult-social-care-directory/healthwatch-milton-keynes",
       "sourceOwner": "Milton Keynes City Council",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -17140,16 +17144,16 @@
         "carers"
       ],
       "sourceCheck": {
-        "date": "2026-11-26",
+        "date": "2026-12-21",
         "method": "automated",
         "checkedFields": [
           "name",
-          "url",
           "description",
+          "access",
           "phone",
-          "access"
+          "url"
         ],
-        "notes": "Replaced a repeatedly unavailable local website with a readable official service information page. Only the named fields were rechecked. Other details retain their earlier evidence; this does not establish current response times or availability.",
+        "notes": "Milton Keynes City Council still describes Healthwatch Milton Keynes as the local health and social-care champion and information route, but now lists 01908 698800 rather than the directory's 01908 736005.",
         "evidenceUrls": [
           "https://www.milton-keynes.gov.uk/adult-social-care/adult-social-care-directory/healthwatch-milton-keynes"
         ]
@@ -25428,8 +25432,8 @@
         "NHS",
         "social care"
       ],
-      "lastChecked": "2026-11-26",
-      "nextReview": "2026-12-24",
+      "lastChecked": "2026-12-21",
+      "nextReview": "2027-01-18",
       "sourceUrl": "https://www.ealing.gov.uk/info/201201/staying_healthy/2302/healthwatch_ealing",
       "sourceOwner": "Ealing Council",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -25437,13 +25441,14 @@
         "carers"
       ],
       "sourceCheck": {
-        "date": "2026-11-26",
+        "date": "2026-12-21",
         "method": "automated",
         "checkedFields": [
           "name",
+          "description",
           "url"
         ],
-        "notes": "Replaced a repeatedly unavailable local website with a readable official service information page. Only the named fields were rechecked. Other details retain their earlier evidence; this does not establish current response times or availability.",
+        "notes": "Ealing Council still identifies Healthwatch Ealing and describes work with residents to influence local health and social care. The linked local site was not readable here, so detailed access and current contact arrangements were not checked.",
         "evidenceUrls": [
           "https://www.ealing.gov.uk/info/201201/staying_healthy/2302/healthwatch_ealing"
         ]
@@ -35246,9 +35251,9 @@
       "directoryId": "milton-keynes",
       "name": "Moon and Stars Yoga - Milton Keynes",
       "category": "Sport and movement",
-      "description": "Group Vinyasa yoga at Cross and Stable Church in Milton Keynes. The provider also advertises occasional sound baths.",
+      "description": "Group Vinyasa yoga in Downs Barn, Milton Keynes. The provider also advertises occasional sound baths.",
       "who": "People interested in local yoga; ask the teacher about age requirements and suitability.",
-      "access": "Use the provider website to enquire or book. It advertises Monday yoga at 7pm at Cross and Stable Church; confirm the next session before travelling.",
+      "access": "Use the provider website to enquire or book. It advertises Monday Vinyasa yoga at 7pm in Downs Barn; confirm the next session before travelling.",
       "check": "Ask about current prices, availability and access needs. The provider says yoga sessions use aromatherapy and candlelight.",
       "url": "https://www.moonandstarsyoga.co.uk/",
       "phone": "",
@@ -35259,8 +35264,8 @@
         "Milton Keynes",
         "Cross and Stable Church"
       ],
-      "lastChecked": "2026-11-26",
-      "nextReview": "2026-12-24",
+      "lastChecked": "2026-12-21",
+      "nextReview": "2027-01-18",
       "sourceUrl": "https://www.moonandstarsyoga.co.uk/",
       "sourceOwner": "Moon and Stars Yoga",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -35270,7 +35275,7 @@
         "wellbeing"
       ],
       "sourceCheck": {
-        "date": "2026-11-26",
+        "date": "2026-12-21",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -35279,7 +35284,7 @@
           "check",
           "url"
         ],
-        "notes": "Readable provider homepage replaces the removed yoga-lessons page and advertises a different venue. Removed unsupported Stony Stratford, restorative/beginner claims and old phone number; age requirements and prices remain questions for the provider.",
+        "notes": "The provider still advertises Monday 7pm Vinyasa yoga with aromatherapy and occasional sound baths, but now gives Downs Barn rather than Cross and Stable Church as the Milton Keynes location.",
         "evidenceUrls": [
           "https://www.moonandstarsyoga.co.uk/"
         ]
@@ -40849,22 +40854,19 @@
         "Local service directories"
       ],
       "audiences": [],
-      "lastChecked": "2026-11-26",
-      "nextReview": "2026-12-24",
+      "lastChecked": "2026-12-21",
+      "nextReview": "2027-01-18",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "sourceCheck": {
-        "date": "2026-11-26",
+        "date": "2026-12-21",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
-          "who",
           "access",
-          "check",
-          "url",
-          "coverage"
+          "url"
         ],
-        "notes": "The directory does not establish that every listing is currently available. Costs, accessibility, eligibility and update dates vary and must be checked on the individual result.",
+        "notes": "Simply Connect Harrow remains a searchable local directory with advice, healthy-living, social-group, activity and volunteering categories and keyword or location search. Individual service availability was not checked.",
         "evidenceUrls": [
           "https://harrow.simplyconnect.uk/"
         ]
@@ -40979,11 +40981,11 @@
         "Voice and advocacy"
       ],
       "audiences": [],
-      "lastChecked": "2026-11-26",
-      "nextReview": "2026-12-24",
+      "lastChecked": "2026-12-21",
+      "nextReview": "2027-01-18",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "sourceCheck": {
-        "date": "2026-11-26",
+        "date": "2026-12-21",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -40994,7 +40996,7 @@
           "url",
           "coverage"
         ],
-        "notes": "Availability depends on advocate capacity. The page does not state waiting times or guarantee that every health or social-care issue will be accepted.",
+        "notes": "The provider still describes free, confidential and independent community advocacy for Kensington and Chelsea residents, dependent on advocate capacity, with public and professional access routes kept separate.",
         "evidenceUrls": [
           "https://www.advocacyproject.org.uk/service/kensington-chelsea-advocacy/"
         ]
