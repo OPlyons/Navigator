@@ -7404,10 +7404,10 @@
       "category": "Urgent help",
       "description": "A calm community space for immediate emotional support when you are distressed.",
       "who": "Adults 18+ in the local catchment.",
-      "access": "CNWL lists walk-in support at 57 Goldney Road, W9 2AR, from 2pm to 10pm daily. Ask your care team or NHS 111 about current access if unsure.",
-      "check": "Hestia previously reported limited support and no phone contact. Its service update could not be reopened on 26 November 2026, so the current restriction is unconfirmed. Check before travelling. CNWL says the service cannot support someone currently under the influence of alcohol or drugs.",
+      "access": "Adults 18+ in the local catchment can attend without an appointment at 57 Goldney Road, W9 2AR, from 2pm to 10pm daily. CNWL also lists telephone and video sessions; speak to the Cove or your care team about the most suitable route.",
+      "check": "The Cove is open access without an appointment from 2pm to 10pm daily. CNWL says it cannot support people who are under the influence of alcohol or drugs or who are outside the CNWL catchment.",
       "url": "https://www.cnwl.nhs.uk/services/coves",
-      "phone": "",
+      "phone": "07827 437081",
       "picture": "phone",
       "tags": [
         "crisis",
@@ -7415,23 +7415,26 @@
         "peer support",
         "drop-in"
       ],
-      "lastChecked": "2026-11-26",
-      "nextReview": "2026-12-24",
+      "lastChecked": "2026-12-21",
+      "nextReview": "2027-01-18",
       "sourceUrl": "https://www.cnwl.nhs.uk/services/coves",
       "sourceOwner": "Hestia and CNWL NHS Foundation Trust",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-26",
+        "date": "2026-12-21",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
           "who",
           "access",
-          "url"
+          "check",
+          "phone",
+          "url",
+          "coverage"
         ],
-        "notes": "CNWL page confirms adults 18+, walk-in hours, location and access exclusions. Hestia permalink now returns 404; the earlier limited-support/no-phone warning is retained as unconfirmed, not removed or described as newly verified.",
+        "notes": "CNWL now states that the Kensington, Chelsea and Westminster Cove is open access: adults 18+ in the catchment can attend without an appointment from 2pm to 10pm daily. It also publishes a direct borough number and confirms telephone and video sessions, so the directory’s retained limited-support/no-phone warning is out of date.",
         "evidenceUrls": [
           "https://www.cnwl.nhs.uk/services/coves"
         ]
@@ -9529,10 +9532,10 @@
       "category": "Urgent help",
       "description": "A calm community space for immediate emotional support when you are distressed.",
       "who": "Adults 18+ in the local catchment.",
-      "access": "CNWL lists walk-in support at 57 Goldney Road, W9 2AR, from 2pm to 10pm daily. Ask your care team or NHS 111 about current access if unsure.",
-      "check": "Hestia previously reported limited support and no phone contact. Its service update could not be reopened on 26 November 2026, so the current restriction is unconfirmed. Check before travelling. CNWL says the service cannot support someone currently under the influence of alcohol or drugs.",
+      "access": "Adults 18+ in the local catchment can attend without an appointment at 57 Goldney Road, W9 2AR, from 2pm to 10pm daily. CNWL also lists telephone and video sessions; speak to the Cove or your care team about the most suitable route.",
+      "check": "The Cove is open access without an appointment from 2pm to 10pm daily. CNWL says it cannot support people who are under the influence of alcohol or drugs or who are outside the CNWL catchment.",
       "url": "https://www.cnwl.nhs.uk/services/coves",
-      "phone": "",
+      "phone": "07827 437081",
       "picture": "phone",
       "tags": [
         "crisis",
@@ -9540,23 +9543,26 @@
         "peer support",
         "drop-in"
       ],
-      "lastChecked": "2026-11-26",
-      "nextReview": "2026-12-24",
+      "lastChecked": "2026-12-21",
+      "nextReview": "2027-01-18",
       "sourceUrl": "https://www.cnwl.nhs.uk/services/coves",
       "sourceOwner": "Hestia and CNWL NHS Foundation Trust",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-26",
+        "date": "2026-12-21",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
           "who",
           "access",
-          "url"
+          "check",
+          "phone",
+          "url",
+          "coverage"
         ],
-        "notes": "CNWL page confirms adults 18+, walk-in hours, location and access exclusions. Hestia permalink now returns 404; the earlier limited-support/no-phone warning is retained as unconfirmed, not removed or described as newly verified.",
+        "notes": "CNWL now states that the Kensington, Chelsea and Westminster Cove is open access: adults 18+ in the catchment can attend without an appointment from 2pm to 10pm daily. It also publishes a direct borough number and confirms telephone and video sessions, so the directory’s retained limited-support/no-phone warning is out of date.",
         "evidenceUrls": [
           "https://www.cnwl.nhs.uk/services/coves"
         ]
@@ -20527,31 +20533,26 @@
         "clubs",
         "Dorking"
       ],
-      "lastChecked": "2026-11-24",
-      "nextReview": "2026-12-22",
+      "lastChecked": "2026-12-21",
+      "nextReview": "2027-01-18",
       "sourceUrl": "https://game-n-play.co.uk/bookings/",
       "sourceOwner": "Game n Play",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-24",
+        "date": "2026-12-21",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description",
-          "who",
           "access",
           "check",
           "phone",
-          "url",
-          "coverage"
+          "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "Game n Play’s current pages still provide a board-game library and table-booking route, recommend booking without requiring it, and direct same-day visitors to the listed telephone number.",
         "evidenceUrls": [
-          "https://game-n-play.co.uk/",
-          "https://game-n-play.co.uk/pay-board-games-at-game-n-play/",
           "https://game-n-play.co.uk/bookings/",
-          "https://game-n-play.co.uk/where-is-game-n-play-find-us/"
+          "https://game-n-play.co.uk/pay-board-games-at-game-n-play/"
         ]
       }
     },
@@ -28564,8 +28565,8 @@
         "older adults",
         "beginner"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-21",
+      "nextReview": "2027-01-18",
       "sourceUrl": "https://www.londonfa.com/play/adult-male/walking-football",
       "sourceOwner": "London FA",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -28573,14 +28574,17 @@
         "older"
       ],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-21",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
-          "url"
+          "who",
+          "access",
+          "url",
+          "coverage"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "London FA’s current page still describes walking football as a slower-paced, inclusive and sociable form of football, usually aimed at over-50s, and lists London sessions while noting that some sessions have age restrictions.",
         "evidenceUrls": [
           "https://www.londonfa.com/play/adult-male/walking-football"
         ]
@@ -31514,8 +31518,8 @@
         "social",
         "community"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-21",
+      "nextReview": "2027-01-18",
       "sourceUrl": "https://www.thewi.org.uk/join-and-support-us/become-a-wi-member",
       "sourceOwner": "National Federation of Women’s Institutes",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -31523,16 +31527,22 @@
         "women"
       ],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-21",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
-          "url"
+          "who",
+          "access",
+          "check",
+          "url",
+          "coverage"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "The WI’s current membership pages continue to offer local and virtual women’s groups, activities, learning and community involvement through the Find a WI route, with paid membership and group-specific visiting arrangements.",
         "evidenceUrls": [
-          "https://www.thewi.org.uk/join-and-support-us/become-a-wi-member"
+          "https://www.thewi.org.uk/join-and-support-us/become-a-wi-member",
+          "https://www.thewi.org.uk/join-and-support-us/become-a-wi-member/subscription-rates",
+          "https://worcestershire.thewi.org.uk/become-a-member"
         ]
       }
     },
@@ -40880,11 +40890,11 @@
         "Safety and abuse support"
       ],
       "audiences": [],
-      "lastChecked": "2026-11-26",
-      "nextReview": "2026-12-24",
+      "lastChecked": "2026-12-21",
+      "nextReview": "2027-01-18",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "sourceCheck": {
-        "date": "2026-11-26",
+        "date": "2026-12-21",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -40895,9 +40905,10 @@
           "url",
           "coverage"
         ],
-        "notes": "The venues do not provide specialist domestic-abuse casework and cannot guarantee transport or another service. Physical accessibility and staff capacity are not described consistently for every location.",
+        "notes": "Harrow Council’s current Safe Havens page continues to describe free local places for anyone who feels scared, threatened, harassed or vulnerable, with a current map and daily opening list and a warning that festive hours may vary.",
         "evidenceUrls": [
-          "https://www.harrow.gov.uk/safehavens"
+          "https://www.harrow.gov.uk/safehavens",
+          "https://www.harrow.gov.uk/libraries/harrow-library-branches"
         ]
       },
       "serviceNotice": {
@@ -40927,11 +40938,11 @@
         "Urgent help"
       ],
       "audiences": [],
-      "lastChecked": "2026-11-26",
-      "nextReview": "2026-12-24",
+      "lastChecked": "2026-12-21",
+      "nextReview": "2027-01-18",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "sourceCheck": {
-        "date": "2026-11-26",
+        "date": "2026-12-21",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -40942,7 +40953,7 @@
           "url",
           "coverage"
         ],
-        "notes": "The page does not publish expected waiting times, accessibility details or whether capacity can affect immediate assessment. It is not suitable where urgent physical treatment is needed.",
+        "notes": "CNWL’s current MHCAS page continues to confirm a 24-hour, seven-day NHS walk-in mental-health crisis assessment service at St Charles Hospital for adults over 18 from the five listed boroughs who do not have an urgent medical need.",
         "evidenceUrls": [
           "https://www.cnwl.nhs.uk/services/mental-health-services/adult-and-older-adult/st-charles-hospital/mental-health-crisis-assessment-service-mhcas"
         ]
