@@ -1,0 +1,36 @@
+/* Keep a non-colour cue on filters without a tick. Leave keyboard outlines intact. */
+#support button[data-area][aria-pressed=true],
+.events :is(#views button,#mine,#small)[aria-pressed=true],
+.tools .choose[data-selected=true] span{
+ text-decoration:underline 2px;
+ text-underline-offset:.12em;
+}
+.tools .views button[aria-pressed=true]{box-shadow:inset 0 -3px currentColor}
+@media(forced-colors:active){
+ .tools .views button[aria-pressed=true]{border-bottom:4px solid Highlight}
+}
+
+/* Reveal the existing selected colour from the centre. Four translucent
+   edges shrink away without covering the text, tick or focus ring. */
+button:enabled:is(
+ #support #borough-map .map-place,#support .other-areas button,
+ #support .activity-choice,#support .audience-choice,
+ .events #quick-filters button,.events .org-tiles button,.events #views button,
+ .events #mine,.events #small,.events #soon,
+ .tools .choose,.tools #saved,.tools .views button
+){
+ transition:none;
+ @media screen and (prefers-reduced-motion:no-preference) and (forced-colors:none){
+  background-image:none,none,none,none;
+  background-size:50% 100%,50% 100%,100% 50%,100% 50%;
+  &:is([aria-pressed=true],[data-selected=true][aria-expanded=false]){
+   --nv-edge-tint:linear-gradient(color-mix(in srgb,currentColor 13%,transparent) 0 0);
+   background-image:var(--nv-edge-tint),var(--nv-edge-tint),var(--nv-edge-tint),var(--nv-edge-tint);
+   background-position:left,right,top,bottom;
+   background-repeat:no-repeat;
+   background-size:0% 100%,0% 100%,100% 0%,100% 0%;
+   /* Run on selection only, not when restoring or rendering saved choices. */
+   html:not(.energy,.low-energy) &:is(:focus,:active,:hover,.choose:has(+ .picker-list button)){transition:background-size 150ms ease-out}
+  }
+ }
+}

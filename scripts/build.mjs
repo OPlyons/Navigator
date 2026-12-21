@@ -92,7 +92,20 @@ template=template.replace(jumps,'').replace('<div class="support-dashboard"',()=
 template=template.replace(/(<style\b[^>]*>)([\s\S]*?)(<\/style>)/g,
  (_match,open,css,close)=>open+'@layer original {\n'+css+'\n}'+close);
 const design=await read('site/community-design.css');
-template=template.replace('</head>',()=>'<style id="community-design">'+design+'</style></head>');
+// The homepage only allows inline styles. Other pages share a single
+// versioned stylesheet, including pages whose CSP forbids inline styles.
+const interactions=(await build({
+ entryPoints:[path.join(root,'site/interactions.css')],bundle:true,write:false,
+ minify:true,target:['chrome105','firefox110','safari16']
+})).outputFiles[0].text;
+const styleName='interactions-'+createHash('sha256').update(interactions).digest('hex').slice(0,16)+'.css';
+await fs.writeFile(path.join(out,'assets',styleName),interactions);
+for await(const page of fs.glob('**/index.html',{cwd:out,exclude:['whats-on/feeds/**','community/privacy/**']})){
+ const file=path.join(out,page);
+ const html=await fs.readFile(file,'utf8');
+ await fs.writeFile(file,html.replace('</head>','<link rel="stylesheet" href="/assets/'+styleName+'"></head>'));
+}
+template=template.replace('</head>',()=>'<style id="community-design">'+design+'</style><style id="interactions">'+interactions+'</style></head>');
 await fs.writeFile(path.join(out,'index.html'),creditPage(template));
 await fs.writeFile(path.join(out,'_routes.json'),JSON.stringify({version:1,include:['/api/*'],exclude:[]}));
 await fs.writeFile(path.join(out,'build-info.json'),JSON.stringify({release,commit,resources:directory.resources.length}));

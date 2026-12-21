@@ -1,0 +1,113 @@
+@import "./disclosures.css";
+@import "./selection-feedback.css";
+
+/* Include older hover transitions and pseudo-elements when a visitor
+   switches modes midway through using a page. Selection still updates. */
+:root:is(.low-energy,.energy){
+ &, & *, & *::before, & *::after{
+  animation:none!important;transition:none!important;scroll-behavior:auto!important
+ }
+}
+@media(prefers-reduced-motion:reduce){
+ *, *::before, *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+
+/* Only confirmed responses get this mark. The receipt and its text remain
+   visible after the short stroke, including when motion is switched off. */
+#resource-suggestion-dialog #resource-suggestion-send.nv-confirmed{
+ opacity:1;background:var(--mint);color:var(--ink);box-shadow:none;cursor:default;margin-bottom:.7rem
+}
+#resource-suggestion-dialog:has(#resource-suggestion-success:not([hidden])){height:fit-content}
+.nv-confirmed::before{
+ content:"";display:inline-block;width:.93em;height:.88em;flex:none;
+ margin-inline-end:.44em;vertical-align:-.06em;background:currentColor;
+ clip-path:polygon(0 53%,15% 38%,38% 62%,85% 8%,100% 22%,39% 93%);
+}
+@media(forced-colors:active){
+ .nv-confirmed::before{forced-color-adjust:none;background:CanvasText}
+}
+@keyframes nv-check{from{transform:scale(.65)}to{transform:scale(1)}}
+
+/* One arrow enters as the previous one leaves the same space. The mask
+   has no text, so link names and line breaks stay stable during the relay. */
+@keyframes nv-relay{from{mask-position:0 0}to{mask-position:1em 0}}
+@media screen and (forced-colors:none){
+ :root{
+  --nv-arrow:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M2.5 10h15m-6-6 6 6-6 6' fill='none' stroke='black' stroke-width='2.3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+ }
+ #support .home-start>*::after,
+ .contact-links :is(.website-link,.activity-link)::after,
+ .navigator-contact :is(.button,.activity-link)::after,
+ .nd-local::after,#start-show::after,.pg-drawer .pg-options button::after,
+ .events :is(#jump-results,#apply)::after,.filelink[target="_blank"]::after,
+ #compose #submit:not(:disabled)::after,
+ .events .links a[target="_blank"]>span[aria-hidden],
+ .help-links a>span[aria-hidden]{
+  content:"";display:inline-block;flex:none;width:1em;height:1em;
+  border:0;transform:none;background:currentColor;vertical-align:-.16em;
+  mask:var(--nv-arrow) 0 0/1em 1em repeat-x
+ }
+ :is(.contact-links,.navigator-contact) a::after,.nd-local::after,#start-show::after,
+ .pg-drawer .pg-options button::after,.events :is(#jump-results,#apply)::after{margin-inline-start:.34em}
+ /* Preserve the existing link glyph as a fallback for high contrast mode. */
+ .events .links a[target="_blank"]>span[aria-hidden],.help-links a>span[aria-hidden]{
+  overflow:hidden;text-indent:-3em;white-space:nowrap
+ }
+ .contact-links .website-link::after,.navigator-contact .button::after,.filelink[target="_blank"]::after,
+ .events .links a[target="_blank"]>span[aria-hidden],
+ .help-links a[href^="https"]>span[aria-hidden]{rotate:-45deg}
+}
+
+@media screen and (prefers-reduced-motion:no-preference) and (forced-colors:none){
+ :root:not(.low-energy,.energy){
+  & .nv-confirmed::before{animation:nv-check 150ms ease-out}
+  & :is(.home-start>*,.contact-links .website-link,.navigator-contact .button,
+         .contact-links .activity-link,.navigator-contact .activity-link,.nd-local,
+         #start-show,.pg-drawer .pg-options button,.events #jump-results,.events #apply,
+         .filelink[target="_blank"],#compose #submit):not(:disabled):is(:hover,:focus-visible,:active)::after,
+  & :is(.events .links a[target="_blank"],.help-links a):is(:hover,:focus-visible,:active)>span[aria-hidden]{
+   animation:nv-relay 190ms ease-out
+  }
+
+  /* The extra line draws beneath the label. Ordinary text links keep
+     their usual underline, even before a pointer or keyboard reaches them. */
+  & :is(#primary-nav a:not([aria-current],.nd-nav-link,.calendar-nav-link),
+        #nav a:not([aria-current]),.guide-group a>span:last-child,
+        .foot-links a,.guide-footer a,.nd-foot a,.events .foot a,
+        .support-footer a,.nd-entry-links a,.pg-drawer .pg-links a,
+        .text-btn[data-cmd="rules"] span){
+   background-image:linear-gradient(currentColor,currentColor);
+   background-position:left bottom;background-repeat:no-repeat;
+   background-size:0 2px;transition:background-size 160ms ease-out
+  }
+  /* Main menu items can be two lines, especially with larger text. */
+  & #primary-nav a:not([aria-current],.nd-nav-link,.calendar-nav-link){background-position:left bottom 1px}
+  & #nav a:not([aria-current]){background-position:left calc(50% + .76em)}
+  & :is(#primary-nav a:not([aria-current],.nd-nav-link,.calendar-nav-link),#nav a:not([aria-current])):is(:hover,:focus-visible,:active){
+   text-decoration:none
+  }
+  & :is(#primary-nav a:not([aria-current],.nd-nav-link,.calendar-nav-link),
+        #nav a:not([aria-current]),.foot-links a,.guide-footer a,.nd-foot a,.events .foot a,
+        .support-footer a,.nd-entry-links a,.pg-drawer .pg-links a):is(:hover,:focus-visible,:active),
+  & .guide-group a:is(:hover,:focus-visible,:active)>span:last-child,
+  & .text-btn[data-cmd="rules"]:is(:hover,:focus-visible,:active) span{
+   background-size:100% 2px
+  }
+
+  /* Multi-action results stay put. Lift just the category sticker so
+     links, phone numbers, and text remain under the pointer. */
+  & :is(.resource-category-icon,.guide-group .pg-icon,.events .card .badge,.topic-grid svg){
+   transition:translate 150ms ease-out,rotate 150ms ease-out
+  }
+  & :is(.resource-card,.guide-group a,.events .card,.topic-grid a):is(:has(:focus-visible),:focus-visible,:active)
+    :is(.resource-category-icon,.pg-icon,.badge,.topic-grid svg){
+   translate:0 -2px;rotate:-4deg
+  }
+  @media(hover:hover) and (pointer:fine){
+   & :is(.resource-card,.guide-group a,.events .card,.topic-grid a):hover
+     :is(.resource-category-icon,.pg-icon,.badge,.topic-grid svg){
+    translate:0 -2px;rotate:-4deg
+   }
+  }
+ }
+}

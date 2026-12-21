@@ -19,10 +19,19 @@
   if(event.shiftKey&&document.activeElement===first){event.preventDefault();last.focus();}
   else if(!event.shiftKey&&document.activeElement===last){event.preventDefault();first.focus();}
  }});
- document.getElementById('resource-suggestion-another').addEventListener('click',()=>{form.reset();form.hidden=false;success.hidden=true;status.textContent='';document.getElementById('resource-suggestion-name').focus();});
+ const sendLabel=send.textContent;
+ function enableSend(){
+  send.classList.remove('nv-confirmed');
+  send.textContent=sendLabel;
+  send.disabled=false;
+ }
+ document.getElementById('resource-suggestion-another').addEventListener('click',()=>{
+  form.append(send);enableSend();form.reset();form.hidden=false;success.hidden=true;status.textContent='';
+  document.getElementById('resource-suggestion-name').focus();
+ });
  const errors={personal_information:'Please describe the resource only. Remove personal contact details, addresses, dates of birth or care information.',website:'Please add a public website starting with https://. Use the resource’s main page, without a sign-in or private link.',agreement:'Please confirm that these are public resource details.',busy:'We have received several suggestions. Please try again later. Your details are still in this form.',invalid_request:'Check the resource name, website and description, then try again.',unavailable:'We could not confirm that your suggestion was saved. Please try again. Your details are still in this form.'};
  form.addEventListener('submit',async event=>{
-  event.preventDefault();if(busy||!form.reportValidity())return;
+  event.preventDefault();if(busy||form.hidden||!form.reportValidity())return;
   const body={name:form.elements.resourceName.value.trim(),website:form.elements.resourceWebsite.value.trim(),description:form.elements.resourceDescription.value.trim(),area:area.value,websiteTrap:form.elements.websiteTrap.value,agreed:form.elements.publicDetails.checked};
   const kind=document.getElementById('suggest-kind');
   if(kind){
@@ -36,12 +45,16 @@
   try{
    const response=await fetch('/api/suggest-resource',{method:'POST',headers:{'Content-Type':'application/json'},credentials:'omit',body:JSON.stringify(body),signal:AbortSignal.timeout(25000)});
    let result;try{result=await response.json();}catch{throw Error('unavailable');}
-   if(!response.ok||!['pending_review','reviewed'].includes(result.status)||typeof result.id!=='string')throw Error(Object.hasOwn(errors,result.error)?result.error:'unavailable');
+   if(!response.ok||!['pending_review','reviewed'].includes(result.status)||typeof result.id!=='string'||!result.id.trim())throw Error(Object.hasOwn(errors,result.error)?result.error:'unavailable');
+   // Retain the disabled button with the receipt until the visitor starts another suggestion.
+   send.textContent=result.status==='reviewed'?'Already reviewed':result.duplicate?'Already suggested':'Suggestion sent';
+   send.classList.add('nv-confirmed');
+   success.prepend(send);
    form.hidden=true;success.hidden=false;status.textContent='';
    document.getElementById('resource-suggestion-receipt').textContent=result.status==='reviewed'?'This resource has already been suggested and reviewed.':result.duplicate?'This resource has already been suggested. It is in the review queue.':'Your resource suggestion has been saved for review.';
    document.getElementById('resource-suggestion-reference').textContent='Reference: '+result.id;
    form.reset();document.getElementById('resource-suggestion-success-heading').focus();
   }catch(error){status.textContent=errors[error.message]||errors.unavailable;status.focus();}
-  finally{busy=false;send.disabled=false;send.textContent='Send resource suggestion';form.removeAttribute('aria-busy');}
+  finally{busy=false;if(success.hidden)enableSend();form.removeAttribute('aria-busy');}
  });
 })();
