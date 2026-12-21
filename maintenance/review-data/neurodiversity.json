@@ -6101,13 +6101,23 @@
       "sourceUrls": [
         "https://www.gov.uk/council-tax/discounts-for-disabled-people"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-21",
+      "nextEligibleCheck": "2027-01-11",
+      "dueOn": "2027-01-18",
+      "lastAttempt": "2026-12-21",
+      "lastOutcome": "source_confirmed",
+      "evidence": "The displayed GOV.UK page was readable and still explains the Disabled Band Reduction Scheme and council-tax discounts for qualifying severely mentally impaired people, with application routes through the local council. This confirms the information route, not individual entitlement.",
+      "attempts": [
+        {
+          "day": "2026-12-21",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://www.gov.uk/council-tax/discounts-for-disabled-people"
+          ],
+          "evidence": "The displayed GOV.UK page was readable and still explains the Disabled Band Reduction Scheme and council-tax discounts for qualifying severely mentally impaired people, with application routes through the local council. This confirms the information route, not individual entitlement.",
+          "kind": "routine_review"
+        }
+      ]
     },
     "SCBv0lzH": {
       "title": "Citizens Advice Hammersmith and Fulham",
@@ -9694,13 +9704,24 @@
         "https://www.equalityhumanrights.com/guidance/protected-characteristics/disability-discrimination",
         "https://www.equalityhumanrights.com/human-rights/human-rights-act"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-21",
+      "nextEligibleCheck": "2027-01-11",
+      "dueOn": "2027-01-18",
+      "lastAttempt": "2026-12-21",
+      "lastOutcome": "source_confirmed",
+      "evidence": "Both displayed EHRC destinations were readable. The Commission pages describe disability discrimination under the Equality Act and the rights and public-body duties set out by the Human Rights Act. This confirms the named information routes, not legal advice for an individual case.",
+      "attempts": [
+        {
+          "day": "2026-12-21",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://www.equalityhumanrights.com/guidance/protected-characteristics/disability-discrimination",
+            "https://www.equalityhumanrights.com/human-rights/human-rights-act"
+          ],
+          "evidence": "Both displayed EHRC destinations were readable. The Commission pages describe disability discrimination under the Equality Act and the rights and public-body duties set out by the Human Rights Act. This confirms the named information routes, not legal advice for an individual case.",
+          "kind": "routine_review"
+        }
+      ]
     },
     "rEOnwwD9": {
       "title": "Lasting power of attorney",
@@ -9768,13 +9789,24 @@
       "sourceUrls": [
         "https://www.rbkc.gov.uk/kb5/rbkc/fis/service.page?id=VBn3dIQmVq0"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-21",
+      "nextEligibleCheck": "2027-01-11",
+      "dueOn": "2027-01-18",
+      "lastAttempt": "2026-12-21",
+      "lastOutcome": "source_confirmed",
+      "evidence": "The displayed RBKC Family Information Hub entry could not be read directly. The council’s indexed mental-health services page still lists ASSIST (Autism Support Signposting Information Services Team), its London address and face-to-face and group support. This is a limited indexed confirmation; eligibility, cost, availability and the direct listing were not verified.",
+      "attempts": [
+        {
+          "day": "2026-12-21",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://www.rbkc.gov.uk/kb5/rbkc/fis/service.page?id=VBn3dIQmVq0",
+            "https://www.rbkc.gov.uk/mhdr-wizard-services"
+          ],
+          "evidence": "The displayed RBKC Family Information Hub entry could not be read directly. The council’s indexed mental-health services page still lists ASSIST (Autism Support Signposting Information Services Team), its London address and face-to-face and group support. This is a limited indexed confirmation; eligibility, cost, availability and the direct listing were not verified.",
+          "kind": "routine_review"
+        }
+      ]
     },
     "s9A8j7pX": {
       "title": "Autistic and Expecting",
@@ -10576,12 +10608,12 @@
     "asOf": "2026-12-21",
     "total": 293,
     "sourceChecksOverdue": 0,
-    "eligibleRemaining": 33,
+    "eligibleRemaining": 30,
     "firstDueOn": "2026-12-22",
-    "remainingDueByFirstDeadline": 40,
-    "remainingCapacityByFirstDeadline": 36,
+    "remainingDueByFirstDeadline": 37,
+    "remainingCapacityByFirstDeadline": 33,
     "minimumShortfallByFirstDeadline": 4,
     "capacitySufficient": false,
-    "note": "A supplementary review on 18 December matched 160 named resources to their linked content. It is separate from the 108 routine attempts since 15 December. 40 remain due by 22 December, including 8 unresolved retries. The remaining scheduled capacity is 36, leaving a minimum shortfall of 4. The named EACH employment offer remains unconfirmed."
+    "note": "A supplementary review on 18 December matched 160 named resources to their linked content. It is separate from the 111 routine attempts since 15 December. 37 remain due by 22 December, including 8 unresolved retries. The remaining scheduled capacity is 33, leaving a minimum shortfall of 4. The named EACH employment offer remains unconfirmed."
   }
 }

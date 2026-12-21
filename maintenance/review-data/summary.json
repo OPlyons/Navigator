@@ -51,6 +51,24 @@
       "firstSeen": "2026-12-21",
       "lastSeen": "2026-12-21",
       "occurrences": 1
+    },
+    {
+      "kind": "change",
+      "resourceId": "surrey-crisis-line",
+      "name": "Surrey and North East Hampshire mental health crisis line",
+      "area": "surrey",
+      "field": "who",
+      "currentValue": "People of all ages in Surrey or North East Hampshire who need urgent mental health support.",
+      "proposedValue": "People aged 6 and over in Surrey or North East Hampshire who need urgent mental health support.",
+      "reason": "The Trust's current mental-health crisis-support page explicitly says the free service is open to people aged 6 and over. The legacy crisis-line page still says anyone can call, so this consequential eligibility correction should remain in review until a person resolves the Trust's conflicting wording.",
+      "sourceUrl": "https://www.sabp.nhs.uk/our-services/mental-health/mental-health-crisis-support",
+      "evidence": "The current Trust page states that the service is open to people of all ages from 6 years onward in Surrey and North East Hampshire.",
+      "priority": "urgent",
+      "key": "7d1854b00ccce068a2839502a85f04f90044954923f619e176dd8edb5d6e3832",
+      "status": "open",
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "occurrences": 1
     }
   ],
   "unableToVerify": [
@@ -5074,7 +5092,7 @@
     },
     {
       "day": "2026-12-21",
-      "regular": 40,
+      "regular": 48,
       "retries": 1
     }
   ]

@@ -9,6 +9,15 @@ Automated source checks do not confirm availability. Evidence-backed factual upd
 
 ## Findings
 
+### Surrey and North East Hampshire mental health crisis line — surrey
+Field: **who** · **Priority review**
+- Current: People of all ages in Surrey or North East Hampshire who need urgent mental health support.
+- Suggested: People aged 6 and over in Surrey or North East Hampshire who need urgent mental health support.
+- Why: The Trust's current mental-health crisis-support page explicitly says the free service is open to people aged 6 and over. The legacy crisis-line page still says anyone can call, so this consequential eligibility correction should remain in review until a person resolves the Trust's conflicting wording.
+- Evidence summary: The current Trust page states that the service is open to people of all ages from 6 years onward in Surrey and North East Hampshire.
+- Source: <https://www.sabp.nhs.uk/our-services/mental-health/mental-health-crisis-support>
+- First found: 2026-12-21; last seen: 2026-12-21.
+
 ### DAWN Charitable Trust — multilingual counselling — harrow
 Field: **phone**
 - Current: 020 8427 6796

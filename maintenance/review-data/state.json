@@ -133,20 +133,20 @@
     "brent-advance": {
       "name": "Advance — Brent domestic abuse support",
       "area": "brent",
-      "fingerprint": "3861e0ba30c0f218a93352242b5a45d9f03a2194ca1fd96e6abdb2023a8b146c",
-      "lastAttempt": "2026-12-14",
-      "lastRegularAttempt": "2026-12-14",
-      "lastSourceRead": "2026-12-14",
-      "lastOutcome": "changes_found",
-      "lastSummary": "Advance confirms confidential support with rights, options and safety planning. Its Brent telephone contact and immediate danger advice match. The provider confirms self-referral by phone or email. All-gender coverage is explicit in indexed Brent Council text.",
+      "fingerprint": "8f96a87c6ff9ba8720dfdea31e775643a34946756f9b33b714423d23d2f48b4c",
+      "lastAttempt": "2026-12-21",
+      "lastRegularAttempt": "2026-12-21",
+      "lastSourceRead": "2026-12-21",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "Advance still describes confidential Brent domestic-abuse support and explicitly includes women, men and young people regardless of background, with self-referral by the Brent contact routes. This review did not reproduce contact numbers.",
       "checkedFields": [
         "name",
         "description",
         "who",
         "access",
         "check",
-        "phone",
-        "url"
+        "url",
+        "coverage"
       ],
       "consecutiveFailures": 0,
       "retryCount": 0,
@@ -1313,20 +1313,20 @@
     "camden-crisis-sanctuary": {
       "name": "Camden Crisis Sanctuary",
       "area": "camden",
-      "fingerprint": "8f8308994bfd31a1cbcb4704da61ce8bfa552ef4907ddc2fbc9a5766bbe7b3d8",
-      "lastAttempt": "2026-12-14",
-      "lastRegularAttempt": "2026-12-14",
-      "lastSourceRead": "2026-12-14",
-      "lastOutcome": "changes_found",
-      "lastSummary": "The provider confirms that support is free for adults aged 18 and over living in Camden or who have used mental health services there. Walk-in and telephone access, daily hours including bank holidays, the Hampstead Road address and phone match.",
+      "fingerprint": "e75a0a28fc8beb5b564679e02065402235230081345541ae97f17e73838e1862",
+      "lastAttempt": "2026-12-21",
+      "lastRegularAttempt": "2026-12-21",
+      "lastSourceRead": "2026-12-21",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "The provider page still confirms a free Camden walk-in service for adults aged 18 and over, with in-person or telephone access during the listed daily opening period. This review did not reproduce or recheck the crisis contact number.",
       "checkedFields": [
         "name",
         "description",
         "who",
         "access",
         "check",
-        "phone",
-        "url"
+        "url",
+        "coverage"
       ],
       "consecutiveFailures": 0,
       "retryCount": 0,
@@ -2198,20 +2198,20 @@
     "surrey-crisis-line": {
       "name": "Surrey and North East Hampshire mental health crisis line",
       "area": "surrey",
-      "fingerprint": "43e2f92f02ed641e4ea2c6797cd0cd6a0c6aebe8ab3ae50583a09c7c8255d6ed",
-      "lastAttempt": "2026-12-14",
-      "lastRegularAttempt": "2026-12-14",
-      "lastSourceRead": "2026-12-14",
+      "fingerprint": "615d2f407f512b1878ed2426d8901ed11febd8d61702e0ada6738a20b518257b",
+      "lastAttempt": "2026-12-21",
+      "lastRegularAttempt": "2026-12-21",
+      "lastSourceRead": "2026-12-21",
       "lastOutcome": "changes_found",
-      "lastSummary": "The Trust confirms the listed phone contact, NHS mental health option, round-the-clock support without an appointment, Relay access and the adult SMS route for people with speech or hearing difficulties. The Trust confirms that the free telephone service covers all ages in Surrey and North East Hampshire.",
+      "lastSummary": "Current and legacy Trust pages agree that the crisis line is free, continuous and covers Surrey and North East Hampshire, but they conflict on age wording: the current crisis-support page says age 6 and over while the legacy service page says anyone can call. The consequential eligibility wording needs a person to resolve before publication. No crisis contact number was reproduced or proposed.",
       "checkedFields": [
         "name",
         "description",
         "who",
         "access",
         "check",
-        "phone",
-        "url"
+        "url",
+        "coverage"
       ],
       "consecutiveFailures": 0,
       "retryCount": 0,
@@ -2220,19 +2220,20 @@
     "surrey-safe-havens": {
       "name": "Surrey and North East Hampshire Safe Havens",
       "area": "surrey",
-      "fingerprint": "15f925753ef124967feb29785c54a1039a516eb416063edee5efb55c89c352ae",
-      "lastAttempt": "2026-12-14",
-      "lastRegularAttempt": "2026-12-14",
-      "lastSourceRead": "2026-12-14",
-      "lastOutcome": "changes_found",
-      "lastSummary": "The Trust confirms free walk-in support for adults aged 18 and over, including carers, at the five named locations from 6pm to 11pm daily. No referral or appointment is needed. Video access requires a camera and Chrome or Safari.",
+      "fingerprint": "bf9f24813606f9fdfa9c841ebb1284f74ac4b692fefeba76676c9a46c54038a8",
+      "lastAttempt": "2026-12-21",
+      "lastRegularAttempt": "2026-12-21",
+      "lastSourceRead": "2026-12-21",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "The Trust page still confirms free evening Safe Havens for adults aged 18 and over in Surrey and North East Hampshire, with walk-in and online access and no referral or appointment. This review did not reproduce crisis contact numbers.",
       "checkedFields": [
         "name",
         "description",
         "who",
         "access",
         "check",
-        "url"
+        "url",
+        "coverage"
       ],
       "consecutiveFailures": 0,
       "retryCount": 0,
@@ -8225,6 +8226,94 @@
       "consecutiveFailures": 0,
       "retryCount": 0,
       "nextRetry": null
+    },
+    "richmond-upon-thames-discovered-ee99c061e864": {
+      "name": "Richmond Faith and Belief Forum",
+      "area": "richmond-upon-thames",
+      "fingerprint": "632aa68027c5b4574e14b774e3a894b9f2a4f5a9b1de4692bfacadd2eeeeef82",
+      "lastAttempt": "2026-12-21",
+      "lastRegularAttempt": "2026-12-21",
+      "lastSourceRead": "2026-12-21",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "The council page still identifies the forum, its purpose, borough and neighbouring-borough reach, contact route and meeting pattern. It does not publish the next meeting or venue-specific accessibility.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "coverage"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "westminster-discovered-aeed0b64b674": {
+      "name": "The Advocacy Project — Westminster community advocacy",
+      "area": "westminster",
+      "fingerprint": "eaba8e66dfbac338bd4545c595f337970755b7299529a9f0916a64d22cde4ee0",
+      "lastAttempt": "2026-12-21",
+      "lastRegularAttempt": "2026-12-21",
+      "lastSourceRead": "2026-12-21",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "The provider page still describes free, confidential, independent Westminster community advocacy, the stated audience, capacity limitation and public request route. It does not guarantee acceptance or waiting times.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "coverage"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "wider-support-discovered-319ab9dc910e": {
+      "name": "GOV.UK — find local community support",
+      "area": "wider-support",
+      "fingerprint": "f5f3ae8c986e17f62af359100c560dfc957536fab8306bb1cdb4cba45bf4a967",
+      "lastAttempt": "2026-12-21",
+      "lastRegularAttempt": "2026-12-21",
+      "lastSourceRead": "2026-12-21",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "GOV.UK still provides the postcode route to a local council that may hold community-support information, and states that the tool is for England and Wales. It does not verify any service in a council result.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "coverage"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "wider-support-discovered-5743e9a7ef18": {
+      "name": "Coram Voice — find a children's advocacy service",
+      "area": "wider-support",
+      "fingerprint": "a62ea45393ff3e57d353c65c4b833fb161d591b4af4a3b843662b3910ac5f1cf",
+      "lastAttempt": "2026-12-21",
+      "lastRegularAttempt": "2026-12-21",
+      "lastSourceRead": "2026-12-21",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "Coram Voice still provides an England-wide local advocacy finder for children and young people with a social worker, searchable by local authority, town or postcode. Local eligibility and referral arrangements still need checking with the returned service.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "coverage"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
     }
   },
   "days": {
@@ -8843,7 +8932,15 @@
         "hounslow-discovered-7f5575ee35e0",
         "islington-discovered-be60ce79b382",
         "islington-discovered-d844ce350c8e",
-        "richmond-upon-thames-discovered-5fead120d255"
+        "richmond-upon-thames-discovered-5fead120d255",
+        "richmond-upon-thames-discovered-ee99c061e864",
+        "westminster-discovered-aeed0b64b674",
+        "wider-support-discovered-319ab9dc910e",
+        "wider-support-discovered-5743e9a7ef18",
+        "camden-crisis-sanctuary",
+        "surrey-crisis-line",
+        "surrey-safe-havens",
+        "brent-advance"
       ],
       "retry": [
         "milton-keynes-linford-wood-parkrun"
@@ -14871,6 +14968,24 @@
       "lastSeen": "2026-12-21",
       "occurrences": 1,
       "closedOn": "2026-12-21"
+    },
+    {
+      "kind": "change",
+      "resourceId": "surrey-crisis-line",
+      "name": "Surrey and North East Hampshire mental health crisis line",
+      "area": "surrey",
+      "field": "who",
+      "currentValue": "People of all ages in Surrey or North East Hampshire who need urgent mental health support.",
+      "proposedValue": "People aged 6 and over in Surrey or North East Hampshire who need urgent mental health support.",
+      "reason": "The Trust's current mental-health crisis-support page explicitly says the free service is open to people aged 6 and over. The legacy crisis-line page still says anyone can call, so this consequential eligibility correction should remain in review until a person resolves the Trust's conflicting wording.",
+      "sourceUrl": "https://www.sabp.nhs.uk/our-services/mental-health/mental-health-crisis-support",
+      "evidence": "The current Trust page states that the service is open to people of all ages from 6 years onward in Surrey and North East Hampshire.",
+      "priority": "urgent",
+      "key": "7d1854b00ccce068a2839502a85f04f90044954923f619e176dd8edb5d6e3832",
+      "status": "open",
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "occurrences": 1
     }
   ]
 }

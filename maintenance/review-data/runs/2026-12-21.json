@@ -1334,6 +1334,234 @@
       "findings": [],
       "kind": "regular",
       "fingerprint": "848bd06c2baef571b78e6949fd1c0e47e1781536490351d720194c2f1f3bfbba"
+    },
+    {
+      "id": "richmond-upon-thames-discovered-ee99c061e864",
+      "status": "no_change_found",
+      "summary": "The council page still identifies the forum, its purpose, borough and neighbouring-borough reach, contact route and meeting pattern. It does not publish the next meeting or venue-specific accessibility.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://www.richmond.gov.uk/council/how_we_work/partnerships/inter_faith_forum",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "Readable council page updated in June 2026 confirms the forum, aims, contact route, coverage and three-to-four-times-yearly meeting pattern."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "632aa68027c5b4574e14b774e3a894b9f2a4f5a9b1de4692bfacadd2eeeeef82"
+    },
+    {
+      "id": "westminster-discovered-aeed0b64b674",
+      "status": "no_change_found",
+      "summary": "The provider page still describes free, confidential, independent Westminster community advocacy, the stated audience, capacity limitation and public request route. It does not guarantee acceptance or waiting times.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://www.advocacyproject.org.uk/service/westminster-advocacy/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable provider page confirms the Westminster offer, audience, independence, free service, capacity condition and separate public and professional routes."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "eaba8e66dfbac338bd4545c595f337970755b7299529a9f0916a64d22cde4ee0"
+    },
+    {
+      "id": "wider-support-discovered-319ab9dc910e",
+      "status": "no_change_found",
+      "summary": "GOV.UK still provides the postcode route to a local council that may hold community-support information, and states that the tool is for England and Wales. It does not verify any service in a council result.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://www.gov.uk/find-a-community-support-group-or-organisation",
+          "ownerType": "official_network",
+          "retrieval": "page",
+          "note": "Readable GOV.UK page confirms the postcode search, council route and England-and-Wales coverage."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "f5f3ae8c986e17f62af359100c560dfc957536fab8306bb1cdb4cba45bf4a967"
+    },
+    {
+      "id": "wider-support-discovered-5743e9a7ef18",
+      "status": "no_change_found",
+      "summary": "Coram Voice still provides an England-wide local advocacy finder for children and young people with a social worker, searchable by local authority, town or postcode. Local eligibility and referral arrangements still need checking with the returned service.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://coramvoice.org.uk/get-help/advocacy/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable provider page confirms the audience, independent advocacy purpose, search routes and England-wide list of local authority services."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "a62ea45393ff3e57d353c65c4b833fb161d591b4af4a3b843662b3910ac5f1cf"
+    },
+    {
+      "id": "camden-crisis-sanctuary",
+      "status": "no_change_found",
+      "summary": "The provider page still confirms a free Camden walk-in service for adults aged 18 and over, with in-person or telephone access during the listed daily opening period. This review did not reproduce or recheck the crisis contact number.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://www.hestia.org/camden-crisis-sanctuary",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable provider page confirms the named service, adult Camden eligibility, free walk-in access, telephone option, daily hours and location."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "e75a0a28fc8beb5b564679e02065402235230081345541ae97f17e73838e1862"
+    },
+    {
+      "id": "surrey-crisis-line",
+      "status": "changes_found",
+      "summary": "Current and legacy Trust pages agree that the crisis line is free, continuous and covers Surrey and North East Hampshire, but they conflict on age wording: the current crisis-support page says age 6 and over while the legacy service page says anyone can call. The consequential eligibility wording needs a person to resolve before publication. No crisis contact number was reproduced or proposed.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://www.sabp.nhs.uk/our-services/mental-health/mental-health-crisis-support",
+          "ownerType": "nhs",
+          "retrieval": "page",
+          "note": "Readable current Trust crisis-support page states that the free service is open to people aged 6 and over in Surrey and North East Hampshire."
+        },
+        {
+          "url": "https://www.sabp.nhs.uk/crisis-helpline",
+          "ownerType": "nhs",
+          "retrieval": "page",
+          "note": "Readable legacy Trust service page says anyone can call and confirms continuous access without an appointment, creating an age-wording conflict."
+        },
+        {
+          "url": "https://www.sabp.nhs.uk/our-services/mental-health/safe-havens",
+          "ownerType": "nhs",
+          "retrieval": "page",
+          "note": "Readable Trust Safe Havens page links the separate crisis-line offer and confirms the same geographic service area."
+        }
+      ],
+      "findings": [
+        {
+          "field": "who",
+          "currentValue": "People of all ages in Surrey or North East Hampshire who need urgent mental health support.",
+          "proposedValue": "People aged 6 and over in Surrey or North East Hampshire who need urgent mental health support.",
+          "reason": "The Trust's current mental-health crisis-support page explicitly says the free service is open to people aged 6 and over. The legacy crisis-line page still says anyone can call, so this consequential eligibility correction should remain in review until a person resolves the Trust's conflicting wording.",
+          "sourceUrl": "https://www.sabp.nhs.uk/our-services/mental-health/mental-health-crisis-support",
+          "evidence": "The current Trust page states that the service is open to people of all ages from 6 years onward in Surrey and North East Hampshire.",
+          "priority": "urgent"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "615d2f407f512b1878ed2426d8901ed11febd8d61702e0ada6738a20b518257b"
+    },
+    {
+      "id": "surrey-safe-havens",
+      "status": "no_change_found",
+      "summary": "The Trust page still confirms free evening Safe Havens for adults aged 18 and over in Surrey and North East Hampshire, with walk-in and online access and no referral or appointment. This review did not reproduce crisis contact numbers.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://www.sabp.nhs.uk/our-services/mental-health/safe-havens",
+          "ownerType": "nhs",
+          "retrieval": "page",
+          "note": "Readable Trust page confirms five Safe Havens, adult eligibility, free in-person or online support, daily evening hours and no-referral access."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "bf9f24813606f9fdfa9c841ebb1284f74ac4b692fefeba76676c9a46c54038a8"
+    },
+    {
+      "id": "brent-advance",
+      "status": "no_change_found",
+      "summary": "Advance still describes confidential Brent domestic-abuse support and explicitly includes women, men and young people regardless of background, with self-referral by the Brent contact routes. This review did not reproduce contact numbers.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://www.advancecharity.org.uk/get-help/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable provider help page confirms confidential support with options, rights, safety and the Brent service route."
+        },
+        {
+          "url": "https://www.advancecharity.org.uk/what-we-do/domestic-abuse-services/where-we-work/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable provider area page explicitly confirms Brent coverage for women, men and young people and self-referral by the local service routes."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "8f96a87c6ff9ba8720dfdea31e775643a34946756f9b33b714423d23d2f48b4c"
     }
   ]
 }
