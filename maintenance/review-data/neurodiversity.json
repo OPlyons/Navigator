@@ -8927,13 +8927,22 @@
       "sourceUrls": [
         "https://www.gov.uk/government/publications/dwp-annual-report-and-accounts-2023-to-2024/dwp-annual-report-and-accounts-2023-to-2024-html"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-21",
+      "nextEligibleCheck": "2027-01-11",
+      "dueOn": "2027-01-18",
+      "lastAttempt": "2026-12-21",
+      "lastOutcome": "source_confirmed",
+      "evidence": "The readable DWP annual report, updated in November 2024, records that the final Intensive Personalised Employment Support participants started in December 2023. The collection remains correctly labelled as a historical programme rather than a current referral route.",
+      "attempts": [
+        {
+          "day": "2026-12-21",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://www.gov.uk/government/publications/dwp-annual-report-and-accounts-2023-to-2024/dwp-annual-report-and-accounts-2023-to-2024-html"
+          ],
+          "evidence": "The readable DWP annual report, updated in November 2024, records that the final Intensive Personalised Employment Support participants started in December 2023. The collection remains correctly labelled as a historical programme rather than a current referral route."
+        }
+      ]
     },
     "lZdTC7KH": {
       "title": "Bittersweet on the Autism Spectrum",
@@ -8947,15 +8956,26 @@
         }
       ],
       "sourceUrls": [
-        "https://www.hachette.co.uk/contributor/luke-beardon/"
+        "https://www.hachette.co.uk/contributor/luke-beardon/",
+        "https://www.hachette.co.uk/titles/luke-beardon-3/bittersweet-on-the-autism-spectrum/9781785922077/"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-21",
+      "nextEligibleCheck": "2027-01-11",
+      "dueOn": "2027-01-18",
+      "lastAttempt": "2026-12-21",
+      "lastOutcome": "source_confirmed",
+      "evidence": "Hachette’s author destination was readable but its visible first page did not show this title. Hachette’s indexed exact title page confirms Bittersweet on the Autism Spectrum, edited by Luke Beardon and Dean Worton, and the collection of autistic contributors. The public link was narrowed to that exact publisher page; no availability claim was made.",
+      "attempts": [
+        {
+          "day": "2026-12-21",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://www.hachette.co.uk/contributor/luke-beardon/",
+            "https://www.hachette.co.uk/titles/luke-beardon-3/bittersweet-on-the-autism-spectrum/9781785922077/"
+          ],
+          "evidence": "Hachette’s author destination was readable but its visible first page did not show this title. Hachette’s indexed exact title page confirms Bittersweet on the Autism Spectrum, edited by Luke Beardon and Dean Worton, and the collection of autistic contributors. The public link was narrowed to that exact publisher page; no availability claim was made."
+        }
+      ]
     },
     "lzYZSyoH": {
       "title": "Organisations supporting neurodivergent jobseekers",
@@ -9042,10 +9062,24 @@
       "lastSuccessfulCheck": "2026-11-24",
       "nextEligibleCheck": "2026-12-15",
       "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastAttempt": "2026-12-21",
+      "lastOutcome": "unable_to_verify",
+      "evidence": "The displayed RBKC council destination could not be read. An indexed official booklet mentions NAS ASSIST Ealing and Hammersmith and Fulham, but it is undated in the search result and does not establish that current groups are meeting. The previous successful date is preserved and the offer remains labelled for provider confirmation.",
+      "attempts": [
+        {
+          "day": "2026-12-21",
+          "outcome": "unable_to_verify",
+          "sourceUrls": [
+            "https://www.rbkc.gov.uk/kb5/rbkc/fis/service.page?id=VBn3dIQmVq0",
+            "https://www.rbkc.gov.uk/mediamanager/biborough/directory/files/newly_diagnosed_autistic_adults_booklet.pdf"
+          ],
+          "evidence": "The displayed RBKC council destination could not be read. An indexed official booklet mentions NAS ASSIST Ealing and Hammersmith and Fulham, but it is undated in the search result and does not establish that current groups are meeting. The previous successful date is preserved and the offer remains labelled for provider confirmation.",
+          "nextRetry": "2026-12-22"
+        }
+      ],
+      "retryCount": 0,
+      "consecutiveFailures": 1,
+      "nextRetry": "2026-12-22"
     },
     "mfXb5f5n": {
       "title": "Brilliant Minds",
@@ -10510,12 +10544,12 @@
     "asOf": "2026-12-21",
     "total": 293,
     "sourceChecksOverdue": 0,
-    "eligibleRemaining": 39,
+    "eligibleRemaining": 36,
     "firstDueOn": "2026-12-22",
-    "remainingDueByFirstDeadline": 44,
-    "remainingCapacityByFirstDeadline": 42,
-    "minimumShortfallByFirstDeadline": 2,
+    "remainingDueByFirstDeadline": 42,
+    "remainingCapacityByFirstDeadline": 39,
+    "minimumShortfallByFirstDeadline": 3,
     "capacitySufficient": false,
-    "note": "A supplementary review on 18 December matched 160 named resources to their linked content. It is separate from the 102 routine attempts since 15 December. 44 remain due by 22 December, including 6 unresolved retries. The remaining scheduled capacity is 42, leaving a minimum shortfall of 2. The named EACH employment offer remains unconfirmed."
+    "note": "A supplementary review on 18 December matched 160 named resources to their linked content. It is separate from the 105 routine attempts since 15 December. 42 remain due by 22 December, including 7 unresolved retries. The remaining scheduled capacity is 39, leaving a minimum shortfall of 3. The named EACH employment offer remains unconfirmed."
   }
 }

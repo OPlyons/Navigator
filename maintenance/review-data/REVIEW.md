@@ -9,6 +9,69 @@ Automated source checks do not confirm availability. Evidence-backed factual upd
 
 ## Findings
 
+### Camden Safety Net — camden
+Field: **who**
+- Current: People of all genders aged 16 or over who are affected by domestic abuse in Camden.
+- Suggested: People of all genders aged 16 or over who live, work or study in Camden and are affected by domestic abuse.
+- Why: The current council pages explicitly state all genders, age 16+ and live, work or study coverage.
+- Evidence summary: Camden Council describes support for victims of all genders aged 16+; its professional page states that clients may live, work or study in Camden.
+- Source: <https://www.camden.gov.uk/camden-safety-net>
+- First found: 2026-12-21; last seen: 2026-12-21.
+
+### Camden Safety Net — camden
+Field: **phone**
+- Current: 
+- Suggested: 020 7974 2526
+- Why: The readable council service page publishes this duty-worker number for direct contact.
+- Evidence summary: The service page lists 020 7974 2526 as the Camden Safety Net duty-worker number.
+- Source: <https://www.camden.gov.uk/camden-safety-net>
+- First found: 2026-12-21; last seen: 2026-12-21.
+
+### Camden Safety Net — camden
+Field: **coverage**
+- Current: People aged 16 or over affected by domestic abuse in the London Borough of Camden.
+- Suggested: People aged 16 or over who live, work or study in Camden and are affected by domestic abuse.
+- Why: The council’s current referral information explicitly covers people living, working or studying in Camden.
+- Evidence summary: Camden Council states that the service supports victims currently living, working or studying in Camden.
+- Source: <https://www.camden.gov.uk/make-a-professional-referral-to-camden-safety-net>
+- First found: 2026-12-21; last seen: 2026-12-21.
+
+### Cranstoun — Westminster male domestic abuse service — westminster
+Field: **phone**
+- Current: 
+- Suggested: 0203 326 8764
+- Why: Cranstoun’s current provider page publishes this number for the Westminster location.
+- Evidence summary: The Westminster location block lists 0203 326 8764.
+- Source: <https://cranstoun.org/help-and-advice/domestic-abuse/male-victims-service/>
+- First found: 2026-12-21; last seen: 2026-12-21.
+
+### Cranstoun — Westminster male domestic abuse service — westminster
+Field: **check**
+- Current: The service is available on weekdays and support is personalised. Contact Cranstoun to confirm current availability, the safest way to communicate and whether the service fits your circumstances.
+- Suggested: The service is free and available on weekdays, and support is personalised. Contact Cranstoun to confirm current availability, the safest way to communicate and whether the service fits your circumstances.
+- Why: The provider page explicitly states that the service is free and available Monday to Friday; the existing capacity caveat remains necessary.
+- Evidence summary: Cranstoun states that the service is free and gives weekday hours, while describing personalised support rather than guaranteed capacity.
+- Source: <https://cranstoun.org/help-and-advice/domestic-abuse/male-victims-service/>
+- First found: 2026-12-21; last seen: 2026-12-21.
+
+### Crisis Skylight Brent — brent
+Field: **phone**
+- Current: 
+- Suggested: 0208 965 2561
+- Why: Crisis’s current Brent page publishes this centre number.
+- Evidence summary: The contact section lists 0208 965 2561 and weekday line hours.
+- Source: <https://www.crisis.org.uk/get-help/brent/>
+- First found: 2026-12-21; last seen: 2026-12-21.
+
+### Crisis Skylight Brent — brent
+Field: **coverage**
+- Current: Brent. The centre is based in Harlesden; ask the provider about access if you live outside Brent.
+- Suggested: Brent and North West London. The centre is based in Harlesden; ask the provider about access if you live outside Brent.
+- Why: The provider now explicitly labels the areas covered as Brent and North West London.
+- Evidence summary: The current Crisis page states “Areas covered: Brent and North West London” and keeps the service location in Harlesden.
+- Source: <https://www.crisis.org.uk/get-help/brent/>
+- First found: 2026-12-21; last seen: 2026-12-21.
+
 ### DAWN Charitable Trust — multilingual counselling — harrow
 Field: **phone**
 - Current: 020 8427 6796
@@ -18,58 +81,22 @@ Field: **phone**
 - Source: <https://www.dawncharitabletrust.org.uk/about-us/>
 - First found: 2026-12-21; last seen: 2026-12-21.
 
-### Healthwatch Hillingdon — hillingdon
-Field: **url**
-- Current: https://www.cnwl.nhs.uk/patients-and-carers/patient-and-carer-involvement/support-and-involvement-organisations
-- Suggested: https://healthwatchhillingdon.org.uk/
-- Why: The local Healthwatch website is readable and is the direct current provider route.
-- Evidence summary: The live page identifies Healthwatch Hillingdon and provides current navigation for feedback, advice, complaints information and involvement.
-- Source: <https://healthwatchhillingdon.org.uk/>
-- First found: 2026-12-21; last seen: 2026-12-21.
-
-### Healthwatch Hillingdon — hillingdon
-Field: **access**
-- Current: Use the official information page for contact details and ways to get involved. The local Healthwatch website was unavailable at this check.
-- Suggested: Use the Healthwatch Hillingdon website to share feedback, find advice or information, get help making a complaint, or find ways to get involved.
-- Why: The direct provider site is readable again, so the former unavailability note is no longer accurate.
-- Evidence summary: The current site exposes Have your say, Advice & information, Help making a complaint and Get involved routes.
-- Source: <https://healthwatchhillingdon.org.uk/>
-- First found: 2026-12-21; last seen: 2026-12-21.
-
-### Healthwatch Milton Keynes — milton-keynes
+### North West London Law Centres — Camden — camden
 Field: **phone**
-- Current: 01908 736005
-- Suggested: 01908 698800
-- Why: The current council service page lists a different enquiry number.
-- Evidence summary: The council page's Enquiries section lists phone 01908 698800 and info@healthwatchmiltonkeynes.co.uk.
-- Source: <https://www.milton-keynes.gov.uk/adult-social-care/adult-social-care-directory/healthwatch-milton-keynes>
+- Current: 
+- Suggested: 020 7284 6510
+- Why: The current provider contact page publishes this Camden telephone helpline number.
+- Evidence summary: The Camden contact section lists 020 7284 6510, with telephone hours Monday, Wednesday and Friday, 10am to noon.
+- Source: <https://nwllc.org.uk/contact>
 - First found: 2026-12-21; last seen: 2026-12-21.
 
-### Healthwatch Milton Keynes — milton-keynes
-Field: **access**
-- Current: Call 01908 736005 or email info@healthwatchmiltonkeynes.co.uk. The council page provides contact details while the local Healthwatch website is unavailable.
-- Suggested: Call 01908 698800 or email info@healthwatchmiltonkeynes.co.uk. The council page links to the local Healthwatch website and provides current contact details.
-- Why: The current council page gives the new enquiry number and links to the local Healthwatch website.
-- Evidence summary: The page lists 01908 698800, the existing enquiry email and a direct link to Healthwatch Milton Keynes.
-- Source: <https://www.milton-keynes.gov.uk/adult-social-care/adult-social-care-directory/healthwatch-milton-keynes>
-- First found: 2026-12-21; last seen: 2026-12-21.
-
-### Moon and Stars Yoga - Milton Keynes — milton-keynes
-Field: **description**
-- Current: Group Vinyasa yoga at Cross and Stable Church in Milton Keynes. The provider also advertises occasional sound baths.
-- Suggested: Group Vinyasa yoga in Downs Barn, Milton Keynes. The provider also advertises occasional sound baths.
-- Why: The provider's current homepage gives Downs Barn as the location and no longer names Cross and Stable Church.
-- Evidence summary: The current Yoga Classes section lists Monday 7pm Vinyasa and the location Milton Keynes, Downs Barn; the Sound Baths section remains present.
-- Source: <https://www.moonandstarsyoga.co.uk/>
-- First found: 2026-12-21; last seen: 2026-12-21.
-
-### Moon and Stars Yoga - Milton Keynes — milton-keynes
-Field: **access**
-- Current: Use the provider website to enquire or book. It advertises Monday yoga at 7pm at Cross and Stable Church; confirm the next session before travelling.
-- Suggested: Use the provider website to enquire or book. It advertises Monday Vinyasa yoga at 7pm in Downs Barn; confirm the next session before travelling.
-- Why: The current homepage retains the Monday time but gives Downs Barn as the location.
-- Evidence summary: The current homepage lists Mondays at 7pm, Vinyasa with aromatherapy, in Milton Keynes, Downs Barn, and links to booking.
-- Source: <https://www.moonandstarsyoga.co.uk/>
+### POhWER — independent advocacy in Brent — brent
+Field: **phone**
+- Current: 
+- Suggested: 0300 456 2370
+- Why: The current provider page publishes this contact number for help identifying the right Brent advocacy route.
+- Evidence summary: POhWER directs people who are unsure whether they can get an advocate to contact 0300 456 2370.
+- Source: <https://www.pohwer.net/brent>
 - First found: 2026-12-21; last seen: 2026-12-21.
 
 

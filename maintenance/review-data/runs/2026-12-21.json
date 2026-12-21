@@ -796,6 +796,325 @@
       ],
       "kind": "regular",
       "fingerprint": "a8f0313682ca095173969ccfd1647b2a19eb836b8cb1b7f8846aa205ba2b6838"
+    },
+    {
+      "id": "westminster-healthwatch",
+      "status": "no_change_found",
+      "summary": "The readable host page still describes Healthwatch Westminster as the borough’s independent health and social-care champion. Its linked dedicated website could not be opened, so the existing host-page route and access warning remain appropriate.",
+      "checkedFields": [
+        "name",
+        "description",
+        "access",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.advocacyproject.org.uk/service/healthwatch-wesminster/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The Advocacy Project page names the service, Westminster coverage, its role and the dedicated-site link."
+        },
+        {
+          "url": "https://www.healthwatchwestminster.org.uk/",
+          "ownerType": "provider",
+          "retrieval": "failed",
+          "note": "The dedicated website linked by the host page could not be read during this check; this does not establish that the service has closed."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "c13ce148556cef025f1073183b514b44574b1c92ca6a003d769829576742750c"
+    },
+    {
+      "id": "camden-discovered-55ea4316993a",
+      "status": "changes_found",
+      "summary": "Camden Council’s current service page confirms the named offer, age 16+ coverage, support, self-referral route and duty contact. A council professional-referral page also explicitly states that the service covers people living, working or studying in Camden.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://www.camden.gov.uk/camden-safety-net",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "Readable council page confirms the service, support, age threshold, direct access routes and duty number."
+        },
+        {
+          "url": "https://www.camden.gov.uk/make-a-professional-referral-to-camden-safety-net",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "Readable council page explicitly states live, work or study coverage and explains the separate professional route."
+        }
+      ],
+      "findings": [
+        {
+          "field": "who",
+          "currentValue": "People of all genders aged 16 or over who are affected by domestic abuse in Camden.",
+          "proposedValue": "People of all genders aged 16 or over who live, work or study in Camden and are affected by domestic abuse.",
+          "reason": "The current council pages explicitly state all genders, age 16+ and live, work or study coverage.",
+          "sourceUrl": "https://www.camden.gov.uk/camden-safety-net",
+          "evidence": "Camden Council describes support for victims of all genders aged 16+; its professional page states that clients may live, work or study in Camden.",
+          "priority": "normal"
+        },
+        {
+          "field": "phone",
+          "currentValue": "",
+          "proposedValue": "020 7974 2526",
+          "reason": "The readable council service page publishes this duty-worker number for direct contact.",
+          "sourceUrl": "https://www.camden.gov.uk/camden-safety-net",
+          "evidence": "The service page lists 020 7974 2526 as the Camden Safety Net duty-worker number.",
+          "priority": "normal"
+        },
+        {
+          "field": "coverage",
+          "currentValue": "People aged 16 or over affected by domestic abuse in the London Borough of Camden.",
+          "proposedValue": "People aged 16 or over who live, work or study in Camden and are affected by domestic abuse.",
+          "reason": "The council’s current referral information explicitly covers people living, working or studying in Camden.",
+          "sourceUrl": "https://www.camden.gov.uk/make-a-professional-referral-to-camden-safety-net",
+          "evidence": "Camden Council states that the service supports victims currently living, working or studying in Camden.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "4695b846d8f794d37e0ca232563c3f006e8920e32d0f2724b2ec9b2649acd331"
+    },
+    {
+      "id": "hillingdon-discovered-2f4538f94752",
+      "status": "no_change_found",
+      "summary": "Hillingdon Council’s current page confirms the service name, independent and confidential advocacy, Hillingdon residence, age 16+ risk assessment and safety planning, and the published contact route.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://pre.hillingdon.gov.uk/domestic-abuse/hillingdon-domestic-abuse-advocacy-service",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "Readable council page confirms the named service, scope, adult age threshold, phone, email and referral information."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "bb0413f1b50a1ae6489041fd0adce32aca36428d265e492a2c8186ec19891868"
+    },
+    {
+      "id": "westminster-discovered-3e16e59e10e0",
+      "status": "changes_found",
+      "summary": "Cranstoun’s readable provider page confirms free weekday support in Westminster, practical and emotional support, and a direct Westminster number. Westminster Council confirms male residents aged 16+ with or without children.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://cranstoun.org/help-and-advice/domestic-abuse/male-victims-service/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable provider page confirms free support, service content, weekday hours and the Westminster phone."
+        },
+        {
+          "url": "https://www.westminster.gov.uk/housing/tenants/support-services/domestic-abuse",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "Readable council page confirms Westminster male residents aged 16+ with or without children."
+        }
+      ],
+      "findings": [
+        {
+          "field": "phone",
+          "currentValue": "",
+          "proposedValue": "0203 326 8764",
+          "reason": "Cranstoun’s current provider page publishes this number for the Westminster location.",
+          "sourceUrl": "https://cranstoun.org/help-and-advice/domestic-abuse/male-victims-service/",
+          "evidence": "The Westminster location block lists 0203 326 8764.",
+          "priority": "normal"
+        },
+        {
+          "field": "check",
+          "currentValue": "The service is available on weekdays and support is personalised. Contact Cranstoun to confirm current availability, the safest way to communicate and whether the service fits your circumstances.",
+          "proposedValue": "The service is free and available on weekdays, and support is personalised. Contact Cranstoun to confirm current availability, the safest way to communicate and whether the service fits your circumstances.",
+          "reason": "The provider page explicitly states that the service is free and available Monday to Friday; the existing capacity caveat remains necessary.",
+          "sourceUrl": "https://cranstoun.org/help-and-advice/domestic-abuse/male-victims-service/",
+          "evidence": "Cranstoun states that the service is free and gives weekday hours, while describing personalised support rather than guaranteed capacity.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "b953a11de65f3f6162190869f3b4c636cf702efcb7ea186d4a919b76e139b496"
+    },
+    {
+      "id": "brent-discovered-e0cab033ff28",
+      "status": "changes_found",
+      "summary": "Crisis’s current Brent page confirms the offer, age 16+, in-person weekday self-referral, staff-dependent drop-in, direct phone and stated Brent and North West London coverage.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://www.crisis.org.uk/get-help/brent/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable provider page confirms the named centre, support, eligibility, direct route, opening arrangements, phone and area served."
+        }
+      ],
+      "findings": [
+        {
+          "field": "phone",
+          "currentValue": "",
+          "proposedValue": "0208 965 2561",
+          "reason": "Crisis’s current Brent page publishes this centre number.",
+          "sourceUrl": "https://www.crisis.org.uk/get-help/brent/",
+          "evidence": "The contact section lists 0208 965 2561 and weekday line hours.",
+          "priority": "normal"
+        },
+        {
+          "field": "coverage",
+          "currentValue": "Brent. The centre is based in Harlesden; ask the provider about access if you live outside Brent.",
+          "proposedValue": "Brent and North West London. The centre is based in Harlesden; ask the provider about access if you live outside Brent.",
+          "reason": "The provider now explicitly labels the areas covered as Brent and North West London.",
+          "sourceUrl": "https://www.crisis.org.uk/get-help/brent/",
+          "evidence": "The current Crisis page states “Areas covered: Brent and North West London” and keeps the service location in Harlesden.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "fa7f7221fd06a79762ab7ae5347dd2ec7f459078d342c83cdc37d39ba9e86822"
+    },
+    {
+      "id": "camden-discovered-6d6526552529",
+      "status": "no_change_found",
+      "summary": "The live Camden Council finder and its readable about page still describe local community food support for Camden residents, with free and pay-what-you-can options and arrangements that vary by provider.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://findfood.camden.gov.uk/",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "Readable council finder confirms local, flexible food-support options."
+        },
+        {
+          "url": "https://findfood.camden.gov.uk/about",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "Readable about page confirms Camden residents, separate community providers and differing collection or delivery options."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "ba5951c8aca1bd1d44a9fe64a4d0f3eafdb87d18d6cbb3f9eb600acb6b8b753a"
+    },
+    {
+      "id": "brent-discovered-d56492fdf6e3",
+      "status": "changes_found",
+      "summary": "POhWER’s current Brent page confirms the four listed advocacy types, different referral forms and a direct number for people unsure about eligibility or the correct service.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://www.pohwer.net/brent",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable provider page confirms Brent services, referral routes and the general contact number."
+        }
+      ],
+      "findings": [
+        {
+          "field": "phone",
+          "currentValue": "",
+          "proposedValue": "0300 456 2370",
+          "reason": "The current provider page publishes this contact number for help identifying the right Brent advocacy route.",
+          "sourceUrl": "https://www.pohwer.net/brent",
+          "evidence": "POhWER directs people who are unsure whether they can get an advocate to contact 0300 456 2370.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "b8427eb462481f3d6e3aa0d7d4d77e7d328351f5a6f113b4fde803c71724da26"
+    },
+    {
+      "id": "camden-discovered-dcd22999580d",
+      "status": "changes_found",
+      "summary": "The law centre’s current pages confirm free independent legal advice in the listed areas, Camden coverage, the online route and a Camden telephone helpline with limited published hours.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://nwllc.org.uk/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable provider home page confirms free independent advice, legal areas, Camden and Brent coverage and online contact."
+        },
+        {
+          "url": "https://nwllc.org.uk/contact",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable contact page publishes the Camden helpline number and opening hours."
+        }
+      ],
+      "findings": [
+        {
+          "field": "phone",
+          "currentValue": "",
+          "proposedValue": "020 7284 6510",
+          "reason": "The current provider contact page publishes this Camden telephone helpline number.",
+          "sourceUrl": "https://nwllc.org.uk/contact",
+          "evidence": "The Camden contact section lists 020 7284 6510, with telephone hours Monday, Wednesday and Friday, 10am to noon.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "6c83746474d81f59144a906f45feee21c5f2434bdab682fea2dfb03e51c7f092"
     }
   ]
 }
