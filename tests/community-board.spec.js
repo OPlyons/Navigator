@@ -1,0 +1,74 @@
+import {test,expect} from '@playwright/test';
+import AxeBuilder from '@axe-core/playwright';
+import {testDatabase} from './local-board.mjs';
+import {releaseReviewed} from '../maintenance/community/review.mjs';
+import worker from '../community/worker.mjs';
+import {interceptSentry} from './support.js';
+
+// Route the browser through the real handler, with local SQLite instead of D1.
+test('A submitted picture needs private approval, then appears and can be reported',async({page})=>{
+ const {db,env}=testDatabase();
+ const origin='https://navigator.lxportal.space';
+ try{
+  await interceptSentry(page);
+  await page.route('**/api/corkboard**',async route=>{
+   const sent=route.request(), method=sent.method(), headers=sent.headers();
+   const url=new URL(sent.url());
+   if(method==='POST'){
+    expect(headers.origin).toEqual(url.origin);
+    headers.origin=origin;
+   }
+   const req=new Request(origin+url.pathname+url.search,{method,headers,body:sent.postDataBuffer()});
+   const response=await worker.fetch(req,env);
+   await route.fulfill({status:response.status,headers:Object.fromEntries(response.headers),body:await response.text()});
+  });
+  await page.goto('/');
+  await page.locator('.community-link').click();
+  await expect(page.locator('.guide')).toHaveCount(4);
+  await page.locator('.pin-action').click();
+  await page.selectOption('[name=area]','brent');
+  await page.selectOption('[name=category]','Events');
+  await page.fill('[name=title]','Book club');
+  await page.fill('[name=body]','An event in the library on Saturday.');
+  await page.check('[name=consent]');
+  await page.setInputFiles('#file','public/community/canal.webp');
+  await expect(page.locator('#preview')).toBeVisible();
+  await page.fill('[name=alt]','Canal in London');
+  await page.locator('#submit').click();
+  await expect(page.locator('#receipt')).toBeVisible();
+  const pending=db.prepare('SELECT * FROM pending_review').get();
+  await expect(page.locator('#receipt')).toHaveText(pending.receipt);
+  await page.goto('/community/#board/brent');
+  await page.reload();
+  await expect(page.locator('.guide')).toHaveCount(4);
+  await expect(page.getByText('Book club')).toHaveCount(0);
+  const {sql,params}=releaseReviewed(pending,pending.pictureKey);
+  db.prepare(sql).get(...params);
+  await page.reload();
+  await page.locator('.open').click();
+  await expect(page.locator('#material canvas')).toBeVisible();
+  await page.locator('#modal [data-cmd=bookmark]').click();
+  await page.locator('#modal [data-cmd=close]').first().click();
+  await page.locator('#saved').click();
+  await page.locator('.open').click();
+  await page.locator('#modal [data-cmd=report]').click();
+  await page.selectOption('[name=reason]','privacy');
+  await page.locator('#report [type=submit]').click();
+  await expect(page.getByText('Notice reported')).toBeVisible();
+  expect(db.prepare('SELECT count(*) n FROM public_notices').get().n).toBe(0);
+  await page.reload();
+  await expect(page.locator('.open')).toHaveCount(0);
+ }finally{await page.unrouteAll({behavior:'wait'});db.close();}
+});
+
+test('The board, compose form and privacy page are accessible with no queue data',async({page})=>{
+ await page.route('**/api/corkboard',r=>r.fulfill({json:{notices:[]}}));
+ const check=async()=>expect((await new AxeBuilder({page}).analyze()).violations.map(x=>x.id)).toEqual([]);
+ await page.goto('/community/');
+ await expect(page.locator('.guide')).toHaveCount(4);
+ await check();
+ await page.locator('.pin-action').click();
+ await check();
+ await page.goto('/community/privacy/');
+ await check();
+});

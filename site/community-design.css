@@ -24,6 +24,13 @@ button:focus-visible,a:focus-visible,summary:focus-visible,select:focus-visible,
 .line-icon{fill:none;stroke:currentColor;stroke-width:1.85;stroke-linecap:round;stroke-linejoin:round}
 .navigator-masthead{display:block;border:0;border-bottom:var(--stroke);background:var(--white);padding:0;position:relative;z-index:4}
 .neo-bar{width:min(calc(100% - var(--edge) * 2),var(--max));margin:auto;min-height:4.12rem;display:flex;align-items:center;gap:clamp(1rem,2.4vw,2.7rem)}
+.brand-links{display:flex;align-items:center;gap:clamp(.6rem,1vw,1rem);flex:none}
+.community-link{display:inline-flex;align-items:center;justify-content:center;gap:.35rem;min-height:2.75rem;padding:.2rem .5rem;border:var(--stroke);background:var(--peach);box-shadow:2px 2px 0 var(--ink);font:780 .9rem/1.08 var(--body);text-align:center;text-decoration:none}
+.community-link span{max-width:min-content;overflow-wrap:normal}
+.community-link svg{width:1.4em;height:1.4em;flex:none}
+.community-link:is(:hover,:focus-visible,[aria-current=page]){text-decoration:underline;text-decoration-thickness:2px}
+.no-pictures .community-link svg{display:none}
+.low-energy .community-link{box-shadow:none}
 .neo-brand{flex:none;display:inline-flex;align-items:center;gap:.6rem;font:790 1.14rem/.96 var(--body);letter-spacing:-.055em;color:var(--ink);text-decoration:none}
 .neo-brand-mark{width:2.52rem;height:2.52rem;background:var(--acid);display:grid;place-items:center;border:var(--stroke);transform:rotate(-4deg);box-shadow:2px 2px 0 var(--ink)}
 .neo-brand-mark .neo-ico{width:88%;height:88%}
@@ -320,11 +327,13 @@ main>.page:not(#support) p{font-size:1rem;line-height:1.48}
 @media(max-width:32rem){
  .large .neo-bar{display:grid;grid-template-columns:1fr auto auto;gap:.38rem;padding:.4rem 0}
  .large .neo-utility{display:contents}
- .large .neo-brand{grid-row:1;grid-column:1}
+ .large .brand-links{display:contents}
+ .large .community-link{grid-area:2 / 1 / 3 / -1}
+ .large .community-link span{max-width:none}
  .large #reading-options{grid-row:1;grid-column:2}
  .large #menu-toggle{grid-row:1;grid-column:3}
- .large .support-shortcuts{grid-row:2;grid-column:1/-1}
- .large #primary-nav{grid-row:3;grid-column:1/-1}
+ .large .support-shortcuts{grid-row:3;grid-column:1/-1}
+ .large .neo-bar #primary-nav{grid-row:4;grid-column:1/-1}
  .large #support .activity-choices{grid-template-columns:repeat(2,minmax(0,1fr))}
  .large #support .other-areas{grid-template-columns:1fr}
  .large #support #borough-map,.no-pictures #support #borough-map{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -391,7 +400,7 @@ html:not(.js) #menu-toggle{display:none}
   padding-block:.35rem .7rem;
  }
  .neo-bar:has(#reading-options[open]) .neo-utility,#reading-options[open]{display:contents}
- .neo-bar:has(#reading-options[open]) .neo-brand{grid-area:1 / 1;justify-self:start}
+ .neo-bar:has(#reading-options[open]) .brand-links{grid-area:1 / 1;justify-self:start}
  .neo-bar:has(#reading-options[open]) #primary-nav{grid-area:1 / 2;margin-left:0;justify-content:flex-end;flex-wrap:wrap;gap:0 1rem}
  #reading-options[open]::details-content{display:block;grid-area:2 / 1 / 3 / -1;min-width:0}
  #reading-options[open]>summary{grid-area:1 / 3}
@@ -589,20 +598,36 @@ main>.page .info-panel,.crisis-page .crisis-borough-card,.crisis-page details,.d
  #primary-nav{column-gap:1rem}
  #primary-nav a:is([data-nav=resources],[data-nav=contact]){white-space:normal;text-align:center;line-height:1.12;overflow-wrap:normal;max-width:min-content}
 }
-@media(min-width:1150px) and (max-width:1330px){
+@media(min-width:1150px) and (max-width:1500px){
  .neo-bar{gap:.65rem}
  #primary-nav{column-gap:.8rem}
  #primary-nav a:is([data-nav=support],[data-nav=guides]){white-space:normal;text-align:center;line-height:1.12;overflow-wrap:normal;max-width:min-content}
  #energy-toggle,#crisis-help-button{font-size:.88rem;padding-inline:.49rem}
 }
+@media(min-width:1150px) and (max-width:1360px){
+ .neo-brand{font-size:1rem;gap:.4rem}
+ .neo-brand-mark{width:2.1rem;height:2.1rem}
+ #primary-nav{column-gap:.55rem}
+ #primary-nav a{font-size:.88rem}
+}
+@media(min-width:1150px) and (max-width:1220px){
+ :root:not(.large) .support-shortcuts #energy-toggle{white-space:normal;width:9.4rem;line-height:1.12;padding-block:.2rem;text-wrap:balance}
+ :root:not(.large) .support-shortcuts #energy-toggle[aria-pressed=true]{width:10.6rem;gap:.2rem}
+ .support-shortcuts #energy-toggle svg{width:1.85rem}
+}
+@media(min-width:1150px) and (max-width:1230px),(max-width:27rem){
+ .community-link svg{display:none}
+}
 @media(min-width:55.01rem) and (max-width:1149px){
+ .neo-bar:has(#reading-options[open]) .brand-links{flex-wrap:wrap}
  .neo-bar:has(#reading-options[open]) #menu-toggle{grid-area:1 / 5}
  .neo-bar:has(#reading-options[open]) #primary-nav{grid-area:3 / 1 / 4 / -1}
 }
 @media(max-width:48rem){
  .neo-bar:has(.support-shortcuts){display:grid;grid-template-columns:1fr auto auto;gap:.55rem;padding-bottom:.65rem}
  .neo-utility:has(.support-shortcuts){display:contents}
- .neo-brand{grid-area:1 / 1;min-width:0}
+ .brand-links{grid-area:1 / 1;min-width:0;flex-wrap:wrap;justify-content:space-between}
+ .community-link{padding-inline:.35rem}
  #reading-options{grid-area:1 / 2}
  #menu-toggle{grid-area:1 / 3}
  .support-shortcuts{grid-row:2;grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)}
@@ -613,21 +638,25 @@ main>.page .info-panel,.crisis-page .crisis-borough-card,.crisis-page details,.d
 @media(max-width:22rem){
  .support-shortcuts #energy-toggle svg{width:1.85rem}
  .support-shortcuts #energy-toggle,.support-shortcuts #crisis-help-button{font-size:.86rem}
+ .brand-links{display:contents}
+ .community-link{grid-area:2 / 1 / 3 / -1}
+ .community-link span{max-width:none}
+ .support-shortcuts{grid-row:3}
+ .neo-bar #primary-nav{grid-row:4}
 }
-@media(min-width:1581px){
+@media(min-width:1630px){
  .reading-name{display:inline;overflow-wrap:normal;min-width:min-content}
- #primary-nav a:is([data-nav=resources],[data-nav=contact]){max-width:none;white-space:nowrap}
 }
 
 @media(min-width:1150px) and (max-width:1840px){
  .large .reading-name{display:none}
  .large #primary-nav a:is([data-nav=resources],[data-nav=contact]){white-space:normal;max-width:min-content}
 }
-@media(min-width:1150px) and (max-width:1500px){
- .large .neo-bar{padding-block:.4rem}
- .large #primary-nav{row-gap:.4rem}
-}
 @media(min-width:1150px){
+ /* Give the menu its own row when the reader chooses larger text. */
+ .large .neo-bar{flex-wrap:wrap;justify-content:space-between;row-gap:.25rem;padding-block:.4rem}
+ .large #primary-nav{order:3;flex-basis:100%;justify-content:center}
+ .large .neo-bar:has(#reading-options[open]) #primary-nav{grid-area:3 / 1 / 4 / -1;justify-content:center}
  #primary-nav{align-items:stretch}
  #primary-nav a[data-nav=contact]{min-width:4.45em}
 }
