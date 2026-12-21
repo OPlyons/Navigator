@@ -259,6 +259,301 @@
       "failureReason": "The provider page was blocked. Authoritative network pages support the core offer but do not provide readable primary evidence for the listing’s eligibility wording or current route-condition and cancellation advice.",
       "kind": "retry",
       "fingerprint": "c19c26c330b92181d857511853eef319ec1c48323939cf2813f36c7f3b481f15"
+    },
+    {
+      "id": "wider-walking-football-london",
+      "status": "no_change_found",
+      "summary": "London FA’s current page still describes walking football as a slower-paced, inclusive and sociable form of football, usually aimed at over-50s, and lists London sessions while noting that some sessions have age restrictions.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://www.londonfa.com/play/adult-male/walking-football",
+          "ownerType": "official_network",
+          "retrieval": "page",
+          "note": "Readable current London FA page describes the offer, age variation, social purpose and London session list. It does not publish a single cost applying to every club."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "461d8237f7b467000a3b483121492d15a45e3681304c454646259d0b4b7abe13"
+    },
+    {
+      "id": "wider-wi",
+      "status": "no_change_found",
+      "summary": "The WI’s current membership pages continue to offer local and virtual women’s groups, activities, learning and community involvement through the Find a WI route, with paid membership and group-specific visiting arrangements.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://www.thewi.org.uk/join-and-support-us/become-a-wi-member",
+          "ownerType": "official_network",
+          "retrieval": "page",
+          "note": "Readable current NFWI page confirms local and virtual meetings, group search, activities, friendship and learning."
+        },
+        {
+          "url": "https://www.thewi.org.uk/join-and-support-us/become-a-wi-member/subscription-rates",
+          "ownerType": "official_network",
+          "retrieval": "page",
+          "note": "Readable current NFWI page confirms that membership subscriptions apply and gives 2026/27 rates."
+        },
+        {
+          "url": "https://worcestershire.thewi.org.uk/become-a-member",
+          "ownerType": "official_network",
+          "retrieval": "official_indexed",
+          "note": "An indexed WI federation page says prospective members should contact a group before visiting and may be asked for a small visitor fee; arrangements remain group-specific."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "4b40e2bb48f1afa89e89c744630ad8ea84b73fdbd1c89c88280b5f123ad41035"
+    },
+    {
+      "id": "harrow-dawn-counselling",
+      "status": "changes_found",
+      "summary": "DAWN’s current indexed primary pages still support the multilingual, culturally appropriate counselling offer, including women-only and gender-neutral times, but its About page shows a different telephone digit from the directory. Because the provider pages could not be reopened as readable pages, the phone correction remains queued rather than published.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "phone",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://www.dawncharitabletrust.org.uk/counselling-services/",
+          "ownerType": "provider",
+          "retrieval": "official_indexed",
+          "note": "Current indexed provider text confirms multilingual, culturally appropriate counselling, women-only and gender-neutral times, relationship and family therapy, and support for young people aged 13 to 18."
+        },
+        {
+          "url": "https://www.dawncharitabletrust.org.uk/about-us/",
+          "ownerType": "provider",
+          "retrieval": "official_indexed",
+          "note": "Current indexed provider contact text shows 020 8437 6796, but the page could not be reopened for readable primary-page confirmation."
+        }
+      ],
+      "findings": [
+        {
+          "field": "phone",
+          "currentValue": "020 8427 6796",
+          "proposedValue": "020 8437 6796",
+          "reason": "DAWN’s current indexed About page shows a different digit in the telephone number. Readable primary confirmation is required before publication.",
+          "sourceUrl": "https://www.dawncharitabletrust.org.uk/about-us/",
+          "evidence": "The provider’s indexed contact section displays Tel: 020 8437 6796; the live page was not readable through the research tool.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "7b1fbfa87043c7d41b2f37f2cbd941c3a4ad054925e56392dc205dadb5270f6a"
+    },
+    {
+      "id": "surrey-game-n-play-dorking",
+      "status": "no_change_found",
+      "summary": "Game n Play’s current pages still provide a board-game library and table-booking route, recommend booking without requiring it, and direct same-day visitors to the listed telephone number.",
+      "checkedFields": [
+        "name",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://game-n-play.co.uk/bookings/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable current booking page confirms the booking form, that advance booking is recommended but not essential, and the same-day contact number."
+        },
+        {
+          "url": "https://game-n-play.co.uk/pay-board-games-at-game-n-play/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable current provider page confirms the named venue and its board-game library. Current club details and table charges were not stated on the pages reviewed."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "99542323670c3f2b8f7dd62ecf9d718e83081e245d84feaacd796eccfa44f7f6"
+    },
+    {
+      "id": "kensington-chelsea-cove",
+      "status": "changes_found",
+      "summary": "CNWL now states that the Kensington, Chelsea and Westminster Cove is open access: adults 18+ in the catchment can attend without an appointment from 2pm to 10pm daily. It also publishes a direct borough number and confirms telephone and video sessions, so the directory’s retained limited-support/no-phone warning is out of date.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://www.cnwl.nhs.uk/services/coves",
+          "ownerType": "nhs",
+          "retrieval": "page",
+          "note": "Readable current CNWL page confirms open access without appointment, daily hours, KCW age threshold, catchment, face-to-face/telephone/video routes, exclusions, location and direct borough number."
+        }
+      ],
+      "findings": [
+        {
+          "field": "access",
+          "currentValue": "CNWL lists walk-in support at 57 Goldney Road, W9 2AR, from 2pm to 10pm daily. Ask your care team or NHS 111 about current access if unsure.",
+          "proposedValue": "Adults 18+ in the local catchment can attend without an appointment at 57 Goldney Road, W9 2AR, from 2pm to 10pm daily. CNWL also lists telephone and video sessions; speak to the Cove or your care team about the most suitable route.",
+          "reason": "The current CNWL page explicitly describes the KCW Cove as open access and lists in-person, telephone and video routes.",
+          "sourceUrl": "https://www.cnwl.nhs.uk/services/coves",
+          "evidence": "CNWL says residents can turn up without an appointment between 2pm and 10pm Monday to Sunday, and that the KCW Cove is for people aged 18+.",
+          "priority": "urgent"
+        },
+        {
+          "field": "check",
+          "currentValue": "Hestia previously reported limited support and no phone contact. Its service update could not be reopened on 26 November 2026, so the current restriction is unconfirmed. Check before travelling. CNWL says the service cannot support someone currently under the influence of alcohol or drugs.",
+          "proposedValue": "The Cove is open access without an appointment from 2pm to 10pm daily. CNWL says it cannot support people who are under the influence of alcohol or drugs or who are outside the CNWL catchment.",
+          "reason": "The current NHS page supersedes the retained unconfirmed limited-support/no-phone warning and gives the current access exclusions.",
+          "sourceUrl": "https://www.cnwl.nhs.uk/services/coves",
+          "evidence": "CNWL now states open access and lists only the current under-the-influence and outside-catchment exclusions on the page.",
+          "priority": "urgent"
+        },
+        {
+          "field": "phone",
+          "currentValue": "",
+          "proposedValue": "07827 437081",
+          "reason": "The current CNWL page now publishes a direct contact number for the Kensington, Chelsea and Westminster Cove.",
+          "sourceUrl": "https://www.cnwl.nhs.uk/services/coves",
+          "evidence": "The official NHS page lists 07827 437081 under the Kensington, Chelsea and Westminster Cove contact details.",
+          "priority": "urgent"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "e3be2d0590553df5f88418f8704586d721acf3cd61b60a51f60e980e5cee112f"
+    },
+    {
+      "id": "kensington-chelsea-discovered-e4529f62d2cf",
+      "status": "no_change_found",
+      "summary": "CNWL’s current MHCAS page continues to confirm a 24-hour, seven-day NHS walk-in mental-health crisis assessment service at St Charles Hospital for adults over 18 from the five listed boroughs who do not have an urgent medical need.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://www.cnwl.nhs.uk/services/mental-health-services/adult-and-older-adult/st-charles-hospital/mental-health-crisis-assessment-service-mhcas",
+          "ownerType": "nhs",
+          "retrieval": "page",
+          "note": "Readable current CNWL page confirms walk-in self-referral, age, urgent-medical-need exclusion, borough coverage, 24/7 opening, assessment and onward care planning, and the St Charles location."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "9ee49c5aa96b895cb257c66b902f3f5b4df6a7d0de44250a80e28b6bfc25a62c"
+    },
+    {
+      "id": "westminster-cove",
+      "status": "changes_found",
+      "summary": "CNWL now states that the Kensington, Chelsea and Westminster Cove is open access: adults 18+ in the catchment can attend without an appointment from 2pm to 10pm daily. It also publishes a direct borough number and confirms telephone and video sessions, so the directory’s retained limited-support/no-phone warning is out of date.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://www.cnwl.nhs.uk/services/coves",
+          "ownerType": "nhs",
+          "retrieval": "page",
+          "note": "Readable current CNWL page confirms open access without appointment, daily hours, KCW age threshold, catchment, face-to-face/telephone/video routes, exclusions, location and direct borough number."
+        }
+      ],
+      "findings": [
+        {
+          "field": "access",
+          "currentValue": "CNWL lists walk-in support at 57 Goldney Road, W9 2AR, from 2pm to 10pm daily. Ask your care team or NHS 111 about current access if unsure.",
+          "proposedValue": "Adults 18+ in the local catchment can attend without an appointment at 57 Goldney Road, W9 2AR, from 2pm to 10pm daily. CNWL also lists telephone and video sessions; speak to the Cove or your care team about the most suitable route.",
+          "reason": "The current CNWL page explicitly describes the KCW Cove as open access and lists in-person, telephone and video routes.",
+          "sourceUrl": "https://www.cnwl.nhs.uk/services/coves",
+          "evidence": "CNWL says residents can turn up without an appointment between 2pm and 10pm Monday to Sunday, and that the KCW Cove is for people aged 18+.",
+          "priority": "urgent"
+        },
+        {
+          "field": "check",
+          "currentValue": "Hestia previously reported limited support and no phone contact. Its service update could not be reopened on 26 November 2026, so the current restriction is unconfirmed. Check before travelling. CNWL says the service cannot support someone currently under the influence of alcohol or drugs.",
+          "proposedValue": "The Cove is open access without an appointment from 2pm to 10pm daily. CNWL says it cannot support people who are under the influence of alcohol or drugs or who are outside the CNWL catchment.",
+          "reason": "The current NHS page supersedes the retained unconfirmed limited-support/no-phone warning and gives the current access exclusions.",
+          "sourceUrl": "https://www.cnwl.nhs.uk/services/coves",
+          "evidence": "CNWL now states open access and lists only the current under-the-influence and outside-catchment exclusions on the page.",
+          "priority": "urgent"
+        },
+        {
+          "field": "phone",
+          "currentValue": "",
+          "proposedValue": "07827 437081",
+          "reason": "The current CNWL page now publishes a direct contact number for the Kensington, Chelsea and Westminster Cove.",
+          "sourceUrl": "https://www.cnwl.nhs.uk/services/coves",
+          "evidence": "The official NHS page lists 07827 437081 under the Kensington, Chelsea and Westminster Cove contact details.",
+          "priority": "urgent"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "167260fb01994c73b354fa0faf215aab211111c93d38832f90aba33555be91f5"
+    },
+    {
+      "id": "harrow-discovered-f5b5c4712d24",
+      "status": "no_change_found",
+      "summary": "Harrow Council’s current Safe Havens page continues to describe free local places for anyone who feels scared, threatened, harassed or vulnerable, with a current map and daily opening list and a warning that festive hours may vary.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://www.harrow.gov.uk/safehavens",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "Readable current council page confirms the scheme, audience, types of support, borough locations, map/daily list and festive-hours warning. Its daily list still displays Roxeth Library, so the existing separate refurbishment notice is retained rather than treated as newly verified."
+        },
+        {
+          "url": "https://www.harrow.gov.uk/libraries/harrow-library-branches",
+          "ownerType": "council",
+          "retrieval": "official_indexed",
+          "note": "Current indexed council library page says Roxeth Library is temporarily closed for refurbishment until an intended spring 2027 reopening, supporting retention of the existing notice."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "87552d2f48c75a70a9d52f19546c8ac2ebfa18e3ca3e790db964908c6779a1ae"
     }
   ]
 }
