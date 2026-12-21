@@ -401,7 +401,7 @@ function compose(){
   <label id="altField" class="field" hidden><span>Picture description</span><input type="text" name="alt" maxlength="180" placeholder="Describe the picture for someone who can’t see it."></label>
   <fieldset><legend>Paper colour</legend><div class="swatches">${Object.entries(colours).map(([key,name],i)=>`<label title="${name}" style="--sheet:var(--${key})"><input type="radio" aria-label="${name}" name="colour" value="${key}" ${i===0?'checked':''}>${icon('check')}</label>`).join('')}</div></fieldset>
   <p>Leave out personal names, private addresses, phone numbers, emails, health information and photos of people.</p>
-  <p class="sub">After an automated text check, Oscar reviews submissions privately with AI support in ChatGPT. He may edit for clarity and layout. <a href="/community/privacy/" target="_blank" rel="noopener">How we use submissions (new tab)</a></p>
+  <p class="sub">After an automated text check, Oscar reviews submissions privately with help from AI. He may edit for clarity and layout. <a href="/community/privacy/" target="_blank" rel="noopener">How we use submissions (new tab)</a></p>
   <label class="terms"><input required type="checkbox" name="consent"><span>I have permission to share this publicly, including any picture or leaflet. I’ve left out personal details and agree to the review described above.</span></label>
   ${urgency}${failure}
   <div class="row">${btn('close','Cancel','','text-btn')}<button type="submit" id="submit" class="btn primary">${icon('papers')}Submit for review</button></div>
@@ -476,7 +476,7 @@ function guidelines(){
     <li>Keep it kind. No sales, fundraising requests, abuse or unsafe advice.</li>
     <li>If something worries you, open the notice and choose <strong>Report notice</strong>. We hide reported notices while we check them.</li>
   </ul>
-  <p>Oscar checks submissions on Monday mornings with AI support in ChatGPT. Published notices and pictures come down after 28 days. <a href="/community/privacy/">Corkboard privacy</a></p>
+  <p>Oscar checks submissions on Monday mornings with help from AI. Published notices and pictures come down after 28 days. <a href="/community/privacy/">Corkboard privacy</a></p>
   <p class="sub">Saved notices use bookmarks on this device. Clear a bookmark by selecting it again.</p>
   ${urgency}
   <div class="row">${btn('close','Close guidelines','','text-btn')}${btn('new','Submit a notice','plus','btn primary')}</div>`,'mint')
