@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-12-20",
+  "updatedOn": "2026-12-21",
   "sourceSnapshot": {
     "url": "https://trello.com/b/qVjC7adv",
     "publisher": "Centre for ADHD & Autism Support (CAAS)",
@@ -10,7 +10,7 @@
     "publishedOutboundLinksReviewed": 375
   },
   "board": {
-    "lastComparedOn": "2026-12-20",
+    "lastComparedOn": "2026-12-21",
     "status": "active_cards_compared",
     "activePublishedCardIds": [
       "0IRkC4Om",
@@ -342,7 +342,7 @@
       }
     ],
     "archivedCards": [],
-    "evidence": "On 20 December, the public board still had 337 active cards on 30 open lists, matching 310 published IDs and 27 known navigation cards. No new resource cards appeared. The board JSON confirms that card 8XkMEmWG was deleted on 14 December; the published collection already labels the study as no longer on the public board and leaves recruitment unconfirmed.",
+    "evidence": "On 21 December, the public board still had 337 active cards on 30 open lists, matching 310 active published IDs and 27 known navigation cards. No new resource cards appeared. The board’s last activity remains the 14 December deletion of card 8XkMEmWG; the published collection already labels that study as absent from the public board and leaves recruitment unconfirmed.",
     "boardLastActivity": "2026-12-14T10:19:30.395Z",
     "activeCardCount": 337,
     "ignoredNavigationCardIds": [
@@ -523,6 +523,17 @@
         "missingPublishedCards": [
           "8XkMEmWG"
         ]
+      },
+      {
+        "day": "2026-12-21",
+        "activeCards": 337,
+        "publishedCards": 311,
+        "unseenCards": 27,
+        "ignoredNavigationCards": 27,
+        "newResourceCards": [],
+        "missingPublishedCards": [
+          "8XkMEmWG"
+        ]
       }
     ],
     "missingCards": [
@@ -531,9 +542,9 @@
         "title": "Research on cognition in older autistic adults",
         "topic": "research",
         "sourceCardUrl": "https://trello.com/c/8XkMEmWG",
-        "checkedOn": "2026-12-20",
+        "checkedOn": "2026-12-21",
         "status": "deleted_from_public_board",
-        "evidence": "The 20 December public board JSON confirms a deleteCard action for this card dated 14 December 2026. The card is absent from the active-card set. This confirms deletion from the board, not whether the research was archived or recruiting; recruitment remains unconfirmed."
+        "evidence": "The 21 December public board JSON still confirms a deleteCard action for this card dated 14 December 2026. The card remains absent from the active-card set. This confirms deletion from the board, not whether the research was archived or recruiting; recruitment remains unconfirmed."
       }
     ]
   },
@@ -2231,11 +2242,11 @@
         "https://www.autism.org.uk/autism-services-directory"
       ],
       "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-21",
+      "nextEligibleCheck": "2026-12-28",
       "dueOn": "2026-12-22",
-      "lastAttempt": "2026-12-18",
+      "lastAttempt": "2026-12-21",
       "lastOutcome": "unable_to_verify",
-      "evidence": "Autism Links’ group directory still returned HTTP 403. The National Autistic Society’s alternative directory is readable, but it does not verify the original offer. Keep the labelled alternative; no closure inferred.",
+      "evidence": "Autism Links’ named support-groups page again returned HTTP 403. The displayed National Autistic Society alternative remains readable and lists UK-wide and local autism-adapted services, but it cannot verify the original directory. Keep the labelled alternative; no closure is inferred.",
       "attempts": [
         {
           "day": "2026-12-17",
@@ -2257,11 +2268,21 @@
           ],
           "evidence": "Autism Links’ group directory still returned HTTP 403. The National Autistic Society’s alternative directory is readable, but it does not verify the original offer. Keep the labelled alternative; no closure inferred.",
           "nextRetry": "2026-12-21"
+        },
+        {
+          "day": "2026-12-21",
+          "outcome": "unable_to_verify",
+          "sourceUrls": [
+            "https://www.autismlinks.co.uk/support-groups",
+            "https://www.autism.org.uk/autism-services-directory"
+          ],
+          "evidence": "Autism Links’ named support-groups page again returned HTTP 403. The displayed National Autistic Society alternative remains readable and lists UK-wide and local autism-adapted services, but it cannot verify the original directory. Keep the labelled alternative; no closure is inferred.",
+          "nextRetry": "2026-12-28"
         }
       ],
-      "nextRetry": "2026-12-21",
-      "retryCount": 1,
-      "consecutiveFailures": 2
+      "nextRetry": "2026-12-28",
+      "retryCount": 2,
+      "consecutiveFailures": 3
     },
     "8XkMEmWG": {
       "title": "Research on cognition in older autistic adults",
@@ -4767,13 +4788,22 @@
       "sourceUrls": [
         "https://benefitsandwork.co.uk/personal-independence-payment-pip/pip-self-test"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-21",
+      "nextEligibleCheck": "2027-01-11",
+      "dueOn": "2027-01-18",
+      "lastAttempt": "2026-12-21",
+      "lastOutcome": "source_confirmed",
+      "evidence": "The current Benefits and Work page identifies the PIP self-test, explains that it estimates daily-living and mobility points, and clearly warns that its result is the user’s own assessment and may differ from an official decision.",
+      "attempts": [
+        {
+          "day": "2026-12-21",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://benefitsandwork.co.uk/personal-independence-payment-pip/pip-self-test"
+          ],
+          "evidence": "The current Benefits and Work page identifies the PIP self-test, explains that it estimates daily-living and mobility points, and clearly warns that its result is the user’s own assessment and may differ from an official decision."
+        }
+      ]
     },
     "IsWEVjyg": {
       "title": "Local Government and Social Care Ombudsman",
@@ -4821,13 +4851,24 @@
       "sourceUrls": [
         "https://www.friendsoffriendz.com/"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-21",
+      "nextEligibleCheck": "2027-01-11",
+      "dueOn": "2027-01-18",
+      "lastAttempt": "2026-12-21",
+      "lastOutcome": "source_confirmed",
+      "evidence": "The current Friends of Friendz terms identify a peer-to-peer platform for meeting potential housemates and room advertisers, state that an account is needed for profiles and listings, and advise that the service does not verify users or properties. The direct homepage remains the current route.",
+      "attempts": [
+        {
+          "day": "2026-12-21",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://www.friendsoffriendz.com/",
+            "https://www.friendsoffriendz.com/terms",
+            "https://www.friendsoffriendz.com/privacy"
+          ],
+          "evidence": "The current Friends of Friendz terms identify a peer-to-peer platform for meeting potential housemates and room advertisers, state that an account is needed for profiles and listings, and advise that the service does not verify users or properties. The direct homepage remains the current route."
+        }
+      ]
     },
     "J2kE6ZLH": {
       "title": "Get Out of Debt",
@@ -10403,15 +10444,15 @@
     }
   },
   "summary": {
-    "asOf": "2026-12-20",
+    "asOf": "2026-12-21",
     "total": 293,
     "sourceChecksOverdue": 0,
-    "eligibleRemaining": 46,
+    "eligibleRemaining": 44,
     "firstDueOn": "2026-12-22",
-    "remainingDueByFirstDeadline": 51,
-    "remainingCapacityByFirstDeadline": 51,
-    "minimumShortfallByFirstDeadline": 0,
-    "capacitySufficient": true,
-    "note": "A supplementary review on 18 December matched 160 named resources to their linked content. It is separate from the 93 routine attempts since 15 December. 51 remain due by 22 December, including five unresolved retries. Capacity is exactly sufficient if the remaining scheduled batches run; additional failures can still affect coverage. The named EACH employment offer remains unconfirmed."
+    "remainingDueByFirstDeadline": 49,
+    "remainingCapacityByFirstDeadline": 48,
+    "minimumShortfallByFirstDeadline": 1,
+    "capacitySufficient": false,
+    "note": "A supplementary review on 18 December matched 160 named resources to their linked content. It is separate from the 96 routine attempts since 15 December. 49 remain due by 22 December, including five unresolved retries. The remaining scheduled capacity is 48, leaving a minimum shortfall of one after today’s failed Autism Links retry. The named EACH employment offer remains unconfirmed."
   }
 }
