@@ -5986,13 +5986,22 @@
       "sourceUrls": [
         "https://www.ombudsman-services.org/"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-21",
+      "nextEligibleCheck": "2027-01-11",
+      "dueOn": "2027-01-18",
+      "lastAttempt": "2026-12-21",
+      "lastOutcome": "source_confirmed",
+      "evidence": "The current Ombudsman Services landing page confirms energy and communications complaint routes. It also states that Ombudsman Services is now Trust Alliance Group and that the existing day-to-day services are unaffected; the collection’s generic route remains accurate.",
+      "attempts": [
+        {
+          "day": "2026-12-21",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://www.ombudsman-services.org/"
+          ],
+          "evidence": "The current Ombudsman Services landing page confirms energy and communications complaint routes. It also states that Ombudsman Services is now Trust Alliance Group and that the existing day-to-day services are unaffected; the collection’s generic route remains accurate."
+        }
+      ]
     },
     "QlObhY42": {
       "title": "Neurodiverse UK on Facebook",
@@ -9170,12 +9179,26 @@
         "https://benefits-calculator.turn2us.org.uk/AboutYou"
       ],
       "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
+      "nextEligibleCheck": "2026-12-22",
       "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastAttempt": "2026-12-21",
+      "lastOutcome": "unable_to_verify",
+      "evidence": "The current Turn2us calculator and official guidance confirm its free benefits estimate. The displayed Entitledto destination was not readable and current official indexing did not establish its content, so both displayed calculators could not be confirmed. Keep both links and retry; no closure is inferred.",
+      "attempts": [
+        {
+          "day": "2026-12-21",
+          "outcome": "unable_to_verify",
+          "sourceUrls": [
+            "https://www.entitledto.co.uk/",
+            "https://benefits-calculator.turn2us.org.uk/AboutYou"
+          ],
+          "evidence": "The current Turn2us calculator and official guidance confirm its free benefits estimate. The displayed Entitledto destination was not readable and current official indexing did not establish its content, so both displayed calculators could not be confirmed. Keep both links and retry; no closure is inferred.",
+          "nextRetry": "2026-12-22"
+        }
+      ],
+      "nextRetry": "2026-12-22",
+      "retryCount": 0,
+      "consecutiveFailures": 1
     },
     "nf0ZpXPt": {
       "title": "Daisy Connections speed friending",
@@ -9287,13 +9310,22 @@
       "sourceUrls": [
         "https://shc.lnwh.nhs.uk/clinics"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-21",
+      "nextEligibleCheck": "2027-01-11",
+      "dueOn": "2027-01-18",
+      "lastAttempt": "2026-12-21",
+      "lastOutcome": "source_confirmed",
+      "evidence": "The current London North West University Healthcare NHS page confirms clinic routes across Brent, Ealing, Harrow and Hillingdon and provides clinic-location, booking/contact and service information. The published collection description remains accurate.",
+      "attempts": [
+        {
+          "day": "2026-12-21",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://shc.lnwh.nhs.uk/clinics"
+          ],
+          "evidence": "The current London North West University Healthcare NHS page confirms clinic routes across Brent, Ealing, Harrow and Hillingdon and provides clinic-location, booking/contact and service information. The published collection description remains accurate."
+        }
+      ]
     },
     "otyyqz03": {
       "title": "Molehill Mountain",
@@ -10544,12 +10576,12 @@
     "asOf": "2026-12-21",
     "total": 293,
     "sourceChecksOverdue": 0,
-    "eligibleRemaining": 36,
+    "eligibleRemaining": 33,
     "firstDueOn": "2026-12-22",
-    "remainingDueByFirstDeadline": 42,
-    "remainingCapacityByFirstDeadline": 39,
-    "minimumShortfallByFirstDeadline": 3,
+    "remainingDueByFirstDeadline": 40,
+    "remainingCapacityByFirstDeadline": 36,
+    "minimumShortfallByFirstDeadline": 4,
     "capacitySufficient": false,
-    "note": "A supplementary review on 18 December matched 160 named resources to their linked content. It is separate from the 105 routine attempts since 15 December. 42 remain due by 22 December, including 7 unresolved retries. The remaining scheduled capacity is 39, leaving a minimum shortfall of 3. The named EACH employment offer remains unconfirmed."
+    "note": "A supplementary review on 18 December matched 160 named resources to their linked content. It is separate from the 108 routine attempts since 15 December. 40 remain due by 22 December, including 8 unresolved retries. The remaining scheduled capacity is 36, leaving a minimum shortfall of 4. The named EACH employment offer remains unconfirmed."
   }
 }

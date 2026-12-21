@@ -8048,6 +8048,183 @@
       "consecutiveFailures": 0,
       "retryCount": 0,
       "nextRetry": null
+    },
+    "camden-discovered-f3078f55863d": {
+      "name": "Islington and Camden Young Carers service",
+      "area": "camden",
+      "fingerprint": "8845af84ec80239d06ff3d28b58085c4983d457207452fd33242c50c090f9935",
+      "lastAttempt": "2026-12-21",
+      "lastRegularAttempt": "2026-12-21",
+      "lastSourceRead": "2026-12-21",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "The current provider page confirms the named under-18 Camden and Islington young-carers service, its individual and family support, access route and published contact details. Costs, capacity and waiting times are not published. Unrelated crisis contacts were excluded.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "url",
+        "phone",
+        "coverage"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "hammersmith-fulham-discovered-0b6f06d732c7": {
+      "name": "Society of Fulham Artists and Potters",
+      "area": "hammersmith-fulham",
+      "fingerprint": "92af65427268020191095dd27dcd96f78706b3fc2d5f2566c9eff35a1922f632",
+      "lastAttempt": "2026-12-21",
+      "lastRegularAttempt": "2026-12-21",
+      "lastSourceRead": "2026-12-21",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "The current society home and joining pages confirm the local arts offer, adult and geographic membership criteria, £45 annual fee, joining route and volunteering expectation. Workshop charges and accessibility remain unstated.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "coverage"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "hammersmith-fulham-discovered-e7c566b56832": {
+      "name": "HF Mencap — My Life Day Opportunities",
+      "area": "hammersmith-fulham",
+      "fingerprint": "5adb07496850e4cb7de1e63dae1437c3ae4ca0cd124d83e5f534f613c5e50e13",
+      "lastAttempt": "2026-12-21",
+      "lastRegularAttempt": "2026-12-21",
+      "lastSourceRead": "2026-12-21",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "The current provider page confirms tailored My Life day support for adults with learning disabilities, autism or complex needs, its assessment and funding route, centre and external activity costs, contact number and Central/West London coverage. Capacity and exact external charges are not published.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "phone",
+        "coverage"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "hounslow-discovered-3da4f25a459c": {
+      "name": "Hounslow Community Provisions",
+      "area": "hounslow",
+      "fingerprint": "1c3749a42cc8be74462e11c13d40cfa2795883b71b4c23d8e15e9af3c6993119",
+      "lastAttempt": "2026-12-21",
+      "lastRegularAttempt": "2026-12-21",
+      "lastSourceRead": "2026-12-21",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "The current council page confirms Community Provisions, its community access, travel, transition and employment services, differing service criteria, free provision for eligible residents and the published email route. Capacity and assessment times are not published.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "coverage"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "hounslow-discovered-7f5575ee35e0": {
+      "name": "Art Social Wellbeing Club — Hounslow",
+      "area": "hounslow",
+      "fingerprint": "a8dee08e906e6de0a94b4d73aacd9528b8e0bb18abda50d3887965cf26f61814",
+      "lastAttempt": "2026-12-21",
+      "lastRegularAttempt": "2026-12-21",
+      "lastSourceRead": "2026-12-21",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "The current provider page confirms the weekly Art Social Wellbeing Club, audience, Tuesday time, venue and activities; the current local voluntary-sector page confirms the exact address, free drop-in arrangement and open-to-everyone wording. Holiday closures, capacity and detailed accessibility are not published.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "coverage"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "islington-discovered-be60ce79b382": {
+      "name": "Arts on Estates — Islington creative activities",
+      "area": "islington",
+      "fingerprint": "209cc9b3eccd96b1242d365aad7153b647244cb0f3dd1d6a59016dd4720c351a",
+      "lastAttempt": "2026-12-21",
+      "lastRegularAttempt": "2026-12-21",
+      "lastSourceRead": "2026-12-21",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "The current council page confirms Arts on Estates for Islington council-estate residents facing financial, health or social barriers, its mostly-free and changing activities, community venues and mailing-list access. A current timetable, individual charges and detailed accessibility are not published.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "coverage"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "islington-discovered-d844ce350c8e": {
+      "name": "Islington Chinese Association — culture and community",
+      "area": "islington",
+      "fingerprint": "a0cb6ab7906ae9b0c7dfb9dfbe54184a5d803b021991caac0ad552fc0e1db6e7",
+      "lastAttempt": "2026-12-21",
+      "lastRegularAttempt": "2026-12-21",
+      "lastSourceRead": "2026-12-21",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "The current association home and about pages confirm its Chinese cultural and community activities, Islington base, wider social-cohesion purpose and activities open to all races and age groups. Current activity charges, capacity and individual access arrangements are not published.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "coverage"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "richmond-upon-thames-discovered-5fead120d255": {
+      "name": "Richmond Volunteer Service — find a volunteer role",
+      "area": "richmond-upon-thames",
+      "fingerprint": "848bd06c2baef571b78e6949fd1c0e47e1781536490351d720194c2f1f3bfbba",
+      "lastAttempt": "2026-12-21",
+      "lastRegularAttempt": "2026-12-21",
+      "lastSourceRead": "2026-12-21",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "The current Richmond CVS page confirms the borough volunteer service, search and application support, individual help, email route and current phone contact. Role-specific requirements, expenses, accessibility and availability remain variable.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "coverage"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
     }
   },
   "days": {
@@ -8658,7 +8835,15 @@
         "brent-discovered-e0cab033ff28",
         "camden-discovered-6d6526552529",
         "brent-discovered-d56492fdf6e3",
-        "camden-discovered-dcd22999580d"
+        "camden-discovered-dcd22999580d",
+        "camden-discovered-f3078f55863d",
+        "hammersmith-fulham-discovered-0b6f06d732c7",
+        "hammersmith-fulham-discovered-e7c566b56832",
+        "hounslow-discovered-3da4f25a459c",
+        "hounslow-discovered-7f5575ee35e0",
+        "islington-discovered-be60ce79b382",
+        "islington-discovered-d844ce350c8e",
+        "richmond-upon-thames-discovered-5fead120d255"
       ],
       "retry": [
         "milton-keynes-linford-wood-parkrun"
@@ -14529,10 +14714,11 @@
       "evidence": "Camden Council describes support for victims of all genders aged 16+; its professional page states that clients may live, work or study in Camden.",
       "priority": "normal",
       "key": "026aab83499675f2d4c89586b6f31b2541811a511676fe8330b01e25321c9a87",
-      "status": "open",
+      "status": "applied",
       "firstSeen": "2026-12-21",
       "lastSeen": "2026-12-21",
-      "occurrences": 1
+      "occurrences": 1,
+      "closedOn": "2026-12-21"
     },
     {
       "kind": "change",
@@ -14547,10 +14733,11 @@
       "evidence": "The service page lists 020 7974 2526 as the Camden Safety Net duty-worker number.",
       "priority": "normal",
       "key": "a6fc5c69ae0ee2b912abce38c070b873ebcfded29ae748ff7e48a4c76ec9ebb7",
-      "status": "open",
+      "status": "applied",
       "firstSeen": "2026-12-21",
       "lastSeen": "2026-12-21",
-      "occurrences": 1
+      "occurrences": 1,
+      "closedOn": "2026-12-21"
     },
     {
       "kind": "change",
@@ -14565,10 +14752,11 @@
       "evidence": "Camden Council states that the service supports victims currently living, working or studying in Camden.",
       "priority": "normal",
       "key": "4ac63a3c2772ecbdfa0b7b6153bedbde056603bb702767627fa28c819a945a15",
-      "status": "open",
+      "status": "applied",
       "firstSeen": "2026-12-21",
       "lastSeen": "2026-12-21",
-      "occurrences": 1
+      "occurrences": 1,
+      "closedOn": "2026-12-21"
     },
     {
       "kind": "change",
@@ -14583,10 +14771,11 @@
       "evidence": "The Westminster location block lists 0203 326 8764.",
       "priority": "normal",
       "key": "435d99ba557abe00f01b9fdd70ea45b51bf8a10b5592657453818466f39edf4d",
-      "status": "open",
+      "status": "applied",
       "firstSeen": "2026-12-21",
       "lastSeen": "2026-12-21",
-      "occurrences": 1
+      "occurrences": 1,
+      "closedOn": "2026-12-21"
     },
     {
       "kind": "change",
@@ -14601,10 +14790,11 @@
       "evidence": "Cranstoun states that the service is free and gives weekday hours, while describing personalised support rather than guaranteed capacity.",
       "priority": "normal",
       "key": "54a525586858ff19ad030d320acd9acaa9c00533e3277dae16e16566dc16a1e6",
-      "status": "open",
+      "status": "applied",
       "firstSeen": "2026-12-21",
       "lastSeen": "2026-12-21",
-      "occurrences": 1
+      "occurrences": 1,
+      "closedOn": "2026-12-21"
     },
     {
       "kind": "change",
@@ -14619,10 +14809,11 @@
       "evidence": "The contact section lists 0208 965 2561 and weekday line hours.",
       "priority": "normal",
       "key": "12c6f25db2b8009a42f30139be78598aa4ba5cfdc7839789fe607844803c91aa",
-      "status": "open",
+      "status": "applied",
       "firstSeen": "2026-12-21",
       "lastSeen": "2026-12-21",
-      "occurrences": 1
+      "occurrences": 1,
+      "closedOn": "2026-12-21"
     },
     {
       "kind": "change",
@@ -14637,10 +14828,11 @@
       "evidence": "The current Crisis page states “Areas covered: Brent and North West London” and keeps the service location in Harlesden.",
       "priority": "normal",
       "key": "0c3a87d3bf0bc13fe1f344f7fbeee1cab199874c28180a9254fc276cea02bafe",
-      "status": "open",
+      "status": "applied",
       "firstSeen": "2026-12-21",
       "lastSeen": "2026-12-21",
-      "occurrences": 1
+      "occurrences": 1,
+      "closedOn": "2026-12-21"
     },
     {
       "kind": "change",
@@ -14655,10 +14847,11 @@
       "evidence": "POhWER directs people who are unsure whether they can get an advocate to contact 0300 456 2370.",
       "priority": "normal",
       "key": "2d66b6d7221069937917c9fb62f8ec82f55bb20773ab49063530646f3e44d92f",
-      "status": "open",
+      "status": "applied",
       "firstSeen": "2026-12-21",
       "lastSeen": "2026-12-21",
-      "occurrences": 1
+      "occurrences": 1,
+      "closedOn": "2026-12-21"
     },
     {
       "kind": "change",
@@ -14673,10 +14866,11 @@
       "evidence": "The Camden contact section lists 020 7284 6510, with telephone hours Monday, Wednesday and Friday, 10am to noon.",
       "priority": "normal",
       "key": "4dcb58c0246fee8b5867ec325883c7a0b6f62f7c36b3c3715c30bcf627b3392d",
-      "status": "open",
+      "status": "applied",
       "firstSeen": "2026-12-21",
       "lastSeen": "2026-12-21",
-      "occurrences": 1
+      "occurrences": 1,
+      "closedOn": "2026-12-21"
     }
   ]
 }

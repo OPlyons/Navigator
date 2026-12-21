@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "day": "2026-12-21",
-  "catalogueCount": 1063,
+  "catalogueCount": 1067,
   "results": [
     {
       "id": "wider-humanists-local-groups",
@@ -1115,6 +1115,225 @@
       ],
       "kind": "regular",
       "fingerprint": "6c83746474d81f59144a906f45feee21c5f2434bdab682fea2dfb03e51c7f092"
+    },
+    {
+      "id": "camden-discovered-f3078f55863d",
+      "status": "no_change_found",
+      "summary": "The current provider page confirms the named under-18 Camden and Islington young-carers service, its individual and family support, access route and published contact details. Costs, capacity and waiting times are not published. Unrelated crisis contacts were excluded.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "url",
+        "phone",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://www.childrenssociety.org.uk/information/young-people/well-being/services/islington-camden-young-carers",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable current provider page confirmed the service, eligibility, support, access route, phone and Camden/Islington coverage."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "8845af84ec80239d06ff3d28b58085c4983d457207452fd33242c50c090f9935"
+    },
+    {
+      "id": "hammersmith-fulham-discovered-0b6f06d732c7",
+      "status": "no_change_found",
+      "summary": "The current society home and joining pages confirm the local arts offer, adult and geographic membership criteria, £45 annual fee, joining route and volunteering expectation. Workshop charges and accessibility remain unstated.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://www.sofap.co.uk/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable current provider home page confirmed the arts society, activities and adult/local membership scope."
+        },
+        {
+          "url": "https://www.sofap.co.uk/join-us/joining-form/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable current joining page confirmed the £45 annual membership, eligibility, joining form and member volunteering requirement."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "92af65427268020191095dd27dcd96f78706b3fc2d5f2566c9eff35a1922f632"
+    },
+    {
+      "id": "hammersmith-fulham-discovered-e7c566b56832",
+      "status": "no_change_found",
+      "summary": "The current provider page confirms tailored My Life day support for adults with learning disabilities, autism or complex needs, its assessment and funding route, centre and external activity costs, contact number and Central/West London coverage. Capacity and exact external charges are not published.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "phone",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://hfmencap.org/what-we-do/my-life-day-opportunities/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable current provider page confirmed the offer, 18+ criteria, assessment and funding route, cost notes, phone and coverage."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "5adb07496850e4cb7de1e63dae1437c3ae4ca0cd124d83e5f534f613c5e50e13"
+    },
+    {
+      "id": "hounslow-discovered-3da4f25a459c",
+      "status": "no_change_found",
+      "summary": "The current council page confirms Community Provisions, its community access, travel, transition and employment services, differing service criteria, free provision for eligible residents and the published email route. Capacity and assessment times are not published.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://www.hounslow.gov.uk/communityprovisions",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "Readable current council page confirmed the named service, service-specific eligibility, free provision, email access and Hounslow coverage."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "1c3749a42cc8be74462e11c13d40cfa2795883b71b4c23d8e15e9af3c6993119"
+    },
+    {
+      "id": "hounslow-discovered-7f5575ee35e0",
+      "status": "no_change_found",
+      "summary": "The current provider page confirms the weekly Art Social Wellbeing Club, audience, Tuesday time, venue and activities; the current local voluntary-sector page confirms the exact address, free drop-in arrangement and open-to-everyone wording. Holiday closures, capacity and detailed accessibility are not published.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://ccwl.org.uk/our-projects",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable current provider page confirmed the weekly club, audience, schedule, venue and creative activities."
+        },
+        {
+          "url": "https://ehcvs.org.uk/free-community-activities-in-heston-cranford-c-change-west-london/",
+          "ownerType": "official_network",
+          "retrieval": "page",
+          "note": "Readable current Ealing and Hounslow CVS page confirmed the address, free Tuesday drop-in and open-to-everyone access."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "a8dee08e906e6de0a94b4d73aacd9528b8e0bb18abda50d3887965cf26f61814"
+    },
+    {
+      "id": "islington-discovered-be60ce79b382",
+      "status": "no_change_found",
+      "summary": "The current council page confirms Arts on Estates for Islington council-estate residents facing financial, health or social barriers, its mostly-free and changing activities, community venues and mailing-list access. A current timetable, individual charges and detailed accessibility are not published.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://www.islington.gov.uk/libraries-arts-and-heritage/arts/cultural-things-to-do/arts-on-estates",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "Readable current council page confirmed the programme, audience, activities, mostly-free status, estate-based coverage and mailing-list route."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "209cc9b3eccd96b1242d365aad7153b647244cb0f3dd1d6a59016dd4720c351a"
+    },
+    {
+      "id": "islington-discovered-d844ce350c8e",
+      "status": "no_change_found",
+      "summary": "The current association home and about pages confirm its Chinese cultural and community activities, Islington base, wider social-cohesion purpose and activities open to all races and age groups. Current activity charges, capacity and individual access arrangements are not published.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://islingtonchinese.com/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable current provider home page confirmed the association, cultural activities, contact/membership routes and Islington base."
+        },
+        {
+          "url": "https://islingtonchinese.com/projects/about-us-test/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable current provider about page confirmed activities are open to all races and age groups and described the Islington and wider-community scope."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "a0cb6ab7906ae9b0c7dfb9dfbe54184a5d803b021991caac0ad552fc0e1db6e7"
+    },
+    {
+      "id": "richmond-upon-thames-discovered-5fead120d255",
+      "status": "no_change_found",
+      "summary": "The current Richmond CVS page confirms the borough volunteer service, search and application support, individual help, email route and current phone contact. Role-specific requirements, expenses, accessibility and availability remain variable.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://richmondcvs.org.uk/richmond-volunteer-service/",
+          "ownerType": "official_network",
+          "retrieval": "page",
+          "note": "Readable current Richmond CVS page confirmed the volunteer-search service, individual support, access routes and borough coverage."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "848bd06c2baef571b78e6949fd1c0e47e1781536490351d720194c2f1f3bfbba"
     }
   ]
 }
