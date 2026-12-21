@@ -28520,8 +28520,8 @@
         "discussion",
         "group finder"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-21",
+      "nextReview": "2027-01-18",
       "sourceUrl": "https://humanists.uk/community/local-humanism/",
       "sourceOwner": "Humanists UK",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -28529,14 +28529,16 @@
         "culture-faith"
       ],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-21",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
+          "who",
+          "access",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "Humanists UK’s current local-humanism page still lists local and partner groups, a map and current public events, supporting the directory’s group-finder description and access route.",
         "evidenceUrls": [
           "https://humanists.uk/community/local-humanism/"
         ]
@@ -28743,21 +28745,23 @@
         "music",
         "community"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-21",
+      "nextReview": "2027-01-18",
       "sourceUrl": "https://www.makingmusic.org.uk/",
       "sourceOwner": "Making Music",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-21",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
+          "who",
+          "access",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "Making Music’s current site continues to offer a UK leisure-music group finder covering choirs, orchestras, bands and other group types, searchable by location or type.",
         "evidenceUrls": [
           "https://www.makingmusic.org.uk/"
         ]
@@ -29050,22 +29054,28 @@
         "meetings",
         "online"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-21",
+      "nextReview": "2027-01-18",
       "sourceUrl": "https://meetings.ukna.org/",
       "sourceOwner": "Narcotics Anonymous UK",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-21",
         "method": "automated",
         "checkedFields": [
           "name",
-          "description"
+          "description",
+          "who",
+          "access",
+          "check",
+          "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "UK Narcotics Anonymous continues to list physical and online meetings with no appointment, and its current guidance confirms free attendance and the different open and addicts-only meeting rules.",
         "evidenceUrls": [
-          "https://meetings.backup.ukna.org/"
+          "https://meetings.ukna.org/",
+          "https://ukna.org/content/need-help",
+          "https://meeting.ukna.org/content/common-questions-0"
         ]
       }
     },
@@ -29801,22 +29811,27 @@
         "lgbtq",
         "relationships"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-21",
+      "nextReview": "2027-01-18",
       "sourceUrl": "https://www.relate.org.uk/which-service-right-you",
       "sourceOwner": "Relate",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-21",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
+          "who",
+          "access",
+          "check",
+          "phone",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "Relate’s current pages confirm relationship, individual, couples and family counselling in England and Wales, the booking phone number, no GP-referral requirement, initial assessment and income-linked fees.",
         "evidenceUrls": [
-          "https://www.relate.org.uk/which-service-right-you"
+          "https://www.relate.org.uk/which-service-right-you",
+          "https://www.relate.org.uk/about-us/relate-faqs"
         ]
       }
     },
@@ -29998,23 +30013,26 @@
         "allotments",
         "plants"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-21",
+      "nextReview": "2027-01-18",
       "sourceUrl": "https://www.rhs.org.uk/get-involved/community-gardening/find-a-group",
       "sourceOwner": "Royal Horticultural Society",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-21",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
+          "access",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "The RHS still provides its local community-gardening map for finding and contacting Britain in Bloom, It’s Your Neighbourhood and affiliated gardening groups.",
         "evidenceUrls": [
-          "https://www.rhs.org.uk/get-involved/community-gardening/find-a-group"
+          "https://www.rhs.org.uk/get-involved/community-gardening/find-a-group",
+          "https://www.rhs.org.uk/get-involved/community-gardening",
+          "https://www.rhs.org.uk/get-involved/affiliated-societies/documents/toolkit/rhs-affiliated-societies-info-pack.pdf"
         ]
       }
     },
@@ -30813,23 +30831,25 @@
         "social sport",
         "public tables"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-21",
+      "nextReview": "2027-01-18",
       "sourceUrl": "https://www.tabletennisengland.co.uk/table-finder/",
       "sourceOwner": "Table Tennis England",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-21",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
+          "access",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "Table Tennis England’s current Places to Play finder still searches by location and offers the listed club, public-table, community/social-hub and Bat & Chat filters.",
         "evidenceUrls": [
-          "https://www.tabletennisengland.co.uk/table-finder/"
+          "https://www.tabletennisengland.co.uk/table-finder/",
+          "https://www.tabletennisengland.co.uk/table-finder/glossary-of-terms/"
         ]
       }
     },
@@ -31067,21 +31087,24 @@
         "interest groups",
         "social"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-21",
+      "nextReview": "2027-01-18",
       "sourceUrl": "https://www.u3a.org.uk/join",
       "sourceOwner": "The Third Age Trust / u3a",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-21",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
+          "who",
+          "access",
+          "check",
           "url"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "u3a’s current join page confirms member-led local learning and social activities, no fixed age limit, a local finder and a modest annual membership fee.",
         "evidenceUrls": [
           "https://www.u3a.org.uk/join"
         ]
@@ -32734,8 +32757,8 @@
         "legal line"
       ],
       "audiences": [],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-21",
+      "nextReview": "2027-01-18",
       "sourceUrl": "https://www.mind.org.uk/information-support/helplines/",
       "sourceOwner": "Mind",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -32749,14 +32772,17 @@
         "rights"
       ],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-21",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
-          "url"
+          "access",
+          "phone",
+          "url",
+          "coverage"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "Mind’s current helplines page confirms the Legal line, its telephone number, England and Wales coverage, and legal information and general advice about sectioning, capacity, community care, discrimination and equality.",
         "evidenceUrls": [
           "https://www.mind.org.uk/information-support/helplines/"
         ]
