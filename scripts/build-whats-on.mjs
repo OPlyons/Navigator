@@ -101,7 +101,7 @@ export function linkServices(events,directory){
   }
   return until;
 }
-export async function buildWhatsOn({root,out,template,directory}){
+export async function buildWhatsOn({root,out,template,directory,interactions}){
   const read=p=>fs.readFile(path.join(root,p),'utf8');
   const events=await loadEvents(root);
   const activityUntil=linkServices(events,directory);
@@ -124,7 +124,7 @@ export async function buildWhatsOn({root,out,template,directory}){
   // Serve all the relative imports from one versioned folder. A returning
   // browser must not mix a new page with cached cards or calendar logic.
   const ui={
-    'calendar.css':(await Promise.all(['site/community-design.css','site/resource-suggestions.css','site/whats-on/calendar.css'].map(read))).join('\n'),
+    'calendar.css':(await Promise.all(['site/community-design.css','site/resource-suggestions.css','site/whats-on/calendar.css'].map(read))).concat(interactions).join('\n'),
     'shared.js':await read('navigator/shared.mjs'),
     'suggest.js':await read('site/resource-suggestions.js')
   };
