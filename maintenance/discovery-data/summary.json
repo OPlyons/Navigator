@@ -1,9 +1,9 @@
 {
-  "asOf": "2026-12-20",
-  "lastRecordedSearch": "2026-12-20",
+  "asOf": "2026-12-21",
+  "lastRecordedSearch": "2026-12-21",
   "totalCombinations": 300,
-  "combinationsAttempted": 150,
-  "pendingCandidates": 27,
+  "combinationsAttempted": 156,
+  "pendingCandidates": 31,
   "nowInDirectory": [],
   "days": [
     {
@@ -130,6 +130,11 @@
       "day": "2026-12-20",
       "cells": 6,
       "newCandidates": 4
+    },
+    {
+      "day": "2026-12-21",
+      "cells": 6,
+      "newCandidates": 4
     }
   ],
   "limits": {
@@ -137,4 +142,4 @@
     "categoriesPerAreaPerDay": 3,
     "candidatesPerDay": 4
   }
-}\n
+}

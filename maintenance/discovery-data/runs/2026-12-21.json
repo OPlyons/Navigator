@@ -1,0 +1,233 @@
+{
+  "schemaVersion": 1,
+  "day": "2026-12-21",
+  "results": [
+    {
+      "key": "[\"hillingdon\",\"Money and benefits\"]",
+      "outcome": "completed",
+      "queries": [
+        "site:hillingdon.gov.uk Hillingdon money benefits debt advice residents support",
+        "site:hillingdon.gov.uk OR site:hillingdoncab.org.uk Hillingdon cost of living financial support welfare advice",
+        "Hillingdon local charity money debt benefits advice official"
+      ],
+      "summary": "The bounded search checked current council financial-support pages and local advice providers. Hillingdon benefits support and Citizens Advice Hillingdon were already listed. Hillingdon Advice Partnership is a separate council-commissioned single point of access for free advice and support and was absent from the catalogue and candidate history.",
+      "candidates": [
+        {
+          "resource": {
+            "name": "Hillingdon Advice Partnership",
+            "directoryId": "hillingdon",
+            "category": "Money and benefits",
+            "description": "A single point of access for free, independent advice about benefits, debt, housing, disability, care needs and wellbeing, with tailored support where needed.",
+            "who": "Adults aged over 18 who live in Hillingdon or use services in the borough and need information, advice or wellbeing support.",
+            "access": "Self-refer through the online contact form or call the partnership. Family members, friends, carers and professionals can also make a referral.",
+            "check": "Support may be by phone, email or face to face according to assessed need. Ask which partner and type of advice best fits your situation.",
+            "url": "https://www.hillingdonadvicepartnership.org.uk/",
+            "sourceUrl": "https://www.hillingdonadvicepartnership.org.uk/",
+            "sourceOwner": "Hillingdon Advice Partnership",
+            "coverage": "Adults aged over 18 who live in or use services in the London Borough of Hillingdon."
+          },
+          "checkedFields": [
+            "name",
+            "description",
+            "who",
+            "access",
+            "check",
+            "coverage"
+          ],
+          "sources": [
+            {
+              "url": "https://www.hillingdonadvicepartnership.org.uk/",
+              "ownerType": "provider",
+              "retrieval": "page",
+              "note": "The partnership confirms its council commission, Hillingdon coverage, adult audience, free advice topics, referral routes and phone, email or assessed face-to-face delivery."
+            },
+            {
+              "url": "https://pre.hillingdon.gov.uk/support-cost-living/crisis-resilience-grant",
+              "ownerType": "council",
+              "retrieval": "page",
+              "note": "Hillingdon Council links residents directly to the partnership for current money, benefits, debt, legal, wellbeing and disability advice."
+            }
+          ],
+          "evidence": "The current provider page describes a council-commissioned single access point for free advice, including money, benefits and debt, and explains who can refer and how support is delivered. Hillingdon Council independently directs residents to the service.",
+          "limitations": "The sources do not establish current waiting times, appointment capacity or accessibility at individual face-to-face locations. Delivery method depends on assessed need."
+        }
+      ]
+    },
+    {
+      "key": "[\"hillingdon\",\"Urgent help\"]",
+      "outcome": "completed",
+      "queries": [
+        "site:nhs.uk OR site:cnwl.nhs.uk Hillingdon urgent mental health crisis community support",
+        "site:hillingdon.gov.uk Hillingdon urgent support crisis adults community service",
+        "Hillingdon urgent help crisis safe space official local service"
+      ],
+      "summary": "The bounded search prioritised current NHS, council and provider routes. The clear local results were CNWL Single Point of Access and Hillingdon Cove, both already in the catalogue. No additional distinct urgent-help resource was proposed from the official sources reviewed.",
+      "candidates": []
+    },
+    {
+      "key": "[\"hillingdon\",\"Disability and neurodiversity\"]",
+      "outcome": "completed",
+      "queries": [
+        "site:hillingdon.gov.uk Hillingdon disability neurodiversity support adults community groups",
+        "site:hillingdon.gov.uk OR site:hillingdonmencap.org.uk Hillingdon learning disability autism community support",
+        "Hillingdon Mencap adult learning disability support activities official"
+      ],
+      "summary": "The search checked current council, NHS and provider information against the existing DASH, HACS Autism Hub and Taxicard listings. The CNWL community learning-disability health team is a separate Hillingdon service with a public self-referral route and was absent from the catalogue and candidate history.",
+      "candidates": [
+        {
+          "resource": {
+            "name": "Hillingdon Community Learning Disability Health Team",
+            "directoryId": "hillingdon",
+            "category": "Disability and neurodiversity",
+            "description": "Specialist community health assessment and treatment for adults with learning disabilities, including nursing, psychiatry, psychology and speech and language therapy.",
+            "who": "Adults aged over 18 who have a learning disability, meet the service's eligibility criteria and live in the London Borough of Hillingdon.",
+            "access": "Use the referral form on the service page to refer yourself. Relatives, support workers, GPs, advocates and social workers can also make a referral.",
+            "check": "Eligibility applies and this is specialist healthcare rather than a general drop-in service. The team lists weekday opening hours; wait for referral guidance before attending.",
+            "url": "https://www.cnwl.nhs.uk/services/mental-health-services/learning-disability/hillingdon-community-learning-disability-health-team",
+            "sourceUrl": "https://www.cnwl.nhs.uk/services/mental-health-services/learning-disability/hillingdon-community-learning-disability-health-team",
+            "sourceOwner": "Central and North West London NHS Foundation Trust",
+            "coverage": "Eligible adults with a learning disability who live in the London Borough of Hillingdon."
+          },
+          "checkedFields": [
+            "name",
+            "description",
+            "who",
+            "access",
+            "check",
+            "coverage"
+          ],
+          "sources": [
+            {
+              "url": "https://www.cnwl.nhs.uk/services/mental-health-services/learning-disability/hillingdon-community-learning-disability-health-team",
+              "ownerType": "nhs",
+              "retrieval": "page",
+              "note": "CNWL confirms the specialist disciplines and interventions, Hillingdon residence and adult eligibility, self-referral and other referral routes, and weekday opening hours."
+            }
+          ],
+          "evidence": "CNWL's current service page establishes a borough-specific specialist health team for adults with learning disabilities and provides a readable self-referral route as well as routes for relatives and professionals.",
+          "limitations": "The full eligibility criteria, waiting times, current capacity, accessibility arrangements and any charges were not stated on the source page."
+        }
+      ]
+    },
+    {
+      "key": "[\"milton-keynes\",\"Housing and homelessness\"]",
+      "outcome": "completed",
+      "queries": [
+        "site:milton-keynes.gov.uk Milton Keynes homelessness housing support charity residents",
+        "Milton Keynes local charity housing homelessness support official",
+        "site:mkymca.com OR site:connection-support.org.uk Milton Keynes housing homelessness support"
+      ],
+      "summary": "The search checked current council and provider housing routes against Milton Keynes Housing Solutions, The Shelter MK and UnityMK, which were already listed. Connection Support's Mental Health Support Service is a distinct tenancy-sustainment service for Milton Keynes residents with mental health and complex needs and was absent from the catalogue and candidate history.",
+      "candidates": [
+        {
+          "resource": {
+            "name": "Connection Support — Mental Health Support Service",
+            "directoryId": "milton-keynes",
+            "category": "Housing and homelessness",
+            "description": "Flexible housing-related support to help people keep a tenancy and live independently, including help with bills, debt, benefits and setting up a home.",
+            "who": "People aged 16 or over who live in the Borough of Milton Keynes, have mental health issues and complex needs, and are at risk of losing their tenancy.",
+            "access": "Download the self-referral form from the provider page and send it to the Milton Keynes team. You can apply for yourself or for someone else, and the team offers help with the form.",
+            "check": "The service does not provide accommodation or help to search for a home. Priority is given according to housing risk, support needs and risk of social exclusion.",
+            "url": "https://www.connectionsupport.org.uk/services/housing-support-service-milton-keynes/",
+            "sourceUrl": "https://www.connectionsupport.org.uk/services/housing-support-service-milton-keynes/",
+            "sourceOwner": "Connection Support",
+            "coverage": "People aged 16 or over living in the Borough of Milton Keynes who meet the mental-health, complex-needs and tenancy-risk criteria."
+          },
+          "checkedFields": [
+            "name",
+            "description",
+            "who",
+            "access",
+            "check",
+            "coverage"
+          ],
+          "sources": [
+            {
+              "url": "https://www.connectionsupport.org.uk/services/housing-support-service-milton-keynes/",
+              "ownerType": "provider",
+              "retrieval": "page",
+              "note": "The provider confirms tenancy-sustainment support, the Milton Keynes audience and eligibility, what the service can and cannot do, priority factors and the self-referral route."
+            },
+            {
+              "url": "https://www.milton-keynes.gov.uk/adult-social-care/adult-social-care-directory/connection-support-milton-keynes",
+              "ownerType": "council",
+              "retrieval": "page",
+              "note": "Milton Keynes City Council lists Connection Support as a current local service for housing difficulties, including support where mental health problems affect housing."
+            }
+          ],
+          "evidence": "The current provider page describes a Milton Keynes tenancy-sustainment service, who it supports, the direct referral route and clear limits. The council directory independently lists the local housing-support service.",
+          "limitations": "Current waiting times, capacity, visit accessibility and the likely duration of support were not established. A referral does not provide accommodation or guarantee support."
+        }
+      ]
+    },
+    {
+      "key": "[\"milton-keynes\",\"Learning, work and volunteering\"]",
+      "outcome": "completed",
+      "queries": [
+        "site:milton-keynes.gov.uk Milton Keynes employment training volunteering residents",
+        "site:communityactionmk.org Milton Keynes skills employment training community programme",
+        "Milton Keynes local charity job training learning support official"
+      ],
+      "summary": "The bounded search checked council employment, training and volunteering routes. Community Action MK volunteering, Community Learning Milton Keynes and Works for Us were already listed. Connect to Work is a distinct supported-employment programme for residents facing significant barriers and was absent from the catalogue and candidate history.",
+      "candidates": [
+        {
+          "resource": {
+            "name": "Connect to Work Milton Keynes",
+            "directoryId": "milton-keynes",
+            "category": "Learning, work and volunteering",
+            "description": "Free, personalised employment support with an Employment Specialist, including help with skills, CVs, applications, interviews, training and workplace adjustments.",
+            "who": "Milton Keynes residents aged 18 or over who face significant barriers to work, including health conditions, disabilities or other challenges, and meet the programme's eligibility rules.",
+            "access": "Contact the Milton Keynes team to express interest, or use the South Midlands online expression-of-interest form. Individuals, family members, carers, health professionals and community organisations can refer.",
+            "check": "Eligibility must be confirmed. Training, volunteering, work placements and continuing support are tailored to the individual and depend on availability.",
+            "url": "https://www.milton-keynes.gov.uk/CLMK/employment-support",
+            "sourceUrl": "https://www.milton-keynes.gov.uk/CLMK/employment-support",
+            "sourceOwner": "Milton Keynes City Council",
+            "coverage": "Milton Keynes residents aged 18 or over who meet the Connect to Work eligibility rules."
+          },
+          "checkedFields": [
+            "name",
+            "description",
+            "who",
+            "access",
+            "check",
+            "coverage"
+          ],
+          "sources": [
+            {
+              "url": "https://www.milton-keynes.gov.uk/CLMK/employment-support",
+              "ownerType": "council",
+              "retrieval": "page",
+              "note": "Milton Keynes City Council confirms the free personalised programme, local adult audience, support offered, referral audiences and local contact route."
+            },
+            {
+              "url": "https://www.southmidlands.org.uk/connect-to-work/",
+              "ownerType": "official_network",
+              "retrieval": "page",
+              "note": "The regional authority partnership confirms Milton Keynes Council's participation, one-to-one employment support, training links and the online expression-of-interest route."
+            }
+          ],
+          "evidence": "Milton Keynes City Council and the South Midlands authority partnership both describe the current supported-employment programme. The council page provides the local audience, free offer and contact route; the regional page confirms the programme and online access route.",
+          "limitations": "The sources do not set out every eligibility rule, current waiting time, programme capacity or the availability of individual training and work placements."
+        }
+      ]
+    },
+    {
+      "key": "[\"milton-keynes\",\"Local service directories\"]",
+      "outcome": "completed",
+      "queries": [
+        "site:milton-keynes.gov.uk Milton Keynes local services directory community support",
+        "Milton Keynes official community services directory local support",
+        "site:healthwatchmiltonkeynes.co.uk Milton Keynes service directory find support"
+      ],
+      "summary": "The bounded search checked council, Healthwatch and voluntary-sector directory routes. Community Action MK's directory, the council Adult Social Care Directory and COIN were already listed. MiDoS overlaps those existing routes and Healthwatch Milton Keynes is already listed elsewhere, so no additional directory proposal was forced.",
+      "candidates": []
+    }
+  ],
+  "newCandidateIds": [
+    "discovery-5c3a436c4d44745e60bd",
+    "discovery-cc197a8c82499d8bae54",
+    "discovery-4f74a16a3a0aba2f018b",
+    "discovery-f3bdb7e4f9d2b03520cf"
+  ],
+  "skippedCandidates": []
+}
