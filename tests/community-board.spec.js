@@ -72,3 +72,35 @@ test('The board, compose form and privacy page are accessible with no queue data
  await page.goto('/community/privacy/');
  await check();
 });
+
+test('Pictures on selected notices respect reading options and uploaded material',async({page})=>{
+ const publishedAt=Date.now()-1000;
+ const sample={area:'brent',category:'Events',colour:'yellow',title:'A free activity',body:'Find out more.',
+  publishedAt,expiresAt:publishedAt+28*86400000};
+ const notices=['08d8e3bc4cd34452bd613ee0abec36e5','13c9ea3545d646518650582e8df491cf','0'.repeat(32)]
+  .map(id=>({...sample,id}));
+ await page.route('**/api/corkboard',r=>r.fulfill({json:{notices}}));
+ await page.goto('/community/');
+ const art=page.locator('#board .notice-spot, #board .notice-photo');
+ await expect(art).toHaveCount(2);
+ await expect(page.locator('#board .notice-photo')).toHaveAttribute('alt','');
+ await expect(page.locator('#board .notice-spot')).toHaveAttribute('aria-hidden','true');
+ await expect(page.locator('.open').last().locator('.notice-photo,.notice-spot,.drawing')).toHaveCount(0);
+ const upload=await page.evaluate(async notice=>{
+  const {noticeArt}=await import('/community/notice-art.js');
+  return noticeArt({...notice,hasPicture:true});
+ },notices[0]);
+ expect(upload).toBeNull();
+ await page.locator('.open').nth(1).click();
+ await expect(page.locator('#modal .notice-spot')).toHaveAccessibleName(/bowl of soup/);
+ await page.keyboard.press('Escape');
+ for(const mode of ['plain','energy']){
+  await page.locator('#reading summary').click();
+  const option=page.locator(`[data-setting="${mode}"]`);
+  await option.click();
+  await expect(art).toHaveCount(0);
+  await option.click();
+  await expect(art).toHaveCount(2);
+  await page.keyboard.press('Escape');
+ }
+});
