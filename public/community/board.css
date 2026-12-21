@@ -26,9 +26,9 @@ a:hover{text-decoration-thickness:2px}
 .btn,.search,.text-btn,.views,.brand,.bar,.utility,.corkboard-link,nav,.intro,.title-row,.actions,.tools,.foot-links,.row,.inline,.meta,.tag,.notice-title,.filelink,.modal-head{display:flex;align-items:center}
 .btn,.views,.search,.pop,dialog{border:var(--rule);box-shadow:var(--shadow);background:var(--white)}
 .btn,.text-btn,.filelink{gap:.5rem;justify-content:center;line-height:1.22;font-weight:760}
-.btn{min-height:2.94rem;padding:.65rem 1rem;text-decoration:none;transition:transform .12s,box-shadow .12s}
+.btn{min-height:2.94rem;padding:.65rem 1rem;text-decoration:none}
 .primary,.btn[aria-pressed=true],.pop button[aria-pressed=true]{background:var(--acid)}
-.btn:not(:disabled):active,.views .btn:active{box-shadow:none;transform:translate(2px,2px)}
+#submit.nv-confirmed{opacity:1;cursor:default;background:var(--mint);box-shadow:none;gap:0;justify-self:start}
 .text-btn{padding:.4rem 0;min-height:2.7rem;text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:.22em}
 .text-btn:hover{text-decoration-thickness:2.5px}
 .wrap{margin:auto;width:min(calc(100% - 2 * var(--edge)),93rem)}
@@ -153,10 +153,21 @@ footer{padding:1.8rem 0 2rem;display:flex;align-items:center;gap:1rem;justify-co
 footer p{font-size:.9rem}
 footer .text-btn{font-size:.92rem}
 @media(hover:hover){
- .btn:not(:disabled):hover{box-shadow:1px 1px var(--ink);transform:translate(1px,1px)}
  .views .btn:hover{box-shadow:none;transform:none;background:var(--mint)}
- .tile:has(.open:hover){transform:translateY(-4px) rotate(0deg);z-index:2;box-shadow:4px 6px #271b12c9,6px 10px 12px #3920084d}
  .list .tile:has(.open:hover){outline:1px solid}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+ :root:not(.energy) .btn:not(.crisis){transition:transform .12s,box-shadow .12s}
+ :root:not(.energy) .btn:not(.crisis):enabled:active{box-shadow:none;transform:translate(2px,2px)}
+ :root:not(.energy) #board:not(.list) .tile:has(.open:is(:focus-visible,:active)){
+  transform:translateY(-3px) rotate(0deg);box-shadow:4px 6px #271b12c9,6px 10px 12px #3920084d
+ }
+}
+@media screen and (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+ :root:not(.energy) .btn:not(.crisis,.views .btn):enabled:hover{box-shadow:1px 1px var(--ink);transform:translate(1px,1px)}
+ :root:not(.energy) #board:not(.list) .tile:has(.open:hover){
+  transform:translateY(-3px) rotate(0deg);z-index:2;box-shadow:4px 6px #271b12c9,6px 10px 12px #3920084d
+ }
 }
 
 body:has(dialog[open]){overflow:hidden}

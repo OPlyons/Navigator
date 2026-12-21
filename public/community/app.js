@@ -190,6 +190,8 @@ function render(){
   $('#areaName').textContent=area
   $('#choose').setAttribute('aria-label','Change borough or area, '+area)
   $('#catName').textContent=filter.category||'All categories'
+  $('#choose').dataset.selected=String(filter.area!=='all')
+  $('#category').dataset.selected=String(!!filter.category)
   pressed($('#saved'),filter.saved)
   $$('[data-view]').forEach(b=>pressed(b,b.dataset.view===view))
   $('#status').textContent=failed?'Notices unavailable':ready?`${list.length} ${filter.saved?'saved ':''}notice${list.length===1?'':'s'} in ${area}`:'Loading notices'
@@ -366,19 +368,23 @@ function report(n){
   ${urgency}${failure}
   <div class="row">${btn('open','Cancel','','btn',n.id)}<button type="submit" class="btn danger">${icon('flag')}Report notice</button></div></form>`,'peach',n.id)
   const form=$('#report')
+  const send=form.querySelector('[type=submit]')
   form.onsubmit=async e=>{
     e.preventDefault()
     const fd=new FormData(form)
     busy(form,true)
+    send.textContent='Reporting…'
     try{
       const response=await api('/report',{id:n.id,reason:fd.get('reason'),company:fd.get('company')})
       if(response?.ok!==true)throw Error('We couldn’t confirm your report. Please try again later.')
       reported.add(n.id)
       show('Notice reported',`<p>Thank you for letting us know. The notice is hidden while we review it.</p>${btn('close','Back to the board','','btn primary')}`,'mint')
+      $('#dialogTitle').classList.add('nv-confirmed')
       refreshBoard()
     }catch(err){
       if(!form.isConnected)return
       busy(form,false)
+      send.innerHTML=icon('flag')+'Report notice'
       problem(err,form)
     }
   }
@@ -410,7 +416,7 @@ function compose(){
   <p class="sub">After an automated text check, Oscar reviews submissions privately with help from AI. He may edit for clarity and layout. <a href="/community/privacy/" target="_blank" rel="noopener">How we use submissions (new tab)</a></p>
   <label class="terms"><input required type="checkbox" name="consent"><span>I have permission to share this publicly, including any picture or leaflet. I’ve left out personal details and agree to the review described above.</span></label>
   ${urgency}${failure}
-  <div class="row">${btn('close','Cancel','','text-btn')}<button type="submit" id="submit" class="btn primary">${icon('papers')}Submit for review</button></div>
+  <div class="row">${btn('close','Cancel','','text-btn')}<button type="submit" id="submit" class="btn primary">Submit for review</button></div>
   </form>`,'yellow')
   const form=$('#compose'), inp=$('#file'), alt=form.elements.namedItem('alt'), preview=$('#preview'), submit=$('#submit')
   let picture=null,version=0
@@ -461,11 +467,14 @@ function compose(){
       $('#formError').hidden=true
       submit.textContent='Submitting…'
       const response=await api('/submit',fields)
-      if(!response?.receipt||typeof response.receipt!=='string')throw Error('We couldn’t confirm receipt. Please check with Navigator before sending it again.')
-      show('Submitted for review',`<p>Thank you for sharing a notice for ${areaLabel(fields.area)}. We review submissions on Monday mornings. Sending a notice doesn’t guarantee publication.</p>
+      if(typeof response?.receipt!=='string'||!response.receipt.trim())throw Error('We couldn’t confirm receipt. Please check with Navigator before sending it again.')
+      submit.textContent='Submitted for review'
+      submit.classList.add('nv-confirmed')
+      show('Notice received',`<p>Thank you for sharing a notice for ${areaLabel(fields.area)}. We review submissions on Monday mornings. Sending a notice doesn’t guarantee publication.</p>
       <p class="hint"><strong>Your reference</strong><br><span id="receipt">${text(response.receipt)}</span></p>
       <p>Keep this reference in case you need to <a href="/#contact">request a correction or removal</a>. We won’t email you.</p>
       <div class="row">${btn('close','Back to the board','','btn primary')}</div>`,'mint')
+      $('#modal .content').prepend(submit)
       picture=null
     }catch(err){
       busy(form,false)

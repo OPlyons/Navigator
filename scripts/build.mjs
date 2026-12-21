@@ -28,7 +28,12 @@ const pdfManifest=await buildDirectoryPdfs({root,out,directory});
 const moduleSource=async p=>(await read(p)).replace(/^import .*?;\n/gm,'').replace(/\bexport /g,'');
 const core='window.CNWLNavigatorCore=(()=>{\n'+await moduleSource('navigator/shared.mjs')+'\n'+await moduleSource('navigator/retrieve.mjs')+'\nreturn {RELEASE,AREAS,NEEDS,AUDIENCES,PREFERENCES,PRACTICAL_NEEDS,practicalNeeds,practicalResourceNeeds,serviceNotice,unresolvedSourceNotice,fold,petTopic,petLabels,sensitiveInput,urgentSafetyInput,localIntent,normaliseIntent,indexResource,searchDirectory};\n})();';
 let template=calendarNavigation(await read('site/template.html'));
-const activityUntil=await buildWhatsOn({root,out,template,directory});
+// Use each page's existing style delivery and cache version. No new requests.
+const interactions=(await build({
+ entryPoints:[path.join(root,'site/interactions.css')],bundle:true,write:false,
+ minify:true,target:['chrome105','firefox110','safari16']
+})).outputFiles[0].text;
+const activityUntil=await buildWhatsOn({root,out,template,directory,interactions});
 await buildNeurodiversity({root,out,template});
 function fill(tag,id,value){const re=new RegExp('(<'+tag+'\\b[^>]*\\bid="'+id+'"[^>]*>)[\\s\\S]*?(</'+tag+'>)','g');let count=0;template=template.replace(re,(_all,open,close)=>{count++;return open+value+close;});if(count!==1)throw new Error('Expected one '+id+', got '+count);}
 fill('script','navigator-core',core);fill('script','navigator-ui',await read('site/navigator-ui.js'));fill('script','service-directory',await read('site/directory.js'));fill('script','needs-search-engine',await read('site/needs-search.js'));
@@ -66,9 +71,13 @@ template=template.replace('</body>','<script>'+await read('site/crisis-help.js')
 
 template=await buildPracticalGuides({root,out,template});
 template=await buildSupportPages({root,out,template,directory});
+// The guide index and standalone guides both load practical-guides.css.
+for(const sheet of ['community/board.css','assets/practical-guides.css','assets/neurodiversity.css','assets/support-pages.css']){
+ await fs.appendFile(path.join(out,sheet),'\n'+interactions);
+}
 // A returning browser may have an old header script even on a brand new page.
 // Keep the original files for old tabs, and use content-specific URLs in new HTML.
-const headerAssets=['reading-navigation.js','guides.css','neurodiversity.css','support-pages.css'];
+const headerAssets=['reading-navigation.js','guides.css','practical-guides.css','neurodiversity.css','support-pages.css'];
 const versions=new Map();
 for(const file of headerAssets){
  const content=await fs.readFile(path.join(out,'assets',file));
@@ -92,7 +101,7 @@ template=template.replace(jumps,'').replace('<div class="support-dashboard"',()=
 template=template.replace(/(<style\b[^>]*>)([\s\S]*?)(<\/style>)/g,
  (_match,open,css,close)=>open+'@layer original {\n'+css+'\n}'+close);
 const design=await read('site/community-design.css');
-template=template.replace('</head>',()=>'<style id="community-design">'+design+'</style></head>');
+template=template.replace('</head>',()=>'<style id="community-design">'+design+'</style><style id="interactions">'+interactions+'</style></head>');
 await fs.writeFile(path.join(out,'index.html'),creditPage(template));
 await fs.writeFile(path.join(out,'_routes.json'),JSON.stringify({version:1,include:['/api/*'],exclude:[]}));
 await fs.writeFile(path.join(out,'build-info.json'),JSON.stringify({release,commit,resources:directory.resources.length}));

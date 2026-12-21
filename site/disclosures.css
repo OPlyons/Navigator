@@ -1,0 +1,26 @@
+/* Keep the native disclosure control and its accessible name. Only the
+   vertical stroke changes, so opening a section never moves its label. */
+@media screen{
+ :is(.map-credit,.navigator-more,.navigator-card details,.resource-card details,
+     #area-download details,.events .about details,#feed-how,.nd-topic,.pg-standalone details){
+  &>summary{
+   display:flex;align-items:center;justify-content:space-between;gap:.6em;
+   list-style:none;overflow-wrap:anywhere
+  }
+  &>summary::-webkit-details-marker{display:none}
+  &>summary::after{
+   content:"";font-size:inherit;flex:none;width:1em;height:1em;
+   background:linear-gradient(currentColor,currentColor) center/100% 2px no-repeat,
+              linear-gradient(currentColor,currentColor) center/2px 100% no-repeat
+  }
+  &[open]>summary::after{background-size:100% 2px,2px 0%}
+  @media(prefers-reduced-motion:no-preference){
+   html.js:not(.low-energy) &>summary:is(:focus,:active,:hover)::after{transition:background-size 140ms ease-out}
+  }
+  @media(forced-colors:active){
+   &>summary::after{forced-color-adjust:none;color:CanvasText}
+  }
+ }
+ .events .about summary,.map-credit summary,.navigator-more>summary,#area-download summary{width:fit-content}
+ .pg-standalone summary{min-height:2.75rem}
+}
