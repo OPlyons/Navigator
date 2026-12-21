@@ -6409,7 +6409,7 @@
     },
     {
       "id": "discovery-5c3a436c4d44745e60bd",
-      "status": "proposed",
+      "status": "added",
       "firstSeen": "2026-12-21",
       "sourceCheckedOn": "2026-12-21",
       "resource": {
@@ -6448,11 +6448,14 @@
         "coverage"
       ],
       "evidence": "The current provider page describes a council-commissioned single access point for free advice, including money, benefits and debt, and explains who can refer and how support is delivered. Hillingdon Council independently directs residents to the service.",
-      "limitations": "The sources do not establish current waiting times, appointment capacity or accessibility at individual face-to-face locations. Delivery method depends on assessed need."
+      "limitations": "The sources do not establish current waiting times, appointment capacity or accessibility at individual face-to-face locations. Delivery method depends on assessed need.",
+      "publishedResourceId": "hillingdon-discovered-aa76bebc3ffb",
+      "publishedCommit": "61c9237972e40f79832da902a1469f89dad68a5e",
+      "publishedOn": "2026-12-21"
     },
     {
       "id": "discovery-cc197a8c82499d8bae54",
-      "status": "proposed",
+      "status": "added",
       "firstSeen": "2026-12-21",
       "sourceCheckedOn": "2026-12-21",
       "resource": {
@@ -6485,11 +6488,14 @@
         "coverage"
       ],
       "evidence": "CNWL's current service page establishes a borough-specific specialist health team for adults with learning disabilities and provides a readable self-referral route as well as routes for relatives and professionals.",
-      "limitations": "The full eligibility criteria, waiting times, current capacity, accessibility arrangements and any charges were not stated on the source page."
+      "limitations": "The full eligibility criteria, waiting times, current capacity, accessibility arrangements and any charges were not stated on the source page.",
+      "publishedResourceId": "hillingdon-discovered-47dac2370ce4",
+      "publishedCommit": "61c9237972e40f79832da902a1469f89dad68a5e",
+      "publishedOn": "2026-12-21"
     },
     {
       "id": "discovery-4f74a16a3a0aba2f018b",
-      "status": "proposed",
+      "status": "added",
       "firstSeen": "2026-12-21",
       "sourceCheckedOn": "2026-12-21",
       "resource": {
@@ -6528,11 +6534,14 @@
         "coverage"
       ],
       "evidence": "The current provider page describes a Milton Keynes tenancy-sustainment service, who it supports, the direct referral route and clear limits. The council directory independently lists the local housing-support service.",
-      "limitations": "Current waiting times, capacity, visit accessibility and the likely duration of support were not established. A referral does not provide accommodation or guarantee support."
+      "limitations": "Current waiting times, capacity, visit accessibility and the likely duration of support were not established. A referral does not provide accommodation or guarantee support.",
+      "publishedResourceId": "milton-keynes-discovered-78720b321b20",
+      "publishedCommit": "61c9237972e40f79832da902a1469f89dad68a5e",
+      "publishedOn": "2026-12-21"
     },
     {
       "id": "discovery-f3bdb7e4f9d2b03520cf",
-      "status": "proposed",
+      "status": "added",
       "firstSeen": "2026-12-21",
       "sourceCheckedOn": "2026-12-21",
       "resource": {
@@ -6571,7 +6580,10 @@
         "coverage"
       ],
       "evidence": "Milton Keynes City Council and the South Midlands authority partnership both describe the current supported-employment programme. The council page provides the local audience, free offer and contact route; the regional page confirms the programme and online access route.",
-      "limitations": "The sources do not set out every eligibility rule, current waiting time, programme capacity or the availability of individual training and work placements."
+      "limitations": "The sources do not set out every eligibility rule, current waiting time, programme capacity or the availability of individual training and work placements.",
+      "publishedResourceId": "milton-keynes-discovered-be6461d840ae",
+      "publishedCommit": "61c9237972e40f79832da902a1469f89dad68a5e",
+      "publishedOn": "2026-12-21"
     }
   ]
 }
