@@ -9381,8 +9381,8 @@
         "health",
         "care"
       ],
-      "lastChecked": "2026-11-26",
-      "nextReview": "2026-12-24",
+      "lastChecked": "2026-12-21",
+      "nextReview": "2027-01-18",
       "sourceUrl": "https://www.advocacyproject.org.uk/service/healthwatch-wesminster/",
       "sourceOwner": "The Advocacy Project",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -9390,14 +9390,15 @@
         "carers"
       ],
       "sourceCheck": {
-        "date": "2026-11-26",
+        "date": "2026-12-21",
         "method": "automated",
         "checkedFields": [
           "name",
-          "url",
-          "description"
+          "description",
+          "access",
+          "url"
         ],
-        "notes": "Replaced a repeatedly unavailable local website with a readable official service information page. Only the named fields were rechecked. Other details retain their earlier evidence; this does not establish current response times or availability.",
+        "notes": "The readable host page still describes Healthwatch Westminster as the borough’s independent health and social-care champion. Its linked dedicated website could not be opened, so the existing host-page route and access warning remain appropriate.",
         "evidenceUrls": [
           "https://www.advocacyproject.org.uk/service/healthwatch-wesminster/"
         ]
@@ -41015,18 +41016,18 @@
       "url": "https://nwllc.org.uk/",
       "sourceUrl": "https://nwllc.org.uk/",
       "sourceOwner": "North West London Law Centres",
-      "phone": "",
+      "phone": "020 7284 6510",
       "picture": "book",
       "tags": [
         "North West London Law Centres — Camden",
         "Legal advice and rights"
       ],
       "audiences": [],
-      "lastChecked": "2026-11-30",
-      "nextReview": "2026-12-28",
+      "lastChecked": "2026-12-21",
+      "nextReview": "2027-01-18",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "sourceCheck": {
-        "date": "2026-11-30",
+        "date": "2026-12-21",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -41034,12 +41035,14 @@
           "who",
           "access",
           "check",
+          "phone",
           "url",
           "coverage"
         ],
-        "notes": "The sources do not establish current capacity, waiting times, accessibility or the eligibility rules for each type of case. Contact the service before relying on help being available.",
+        "notes": "The law centre’s current pages confirm free independent legal advice in the listed areas, Camden coverage, the online route and a Camden telephone helpline with limited published hours.",
         "evidenceUrls": [
-          "https://nwllc.org.uk/"
+          "https://nwllc.org.uk/",
+          "https://nwllc.org.uk/contact"
         ]
       }
     },
@@ -41104,11 +41107,11 @@
         "Safety and abuse support"
       ],
       "audiences": [],
-      "lastChecked": "2026-11-30",
-      "nextReview": "2026-12-28",
+      "lastChecked": "2026-12-21",
+      "nextReview": "2027-01-18",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "sourceCheck": {
-        "date": "2026-11-30",
+        "date": "2026-12-21",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -41116,11 +41119,11 @@
           "who",
           "access",
           "check",
-          "url",
           "phone",
+          "url",
           "coverage"
         ],
-        "notes": "Current capacity and waiting times are not established. Contact details follow the council service page; no immediate response or cost claim is made.",
+        "notes": "Hillingdon Council’s current page confirms the service name, independent and confidential advocacy, Hillingdon residence, age 16+ risk assessment and safety planning, and the published contact route.",
         "evidenceUrls": [
           "https://pre.hillingdon.gov.uk/domestic-abuse/hillingdon-domestic-abuse-advocacy-service"
         ]
@@ -41549,22 +41552,22 @@
       "who": "People over 16 experiencing homelessness or immediately at risk in Brent, especially those who find it hard to use other services.",
       "access": "Self-refer in person at the drop-in at 1–2 Bank Buildings, High Street, Harlesden, NW10 4LT, Monday to Friday from 10am to 1pm. The team will assess your needs and explain what support it can offer.",
       "check": "Crisis is not an emergency service. Contact the local council first if you are homeless or at risk. Confirm the drop-in is available before travelling because attendance depends on staff availability.",
-      "coverage": "Brent. The centre is based in Harlesden; ask the provider about access if you live outside Brent.",
+      "coverage": "Brent and North West London. The centre is based in Harlesden; ask the provider about access if you live outside Brent.",
       "url": "https://www.crisis.org.uk/get-help/brent/",
       "sourceUrl": "https://www.crisis.org.uk/get-help/brent/",
       "sourceOwner": "Crisis",
-      "phone": "",
+      "phone": "0208 965 2561",
       "picture": "home",
       "tags": [
         "Crisis Skylight Brent",
         "Housing and homelessness"
       ],
       "audiences": [],
-      "lastChecked": "2026-11-30",
-      "nextReview": "2026-12-28",
+      "lastChecked": "2026-12-21",
+      "nextReview": "2027-01-18",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "sourceCheck": {
-        "date": "2026-11-30",
+        "date": "2026-12-21",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -41572,13 +41575,13 @@
           "who",
           "access",
           "check",
+          "phone",
           "url",
           "coverage"
         ],
-        "notes": "The provider prioritises people facing barriers and assesses support individually. Capacity, waiting time and the exact help offered are not guaranteed; drop-in availability can vary.",
+        "notes": "Crisis’s current Brent page confirms the offer, age 16+, in-person weekday self-referral, staff-dependent drop-in, direct phone and stated Brent and North West London coverage.",
         "evidenceUrls": [
-          "https://www.crisis.org.uk/get-help/brent/",
-          "https://www.brent.gov.uk/neighbourhoods-and-communities/community-directory/crisis-skylight-brent"
+          "https://www.crisis.org.uk/get-help/brent/"
         ]
       }
     },
@@ -41595,18 +41598,18 @@
       "url": "https://www.pohwer.net/brent",
       "sourceUrl": "https://www.pohwer.net/brent",
       "sourceOwner": "POhWER",
-      "phone": "",
+      "phone": "0300 456 2370",
       "picture": "talk",
       "tags": [
         "POhWER — independent advocacy in Brent",
         "Voice and advocacy"
       ],
       "audiences": [],
-      "lastChecked": "2026-11-30",
-      "nextReview": "2026-12-28",
+      "lastChecked": "2026-12-21",
+      "nextReview": "2027-01-18",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "sourceCheck": {
-        "date": "2026-11-30",
+        "date": "2026-12-21",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -41614,10 +41617,11 @@
           "who",
           "access",
           "check",
+          "phone",
           "url",
           "coverage"
         ],
-        "notes": "Detailed eligibility and referral rules differ between advocacy types. Brent Council also retains an older directory page for VoiceAbility community advocacy, so people should confirm which provider covers their particular need.",
+        "notes": "POhWER’s current Brent page confirms the four listed advocacy types, different referral forms and a direct number for people unsure about eligibility or the correct service.",
         "evidenceUrls": [
           "https://www.pohwer.net/brent"
         ]
@@ -41631,23 +41635,23 @@
       "description": "Confidential support for male residents affected by domestic abuse, including help with safety planning and practical and emotional support.",
       "who": "Male Westminster residents aged 16 or over, with or without children, who are affected by domestic abuse.",
       "access": "Use the contact details in the Westminster section of Cranstoun’s page to ask for support directly.",
-      "check": "The service is available on weekdays and support is personalised. Contact Cranstoun to confirm current availability, the safest way to communicate and whether the service fits your circumstances.",
+      "check": "The service is free and available on weekdays, and support is personalised. Contact Cranstoun to confirm current availability, the safest way to communicate and whether the service fits your circumstances.",
       "coverage": "Male residents aged 16 or over in the City of Westminster.",
       "url": "https://cranstoun.org/help-and-advice/domestic-abuse/male-victims-service/",
       "sourceUrl": "https://cranstoun.org/help-and-advice/domestic-abuse/male-victims-service/",
       "sourceOwner": "Cranstoun",
-      "phone": "",
+      "phone": "0203 326 8764",
       "picture": "help",
       "tags": [
         "Cranstoun — Westminster male domestic abuse service",
         "Safety and abuse support"
       ],
       "audiences": [],
-      "lastChecked": "2026-11-30",
-      "nextReview": "2026-12-28",
+      "lastChecked": "2026-12-21",
+      "nextReview": "2027-01-18",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "sourceCheck": {
-        "date": "2026-11-30",
+        "date": "2026-12-21",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -41655,10 +41659,11 @@
           "who",
           "access",
           "check",
+          "phone",
           "url",
           "coverage"
         ],
-        "notes": "The sources do not establish current waiting time, capacity or accessibility at every community meeting venue. People should use a safe device and contact method where possible.",
+        "notes": "Cranstoun’s readable provider page confirms free weekday support in Westminster, practical and emotional support, and a direct Westminster number. Westminster Council confirms male residents aged 16+ with or without children.",
         "evidenceUrls": [
           "https://cranstoun.org/help-and-advice/domestic-abuse/male-victims-service/",
           "https://www.westminster.gov.uk/housing/tenants/support-services/domestic-abuse"
@@ -41726,11 +41731,11 @@
         "Food and essentials"
       ],
       "audiences": [],
-      "lastChecked": "2026-11-30",
-      "nextReview": "2026-12-28",
+      "lastChecked": "2026-12-21",
+      "nextReview": "2027-01-18",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "sourceCheck": {
-        "date": "2026-11-30",
+        "date": "2026-12-21",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -41741,7 +41746,7 @@
           "url",
           "coverage"
         ],
-        "notes": "The finder does not guarantee that every listed service has food available. Opening times, dietary options, delivery, vouchers and eligibility vary by organisation.",
+        "notes": "The live Camden Council finder and its readable about page still describe local community food support for Camden residents, with free and pay-what-you-can options and arrangements that vary by provider.",
         "evidenceUrls": [
           "https://findfood.camden.gov.uk/",
           "https://findfood.camden.gov.uk/about"
@@ -41754,25 +41759,25 @@
       "name": "Camden Safety Net",
       "category": "Safety and abuse support",
       "description": "Independent, confidential and non-judgemental domestic-abuse support, including emotional help, advocacy, risk assessment, safety planning and links to housing, legal and other services.",
-      "who": "People of all genders aged 16 or over who are affected by domestic abuse in Camden.",
+      "who": "People of all genders aged 16 or over who live, work or study in Camden and are affected by domestic abuse.",
       "access": "Contact the duty service by phone or email, or complete the self-referral form linked from Camden Council's page. Professionals use the separate professional referral route.",
       "check": "The specialist team assesses each request and may refer or signpost people whose case it cannot accept for ongoing support. Use a safe device and contact method where possible.",
-      "coverage": "People aged 16 or over affected by domestic abuse in the London Borough of Camden.",
+      "coverage": "People aged 16 or over who live, work or study in Camden and are affected by domestic abuse.",
       "url": "https://www.camden.gov.uk/camden-safety-net",
       "sourceUrl": "https://www.camden.gov.uk/camden-safety-net",
       "sourceOwner": "Camden Council",
-      "phone": "",
+      "phone": "020 7974 2526",
       "picture": "help",
       "tags": [
         "Camden Safety Net",
         "Safety and abuse support"
       ],
       "audiences": [],
-      "lastChecked": "2026-11-30",
-      "nextReview": "2026-12-28",
+      "lastChecked": "2026-12-21",
+      "nextReview": "2027-01-18",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "sourceCheck": {
-        "date": "2026-11-30",
+        "date": "2026-12-21",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -41780,12 +41785,14 @@
           "who",
           "access",
           "check",
+          "phone",
           "url",
           "coverage"
         ],
-        "notes": "The page does not establish current capacity or waiting times, and ongoing casework depends on assessment. The service operates during published weekday hours rather than continuously.",
+        "notes": "Camden Council’s current service page confirms the named offer, age 16+ coverage, support, self-referral route and duty contact. A council professional-referral page also explicitly states that the service covers people living, working or studying in Camden.",
         "evidenceUrls": [
-          "https://www.camden.gov.uk/camden-safety-net"
+          "https://www.camden.gov.uk/camden-safety-net",
+          "https://www.camden.gov.uk/make-a-professional-referral-to-camden-safety-net"
         ]
       }
     },
