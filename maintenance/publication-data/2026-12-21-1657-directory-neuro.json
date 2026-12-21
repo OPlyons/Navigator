@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "kind": "source_reviews",
+  "sourceDay": "2026-12-21",
+  "applied": [
+    {
+      "id": "camden-discovered-f3078f55863d",
+      "checkedOn": "2026-12-21",
+      "fields": [],
+      "beforeFingerprint": "8845af84ec80239d06ff3d28b58085c4983d457207452fd33242c50c090f9935",
+      "afterFingerprint": "8845af84ec80239d06ff3d28b58085c4983d457207452fd33242c50c090f9935"
+    },
+    {
+      "id": "hammersmith-fulham-discovered-0b6f06d732c7",
+      "checkedOn": "2026-12-21",
+      "fields": [],
+      "beforeFingerprint": "92af65427268020191095dd27dcd96f78706b3fc2d5f2566c9eff35a1922f632",
+      "afterFingerprint": "92af65427268020191095dd27dcd96f78706b3fc2d5f2566c9eff35a1922f632"
+    },
+    {
+      "id": "hammersmith-fulham-discovered-e7c566b56832",
+      "checkedOn": "2026-12-21",
+      "fields": [],
+      "beforeFingerprint": "5adb07496850e4cb7de1e63dae1437c3ae4ca0cd124d83e5f534f613c5e50e13",
+      "afterFingerprint": "5adb07496850e4cb7de1e63dae1437c3ae4ca0cd124d83e5f534f613c5e50e13"
+    },
+    {
+      "id": "hounslow-discovered-3da4f25a459c",
+      "checkedOn": "2026-12-21",
+      "fields": [],
+      "beforeFingerprint": "1c3749a42cc8be74462e11c13d40cfa2795883b71b4c23d8e15e9af3c6993119",
+      "afterFingerprint": "1c3749a42cc8be74462e11c13d40cfa2795883b71b4c23d8e15e9af3c6993119"
+    },
+    {
+      "id": "hounslow-discovered-7f5575ee35e0",
+      "checkedOn": "2026-12-21",
+      "fields": [],
+      "beforeFingerprint": "a8dee08e906e6de0a94b4d73aacd9528b8e0bb18abda50d3887965cf26f61814",
+      "afterFingerprint": "a8dee08e906e6de0a94b4d73aacd9528b8e0bb18abda50d3887965cf26f61814"
+    },
+    {
+      "id": "islington-discovered-be60ce79b382",
+      "checkedOn": "2026-12-21",
+      "fields": [],
+      "beforeFingerprint": "209cc9b3eccd96b1242d365aad7153b647244cb0f3dd1d6a59016dd4720c351a",
+      "afterFingerprint": "209cc9b3eccd96b1242d365aad7153b647244cb0f3dd1d6a59016dd4720c351a"
+    },
+    {
+      "id": "islington-discovered-d844ce350c8e",
+      "checkedOn": "2026-12-21",
+      "fields": [],
+      "beforeFingerprint": "a0cb6ab7906ae9b0c7dfb9dfbe54184a5d803b021991caac0ad552fc0e1db6e7",
+      "afterFingerprint": "a0cb6ab7906ae9b0c7dfb9dfbe54184a5d803b021991caac0ad552fc0e1db6e7"
+    },
+    {
+      "id": "richmond-upon-thames-discovered-5fead120d255",
+      "checkedOn": "2026-12-21",
+      "fields": [],
+      "beforeFingerprint": "848bd06c2baef571b78e6949fd1c0e47e1781536490351d720194c2f1f3bfbba",
+      "afterFingerprint": "848bd06c2baef571b78e6949fd1c0e47e1781536490351d720194c2f1f3bfbba"
+    }
+  ],
+  "skipped": []
+}
