@@ -554,6 +554,248 @@
       "findings": [],
       "kind": "regular",
       "fingerprint": "87552d2f48c75a70a9d52f19546c8ac2ebfa18e3ca3e790db964908c6779a1ae"
+    },
+    {
+      "id": "brent-healthwatch",
+      "status": "no_change_found",
+      "summary": "The readable provider page still identifies Healthwatch Brent in Brent and describes its role listening to residents and shaping health and social care. The linked local site was not readable here, so phone, detailed access and current response arrangements were not checked.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.advocacyproject.org.uk/service/healthwatch-brent/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable provider service page naming Healthwatch Brent, its Brent coverage, resident voice role and dedicated local-site route. The dedicated local site itself was not readable in this check."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "8b4363c4af997644e001cb344aae6d798205ffb542659229869cf4d8af5abef1"
+    },
+    {
+      "id": "ealing-healthwatch",
+      "status": "no_change_found",
+      "summary": "Ealing Council still identifies Healthwatch Ealing and describes work with residents to influence local health and social care. The linked local site was not readable here, so detailed access and current contact arrangements were not checked.",
+      "checkedFields": [
+        "name",
+        "description",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.ealing.gov.uk/info/201201/staying_healthy/2302/healthwatch_ealing",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "Readable council page naming Healthwatch Ealing and describing its resident-voice role in local health and social care."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "a78ea64d377f942c5cd1d65b90cb4b22fcef039a6d9fda91e23d8cab8a78b0e0"
+    },
+    {
+      "id": "harrow-discovered-bf61f145034a",
+      "status": "no_change_found",
+      "summary": "Simply Connect Harrow remains a searchable local directory with advice, healthy-living, social-group, activity and volunteering categories and keyword or location search. Individual service availability was not checked.",
+      "checkedFields": [
+        "name",
+        "description",
+        "access",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://harrow.simplyconnect.uk/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable directory homepage with service and activity categories, keyword search, town or postcode search and filters. It does not verify each listed service."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "469e95cc1610e8090a74ec3ec649ee06c9a53cbedbf089eb50ca8137a7c7aaa4"
+    },
+    {
+      "id": "hillingdon-healthwatch",
+      "status": "changes_found",
+      "summary": "Healthwatch Hillingdon's own website is readable again and provides current routes for feedback, advice, complaints information and involvement. Replace the older NHS directory route and remove the statement that the local website is unavailable.",
+      "checkedFields": [
+        "name",
+        "description",
+        "access",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.cnwl.nhs.uk/patients-and-carers/patient-and-carer-involvement/support-and-involvement-organisations",
+          "ownerType": "nhs",
+          "retrieval": "page",
+          "note": "Readable NHS support-organisations page still naming Hillingdon Healthwatch; its directory-style contact content is secondary to the current local Healthwatch website."
+        },
+        {
+          "url": "https://healthwatchhillingdon.org.uk/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable current Healthwatch Hillingdon site with routes to have your say, advice and information, complaints help and ways to get involved."
+        }
+      ],
+      "findings": [
+        {
+          "field": "url",
+          "currentValue": "https://www.cnwl.nhs.uk/patients-and-carers/patient-and-carer-involvement/support-and-involvement-organisations",
+          "proposedValue": "https://healthwatchhillingdon.org.uk/",
+          "reason": "The local Healthwatch website is readable and is the direct current provider route.",
+          "sourceUrl": "https://healthwatchhillingdon.org.uk/",
+          "evidence": "The live page identifies Healthwatch Hillingdon and provides current navigation for feedback, advice, complaints information and involvement.",
+          "priority": "normal"
+        },
+        {
+          "field": "access",
+          "currentValue": "Use the official information page for contact details and ways to get involved. The local Healthwatch website was unavailable at this check.",
+          "proposedValue": "Use the Healthwatch Hillingdon website to share feedback, find advice or information, get help making a complaint, or find ways to get involved.",
+          "reason": "The direct provider site is readable again, so the former unavailability note is no longer accurate.",
+          "sourceUrl": "https://healthwatchhillingdon.org.uk/",
+          "evidence": "The current site exposes Have your say, Advice & information, Help making a complaint and Get involved routes.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "b99e6852376cfb38588fd5d42632e9ec205ba1f73343ffd33855c0fcf2ae6c8d"
+    },
+    {
+      "id": "kensington-chelsea-discovered-a58f537b32bc",
+      "status": "no_change_found",
+      "summary": "The provider still describes free, confidential and independent community advocacy for Kensington and Chelsea residents, dependent on advocate capacity, with public and professional access routes kept separate.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://www.advocacyproject.org.uk/service/kensington-chelsea-advocacy/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable provider page confirming the named community-advocacy offer, local eligibility, free and confidential support, capacity limitation and public request route."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "045fa2d746cbb248b462b04ec99c6c2074283b364a8aae32793c626b028d436a"
+    },
+    {
+      "id": "kensington-chelsea-healthwatch",
+      "status": "no_change_found",
+      "summary": "The readable provider page still identifies Healthwatch Kensington & Chelsea and its local role listening to residents about health and social care. The linked local site was not readable here, so detailed access and contact arrangements were not checked.",
+      "checkedFields": [
+        "name",
+        "description",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.advocacyproject.org.uk/service/healthwatch-kensington-chelsea/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable provider service page naming Healthwatch Kensington & Chelsea and its resident-voice role. The dedicated local site itself was not readable in this check."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "06f224121fd064c00653aa5e3e22644ebee67cbec2eaf0dd9e349bd9fa570fca"
+    },
+    {
+      "id": "milton-keynes-healthwatch",
+      "status": "changes_found",
+      "summary": "Milton Keynes City Council still describes Healthwatch Milton Keynes as the local health and social-care champion and information route, but now lists 01908 698800 rather than the directory's 01908 736005.",
+      "checkedFields": [
+        "name",
+        "description",
+        "access",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.milton-keynes.gov.uk/adult-social-care/adult-social-care-directory/healthwatch-milton-keynes",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "Readable current council directory page identifying Healthwatch Milton Keynes, its information role, provider link, email and phone 01908 698800."
+        }
+      ],
+      "findings": [
+        {
+          "field": "phone",
+          "currentValue": "01908 736005",
+          "proposedValue": "01908 698800",
+          "reason": "The current council service page lists a different enquiry number.",
+          "sourceUrl": "https://www.milton-keynes.gov.uk/adult-social-care/adult-social-care-directory/healthwatch-milton-keynes",
+          "evidence": "The council page's Enquiries section lists phone 01908 698800 and info@healthwatchmiltonkeynes.co.uk.",
+          "priority": "normal"
+        },
+        {
+          "field": "access",
+          "currentValue": "Call 01908 736005 or email info@healthwatchmiltonkeynes.co.uk. The council page provides contact details while the local Healthwatch website is unavailable.",
+          "proposedValue": "Call 01908 698800 or email info@healthwatchmiltonkeynes.co.uk. The council page links to the local Healthwatch website and provides current contact details.",
+          "reason": "The current council page gives the new enquiry number and links to the local Healthwatch website.",
+          "sourceUrl": "https://www.milton-keynes.gov.uk/adult-social-care/adult-social-care-directory/healthwatch-milton-keynes",
+          "evidence": "The page lists 01908 698800, the existing enquiry email and a direct link to Healthwatch Milton Keynes.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "a2a110fc2b529ed5f94be7eb6a0d5364f6815fb92c60ab154a643a196bbe573e"
+    },
+    {
+      "id": "milton-keynes-moon-stars-yoga",
+      "status": "changes_found",
+      "summary": "The provider still advertises Monday 7pm Vinyasa yoga with aromatherapy and occasional sound baths, but now gives Downs Barn rather than Cross and Stable Church as the Milton Keynes location.",
+      "checkedFields": [
+        "name",
+        "description",
+        "access",
+        "check",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.moonandstarsyoga.co.uk/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable provider homepage advertising Monday 7pm Vinyasa with aromatherapy, occasional sound baths, booking and a Downs Barn location."
+        }
+      ],
+      "findings": [
+        {
+          "field": "description",
+          "currentValue": "Group Vinyasa yoga at Cross and Stable Church in Milton Keynes. The provider also advertises occasional sound baths.",
+          "proposedValue": "Group Vinyasa yoga in Downs Barn, Milton Keynes. The provider also advertises occasional sound baths.",
+          "reason": "The provider's current homepage gives Downs Barn as the location and no longer names Cross and Stable Church.",
+          "sourceUrl": "https://www.moonandstarsyoga.co.uk/",
+          "evidence": "The current Yoga Classes section lists Monday 7pm Vinyasa and the location Milton Keynes, Downs Barn; the Sound Baths section remains present.",
+          "priority": "normal"
+        },
+        {
+          "field": "access",
+          "currentValue": "Use the provider website to enquire or book. It advertises Monday yoga at 7pm at Cross and Stable Church; confirm the next session before travelling.",
+          "proposedValue": "Use the provider website to enquire or book. It advertises Monday Vinyasa yoga at 7pm in Downs Barn; confirm the next session before travelling.",
+          "reason": "The current homepage retains the Monday time but gives Downs Barn as the location.",
+          "sourceUrl": "https://www.moonandstarsyoga.co.uk/",
+          "evidence": "The current homepage lists Mondays at 7pm, Vinyasa with aromatherapy, in Milton Keynes, Downs Barn, and links to booking.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "a8f0313682ca095173969ccfd1647b2a19eb836b8cb1b7f8846aa205ba2b6838"
     }
   ]
 }

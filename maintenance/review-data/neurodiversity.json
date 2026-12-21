@@ -8533,13 +8533,22 @@
       "sourceUrls": [
         "https://www.meetup.com/find/gb--london/asperger-syndrome/"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-21",
+      "nextEligibleCheck": "2027-01-11",
+      "dueOn": "2027-01-18",
+      "lastAttempt": "2026-12-21",
+      "lastOutcome": "source_confirmed",
+      "evidence": "The displayed Meetup route remains readable and identifies Asperger syndrome events near London with event and group listings. Each event is organised separately, so the collection’s instruction to check the organiser and booking remains appropriate.",
+      "attempts": [
+        {
+          "day": "2026-12-21",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://www.meetup.com/find/gb--london/asperger-syndrome/"
+          ],
+          "evidence": "The displayed Meetup route remains readable and identifies Asperger syndrome events near London with event and group listings. Each event is organised separately, so the collection’s instruction to check the organiser and booking remains appropriate."
+        }
+      ]
     },
     "jdmkTHU7": {
       "title": "Hounslow community support services",
@@ -8595,13 +8604,22 @@
       "sourceUrls": [
         "https://bodyandsoulcharity.org/offerings/support-communities"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-21",
+      "nextEligibleCheck": "2027-01-11",
+      "dueOn": "2027-01-18",
+      "lastAttempt": "2026-12-21",
+      "lastOutcome": "source_confirmed",
+      "evidence": "Body & Soul’s current Support Communities page identifies its Life Beyond programme for displaced adults and children living with HIV, with monthly community evenings, specialist groups, therapy, casework and advocacy. The published description needs updating because it currently describes a broader childhood-adversity audience.",
+      "attempts": [
+        {
+          "day": "2026-12-21",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://bodyandsoulcharity.org/offerings/support-communities"
+          ],
+          "evidence": "Body & Soul’s current Support Communities page identifies its Life Beyond programme for displaced adults and children living with HIV, with monthly community evenings, specialist groups, therapy, casework and advocacy. The published description needs updating because it currently describes a broader childhood-adversity audience."
+        }
+      ]
     },
     "juEcHMx4": {
       "title": "Autism assessments for adults",
@@ -8876,10 +8894,24 @@
       "lastSuccessfulCheck": "2026-11-24",
       "nextEligibleCheck": "2026-12-15",
       "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastAttempt": "2026-12-21",
+      "lastOutcome": "unable_to_verify",
+      "evidence": "Ealing Carers Partnership’s current contact page remains readable, but it does not mention the historical creative-art group or confirm its stated end date. A targeted official-site search returned no result and the public source card was not readable through the research tool. Keep the historical wording and retry; no current availability is inferred.",
+      "attempts": [
+        {
+          "day": "2026-12-21",
+          "outcome": "unable_to_verify",
+          "sourceUrls": [
+            "https://www.ealingcarerspartnership.org/contact",
+            "https://trello.com/c/lQai9Afu"
+          ],
+          "evidence": "Ealing Carers Partnership’s current contact page remains readable, but it does not mention the historical creative-art group or confirm its stated end date. A targeted official-site search returned no result and the public source card was not readable through the research tool. Keep the historical wording and retry; no current availability is inferred.",
+          "nextRetry": "2026-12-22"
+        }
+      ],
+      "nextRetry": "2026-12-22",
+      "retryCount": 0,
+      "consecutiveFailures": 1
     },
     "lZEljch5": {
       "title": "Intensive Personalised Employment Support",
@@ -10478,12 +10510,12 @@
     "asOf": "2026-12-21",
     "total": 293,
     "sourceChecksOverdue": 0,
-    "eligibleRemaining": 41,
+    "eligibleRemaining": 39,
     "firstDueOn": "2026-12-22",
-    "remainingDueByFirstDeadline": 46,
-    "remainingCapacityByFirstDeadline": 45,
-    "minimumShortfallByFirstDeadline": 1,
+    "remainingDueByFirstDeadline": 44,
+    "remainingCapacityByFirstDeadline": 42,
+    "minimumShortfallByFirstDeadline": 2,
     "capacitySufficient": false,
-    "note": "A supplementary review on 18 December matched 160 named resources to their linked content. It is separate from the 99 routine attempts since 15 December. 46 remain due by 22 December, including five unresolved retries. The remaining scheduled capacity is 45, leaving a minimum shortfall of one. The named EACH employment offer remains unconfirmed."
+    "note": "A supplementary review on 18 December matched 160 named resources to their linked content. It is separate from the 102 routine attempts since 15 December. 44 remain due by 22 December, including 6 unresolved retries. The remaining scheduled capacity is 42, leaving a minimum shortfall of 2. The named EACH employment offer remains unconfirmed."
   }
 }

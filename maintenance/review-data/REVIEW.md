@@ -9,60 +9,6 @@ Automated source checks do not confirm availability. Evidence-backed factual upd
 
 ## Findings
 
-### Kensington, Chelsea and Westminster Cove — kensington-chelsea
-Field: **access** · **Priority review**
-- Current: CNWL lists walk-in support at 57 Goldney Road, W9 2AR, from 2pm to 10pm daily. Ask your care team or NHS 111 about current access if unsure.
-- Suggested: Adults 18+ in the local catchment can attend without an appointment at 57 Goldney Road, W9 2AR, from 2pm to 10pm daily. CNWL also lists telephone and video sessions; speak to the Cove or your care team about the most suitable route.
-- Why: The current CNWL page explicitly describes the KCW Cove as open access and lists in-person, telephone and video routes.
-- Evidence summary: CNWL says residents can turn up without an appointment between 2pm and 10pm Monday to Sunday, and that the KCW Cove is for people aged 18+.
-- Source: <https://www.cnwl.nhs.uk/services/coves>
-- First found: 2026-12-21; last seen: 2026-12-21.
-
-### Kensington, Chelsea and Westminster Cove — kensington-chelsea
-Field: **check** · **Priority review**
-- Current: Hestia previously reported limited support and no phone contact. Its service update could not be reopened on 26 November 2026, so the current restriction is unconfirmed. Check before travelling. CNWL says the service cannot support someone currently under the influence of alcohol or drugs.
-- Suggested: The Cove is open access without an appointment from 2pm to 10pm daily. CNWL says it cannot support people who are under the influence of alcohol or drugs or who are outside the CNWL catchment.
-- Why: The current NHS page supersedes the retained unconfirmed limited-support/no-phone warning and gives the current access exclusions.
-- Evidence summary: CNWL now states open access and lists only the current under-the-influence and outside-catchment exclusions on the page.
-- Source: <https://www.cnwl.nhs.uk/services/coves>
-- First found: 2026-12-21; last seen: 2026-12-21.
-
-### Kensington, Chelsea and Westminster Cove — kensington-chelsea
-Field: **phone** · **Priority review**
-- Current: 
-- Suggested: 07827 437081
-- Why: The current CNWL page now publishes a direct contact number for the Kensington, Chelsea and Westminster Cove.
-- Evidence summary: The official NHS page lists 07827 437081 under the Kensington, Chelsea and Westminster Cove contact details.
-- Source: <https://www.cnwl.nhs.uk/services/coves>
-- First found: 2026-12-21; last seen: 2026-12-21.
-
-### Kensington, Chelsea and Westminster Cove — westminster
-Field: **access** · **Priority review**
-- Current: CNWL lists walk-in support at 57 Goldney Road, W9 2AR, from 2pm to 10pm daily. Ask your care team or NHS 111 about current access if unsure.
-- Suggested: Adults 18+ in the local catchment can attend without an appointment at 57 Goldney Road, W9 2AR, from 2pm to 10pm daily. CNWL also lists telephone and video sessions; speak to the Cove or your care team about the most suitable route.
-- Why: The current CNWL page explicitly describes the KCW Cove as open access and lists in-person, telephone and video routes.
-- Evidence summary: CNWL says residents can turn up without an appointment between 2pm and 10pm Monday to Sunday, and that the KCW Cove is for people aged 18+.
-- Source: <https://www.cnwl.nhs.uk/services/coves>
-- First found: 2026-12-21; last seen: 2026-12-21.
-
-### Kensington, Chelsea and Westminster Cove — westminster
-Field: **check** · **Priority review**
-- Current: Hestia previously reported limited support and no phone contact. Its service update could not be reopened on 26 November 2026, so the current restriction is unconfirmed. Check before travelling. CNWL says the service cannot support someone currently under the influence of alcohol or drugs.
-- Suggested: The Cove is open access without an appointment from 2pm to 10pm daily. CNWL says it cannot support people who are under the influence of alcohol or drugs or who are outside the CNWL catchment.
-- Why: The current NHS page supersedes the retained unconfirmed limited-support/no-phone warning and gives the current access exclusions.
-- Evidence summary: CNWL now states open access and lists only the current under-the-influence and outside-catchment exclusions on the page.
-- Source: <https://www.cnwl.nhs.uk/services/coves>
-- First found: 2026-12-21; last seen: 2026-12-21.
-
-### Kensington, Chelsea and Westminster Cove — westminster
-Field: **phone** · **Priority review**
-- Current: 
-- Suggested: 07827 437081
-- Why: The current CNWL page now publishes a direct contact number for the Kensington, Chelsea and Westminster Cove.
-- Evidence summary: The official NHS page lists 07827 437081 under the Kensington, Chelsea and Westminster Cove contact details.
-- Source: <https://www.cnwl.nhs.uk/services/coves>
-- First found: 2026-12-21; last seen: 2026-12-21.
-
 ### DAWN Charitable Trust — multilingual counselling — harrow
 Field: **phone**
 - Current: 020 8427 6796
@@ -70,6 +16,60 @@ Field: **phone**
 - Why: DAWN’s current indexed About page shows a different digit in the telephone number. Readable primary confirmation is required before publication.
 - Evidence summary: The provider’s indexed contact section displays Tel: 020 8437 6796; the live page was not readable through the research tool.
 - Source: <https://www.dawncharitabletrust.org.uk/about-us/>
+- First found: 2026-12-21; last seen: 2026-12-21.
+
+### Healthwatch Hillingdon — hillingdon
+Field: **url**
+- Current: https://www.cnwl.nhs.uk/patients-and-carers/patient-and-carer-involvement/support-and-involvement-organisations
+- Suggested: https://healthwatchhillingdon.org.uk/
+- Why: The local Healthwatch website is readable and is the direct current provider route.
+- Evidence summary: The live page identifies Healthwatch Hillingdon and provides current navigation for feedback, advice, complaints information and involvement.
+- Source: <https://healthwatchhillingdon.org.uk/>
+- First found: 2026-12-21; last seen: 2026-12-21.
+
+### Healthwatch Hillingdon — hillingdon
+Field: **access**
+- Current: Use the official information page for contact details and ways to get involved. The local Healthwatch website was unavailable at this check.
+- Suggested: Use the Healthwatch Hillingdon website to share feedback, find advice or information, get help making a complaint, or find ways to get involved.
+- Why: The direct provider site is readable again, so the former unavailability note is no longer accurate.
+- Evidence summary: The current site exposes Have your say, Advice & information, Help making a complaint and Get involved routes.
+- Source: <https://healthwatchhillingdon.org.uk/>
+- First found: 2026-12-21; last seen: 2026-12-21.
+
+### Healthwatch Milton Keynes — milton-keynes
+Field: **phone**
+- Current: 01908 736005
+- Suggested: 01908 698800
+- Why: The current council service page lists a different enquiry number.
+- Evidence summary: The council page's Enquiries section lists phone 01908 698800 and info@healthwatchmiltonkeynes.co.uk.
+- Source: <https://www.milton-keynes.gov.uk/adult-social-care/adult-social-care-directory/healthwatch-milton-keynes>
+- First found: 2026-12-21; last seen: 2026-12-21.
+
+### Healthwatch Milton Keynes — milton-keynes
+Field: **access**
+- Current: Call 01908 736005 or email info@healthwatchmiltonkeynes.co.uk. The council page provides contact details while the local Healthwatch website is unavailable.
+- Suggested: Call 01908 698800 or email info@healthwatchmiltonkeynes.co.uk. The council page links to the local Healthwatch website and provides current contact details.
+- Why: The current council page gives the new enquiry number and links to the local Healthwatch website.
+- Evidence summary: The page lists 01908 698800, the existing enquiry email and a direct link to Healthwatch Milton Keynes.
+- Source: <https://www.milton-keynes.gov.uk/adult-social-care/adult-social-care-directory/healthwatch-milton-keynes>
+- First found: 2026-12-21; last seen: 2026-12-21.
+
+### Moon and Stars Yoga - Milton Keynes — milton-keynes
+Field: **description**
+- Current: Group Vinyasa yoga at Cross and Stable Church in Milton Keynes. The provider also advertises occasional sound baths.
+- Suggested: Group Vinyasa yoga in Downs Barn, Milton Keynes. The provider also advertises occasional sound baths.
+- Why: The provider's current homepage gives Downs Barn as the location and no longer names Cross and Stable Church.
+- Evidence summary: The current Yoga Classes section lists Monday 7pm Vinyasa and the location Milton Keynes, Downs Barn; the Sound Baths section remains present.
+- Source: <https://www.moonandstarsyoga.co.uk/>
+- First found: 2026-12-21; last seen: 2026-12-21.
+
+### Moon and Stars Yoga - Milton Keynes — milton-keynes
+Field: **access**
+- Current: Use the provider website to enquire or book. It advertises Monday yoga at 7pm at Cross and Stable Church; confirm the next session before travelling.
+- Suggested: Use the provider website to enquire or book. It advertises Monday Vinyasa yoga at 7pm in Downs Barn; confirm the next session before travelling.
+- Why: The current homepage retains the Monday time but gives Downs Barn as the location.
+- Evidence summary: The current homepage lists Mondays at 7pm, Vinyasa with aromatherapy, in Milton Keynes, Downs Barn, and links to booking.
+- Source: <https://www.moonandstarsyoga.co.uk/>
 - First found: 2026-12-21; last seen: 2026-12-21.
 
 
