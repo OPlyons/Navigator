@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "kind": "source_reviews",
+  "sourceDay": "2026-12-21",
+  "applied": [
+    {
+      "id": "westminster-healthwatch",
+      "checkedOn": "2026-12-21",
+      "fields": [],
+      "beforeFingerprint": "c13ce148556cef025f1073183b514b44574b1c92ca6a003d769829576742750c",
+      "afterFingerprint": "c13ce148556cef025f1073183b514b44574b1c92ca6a003d769829576742750c"
+    },
+    {
+      "id": "camden-discovered-55ea4316993a",
+      "checkedOn": "2026-12-21",
+      "fields": [
+        "who",
+        "phone",
+        "coverage"
+      ],
+      "beforeFingerprint": "4695b846d8f794d37e0ca232563c3f006e8920e32d0f2724b2ec9b2649acd331",
+      "afterFingerprint": "d2a80b9177217f3f83e709281fcb33304c3d6bac57146aaed6a0c52a9100b794"
+    },
+    {
+      "id": "hillingdon-discovered-2f4538f94752",
+      "checkedOn": "2026-12-21",
+      "fields": [],
+      "beforeFingerprint": "bb0413f1b50a1ae6489041fd0adce32aca36428d265e492a2c8186ec19891868",
+      "afterFingerprint": "bb0413f1b50a1ae6489041fd0adce32aca36428d265e492a2c8186ec19891868"
+    },
+    {
+      "id": "westminster-discovered-3e16e59e10e0",
+      "checkedOn": "2026-12-21",
+      "fields": [
+        "phone",
+        "check"
+      ],
+      "beforeFingerprint": "b953a11de65f3f6162190869f3b4c636cf702efcb7ea186d4a919b76e139b496",
+      "afterFingerprint": "6a536a898936b93b852be7b625d7705e1f9045d4c09e86b34d97807ebed79ea4"
+    },
+    {
+      "id": "brent-discovered-e0cab033ff28",
+      "checkedOn": "2026-12-21",
+      "fields": [
+        "phone",
+        "coverage"
+      ],
+      "beforeFingerprint": "fa7f7221fd06a79762ab7ae5347dd2ec7f459078d342c83cdc37d39ba9e86822",
+      "afterFingerprint": "8fc579ad9ca6772e92258734ff3ab0f93a47bc62f17c4238eaf6a4f6802c14b1"
+    },
+    {
+      "id": "camden-discovered-6d6526552529",
+      "checkedOn": "2026-12-21",
+      "fields": [],
+      "beforeFingerprint": "ba5951c8aca1bd1d44a9fe64a4d0f3eafdb87d18d6cbb3f9eb600acb6b8b753a",
+      "afterFingerprint": "ba5951c8aca1bd1d44a9fe64a4d0f3eafdb87d18d6cbb3f9eb600acb6b8b753a"
+    },
+    {
+      "id": "brent-discovered-d56492fdf6e3",
+      "checkedOn": "2026-12-21",
+      "fields": [
+        "phone"
+      ],
+      "beforeFingerprint": "b8427eb462481f3d6e3aa0d7d4d77e7d328351f5a6f113b4fde803c71724da26",
+      "afterFingerprint": "12787dbe627b3717a2a057848aa704c07e155ec055783165666600fbf2dd53f9"
+    },
+    {
+      "id": "camden-discovered-dcd22999580d",
+      "checkedOn": "2026-12-21",
+      "fields": [
+        "phone"
+      ],
+      "beforeFingerprint": "6c83746474d81f59144a906f45feee21c5f2434bdab682fea2dfb03e51c7f092",
+      "afterFingerprint": "e74d4fb0e5973c9213a5e74cb7168f474060a8ae515031184aeb989885387747"
+    }
+  ],
+  "skipped": []
+}
