@@ -1,0 +1,298 @@
+/* Both the directory pages and the corkboard use this masthead. */
+#nh.nh {
+ --nh-rule:2px solid var(--ink);
+ --nh-height:40px;
+ --nh-gap:14px;
+ background:var(--paper);
+ padding:0;
+ border:0;
+ border-bottom:var(--nh-rule);
+}
+#nh.nh .neo-bar {
+ width:min(94%,var(--max,96rem));
+ margin:auto;
+ display:block;
+ padding:0;
+ min-height:0;
+}
+#nh .nh-top {
+ display:grid;
+ grid-template-columns:minmax(0,1fr) repeat(3,auto);
+ gap:10px var(--nh-gap);
+ align-items:center;
+ padding:10px 0;
+}
+#nh .nh-top .neo-utility {display:contents}
+#nh .neo-brand {
+ display:flex;
+ align-items:center;
+ gap:11px;
+ justify-self:start;
+ text-decoration:none;
+ font-size:1.22rem;
+ font-weight:875;
+ line-height:.98;
+ letter-spacing:-.035em;
+}
+#nh .neo-brand svg {
+ height:var(--nh-height);
+ width:var(--nh-height);
+ flex:none;
+ transform:rotate(-5deg);
+ box-shadow:2px 2px var(--ink);
+}
+#nh .nh-icon {
+ width:1.4em;
+ height:1.4em;
+ flex:none;
+ overflow:visible;
+}
+#nh .nh-saved {
+ display:flex;
+ min-height:var(--nh-height);
+ align-items:center;
+ justify-content:center;
+ gap:5px;
+ text-decoration:none;
+ font-weight:780;
+}
+#nh [data-saved-count] {
+ background:var(--ink);
+ color:var(--paper);
+ text-align:center;
+ font-size:.875rem;
+ line-height:1.5;
+ min-width:1.5em;
+ border-radius:50%;
+ padding-inline:3px;
+}
+#nh .nh-saved[aria-current] {background:var(--mint);box-shadow:0 3px var(--ink);padding-inline:5px}
+#nh .nh-saved:hover,#nh details summary:hover {text-decoration:underline}
+
+/* Reading controls expand in the page, without obscuring the menu or crisis link. */
+#nh :is(#reading-options,#reading) {grid-area:auto}
+#nh :is(#reading-options,#reading) summary {
+ font-size:.91rem;
+ font-weight:780;
+ min-height:var(--nh-height);
+ min-width:36px;
+ padding:0;
+ gap:5px;
+ justify-content:center;
+ grid-area:auto;
+}
+#nh .reading-name,#nh #reading summary span {display:inline;width:auto;white-space:nowrap;font-size:inherit}
+#nh :is(#reading-options,#reading)[open] {display:contents}
+#nh :is(#reading-options,#reading)[open]::details-content {display:block;grid-column:1/-1;grid-row:2}
+#nh :is(#reading-options,#reading)[open] :is(.reading-controls,.pop) {
+ position:static;
+ grid-column:1/-1;
+ grid-row:2;
+ display:flex;
+ flex-wrap:wrap;
+ align-items:center;
+ justify-content:center;
+ padding:.6rem;
+ gap:.6rem;
+ width:100%;
+ min-width:0;
+ max-width:none;
+ max-height:none;
+ overflow:visible;
+}
+#nh :is(.reading-controls,.pop) button {width:auto;padding:.35rem .7rem}
+#nh .nh-top .support-shortcuts {display:flex;gap:12px;align-items:stretch;grid-area:auto}
+#nh .nh-top :is(#energy-toggle,#crisis-help-button,.crisis) {
+ display:flex;
+ justify-content:center;
+ align-items:center;
+ gap:8px;
+ border:var(--nh-rule);
+ box-shadow:3px 3px var(--ink);
+ font-family:inherit;
+ font-weight:780;
+ font-size:.94rem;
+ line-height:1.1;
+ min-height:var(--nh-height);
+ padding:5px 12px;
+ text-decoration:none;
+ text-align:center;
+ width:auto;
+ grid-area:auto;
+ white-space:nowrap;
+}
+#nh .nh-top #energy-toggle {background:var(--mint)}
+#nh .nh-top #energy-toggle[aria-pressed=true] {background:var(--ink);color:var(--mint)}
+#nh .nh-top #energy-toggle svg {width:1.65em}
+#nh.mast #energy-toggle:not([aria-pressed=true]) span {display:none}
+#nh.mast #energy-toggle span {font-size:.84rem;background:var(--mint);color:var(--ink);padding:.12rem .34rem}
+#nh .nh-top :is(.crisis,#crisis-help-button) {background:var(--crisis,var(--red))}
+#nh .nh-top :is(.crisis,#crisis-help-button) svg {width:1.3em;height:1.3em}
+#nh :is(#menu-toggle,#toggle) {
+ display:none;
+ width:var(--nh-height);
+ min-height:var(--nh-height);
+ grid-area:auto;
+ padding:0;
+ justify-content:center;
+ align-items:center;
+ box-shadow:none;
+}
+
+/* Let long labels wrap at higher zoom; all the links share the same top edge. */
+#nh.nh .neo-bar :is(#primary-nav,#nav) {
+ position:static;
+ display:flex;
+ flex-flow:row nowrap;
+ align-items:stretch;
+ justify-content:space-between;
+ gap:2px;
+ padding:0;
+ margin:0;
+ border:0;
+ border-top:var(--nh-rule);
+ background:transparent;
+}
+#nh :is(#primary-nav,#nav) a {
+ --nh-tint:var(--acid);
+ display:flex;
+ flex:0 1 auto;
+ align-items:center;
+ justify-content:center;
+ gap:7px;
+ position:relative;
+ isolation:isolate;
+ border:0;
+ padding:5px 7px;
+ min-height:48px;
+ min-width:min-content;
+ max-width:none;
+ font-size:1rem;
+ line-height:1.12;
+ font-weight:780;
+ white-space:normal;
+ text-wrap:balance;
+ text-align:center;
+ text-decoration:none;
+ background-color:transparent;
+ box-shadow:none;
+}
+#nh nav .nh-icon {display:block}
+#nh nav a span {overflow-wrap:normal;max-width:none}
+#nh nav .nd-nav-link::after,#nh nav .calendar-nav-link span::before {content:none}
+#nh :is(#primary-nav,#nav) [data-nav=support] {--nh-tint:var(--lilac)}
+#nh :is(#primary-nav,#nav) [data-nav=community] {--nh-tint:var(--peach)}
+#nh :is(#primary-nav,#nav) [data-nav=guides] {--nh-tint:var(--sky,#b6ddf8)}
+#nh :is(#primary-nav,#nav) [data-nav=resources] {--nh-tint:var(--mint)}
+#nh :is(#primary-nav,#nav) [data-nav=contact] {--nh-tint:var(--pink)}
+#nh :is(#primary-nav,#nav) [data-nav=neurodiversity] {--nh-tint:linear-gradient(90deg,#f78370 20%,#ffcb82 20% 40%,#a8d8a9 40% 60%,#a5d9fc 60% 80%,#c4aded 80%)}
+#nh nav a[aria-current]::before {
+ content:'';
+ position:absolute;
+ inset:20% 2px;
+ background:var(--nh-tint);
+ transform:rotate(-1.35deg);
+ z-index:-1;
+}
+#nh nav a[aria-current]::after {
+ content:'';
+ position:absolute;
+ inset:auto 0 0;
+ height:4px;
+ background:var(--ink);
+}
+@media (hover:hover) {
+ #nh nav a:hover {background:var(--nh-tint)}
+}
+@media (prefers-reduced-motion:no-preference) {
+ #nh nav .nh-icon {transition:transform .18s ease-out}
+ #nh nav a:is(:hover,:focus-visible) .nh-icon {transform:translateY(-2px) rotate(-5deg)}
+}
+@media (min-width:901px) and (max-height:795px) {
+ #nh.nh {--nh-height:35px}
+ #nh .nh-top {padding:7px 0}
+ #nh .neo-brand {font-size:1.1rem}
+ #nh :is(#primary-nav,#nav) a {min-height:39px}
+}
+@media (min-width:1150px) and (max-width:1400px) {
+ .large #nh :is(#primary-nav,#nav) a {padding-inline:3px;gap:4px}
+ .large #nh nav .nh-icon {width:1.1em;height:1.1em}
+}
+@media (max-width:1400px) {
+ #nh :is(#primary-nav,#nav) a {font-size:.93rem;gap:5px;padding-inline:5px}
+}
+@media (max-width:1250px) {
+ #nh :is(#primary-nav,#nav) a {font-size:.9rem;padding-inline:3px}
+}
+@media (min-width:1150px) and (max-width:1250px) {
+ html:not(.large) #nh :is(#primary-nav,#nav) a:is([data-nav=resources],[data-nav=contact]) {max-width:7.5em}
+}
+@media (min-width:901px) and (max-width:1149px) {
+ #nh :is(#primary-nav,#nav) a {gap:3px}
+ #nh.nh .neo-bar :is(#primary-nav,#nav) {display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+}
+@media (max-width:1100px) {
+ #nh.nh {--nh-gap:10px}
+ #nh .reading-name,#nh #reading summary span {position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+}
+@media (max-width:900px) {
+ #nh .nh-top {grid-template-columns:minmax(0,1fr) repeat(4,auto)}
+ #nh.mast .nh-top {grid-template-columns:minmax(0,1fr) repeat(3,auto)}
+ #nh .nh-top .support-shortcuts {grid-column:1/-1;grid-row:2;justify-content:end}
+ #nh .nh-top :is(#reading-options,#reading)[open]::details-content {grid-row:3}
+ #nh .nh-top :is(#reading-options,#reading)[open] :is(.reading-controls,.pop) {grid-row:3}
+ #nh .nh-top .community-link {grid-area:auto;min-height:var(--nh-height);padding:.25rem .5rem}
+ #nh.nh .neo-bar :is(#primary-nav,#nav) {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;padding-block:6px}
+ #nh.nh-ready .neo-bar :is(#primary-nav,#nav):not(.opened,.shown) {display:none}
+ #nh.nh-ready :is(#menu-toggle,#toggle) {display:flex}
+ #nh :is(#primary-nav,#nav) a {min-height:44px;justify-content:start;font-size:.96rem;gap:8px;text-align:left}
+ #nh nav a span {overflow-wrap:anywhere}
+ #nh :is(#primary-nav,#nav) a {min-width:0}
+ #nh nav a[aria-current]::before {inset:10% 2px}
+ #nh nav a[aria-current]::after {height:2px}
+}
+@media (max-width:640px) {
+ #nh.nh {--nh-gap:7px;--nh-height:37px}
+ #nh .neo-bar {width:calc(100% - 24px)}
+ #nh .neo-brand {font-size:1.04rem;gap:7px}
+ #nh .nh-word {position:absolute;clip-path:inset(50%);height:1px;width:1px;overflow:hidden}
+ #nh .nh-saved {gap:2px}
+ #nh .nh-top .support-shortcuts {display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:10px}
+ #nh .nh-top .support-shortcuts :is(#energy-toggle,#crisis-help-button,.crisis) {gap:5px;min-height:42px;padding:5px 4px;font-size:.9rem;white-space:normal}
+ #nh :is(#primary-nav,#nav) a {font-size:.9rem;gap:6px}
+ #nh :is(.reading-controls,.pop) button {width:100%}
+}
+@media (max-width:480px) {
+ #nh.nh {--nh-gap:5px;--nh-height:34px}
+ #nh .nh-top .community-link {padding:.25rem .32rem;font-size:.85rem}
+ #nh .nh-top .community-link svg {display:none}
+ #nh :is(#reading-options,#reading) summary {min-width:30px}
+}
+@media (max-width:350px) {
+ #nh [data-saved-count] {position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+}
+@media (max-width:380px) {
+ #nh.nh {--nh-gap:4px;--nh-height:31px}
+ #nh .neo-brand {font-size:.91rem;gap:5px}
+ #nh .nh-top .community-link {font-size:.8rem}
+ #nh .nh-saved[aria-current] {padding-inline:0}
+ #nh .nh-saved {min-width:26px}
+
+ #nh :is(#primary-nav,#nav) a {font-size:.85rem;gap:4px;padding-inline:0}
+}
+@media (max-width:480px) {
+ .large #nh .nh-top {grid-template-columns:minmax(0,1fr) auto auto auto}
+ .large #nh .nh-top .community-link {grid-column:1/-1;grid-row:2;font-size:.9rem}
+ .large #nh .nh-top .support-shortcuts {grid-row:3}
+ .large #nh .nh-top :is(#reading-options,#reading)[open]::details-content {grid-row:4}
+ .large #nh .nh-top :is(#reading-options,#reading)[open] :is(.reading-controls,.pop) {grid-row:4}
+ .large #nh.nh .neo-bar :is(#primary-nav,#nav) {grid-template-columns:1fr}
+}
+:is(.no-pictures,.plain) #nh :is(.neo-brand svg,nav svg,.community-link svg,#energy-toggle svg) {display:none}
+:is(.reduced-colours,.quiet) #nh svg {filter:grayscale(1)}
+:is(.reduced-colours,.quiet) #nh :is(#primary-nav,#nav) a {--nh-tint:var(--acid)}
+:is(.low-energy,.energy) #nh nav a:is(:hover,:focus-visible) .nh-icon {transform:none}
+@media (forced-colors:active) {
+ #nh nav a[aria-current] {outline:3px double Highlight;outline-offset:-3px}
+}
+@media print {#nh {display:none!important}}

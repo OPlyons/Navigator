@@ -154,13 +154,17 @@ test('returning browsers load the current calendar controls with their styles',a
   await page.reload();
   const script=await page.locator('script[type=module]').getAttribute('src');
   expect(script).toMatch(/^\.\/ui-[a-f0-9]{16}\/app\.js$/);
-  await expect(page.locator('link[rel=stylesheet]')).toHaveAttribute('href',script.replace('app.js','calendar.css'));
+  await expect(page.locator('link[rel=stylesheet][href$="/calendar.css"]')).toHaveAttribute('href',script.replace('app.js','calendar.css'));
   await page.locator('.card > .date-actions .diary').first().click();
   await expect(page.locator('#diary')).toBeVisible();
   expect(previous).toEqual([]);
 });
 
 test('browse by organisation across branches, combine filters and clear them',async({page})=>{
+  const organisations=page.locator('#organisations');
+  await expect(organisations.locator('#org-featured')).toBeHidden();
+  await organisations.locator('summary').press('Enter');
+  await expect(organisations.locator('#org-featured')).toBeVisible();
   const mind=page.locator('#org-featured [data-org="Mind"]');
   const mindRows=rows.filter(e=>organiserFor(e)==='Mind');
   await mind.press('Enter');await expect(mind).toHaveAttribute('aria-pressed','true');
@@ -303,4 +307,72 @@ test('search recognises organisations and multiple areas, groups repeated dates 
   await expect(page.locator('[data-remove-org]')).toHaveAttribute('data-remove-org','Mind');
   await expect(page.locator('#basics [name=area]')).toHaveValue(area);
   await expect(page.locator('.card').first()).toBeVisible();
+});
+
+test('the weekly picks open real dates and return to the same place',async({page})=>{
+  const seen=new Set();
+  const picks=rows.filter(e=>e.date<=add(monday(latest),6) && !seen.has(e.category) && seen.add(e.category)).slice(0,3);
+  const links=page.locator('#pick-grid .week-pick');
+  await expect(links).toHaveCount(picks.length);
+  if(!picks.length)return;
+  await expect(links.first()).toHaveAttribute('href','#event/'+picks[0].id+'/'+picks[0].date);
+  await expect(links.first().locator('svg[aria-hidden=true]')).toBeVisible();
+  await links.first().focus();
+  const offset=await page.evaluate(()=>scrollY);
+  await page.keyboard.press('Enter');
+  await expect(page.locator('#results time')).toHaveAttribute('datetime',picks[0].date);
+  await page.locator('#browse').click();
+  await expect(links.first()).toBeFocused();
+  await expect.poll(()=>page.evaluate(()=>scrollY)).toBeCloseTo(offset,0);
+  await page.locator('[data-quick=cost]').click();
+  await expect(page.locator('#week-picks')).toBeHidden();
+});
+
+test('shared area, all-area weekend shortcut and undo in a saved week',async({page})=>{
+  const area=page.locator('#basics [name=area]');
+  await area.selectOption('hillingdon');
+  await page.goto(path+'#free-weekend-all');
+  await expect(page.locator('[data-view=weekend]')).toHaveAttribute('aria-pressed','true');
+  await expect(page.locator('[data-quick=cost]')).toHaveAttribute('aria-pressed','true');
+  await expect(area).toHaveValue('');
+  await page.goto(path+'#today');
+  await expect(page.locator('[data-view=today]')).toHaveAttribute('aria-pressed','true');
+  await expect(area).toHaveValue('hillingdon');
+  await page.locator('[data-clear=area]').click();
+  await page.locator('[data-view=upcoming]').click();
+  const save=page.locator('.card .save').first();
+  await save.click();
+  await page.goto(path+'#saved');
+  await expect(page.locator('#mine')).toHaveAttribute('aria-pressed','true');
+  await save.click();
+  await expect(page.locator('#saved-count')).toHaveText('0');
+  await page.getByRole('button',{name:'Undo',exact:true}).click();
+  await expect(page.locator('#saved-count')).toHaveText('1');
+  await expect(save).toHaveAttribute('aria-pressed','true');
+  await page.locator('.card h3 a').first().click();
+  await expect(page.locator('#browse')).toHaveText('← Back to my activities');
+  await page.locator('#browse').click();
+  await expect(page.locator('#mine')).toHaveAttribute('aria-pressed','true');
+  await page.locator('#browse').click();
+  await expect(page.locator('#mine')).toHaveAttribute('aria-pressed','false');
+});
+
+test('restored calendars honour removals from Saved and protect a tab-only plan',async({page})=>{
+  const saves=page.locator('#results .card .save');
+  const second=await saves.nth(1).getAttribute('data-save');
+  await saves.first().click();
+  // Simulate a removal on another page in this same tab, then browser Back.
+  await page.evaluate(()=>{
+    localStorage.removeItem('navigator.activities.v1');
+    window.dispatchEvent(new PageTransitionEvent('pageshow',{persisted:true}));
+  });
+  await expect(saves.first()).toHaveAttribute('aria-pressed','false');
+  await saves.nth(1).click();
+  expect(await page.evaluate(()=>JSON.parse(localStorage.getItem('navigator.activities.v1')))).toEqual([second]);
+  await page.evaluate(()=>{
+    Object.defineProperty(window,'localStorage',{get(){throw new DOMException('Storage disabled','SecurityError');}});
+    window.dispatchEvent(new PageTransitionEvent('pageshow',{persisted:true}));
+  });
+  await expect(saves.nth(1)).toHaveAttribute('aria-pressed','true');
+  await expect(page.locator('#notice')).toContainText('blocked storage');
 });

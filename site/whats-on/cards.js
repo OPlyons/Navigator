@@ -39,32 +39,52 @@ function diaryButton(e){
 }
 const pair=(key,value)=>value?'<dt>'+key+'</dt><dd>'+esc(value)+'</dd>':'';
 export const timeLabel=e=>e.start?e.start+(e.end?'–'+e.end:''):'Check time';
+function dateBlock(date){
+  const [weekday,number,month]=dateText(date).split(' ');
+  return `<time class="date-block" datetime="${date}"><span class="visually-hidden">${dateText(date)}</span><span aria-hidden="true">${weekday.slice(0,3)}</span><b aria-hidden="true">${number}</b><span aria-hidden="true">${month.slice(0,3)}</span></time>`;
+}
+
+export function weeklyPick(e,colour,areas){
+  const [weekday,number,month]=dateText(e.date).split(' ');
+  const place=e.mode==='online'?'Online':areas[e.area];
+  const art=window.NavLocal?.illustration?.(e.category,e.name)||'';
+  return `<a class="week-pick ${colour}" href="${permalink(e)}">
+    ${art?'<span class="pick-art">'+art+'</span>':''}
+    <span><small>${weekday.slice(0,3)} ${number} ${month.slice(0,3)} · ${esc(e.start||'Check time')}${e.confirmed?'':' · Check first'}</small>
+      <strong>${esc(e.name)}</strong><small>${esc(place)}</small></span></a>`;
+}
+
 export function card(e,{areas,saved,open,other,clash}){
   const cost=e.price===0?'Free':e.price!=null?'£'+Number(e.price).toLocaleString('en-GB',{minimumFractionDigits:e.price%1?2:0}):e.cost||'Check cost';
+  const shortCost=cost.length>30?'See cost details':cost;
   const booking=choices.booking[e.booking]||'Check how to join';
   const where=e.mode==='online'?'Online':(e.area==='wider-support'?'Wider London':areas[e.area])+(e.mode==='hybrid'?' or online':'');
   const when=dateText(e.date);
   const tags=(e.tags||[]).map(t=>Object.values(choices).map(set=>set[t]).find(Boolean)).filter(Boolean);
   const label=esc(e.name+' on '+when+' '+timeLabel(e));
+  const comfort=['beginner','alone','observe','together','quiet','wheelchair'].filter(t=>e.tags?.includes(t))
+    .slice(0,2).map(t=>'<span class="badge lilac">'+esc(choices.comfort[t]||choices.access[t])+'</span>').join('');
   const source=outside(e.url,'Organiser or listing')+(e.link?' '+outside(e.link,'Joining information'):'');
   const directions=e.mode==='online'?'':outside('https://www.google.com/maps/dir/?api=1&destination='+encodeURIComponent(e.venue),'Directions');
   const tip=e.confirmed?'Published date':'Check first';
   return `<article class="card" data-key="${e.key}" aria-labelledby="title-${e.key}">
-    <div class="when"><span>${esc(when.split(' ').slice(0,3).join(' '))}</span><strong>${timeLabel(e)}</strong><span class="state ${e.confirmed?'exact':''}">${tip}</span></div>
+    ${dateBlock(e.date)}
     <div class="about">
+      <div class="when"><strong><svg class="line-icon" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></svg> ${timeLabel(e)}</strong><span class="state ${e.confirmed?'exact':''}">${tip}</span></div>
+      <h3 id="title-${e.key}">${open?esc(e.name):'<a href="'+permalink(e)+'">'+esc(e.name)+'</a>'}</h3>
+      <p class="venue"><svg class="line-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M20 10q0 5-8 12Q4 15 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg>${esc(e.venue)}</p>
       <div class="labels">${badge(e.category)}<span>${esc(where)}</span>
         <button class="org-credit plain" data-by-org="${esc(e.brand)}">${motif(e.brand)}${esc(e.org)}<span class="visually-hidden"> · Filter by ${esc(e.brand)}</span></button>
       </div>
-      <h3 id="title-${e.key}">${esc(e.name)}</h3>
-      <p>${esc(e.venue)}</p>
-      <p class="meta">${esc(cost)} · ${booking} · ${esc(frequency(e))}</p>
+      <p class="meta"><span class="badge ${e.price===0?'mint':'peach'}">${esc(shortCost)}</span> · <span class="badge sky">${booking}</span></p>
+      ${comfort?'<div class="comfort">'+comfort+'</div>':''}
       ${clash?'<p class="clash">This overlaps another activity in your plan.</p>':''}
       ${e.who?'<p class="who">'+esc(e.who)+'</p>':''}
       <details ${open?'open':''}><summary aria-label="Details and how to join for ${label}">Details and how to join</summary>
         <p>${esc(e.description)}</p>
         ${e.expect?'<h4>What to expect</h4><p>'+esc(e.expect)+'</p>':''}
         <dl>${pair('Organiser',e.org)}${pair('When',when+' · '+timeLabel(e)+(e.start&&!e.end?' · Check finish time':''))}
-        ${pair('Where',e.venue)}${pair('Cost',e.price!=null && e.cost?cost+' · '+e.cost:cost)}
+        ${pair('How often',frequency(e))}${pair('Where',e.venue)}${pair('Cost',e.price!=null && e.cost?cost+' · '+e.cost:cost)}
         ${pair('Joining',e.join||booking)}${pair('Booking closes',e.deadline?new Date(e.deadline).toLocaleString('en-GB',{timeZone:'Europe/London'}):'')}
         ${pair('Access',e.access||'Ask the organiser about access before you go.')}${pair('More details',tags.join(' · '))}
         ${pair('Contact',e.contact)}${pair('Before you go',e.notes)}${pair('Source checked',dateText(e.checked))}
@@ -74,12 +94,13 @@ export function card(e,{areas,saved,open,other,clash}){
           ${e.service?'<a href="/#service/'+encodeURIComponent(e.service.id)+'">Directory listing · '+esc(e.service.name)+'</a>':''}
         </div>
         ${other.length?'<details class="routine"><summary>More dates · build a routine</summary>'+other.map(r=>'<div class="routine-row"><span>'+esc(dateText(r.date))+' · '+timeLabel(r)+' · '+(r.confirmed?'Published':'Check first')+'</span><div class="date-actions">'+diaryButton(r)+'<button data-save="'+r.key+'" aria-pressed="'+saved.has(r.key)+'" aria-label="'+(saved.has(r.key)?'Saved ✓':'Save')+' '+esc(r.name+' '+dateText(r.date))+'">'+(saved.has(r.key)?'Saved ✓':'Save')+'</button></div></div>').join('')+'</details>':''}
-        <div class="links tools"><a href="${permalink(e)}">Link to this date</a>
+        <div class="links tools">${open?'<a href="'+permalink(e)+'">Link to this date</a>':''}
           <button class="plain" data-copy="${e.key}">Copy link</button>
+          ${e.mode==='online'?'':'<button class="plain" data-copy-address="'+e.key+'">Copy address</button>'}
           <button class="plain" data-correct="${e.key}">Report a change</button>
         </div>
       </details>
-      <div class="print-only">${esc([e.join,e.contact,e.url].filter(Boolean).join(' · '))}</div>
+      <div class="print-only">${esc([frequency(e),shortCost!==cost?cost:null,e.join,e.contact,e.url].filter(Boolean).join(' · '))}</div>
     </div>
     <div class="date-actions">
     <button class="save" data-save="${e.key}" aria-pressed="${saved.has(e.key)}" aria-label="${saved.has(e.key)?'Saved ✓':'+ Save'} ${label}">${saved.has(e.key)?'Saved ✓':'+ Save'}</button>

@@ -1,4 +1,4 @@
-/* Area and activity explorer. Search choices stay only in the open page. */
+/* Search words and topics stay in this page. Only an explicit area choice follows the visit. */
 (()=>{'use strict';
  const $=id=>document.getElementById(id),area=$('area'),topic=$('topic'),search=$('service-search'),audience=$('audience');
  const metadata=JSON.parse($('public-resources').textContent),engine=window.CNWLNeedsSearch;
@@ -71,7 +71,7 @@
  const matchesGroup=(r,g)=>!g||(!g.categories||g.categories.includes(r.category))&&(!g.facets||g.facets.some(f=>(r.supportFacets||[]).includes(f)));
  const audiences=[['women','Women'],['men','Men'],['neurodivergent','Neurodivergent people'],['disabled','Disabled people / access'],['lgbtq','LGBTQ+ people'],['trans','Trans & non-binary people'],['culture-faith','Cultural & faith communities'],['older','Older people'],['young-adults','Young adults'],['pregnancy-parents','Pregnancy & new parents'],['relationships','Relationships & families'],['carers','Carers']];
  for(const [id,label] of audiences)audience.append(new Option(label,id));
- let data=null,loading=null,shown=12,filtered=[],pendingArea=metadata.directories.find(d=>location.hash==='#area-'+d.id)?.id||'',activity='all',browsingTypes=false;
+ let data=null,loading=null,shown=12,filtered=[],pendingArea=window.NavLocal?.area()||'',activity='all',browsingTypes=false;
  for(const d of metadata.directories)area.append(new Option(d.name,d.id));
  const normalise=value=>String(value||'').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLocaleLowerCase('en-GB');
  const date=value=>{if(!/^\d{4}-\d{2}-\d{2}$/.test(value||''))return 'Not recorded';return new Date(value+'T12:00:00').toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'});};
@@ -149,8 +149,7 @@
   startGuide.close();
   window.CNWLNavigatorUI?.clear();clearTimeout(timer);
   activity=need;topic.value='';audience.value='';search.value='';
-  browsingTypes=true;area.value=place.value;pendingArea=area.value;
-  areaChanged();showResults();
+  browsingTypes=true;chooseArea(place.value);showResults();
  });
  window.addEventListener('hashchange',()=>{if(startGuide.open)startGuide.close();});
  function toggleActivity(id){
@@ -193,6 +192,17 @@
   a.setAttribute('aria-label','See upcoming activities for '+r.name);
   links.append(a);
  }
+ // Use only the contacts already shown. A service awaiting confirmation
+ // must never gain a copy button for an old phone number or website.
+ function addServiceActions(card,links,r){
+  const local=window.NavLocal;
+  if(!local)return;
+  card.querySelector('h3').after(local.serviceButton(r.id,r.name));
+  const website=links.querySelector('a[href^="https://"],a[href^="http://"]');
+  const phone=links.querySelector('a[href^="tel:"]');
+  if(website)website.after(local.copyButton(website.href,'Copy link'));
+  if(phone)phone.after(local.copyButton(r.phone,'Copy number'));
+ }
  function resourceCard(r){
   const card=make('article',undefined,'resource-card'),heading=make('h3',r.name),dir=data.directories.find(d=>d.id===r.directoryId),badge=make('span',undefined,'resource-category-icon');badge.setAttribute('aria-hidden','true');badge.append(icon(groupFor(r.category).id));card.append(badge);
   const location=r.national?'National ('+(r.coverage||'check service area').replace(/\.$/,'')+')':dir?.name;
@@ -207,6 +217,7 @@
   if(/^https?:\/\//.test(url||'')){const a=make('a',label,'website-link');a.href=url;a.target='_blank';a.rel='noopener noreferrer';a.setAttribute('aria-label',label+' for '+r.name+' (opens in a new tab)');links.append(a);}
   if(!pending&&r.phone){const a=make('a',r.phone,'phone-link');a.href='tel:'+r.phone.replace(/[^+0-9]/g,'');a.setAttribute('aria-label','Call '+r.name+' on '+r.phone);links.append(a);}
   if(!pending)addActivityLink(links,r);
+  addServiceActions(card,links,r);
   card.append(links);
   const details=make('details'),summary=make('summary',pending?'Previously listed details':'Joining details');summary.setAttribute('aria-label',summary.textContent+' for '+r.name);details.append(summary);
   const dl=make('dl');definition(dl,'Where it helps',r.coverage);definition(dl,'Who it is for',r.who);definition(dl,'How to join or make contact',r.access);definition(dl,'Costs and things to check',r.check);details.append(dl);
@@ -288,7 +299,7 @@
   const choices=[];
   function add(kind,label,clear){const b=make('button',label+' ×','selected-filter');b.type='button';b.setAttribute('aria-label',label+' × — remove '+kind+' filter');b.addEventListener('click',()=>{clearTimeout(timer);clear();pendingArea=area.value;shown=12;areaChanged();$('resource-results-heading').focus({preventScroll:true});});choices.push(b);}
   const dir=data.directories.find(d=>d.id===area.value);
-  if(dir)add('area',dir.name,()=>area.value='all');
+  if(dir)add('area',dir.name,()=>{area.value='all';window.NavLocal?.choose('');});
   if(activity!=='all')add('activity',groups.find(g=>g.id===activity).label,()=>activity='all');
   if(topic.value)add('type',topic.value,()=>topic.value='');
   if(audience.value)add('community',audiences.find(a=>a[0]===audience.value)[1],()=>audience.value='');
@@ -361,7 +372,7 @@
    for(const r of value.resources)r.searchIndex=engine.index(r);
    data=value;area.value=pendingArea;
    topic.replaceChildren(new Option('All types',''));for(const cat of [...new Set(data.resources.map(r=>r.category))].sort())topic.append(new Option(cat,cat));
-   for(const n of [area,topic,search,audience,audienceTrigger,$('clear-filters'),$('browse-all-areas'),$('start-show'),...activityButtons,...areaButtons])n.disabled=false;
+   for(const n of [area,topic,search,audience,audienceTrigger,$('clear-filters'),$('browse-all-areas'),$('start-show'),...activityButtons,...areaButtons,...document.querySelectorAll('#search-help [data-prompt]')])n.disabled=false;
    $('browse-all-areas').textContent='Browse all '+data.resources.length+' listings';$('directory-coverage').textContent=data.resources.length+' resources';
    areaChanged();
   }catch(error){$('resource-count').textContent='The directory could not be loaded.';$('directory-loading-error').hidden=false;console.error('Directory load failed:',error);}
@@ -398,6 +409,14 @@
   if(!$('support').classList.contains('active'))return;
   await load();
   if(!data)return;
+  const explicitArea=location.hash.match(/^#area-([a-z-]+)$/)?.[1];
+  if(explicitArea&&areaOptions.has(explicitArea)){chooseArea(explicitArea);return;}
+  const shortcut=location.hash.match(/^#support\/(meet|practical)$/)?.[1];
+  if(shortcut){
+   window.CNWLNavigatorUI?.clear();clearTimeout(timer);
+   search.value='';topic.value='';audience.value='';activity=shortcut;
+   browsingTypes=true;shown=12;render();showResults();return;
+  }
   if(location.hash.startsWith('#service/')){
    if(!$('service-details'))openService(location.hash.slice('#service/'.length));
    return;
@@ -417,20 +436,25 @@
   areaChanged();showResults();
  }
  window.CNWLResourceDirectory={async getData(){await load();return data;},getSearchCatalog(){const group=groups.find(g=>g.id===activity);return data?{...data,resources:data.resources.filter(r=>matchesGroup(r,group))}:data;},setInferredArea(id){pendingArea=id;area.value=id;areaChanged();},search(){clearTimeout(timer);shown=12;render();showResults();},reset(){reset();},setArea(id){browsingTypes=false;pendingArea=metadata.directories.some(d=>d.id===id)?id:'';area.value=pendingArea;if(data){search.value='';topic.value='';activity='all';audience.value='';areaChanged();}}};
- area.addEventListener('change',()=>{pendingArea=area.value;areaChanged();});
+ area.addEventListener('change',()=>{
+  pendingArea=area.value;
+  window.NavLocal?.choose(['all','wider-support'].includes(pendingArea)?'':pendingArea);
+  areaChanged();
+ });
  topic.addEventListener('change',()=>{activity='all';shown=12;render();});
  audience.addEventListener('change',()=>{shown=12;render();});
  $('audience-clear').addEventListener('click',()=>{audience.value='';audience.dispatchEvent(new Event('change',{bubbles:true}));audienceTrigger.focus({preventScroll:true});});
  let timer;search.addEventListener('input',()=>{clearTimeout(timer);timer=setTimeout(()=>{shown=12;render();},180);});
  function showResults(){const h=$('resource-results-heading');h.focus({preventScroll:true});h.scrollIntoView({block:'start',behavior:'auto'});}
  $('directory-search-form').addEventListener('submit',event=>{event.preventDefault();clearTimeout(timer);shown=12;render();showResults();});
- function reset(all=false){browsingTypes=false;clearTimeout(timer);topic.value='';activity='all';audience.value='';search.value='';area.value=all?'all':'';pendingArea=area.value;areaChanged();search.focus({preventScroll:true});}
+ function reset(all=false){browsingTypes=false;clearTimeout(timer);topic.value='';activity='all';audience.value='';search.value='';chooseArea(all?'all':'');search.focus({preventScroll:true});}
  $('clear-filters').addEventListener('click',()=>reset(true));$('empty-reset').addEventListener('click',()=>reset(true));
  $('empty-wider').addEventListener('click',()=>{search.value='';chooseArea('wider-support');showResults();});
  $('matching-wider-support').addEventListener('click',()=>{chooseArea('wider-support');showResults();});
  $('browse-all-areas').addEventListener('click',()=>{chooseArea('all');showResults();});
  for(const button of document.querySelectorAll('[data-search-example]'))button.addEventListener('click',()=>{if(window.CNWLNavigatorUI?.active()){window.CNWLNavigatorUI.example(button.dataset.searchExample);return;}clearTimeout(timer);search.value=button.dataset.searchExample;activity='all';topic.value='';shown=12;render();showResults();});
  window.CNWLResourceDirectory.addActivityLink=addActivityLink;
+ window.CNWLResourceDirectory.addServiceActions=addServiceActions;
  $('directory-retry').addEventListener('click',maybeLoad);
  previous.addEventListener('click',()=>{first=Math.max(0,first-3);render(true);showResults();});
  $('more-resources').addEventListener('click',()=>{

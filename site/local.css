@@ -1,0 +1,15 @@
+body button.local-save,body button.local-copy,.local-feedback button{
+  font:750 .94rem/1.24 "DM Sans",Arial,sans-serif;color:#1d1e19;background:var(--white,#fffdf6);
+  display:inline-flex;align-items:center;justify-content:center;cursor:pointer;border:2px solid #1d1e19;
+  border-radius:0;min-height:42px;min-width:42px;padding:6px 10px;box-shadow:2px 2px 0 #1d1e19
+}
+body button.local-save{padding:6px;flex:none;position:relative;transition:background .15s,transform .15s}
+body button.local-save svg{width:22px;height:22px}
+body button.local-save[aria-pressed=true]{background:var(--acid,#e2f667)}
+body button.local-save[aria-pressed=true] svg{fill:currentColor;transform:rotate(-6deg)}
+body button.local-save:hover,body button.local-copy:hover,.local-feedback button:hover{background:var(--mint,#b3deca)}
+.local-feedback{display:flex;position:fixed;bottom:max(1.3rem,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);z-index:2147483646;align-items:center;gap:10px;padding:10px 12px;background:#1d1e19;color:#fff;font:650 1rem/1.28 "DM Sans",sans-serif;width:max-content;max-width:calc(100% - 24px);box-shadow:3px 3px 0 #888}
+.local-feedback button:focus-visible{outline:3px solid #ffdb6a;outline-offset:2px}
+.local-feedback button:first-of-type{background:#e2f667}
+@media print{.local-feedback,body button.local-save,body button.local-copy{display:none!important}}
+@media(prefers-reduced-motion:reduce){body button.local-save{transition:none}}

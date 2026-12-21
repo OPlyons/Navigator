@@ -2,7 +2,7 @@ import {test,expect} from '@playwright/test';
 import {mockNavigator,interceptSentry,keepSearchInBrowser,openSupport,openMainNavigation,housingIntent,records} from './support.js';
 
 test.beforeEach(async({page})=>{await interceptSentry(page);});
-test('standalone home and navigation open the navigator',async({page})=>{
+test('standalone home and navigation open the navigator',async({page,isMobile})=>{
  const homeLink=page.getByRole('banner').getByRole('link',{name:'Community Navigator home',exact:true});
  const heading=page.locator('.page.active h1');
  const homeTitle='Find support near you.';
@@ -15,7 +15,7 @@ test('standalone home and navigation open the navigator',async({page})=>{
  await expect(page).toHaveTitle(homeTitle+' | Community Navigator');
  await expect(page.locator('#service-search')).toBeEnabled();
  const navigation=await openMainNavigation(page);
- await expect(navigation.getByRole('link')).toHaveText(['Find support','What’s On','Practical guides','Neurodiversity','Printable directories','Contact and help']);
+ await expect(navigation.getByRole('link')).toHaveText(['Find support','My neighbourhood','What’s On',...(isMobile?[]:['Corkboard']),'Practical guides','Neurodiversity','Printable directories','Contact and help']);
  await expect(navigation.locator('[aria-current="page"]')).toHaveText('Find support');
  await expect(homeLink).toHaveAttribute('href','#support');
  await expect(homeLink.locator('svg')).toBeVisible();
@@ -43,6 +43,33 @@ test('standalone home and navigation open the navigator',async({page})=>{
  await expect(page).toHaveURL(/\/#support$/);
  await expect(heading).toHaveText(homeTitle);
 });
+test('My neighbourhood and Saved reflect the active view in the header',async({page})=>{
+ await page.route('**/api/corkboard',route=>route.fulfill({json:{notices:[]}}));
+ await page.goto('/');
+ const header=page.getByRole('banner');
+ const active=header.locator('[aria-current=page]');
+ const navigation=await openMainNavigation(page);
+ await navigation.getByRole('link',{name:'My neighbourhood',exact:true}).click();
+ await expect(active).toHaveAttribute('href','/neighbourhood/');
+ await header.getByRole('link',{name:/^Saved/}).click();
+ await expect(page).toHaveURL(/\/neighbourhood\/#saved$/);
+ await expect(active).toHaveAttribute('href','/neighbourhood/#saved');
+ await page.goBack();
+ await expect(active).toHaveAttribute('href','/neighbourhood/');
+});
+test.describe('navigation without JavaScript',()=>{
+ test.use({javaScriptEnabled:false});
+ test('the main links and crisis help remain visible without opening a menu',async({page})=>{
+  for(const path of ['/','/community/']){
+   await page.goto(path);
+   const header=page.getByRole('banner');
+   const nav=header.getByRole('navigation',{name:'Main navigation'});
+   await expect(nav.getByRole('link')).toHaveCount(8);
+   await expect(nav.getByRole('link',{name:'My neighbourhood'})).toBeVisible();
+   await expect(header.getByRole('link',{name:'Crisis help'})).toBeVisible();
+  }
+ });
+});
 test('staff area links open matching support without sharing form information',async({page})=>{
  await page.goto('/#area-harrow');await expect(page.locator('#area')).toHaveValue('harrow');await expect(page.locator('#resource-list article').first()).toBeVisible();
  await expect(page.locator('#resource-list article').first().locator('.checked')).toBeVisible();
@@ -52,7 +79,7 @@ test('the Support wizard explains everyday searches, has one submit and sends no
  const calls=await mockNavigator(page);await openSupport(page);
  const wizard=page.getByRole('search',{name:'Search groups, activities and support'});
  await expect(wizard.getByRole('heading',{name:'Support wizard',exact:true})).toBeVisible();
- await expect(wizard.getByRole('button')).toHaveCount(1);
+ await expect(wizard.locator('button[type=submit]')).toHaveCount(1);
  await expect(wizard.getByRole('button',{name:'Search',exact:true})).toBeVisible();
  await expect(wizard.getByRole('textbox')).toHaveAccessibleDescription(/I need a sofa.*I have no food.*I’m lonely.*Leave out personal details/);
  expect(await page.locator('#navigator-warning').evaluate(el=>el.compareDocumentPosition(document.getElementById('navigator-submit'))&Node.DOCUMENT_POSITION_FOLLOWING)).toBeTruthy();

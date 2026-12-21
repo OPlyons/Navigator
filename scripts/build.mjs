@@ -1,3 +1,5 @@
+import {buildBoardEvents} from './build-board-events.mjs';
+import {buildNeighbourhood} from './build-neighbourhood.mjs';
 import {createHash} from 'node:crypto';
 import {creditPage} from './public-page-copy.mjs';
 import {buildSupportPages} from './build-support-pages.mjs';
@@ -34,6 +36,7 @@ const interactions=(await build({
  minify:true,target:['chrome105','firefox110','safari16']
 })).outputFiles[0].text;
 const activityUntil=await buildWhatsOn({root,out,template,directory,interactions});
+await buildBoardEvents(out);
 await buildNeurodiversity({root,out,template});
 function fill(tag,id,value){const re=new RegExp('(<'+tag+'\\b[^>]*\\bid="'+id+'"[^>]*>)[\\s\\S]*?(</'+tag+'>)','g');let count=0;template=template.replace(re,(_all,open,close)=>{count++;return open+value+close;});if(count!==1)throw new Error('Expected one '+id+', got '+count);}
 fill('script','navigator-core',core);fill('script','navigator-ui',await read('site/navigator-ui.js'));fill('script','service-directory',await read('site/directory.js'));fill('script','needs-search-engine',await read('site/needs-search.js'));
@@ -45,7 +48,7 @@ fill('button','browse-all-areas','Browse all '+directory.resources.length+' list
 template=template.replace('</head>','<style id="support-dashboard-design">'+await read('site/support-dashboard.css')+'</style></head>');
 fill('script','navigator-config',JSON.stringify({endpoint:settings.apiPath,release:'community-navigator-v18-2026-10-25'}));
 const ingestOrigin=new URL(settings.sentry.dsn).origin;
-template=template.replace("script-src 'unsafe-inline'","script-src 'self' 'unsafe-inline'").replace(/connect-src 'self' https:\/\/discharge-community-navigator-dev[^;]+/,"connect-src 'self' "+ingestOrigin);
+template=template.replace("style-src 'unsafe-inline'","style-src 'self' 'unsafe-inline'").replace("script-src 'unsafe-inline'","script-src 'self' 'unsafe-inline'").replace(/connect-src 'self' https:\/\/discharge-community-navigator-dev[^;]+/,"connect-src 'self' "+ingestOrigin);
 template=template.replace('</head>','<meta name="application-name" content="Community Navigator"><script src="/assets/monitoring.js?v='+encodeURIComponent(commit)+'"></script></head>');
 template=template.replace('The site does not use a call database, built-in visitor tracking or an account sign-in.','The site does not use a call database, visitor tracking or an account sign-in. It sends technical fault reports to Sentry; search text and form entries are excluded.');
 template=template.replace('The AI and hosting provider processes requests under its own data arrangements.','The AI and hosting provider processes requests under its own data arrangements. Sentry receives limited technical error information, without search text, form entries or session recordings.');
@@ -96,13 +99,16 @@ for(const route of ['whats-on','guides','neurodiversity','christmas','guides/pet
 const homeStart=await read('site/home-start.html');
 const jumps=template.match(/<nav class="mobile-jumps"[\s\S]*?<\/nav>/)?.[0];
 if(!jumps)throw Error('Missing homepage shortcuts');
-template=template.replace(jumps,'').replace('<div class="support-dashboard"',()=>homeStart+jumps+'<div class="support-dashboard"');
+const wizard=(await read('site/support-wizard.html')).trimEnd();
+if(!template.includes(wizard))throw Error('Missing support search');
+template=template.replace(jumps,'').replace(wizard,'').replace('<div class="support-dashboard"',()=>homeStart+wizard+jumps+'<div class="support-dashboard"');
 // The template includes base styles for the directory, its dialogs and printable pages.
 template=template.replace(/(<style\b[^>]*>)([\s\S]*?)(<\/style>)/g,
  (_match,open,css,close)=>open+'@layer original {\n'+css+'\n}'+close);
 const design=await read('site/community-design.css');
 template=template.replace('</head>',()=>'<style id="community-design">'+design+'</style><style id="interactions">'+interactions+'</style></head>');
 await fs.writeFile(path.join(out,'index.html'),creditPage(template));
+await buildNeighbourhood({root,out,template,versions,design,interactions});
 await fs.writeFile(path.join(out,'_routes.json'),JSON.stringify({version:1,include:['/api/*'],exclude:[]}));
 await fs.writeFile(path.join(out,'build-info.json'),JSON.stringify({release,commit,resources:directory.resources.length}));
 console.log(JSON.stringify({release,resources:directory.resources.length,output:'dist'}));

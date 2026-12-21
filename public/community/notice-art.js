@@ -86,6 +86,14 @@ export function noticeArt(n,detail=false){
   const accessibility=detail?`role="img" aria-label="${label}"`:'aria-hidden="true"'
   return {
     below:below.has(key),
-    markup:`<svg class="notice-spot" viewBox="${x} ${y} ${w} ${h}" width="${w}" height="${h}" ${accessibility}><image href="art/spots.webp" width="1402" height="1122"/></svg>`
+    markup:`<svg class="notice-spot" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" ${accessibility}><svg width="${w}" height="${h}" overflow="hidden"><image x="-${x}" y="-${y}" href="art/spots.webp" width="1402" height="1122"/></svg></svg>`
   }
+}
+
+// A small decorative crop for activity cards, using the same local artwork.
+export function illustration(category,name=''){
+  const drawings={walk:'shoes',art:'palette',music:'mic',learn:'laptop',move:'shoes',peer:'bench',games:'games',food:'soup',social:'bench',skills:'laptop',garden:'bench',culture:'theatre',community:'house',volunteer:'city',wellbeing:'bench'}
+  const key=/swim/i.test(name)?'fish':/knit|crochet/i.test(name)?'wool':/chess/i.test(name)?'chess':/jazz/i.test(name)?'jazz':/cook/i.test(name)?'pot':/paint/i.test(name)?'easel':drawings[category]
+  const [x,y,w,h]=spots[key]||spots.city
+  return `<svg aria-hidden="true" overflow="hidden" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}"><svg width="${w}" height="${h}" overflow="hidden"><image x="-${x}" y="-${y}" href="/community/art/spots.webp" width="1402" height="1122"/></svg></svg>`
 }
