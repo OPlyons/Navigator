@@ -23,7 +23,7 @@ a:hover{text-decoration-thickness:2px}
 :focus-visible,.search:focus-within{outline:3px solid #164c93;outline-offset:4px}
 [tabindex="-1"]:focus{outline:0}
 .ico{width:1.25em;height:1.25em;display:block;flex-shrink:0}
-.btn,.search,.text-btn,.views,.brand,.bar,.utility,.forum,nav,.intro,.title-row,.actions,.tools,.foot-links,.row,.inline,.meta,.tag,.notice-title,.filelink,.modal-head{display:flex;align-items:center}
+.btn,.search,.text-btn,.views,.brand,.bar,.utility,.corkboard-link,nav,.intro,.title-row,.actions,.tools,.foot-links,.row,.inline,.meta,.tag,.notice-title,.filelink,.modal-head{display:flex;align-items:center}
 .btn,.views,.search,.pop,dialog{border:var(--rule);box-shadow:var(--shadow);background:var(--white)}
 .btn,.text-btn,.filelink{gap:.5rem;justify-content:center;line-height:1.22;font-weight:760}
 .btn{min-height:2.94rem;padding:.65rem 1rem;text-decoration:none;transition:transform .12s,box-shadow .12s}
@@ -40,7 +40,7 @@ a:hover{text-decoration-thickness:2px}
 nav{gap:clamp(1.15rem,2.22vw,2.25rem);font-size:.98rem;font-weight:700}
 nav a{text-decoration:none;white-space:nowrap}
 nav a:hover{text-decoration:underline;text-decoration-thickness:2px}
-.forum{gap:.45rem;background:var(--acid);padding:.53rem .8rem;border:var(--rule);box-shadow:2.5px 2.5px var(--ink);font-weight:800}
+.corkboard-link{white-space:normal;gap:.45rem;background:var(--acid);padding:.53rem .8rem;border:var(--rule);box-shadow:2.5px 2.5px var(--ink);font-weight:800}
 .utility{gap:clamp(.95rem,1.85vw,1.85rem);font-size:.92rem}
 details,.picker{position:relative}
 summary{list-style:none;font-weight:700;display:flex;align-items:center;gap:.42rem;min-height:2.75rem}
