@@ -46089,6 +46089,169 @@
           "https://www.camden.gov.uk/en/rough-sleeping"
         ]
       }
+    },
+    {
+      "id": "hillingdon-discovered-aa76bebc3ffb",
+      "directoryId": "hillingdon",
+      "name": "Hillingdon Advice Partnership",
+      "category": "Money and benefits",
+      "description": "A single point of access for free, independent advice about benefits, debt, housing, disability, care needs and wellbeing, with tailored support where needed.",
+      "who": "Adults aged over 18 who live in Hillingdon or use services in the borough and need information, advice or wellbeing support.",
+      "access": "Self-refer through the online contact form or call the partnership. Family members, friends, carers and professionals can also make a referral.",
+      "check": "Support may be by phone, email or face to face according to assessed need. Ask which partner and type of advice best fits your situation.",
+      "coverage": "Adults aged over 18 who live in or use services in the London Borough of Hillingdon.",
+      "url": "https://www.hillingdonadvicepartnership.org.uk/",
+      "sourceUrl": "https://www.hillingdonadvicepartnership.org.uk/",
+      "sourceOwner": "Hillingdon Advice Partnership",
+      "phone": "",
+      "picture": "people",
+      "tags": [
+        "Hillingdon Advice Partnership",
+        "Money and benefits"
+      ],
+      "audiences": [],
+      "lastChecked": "2026-12-21",
+      "nextReview": "2027-01-18",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-12-21",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "coverage"
+        ],
+        "notes": "The sources do not establish current waiting times, appointment capacity or accessibility at individual face-to-face locations. Delivery method depends on assessed need.",
+        "evidenceUrls": [
+          "https://www.hillingdonadvicepartnership.org.uk/",
+          "https://pre.hillingdon.gov.uk/support-cost-living/crisis-resilience-grant"
+        ]
+      }
+    },
+    {
+      "id": "hillingdon-discovered-47dac2370ce4",
+      "directoryId": "hillingdon",
+      "name": "Hillingdon Community Learning Disability Health Team",
+      "category": "Disability and neurodiversity",
+      "description": "Specialist community health assessment and treatment for adults with learning disabilities, including nursing, psychiatry, psychology and speech and language therapy.",
+      "who": "Adults aged over 18 who have a learning disability, meet the service's eligibility criteria and live in the London Borough of Hillingdon.",
+      "access": "Use the referral form on the service page to refer yourself. Relatives, support workers, GPs, advocates and social workers can also make a referral.",
+      "check": "Eligibility applies and this is specialist healthcare rather than a general drop-in service. The team lists weekday opening hours; wait for referral guidance before attending.",
+      "coverage": "Eligible adults with a learning disability who live in the London Borough of Hillingdon.",
+      "url": "https://www.cnwl.nhs.uk/services/mental-health-services/learning-disability/hillingdon-community-learning-disability-health-team",
+      "sourceUrl": "https://www.cnwl.nhs.uk/services/mental-health-services/learning-disability/hillingdon-community-learning-disability-health-team",
+      "sourceOwner": "Central and North West London NHS Foundation Trust",
+      "phone": "",
+      "picture": "access",
+      "tags": [
+        "Hillingdon Community Learning Disability Health Team",
+        "Disability and neurodiversity"
+      ],
+      "audiences": [],
+      "lastChecked": "2026-12-21",
+      "nextReview": "2027-01-18",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-12-21",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "coverage"
+        ],
+        "notes": "The full eligibility criteria, waiting times, current capacity, accessibility arrangements and any charges were not stated on the source page.",
+        "evidenceUrls": [
+          "https://www.cnwl.nhs.uk/services/mental-health-services/learning-disability/hillingdon-community-learning-disability-health-team"
+        ]
+      }
+    },
+    {
+      "id": "milton-keynes-discovered-78720b321b20",
+      "directoryId": "milton-keynes",
+      "name": "Connection Support — Mental Health Support Service",
+      "category": "Housing and homelessness",
+      "description": "Flexible housing-related support to help people keep a tenancy and live independently, including help with bills, debt, benefits and setting up a home.",
+      "who": "People aged 16 or over who live in the Borough of Milton Keynes, have mental health issues and complex needs, and are at risk of losing their tenancy.",
+      "access": "Download the self-referral form from the provider page and send it to the Milton Keynes team. You can apply for yourself or for someone else, and the team offers help with the form.",
+      "check": "The service does not provide accommodation or help to search for a home. Priority is given according to housing risk, support needs and risk of social exclusion.",
+      "coverage": "People aged 16 or over living in the Borough of Milton Keynes who meet the mental-health, complex-needs and tenancy-risk criteria.",
+      "url": "https://www.connectionsupport.org.uk/services/housing-support-service-milton-keynes/",
+      "sourceUrl": "https://www.connectionsupport.org.uk/services/housing-support-service-milton-keynes/",
+      "sourceOwner": "Connection Support",
+      "phone": "",
+      "picture": "home",
+      "tags": [
+        "Connection Support — Mental Health Support Service",
+        "Housing and homelessness"
+      ],
+      "audiences": [],
+      "lastChecked": "2026-12-21",
+      "nextReview": "2027-01-18",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-12-21",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "coverage"
+        ],
+        "notes": "Current waiting times, capacity, visit accessibility and the likely duration of support were not established. A referral does not provide accommodation or guarantee support.",
+        "evidenceUrls": [
+          "https://www.connectionsupport.org.uk/services/housing-support-service-milton-keynes/",
+          "https://www.milton-keynes.gov.uk/adult-social-care/adult-social-care-directory/connection-support-milton-keynes"
+        ]
+      }
+    },
+    {
+      "id": "milton-keynes-discovered-be6461d840ae",
+      "directoryId": "milton-keynes",
+      "name": "Connect to Work Milton Keynes",
+      "category": "Learning, work and volunteering",
+      "description": "Free, personalised employment support with an Employment Specialist, including help with skills, CVs, applications, interviews, training and workplace adjustments.",
+      "who": "Milton Keynes residents aged 18 or over who face significant barriers to work, including health conditions, disabilities or other challenges, and meet the programme's eligibility rules.",
+      "access": "Contact the Milton Keynes team to express interest, or use the South Midlands online expression-of-interest form. Individuals, family members, carers, health professionals and community organisations can refer.",
+      "check": "Eligibility must be confirmed. Training, volunteering, work placements and continuing support are tailored to the individual and depend on availability.",
+      "coverage": "Milton Keynes residents aged 18 or over who meet the Connect to Work eligibility rules.",
+      "url": "https://www.milton-keynes.gov.uk/CLMK/employment-support",
+      "sourceUrl": "https://www.milton-keynes.gov.uk/CLMK/employment-support",
+      "sourceOwner": "Milton Keynes City Council",
+      "phone": "",
+      "picture": "book",
+      "tags": [
+        "Connect to Work Milton Keynes",
+        "Learning, work and volunteering"
+      ],
+      "audiences": [],
+      "lastChecked": "2026-12-21",
+      "nextReview": "2027-01-18",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-12-21",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "check",
+          "coverage"
+        ],
+        "notes": "The sources do not set out every eligibility rule, current waiting time, programme capacity or the availability of individual training and work placements.",
+        "evidenceUrls": [
+          "https://www.milton-keynes.gov.uk/CLMK/employment-support",
+          "https://www.southmidlands.org.uk/connect-to-work/"
+        ]
+      }
     }
   ],
   "areaDownloads": {
