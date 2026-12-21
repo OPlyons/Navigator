@@ -454,3 +454,14 @@ canvas.attachment{width:100%;height:auto;max-height:none;display:block}
 @media(max-width:24rem){
  .large .intro .actions{align-items:stretch;flex-direction:column-reverse}
 }
+
+/* Printed illustrations and photo cards for the editor's What’s On picks. */
+.notice-spot{display:block;overflow:hidden;width:auto;height:clamp(4.2rem,31cqi,5.6rem);margin:.82rem auto .55rem}
+.blurb+.notice-spot{margin-top:1rem}
+.summary .drawing{margin:.82rem auto .4rem;width:61%}
+.list .thumb .notice-spot{height:78%;max-width:95%;margin:0;align-self:center}
+.list .thumb .notice-photo{width:100%;height:auto;aspect-ratio:1.37;border:0;margin:0}
+.content .notice-spot{height:7rem;margin:.2rem auto}
+.content .drawing{max-width:11rem;margin:.15rem auto}
+.quiet .content :is(.drawing,.notice-spot,.notice-photo){filter:grayscale(1)}
+:is(.energy,.plain) :is(.notice-spot,.notice-photo){display:none}

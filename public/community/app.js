@@ -1,5 +1,6 @@
 import {api,areas,areaLabel,categories,colours,DAY,matches,unpack,validId,website} from './core.js'
 import {calendar,cups,icon,plant} from './art.js'
+import {noticeArt} from './notice-art.js'
 
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)]
 const board=$('#board'), modal=$('#modal'), search=$('#query')
@@ -69,22 +70,26 @@ function resetFilters(){
 function tag(n){
   return `<span class="tag">${icon(categories[n.category])}${text(n.category)}</span>`
 }
+const picturesVisible=()=>!classes.contains('plain')&&!classes.contains('energy')
 function tile(n,i){
   const left=Math.ceil((n.expiresAt-Date.now())/DAY)
   const location=filter.area==='all'?areaLabel(n.area):n.place||areaLabel(n.area)
   const label=left>1?left+' days left':'Last day'
   const mark=(saved.has(n.id)?'Unsave ':'Save ')+n.title
-  const showThumbnail=n.hasPicture&&!classes.contains('plain')&&!classes.contains('energy')
-  const thumbnail=showThumbnail?`<canvas class="photo preview" aria-hidden="true" data-notice="${n.id}"></canvas>`:''
+  const showPictures=picturesVisible()
+  const artwork=showPictures?noticeArt(n):null
+  const inlineDrawing=view==='board'&&artwork&&!artwork.photo
+  const drawing=inlineDrawing?artwork.markup:''
+  const thumbnail=showPictures&&n.hasPicture?`<canvas class="photo preview" aria-hidden="true" data-notice="${n.id}"></canvas>`:inlineDrawing?'':artwork?.markup||''
   const shortBody=n.body.length>180?Array.from(n.body).slice(0,175).join('').trimEnd()+'…':n.body
   const file=n.hasPicture?`<span class="linkline">${icon('image')}View picture or leaflet</span>`:''
   const site=n.url?`<span class="linkline">${icon('link')}${text(new URL(n.url).hostname)}</span>`:''
   const meta=`<span class="meta"><span>${icon('map')}${text(location)}</span><time datetime="${new Date(n.expiresAt).toISOString()}" title="Until ${date(n.expiresAt)}">${label}</time></span>`
-  return `<article class="tile${showThumbnail&&view==='board'?' photo-tile':''}" style="--sheet:var(--${n.colour});--pin:${pins[i%8]}">
+  return `<article class="tile${thumbnail&&view==='board'?' photo-tile':''}" style="--sheet:var(--${n.colour});--pin:${pins[i%8]}">
   ${view==='list'?'':i%5===1?'<span class="tape"></span>':'<span class="stud"></span>'}
   <button class="open" data-cmd="open" data-id="${n.id}">
   ${view==='list'?`<span class="thumb">${thumbnail||icon(n.hasPicture?'image':categories[n.category])}</span>`:thumbnail}
-  <span class="summary">${tag(n)}<span class="title">${text(n.title)}</span><span class="blurb">${text(shortBody)}</span>${file||site}</span>${meta}
+  <span class="summary">${tag(n)}${artwork?.below?'':drawing}<span class="title">${text(n.title)}</span><span class="blurb">${text(shortBody)}</span>${artwork?.below?drawing:''}${file||site}</span>${meta}
   </button><button class="bookmark" aria-label="${text(mark)}" title="${text(mark)}" data-cmd="bookmark" aria-pressed="${saved.has(n.id)}" data-id="${n.id}">${icon('bookmark')}</button></article>`
 }
 
@@ -277,6 +282,7 @@ function details(n){
   const link=n.url?`<a class="filelink" href="${text(n.url)}" target="_blank" rel="noopener noreferrer nofollow ugc">${icon('link')}Visit ${text(new URL(n.url).hostname)} (new tab)</a>`:''
   const location=[n.place,n.place===areaLabel(n.area)?'':areaLabel(n.area)].filter(Boolean).join(', ')
   show(n.title,`<div class="row">${tag(n)}<span class="inline meta-detail">${icon('map')}${text(location)}</span></div>
+  ${picturesVisible()?noticeArt(n,true)?.markup||'':''}
   <p class="detail-text">${text(n.body)}</p>
   ${n.hasPicture?`<div id="material" class="stack"><p>${text(n.alt)}</p>${btn('picture','View picture or leaflet','image','btn',n.id)}</div>`:''}
   ${link}
@@ -284,7 +290,7 @@ function details(n){
   <p class="sub">Check the details with the organiser before travelling or paying for anything.</p>
   <div class="row">${btn('bookmark',saved.has(n.id)?'Remove from saved':'Save notice','bookmark','btn',n.id)}
   ${btn('report','Report notice','flag','text-btn',n.id)}</div>`,n.colour,n.id)
-  if(n.hasPicture&&!classes.contains('plain')&&!classes.contains('energy'))loadPicture(n)
+  if(n.hasPicture&&picturesVisible())loadPicture(n)
 }
 async function loadPicture(n){
   const section=$('#material'),signal=controller.signal
