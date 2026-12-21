@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "kind": "source_reviews",
+  "sourceDay": "2026-12-21",
+  "applied": [
+    {
+      "id": "wider-walking-football-london",
+      "checkedOn": "2026-12-21",
+      "fields": [],
+      "beforeFingerprint": "461d8237f7b467000a3b483121492d15a45e3681304c454646259d0b4b7abe13",
+      "afterFingerprint": "461d8237f7b467000a3b483121492d15a45e3681304c454646259d0b4b7abe13"
+    },
+    {
+      "id": "wider-wi",
+      "checkedOn": "2026-12-21",
+      "fields": [],
+      "beforeFingerprint": "4b40e2bb48f1afa89e89c744630ad8ea84b73fdbd1c89c88280b5f123ad41035",
+      "afterFingerprint": "4b40e2bb48f1afa89e89c744630ad8ea84b73fdbd1c89c88280b5f123ad41035"
+    },
+    {
+      "id": "surrey-game-n-play-dorking",
+      "checkedOn": "2026-12-21",
+      "fields": [],
+      "beforeFingerprint": "99542323670c3f2b8f7dd62ecf9d718e83081e245d84feaacd796eccfa44f7f6",
+      "afterFingerprint": "99542323670c3f2b8f7dd62ecf9d718e83081e245d84feaacd796eccfa44f7f6"
+    },
+    {
+      "id": "kensington-chelsea-cove",
+      "checkedOn": "2026-12-21",
+      "fields": [
+        "access",
+        "check",
+        "phone"
+      ],
+      "beforeFingerprint": "e3be2d0590553df5f88418f8704586d721acf3cd61b60a51f60e980e5cee112f",
+      "afterFingerprint": "10ef99b4a07a7c64b9cd0fb67bb06c323a3b756cd48bc309bed8b583e11f3579"
+    },
+    {
+      "id": "kensington-chelsea-discovered-e4529f62d2cf",
+      "checkedOn": "2026-12-21",
+      "fields": [],
+      "beforeFingerprint": "9ee49c5aa96b895cb257c66b902f3f5b4df6a7d0de44250a80e28b6bfc25a62c",
+      "afterFingerprint": "9ee49c5aa96b895cb257c66b902f3f5b4df6a7d0de44250a80e28b6bfc25a62c"
+    },
+    {
+      "id": "westminster-cove",
+      "checkedOn": "2026-12-21",
+      "fields": [
+        "access",
+        "check",
+        "phone"
+      ],
+      "beforeFingerprint": "167260fb01994c73b354fa0faf215aab211111c93d38832f90aba33555be91f5",
+      "afterFingerprint": "1b9f13d3f532da71e9410fc1b6d56d4c27488a2a7b87d06b8577b661cfe78170"
+    },
+    {
+      "id": "harrow-discovered-f5b5c4712d24",
+      "checkedOn": "2026-12-21",
+      "fields": [],
+      "beforeFingerprint": "87552d2f48c75a70a9d52f19546c8ac2ebfa18e3ca3e790db964908c6779a1ae",
+      "afterFingerprint": "87552d2f48c75a70a9d52f19546c8ac2ebfa18e3ca3e790db964908c6779a1ae"
+    }
+  ],
+  "skipped": []
+}
