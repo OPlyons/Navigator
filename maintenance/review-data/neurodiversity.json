@@ -5110,14 +5110,25 @@
           "topic": "research"
         }
       ],
-      "sourceUrls": [],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "sourceUrls": [
+        "https://medicinehealth.leeds.ac.uk/pgr/13580/lujain-hamdan"
+      ],
+      "lastSuccessfulCheck": "2026-12-21",
+      "nextEligibleCheck": "2027-01-11",
+      "dueOn": "2027-01-18",
+      "lastAttempt": "2026-12-21",
+      "lastOutcome": "source_confirmed",
+      "evidence": "A current University of Leeds profile identifies the ongoing PhD research as “How Dental Anxiety Shapes Dental Care Access for Female ADHD Adults in the UK” and says it focuses on dental anxiety and oral-care access in neurodivergent populations. The page does not state that participant recruitment is open, so the collection’s cautious recruitment-status wording is retained.",
+      "attempts": [
+        {
+          "day": "2026-12-21",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://medicinehealth.leeds.ac.uk/pgr/13580/lujain-hamdan"
+          ],
+          "evidence": "A current University of Leeds profile identifies the ongoing PhD research as “How Dental Anxiety Shapes Dental Care Access for Female ADHD Adults in the UK” and says it focuses on dental anxiety and oral-care access in neurodivergent populations. The page does not state that participant recruitment is open, so the collection’s cautious recruitment-status wording is retained."
+        }
+      ]
     },
     "Kt1U2dmi": {
       "title": "HeadsUp Harrow",
@@ -5355,15 +5366,26 @@
         }
       ],
       "sourceUrls": [
-        "https://www.kelly-mahler.com/"
+        "https://www.kelly-mahler.com/",
+        "https://www.kelly-mahler.com/what-is-interoception/"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-21",
+      "nextEligibleCheck": "2027-01-11",
+      "dueOn": "2027-01-18",
+      "lastAttempt": "2026-12-21",
+      "lastOutcome": "source_confirmed",
+      "evidence": "Kelly Mahler’s current site remains the displayed direct destination and provides interoception resources for professionals, caregivers and self-helpers about noticing, understanding and responding to internal body signals.",
+      "attempts": [
+        {
+          "day": "2026-12-21",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://www.kelly-mahler.com/",
+            "https://www.kelly-mahler.com/what-is-interoception/"
+          ],
+          "evidence": "Kelly Mahler’s current site remains the displayed direct destination and provides interoception resources for professionals, caregivers and self-helpers about noticing, understanding and responding to internal body signals."
+        }
+      ]
     },
     "N6ALdlMM": {
       "title": "Exploring your skills",
@@ -5677,13 +5699,22 @@
       "sourceUrls": [
         "https://www.hatchards.co.uk/book/i-think-i-might-be-autistic/cynthia-kim/9780989597111"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-21",
+      "nextEligibleCheck": "2027-01-11",
+      "dueOn": "2027-01-18",
+      "lastAttempt": "2026-12-21",
+      "lastOutcome": "source_confirmed",
+      "evidence": "The displayed Hatchards page remains readable and identifies Cynthia Kim’s “I Think I Might Be Autistic: A Guide to Autism Spectrum Disorder Diagnosis and Self-Discovery for Adults”, ISBN 9780989597111, with current publisher-order availability.",
+      "attempts": [
+        {
+          "day": "2026-12-21",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://www.hatchards.co.uk/book/i-think-i-might-be-autistic/cynthia-kim/9780989597111"
+          ],
+          "evidence": "The displayed Hatchards page remains readable and identifies Cynthia Kim’s “I Think I Might Be Autistic: A Guide to Autism Spectrum Disorder Diagnosis and Self-Discovery for Adults”, ISBN 9780989597111, with current publisher-order availability."
+        }
+      ]
     },
     "OuDiR8Px": {
       "title": "The Adult Autism & ADHD Practice",
@@ -10447,12 +10478,12 @@
     "asOf": "2026-12-21",
     "total": 293,
     "sourceChecksOverdue": 0,
-    "eligibleRemaining": 44,
+    "eligibleRemaining": 41,
     "firstDueOn": "2026-12-22",
-    "remainingDueByFirstDeadline": 49,
-    "remainingCapacityByFirstDeadline": 48,
+    "remainingDueByFirstDeadline": 46,
+    "remainingCapacityByFirstDeadline": 45,
     "minimumShortfallByFirstDeadline": 1,
     "capacitySufficient": false,
-    "note": "A supplementary review on 18 December matched 160 named resources to their linked content. It is separate from the 96 routine attempts since 15 December. 49 remain due by 22 December, including five unresolved retries. The remaining scheduled capacity is 48, leaving a minimum shortfall of one after today’s failed Autism Links retry. The named EACH employment offer remains unconfirmed."
+    "note": "A supplementary review on 18 December matched 160 named resources to their linked content. It is separate from the 99 routine attempts since 15 December. 46 remain due by 22 December, including five unresolved retries. The remaining scheduled capacity is 45, leaving a minimum shortfall of one. The named EACH employment offer remains unconfirmed."
   }
 }
