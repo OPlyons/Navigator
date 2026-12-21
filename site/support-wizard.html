@@ -3,11 +3,11 @@
     <div class="wizard-intro">
       <div id="navigator-heading" class="navigator-heading wizard-heading"><h2>Support wizard</h2></div>
       <label for="service-search" id="search-label">Tell us what you need in your own words.</label>
-      <p id="search-help">Try “I need a sofa”, “I have no food” or “I’m lonely”.</p>
+      <p id="search-help">Try <button type="button" data-prompt disabled>“I need a sofa”</button>, <button type="button" data-prompt disabled>“I have no food”</button> or <button type="button" data-prompt disabled>“I’m lonely”</button>.</p>
     </div>
     <div class="wizard-entry">
       <p id="navigator-warning" class="wizard-privacy"><span id="search-data-note">Search sends your words to Cloudflare.</span> Leave out personal details. <a href="#navigator-privacy">Search privacy</a></p>
-      <textarea id="service-search" maxlength="400" aria-describedby="search-help navigator-warning" autocomplete="off" disabled rows="2"></textarea>
+      <textarea id="service-search" maxlength="400" aria-describedby="search-help navigator-warning" autocomplete="off" enterkeyhint="search" disabled rows="2"></textarea>
       <button type="submit" class="button" id="navigator-submit">Search</button>
       <p id="navigator-status" class="navigator-status" role="status" aria-live="polite" aria-atomic="true"></p>
       <div id="navigator-safety" class="navigator-safety" hidden><a href="#urgent">Open Crisis help</a></div>

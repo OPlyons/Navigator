@@ -75,11 +75,16 @@
    <button class="btn" data-view="list" aria-label="List view" title="List view" aria-pressed="false"><i data-icon="list"></i></button>
   </div>
  </section>
- <p id="status" role="status" class="sr"></p>
+ <div class="board-summary"><p id="status" role="status"></p><div id="applied"></div></div>
  <section id="board" class="empty-board" aria-label="Community notices" tabindex="-1" aria-busy="true">
   <noscript>Turn on JavaScript to see notices. You can also explore <a href="/whats-on/">What’s on</a> or <a href="/#support">find support</a>.</noscript>
  </section>
  <button class="btn" id="more" data-cmd="more" hidden>Show more notices</button>
+ <div id="pager" class="row" hidden>
+  <button class="btn" data-cmd="prev">Previous</button>
+  <span id="range" role="status"></span>
+  <button class="btn" data-cmd="next">Next</button>
+ </div>
  <footer>
   <nav class="foot-links" aria-label="Footer">
     <a href="/community/privacy/">Corkboard privacy</a>

@@ -53,7 +53,7 @@ for (const [width, height] of [[1280, 720], [1440, 900], [1844, 1024]]) {
   });
 }
 
-test('the wizard follows the area and support choices, and guides are reachable at any text size', async ({page, isMobile}) => {
+test('the wizard precedes the area and support choices, and guides are reachable at any text size', async ({page, isMobile}) => {
   await page.setViewportSize(isMobile ? {width:390,height:844} : {width:1280,height:720});
   await page.goto('/');
   await expect(page.locator('#browse-all-areas')).toBeEnabled();
@@ -68,7 +68,7 @@ test('the wizard follows the area and support choices, and guides are reachable 
   const map=await page.locator('#area-map-panel').boundingBox();
   const types=await page.locator('#activity-choices').boundingBox();
   const search=await wizard.boundingBox();
-  expect(search.y).toBeGreaterThanOrEqual(Math.max(map.y+map.height,types.y+types.height));
+  expect(search.y+search.height).toBeLessThanOrEqual(Math.min(map.y,types.y));
   await page.locator('#area').selectOption('brent');
   const results=await page.locator('#directory-explorer').boundingBox();
   expect(results.y).toBeGreaterThanOrEqual(search.y+search.height);

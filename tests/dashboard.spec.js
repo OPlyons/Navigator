@@ -1,7 +1,7 @@
 import {test,expect} from '@playwright/test';
 import {interceptSentry,keepSearchInBrowser,mockNavigator,openSupport,openMainNavigation,records} from './support.js';
 test.beforeEach(async({page})=>{await interceptSentry(page);});
-test('borough map and support icons open above the Support wizard',async({page,isMobile})=>{
+test('borough map and support icons open below the Support wizard',async({page,isMobile})=>{
  const calls=await mockNavigator(page);
  if(!isMobile)await page.setViewportSize({width:1280,height:720});
  await page.goto('/');await (await openMainNavigation(page)).getByRole('link',{name:'Find support',exact:true}).click();await expect(page.locator('#service-search')).toBeEnabled();
@@ -13,7 +13,7 @@ test('borough map and support icons open above the Support wizard',async({page,i
   const wizard=await page.locator('.wizard-panel').boundingBox(),map=await page.locator('.support-area').boundingBox(),types=await page.locator('.support-types').boundingBox();
   expect(Math.abs(map.y-types.y)).toBeLessThan(2);
   expect(types.x).toBeGreaterThan(map.x+map.width);
-  expect(wizard.y).toBeGreaterThanOrEqual(Math.max(map.y+map.height,types.y+types.height));
+  expect(wizard.y+wizard.height).toBeLessThanOrEqual(Math.min(map.y,types.y));
   const sizing=await page.evaluate(()=>Object.fromEntries(['.neo-bar','#primary-nav','.neo-utility','main','.support-heading','.wizard-panel','.support-area','.support-types'].map(selector=>{const n=document.querySelector(selector),s=getComputedStyle(n),r=n.getBoundingClientRect();return[selector,{y:r.y,height:r.height,padding:s.padding,fontSize:s.fontSize,has:document.body.matches(':has(#support.active)')}];})));
   expect(Math.max(wizard.y+wizard.height,map.y+map.height,types.y+types.height),JSON.stringify(sizing)).toBeLessThanOrEqual(720);
   const more=await page.locator('#support-more-filters').boundingBox();expect(more.y+more.height).toBeLessThanOrEqual(720);
@@ -121,5 +121,31 @@ test('local search can use a named borough without sending an AI request',async(
  await page.getByRole('button',{name:'Search',exact:true}).click();
  await expect(page.locator('#area')).toHaveValue('harrow');
  await expect(page.locator('#resource-list')).toContainText('Harrow Foodbank');
+ expect(calls).toHaveLength(0);
+});
+
+test('wizard examples are editable drafts and only Search sends them',async({page})=>{
+ const calls=await mockNavigator(page);
+ await openSupport(page);
+ const field=page.locator('#service-search');
+ for(const prompt of ['I need a sofa','I have no food','I’m lonely']){
+  await page.locator('#search-help').getByRole('button',{name:'“'+prompt+'”'}).click();
+  await expect(field).toHaveValue(prompt);
+  await expect(field).toBeFocused();
+  await expect(page.locator('#navigator-results')).toBeHidden();
+ }
+ expect(calls).toHaveLength(0);
+ await page.locator('#navigator-submit').click();
+ await expect.poll(()=>calls).toEqual([{query:'I’m lonely'}]);
+});
+
+test('neighbourhood shortcuts use the existing icon filters without an AI call',async({page})=>{
+ const calls=await mockNavigator(page);
+ for(const type of ['meet','practical']){
+  await page.goto('/#support/'+type);
+  await expect(page.locator('[data-activity="'+type+'"]')).toHaveAttribute('aria-pressed','true');
+  await expect(page.locator('#resource-results-heading')).toBeFocused();
+  await expect(page.locator('#resource-list article').first()).toBeVisible();
+ }
  expect(calls).toHaveLength(0);
 });

@@ -1,6 +1,7 @@
 import {api,areas,areaLabel,categories,colours,DAY,matches,unpack,validId,website} from './core.js'
 import {calendar,cups,icon,plant} from './art.js'
 import {noticeArt} from './notice-art.js'
+import {noticeEvent} from './event-links.js'
 
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)]
 const board=$('#board'), modal=$('#modal'), search=$('#query')
@@ -18,24 +19,32 @@ const energyKey='navigator-low-energy'
 const reading={large:'large',plain:'no-pictures',quiet:'reduced-colours'}
 const classes=document.documentElement.classList
 let view=pref(viewKey)==='list'?'list':'board'
+const localArea=()=>window.NavLocal?(window.NavLocal.area()||'all'):pref(areaKey)
 const validArea=value=>value==='all'||Object.hasOwn(areas,value)
 const areaFromHash=()=>location.hash.slice(1).replace(/^board\//,'')
-const filter={area:[areaFromHash(),pref(areaKey),'all'].find(validArea),category:'',saved:false,search:''}
+const filter={area:[areaFromHash(),localArea(),'all'].find(validArea),category:'',saved:false,search:''}
 let notices=[],ready=false,failed=false,loading=false,page=1,expiryTimer
 let dialogId='',controller,priorFocus,toastTimer
 const reported=new Set()
 const get=id=>notices.find(n=>n.id===id&&n.expiresAt>Date.now())
 const saved=new Map()
-try{
-  for(const [id,deadline] of JSON.parse(localStorage.getItem(bookmarkKey)||'[]')){
-    if(validId(id)&&Number.isFinite(deadline)&&deadline>Date.now()&&deadline<=Date.now()+28*DAY)saved.set(id,deadline)
-  }
-}catch{}
+function readBookmarks(){
+  try{
+    const entries=JSON.parse(localStorage.getItem(bookmarkKey)||'[]')
+    saved.clear()
+    for(const [id,deadline] of entries){
+      if(validId(id)&&Number.isFinite(deadline)&&deadline>Date.now()&&deadline<=Date.now()+28*DAY)saved.set(id,deadline)
+    }
+  }catch{}
+}
 function keepBookmarks(){
-  for(const [id,deadline] of saved)if(deadline<=Date.now()||reported.has(id))saved.delete(id)
+  for(const [id,deadline] of saved){
+    if(deadline<=Date.now()||reported.has(id)||(ready&&!failed&&notices.length<400&&!get(id)))saved.delete(id)
+  }
   try{
     if(saved.size)localStorage.setItem(bookmarkKey,JSON.stringify([...saved]))
     else localStorage.removeItem(bookmarkKey)
+    window.NavLocal?.updated()
     return true
   }catch{return false}
 }
@@ -48,18 +57,26 @@ function readPrefs(){
   const opts=(pref(readingKey)||'').split(' ')
   for(const [key,name] of Object.entries(reading))setReading(key,opts.includes(name))
   setReading('energy',pref(energyKey)==='on')
+  if(!classes.contains('energy'))view=pref(viewKey)==='list'?'list':'board'
 }
-function toast(value){
+function toast(value,undo=''){
   clearTimeout(toastTimer)
-  $('#toast').hidden=false
-  $('#toast').textContent=value
-  toastTimer=setTimeout(()=>$('#toast').hidden=true,3900)
+  const el=$('#toast')
+  el.hidden=false
+  el.textContent=value
+  if(undo)el.insertAdjacentHTML('beforeend',btn('undo','Undo','','text-btn',undo))
+  toastTimer=setTimeout(()=>{if(!el.matches(':focus-within,:hover'))el.hidden=true},undo?10000:3900)
 }
+$('#toast').addEventListener('focusout',()=>$('#toast').hidden=true)
+$('#toast').addEventListener('pointerleave',()=>{
+  if(!$('#toast').matches(':focus-within'))$('#toast').hidden=true
+})
 function setArea(area){
   if(!validArea(area))return
   filter.area=area
-  remember(areaKey,area)
-  history.replaceState(null,'','#board/'+area)
+  if(window.NavLocal)window.NavLocal.choose(area==='all'?'':area)
+  else remember(areaKey,area)
+  if(location.hash!=='#board/'+area)history.replaceState(null,'','#board/'+area)
 }
 function resetFilters(){
   filter.saved=false
@@ -71,10 +88,17 @@ function tag(n){
   return `<span class="tag">${icon(categories[n.category])}${text(n.category)}</span>`
 }
 const picturesVisible=()=>!classes.contains('plain')&&!classes.contains('energy')
+function timing(event){
+  return event?`<time class="when" datetime="${event.date}">${text(event.when)}</time>`:''
+}
+function eventLink(event,title){
+  return event?`<a class="text-btn event-link" href="${event.href}" aria-label="View in What’s On, ${text(title)}">${icon('calendar')}View in What’s On</a>`:''
+}
 function tile(n,i){
-  const left=Math.ceil((n.expiresAt-Date.now())/DAY)
+  const event=noticeEvent(n)
+  const stamp=view==='board'&&i%3===0&&n.publishedAt>Date.now()-7*DAY?'<span class="stamp">New this week</span>':''
+  const until=new Date(n.expiresAt).toLocaleDateString('en-GB',{day:'numeric',month:'short',timeZone:'Europe/London'})
   const location=filter.area==='all'?areaLabel(n.area):n.place||areaLabel(n.area)
-  const label=left>1?left+' days left':'Last day'
   const mark=(saved.has(n.id)?'Unsave ':'Save ')+n.title
   const showPictures=picturesVisible()
   const artwork=showPictures?noticeArt(n):null
@@ -83,14 +107,15 @@ function tile(n,i){
   const thumbnail=showPictures&&n.hasPicture?`<canvas class="photo preview" aria-hidden="true" data-notice="${n.id}"></canvas>`:inlineDrawing?'':artwork?.markup||''
   const shortBody=n.body.length>180?Array.from(n.body).slice(0,175).join('').trimEnd()+'…':n.body
   const file=n.hasPicture?`<span class="linkline">${icon('image')}View picture or leaflet</span>`:''
-  const site=n.url?`<span class="linkline">${icon('link')}${text(new URL(n.url).hostname)}</span>`:''
-  const meta=`<span class="meta"><span>${icon('map')}${text(location)}</span><time datetime="${new Date(n.expiresAt).toISOString()}" title="Until ${date(n.expiresAt)}">${label}</time></span>`
-  return `<article class="tile${thumbnail&&view==='board'?' photo-tile':''}" style="--sheet:var(--${n.colour});--pin:${pins[i%8]}">
+  const site=n.url&&!event?`<span class="linkline">${icon('link')}${text(new URL(n.url).hostname)}</span>`:''
+  const meta=`<span class="meta"><span>${icon('map')}${text(location)}</span><time datetime="${new Date(n.expiresAt).toISOString()}" title="Until ${date(n.expiresAt)}">On board until ${until}</time></span>`
+  const links=event?`<div class="notice-links">${eventLink(event,n.title)}</div>`:''
+  return `<article class="tile${thumbnail&&view==='board'?' photo-tile':''}${i%4===1?' torn':''}${i%3===0?' circled':''}" style="--sheet:var(--${n.colour});--pin:${pins[i%8]}">
   ${view==='list'?'':i%5===1?'<span class="tape"></span>':'<span class="stud"></span>'}
   <button class="open" data-cmd="open" data-id="${n.id}">
   ${view==='list'?`<span class="thumb">${thumbnail||icon(n.hasPicture?'image':categories[n.category])}</span>`:thumbnail}
-  <span class="summary">${tag(n)}${artwork?.below?'':drawing}<span class="title">${text(n.title)}</span><span class="blurb">${text(shortBody)}</span>${artwork?.below?drawing:''}${file||site}</span>${meta}
-  </button><button class="bookmark" aria-label="${text(mark)}" title="${text(mark)}" data-cmd="bookmark" aria-pressed="${saved.has(n.id)}" data-id="${n.id}">${icon('bookmark')}</button></article>`
+  <span class="summary"><span class="notice-top">${tag(n)}${stamp}</span>${artwork?.below?'':drawing}<span class="title">${text(n.title)}</span>${timing(event)}<span class="blurb">${text(shortBody)}</span>${artwork?.below?drawing:''}${file||site||'<span class="linkline">Read notice</span>'}</span>${view==='list'?meta:''}
+  </button>${links}${view==='list'?'':meta}<button class="bookmark" aria-label="${text(mark)}" title="${text(mark)}" data-cmd="bookmark" aria-pressed="${saved.has(n.id)}" data-id="${n.id}">${icon('bookmark')}</button></article>`
 }
 
 // These are permanent signposts, separate from the count of published notices.
@@ -186,7 +211,11 @@ function render(){
   pending.clear()
   transfers.forEach(transfer=>transfer.abort())
   const area=areaLabel(filter.area), list=matches(notices,filter,saved)
-  const visible=page*(classes.contains('energy')?3:24)
+  const low=classes.contains('energy')
+  if(low)view='list'
+  $('.views').hidden=low
+  page=Math.min(page,Math.max(1,Math.ceil(list.length/(low?3:24))))
+  const start=low?(page-1)*3:0,visible=page*(low?3:24)
   $('#areaName').textContent=area
   $('#choose').setAttribute('aria-label','Change borough or area, '+area)
   $('#catName').textContent=filter.category||'All categories'
@@ -194,14 +223,28 @@ function render(){
   $('#category').dataset.selected=String(!!filter.category)
   pressed($('#saved'),filter.saved)
   $$('[data-view]').forEach(b=>pressed(b,b.dataset.view===view))
-  $('#status').textContent=failed?'Notices unavailable':ready?`${list.length} ${filter.saved?'saved ':''}notice${list.length===1?'':'s'} in ${area}`:'Loading notices'
+  $('#status').textContent=failed?'Notices unavailable':ready?`${list.length} ${filter.saved?'saved ':''}notice${list.length===1?'':'s'} · ${area}`:'Loading notices'
+  $('#applied').innerHTML=['category','saved','search'].filter(k=>filter[k]).map(k=>{
+    const label=text(k==='saved'?'Saved':filter[k])
+    return `<button class="board-chip" data-cmd="remove-filter" data-filter="${k}" aria-label="Remove filter ${label}">${label}${icon('x')}</button>`
+  }).join('')
   board.setAttribute('aria-label',area+' notices')
   board.setAttribute('aria-busy',String(loading))
   const guides=ready&&!failed&&!list.length&&!filter.saved&&!filter.category&&!filter.search.trim()
   board.className=(view==='list'?'list ':'')+(guides?'guides-only':list.length?'':'empty-board')
-  board.innerHTML=guides?welcome():list.length?list.slice(0,visible).map(tile).join(''):empty()
+  board.innerHTML=guides?welcome():list.length?list.slice(start,visible).map(tile).join(''):empty()
+  if(view==='board'&&list.length===2&&filter.area!=='all'&&!filter.category&&!filter.search&&!filter.saved){
+    board.classList.add('short')
+    board.insertAdjacentHTML('beforeend',`<aside class="tile guide sticky" style="--sheet:var(--yellow)"><span class="tape"></span>
+      <div class="guide-body">${cups}<h2 class="title">Something to share?</h2><p>Tell people in ${text(area)} about a local event, group or free item.</p>
+      ${btn('new','Submit a notice','plus','btn primary')}${btn('rules','What can I share?','','text-btn')}</div></aside>`)
+  }
   for(const canvas of board.querySelectorAll('canvas.preview'))observer.observe(canvas)
-  $('#more').hidden=list.length<=visible
+  $('#pager').hidden=!low||list.length<=3
+  $('#range').textContent=low&&list.length>3?(start+1)+'–'+Math.min(visible,list.length)+' of '+list.length:''
+  $('[data-cmd="prev"]').disabled=page===1
+  $('[data-cmd="next"]').disabled=visible>=list.length
+  $('#more').hidden=low||list.length<=visible
   $('#more').dataset.start=String(visible)
   if(view!=='list'){
     sizeCards()
@@ -224,13 +267,22 @@ function refreshBoard(){
   keepBookmarks()
   for(const id of thumbnails.keys())if(!get(id))thumbnails.delete(id)
   if(dialogId&&!get(dialogId)){modal.close();toast('This notice is no longer available.')}
+  else if(dialogId&&$('#session')){
+    const n=get(dialogId),event=noticeEvent(n)
+    if(($('#session a')?.getAttribute('href')||'')!==(event?.href||'')){
+      $('#session').innerHTML=timing(event)+eventLink(event,n.title)
+    }
+    const save=modal.querySelector('[data-cmd=bookmark]')
+    if(save)save.innerHTML=icon('bookmark')+(saved.has(n.id)?'Remove from saved':'Save notice')
+  }
   render()
   if(focused?.id&&validId(focused.id)){
     const action=focused.cmd==='bookmark'?'bookmark':'open'
     ;(board.querySelector('[data-id="'+focused.id+'"][data-cmd="'+action+'"]')||board).focus({preventScroll:true})
   }
   clearTimeout(expiryTimer)
-  const delay=notices.reduce((min,n)=>Math.min(min,n.expiresAt-Date.now()+50),3600000)
+  const now=Date.now()
+  const delay=notices.reduce((min,n)=>Math.min(min,Math.min(n.expiresAt,noticeEvent(n,now)?.until??Infinity)-now+50),3600000)
   expiryTimer=setTimeout(refreshBoard,Math.max(100,delay))
 }
 let lastRequest=0
@@ -266,6 +318,7 @@ modal.addEventListener('close',()=>{
   if(modal.open)return
   controller?.abort()
   modal.replaceChildren()
+  if(dialogId&&location.hash==='#notice/'+dialogId)history.replaceState(null,'',location.pathname)
   dialogId=''
   if(priorFocus?.isConnected)priorFocus.focus({preventScroll:true})
   else if(priorFocus?.dataset.id){
@@ -279,11 +332,32 @@ modal.addEventListener('click',e=>{
   if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)modal.close()
 })
 
+function openLinkedNotice(){
+  const id=location.hash.slice('#notice/'.length)
+  if(!location.hash.startsWith('#notice/')||!validId(id)||!ready||failed)return
+  const n=get(id)
+  if(!n)return toast('This notice is no longer available.')
+  details(n)
+}
+async function copyNotice(n){
+  const feedback=$('#copy-result')
+  const url=new URL('/community/#notice/'+n.id,location.origin).href
+  try{
+    await navigator.clipboard.writeText(url)
+    feedback.textContent='Notice link copied.'
+  }catch{
+    if(!feedback.isConnected)return
+    feedback.innerHTML=`<label class="field">Select and copy this notice link<input type="text" readonly value="${text(url)}"></label>`
+    feedback.querySelector('input').select()
+  }
+}
 function details(n){
+  const event=noticeEvent(n)
   const time=new Date(n.expiresAt).toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit',timeZone:'Europe/London'})
   const link=n.url?`<a class="filelink" href="${text(n.url)}" target="_blank" rel="noopener noreferrer nofollow ugc">${icon('link')}Visit ${text(new URL(n.url).hostname)} (new tab)</a>`:''
   const location=[n.place,n.place===areaLabel(n.area)?'':areaLabel(n.area)].filter(Boolean).join(', ')
   show(n.title,`<div class="row">${tag(n)}<span class="inline meta-detail">${icon('map')}${text(location)}</span></div>
+  <div class="row" id="session">${timing(event)}${eventLink(event,n.title)}</div>
   ${picturesVisible()?noticeArt(n,true)?.markup||'':''}
   <p class="detail-text">${text(n.body)}</p>
   ${n.hasPicture?`<div id="material" class="stack"><p>${text(n.alt)}</p>${btn('picture','View picture or leaflet','image','btn',n.id)}</div>`:''}
@@ -291,7 +365,9 @@ function details(n){
   <p class="sub">${n.author?text(n.author)+' · ':''}Posted ${date(n.publishedAt)}<br>Comes down on ${date(n.expiresAt)} at ${time} UK time.</p>
   <p class="sub">Check the details with the organiser before travelling or paying for anything.</p>
   <div class="row">${btn('bookmark',saved.has(n.id)?'Remove from saved':'Save notice','bookmark','btn',n.id)}
-  ${btn('report','Report notice','flag','text-btn',n.id)}</div>`,n.colour,n.id)
+  ${btn('copy','Copy link','link','btn',n.id)}
+  ${btn('report','Report notice','flag','text-btn',n.id)}</div>
+  <div id="copy-result" role="status" class="sub"></div>`,n.colour,n.id)
   if(n.hasPicture&&picturesVisible())loadPicture(n)
 }
 async function loadPicture(n){
@@ -333,11 +409,12 @@ function bookmark(n,trigger){
     result.className='sub'
     result.setAttribute('role','status')
     result.textContent=message
+    if(remove)result.insertAdjacentHTML('beforeend',btn('undo','Undo','','text-btn',n.id))
     trigger.parentElement.after(result)
     render()
   }else{
     render()
-    toast(message)
+    toast(message,remove?n.id:'')
     ;(board.querySelector('[data-cmd="bookmark"][data-id="'+n.id+'"]')||$('#saved')).focus({preventScroll:true})
   }
 }
@@ -395,6 +472,9 @@ function compose(){
   show('Submit a notice',`<p class="hint">We review submissions on Monday mornings. If selected, your notice will be public for 28 days. Use public details only.</p>
   <form id="compose" class="stack" autocomplete="off">
   ${trap}
+  <ol id="progress" aria-label="Your notice">
+    ${['Notice','Design','Check'].map((stage,i)=>`<li><span><b>${i+1}</b>${icon('check')}</span>${stage}</li>`).join('')}
+  </ol>
   <div class="fields">
   <label class="field"><span>Borough or area</span><select name="area" required><option value="">Choose an area</option>${options(areas,filter.area)}</select></label>
   <label class="field"><span>Category</span><select name="category" required><option value="">Choose a category</option>${options(categoriesByName,filter.category)}</select></label></div>
@@ -412,6 +492,7 @@ function compose(){
   <p id="fileError" class="hint warning" role="alert" hidden></p></div>
   <label id="altField" class="field" hidden><span>Picture description</span><input type="text" name="alt" maxlength="180" placeholder="Describe the picture for someone who can’t see it."></label>
   <fieldset><legend>Paper colour</legend><div class="swatches">${Object.entries(colours).map(([key,name],i)=>`<label title="${name}" style="--sheet:var(--${key})"><input type="radio" aria-label="${name}" name="colour" value="${key}" ${i===0?'checked':''}>${icon('check')}</label>`).join('')}</div></fieldset>
+  <div id="proof" hidden><h3>Check your notice</h3><div class="proof-paper"></div></div>
   <p>Leave out personal names, private addresses, phone numbers, emails, health information and photos of people.</p>
   <p class="sub">After an automated text check, Oscar reviews submissions privately with help from AI. He may edit for clarity and layout. <a href="/community/privacy/" target="_blank" rel="noopener">How we use submissions (new tab)</a></p>
   <label class="terms"><input required type="checkbox" name="consent"><span>I have permission to share this publicly, including any picture or leaflet. I’ve left out personal details and agree to the review described above.</span></label>
@@ -420,7 +501,32 @@ function compose(){
   </form>`,'yellow')
   const form=$('#compose'), inp=$('#file'), alt=form.elements.namedItem('alt'), preview=$('#preview'), submit=$('#submit')
   let picture=null,version=0
-  form.elements.body.oninput=e=>$('#counter').textContent=e.target.value.length+' / 700 characters'
+  function updatePreview(){
+    const field=key=>form.elements.namedItem(key)
+    const value=key=>field(key).value.trim()
+    const title=value('title'),body=value('body')
+    $('#counter').textContent=field('body').value.length+' / 700 characters'
+    let validURL=true
+    try{website(value('url'))}catch{validURL=false}
+    const notice=!!(title&&body&&value('area')&&value('category')&&validURL)
+    const design=notice&&(!inp.files.length||!!(picture&&value('alt')))
+    const done=[notice,design,design&&field('consent').checked]
+    $$('#progress li').forEach((item,i)=>{
+      item.classList.toggle('done',done[i])
+      item.setAttribute('aria-label',item.textContent.trim()+(done[i]?', complete':''))
+      if(i===done.indexOf(false))item.setAttribute('aria-current','step')
+      else item.removeAttribute('aria-current')
+    })
+    $('#proof').hidden=!title&&!body
+    const paper=$('.proof-paper')
+    paper.style.setProperty('--sheet','var(--'+value('colour')+')')
+    const place=[value('place'),areas[value('area')],value('author')].filter(Boolean).join(' · ')
+    paper.innerHTML=`${value('category')?tag({category:value('category')}):''}<strong class="title">${text(title)}</strong>
+      <p class="detail-text">${text(body)}</p><p class="linkline">${text(value('url'))}</p>
+      <p class="sub">${text(place)}</p>`
+  }
+  form.addEventListener('input',updatePreview)
+  updatePreview()
   function clear(){
     picture=null
     $('#fileLine').hidden=preview.hidden=$('#altField').hidden=$('#fileError').hidden=true
@@ -428,6 +534,7 @@ function compose(){
     alt.value=''
     preview.width=preview.height=0
     submit.disabled=false
+    updatePreview()
   }
   $('[data-cmd=clearfile]').onclick=()=>{version++;inp.value='';clear();inp.focus()}
   inp.onchange=async()=>{
@@ -447,6 +554,7 @@ function compose(){
       $('#fileLabel').textContent='Preview ready'
       alt.required=true
       submit.disabled=false
+      updatePreview()
     }catch(err){
       if(v!==version||!form.isConnected)return
       $('#fileLabel').textContent='File unavailable'
@@ -520,9 +628,31 @@ function command(el){
     case 'rules':return guidelines()
     case 'open':return details(notice)
     case 'bookmark':return bookmark(notice,el)
+    case 'copy':return copyNotice(notice)
+    case 'undo':{
+      const trigger=modal.querySelector('[data-cmd=bookmark]')
+      if(trigger)trigger.focus({preventScroll:true})
+      if(!saved.has(id))bookmark(notice,trigger)
+      return
+    }
+    case 'remove-filter':{
+      const key=el.dataset.filter
+      if(key==='search')filter.search=search.value=''
+      if(key==='saved')filter.saved=false
+      if(key==='category')filter.category=''
+      page=1
+      render()
+      $(key==='search'?'#query':'#'+key).focus({preventScroll:true})
+      return
+    }
+    case 'prev':case 'next':
+      page+=cmd==='prev'?-1:1
+      render()
+      board.querySelector('.open')?.focus()
+      return
     case 'report':return report(notice)
     case 'picture':return loadPicture(notice)
-    case 'refresh':el.disabled=true;el.textContent='Loading…';return load()
+    case 'refresh':el.disabled=true;el.textContent='Loading…';return load().then(openLinkedNotice)
     case 'more':{
       const next=Number(el.dataset.start)
       page++
@@ -560,6 +690,12 @@ document.addEventListener('click',e=>{
   if(!e.target.closest('#toggle'))hideNav()
   if(!e.target.closest('.picker'))closePickers()
   if(!el)return
+  if(el.matches('a.event-link')){
+    const id=dialogId||el.closest('.tile')?.querySelector('.open')?.dataset.id
+    // Keep the place within this history entry, never the search text or a draft.
+    history.replaceState({...history.state,boardSpot:{id,area:filter.area,category:filter.category,saved:filter.saved}},'')
+    return
+  }
   if(el.matches('.choose')){
     const menu=el.nextElementSibling,opening=menu.hidden
     closePickers()
@@ -573,7 +709,10 @@ document.addEventListener('click',e=>{
   if(el.dataset.setting){
     const key=el.dataset.setting,on=el.getAttribute('aria-pressed')!=='true'
     setReading(key,on)
-    if(key==='energy')remember(energyKey,on?'on':'off')
+    if(key==='energy'){
+      remember(energyKey,on?'on':'off')
+      view=on||pref(viewKey)==='list'?'list':'board'
+    }
     else remember(readingKey,Object.entries(reading).filter(([key])=>classes.contains(key)).map(([,name])=>name).join(' '))
     page=1
     render()
@@ -599,9 +738,27 @@ function viewport(){
   search.placeholder=window.innerWidth<=520?'Search…':'Search notices…'
   sizeCards()
 }
+function restoreSpot(){
+  const spot=history.state?.boardSpot
+  if(!spot||!validId(spot.id)||filter.area!==spot.area||!get(spot.id))return
+  if(Object.hasOwn(categories,spot.category))filter.category=spot.category
+  filter.saved=spot.saved&&saved.has(spot.id)
+  const index=matches(notices,filter,saved).findIndex(n=>n.id===spot.id)
+  if(index<0)return
+  page=1+Math.floor(index/(classes.contains('energy')?3:24))
+  render()
+  document.fonts.ready.then(()=>{
+    if(modal.open)return
+    const card=board.querySelector('[data-id="'+spot.id+'"]')?.closest('.tile')
+    const link=card?.querySelector('.event-link')||card?.querySelector('.open')
+    link?.focus({preventScroll:true})
+    card?.scrollIntoView({block:'center'})
+  })
+}
 function revisit(){
   if(document.hidden)return
   readPrefs()
+  readBookmarks()
   refreshBoard()
   if(Date.now()-lastRequest>60000)load()
 }
@@ -609,13 +766,27 @@ $$('[data-icon]').forEach(i=>i.outerHTML=icon(i.dataset.icon))
 search.oninput=()=>{filter.search=search.value;page=1;render()}
 window.addEventListener('resize',viewport)
 window.addEventListener('pageshow',e=>{if(e.persisted)revisit()})
+window.addEventListener('storage',e=>{
+  if(e.key===bookmarkKey||e.key===null){readBookmarks();refreshBoard()}
+})
 document.addEventListener('visibilitychange',revisit)
 window.addEventListener('hashchange',()=>{
-  if(validArea(areaFromHash())){filter.area=areaFromHash();resetFilters();render()}
+  if(validArea(areaFromHash())){
+    if(dialogId){dialogId='';modal.close()}
+    setArea(areaFromHash())
+    resetFilters()
+    render()
+  }
+  else openLinkedNotice()
 })
+if(validArea(areaFromHash()))setArea(areaFromHash())
 readPrefs()
+readBookmarks()
 keepBookmarks()
 render()
 viewport()
 document.fonts.ready.then(sizeCards)
-load()
+load().then(()=>{
+  if(location.hash.startsWith('#notice/'))openLinkedNotice()
+  else if(performance.getEntriesByType('navigation')[0]?.type==='back_forward')restoreSpot()
+})

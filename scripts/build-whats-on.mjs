@@ -76,7 +76,7 @@ export function calendarNavigation(template){
   </svg>`;
   const link=`<a data-nav="whats-on" href="/whats-on/" class="calendar-nav-link">${calendar}<span>What’s On</span></a>`;
   return template.replace('<a data-nav="guides"',link+'<a data-nav="guides"')
-    .replace(/(<h1 id="privacy-heading"[^>]*>[^<]*<\/h1>)/,'$1<p>What’s On searches stay in this tab. If you save a date, its activity ID and date stay in this browser. Other people using it can see your plan. Use Delete all in My activities to clear it. A one-off calendar entry is a separate copy. A subscription lets your calendar provider fetch a public activity link for updates. Remove subscriptions in your calendar app.</p>');
+    .replace(/(<h1 id="privacy-heading"[^>]*>[^<]*<\/h1>)/,'$1<p>Navigator keeps the area you choose and the IDs of support services you save in this tab. Choose All areas to clear the area. Use Saved to remove bookmarks, or close the tab to clear these choices. Activity dates and public corkboard bookmarks can stay on this device after the tab closes. Corkboard bookmarks expire with the notice.</p><p>What’s On searches stay in this tab. If you save a date, its activity ID and date stay in this browser. Other people using it can see your plan. Use Delete all in My activities to clear it. A one-off calendar entry is a separate copy. A subscription lets your calendar provider fetch a public activity link for updates. Remove subscriptions in your calendar app.</p>');
 }
 // Only explicit catalogue IDs connect the pages. A venue or an organiser's
 // name can represent several unrelated services, even within one borough.

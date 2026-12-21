@@ -4,7 +4,7 @@ import {interceptSentry,openMainNavigation} from './support.js';
 const style=(locator,property,pseudo=null)=>locator.evaluate((el,[key,part])=>
  getComputedStyle(el,part).getPropertyValue(key),[property,pseudo]);
 
-test('arrows, pen lines and lifted icons keep the same controls in both motion settings',async({page})=>{
+test('arrows, pen lines and lifted icons keep the same controls in both motion settings',async({page,isMobile})=>{
  await interceptSentry(page);
  await page.emulateMedia({reducedMotion:'no-preference'});
  await page.goto('/');
@@ -21,6 +21,11 @@ test('arrows, pen lines and lifted icons keep the same controls in both motion s
  const guides=nav.locator('[data-nav=guides]');
  // After a touch opens the menu, move to the link with an actual keyboard.
  await nav.locator('.calendar-nav-link').press('Tab');
+ if(!isMobile){
+  const corkboard=nav.locator('[data-nav=community]');
+  await expect(corkboard).toBeFocused();
+  await corkboard.press('Tab');
+ }
  await expect(guides).toBeFocused();
  await expect.poll(()=>style(guides,'background-size')).toBe('100% 2px');
  await guides.press('Enter');

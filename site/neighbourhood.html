@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="Find local activities, community notices and support for your area in Community Navigator.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>My neighbourhood | Community Navigator</title>
+  <link rel="icon" href="/assets/favicon-64.png">
+  <script defer src="/assets/reading-navigation.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <!-- masthead -->
+  <main id="main" tabindex="-1" class="neighbour">
+    <div id="overview">
+      <div class="mast">
+        <div class="mast-copy">
+          <p class="eyebrow" id="current-day"></p>
+          <h1>My <span class="mark" id="place" aria-live="polite">neighbourhood</span></h1>
+          <label class="area-btn">
+            <span id="area-text">Choose an area</span>
+            <select id="local-area" aria-label="Choose an area"><option value="">All areas</option></select>
+          </label>
+        </div>
+        <img class="street" width="2172" height="724" alt="" src="/assets/neighbourhood.webp">
+      </div>
+      <div class="dashboard">
+        <div class="dash-column">
+          <section id="day-list"></section>
+          <section id="weekend-list"></section>
+          <section id="activity-list"></section>
+        </div>
+        <div class="dash-column">
+          <section id="local-board"></section>
+          <section id="support-list"></section>
+          <section id="local-guides"></section>
+        </div>
+      </div>
+    </div>
+    <div id="saved-page" class="list-width" hidden>
+      <h1>Saved</h1>
+      <p>Support services stay in this tab until you close it. Activities and notices are saved on this device and may be visible to other people who use it. Saving an activity doesn’t book a place.</p>
+      <a href="/neighbourhood/" class="more-link">Back to My neighbourhood</a>
+      <section id="saved-dates"></section>
+      <section id="saved-services"></section>
+      <section id="saved-notices"></section>
+    </div>
+    <noscript>Turn on JavaScript for your local overview. You can also <a href="/guides/">browse practical guides</a>.</noscript>
+  </main>
+  <footer class="local-footer"><button type="button" id="print-page">Print this page</button>
+    <a href="/#contact">Contact and help</a><span><!-- project credit --></span>
+  </footer>
+  <script id="catalogue" type="application/json"></script>
+</body>
+</html>

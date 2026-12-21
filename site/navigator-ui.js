@@ -48,6 +48,7 @@
   if(/^https:\/\//.test(url||'')){const a=link(url,label,'button secondary');a.setAttribute('aria-label',label+' for '+r.name+' (opens in a new tab)');links.append(a);}
   if(!pending&&r.phone){const a=make('a','Call '+r.phone,'navigator-phone');a.href='tel:'+r.phone.replace(/[^+0-9]/g,'');a.setAttribute('aria-label','Call '+r.phone+' — '+r.name);links.append(a);}
   if(!pending)window.CNWLResourceDirectory.addActivityLink(links,r);
+  window.CNWLResourceDirectory.addServiceActions(article,links,r);
   article.append(links);
   const details=make('details'),summary=make('summary',pending?'Previously listed details':'Joining details and source');summary.setAttribute('aria-label',summary.textContent+' for '+r.name);details.append(summary,make('p',r.description));
   const dl=make('dl');definition(dl,'Where it helps',r.coverage||dir?.name);definition(dl,'Who it is for',r.who);definition(dl,'How to make contact',r.access);definition(dl,'Costs and things to check',r.check);details.append(dl);
