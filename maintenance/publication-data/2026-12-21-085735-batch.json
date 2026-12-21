@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "kind": "source_reviews",
+  "sourceDay": "2026-12-21",
+  "applied": [
+    {
+      "id": "brent-healthwatch",
+      "checkedOn": "2026-12-21",
+      "fields": [],
+      "beforeFingerprint": "8b4363c4af997644e001cb344aae6d798205ffb542659229869cf4d8af5abef1",
+      "afterFingerprint": "8b4363c4af997644e001cb344aae6d798205ffb542659229869cf4d8af5abef1"
+    },
+    {
+      "id": "ealing-healthwatch",
+      "checkedOn": "2026-12-21",
+      "fields": [],
+      "beforeFingerprint": "a78ea64d377f942c5cd1d65b90cb4b22fcef039a6d9fda91e23d8cab8a78b0e0",
+      "afterFingerprint": "a78ea64d377f942c5cd1d65b90cb4b22fcef039a6d9fda91e23d8cab8a78b0e0"
+    },
+    {
+      "id": "harrow-discovered-bf61f145034a",
+      "checkedOn": "2026-12-21",
+      "fields": [],
+      "beforeFingerprint": "469e95cc1610e8090a74ec3ec649ee06c9a53cbedbf089eb50ca8137a7c7aaa4",
+      "afterFingerprint": "469e95cc1610e8090a74ec3ec649ee06c9a53cbedbf089eb50ca8137a7c7aaa4"
+    },
+    {
+      "id": "hillingdon-healthwatch",
+      "checkedOn": "2026-12-21",
+      "fields": [
+        "url",
+        "access"
+      ],
+      "beforeFingerprint": "b99e6852376cfb38588fd5d42632e9ec205ba1f73343ffd33855c0fcf2ae6c8d",
+      "afterFingerprint": "4235d845779e4270fd725dfee03dd3fff433d462c33153fdcf01e7de802dcfcb"
+    },
+    {
+      "id": "kensington-chelsea-discovered-a58f537b32bc",
+      "checkedOn": "2026-12-21",
+      "fields": [],
+      "beforeFingerprint": "045fa2d746cbb248b462b04ec99c6c2074283b364a8aae32793c626b028d436a",
+      "afterFingerprint": "045fa2d746cbb248b462b04ec99c6c2074283b364a8aae32793c626b028d436a"
+    },
+    {
+      "id": "kensington-chelsea-healthwatch",
+      "checkedOn": "2026-12-21",
+      "fields": [],
+      "beforeFingerprint": "06f224121fd064c00653aa5e3e22644ebee67cbec2eaf0dd9e349bd9fa570fca",
+      "afterFingerprint": "06f224121fd064c00653aa5e3e22644ebee67cbec2eaf0dd9e349bd9fa570fca"
+    },
+    {
+      "id": "milton-keynes-healthwatch",
+      "checkedOn": "2026-12-21",
+      "fields": [
+        "phone",
+        "access"
+      ],
+      "beforeFingerprint": "a2a110fc2b529ed5f94be7eb6a0d5364f6815fb92c60ab154a643a196bbe573e",
+      "afterFingerprint": "658b608767190910b386d804a0d110ccb65470e19f5f1d5ad48524bc95bcc18d"
+    },
+    {
+      "id": "milton-keynes-moon-stars-yoga",
+      "checkedOn": "2026-12-21",
+      "fields": [
+        "description",
+        "access"
+      ],
+      "beforeFingerprint": "a8f0313682ca095173969ccfd1647b2a19eb836b8cb1b7f8846aa205ba2b6838",
+      "afterFingerprint": "8999d4249258bc63fef9c3b0b75c63e7f7dad2f519f607301b1c8b867bba0331"
+    }
+  ],
+  "skipped": []
+}
