@@ -4,17 +4,38 @@ import {interceptSentry} from './support.js';
 const shortcuts=['.community-link','#reading-options summary','#energy-toggle','#crisis-help-button'];
 test.beforeEach(async({page})=>{await interceptSentry(page);});
 
-test('every shared header offers Community forum without opening the menu',async({page,isMobile})=>{
+test('every shared header offers Community corkboard without opening the menu',async({page,isMobile})=>{
  for(const route of ['/','/whats-on/','/guides/','/guides/pets/','/neurodiversity/','/christmas/']){
   await page.goto(route);
-  const link=page.locator('.navigator-masthead').getByRole('link',{name:'Community forum',exact:true});
+  const link=page.locator('.navigator-masthead').getByRole('link',{name:'Community corkboard',exact:true});
   await expect(link).toHaveAttribute('href','/community/');
   await expect(link).toBeInViewport({ratio:1});
   if(isMobile)await expect(page.locator('#primary-nav')).toBeHidden();
  }
 });
 
-test('forum and support shortcuts stay accessible at narrow widths and with larger text',async({page})=>{
+test('the Community corkboard link opens the board and matches its heading',async({page})=>{
+ await page.route('**/api/corkboard',route=>route.fulfill({json:{notices:[]}}));
+ await page.goto('/');
+ const link={name:'Community corkboard',exact:true};
+ await page.getByRole('link',link).click();
+ await expect(page).toHaveURL(/\/community\/$/);
+ await expect(page.getByRole('heading',link)).toBeVisible();
+ const menu=page.locator('#toggle');
+ if(await menu.isVisible())await menu.click();
+ const current=page.locator('#nav').getByRole('link',link);
+ await expect(current).toHaveAttribute('aria-current','page');
+ if(await menu.isVisible())await menu.click();
+ await page.setViewportSize({width:913,height:800});
+ await page.locator('#reading summary').click();
+ await page.locator('[data-setting=large]').click();
+ await page.keyboard.press('Escape');
+ await page.evaluate(()=>document.fonts.ready);
+ await expect(current).toBeInViewport({ratio:1});
+ await expect(page.locator('.mast .crisis')).toBeInViewport({ratio:1});
+});
+
+test('corkboard and support shortcuts stay accessible at narrow widths and with larger text',async({page})=>{
  await page.goto('/');
  await page.evaluate(()=>document.fonts.ready);
  await page.locator('#energy-toggle').click();
