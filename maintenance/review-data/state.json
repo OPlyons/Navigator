@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-12-20",
+  "updatedOn": "2026-12-21",
   "entries": {
     "acas": {
       "name": "Acas employment advice",
@@ -6740,17 +6740,19 @@
       "name": "Linford Wood parkrun",
       "area": "milton-keynes",
       "fingerprint": "c19c26c330b92181d857511853eef319ec1c48323939cf2813f36c7f3b481f15",
-      "lastAttempt": "2026-12-20",
+      "lastAttempt": "2026-12-21",
       "lastRegularAttempt": "2026-12-20",
       "lastSourceRead": null,
       "lastOutcome": "unable_to_verify",
-      "lastSummary": "The official parkrun destination could not be read. The Parks Trust currently identifies Linford Wood parkrun and its location, but does not provide enough detail to verify the public description, eligibility, joining route or free-cost note.",
+      "lastSummary": "Current local authoritative pages still describe Linford Wood parkrun as a free weekly 5km event for walking, jogging, running or volunteering, but the provider page remained unreadable and primary eligibility and cancellation information could not be confirmed.",
       "checkedFields": [
-        "name"
+        "name",
+        "description",
+        "access"
       ],
-      "consecutiveFailures": 1,
-      "retryCount": 0,
-      "nextRetry": "2026-12-21"
+      "consecutiveFailures": 2,
+      "retryCount": 1,
+      "nextRetry": "2026-12-24"
     },
     "milton-keynes-mind-carers": {
       "name": "Mind BLMK: MK carers support",
@@ -7414,6 +7416,169 @@
       "consecutiveFailures": 0,
       "retryCount": 0,
       "nextRetry": null
+    },
+    "wider-humanists-local-groups": {
+      "name": "Humanists UK — local groups and social events",
+      "area": "wider-support",
+      "fingerprint": "54c5862ae184698f33ba836f097525b56627583e1dd69582061cb536be126bb4",
+      "lastAttempt": "2026-12-21",
+      "lastRegularAttempt": "2026-12-21",
+      "lastSourceRead": "2026-12-21",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "Humanists UK’s current local-humanism page still lists local and partner groups, a map and current public events, supporting the directory’s group-finder description and access route.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "url"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "wider-making-music": {
+      "name": "Making Music leisure music group finder",
+      "area": "wider-support",
+      "fingerprint": "76de03d5527b19cce9aac2682655fdeb963c5753b3dc9f59443005f21da665fa",
+      "lastAttempt": "2026-12-21",
+      "lastRegularAttempt": "2026-12-21",
+      "lastSourceRead": "2026-12-21",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "Making Music’s current site continues to offer a UK leisure-music group finder covering choirs, orchestras, bands and other group types, searchable by location or type.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "url"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "wider-mind-legal-line": {
+      "name": "Mind Legal line — mental health rights",
+      "area": "wider-support",
+      "fingerprint": "5b16ac4820b0657dfc0483f3cb0b8ca0207b17d5a9d9afc35daf40c55b089fd9",
+      "lastAttempt": "2026-12-21",
+      "lastRegularAttempt": "2026-12-21",
+      "lastSourceRead": "2026-12-21",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "Mind’s current helplines page confirms the Legal line, its telephone number, England and Wales coverage, and legal information and general advice about sectioning, capacity, community care, discrimination and equality.",
+      "checkedFields": [
+        "name",
+        "description",
+        "access",
+        "phone",
+        "url",
+        "coverage"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "wider-narcotics-anonymous": {
+      "name": "Narcotics Anonymous — NA meetings",
+      "area": "wider-support",
+      "fingerprint": "68e1031d6064a437881a6b1bcadfc9d2b2b62e4dae74a612f4122863ccd600e2",
+      "lastAttempt": "2026-12-21",
+      "lastRegularAttempt": "2026-12-21",
+      "lastSourceRead": "2026-12-21",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "UK Narcotics Anonymous continues to list physical and online meetings with no appointment, and its current guidance confirms free attendance and the different open and addicts-only meeting rules.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "wider-relate-relationships": {
+      "name": "Relate — relationship and family counselling",
+      "area": "wider-support",
+      "fingerprint": "c06b0fa44af796806cb5558a43feaa36e3f1aed0842bc02814f8753d16ae6e47",
+      "lastAttempt": "2026-12-21",
+      "lastRegularAttempt": "2026-12-21",
+      "lastSourceRead": "2026-12-21",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "Relate’s current pages confirm relationship, individual, couples and family counselling in England and Wales, the booking phone number, no GP-referral requirement, initial assessment and income-linked fees.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "wider-rhs-gardening": {
+      "name": "RHS local gardening group finder",
+      "area": "wider-support",
+      "fingerprint": "063ebeb741368282efcad24c247db8ce6a4030bf69e60ecdcdae126743dfa0e8",
+      "lastAttempt": "2026-12-21",
+      "lastRegularAttempt": "2026-12-21",
+      "lastSourceRead": "2026-12-21",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "The RHS still provides its local community-gardening map for finding and contacting Britain in Bloom, It’s Your Neighbourhood and affiliated gardening groups.",
+      "checkedFields": [
+        "name",
+        "description",
+        "access",
+        "url"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "wider-table-tennis": {
+      "name": "Table Tennis England Places to Play",
+      "area": "wider-support",
+      "fingerprint": "82cacc2b8d6b609c7c285bc504003159e77ecf487b7b67582b4949534eadcae3",
+      "lastAttempt": "2026-12-21",
+      "lastRegularAttempt": "2026-12-21",
+      "lastSourceRead": "2026-12-21",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "Table Tennis England’s current Places to Play finder still searches by location and offers the listed club, public-table, community/social-hub and Bat & Chat filters.",
+      "checkedFields": [
+        "name",
+        "description",
+        "access",
+        "url"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "wider-u3a": {
+      "name": "u3a local learning and interest groups",
+      "area": "wider-support",
+      "fingerprint": "aebc17225b8eeecd0cfea5f1dc857b913f0844d8045ef9d4ee92a566594ebf59",
+      "lastAttempt": "2026-12-21",
+      "lastRegularAttempt": "2026-12-21",
+      "lastSourceRead": "2026-12-21",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "u3a’s current join page confirms member-led local learning and social activities, no fixed age limit, a local finder and a modest annual membership fee.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
     }
   },
   "days": {
@@ -7989,6 +8154,21 @@
         "harrow-canons-park-parkrun",
         "harrow-parkrun",
         "hillingdon-stockley-country-parkrun"
+      ]
+    },
+    "2026-12-21": {
+      "regular": [
+        "wider-humanists-local-groups",
+        "wider-making-music",
+        "wider-mind-legal-line",
+        "wider-narcotics-anonymous",
+        "wider-relate-relationships",
+        "wider-rhs-gardening",
+        "wider-table-tennis",
+        "wider-u3a"
+      ],
+      "retry": [
+        "milton-keynes-linford-wood-parkrun"
       ]
     }
   },
@@ -13493,14 +13673,14 @@
       "resourceId": "milton-keynes-linford-wood-parkrun",
       "name": "Linford Wood parkrun",
       "area": "milton-keynes",
-      "reason": "The provider event page was unreadable and the current authoritative-network page did not cover enough listing fields for a successful check.",
+      "reason": "The provider page was blocked. Authoritative network pages support the core offer but do not provide readable primary evidence for the listing’s eligibility wording or current route-condition and cancellation advice.",
       "sourceUrl": "https://www.parkrun.org.uk/linfordwood/",
       "priority": "normal",
       "key": "cc8353e57b337aa42df53a728edf0be27df76c84bc6666f460080372dab247ae",
       "status": "open",
       "firstSeen": "2026-12-20",
-      "lastSeen": "2026-12-20",
-      "occurrences": 1
+      "lastSeen": "2026-12-21",
+      "occurrences": 2
     },
     {
       "kind": "change",
@@ -13591,10 +13771,11 @@
       "evidence": "Combat Stress directs people to the Veterans Recovery Network event links or PeerSupport@combatstress.org.uk and states that veteran status will need to be confirmed.",
       "priority": "normal",
       "key": "5555e6b3af6ed59128c2e1c303133e1d6fe6c3a30eec590fe069a72ba9ccf126",
-      "status": "open",
+      "status": "applied",
       "firstSeen": "2026-12-20",
       "lastSeen": "2026-12-20",
-      "occurrences": 1
+      "occurrences": 1,
+      "closedOn": "2026-12-21"
     }
   ]
 }

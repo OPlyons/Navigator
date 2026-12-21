@@ -1,0 +1,264 @@
+{
+  "schemaVersion": 1,
+  "day": "2026-12-21",
+  "catalogueCount": 1063,
+  "results": [
+    {
+      "id": "wider-humanists-local-groups",
+      "status": "no_change_found",
+      "summary": "Humanists UK’s current local-humanism page still lists local and partner groups, a map and current public events, supporting the directory’s group-finder description and access route.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://humanists.uk/community/local-humanism/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable current provider page with the local-group map, partner groups and upcoming events."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "54c5862ae184698f33ba836f097525b56627583e1dd69582061cb536be126bb4"
+    },
+    {
+      "id": "wider-making-music",
+      "status": "no_change_found",
+      "summary": "Making Music’s current site continues to offer a UK leisure-music group finder covering choirs, orchestras, bands and other group types, searchable by location or type.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.makingmusic.org.uk/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable provider homepage describes the UK Find a Group service and its location and group-type search."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "76de03d5527b19cce9aac2682655fdeb963c5753b3dc9f59443005f21da665fa"
+    },
+    {
+      "id": "wider-mind-legal-line",
+      "status": "no_change_found",
+      "summary": "Mind’s current helplines page confirms the Legal line, its telephone number, England and Wales coverage, and legal information and general advice about sectioning, capacity, community care, discrimination and equality.",
+      "checkedFields": [
+        "name",
+        "description",
+        "access",
+        "phone",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://www.mind.org.uk/information-support/helplines/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable provider page confirms the Legal line’s scope, route, number and coverage, including December 2026 closure dates."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "5b16ac4820b0657dfc0483f3cb0b8ca0207b17d5a9d9afc35daf40c55b089fd9"
+    },
+    {
+      "id": "wider-narcotics-anonymous",
+      "status": "no_change_found",
+      "summary": "UK Narcotics Anonymous continues to list physical and online meetings with no appointment, and its current guidance confirms free attendance and the different open and addicts-only meeting rules.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://meetings.ukna.org/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Current UKNA meeting finder confirms physical and online routes and that no appointment is needed."
+        },
+        {
+          "url": "https://ukna.org/content/need-help",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Current provider guidance confirms peer recovery support, free attendance and walk-in access."
+        },
+        {
+          "url": "https://meeting.ukna.org/content/common-questions-0",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Current provider guidance explains open, open-by-request and addicts-only meetings and voluntary contributions."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "68e1031d6064a437881a6b1bcadfc9d2b2b62e4dae74a612f4122863ccd600e2"
+    },
+    {
+      "id": "wider-relate-relationships",
+      "status": "no_change_found",
+      "summary": "Relate’s current pages confirm relationship, individual, couples and family counselling in England and Wales, the booking phone number, no GP-referral requirement, initial assessment and income-linked fees.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.relate.org.uk/which-service-right-you",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable current provider page lists counselling types, online and limited face-to-face delivery, charges and booking number."
+        },
+        {
+          "url": "https://www.relate.org.uk/about-us/relate-faqs",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Current FAQ confirms no GP referral, assessment, income-linked fees and LGBTQIA+ inclusion."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "c06b0fa44af796806cb5558a43feaa36e3f1aed0842bc02814f8753d16ae6e47"
+    },
+    {
+      "id": "wider-rhs-gardening",
+      "status": "no_change_found",
+      "summary": "The RHS still provides its local community-gardening map for finding and contacting Britain in Bloom, It’s Your Neighbourhood and affiliated gardening groups.",
+      "checkedFields": [
+        "name",
+        "description",
+        "access",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.rhs.org.uk/get-involved/community-gardening/find-a-group",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Current provider route remains the titled local gardening-group finder, though the interactive map exposes little text."
+        },
+        {
+          "url": "https://www.rhs.org.uk/get-involved/community-gardening",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable RHS page links to Find a group near you and describes community gardening participation."
+        },
+        {
+          "url": "https://www.rhs.org.uk/get-involved/affiliated-societies/documents/toolkit/rhs-affiliated-societies-info-pack.pdf",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Current RHS information pack explains that the community map lets the public search for and contact local gardening groups."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "063ebeb741368282efcad24c247db8ce6a4030bf69e60ecdcdae126743dfa0e8"
+    },
+    {
+      "id": "wider-table-tennis",
+      "status": "no_change_found",
+      "summary": "Table Tennis England’s current Places to Play finder still searches by location and offers the listed club, public-table, community/social-hub and Bat & Chat filters.",
+      "checkedFields": [
+        "name",
+        "description",
+        "access",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.tabletennisengland.co.uk/table-finder/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable current provider finder exposes location search and the relevant place and session filters."
+        },
+        {
+          "url": "https://www.tabletennisengland.co.uk/table-finder/glossary-of-terms/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Current provider glossary explains community/social hubs and Bat & Chat sessions."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "82cacc2b8d6b609c7c285bc504003159e77ecf487b7b67582b4949534eadcae3"
+    },
+    {
+      "id": "wider-u3a",
+      "status": "no_change_found",
+      "summary": "u3a’s current join page confirms member-led local learning and social activities, no fixed age limit, a local finder and a modest annual membership fee.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.u3a.org.uk/join",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable current provider page confirms the member-led offer, audience, local search and annual fee."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "aebc17225b8eeecd0cfea5f1dc857b913f0844d8045ef9d4ee92a566594ebf59"
+    },
+    {
+      "id": "milton-keynes-linford-wood-parkrun",
+      "status": "unable_to_verify",
+      "summary": "Current local authoritative pages still describe Linford Wood parkrun as a free weekly 5km event for walking, jogging, running or volunteering, but the provider page remained unreadable and primary eligibility and cancellation information could not be confirmed.",
+      "checkedFields": [
+        "name",
+        "description",
+        "access"
+      ],
+      "sources": [
+        {
+          "url": "https://www.parkrun.org.uk/linfordwood/",
+          "ownerType": "provider",
+          "retrieval": "failed",
+          "note": "The official event page returned HTTP 403 and was not readable."
+        },
+        {
+          "url": "https://www.theparkstrust.com/activities/running-clubs-events",
+          "ownerType": "official_network",
+          "retrieval": "page",
+          "note": "The local land manager confirms Linford Wood, weekly Saturday timing, 5km distance, free access and walking, running, jogging and volunteering."
+        },
+        {
+          "url": "https://www.forestryengland.uk/parkrun",
+          "ownerType": "official_network",
+          "retrieval": "page",
+          "note": "Forestry England confirms the general parkrun route, free 5km format and registration, but is not the Linford Wood provider page."
+        }
+      ],
+      "findings": [],
+      "failureReason": "The provider page was blocked. Authoritative network pages support the core offer but do not provide readable primary evidence for the listing’s eligibility wording or current route-condition and cancellation advice.",
+      "kind": "retry",
+      "fingerprint": "c19c26c330b92181d857511853eef319ec1c48323939cf2813f36c7f3b481f15"
+    }
+  ]
+}

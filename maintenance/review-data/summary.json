@@ -1,11 +1,41 @@
 {
-  "asOf": "2026-12-20",
+  "asOf": "2026-12-21",
   "total": 1063,
   "attempted": 1063,
-  "attemptedInLast28Days": 1063,
-  "sourceReadInLast28Days": 1062,
-  "lastRecordedRun": "2026-12-20",
+  "attemptedInLast28Days": 1061,
+  "sourceReadInLast28Days": 1057,
+  "lastRecordedRun": "2026-12-21",
   "monthlySourceChecksOverdue": [
+    {
+      "id": "harrow-canons-park-parkrun",
+      "name": "Canons Park parkrun",
+      "area": "harrow",
+      "lastSourceRead": "2026-11-23"
+    },
+    {
+      "id": "harrow-parkrun",
+      "name": "Harrow parkrun",
+      "area": "harrow",
+      "lastSourceRead": "2026-11-23"
+    },
+    {
+      "id": "milton-keynes-linford-wood-parkrun",
+      "name": "Linford Wood parkrun",
+      "area": "milton-keynes",
+      "lastSourceRead": "2026-11-23"
+    },
+    {
+      "id": "wider-walking-football-london",
+      "name": "London FA walking football",
+      "area": "wider-support",
+      "lastSourceRead": "2026-11-23"
+    },
+    {
+      "id": "wider-wi",
+      "name": "Women’s Institute local and virtual groups",
+      "area": "wider-support",
+      "lastSourceRead": "2026-11-23"
+    },
     {
       "id": "harrow-discovered-5b9ab492f902",
       "name": "Sangam Advice Centre — legal advice",
@@ -15,26 +45,7 @@
   ],
   "monthlyRoutineCapacity": 1344,
   "capacitySufficient": true,
-  "openChanges": [
-    {
-      "kind": "change",
-      "resourceId": "wider-combat-stress-peer-network",
-      "name": "Combat Stress — veterans’ peer-support network",
-      "area": "wider-support",
-      "field": "access",
-      "currentValue": "Email peersupport@combatstress.org.uk to ask about current groups, or browse the Veterans Recovery Network page.",
-      "proposedValue": "Browse the Veterans Recovery Network page or email peersupport@combatstress.org.uk to ask about current groups and register. Veteran status will need to be confirmed.",
-      "reason": "The provider now gives current group and event registration routes and explicitly states that veteran status must be confirmed.",
-      "sourceUrl": "https://combatstress.org.uk/get-help/get-support/peer-support/veterans-recovery-network/",
-      "evidence": "Combat Stress directs people to the Veterans Recovery Network event links or PeerSupport@combatstress.org.uk and states that veteran status will need to be confirmed.",
-      "priority": "normal",
-      "key": "5555e6b3af6ed59128c2e1c303133e1d6fe6c3a30eec590fe069a72ba9ccf126",
-      "status": "open",
-      "firstSeen": "2026-12-20",
-      "lastSeen": "2026-12-20",
-      "occurrences": 1
-    }
-  ],
+  "openChanges": [],
   "unableToVerify": [
     {
       "kind": "verification",
@@ -97,14 +108,14 @@
       "resourceId": "milton-keynes-linford-wood-parkrun",
       "name": "Linford Wood parkrun",
       "area": "milton-keynes",
-      "reason": "The provider event page was unreadable and the current authoritative-network page did not cover enough listing fields for a successful check.",
+      "reason": "The provider page was blocked. Authoritative network pages support the core offer but do not provide readable primary evidence for the listing’s eligibility wording or current route-condition and cancellation advice.",
       "sourceUrl": "https://www.parkrun.org.uk/linfordwood/",
       "priority": "normal",
       "key": "cc8353e57b337aa42df53a728edf0be27df76c84bc6666f460080372dab247ae",
       "status": "open",
       "firstSeen": "2026-12-20",
-      "lastSeen": "2026-12-20",
-      "occurrences": 1
+      "lastSeen": "2026-12-21",
+      "occurrences": 2
     }
   ],
   "recentResolved": [
@@ -4598,14 +4609,28 @@
       "lastSeen": "2026-12-20",
       "occurrences": 1,
       "closedOn": "2026-12-20"
+    },
+    {
+      "kind": "change",
+      "resourceId": "wider-combat-stress-peer-network",
+      "name": "Combat Stress — veterans’ peer-support network",
+      "area": "wider-support",
+      "field": "access",
+      "currentValue": "Email peersupport@combatstress.org.uk to ask about current groups, or browse the Veterans Recovery Network page.",
+      "proposedValue": "Browse the Veterans Recovery Network page or email peersupport@combatstress.org.uk to ask about current groups and register. Veteran status will need to be confirmed.",
+      "reason": "The provider now gives current group and event registration routes and explicitly states that veteran status must be confirmed.",
+      "sourceUrl": "https://combatstress.org.uk/get-help/get-support/peer-support/veterans-recovery-network/",
+      "evidence": "Combat Stress directs people to the Veterans Recovery Network event links or PeerSupport@combatstress.org.uk and states that veteran status will need to be confirmed.",
+      "priority": "normal",
+      "key": "5555e6b3af6ed59128c2e1c303133e1d6fe6c3a30eec590fe069a72ba9ccf126",
+      "status": "applied",
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-20",
+      "occurrences": 1,
+      "closedOn": "2026-12-21"
     }
   ],
   "runsInLast7Days": [
-    {
-      "day": "2026-12-13",
-      "regular": 0,
-      "retries": 3
-    },
     {
       "day": "2026-12-14",
       "regular": 48,
@@ -4640,6 +4665,11 @@
       "day": "2026-12-20",
       "regular": 48,
       "retries": 4
+    },
+    {
+      "day": "2026-12-21",
+      "regular": 8,
+      "retries": 1
     }
   ]
 }
