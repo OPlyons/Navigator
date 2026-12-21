@@ -13,3 +13,5 @@ coverage/
 *.DS_Store
 qa/generated/
 **/worker-configuration.d.ts
+
+community/wrangler.local.json

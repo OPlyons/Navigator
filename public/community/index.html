@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="referrer" content="no-referrer">
+<meta name="author" content="Oscar Patton-Lyons">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; form-action 'none'; connect-src 'self'; object-src 'none'; script-src 'self'; worker-src 'self'; img-src 'self' blob: data:; font-src 'self' blob: data:; style-src 'self' 'unsafe-inline'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#faf8f0">
+<meta name="description" content="Browse a borough corkboard, submit a local notice or share a leaflet.">
+<title>Community corkboard · Community Navigator</title>
+<link rel="icon" href="mark.svg">
+<link rel="preload" as="font" href="/assets/fonts/archivo-black.woff" type="font/woff" crossorigin>
+<link rel="preload" as="font" href="/assets/fonts/dm-sans.woff" type="font/woff" crossorigin>
+<link rel="stylesheet" href="board.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the corkboard</a>
+<svg class="sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><symbol id="i-compass" viewBox="0 0 56 56"><g stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path fill="var(--white,#fff)" d="m28 3 4.4 17.3L42 13.5l-6.7 10L53 28l-17.5 4.5 6.6 10-9.7-6.7L28 53l-4.6-17.4-9.7 6.7 6.7-10L3 28l17.4-4.5-6.7-10 9.7 6.9Z"/><path fill="currentColor" d="M28 3v25l-5-7ZM53 28H28l7.3-4.5ZM28 53V28l4.4 7.8ZM3 28h25l-7.6 4.4Z"/></g><circle cx="28" cy="28" r="3.3" fill="var(--acid,#e3f56e)" stroke="currentColor" stroke-width="1.7"/></symbol></svg>
+<header class="mast">
+ <div class="wrap bar">
+  <a href="/" class="brand" aria-label="Community Navigator home"><span><svg aria-hidden="true"><use href="#i-compass"/></svg></span>Community<br>Navigator</a>
+  <nav aria-label="Main navigation" id="nav">
+    <a href="/#support">Find support</a>
+    <a href="/whats-on/">What’s on</a>
+    <a href="#board" aria-current="page" class="forum" data-cmd="home"><i data-icon="messages"></i>Community forum</a>
+    <a class="guides" href="/guides/">Practical guides</a>
+  </nav>
+  <div class="utility">
+   <details id="reading">
+    <summary title="Reading options"><strong>Aa</strong> <span>Reading options</span></summary>
+    <div class="pop"><button aria-pressed="false" data-setting="energy">Low energy mode</button><button aria-pressed="false" data-setting="large">Larger text</button><button aria-pressed="false" data-setting="plain">Hide pictures</button><button aria-pressed="false" data-setting="quiet">Reduce colours</button></div>
+   </details>
+   <a class="btn crisis" href="/#urgent"><i data-icon="alert"></i>Crisis help</a>
+   <button class="btn menu" id="toggle" aria-expanded="false" aria-controls="nav" aria-label="Toggle navigation"><i data-icon="menu"></i></button>
+  </div>
+ </div>
+</header>
+<main class="wrap" id="main" tabindex="-1">
+ <section class="intro" aria-labelledby="title">
+  <div>
+   <div class="title-row"><h1 id="title">Community <span>corkboard</span></h1>
+   <svg viewBox="0 0 96 88" class="tack" aria-hidden="true">
+    <g fill="none" stroke="#1d1e19" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.4">
+    <path d="M40 47 11 78l34-26" fill="#fffcf5"/>
+    <g transform="rotate(40 53 38)"><path fill="#1d1e19" d="M28 53q1-12 15-15l-1-17h24l-2 17q14 3 15 15v5H28Z"/><path fill="#fa725e" d="M27 52q1-12 14-15l-1-17h23l-1 17q13 3 15 15v3H27Z"/>
+    <path d="M60 22v15q10 2 12 13M30 50h46" stroke-width="2.4"/>
+    <rect x="33" y="8" width="38" height="14" rx="5" fill="#f76556"/>
+    <path d="M39 13h13M46 26v8M36 45l5-3" stroke="#fff6e9" stroke-width="3.6"/></g>
+    <path d="m13 25 9 4M29 10l5 8M8 42h8"/>
+    </g></svg>
+   </div>
+   <p>Share a local notice for 28 days. We review submissions on Monday mornings.</p>
+  </div>
+  <div class="actions">
+   <button class="text-btn" data-cmd="rules"><i data-icon="info"></i><span>Board guidelines</span></button>
+   <button class="btn primary pin-action" data-cmd="new"><i data-icon="plus"></i>Submit a notice</button>
+  </div>
+ </section>
+ <section aria-label="Find a notice" class="tools">
+  <div class="picker" id="boroughPicker">
+   <button id="choose" class="btn choose" aria-expanded="false" aria-controls="areas"><i data-icon="map"></i><span id="areaName">All areas</span><i data-icon="down"></i></button>
+   <div id="areas" class="pop picker-list" hidden></div>
+  </div>
+  <div class="picker" id="categoryPicker">
+   <button class="btn choose" id="category" aria-expanded="false" aria-controls="categories"><i data-icon="sliders"></i><span id="catName">All categories</span><i data-icon="down"></i></button>
+   <div id="categories" class="pop picker-list" hidden></div>
+  </div>
+  <div class="search"><i data-icon="search"></i><input type="search" id="query" aria-label="Search notices" placeholder="Search notices…" maxlength="90"></div>
+  <button class="btn" data-cmd="saved" id="saved" aria-pressed="false"><i data-icon="bookmark"></i>Saved</button>
+  <div class="views" role="group" aria-label="Notice view">
+   <button class="btn" data-view="board" aria-label="Corkboard view" title="Corkboard view" aria-pressed="true"><i data-icon="grid"></i></button>
+   <button class="btn" data-view="list" aria-label="List view" title="List view" aria-pressed="false"><i data-icon="list"></i></button>
+  </div>
+ </section>
+ <p id="status" role="status" class="sr"></p>
+ <section id="board" class="empty-board" aria-label="Community notices" tabindex="-1" aria-busy="true">
+  <noscript>Turn on JavaScript to see notices. You can also explore <a href="/whats-on/">What’s on</a> or <a href="/#support">find support</a>.</noscript>
+ </section>
+ <button class="btn" id="more" data-cmd="more" hidden>Show more notices</button>
+ <footer>
+  <nav class="foot-links" aria-label="Footer">
+    <a href="/community/privacy/">Corkboard privacy</a>
+    <a href="/#accessibility">Accessibility</a>
+    <a href="/#contact">Contact and help</a>
+  </nav>
+  <p>Independently developed and funded by Oscar Patton-Lyons</p>
+ </footer>
+</main>
+<div id="toast" role="status" hidden></div>
+<dialog id="modal" aria-labelledby="dialogTitle"></dialog>
+</body></html>

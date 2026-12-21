@@ -10,3 +10,8 @@
 /whats-on/feeds/*
   Content-Type: text/calendar; charset=utf-8
   Cache-Control: public, max-age=0, must-revalidate
+
+/community/*
+  X-Frame-Options: DENY
+  Content-Security-Policy: default-src 'self'; frame-ancestors 'none'; base-uri 'none'; object-src 'none'; form-action 'none'; script-src 'self'; connect-src 'self'; worker-src 'self'; img-src 'self' blob: data:; font-src 'self' blob: data:; style-src 'self' 'unsafe-inline'
+  Cache-Control: public, max-age=0, must-revalidate

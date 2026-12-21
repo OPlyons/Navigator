@@ -5,6 +5,7 @@ import {calendarNavigation,buildWhatsOn} from './build-whats-on.mjs';
 import fs from 'node:fs/promises';
 import {buildPracticalGuides} from './render-practical-guides.mjs';
 import {buildNeurodiversity} from './build-neurodiversity.mjs';
+import {buildCommunityPdf} from './build-community-pdf.mjs';
 import {buildDirectoryPdfs} from './build-directory-pdfs.mjs';
 import path from 'node:path';
 import {execFileSync} from 'node:child_process';
@@ -21,6 +22,7 @@ await fs.rm(out,{recursive:true,force:true});
 // Keep the original artwork in the repository without publishing Trust branding.
 const legacyLogos=new Set(['CNWL_Logo.png','Lived_Experience_Logo.png']);
 await fs.cp(path.join(root,'public'),out,{recursive:true,filter:src=>!legacyLogos.has(path.basename(src))});
+await buildCommunityPdf({root,out});
 await fs.copyFile(path.join(root,'data/directory.json'),path.join(out,'assets/directory.json'));
 const pdfManifest=await buildDirectoryPdfs({root,out,directory});
 const moduleSource=async p=>(await read(p)).replace(/^import .*?;\n/gm,'').replace(/\bexport /g,'');
