@@ -3,6 +3,40 @@ import {interceptSentry} from './support.js';
 
 const fundraiser = 'https://www.gofundme.com/f/help-our-staffy-shangela-get-chemotherapy-for-lymphoma-vpasy';
 
+test('the homepage appeal shares the card and can be dismissed for this tab', async ({page}) => {
+  await interceptSentry(page);
+  await page.route('https://www.gofundme.com/**', route => route.fulfill({contentType:'text/html',body:'<p>Fundraiser preview</p>'}));
+  await page.goto('/');
+  const tile = page.locator('#thanks');
+  const give = tile.getByRole('link', {name:'Donate on GoFundMe'});
+  const footer = page.getByRole('link', {name:'Shangela’s GoFundMe'});
+  const restore = page.getByRole('button', {name:'Show Shangela’s tile'});
+  await expect(give).toHaveAttribute('href',fundraiser);
+  await expect(tile).toBeVisible();
+  await expect(restore).toBeHidden();
+  await give.press('Enter');
+  const dialog = page.getByRole('dialog',{name:'Shangela’s treatment'});
+  await expect(dialog.frameLocator('iframe').getByText('Fundraiser preview')).toBeVisible();
+  await expect(dialog.getByRole('link')).toHaveAttribute('href',fundraiser);
+  await page.keyboard.press('Escape');
+  await expect(give).toBeFocused();
+  await tile.getByRole('button', {name:'Dismiss Shangela’s fundraiser'}).click();
+  await expect(page.locator('#support-heading')).toBeFocused();
+  await expect(tile).toBeHidden();
+  await expect(footer).toBeVisible();
+  await page.reload();
+  await expect(tile).toBeHidden();
+  await restore.click();
+  await expect(give).toBeFocused();
+  await page.locator('#energy-toggle').click();
+  await expect(tile).toBeHidden();
+  await expect(footer).toBeVisible();
+  await page.locator('#energy-toggle').click();
+  await expect(give).toBeVisible();
+  await page.emulateMedia({media:'print'});
+  await expect(tile).toBeHidden();
+});
+
 test('Shangela’s card is optional and keeps a direct link to GoFundMe', async ({page}) => {
   await interceptSentry(page);
   const requests = [];
