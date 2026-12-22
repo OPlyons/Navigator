@@ -24,6 +24,9 @@ test('public pages credit independent development and route site feedback to the
   assert.equal(doc.querySelector('meta[name="author"]')?.content,'Oscar Patton-Lyons',page);
   assert.ok(doc.body.textContent.includes('Independently developed and funded by Oscar Patton-Lyons'),page);
   assert.equal(doc.querySelectorAll("a.shangela-link").length,1,page);
+  const script=doc.querySelector('#shangela-card + script')?.getAttribute('src');
+  assert.match(script,/^\/assets\/shangela-[a-f0-9]{16}\.js$/,page);
+  assert.deepEqual(read('dist'+script),read('public/assets/shangela.js'),page);
   assert.equal(doc.querySelector("#shangela-card a")?.href,doc.querySelector("a.shangela-link").href,page);
   assert.ok(!doc.querySelector("#shangela-card iframe, script[src*=gofundme]"),page);
   assert.ok(!doc.querySelector('meta[name="cnwl-build"]'),page);
