@@ -1042,14 +1042,14 @@
         "sofa surfing",
         "discharge"
       ],
-      "lastChecked": "2026-12-14",
-      "nextReview": "2027-01-11",
+      "lastChecked": "2026-12-22",
+      "nextReview": "2027-01-19",
       "sourceUrl": "https://www.brent.gov.uk/housing/housing-assistance/at-risk-of-homelessness-or-need-housing",
       "sourceOwner": "Brent Council",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-12-14",
+        "date": "2026-12-22",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -1057,10 +1057,10 @@
           "who",
           "access",
           "check",
-          "url",
-          "phone"
+          "phone",
+          "url"
         ],
-        "notes": "Brent Council confirms the daytime and out-of-hours phone routes for people who are homeless today. It also explains the online assessment for people at risk and how to start a housing assistance application.",
+        "notes": "Brent Council's readable housing-assistance page confirms help for people homeless today or threatened with homelessness, including situations such as eviction, sofa surfing and risk of violence or abuse. It confirms the daytime and out-of-hours telephone routes, the online housing-needs assessment and the My Account application route. No change was found in the checked fields; eligibility or accommodation outcomes were not inferred.",
         "evidenceUrls": [
           "https://www.brent.gov.uk/housing/housing-assistance/at-risk-of-homelessness-or-need-housing"
         ]
@@ -11524,8 +11524,8 @@
         "carers",
         "independence"
       ],
-      "lastChecked": "2026-11-30",
-      "nextReview": "2026-12-28",
+      "lastChecked": "2026-12-22",
+      "nextReview": "2027-01-19",
       "sourceUrl": "https://camdencarechoices.camden.gov.uk/adult-social-care-services/contact-adult-social-care/",
       "sourceOwner": "Camden Council",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -11533,16 +11533,17 @@
         "carers"
       ],
       "sourceCheck": {
-        "date": "2026-11-30",
+        "date": "2026-12-22",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
+          "who",
           "access",
-          "url",
-          "phone"
+          "phone",
+          "url"
         ],
-        "notes": "Camden Council’s main adult social care page gives a regular online request route and a phone option for form difficulties or urgent support. The source does not guarantee an assessment outcome or state what an individual may pay.",
+        "notes": "Camden Council's readable page confirms support for adults with care needs and unpaid carers, including everyday tasks and staying independent. It confirms self-referral or referral for someone else through the online form and the council telephone route for form difficulties, urgent support or immediate safety concerns. No change was found in the checked fields; assessment outcomes and individual charges were not inferred.",
         "evidenceUrls": [
           "https://www.camden.gov.uk/how-adult-social-care-can-support-you"
         ]
@@ -20194,14 +20195,14 @@
         "Tandridge",
         "Mole Valley"
       ],
-      "lastChecked": "2026-12-14",
-      "nextReview": "2027-01-11",
+      "lastChecked": "2026-12-22",
+      "nextReview": "2027-01-19",
       "sourceUrl": "https://www.esdas.org.uk/",
       "sourceOwner": "East Surrey Domestic Abuse Services",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-12-14",
+        "date": "2026-12-22",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -20212,11 +20213,10 @@
           "phone",
           "url"
         ],
-        "notes": "ESDAS confirms free, confidential domestic abuse support for people living or working in the three listed districts. Its contact page gives weekday telephone hours and a lunchtime break.",
+        "notes": "ESDAS's readable contact page confirms free, confidential and independent support for people affected by domestic abuse who live or work in Reigate and Banstead, Tandridge or Mole Valley. It confirms practical safety, legal and housing support, the weekday telephone schedule, lunch closure with answerphone and the listed contact. No change was found in the checked fields.",
         "evidenceUrls": [
-          "https://www.esdas.org.uk/",
           "https://www.esdas.org.uk/contact-us",
-          "https://www.esdas.org.uk/support/i-need-help"
+          "https://www.esdas.org.uk/"
         ]
       }
     },
@@ -23594,8 +23594,8 @@
         "men",
         "women"
       ],
-      "lastChecked": "2026-12-14",
-      "nextReview": "2027-01-11",
+      "lastChecked": "2026-12-22",
+      "nextReview": "2027-01-19",
       "sourceUrl": "https://www.yoursanctuary.org.uk/",
       "sourceOwner": "Your Sanctuary",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -23604,7 +23604,7 @@
         "men"
       ],
       "sourceCheck": {
-        "date": "2026-12-14",
+        "date": "2026-12-22",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -23615,9 +23615,10 @@
           "phone",
           "url"
         ],
-        "notes": "Your Sanctuary confirms the Surrey helpline number, weekday hours, online chat and services for adults and young people. The provider sets different area criteria for its two adult outreach services.",
+        "notes": "Your Sanctuary's readable homepage and services page confirm confidential Surrey domestic-abuse support, the weekday helpline and online chat, women's community support in north-west Surrey, men's outreach across Surrey and the youth offer. The listed contact and area distinctions remain current. No change was found in the checked fields.",
         "evidenceUrls": [
-          "https://www.yoursanctuary.org.uk/"
+          "https://www.yoursanctuary.org.uk/",
+          "https://www.yoursanctuary.org.uk/ourservices"
         ]
       }
     },
@@ -27992,8 +27993,8 @@
         "violence",
         "safety"
       ],
-      "lastChecked": "2026-12-14",
-      "nextReview": "2027-01-11",
+      "lastChecked": "2026-12-22",
+      "nextReview": "2027-01-19",
       "sourceUrl": "https://www.galop.org.uk/",
       "sourceOwner": "Galop",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -28001,7 +28002,7 @@
         "lgbtq"
       ],
       "sourceCheck": {
-        "date": "2026-12-14",
+        "date": "2026-12-22",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -28012,10 +28013,10 @@
           "phone",
           "url"
         ],
-        "notes": "Galop’s homepage advertises the same reduced weekday hours as its main helpline page. It identifies the UK offer and says concerned friends, family and professionals can also call. The current temporary schedule lists weekdays 9:15am–4:30pm, with a 1–2pm break and weekends closed. The same page lists December and New Year exceptions and retains an older sentence about evening last calls. The phone matches.",
+        "notes": "Galop's readable homepage confirms the UK-wide LGBT+ abuse and violence offer, support for concerned friends, family and professionals, referral information and the listed telephone contact. The temporary weekday schedule and one-hour lunch closure remain current, with separate festive exceptions displayed. No change was found in the checked fields.",
         "evidenceUrls": [
           "https://www.galop.org.uk/",
-          "https://www.galop.org.uk/helpline"
+          "https://www.galop.org.uk/contact-us"
         ]
       }
     },
@@ -29147,8 +29148,8 @@
         "refuge",
         "24 hours"
       ],
-      "lastChecked": "2026-12-14",
-      "nextReview": "2027-01-11",
+      "lastChecked": "2026-12-22",
+      "nextReview": "2027-01-19",
       "sourceUrl": "https://www.nationaldahelpline.org.uk/",
       "sourceOwner": "Refuge",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -29156,7 +29157,7 @@
         "women"
       ],
       "sourceCheck": {
-        "date": "2026-12-14",
+        "date": "2026-12-22",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -29167,10 +29168,10 @@
           "phone",
           "url"
         ],
-        "notes": "Refuge confirms free, confidential 24-hour telephone support, safety planning and help for people concerned about someone else. British Sign Language support has separate weekday hours.",
+        "notes": "Refuge's readable National Domestic Abuse Helpline page confirms free confidential round-the-clock support for women, safety planning and help to find refuge or other specialist services. It also confirms the separate weekday British Sign Language hours and the listed contact route. No change was found in the checked fields.",
         "evidenceUrls": [
-          "https://www.nationaldahelpline.org.uk/",
-          "https://www.nationaldahelpline.org.uk/supporting-a-survivor/"
+          "https://www.nationaldahelpline.org.uk/how-we-can-support-you/",
+          "https://www.nationaldahelpline.org.uk/"
         ]
       }
     },
