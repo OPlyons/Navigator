@@ -3144,11 +3144,11 @@
         "https://apps.apple.com/gb/app/neurodiversity-app-nd-app/id1445757527"
       ],
       "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-22",
+      "nextEligibleCheck": "2026-12-29",
       "dueOn": "2026-12-22",
-      "lastAttempt": "2026-12-19",
+      "lastAttempt": "2026-12-22",
       "lastOutcome": "unable_to_verify",
-      "evidence": "The public board card displays a UK Apple App Store destination, but Apple’s current UK lookup returned no matching app. This does not establish whether the product moved or ended. Keep the existing unavailable-in-the-UK caution and retry.",
+      "evidence": "The board's exact UK App Store destination remained inaccessible and a current indexed App Store result used a different app identifier and description. This does not show whether the named personal-profile app moved or ended. Keep the unavailable-in-the-UK caution; no closure inferred.",
       "attempts": [
         {
           "day": "2026-12-18",
@@ -3168,11 +3168,20 @@
           ],
           "evidence": "The public board card displays a UK Apple App Store destination, but Apple’s current UK lookup returned no matching app. This does not establish whether the product moved or ended. Keep the existing unavailable-in-the-UK caution and retry.",
           "nextRetry": "2026-12-22"
+        },
+        {
+          "day": "2026-12-22",
+          "outcome": "unable_to_verify",
+          "sourceUrls": [
+            "https://apps.apple.com/gb/app/neurodiversity-app-nd-app/id1445757527"
+          ],
+          "evidence": "The board's exact UK App Store destination remained inaccessible and a current indexed App Store result used a different app identifier and description. This does not show whether the named personal-profile app moved or ended. Keep the unavailable-in-the-UK caution; no closure inferred.",
+          "nextRetry": "2026-12-29"
         }
       ],
-      "consecutiveFailures": 2,
-      "retryCount": 1,
-      "nextRetry": "2026-12-22"
+      "consecutiveFailures": 3,
+      "retryCount": 2,
+      "nextRetry": "2026-12-29"
     },
     "Agz14rXk": {
       "title": "Harrow Jobcentre",
@@ -3373,14 +3382,15 @@
       ],
       "sourceUrls": [
         "https://www.harrow.gov.uk/childrens-social-care/wealdstone-youth-centre",
-        "https://www.harrow.gov.uk/earlysupport"
+        "https://www.harrow.gov.uk/earlysupport",
+        "https://www.harrow.gov.uk/childrens-social-care/family-hubs"
       ],
       "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-22",
+      "nextEligibleCheck": "2026-12-29",
       "dueOn": "2026-12-22",
-      "lastAttempt": "2026-12-19",
+      "lastAttempt": "2026-12-22",
       "lastOutcome": "unable_to_verify",
-      "evidence": "Harrow Council currently lists a generic LGBT group through its family hub network, but the detailed Wealdstone timetable still does not name UNITY+. The evidence does not confirm that the named group is running or establish its schedule. Keep the enquiry route; no closure or age criteria inferred.",
+      "evidence": "Harrow Council still lists a generic LGBT group through its family-hub network, while the current Wealdstone timetable does not name UNITY+. The readable council evidence does not confirm the named group, its schedule or places. Keep the enquiry route; no closure or extra age criteria inferred.",
       "attempts": [
         {
           "day": "2026-12-18",
@@ -3400,11 +3410,21 @@
           ],
           "evidence": "Harrow Council currently lists a generic LGBT group through its family hub network, but the detailed Wealdstone timetable still does not name UNITY+. The evidence does not confirm that the named group is running or establish its schedule. Keep the enquiry route; no closure or age criteria inferred.",
           "nextRetry": "2026-12-22"
+        },
+        {
+          "day": "2026-12-22",
+          "outcome": "unable_to_verify",
+          "sourceUrls": [
+            "https://www.harrow.gov.uk/childrens-social-care/wealdstone-youth-centre",
+            "https://www.harrow.gov.uk/childrens-social-care/family-hubs"
+          ],
+          "evidence": "Harrow Council still lists a generic LGBT group through its family-hub network, while the current Wealdstone timetable does not name UNITY+. The readable council evidence does not confirm the named group, its schedule or places. Keep the enquiry route; no closure or extra age criteria inferred.",
+          "nextRetry": "2026-12-29"
         }
       ],
-      "consecutiveFailures": 2,
-      "retryCount": 1,
-      "nextRetry": "2026-12-22"
+      "consecutiveFailures": 3,
+      "retryCount": 2,
+      "nextRetry": "2026-12-29"
     },
     "B3gzvjts": {
       "title": "Association of Neurodivergent Therapists",
@@ -6025,14 +6045,28 @@
           "topic": "online-groups"
         }
       ],
-      "sourceUrls": [],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "sourceUrls": [
+        "https://aucademy.co.uk/books/"
+      ],
+      "lastSuccessfulCheck": "2026-12-22",
+      "nextEligibleCheck": "2027-01-12",
+      "dueOn": "2027-01-19",
+      "lastAttempt": "2026-12-22",
+      "lastOutcome": "source_confirmed",
+      "evidence": "Aucademy's current readable neurodivergent resource directory still names Neurodiverse UK (Facebook) as an online social group. This is limited authoritative-network confirmation: no direct destination is displayed and Facebook membership, privacy settings and activity were not verified.",
+      "attempts": [
+        {
+          "day": "2026-12-22",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://aucademy.co.uk/books/"
+          ],
+          "evidence": "Aucademy's current readable neurodivergent resource directory still names Neurodiverse UK (Facebook) as an online social group. This is limited authoritative-network confirmation: no direct destination is displayed and Facebook membership, privacy settings and activity were not verified."
+        }
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
     },
     "R4sRbrHN": {
       "title": "Work Harrow employment support",
@@ -10650,12 +10684,12 @@
     "asOf": "2026-12-22",
     "total": 293,
     "sourceChecksOverdue": 0,
-    "eligibleRemaining": 27,
+    "eligibleRemaining": 28,
     "firstDueOn": "2026-12-22",
-    "remainingDueByFirstDeadline": 34,
-    "remainingCapacityByFirstDeadline": 30,
-    "minimumShortfallByFirstDeadline": 4,
+    "remainingDueByFirstDeadline": 33,
+    "remainingCapacityByFirstDeadline": 27,
+    "minimumShortfallByFirstDeadline": 6,
     "capacitySufficient": false,
-    "note": "A supplementary review on 18 December matched 160 named resources to their linked content. It is separate from the 114 routine attempts since 15 December. 34 remain due by 22 December, including 8 unresolved retries. The remaining scheduled capacity is 30, leaving a minimum shortfall of 4. The named EACH employment offer remains unconfirmed."
+    "note": "A supplementary review on 18 December matched 160 named resources to their linked content. It is separate from the 117 routine attempts since 15 December. 33 remain due by 22 December, including 8 unresolved retries. The remaining scheduled capacity is 27, leaving a minimum shortfall of 6. The named EACH employment offer remains unconfirmed."
   }
 }

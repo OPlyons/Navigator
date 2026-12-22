@@ -27,6 +27,15 @@ Field: **phone**
 - Source: <https://www.dawncharitabletrust.org.uk/about-us/>
 - First found: 2026-12-21; last seen: 2026-12-22.
 
+### FirmFoundation — Harrow food and shower drop-in — harrow
+Field: **phone**
+- Current: 
+- Suggested: 020 8426 5515
+- Why: FirmFoundation's current contact page publishes this office number for the Hub and the food, shower and chat drop-in.
+- Evidence summary: The provider contact page labels 020 8426 5515 as the office number and repeats it alongside the Hub address and drop-in hours.
+- Source: <https://firmfoundation.org.uk/contact-us/>
+- First found: 2026-12-22; last seen: 2026-12-22.
+
 
 ## Could not verify
 
