@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "kind": "source_reviews",
+  "sourceDay": "2026-12-22",
+  "applied": [
+    {
+      "id": "shelter",
+      "checkedOn": "2026-12-22",
+      "fields": [],
+      "beforeFingerprint": "d43912bb2b234754ea8cf3e94303092b55efccf5621eb23307c81969649a44de",
+      "afterFingerprint": "d43912bb2b234754ea8cf3e94303092b55efccf5621eb23307c81969649a44de"
+    },
+    {
+      "id": "surrey-transform",
+      "checkedOn": "2026-12-22",
+      "fields": [],
+      "beforeFingerprint": "474ce3057eefeb588cb0ba7255fac6bca96c9d69481ee6ed52001f7e2697a2f7",
+      "afterFingerprint": "474ce3057eefeb588cb0ba7255fac6bca96c9d69481ee6ed52001f7e2697a2f7"
+    },
+    {
+      "id": "westminster-bob-housing-support",
+      "checkedOn": "2026-12-22",
+      "fields": [],
+      "beforeFingerprint": "093e7e2ccb06629ed8e3a54df110eaf85759370991b01e4cb7fd8e557b516cc3",
+      "afterFingerprint": "093e7e2ccb06629ed8e3a54df110eaf85759370991b01e4cb7fd8e557b516cc3"
+    },
+    {
+      "id": "westminster-cardinal-hume",
+      "checkedOn": "2026-12-22",
+      "fields": [],
+      "beforeFingerprint": "94e9ee30a3710cea4da8a32b61f1f5b9f0e64eeb3c0cd0db9fe42de83a89eb5b",
+      "afterFingerprint": "94e9ee30a3710cea4da8a32b61f1f5b9f0e64eeb3c0cd0db9fe42de83a89eb5b"
+    },
+    {
+      "id": "westminster-connection",
+      "checkedOn": "2026-12-22",
+      "fields": [],
+      "beforeFingerprint": "73bf0c2f7a9e4c976a4a10e9065b8950958ac0cc1cca157e0a5da7f75005885c",
+      "afterFingerprint": "73bf0c2f7a9e4c976a4a10e9065b8950958ac0cc1cca157e0a5da7f75005885c"
+    },
+    {
+      "id": "westminster-housing-solutions",
+      "checkedOn": "2026-12-22",
+      "fields": [],
+      "beforeFingerprint": "d1772d2d32c0b2477488d5a9512b02a2a2ba6e0bd0c770783ab22eae8c67b2f3",
+      "afterFingerprint": "d1772d2d32c0b2477488d5a9512b02a2a2ba6e0bd0c770783ab22eae8c67b2f3"
+    },
+    {
+      "id": "westminster-passage",
+      "checkedOn": "2026-12-22",
+      "fields": [],
+      "beforeFingerprint": "7e9e95c7132de0be02f9434f20cae5d6dedfab99e14538321eae47604121b2bf",
+      "afterFingerprint": "7e9e95c7132de0be02f9434f20cae5d6dedfab99e14538321eae47604121b2bf"
+    },
+    {
+      "id": "wider-akt-housing",
+      "checkedOn": "2026-12-22",
+      "fields": [],
+      "beforeFingerprint": "48cfb8cd34af88aec5cfd3ec898ff8f9d454d68651684e72ad487359a43b4cf1",
+      "afterFingerprint": "48cfb8cd34af88aec5cfd3ec898ff8f9d454d68651684e72ad487359a43b4cf1"
+    }
+  ],
+  "skipped": []
+}
