@@ -1,7 +1,7 @@
 import {buildBoardEvents} from './build-board-events.mjs';
 import {buildNeighbourhood} from './build-neighbourhood.mjs';
 import {createHash} from 'node:crypto';
-import {creditPage} from './public-page-copy.mjs';
+import {creditPage,withCardFrame} from './public-page-copy.mjs';
 import {buildSupportPages} from './build-support-pages.mjs';
 import {calendarNavigation,buildWhatsOn} from './build-whats-on.mjs';
 import fs from 'node:fs/promises';
@@ -24,6 +24,11 @@ await fs.rm(out,{recursive:true,force:true});
 // Keep the original artwork in the repository without publishing Trust branding.
 const legacyLogos=new Set(['CNWL_Logo.png','Lived_Experience_Logo.png']);
 await fs.cp(path.join(root,'public'),out,{recursive:true,filter:src=>!legacyLogos.has(path.basename(src))});
+// The corkboard also sends a response header restricting embedded content.
+await fs.writeFile(path.join(out,'_headers'),withCardFrame(await read('public/_headers')));
+for(const file of ['community/index.html','community/privacy/index.html']){
+ await fs.writeFile(path.join(out,file),creditPage(await read('public/'+file)));
+}
 await buildCommunityPdf({root,out});
 await fs.copyFile(path.join(root,'data/directory.json'),path.join(out,'assets/directory.json'));
 const pdfManifest=await buildDirectoryPdfs({root,out,directory});
