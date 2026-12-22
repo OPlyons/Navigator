@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "kind": "source_reviews",
+  "sourceDay": "2026-12-22",
+  "applied": [
+    {
+      "id": "kensington-chelsea-refettorio-felix",
+      "checkedOn": "2026-12-22",
+      "fields": [],
+      "beforeFingerprint": "316ac26af6a6a12447219a5e341dcb6779e50de7e3229179ea81db8803192c77",
+      "afterFingerprint": "316ac26af6a6a12447219a5e341dcb6779e50de7e3229179ea81db8803192c77"
+    },
+    {
+      "id": "kensington-chelsea-restart-react",
+      "checkedOn": "2026-12-22",
+      "fields": [],
+      "beforeFingerprint": "2825da3fbea7f7e5ee9eee09d2aa00bfa699b7f3e9a2b4af53d8e0a4eef835bf",
+      "afterFingerprint": "2825da3fbea7f7e5ee9eee09d2aa00bfa699b7f3e9a2b4af53d8e0a4eef835bf"
+    },
+    {
+      "id": "milton-keynes-community-fridges",
+      "checkedOn": "2026-12-22",
+      "fields": [],
+      "beforeFingerprint": "cb163b05b603f88265eef1059642331affba1aa30f41352f69a0f4c8bcdfc031",
+      "afterFingerprint": "cb163b05b603f88265eef1059642331affba1aa30f41352f69a0f4c8bcdfc031"
+    },
+    {
+      "id": "milton-keynes-food-bank",
+      "checkedOn": "2026-12-22",
+      "fields": [],
+      "beforeFingerprint": "82effe861ca1e8b41cfa898a3eb582c9767c3bf8000abcc8702d9692ddf754c7",
+      "afterFingerprint": "82effe861ca1e8b41cfa898a3eb582c9767c3bf8000abcc8702d9692ddf754c7"
+    },
+    {
+      "id": "richmond-upon-thames-discovered-d274dd1c200f",
+      "checkedOn": "2026-12-22",
+      "fields": [
+        "phone"
+      ],
+      "beforeFingerprint": "a187241596bb7a3d61d21cdc0fbc6bb5489c05d330344cc68826d34d3f5bd43d",
+      "afterFingerprint": "3cdd1a1e007405559896e4d7a08eac6b5a03a6e9910d421a84a102c10bb40ac7"
+    },
+    {
+      "id": "surrey-epsom-ewell-foodbank",
+      "checkedOn": "2026-12-22",
+      "fields": [],
+      "beforeFingerprint": "17cf05442ddc0fd326a405012ed4a7282cd145f17269e47c8445d80fd7ebbcd5",
+      "afterFingerprint": "17cf05442ddc0fd326a405012ed4a7282cd145f17269e47c8445d80fd7ebbcd5"
+    },
+    {
+      "id": "westminster-abbey-centre-pantry",
+      "checkedOn": "2026-12-22",
+      "fields": [],
+      "beforeFingerprint": "aa9dd463f128c82c64a067479ee020f66575b25d2ee070c34710cf94daf617a3",
+      "afterFingerprint": "aa9dd463f128c82c64a067479ee020f66575b25d2ee070c34710cf94daf617a3"
+    },
+    {
+      "id": "wider-foodbank-how-to",
+      "checkedOn": "2026-12-22",
+      "fields": [],
+      "beforeFingerprint": "baf7191f7bd20a76671137b27c5d1bc324a9750bd95adf0b21017d5ca88eb788",
+      "afterFingerprint": "baf7191f7bd20a76671137b27c5d1bc324a9750bd95adf0b21017d5ca88eb788"
+    }
+  ],
+  "skipped": []
+}
