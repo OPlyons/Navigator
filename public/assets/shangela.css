@@ -1,0 +1,49 @@
+/* The credit and the fundraiser can wrap independently on small screens. */
+:root a.shangela-link {
+  display:inline-flex; align-items:center; gap:.32rem; vertical-align:middle;
+  max-width:100%; min-height:44px; margin-inline-start:.5rem; padding:0;
+  color:inherit; font-weight:700; line-height:1.25; text-decoration:underline;
+  text-underline-offset:.18em; overflow-wrap:anywhere;
+}
+.shangela-link img, #shangela-card img { flex:none; width:36px; height:36px }
+:root:is(.no-pictures,.plain,.low-energy,.energy) :is(.shangela-link,#shangela-card) img { display:none }
+:root:is(.reduced-colours,.quiet) :is(.shangela-link,#shangela-card) img { filter:grayscale(1) }
+.navigator-foot .navigator-credit { max-width:none }
+@media (min-width:1150px) and (max-width:1320px) {
+  .navigator-foot { padding-inline:1rem; column-gap:.65rem }
+  .navigator-foot footer nav { column-gap:.65rem }
+}
+@media (min-width:1150px) and (max-height:795px) {
+  .navigator-foot a.shangela-link { min-height:32px }
+  .navigator-foot .shangela-link img { width:32px; height:32px }
+}
+@media (max-width:43rem) {
+  :root a.shangela-link { display:flex; width:fit-content; margin:.2rem 0 0 }
+}
+
+#shangela-card {
+  box-sizing:border-box; width:min(484px,100% - 1.25rem); max-width:none;
+  max-height:calc(100dvh - 1.5rem); margin:auto; padding:0; overscroll-behavior:contain;
+  color:#1d1e19; background:white; border:2px solid; border-radius:0;
+  box-shadow:4px 4px 0 currentColor; font:1rem/1.3 var(--body,DM,Arial,sans-serif);
+}
+#shangela-card::backdrop { background:rgb(29 30 25 / .58) }
+body:has(#shangela-card[open]) { overflow:hidden }
+#shangela-card .shangela-bar {
+  position:sticky; top:0; display:flex; gap:.65rem; align-items:center;
+  background:var(--pink,#f2b3c7); border-bottom:2px solid; padding:.65rem .85rem;
+}
+#shangela-card h2 { margin:0; color:inherit; font:800 1.1rem/1.25 var(--body,DM,Arial,sans-serif); letter-spacing:-.02em }
+#shangela-card a { color:inherit; font-size:.94rem; font-weight:650; text-underline-offset:.15em }
+#shangela-card button {
+  margin:0 0 0 auto; min-height:44px; padding:.4rem .65rem; cursor:pointer;
+  background:var(--white,#fffcf5); color:inherit; font:inherit; font-weight:700;
+  border:2px solid; border-radius:0; box-shadow:2px 2px 0 currentColor;
+}
+#shangela-card :focus-visible, a.shangela-link:focus-visible { outline:3px solid #174d98; outline-offset:3px }
+#shangela-card iframe { display:block; width:100%; height:min(570px,75vw + 232px); border:0 }
+@media (max-width:24rem) {
+  #shangela-card .shangela-bar { gap:.4rem; padding:.6rem }
+  #shangela-card img { display:none }
+}
+@media print { #shangela-card, :root a.shangela-link { display:none!important } }
