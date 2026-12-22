@@ -1,0 +1,270 @@
+{
+  "schemaVersion": 1,
+  "day": "2026-12-22",
+  "catalogueCount": 1067,
+  "results": [
+    {
+      "id": "surrey-crisis-line",
+      "status": "changes_found",
+      "summary": "Two readable Trust pages still conflict on the lower age boundary. The current consolidated crisis-support page explicitly says the free service is for people aged 6 and over, while the legacy service page says anyone can call. The round-the-clock Surrey and North East Hampshire route, direct-call/NHS route, accessibility routes and no-appointment wording remain present. The consequential eligibility wording stays queued for human resolution and the public source-check date must not advance.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.sabp.nhs.uk/our-services/mental-health/mental-health-crisis-support",
+          "ownerType": "nhs",
+          "retrieval": "page",
+          "note": "Readable current Trust page; it states the service is free, round the clock, covers Surrey and North East Hampshire, and is open from age 6."
+        },
+        {
+          "url": "https://www.sabp.nhs.uk/crisis-helpline",
+          "ownerType": "nhs",
+          "retrieval": "page",
+          "note": "Readable legacy Trust service page; it still says anyone can call without an appointment, creating a consequential eligibility conflict."
+        },
+        {
+          "url": "https://www.sabp.nhs.uk/news/support-mental-health-crisis-over-christmas-and-new-year-3",
+          "ownerType": "nhs",
+          "retrieval": "page",
+          "note": "Readable Trust seasonal page confirms the round-the-clock crisis route remains available through Christmas and New Year and separately describes adult and children/young-person support."
+        }
+      ],
+      "findings": [
+        {
+          "field": "who",
+          "currentValue": "People of all ages in Surrey or North East Hampshire who need urgent mental health support.",
+          "proposedValue": "People aged 6 and over in Surrey or North East Hampshire who need urgent mental health support.",
+          "reason": "The Trust's current mental-health crisis-support page explicitly says the free service is open to people aged 6 and over. The legacy crisis-line page still says anyone can call, so this consequential eligibility correction should remain in review until a person resolves the Trust's conflicting wording.",
+          "sourceUrl": "https://www.sabp.nhs.uk/our-services/mental-health/mental-health-crisis-support",
+          "evidence": "The current Trust page states that the service is open to people of all ages from 6 years onward in Surrey and North East Hampshire.",
+          "priority": "urgent"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "615d2f407f512b1878ed2426d8901ed11febd8d61702e0ada6738a20b518257b"
+    },
+    {
+      "id": "harrow-dawn-counselling",
+      "status": "changes_found",
+      "summary": "Official indexed DAWN pages confirm the multilingual, culturally appropriate counselling offer, women-only and gender-neutral sessions, relationship/family work and young-adult sessions. DAWN's indexed About page gives a different digit in the telephone number from its homepage and other current service pages. Because the provider pages could not be opened as readable primary content and the official pages conflict, the contact correction remains queued and the public source-check date must not advance.",
+      "checkedFields": [
+        "name",
+        "description",
+        "access",
+        "phone"
+      ],
+      "sources": [
+        {
+          "url": "https://www.dawncharitabletrust.org.uk/counselling-services/",
+          "ownerType": "provider",
+          "retrieval": "official_indexed",
+          "note": "Official indexed content confirms the counselling offer, languages, women-only and gender-neutral arrangements, relationship/family work and young-adult sessions; the live page was not readable through the research tool."
+        },
+        {
+          "url": "https://www.dawncharitabletrust.org.uk/about-us/",
+          "ownerType": "provider",
+          "retrieval": "official_indexed",
+          "note": "Official indexed About content shows a telephone number with a different middle digit; the live page was not readable through the research tool."
+        },
+        {
+          "url": "https://www.dawncharitabletrust.org.uk/",
+          "ownerType": "provider",
+          "retrieval": "official_indexed",
+          "note": "Official indexed homepage content shows the directory's existing telephone number, so the provider's own indexed pages conflict."
+        }
+      ],
+      "findings": [
+        {
+          "field": "phone",
+          "currentValue": "020 8427 6796",
+          "proposedValue": "020 8437 6796",
+          "reason": "DAWN’s current indexed About page shows a different digit in the telephone number. Readable primary confirmation is required before publication.",
+          "sourceUrl": "https://www.dawncharitabletrust.org.uk/about-us/",
+          "evidence": "The provider’s indexed contact section displays Tel: 020 8437 6796; the live page was not readable through the research tool.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "7b1fbfa87043c7d41b2f37f2cbd941c3a4ad054925e56392dc205dadb5270f6a"
+    },
+    {
+      "id": "camden-adult-social-care",
+      "status": "no_change_found",
+      "summary": "Camden Council's readable page confirms support for adults with care needs and unpaid carers, including everyday tasks and staying independent. It confirms self-referral or referral for someone else through the online form and the council telephone route for form difficulties, urgent support or immediate safety concerns. No change was found in the checked fields; assessment outcomes and individual charges were not inferred.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.camden.gov.uk/how-adult-social-care-can-support-you",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "Readable council page confirms the named service, supported groups, everyday-living focus, online request route and urgent/form-help telephone route."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "671079c1b151a57ed6180947837a0960b475a0d9ea211c5d6cf2cde58972e8ad"
+    },
+    {
+      "id": "galop",
+      "status": "no_change_found",
+      "summary": "Galop's readable homepage confirms the UK-wide LGBT+ abuse and violence offer, support for concerned friends, family and professionals, referral information and the listed telephone contact. The temporary weekday schedule and one-hour lunch closure remain current, with separate festive exceptions displayed. No change was found in the checked fields.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.galop.org.uk/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable provider homepage confirms the offer, audiences, referral route, contact, temporary weekday hours, lunch closure and festive exceptions."
+        },
+        {
+          "url": "https://www.galop.org.uk/contact-us",
+          "ownerType": "provider",
+          "retrieval": "official_indexed",
+          "note": "Official indexed contact content independently repeats the temporary weekday schedule and lunch closure."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "e4b3e52985c83ee6dc38e9966cae5f6a2405d65529e56445a8dff0cc7d83a213"
+    },
+    {
+      "id": "refuge",
+      "status": "no_change_found",
+      "summary": "Refuge's readable National Domestic Abuse Helpline page confirms free confidential round-the-clock support for women, safety planning and help to find refuge or other specialist services. It also confirms the separate weekday British Sign Language hours and the listed contact route. No change was found in the checked fields.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.nationaldahelpline.org.uk/how-we-can-support-you/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable Refuge helpline page confirms the offer, women-focused audience, free confidential 24-hour telephone access, BSL hours, safety planning and specialist-service support."
+        },
+        {
+          "url": "https://www.nationaldahelpline.org.uk/",
+          "ownerType": "provider",
+          "retrieval": "official_indexed",
+          "note": "Official indexed homepage content confirms the named national helpline and round-the-clock route."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "42b4c4b8f5e9fef7553fee40dbc86bc0eaea48c4b3767f8fecd2a6d5e85df7c9"
+    },
+    {
+      "id": "surrey-esdas",
+      "status": "no_change_found",
+      "summary": "ESDAS's readable contact page confirms free, confidential and independent support for people affected by domestic abuse who live or work in Reigate and Banstead, Tandridge or Mole Valley. It confirms practical safety, legal and housing support, the weekday telephone schedule, lunch closure with answerphone and the listed contact. No change was found in the checked fields.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.esdas.org.uk/contact-us",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable provider page confirms the named service, three-district coverage, free/confidential support, practical options, contact and hours."
+        },
+        {
+          "url": "https://www.esdas.org.uk/",
+          "ownerType": "provider",
+          "retrieval": "official_indexed",
+          "note": "Official indexed homepage content confirms the ESDAS service and its domestic-abuse support purpose."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "cacef1252439f71a6a39eacce832ff9ba774df5fcff01c4d2e80c6b9fcacd01e"
+    },
+    {
+      "id": "surrey-your-sanctuary",
+      "status": "no_change_found",
+      "summary": "Your Sanctuary's readable homepage and services page confirm confidential Surrey domestic-abuse support, the weekday helpline and online chat, women's community support in north-west Surrey, men's outreach across Surrey and the youth offer. The listed contact and area distinctions remain current. No change was found in the checked fields.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yoursanctuary.org.uk/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable provider homepage confirms the Surrey offer, helpline hours/contact, confidentiality and area distinctions for adult community services."
+        },
+        {
+          "url": "https://www.yoursanctuary.org.uk/ourservices",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable services page confirms women's and men's outreach coverage, youth support and online-chat availability."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "2229d1900d8ffea46fdfad5c547e4de3f1572c8438f2e22c6439e78d523806a8"
+    },
+    {
+      "id": "brent-housing",
+      "status": "no_change_found",
+      "summary": "Brent Council's readable housing-assistance page confirms help for people homeless today or threatened with homelessness, including situations such as eviction, sofa surfing and risk of violence or abuse. It confirms the daytime and out-of-hours telephone routes, the online housing-needs assessment and the My Account application route. No change was found in the checked fields; eligibility or accommodation outcomes were not inferred.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.brent.gov.uk/housing/housing-assistance/at-risk-of-homelessness-or-need-housing",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "Readable council page confirms the named housing route, homelessness circumstances, telephone and online access routes, hours and assessment-dependent support."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "97b96a029242fd2943eb1a2e372459e4e606b9ad44de7a3c88bec6140c2e11bf"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-12-21",
+  "updatedOn": "2026-12-22",
   "sourceSnapshot": {
     "url": "https://trello.com/b/qVjC7adv",
     "publisher": "Centre for ADHD & Autism Support (CAAS)",
@@ -10,7 +10,7 @@
     "publishedOutboundLinksReviewed": 375
   },
   "board": {
-    "lastComparedOn": "2026-12-21",
+    "lastComparedOn": "2026-12-22",
     "status": "active_cards_compared",
     "activePublishedCardIds": [
       "0IRkC4Om",
@@ -342,7 +342,7 @@
       }
     ],
     "archivedCards": [],
-    "evidence": "On 21 December, the public board still had 337 active cards on 30 open lists, matching 310 active published IDs and 27 known navigation cards. No new resource cards appeared. The board’s last activity remains the 14 December deletion of card 8XkMEmWG; the published collection already labels that study as absent from the public board and leaves recruitment unconfirmed.",
+    "evidence": "On 22 December, the public board still had 337 active cards on 30 open lists, matching 310 active published IDs and 27 known navigation cards. The board activity timestamp remains 14 December and no new resource cards appeared. Card 8XkMEmWG remains absent after its recorded deletion; the published collection continues to label the study as absent from the public board and recruitment as unconfirmed.",
     "boardLastActivity": "2026-12-14T10:19:30.395Z",
     "activeCardCount": 337,
     "ignoredNavigationCardIds": [
@@ -534,6 +534,17 @@
         "missingPublishedCards": [
           "8XkMEmWG"
         ]
+      },
+      {
+        "day": "2026-12-22",
+        "activeCards": 337,
+        "publishedCards": 311,
+        "unseenCards": 27,
+        "ignoredNavigationCards": 27,
+        "newResourceCards": [],
+        "missingPublishedCards": [
+          "8XkMEmWG"
+        ]
       }
     ],
     "missingCards": [
@@ -542,9 +553,9 @@
         "title": "Research on cognition in older autistic adults",
         "topic": "research",
         "sourceCardUrl": "https://trello.com/c/8XkMEmWG",
-        "checkedOn": "2026-12-21",
+        "checkedOn": "2026-12-22",
         "status": "deleted_from_public_board",
-        "evidence": "The 21 December public board JSON still confirms a deleteCard action for this card dated 14 December 2026. The card remains absent from the active-card set. This confirms deletion from the board, not whether the research was archived or recruiting; recruitment remains unconfirmed."
+        "evidence": "The 22 December public board JSON still shows the 14 December 2026 deleteCard action and the card remains absent from the active-card set. This confirms deletion from the board, not whether the research was archived or recruiting; recruitment remains unconfirmed."
       }
     ]
   },
@@ -6330,13 +6341,23 @@
       "sourceUrls": [
         "https://www.sensorysmarts.com/sensory-checklist.pdf"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-22",
+      "nextEligibleCheck": "2027-01-12",
+      "dueOn": "2027-01-19",
+      "lastAttempt": "2026-12-22",
+      "lastOutcome": "source_confirmed",
+      "evidence": "The displayed Sensory Smarts PDF was readable and remains a three-page Sensory Checklist covering touch, body position, movement, hearing, vision, taste and smell, and internal physical awareness. The document says it is for personal use. This confirms the named resource and current direct destination, not a diagnosis or clinical assessment.",
+      "attempts": [
+        {
+          "day": "2026-12-22",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://www.sensorysmarts.com/sensory-checklist.pdf"
+          ],
+          "evidence": "The displayed Sensory Smarts PDF was readable and remains a three-page Sensory Checklist covering touch, body position, movement, hearing, vision, taste and smell, and internal physical awareness. The document says it is for personal use. This confirms the named resource and current direct destination, not a diagnosis or clinical assessment.",
+          "kind": "routine_review"
+        }
+      ]
     },
     "TGkhH6xk": {
       "title": "The Loudest Girl in the World",
@@ -6471,13 +6492,24 @@
         "https://grants-search.turn2us.org.uk/",
         "https://www.disability-grants.org/disability-discounts-national.html"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-22",
+      "nextEligibleCheck": "2027-01-12",
+      "dueOn": "2027-01-19",
+      "lastAttempt": "2026-12-22",
+      "lastOutcome": "source_confirmed",
+      "evidence": "Both displayed destinations were checked. The Disability Grants national discounts page was readable and remains a self-help index of disability-related discounts and concessions. The Turn2us tool required JavaScript, but current official indexed content confirms that it matches answers to possible grants without guaranteeing an award. This is a limited route check; individual eligibility and the accuracy of every third-party discount listing were not verified.",
+      "attempts": [
+        {
+          "day": "2026-12-22",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://grants-search.turn2us.org.uk/",
+            "https://www.disability-grants.org/disability-discounts-national.html"
+          ],
+          "evidence": "Both displayed destinations were checked. The Disability Grants national discounts page was readable and remains a self-help index of disability-related discounts and concessions. The Turn2us tool required JavaScript, but current official indexed content confirms that it matches answers to possible grants without guaranteeing an award. This is a limited route check; individual eligibility and the accuracy of every third-party discount listing were not verified.",
+          "kind": "routine_review"
+        }
+      ]
     },
     "Tjy2tIyo": {
       "title": "UK Adult ADHD Collective: London and online",
@@ -6599,13 +6631,23 @@
       "sourceUrls": [
         "https://www.westminster.gov.uk/health-and-social-care/find-mental-health-support-and-resources-our-wellbeing-hub/one-you-westminster-and-kensington-chelsea"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-22",
+      "nextEligibleCheck": "2027-01-12",
+      "dueOn": "2027-01-19",
+      "lastAttempt": "2026-12-22",
+      "lastOutcome": "source_confirmed",
+      "evidence": "The displayed Westminster Council page was readable and still describes One You Westminster and Kensington & Chelsea as a free 12-week healthy-lifestyle offer for residents of both boroughs. It confirms self-referral as well as GP or professional referral and weekday availability. This confirms the named offer and council route, not an individual place.",
+      "attempts": [
+        {
+          "day": "2026-12-22",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://www.westminster.gov.uk/health-and-social-care/find-mental-health-support-and-resources-our-wellbeing-hub/one-you-westminster-and-kensington-chelsea"
+          ],
+          "evidence": "The displayed Westminster Council page was readable and still describes One You Westminster and Kensington & Chelsea as a free 12-week healthy-lifestyle offer for residents of both boroughs. It confirms self-referral as well as GP or professional referral and weekday availability. This confirms the named offer and council route, not an individual place.",
+          "kind": "routine_review"
+        }
+      ]
     },
     "UfbUt9t3": {
       "title": "Private autism and ADHD assessments",
@@ -10605,15 +10647,15 @@
     }
   },
   "summary": {
-    "asOf": "2026-12-21",
+    "asOf": "2026-12-22",
     "total": 293,
     "sourceChecksOverdue": 0,
-    "eligibleRemaining": 30,
+    "eligibleRemaining": 27,
     "firstDueOn": "2026-12-22",
-    "remainingDueByFirstDeadline": 37,
-    "remainingCapacityByFirstDeadline": 33,
+    "remainingDueByFirstDeadline": 34,
+    "remainingCapacityByFirstDeadline": 30,
     "minimumShortfallByFirstDeadline": 4,
     "capacitySufficient": false,
-    "note": "A supplementary review on 18 December matched 160 named resources to their linked content. It is separate from the 111 routine attempts since 15 December. 37 remain due by 22 December, including 8 unresolved retries. The remaining scheduled capacity is 33, leaving a minimum shortfall of 4. The named EACH employment offer remains unconfirmed."
+    "note": "A supplementary review on 18 December matched 160 named resources to their linked content. It is separate from the 114 routine attempts since 15 December. 34 remain due by 22 December, including 8 unresolved retries. The remaining scheduled capacity is 30, leaving a minimum shortfall of 4. The named EACH employment offer remains unconfirmed."
   }
 }

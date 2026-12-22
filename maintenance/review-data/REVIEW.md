@@ -1,8 +1,8 @@
 # Directory review queue
 
-Updated: 2026-12-21. 1067 of 1067 listings attempted in the last 28 days.
+Updated: 2026-12-22. 1067 of 1067 listings attempted in the last 28 days.
 1063 listings had provider or official source content read in that period.
-Last recorded run: 2026-12-21.
+Last recorded run: 2026-12-22.
 4 listings are overdue for a source check. Routine capacity: 1344 per 28 days.
 
 Automated source checks do not confirm availability. Evidence-backed factual updates and actual source-check dates are published through the normal quality checks; ambiguous findings stay here.
@@ -16,7 +16,7 @@ Field: **who** · **Priority review**
 - Why: The Trust's current mental-health crisis-support page explicitly says the free service is open to people aged 6 and over. The legacy crisis-line page still says anyone can call, so this consequential eligibility correction should remain in review until a person resolves the Trust's conflicting wording.
 - Evidence summary: The current Trust page states that the service is open to people of all ages from 6 years onward in Surrey and North East Hampshire.
 - Source: <https://www.sabp.nhs.uk/our-services/mental-health/mental-health-crisis-support>
-- First found: 2026-12-21; last seen: 2026-12-21.
+- First found: 2026-12-21; last seen: 2026-12-22.
 
 ### DAWN Charitable Trust — multilingual counselling — harrow
 Field: **phone**
@@ -25,7 +25,7 @@ Field: **phone**
 - Why: DAWN’s current indexed About page shows a different digit in the telephone number. Readable primary confirmation is required before publication.
 - Evidence summary: The provider’s indexed contact section displays Tel: 020 8437 6796; the live page was not readable through the research tool.
 - Source: <https://www.dawncharitabletrust.org.uk/about-us/>
-- First found: 2026-12-21; last seen: 2026-12-21.
+- First found: 2026-12-21; last seen: 2026-12-22.
 
 
 ## Could not verify

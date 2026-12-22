@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-12-21",
+  "updatedOn": "2026-12-22",
   "entries": {
     "acas": {
       "name": "Acas employment advice",
@@ -833,20 +833,20 @@
     "brent-housing": {
       "name": "Brent housing and homelessness help",
       "area": "brent",
-      "fingerprint": "3701a1b03764b641e280c16ffdb919c7a3636e8dc265b5da58548dcb30846ce7",
-      "lastAttempt": "2026-12-14",
-      "lastRegularAttempt": "2026-12-14",
-      "lastSourceRead": "2026-12-14",
-      "lastOutcome": "changes_found",
-      "lastSummary": "Brent Council confirms the daytime and out-of-hours phone routes for people who are homeless today. It also explains the online assessment for people at risk and how to start a housing assistance application.",
+      "fingerprint": "97b96a029242fd2943eb1a2e372459e4e606b9ad44de7a3c88bec6140c2e11bf",
+      "lastAttempt": "2026-12-22",
+      "lastRegularAttempt": "2026-12-22",
+      "lastSourceRead": "2026-12-22",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "Brent Council's readable housing-assistance page confirms help for people homeless today or threatened with homelessness, including situations such as eviction, sofa surfing and risk of violence or abuse. It confirms the daytime and out-of-hours telephone routes, the online housing-needs assessment and the My Account application route. No change was found in the checked fields; eligibility or accommodation outcomes were not inferred.",
       "checkedFields": [
         "name",
         "description",
         "who",
         "access",
         "check",
-        "url",
-        "phone"
+        "phone",
+        "url"
       ],
       "consecutiveFailures": 0,
       "retryCount": 0,
@@ -1126,11 +1126,11 @@
       "name": "Camden Adult Social Care",
       "area": "camden",
       "fingerprint": "671079c1b151a57ed6180947837a0960b475a0d9ea211c5d6cf2cde58972e8ad",
-      "lastAttempt": "2026-12-01",
-      "lastRegularAttempt": "2026-12-01",
-      "lastSourceRead": "2026-12-01",
+      "lastAttempt": "2026-12-22",
+      "lastRegularAttempt": "2026-12-22",
+      "lastSourceRead": "2026-12-22",
       "lastOutcome": "no_change_found",
-      "lastSummary": "Camden Council's readable adult social care page confirms support with everyday life, independence and unpaid caring. It links an online request for oneself or someone else, and confirms the published phone route for form difficulties or urgent safety concerns. Charges, assessment outcomes, response times and current capacity were not established. The older Camden Care Choices source URL could not be fetched.",
+      "lastSummary": "Camden Council's readable page confirms support for adults with care needs and unpaid carers, including everyday tasks and staying independent. It confirms self-referral or referral for someone else through the online form and the council telephone route for form difficulties, urgent support or immediate safety concerns. No change was found in the checked fields; assessment outcomes and individual charges were not inferred.",
       "checkedFields": [
         "name",
         "description",
@@ -2199,19 +2199,18 @@
       "name": "Surrey and North East Hampshire mental health crisis line",
       "area": "surrey",
       "fingerprint": "615d2f407f512b1878ed2426d8901ed11febd8d61702e0ada6738a20b518257b",
-      "lastAttempt": "2026-12-21",
-      "lastRegularAttempt": "2026-12-21",
-      "lastSourceRead": "2026-12-21",
+      "lastAttempt": "2026-12-22",
+      "lastRegularAttempt": "2026-12-22",
+      "lastSourceRead": "2026-12-22",
       "lastOutcome": "changes_found",
-      "lastSummary": "Current and legacy Trust pages agree that the crisis line is free, continuous and covers Surrey and North East Hampshire, but they conflict on age wording: the current crisis-support page says age 6 and over while the legacy service page says anyone can call. The consequential eligibility wording needs a person to resolve before publication. No crisis contact number was reproduced or proposed.",
+      "lastSummary": "Two readable Trust pages still conflict on the lower age boundary. The current consolidated crisis-support page explicitly says the free service is for people aged 6 and over, while the legacy service page says anyone can call. The round-the-clock Surrey and North East Hampshire route, direct-call/NHS route, accessibility routes and no-appointment wording remain present. The consequential eligibility wording stays queued for human resolution and the public source-check date must not advance.",
       "checkedFields": [
         "name",
         "description",
         "who",
         "access",
         "check",
-        "url",
-        "coverage"
+        "url"
       ],
       "consecutiveFailures": 0,
       "retryCount": 0,
@@ -2264,12 +2263,12 @@
     "galop": {
       "name": "Galop LGBT+ abuse support",
       "area": "wider-support",
-      "fingerprint": "d7e2b13ce2860fd3132bcf12e38cbdf7a3972025b7acefa8616285de4f781db3",
-      "lastAttempt": "2026-12-14",
-      "lastRegularAttempt": "2026-12-14",
-      "lastSourceRead": "2026-12-14",
-      "lastOutcome": "changes_found",
-      "lastSummary": "Galop’s homepage advertises the same reduced weekday hours as its main helpline page. It identifies the UK offer and says concerned friends, family and professionals can also call. The current temporary schedule lists weekdays 9:15am–4:30pm, with a 1–2pm break and weekends closed. The same page lists December and New Year exceptions and retains an older sentence about evening last calls. The phone matches.",
+      "fingerprint": "e4b3e52985c83ee6dc38e9966cae5f6a2405d65529e56445a8dff0cc7d83a213",
+      "lastAttempt": "2026-12-22",
+      "lastRegularAttempt": "2026-12-22",
+      "lastSourceRead": "2026-12-22",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "Galop's readable homepage confirms the UK-wide LGBT+ abuse and violence offer, support for concerned friends, family and professionals, referral information and the listed telephone contact. The temporary weekday schedule and one-hour lunch closure remain current, with separate festive exceptions displayed. No change was found in the checked fields.",
       "checkedFields": [
         "name",
         "description",
@@ -2414,12 +2413,12 @@
     "refuge": {
       "name": "National Domestic Abuse Helpline",
       "area": "wider-support",
-      "fingerprint": "ba96b507e060bd0fa79cb82329d55026a77fa7b0fd27e6190b48232de1d9e3ec",
-      "lastAttempt": "2026-12-14",
-      "lastRegularAttempt": "2026-12-14",
-      "lastSourceRead": "2026-12-14",
-      "lastOutcome": "changes_found",
-      "lastSummary": "Refuge confirms free, confidential 24-hour telephone support, safety planning and help for people concerned about someone else. British Sign Language support has separate weekday hours.",
+      "fingerprint": "42b4c4b8f5e9fef7553fee40dbc86bc0eaea48c4b3767f8fecd2a6d5e85df7c9",
+      "lastAttempt": "2026-12-22",
+      "lastRegularAttempt": "2026-12-22",
+      "lastSourceRead": "2026-12-22",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "Refuge's readable National Domestic Abuse Helpline page confirms free confidential round-the-clock support for women, safety planning and help to find refuge or other specialist services. It also confirms the separate weekday British Sign Language hours and the listed contact route. No change was found in the checked fields.",
       "checkedFields": [
         "name",
         "description",
@@ -2436,12 +2435,12 @@
     "surrey-esdas": {
       "name": "East Surrey Domestic Abuse Services",
       "area": "surrey",
-      "fingerprint": "4a2aa901408d59f6675fcae09ac9de48b3e20ed705f51047b193bd3816055d85",
-      "lastAttempt": "2026-12-14",
-      "lastRegularAttempt": "2026-12-14",
-      "lastSourceRead": "2026-12-14",
-      "lastOutcome": "changes_found",
-      "lastSummary": "ESDAS confirms free, confidential domestic abuse support for people living or working in the three listed districts. Its contact page gives weekday telephone hours and a lunchtime break.",
+      "fingerprint": "cacef1252439f71a6a39eacce832ff9ba774df5fcff01c4d2e80c6b9fcacd01e",
+      "lastAttempt": "2026-12-22",
+      "lastRegularAttempt": "2026-12-22",
+      "lastSourceRead": "2026-12-22",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "ESDAS's readable contact page confirms free, confidential and independent support for people affected by domestic abuse who live or work in Reigate and Banstead, Tandridge or Mole Valley. It confirms practical safety, legal and housing support, the weekday telephone schedule, lunch closure with answerphone and the listed contact. No change was found in the checked fields.",
       "checkedFields": [
         "name",
         "description",
@@ -2458,12 +2457,12 @@
     "surrey-your-sanctuary": {
       "name": "Your Sanctuary",
       "area": "surrey",
-      "fingerprint": "02877d994004439a8208e6f13f4d7b31551f60734fab644127289d426789dccd",
-      "lastAttempt": "2026-12-14",
-      "lastRegularAttempt": "2026-12-14",
-      "lastSourceRead": "2026-12-14",
-      "lastOutcome": "changes_found",
-      "lastSummary": "Your Sanctuary confirms the Surrey helpline number, weekday hours, online chat and services for adults and young people. The provider sets different area criteria for its two adult outreach services.",
+      "fingerprint": "2229d1900d8ffea46fdfad5c547e4de3f1572c8438f2e22c6439e78d523806a8",
+      "lastAttempt": "2026-12-22",
+      "lastRegularAttempt": "2026-12-22",
+      "lastSourceRead": "2026-12-22",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "Your Sanctuary's readable homepage and services page confirm confidential Surrey domestic-abuse support, the weekday helpline and online chat, women's community support in north-west Surrey, men's outreach across Surrey and the youth offer. The listed contact and area distinctions remain current. No change was found in the checked fields.",
       "checkedFields": [
         "name",
         "description",
@@ -7627,19 +7626,16 @@
       "name": "DAWN Charitable Trust — multilingual counselling",
       "area": "harrow",
       "fingerprint": "7b1fbfa87043c7d41b2f37f2cbd941c3a4ad054925e56392dc205dadb5270f6a",
-      "lastAttempt": "2026-12-21",
-      "lastRegularAttempt": "2026-12-21",
-      "lastSourceRead": "2026-12-21",
+      "lastAttempt": "2026-12-22",
+      "lastRegularAttempt": "2026-12-22",
+      "lastSourceRead": "2026-12-22",
       "lastOutcome": "changes_found",
-      "lastSummary": "DAWN’s current indexed primary pages still support the multilingual, culturally appropriate counselling offer, including women-only and gender-neutral times, but its About page shows a different telephone digit from the directory. Because the provider pages could not be reopened as readable pages, the phone correction remains queued rather than published.",
+      "lastSummary": "Official indexed DAWN pages confirm the multilingual, culturally appropriate counselling offer, women-only and gender-neutral sessions, relationship/family work and young-adult sessions. DAWN's indexed About page gives a different digit in the telephone number from its homepage and other current service pages. Because the provider pages could not be opened as readable primary content and the official pages conflict, the contact correction remains queued and the public source-check date must not advance.",
       "checkedFields": [
         "name",
         "description",
-        "who",
         "access",
-        "phone",
-        "url",
-        "coverage"
+        "phone"
       ],
       "consecutiveFailures": 0,
       "retryCount": 0,
@@ -8945,6 +8941,19 @@
       "retry": [
         "milton-keynes-linford-wood-parkrun"
       ]
+    },
+    "2026-12-22": {
+      "regular": [
+        "surrey-crisis-line",
+        "harrow-dawn-counselling",
+        "camden-adult-social-care",
+        "galop",
+        "refuge",
+        "surrey-esdas",
+        "surrey-your-sanctuary",
+        "brent-housing"
+      ],
+      "retry": []
     }
   },
   "queue": [
@@ -14567,8 +14576,8 @@
       "key": "44a09fc099ef30b186946d4e1d6ad050216566d94eb48ba4bbb5dae520612a93",
       "status": "open",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "occurrences": 1
+      "lastSeen": "2026-12-22",
+      "occurrences": 2
     },
     {
       "kind": "change",
@@ -14984,8 +14993,8 @@
       "key": "7d1854b00ccce068a2839502a85f04f90044954923f619e176dd8edb5d6e3832",
       "status": "open",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "occurrences": 1
+      "lastSeen": "2026-12-22",
+      "occurrences": 2
     }
   ]
 }
