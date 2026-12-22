@@ -1,3 +1,7 @@
+import {createHash} from 'node:crypto';
+import {readFile,writeFile} from 'node:fs/promises';
+import path from 'node:path';
+
 // Shared attribution for the website and downloadable directories.
 export const projectAuthor = 'Oscar Patton-Lyons';
 export const projectCredit = 'Independently developed and funded by ' + projectAuthor;
@@ -8,6 +12,13 @@ const card = fundraiser + '/widget/large';
 const widget = card + '?attribution_id=sl%3A83ab83d4-df9f-4634-9f0d-1b692d12e525';
 const link = `href="${fundraiser}" target="_blank" rel="noopener noreferrer"`;
 const portrait = '<img src="/assets/shangela.webp" width="36" height="36" alt="">';
+// Match the navigation assets' cache versioning, including on standalone guides.
+const cardScript = await readFile(new URL('../public/assets/shangela.js', import.meta.url));
+const cardScriptName = 'shangela-' + createHash('sha256').update(cardScript).digest('hex').slice(0,16) + '.js';
+export function writeCardScript(out) {
+  return writeFile(path.join(out, 'assets', cardScriptName), cardScript);
+}
+
 const footerLink = `<a class="shangela-link" ${link}>${portrait}Shangela’s GoFundMe</a>`;
 const dialog = `<dialog id="shangela-card" aria-labelledby="shangela-title" data-widget="${widget}">
   <div class="shangela-bar">
@@ -29,9 +40,9 @@ export function creditPage(html) {
   if (!html.includes('<!-- project credit -->')) throw Error('Missing Navigator credit');
   return html.replace(/<meta\b[^>]*Content-Security-Policy[^>]*>/gi, withCardFrame)
     .replace('<head>', '<head><meta name="author" content="' + projectAuthor + '">')
-    .replace('</head>', '<link rel="stylesheet" href="/assets/shangela.css"><script defer src="/assets/shangela.js"></script></head>')
+    .replace('</head>', '<link rel="stylesheet" href="/assets/shangela.css"></head>')
     .replace('<!-- project credit -->', projectCredit + ' ' + footerLink)
-    .replace('</body>', dialog + '</body>');
+    .replace('</body>', dialog + `<script src="/assets/${cardScriptName}"></script></body>`);
 }
 
 // Update the shared public pages before the guide and directory markup is emitted.
