@@ -108,3 +108,86 @@
 @media print{
  #support :is(.local-save,.local-copy){display:none}
 }
+
+/* Shangela’s optional fundraiser on Find support. */
+#thanks{
+ --rose:#ea5270;position:relative;isolation:isolate;display:grid;
+ grid-template-columns:auto minmax(0,1fr) max-content;align-items:center;
+ gap:clamp(.8rem,1.55vw,1.75rem);padding:.25rem 3.45rem .25rem .85rem;
+ margin:0 0 1.45rem;border:var(--stroke);box-shadow:var(--shadow);
+ background:color-mix(in srgb,var(--pink) 72%,var(--white));color:var(--ink);
+}
+#thanks .pup {position:relative;width:clamp(7rem,10vw,10rem);aspect-ratio:154/112;display:grid;place-items:center}
+#thanks .pup>svg {position:absolute;inset:0;width:100%;height:100%}
+#thanks .pup img {z-index:1;width:66%;height:auto;transform:rotate(-7deg)}
+#thanks .thanks-copy{padding:.78rem 0 .82rem}
+#thanks h2{
+ font:400 clamp(1.44rem,2.02vw,2.1rem)/1.15 var(--display);
+ letter-spacing:-.059em;color:inherit;margin:0 0 .44rem;max-width:none;
+}
+#thanks h2 span{display:inline-block;position:relative;white-space:nowrap}
+#thanks h2 span svg{position:absolute;color:var(--rose);bottom:-.12em;left:-2%;width:104%;height:.29em;z-index:-1}
+#thanks p{font:500 1.025rem/1.36 var(--body);color:inherit;letter-spacing:-.008em;margin:0;max-width:66ch;text-wrap:pretty}
+#thanks p strong{font-weight:850}
+#thanks .give{
+ display:flex;align-items:center;justify-content:center;gap:.62rem;
+ border:2px solid var(--ink);background:var(--ink);color:var(--white);
+ box-shadow:3px 3px var(--white),4px 4px var(--ink);
+ font:790 1.025rem/1.22 var(--body);letter-spacing:-.015em;
+ min-height:3.25rem;padding:.73rem 1.15rem;text-decoration:none;text-align:center;
+}
+#thanks .give::after{content:"";position:absolute;inset:0;z-index:1}
+#thanks .give svg{flex:none;transform:rotate(-9deg)}
+#thanks .give:focus-visible,#thanks button:focus-visible{outline:3px solid #114794;outline-offset:4px}
+#thanks .give:hover,#thanks .give:focus-visible{background:#37382f;text-decoration:underline;text-underline-offset:.22rem}
+#thanks .give:active{box-shadow:1px 1px var(--white)}
+#thanks #hide-thanks{
+ display:grid;place-items:center;position:absolute;z-index:2;top:0;right:0;
+ width:44px;min-width:44px;height:44px;min-height:44px;
+ padding:0;margin:0;background:transparent;border:0;box-shadow:none;border-radius:0;
+}
+#thanks #hide-thanks:hover{background:var(--white)}
+:root.no-pictures #thanks .pup,:root.no-pictures #thanks .give svg,:root.no-pictures #thanks h2 svg{display:none}
+:root.no-pictures #thanks {grid-template-columns:minmax(0,1fr) max-content;padding-left:1.25rem}
+:root.reduced-colours #thanks{--rose:#888}
+:root.reduced-colours #thanks .pup{filter:grayscale(1)}
+:root.low-energy #thanks,:root.low-energy #show-thanks,body:not(:has(#support.active)) #show-thanks{display:none}
+@media(min-width:72rem) and (max-height:800px){
+ #thanks{margin-bottom:1rem;padding-block:0}
+ #thanks .pup{width:7.9rem}
+ #thanks .thanks-copy{padding:.58rem 0 .64rem}
+ #thanks h2{font-size:1.45rem;margin-bottom:.38rem}
+ #thanks p{font-size:1rem;line-height:1.31;max-width:75ch}
+}
+@media(max-width:62rem){
+ #thanks{gap:.8rem;padding-left:.55rem;padding-right:2.75rem}
+ #thanks .pup{width:6rem}
+ #thanks p{font-size:1rem}
+ #thanks .give{font-size:1rem;padding:.65rem .8rem;gap:.45rem}
+}
+@media(max-width:49rem){
+ #thanks,:root.no-pictures #thanks{grid-template-columns:auto minmax(0,1fr);gap:.68rem .9rem;padding:1rem 1.05rem 1.05rem;margin-bottom:1.35rem}
+ #thanks .pup{grid-area:1/1/3/2;width:7rem}
+ #thanks .thanks-copy{grid-area:1/2;padding:0 1.3rem 0 0}
+ #thanks .give{grid-area:2/2;justify-self:start;min-height:2.85rem}
+ :root.no-pictures #thanks .thanks-copy,:root.no-pictures #thanks .give{grid-column:1/-1}
+}
+@media(max-width:36rem){
+ #thanks,:root.no-pictures #thanks{grid-template-columns:4.1rem minmax(0,1fr);gap:.55rem .5rem;padding:.78rem .95rem 1.05rem}
+ #thanks .pup{grid-area:1/1;width:4.9rem;margin-inline-start:-.48rem}
+ #thanks .thanks-copy{display:contents}
+ #thanks h2{grid-area:1/2;margin:0;padding-right:1rem;line-height:1.09;font-size:clamp(1.25rem,5.6vw,1.6rem);text-wrap:balance}
+ #thanks p{grid-area:2/1/3/-1;line-height:1.36}
+ #thanks .give{grid-area:3/1/4/-1;justify-self:stretch;margin-top:.2rem;min-height:2.8rem;padding:.55rem .6rem}
+ #thanks .give svg{width:21px;height:21px}
+ :root.no-pictures #thanks h2{grid-column:1/-1;padding-right:1.5rem}
+}
+@media(max-width:21rem){
+ #thanks,:root.no-pictures #thanks{padding-inline:.7rem;grid-template-columns:3.4rem minmax(0,1fr)}
+ #thanks .pup{width:4.2rem}
+ #thanks h2{padding-right:1.25rem;font-size:1.2rem}
+}
+@media print { #thanks,#show-thanks{display:none!important} }
+@media(min-width:73rem){
+ #thanks p .second-thought{display:block}
+}

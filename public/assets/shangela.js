@@ -1,10 +1,37 @@
 (() => {
-  const link = document.querySelector('.shangela-link');
-  const dialog = document.getElementById('shangela-card');
-  if (!link || !dialog?.showModal) return;
+  const tile = document.getElementById('thanks');
+  if (tile) {
+    const hide = tile.querySelector('#hide-thanks');
+    const restore = document.createElement('button');
+    restore.type = 'button';
+    restore.id = 'show-thanks';
+    restore.textContent = 'Show Shangela’s tile';
+    document.querySelector('.page-bottom').append(restore);
+    const key = 'navigator-shangela-dismissed';
+    function setDismissed(value) {
+      tile.hidden = value;
+      restore.hidden = !value;
+    }
+    setDismissed(false);
+    try { setDismissed(sessionStorage.getItem(key) === 'yes'); } catch {}
+    hide.hidden = false;
+    hide.addEventListener('click', () => {
+      setDismissed(true);
+      try { sessionStorage.setItem(key, 'yes'); } catch {}
+      document.getElementById('support-heading').focus({preventScroll:true});
+    });
+    restore.addEventListener('click', () => {
+      setDismissed(false);
+      try { sessionStorage.removeItem(key); } catch {}
+      window.scrollTo(0, 0);
+      tile.querySelector('.give').focus({preventScroll:true});
+    });
+  }
 
-  link.setAttribute('aria-haspopup', 'dialog');
-  link.addEventListener('click', event => {
+  const dialog = document.getElementById('shangela-card');
+  if (!dialog?.showModal) return;
+
+  function openCard(event) {
     // Keep normal link behaviour for new tabs and browsers without dialogs.
     if (event.defaultPrevented || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || event.button) return;
     dialog.showModal();
@@ -19,7 +46,11 @@
     frame.src = dialog.dataset.widget;
     dialog.append(frame);
     dialog.addEventListener('close', () => frame.remove(), {once: true});
-  });
+  }
+  for (const link of document.querySelectorAll('.shangela-link, #thanks .give')) {
+    link.setAttribute('aria-haspopup', 'dialog');
+    link.addEventListener('click', openCard);
+  }
 
   dialog.querySelector('button').addEventListener('click', () => dialog.close());
   dialog.addEventListener('click', event => {
