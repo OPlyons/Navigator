@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "day": "2026-12-22",
-  "catalogueCount": 1067,
+  "catalogueCount": 1071,
   "results": [
     {
       "id": "surrey-crisis-line",
@@ -945,6 +945,274 @@
       "findings": [],
       "kind": "regular",
       "fingerprint": "2e6e2124202b8a200efe2840bd01430e6cafccffb7c4526c4d8341b3533d30d7"
+    },
+    {
+      "id": "brent-sufra-food",
+      "status": "no_change_found",
+      "summary": "Sufra's readable food-parcel and food-aid pages confirm emergency food and toiletries by referral, the Brent Hubs phone and in-person routes, help at a Food Bank session for people who cannot call or are unsure, and a further Brent Hubs assessment after six parcels. The provider's footer confirms the listed organisation telephone number. No change was found in the checked fields; parcel contents, delivery timing and current availability were not inferred.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.sufra-nwlondon.org.uk/get-help/get-a-food-parcel/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable provider page confirms referral routes, six-parcel assessment, callback option and the listed organisation telephone number."
+        },
+        {
+          "url": "https://www.sufra-nwlondon.org.uk/our-services/food-aid/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable provider page confirms emergency food and toiletries and the six-parcel policy."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "6ed4e562bafdb3f9b91f82c93da7d956edd8b3fd40924623c3615da7e3a2806a"
+    },
+    {
+      "id": "brent-sufra-kitchen",
+      "status": "no_change_found",
+      "summary": "Sufra's readable Community Kitchen page confirms free hot meals, no booking, the New Horizons Monday-to-Wednesday evening service, Ark Elvin's term-time Wednesday service and Laurence's Larder on Thursday lunchtime. The provider's footer confirms the listed organisation telephone number. No change was found in the checked fields; individual festive sessions were not inferred from the regular timetable.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.sufra-nwlondon.org.uk/our-services/community-kitchen/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable provider page confirms the free no-booking offer, venues, regular times, term-time limitation and organisation telephone number."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "8293328e65058861c46da932a34c6a9bfa95f16b0dfe248caf9209ee9f535464"
+    },
+    {
+      "id": "hammersmith-fulham-discovered-82ad1b34fa3f",
+      "status": "changes_found",
+      "summary": "Hammersmith and Fulham Foodbank's readable pages confirm the emergency food-parcel offer, local referral and voucher route, borough-resident collection coverage, collection by another person and exceptional delivery for health-related access barriers. The current locations page also gives a foodbank telephone number that is missing from the listing. Add that supported contact; no availability or delivery entitlement was inferred.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "coverage",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://hammersmithfulham.foodbank.org.uk/get-help/how-to-get-help/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable provider page confirms the referral route, voucher decision and collection process."
+        },
+        {
+          "url": "https://hammersmithfulham.foodbank.org.uk/locations/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable provider page confirms borough-resident collection coverage, exceptional delivery and the foodbank telephone number."
+        },
+        {
+          "url": "https://hammersmithfulham.foodbank.org.uk/get-help/faq/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable provider FAQ confirms collection by another person and the health-related exceptional-delivery route."
+        }
+      ],
+      "findings": [
+        {
+          "field": "phone",
+          "currentValue": "",
+          "proposedValue": "020 7731 3693",
+          "reason": "The provider’s current locations page publishes this number for foodbank enquiries and exceptional delivery enquiries.",
+          "sourceUrl": "https://hammersmithfulham.foodbank.org.uk/locations/",
+          "evidence": "The readable provider locations page says to ring 020 7731 3693 for the foodbank and for exceptional delivery enquiries.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "f5516914357323e7865e8b811564e3c01bae12868ba9477c6b05258a3ff732c4"
+    },
+    {
+      "id": "hillingdon-foodbank",
+      "status": "no_change_found",
+      "summary": "Hillingdon Foodbank's readable help and locations pages confirm the voucher requirement, both advice numbers, use of a voucher number at a collection session, dietary-needs discussion, the listed foodbank contact number and the distinction between collection centres, the administration office and the sorting centre. Delivery remains exceptional for people medically, mentally or physically unable to visit; distance alone is excluded. No change was found in the checked fields, and holiday hours were not inferred from the regular timetable.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://hillingdon.foodbank.org.uk/get-help/how-to-get-help/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable provider page confirms the referral numbers, voucher process, dietary-needs discussion and foodbank contact."
+        },
+        {
+          "url": "https://hillingdon.foodbank.org.uk/locations/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable provider page confirms collection-centre information, the office and sorting-centre limitations, and exceptional-delivery criteria."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "d364e956dc21a4ed0313c2fe5bdf2fdbfccf9cde9aa73118c2022ce1e413d25c"
+    },
+    {
+      "id": "hounslow-discovered-6895c1c99c9d",
+      "status": "changes_found",
+      "summary": "Hounslow Community FoodBox's readable support page confirms the Hounslow-resident offer, partner referral, one voucher per parcel, a maximum of eight referrals in 12 months, collection confirmation, the five-day voucher window and Brentford collection. It also publishes an office telephone number and says people who cannot self-refer may use that number or email for help finding a referral partner. Add the supported phone and phone route; no parcel or delivery availability was inferred.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "coverage",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://hounslowfoodbox.org.uk/need-support/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable provider page confirms eligibility, referral limits, collection process, Brentford coverage, office telephone number and email."
+        }
+      ],
+      "findings": [
+        {
+          "field": "access",
+          "currentValue": "Ask a registered FoodBox partner, such as the council Community Hub, about a voucher. If you are unsure where to start, email info@hounslowfoodbox.org.uk and ask for help finding a partner.",
+          "proposedValue": "Ask a registered FoodBox partner, such as the council Community Hub, about a voucher. If you are unsure where to start, call 07719 891787 or email info@hounslowfoodbox.org.uk and ask for help finding a partner.",
+          "reason": "The provider’s current support page says people cannot self-refer but may call the office or email for help finding a referral partner.",
+          "sourceUrl": "https://hounslowfoodbox.org.uk/need-support/",
+          "evidence": "The readable provider page lists the office number and email immediately after explaining that self-referral is not available.",
+          "priority": "normal"
+        },
+        {
+          "field": "phone",
+          "currentValue": "",
+          "proposedValue": "07719 891787",
+          "reason": "The provider’s current support page publishes this office number for help finding a referral partner and for food-parcel collections and donations.",
+          "sourceUrl": "https://hounslowfoodbox.org.uk/need-support/",
+          "evidence": "The readable provider page lists 07719 891787 in its support instructions and contact section.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "6aaa75336ba61b95d409c645e651219ead4379e13bc1931066c2903f3dd0b54f"
+    },
+    {
+      "id": "islington-access-hubs",
+      "status": "no_change_found",
+      "summary": "Islington Council's readable hub and festive-opening pages confirm three in-person advice hubs, drop-in and booking routes, weekday opening hours, the listed phone and email, and help with food-bank vouchers, money, housing and wellbeing. The dated Christmas notice confirms the recorded early closures and closure/reopening arrangements. No change was found in the checked fields; support outcomes were not inferred.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "coverage",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.islington.gov.uk/contact-us/our-offices/access-islington-hubs",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "Readable council page confirms the three hubs, support topics, drop-in and booking routes, phone, email and regular weekday hours."
+        },
+        {
+          "url": "https://www.islington.gov.uk/contact-us/christmas-opening-times",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "Readable dated council page confirms the 2026 festive closures and early-closing arrangements."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "3382a96203a819d53877e489388fc85313dd697d0c7ee153b90c61a17026b00e"
+    },
+    {
+      "id": "islington-discovered-05f45a946bb5",
+      "status": "no_change_found",
+      "summary": "FoodCycle's readable Finsbury Park page confirms a free Saturday 1pm community meal at Andover Estate Community Centre, open to everyone without booking. It explicitly says this is a shared community meal and confirms closure on 26 December 2026 and 2 January 2027, reopening on 9 January. No change was found in the checked fields; meal availability beyond the provider's dated notice was not inferred.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "coverage",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://foodcycle.org.uk/location/foodcycle-finsbury-park/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable provider page confirms the free no-booking community meal, location, weekly time and dated festive closures."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "0ff2918934458e75b58d05d5165de501aca7b2f54aeaf2d68bfe716fefe133b0"
+    },
+    {
+      "id": "kensington-chelsea-foodbank",
+      "status": "no_change_found",
+      "summary": "Kensington & Chelsea Foodbank's readable voucher and location pages confirm emergency food for referred local people, both listed advice routes, the valid-voucher requirement, the foodbank phone number, Notting Hill Methodist Church and the regular Tuesday and Friday client sessions. No change was found in the checked fields; festive collection dates and individual eligibility decisions were not inferred.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://kensingtonchelsea.foodbank.org.uk/get-help/foodbank-vouchers/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable provider page confirms the referral system, advice numbers and valid-voucher requirement."
+        },
+        {
+          "url": "https://kensingtonchelsea.foodbank.org.uk/locations/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable provider page confirms the foodbank phone, address, client-session times and voucher requirement."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "232a0c6bfa9d04af187687dcaaed9df5855e990a75e1627c29a5cc7c1f917d32"
     }
   ]
 }

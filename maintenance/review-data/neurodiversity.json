@@ -6471,13 +6471,26 @@
       "sourceUrls": [
         "https://www.toogoodtogo.com/en-gb"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-22",
+      "nextEligibleCheck": "2027-01-12",
+      "dueOn": "2027-01-19",
+      "lastAttempt": "2026-12-22",
+      "lastOutcome": "source_confirmed",
+      "evidence": "The source card remained active in today's public-board comparison. The displayed Too Good To Go destination was readable and confirms a UK app for reserving and paying for surplus food and other everyday products from local businesses for collection. This confirms the displayed route, not the availability, contents or price of a bag in Harrow or the unnamed local food project mentioned by the source card.",
+      "attempts": [
+        {
+          "day": "2026-12-22",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://www.toogoodtogo.com/en-gb"
+          ],
+          "evidence": "The source card remained active in today's public-board comparison. The displayed Too Good To Go destination was readable and confirms a UK app for reserving and paying for surplus food and other everyday products from local businesses for collection. This confirms the displayed route, not the availability, contents or price of a bag in Harrow or the unnamed local food project mentioned by the source card.",
+          "kind": "routine_review"
+        }
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
     },
     "TTWUKjw6": {
       "title": "Find a GP surgery",
@@ -6658,12 +6671,26 @@
       ],
       "sourceUrls": [],
       "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
+      "nextEligibleCheck": "2026-12-23",
       "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastAttempt": "2026-12-22",
+      "lastOutcome": "unable_to_verify",
+      "evidence": "The source card remained active in today's public-board comparison, but no direct destination is displayed. A readable 2021 Hammersmith United Charities article and a 2022 news report describe Happily as a West London friendship and dating project for adults with learning disabilities and autism. No current provider page or current membership information was found, so availability remains unconfirmed and the previous successful date is preserved.",
+      "attempts": [
+        {
+          "day": "2026-12-22",
+          "outcome": "unable_to_verify",
+          "sourceUrls": [
+            "https://www.hamunitedcharities.org.uk/2021/02/02/happily-ever-after/"
+          ],
+          "evidence": "The source card remained active in today's public-board comparison, but no direct destination is displayed. A readable 2021 Hammersmith United Charities article and a 2022 news report describe Happily as a West London friendship and dating project for adults with learning disabilities and autism. No current provider page or current membership information was found, so availability remains unconfirmed and the previous successful date is preserved.",
+          "nextRetry": "2026-12-23",
+          "kind": "routine_review"
+        }
+      ],
+      "consecutiveFailures": 1,
+      "retryCount": 0,
+      "nextRetry": "2026-12-23"
     },
     "Ua2rdYvC": {
       "title": "One You Westminster",
@@ -6712,12 +6739,26 @@
         "https://www.nhs.uk/conditions/autism/assessments/"
       ],
       "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
+      "nextEligibleCheck": "2026-12-23",
       "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastAttempt": "2026-12-22",
+      "lastOutcome": "unable_to_verify",
+      "evidence": "The source card remained active in today's public-board comparison and the displayed NHS autism-assessment guide was readable and current. The published item says the original private-provider link no longer opens, but it does not identify that provider or display a current private ADHD-assessment destination. The named private offer therefore could not be fully rechecked; the NHS route stays published and the previous successful date is preserved.",
+      "attempts": [
+        {
+          "day": "2026-12-22",
+          "outcome": "unable_to_verify",
+          "sourceUrls": [
+            "https://www.nhs.uk/conditions/autism/assessments/"
+          ],
+          "evidence": "The source card remained active in today's public-board comparison and the displayed NHS autism-assessment guide was readable and current. The published item says the original private-provider link no longer opens, but it does not identify that provider or display a current private ADHD-assessment destination. The named private offer therefore could not be fully rechecked; the NHS route stays published and the previous successful date is preserved.",
+          "nextRetry": "2026-12-23",
+          "kind": "routine_review"
+        }
+      ],
+      "consecutiveFailures": 1,
+      "retryCount": 0,
+      "nextRetry": "2026-12-23"
     },
     "V5lnhfpM": {
       "title": "Acas podcast on neurodiversity at work",
@@ -10768,12 +10809,12 @@
     "asOf": "2026-12-22",
     "total": 293,
     "sourceChecksOverdue": 0,
-    "eligibleRemaining": 23,
+    "eligibleRemaining": 19,
     "firstDueOn": "2026-12-22",
-    "remainingDueByFirstDeadline": 31,
-    "remainingCapacityByFirstDeadline": 16,
-    "minimumShortfallByFirstDeadline": 15,
+    "remainingDueByFirstDeadline": 30,
+    "remainingCapacityByFirstDeadline": 3,
+    "minimumShortfallByFirstDeadline": 27,
     "capacitySufficient": false,
-    "note": "A supplementary review on 18 December matched 160 named resources to their linked content. It is separate from the 120 routine attempts since 15 December. 31 remain due by 22 December, including 11 unresolved retries. The remaining scheduled capacity is 16, leaving a minimum shortfall of 15. The named EACH employment offer remains unconfirmed."
+    "note": "A supplementary review on 18 December matched 160 named resources to their linked content. It is separate from the 123 routine attempts since 15 December. 30 remain due by 22 December, including 13 unresolved retries. One scheduled batch remains today with capacity for 3 resources, leaving a minimum shortfall of 27. The named EACH employment offer remains unconfirmed."
   }
 }
