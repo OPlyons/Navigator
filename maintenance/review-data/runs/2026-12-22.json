@@ -510,6 +510,223 @@
       "findings": [],
       "kind": "regular",
       "fingerprint": "e25f2bb9d9de90d1ff5120b70002a02bd3fd731fca5b2f25db7cfcf8c99aef3c"
+    },
+    {
+      "id": "shelter",
+      "status": "no_change_found",
+      "summary": "Shelter still provides a free England housing helpline for people who are homeless, have nowhere to stay, face harm at home or may lose their home within two months. The current page confirms weekday hours, interpreter support, webchat and Relay UK, and clearly states that Shelter gives advice rather than accommodation.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://england.shelter.org.uk/get_help/helpline",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable current provider page confirming the named helpline, England coverage, eligibility, hours, telephone number, interpreter support, webchat and Relay UK, and that accommodation is not provided."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "d43912bb2b234754ea8cf3e94303092b55efccf5621eb23307c81969649a44de"
+    },
+    {
+      "id": "surrey-transform",
+      "status": "no_change_found",
+      "summary": "Transform still provides supported housing and related help across Surrey and neighbouring areas, with referral routes varying by service. Its current pages confirm agency referrals in general and council referral plus local connection for temporary accommodation. Charges and vacancies were not inferred.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://transformhousing.org.uk/referrals",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable provider page confirming that referrals generally come from housing, social care, probation or another support agency and vary by service."
+        },
+        {
+          "url": "https://transformhousing.org.uk/services-we-provide",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable provider page confirming supported housing, skills and confidence support, coverage, and the council-referral and local-connection requirements for temporary accommodation."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "474ce3057eefeb588cb0ba7255fac6bca96c9d69481ee6ed52001f7e2697a2f7"
+    },
+    {
+      "id": "westminster-bob-housing-support",
+      "status": "no_change_found",
+      "summary": "Build on Belief still describes its Westminster-only housing and benefits service, including homelessness prevention, benefit and form support, direct contact, and online or in-person access through service hubs. The provider distinguishes this offer from its weekend social club.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.buildonbelief.org.uk/westminster-housing-support",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable current provider page confirming the Westminster restriction, housing and benefits support, direct access routes, published team number and distinction from the weekend social club."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "093e7e2ccb06629ed8e3a54df110eaf85759370991b01e4cb7fd8e557b516cc3"
+    },
+    {
+      "id": "westminster-cardinal-hume",
+      "status": "no_change_found",
+      "summary": "Cardinal Hume Centre still offers welcome and assessment for young people aged 16–25 or parents and carers with children who live in or have a connection to Westminster. Its current pages confirm the support areas, phone and walk-in routes, hours and interpreter request; service fit remains subject to assessment.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.cardinalhumecentre.org.uk/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable current provider homepage confirming housing, benefits, immigration, learning, family and young-adult support."
+        },
+        {
+          "url": "https://www.cardinalhumecentre.org.uk/get-help/welcome-and-assessment/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable provider assessment page confirming age and Westminster-connection criteria, phone and walk-in hours, interpreter access and assessment limitations."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "94e9ee30a3710cea4da8a32b61f1f5b9f0e64eeb3c0cd0db9fe42de83a89eb5b"
+    },
+    {
+      "id": "westminster-connection",
+      "status": "no_change_found",
+      "summary": "The Connection at St Martin’s still provides free support for people sleeping rough in London, including meals, washing, housing, benefits, employment, mental health and addiction support. Its current page confirms the Westminster address, general drop-in times, women-only Wednesday mornings, weekend closure and published telephone contact.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.connection-at-stmartins.org.uk/get-help-homelessness/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable current provider page confirming the audience, free support offer, address, drop-in timetable, women-only Wednesday morning, weekend closure and phone contact."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "73bf0c2f7a9e4c976a4a10e9065b8950958ac0cc1cca157e0a5da7f75005885c"
+    },
+    {
+      "id": "westminster-housing-solutions",
+      "status": "no_change_found",
+      "summary": "Westminster Council still directs people who are homeless or worried about losing their home to its Housing Solutions advice portal and telephone route. Current council pages confirm early contact, assessment of circumstances, the service number and the separate general-enquiries form.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.westminster.gov.uk/housing/homelessness/help-and-assistance-singles",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "Readable current council page confirming early contact, assessment, the online and telephone homelessness route and current service location and hours."
+        },
+        {
+          "url": "https://www.westminster.gov.uk/contact-housing-solutions-service",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "Readable council contact page confirming the Housing Solutions number, advice portal and that its general form is for other enquiries."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "d1772d2d32c0b2477488d5a9512b02a2a2ba6e0bd0c770783ab22eae8c67b2f3"
+    },
+    {
+      "id": "westminster-passage",
+      "status": "no_change_found",
+      "summary": "The Passage still invites people experiencing or at risk of homelessness in or around London to its Westminster resource centre. Its current page confirms weekday visiting periods, housing, meals, health, benefits and employment support, and the separate step-free entrance and buzzer.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://passage.org.uk/get-help/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable current provider page confirming the audience, address, weekday hours, support offer and step-free route."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "7e9e95c7132de0be02f9434f20cae5d6dedfab99e14538321eae47604121b2bf"
+    },
+    {
+      "id": "wider-akt-housing",
+      "status": "no_change_found",
+      "summary": "akt still supports LGBTQ+ young people aged 16–25 across the UK who are homeless, at risk or living in a hostile environment. Its current page confirms live-chat hours and self-referral, while directing people to check regional availability and making support dependent on fit and assessment; no accommodation was inferred.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://www.akt.org.uk/get-immediate-support/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable current provider page confirming the named offer, age and LGBTQ+ eligibility, UK coverage, homelessness and hostile-home circumstances, live-chat hours, self-referral and assessment limitations."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "48cfb8cd34af88aec5cfd3ec898ff8f9d454d68651684e72ad487359a43b4cf1"
     }
   ]
 }

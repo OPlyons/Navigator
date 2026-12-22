@@ -69,24 +69,6 @@
       "firstSeen": "2026-12-21",
       "lastSeen": "2026-12-22",
       "occurrences": 2
-    },
-    {
-      "kind": "change",
-      "resourceId": "harrow-discovered-4a4be2415f45",
-      "name": "FirmFoundation — Harrow food and shower drop-in",
-      "area": "harrow",
-      "field": "phone",
-      "currentValue": "",
-      "proposedValue": "020 8426 5515",
-      "reason": "FirmFoundation's current contact page publishes this office number for the Hub and the food, shower and chat drop-in.",
-      "sourceUrl": "https://firmfoundation.org.uk/contact-us/",
-      "evidence": "The provider contact page labels 020 8426 5515 as the office number and repeats it alongside the Hub address and drop-in hours.",
-      "priority": "normal",
-      "key": "743534cb0d874bbdcd17cd45c990677ff0287afb9e4f830f726e52c1c4364a96",
-      "status": "open",
-      "firstSeen": "2026-12-22",
-      "lastSeen": "2026-12-22",
-      "occurrences": 1
     }
   ],
   "unableToVerify": [
@@ -4766,6 +4748,25 @@
       "lastSeen": "2026-12-21",
       "occurrences": 1,
       "closedOn": "2026-12-21"
+    },
+    {
+      "kind": "change",
+      "resourceId": "harrow-discovered-4a4be2415f45",
+      "name": "FirmFoundation — Harrow food and shower drop-in",
+      "area": "harrow",
+      "field": "phone",
+      "currentValue": "",
+      "proposedValue": "020 8426 5515",
+      "reason": "FirmFoundation's current contact page publishes this office number for the Hub and the food, shower and chat drop-in.",
+      "sourceUrl": "https://firmfoundation.org.uk/contact-us/",
+      "evidence": "The provider contact page labels 020 8426 5515 as the office number and repeats it alongside the Hub address and drop-in hours.",
+      "priority": "normal",
+      "key": "743534cb0d874bbdcd17cd45c990677ff0287afb9e4f830f726e52c1c4364a96",
+      "status": "applied",
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "occurrences": 1,
+      "closedOn": "2026-12-22"
     }
   ],
   "runsInLast7Days": [
@@ -4806,7 +4807,7 @@
     },
     {
       "day": "2026-12-22",
-      "regular": 16,
+      "regular": 24,
       "retries": 0
     }
   ]

@@ -8736,13 +8736,28 @@
         "https://www.dr-giaroli.org/",
         "https://www.autism.org.uk/autism-services-directory/autism-assessments"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-22",
+      "nextEligibleCheck": "2027-01-12",
+      "dueOn": "2027-01-19",
+      "lastAttempt": "2026-12-22",
+      "lastOutcome": "source_confirmed",
+      "evidence": "The NHS and CNWL pages confirm current adult autism assessment routes, and the displayed independent-provider destinations remain current. ASD ADHD Assessors was readable only through current indexed provider content. The National Autistic Society destination is a specific directory entry rather than the directory landing page, so its public label was clarified. No price, availability, endorsement or clinical-outcome claim was inferred.",
+      "attempts": [
+        {
+          "day": "2026-12-22",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://www.nhs.uk/conditions/autism/assessments/",
+            "https://www.cnwl.nhs.uk/services/adult-autism-diagnostic-service",
+            "https://www.hendrickxautism.com/",
+            "https://asd-adhd-assessors.co.uk/",
+            "https://www.spectrumspecialistconsultancy.com/",
+            "https://www.dr-giaroli.org/",
+            "https://www.autism.org.uk/autism-services-directory/autism-assessments"
+          ],
+          "evidence": "The NHS and CNWL pages confirm current adult autism assessment routes, and the displayed independent-provider destinations remain current. ASD ADHD Assessors was readable only through current indexed provider content. The National Autistic Society destination is a specific directory entry rather than the directory landing page, so its public label was clarified. No price, availability, endorsement or clinical-outcome claim was inferred."
+        }
+      ]
     },
     "jwzkNpX5": {
       "title": "Asperger London Area Group (ALAG)",
@@ -8987,11 +9002,11 @@
         "https://www.ealingcarerspartnership.org/contact"
       ],
       "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
+      "nextEligibleCheck": "2026-12-25",
       "dueOn": "2026-12-22",
-      "lastAttempt": "2026-12-21",
+      "lastAttempt": "2026-12-22",
       "lastOutcome": "unable_to_verify",
-      "evidence": "Ealing Carers Partnership’s current contact page remains readable, but it does not mention the historical creative-art group or confirm its stated end date. A targeted official-site search returned no result and the public source card was not readable through the research tool. Keep the historical wording and retry; no current availability is inferred.",
+      "evidence": "Ealing Carers Partnership’s current contact page remains readable, but its current activities, services and news results do not identify the historical eight-week creative-art group or confirm the stated 20 October 2026 end date. Keep the item labelled as historical and retry; no current availability or closure beyond the published wording is inferred.",
       "attempts": [
         {
           "day": "2026-12-21",
@@ -9002,11 +9017,22 @@
           ],
           "evidence": "Ealing Carers Partnership’s current contact page remains readable, but it does not mention the historical creative-art group or confirm its stated end date. A targeted official-site search returned no result and the public source card was not readable through the research tool. Keep the historical wording and retry; no current availability is inferred.",
           "nextRetry": "2026-12-22"
+        },
+        {
+          "day": "2026-12-22",
+          "outcome": "unable_to_verify",
+          "sourceUrls": [
+            "https://www.ealingcarerspartnership.org/contact",
+            "https://www.ealingcarerspartnership.org/whats-on",
+            "https://www.ealingcarerspartnership.org/our-services"
+          ],
+          "evidence": "Ealing Carers Partnership’s current contact page remains readable, but its current activities, services and news results do not identify the historical eight-week creative-art group or confirm the stated 20 October 2026 end date. Keep the item labelled as historical and retry; no current availability or closure beyond the published wording is inferred.",
+          "nextRetry": "2026-12-25"
         }
       ],
-      "nextRetry": "2026-12-22",
-      "retryCount": 0,
-      "consecutiveFailures": 1
+      "nextRetry": "2026-12-25",
+      "retryCount": 1,
+      "consecutiveFailures": 2
     },
     "lZEljch5": {
       "title": "Intensive Personalised Employment Support",
@@ -9095,13 +9121,31 @@
         "https://www.asmentoring.co.uk/",
         "https://krashlabs.co.uk/"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-22",
+      "nextEligibleCheck": "2027-01-12",
+      "dueOn": "2027-01-19",
+      "lastAttempt": "2026-12-22",
+      "lastOutcome": "source_confirmed",
+      "evidence": "Nine displayed provider or job-board destinations were readable and still describe employment, skills, recruitment or related neurodivergent or disability support. Aspierations was confirmed only through current indexed provider content because its direct page was not readable. Krash Labs’ current provider content still describes training and employment support alongside its gaming and technology offer. No current jobs, places, prices or eligibility beyond the displayed providers were inferred.",
+      "attempts": [
+        {
+          "day": "2026-12-22",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://brilliantminds.org.uk/home/",
+            "https://www.vercida.com/uk",
+            "https://www.disabledworkers.org.uk/default.asp",
+            "https://www.employ-ability.org.uk/",
+            "https://www.ambitiousaboutautism.org.uk/what-we-do/services/i-am-an-autistic-young-person/employment-opportunities",
+            "https://www.autus.org.uk/",
+            "https://auticon.com/uk/",
+            "https://www.aspierations.org/",
+            "https://www.asmentoring.co.uk/",
+            "https://krashlabs.co.uk/"
+          ],
+          "evidence": "Nine displayed provider or job-board destinations were readable and still describe employment, skills, recruitment or related neurodivergent or disability support. Aspierations was confirmed only through current indexed provider content because its direct page was not readable. Krash Labs’ current provider content still describes training and employment support alongside its gaming and technology offer. No current jobs, places, prices or eligibility beyond the displayed providers were inferred."
+        }
+      ]
     },
     "mMTayX7B": {
       "title": "Preparing for Adulthood",
@@ -10684,12 +10728,12 @@
     "asOf": "2026-12-22",
     "total": 293,
     "sourceChecksOverdue": 0,
-    "eligibleRemaining": 28,
+    "eligibleRemaining": 26,
     "firstDueOn": "2026-12-22",
-    "remainingDueByFirstDeadline": 33,
-    "remainingCapacityByFirstDeadline": 27,
-    "minimumShortfallByFirstDeadline": 6,
+    "remainingDueByFirstDeadline": 31,
+    "remainingCapacityByFirstDeadline": 24,
+    "minimumShortfallByFirstDeadline": 7,
     "capacitySufficient": false,
-    "note": "A supplementary review on 18 December matched 160 named resources to their linked content. It is separate from the 117 routine attempts since 15 December. 33 remain due by 22 December, including 8 unresolved retries. The remaining scheduled capacity is 27, leaving a minimum shortfall of 6. The named EACH employment offer remains unconfirmed."
+    "note": "A supplementary review on 18 December matched 160 named resources to their linked content. It is separate from the 120 routine attempts since 15 December. 31 remain due by 22 December, including 8 unresolved retries. The remaining scheduled capacity is 24, leaving a minimum shortfall of 7. The named EACH employment offer remains unconfirmed."
   }
 }
