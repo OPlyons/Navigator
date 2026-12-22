@@ -6592,12 +6592,26 @@
         "https://www.harrow.gov.uk/contactinformation"
       ],
       "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
+      "nextEligibleCheck": "2026-12-23",
       "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastAttempt": "2026-12-22",
+      "lastOutcome": "unable_to_verify",
+      "evidence": "Harrow Council’s current general contact page is readable, and indexed council content describes related independent-living, travel, learning and work support, but it does not confirm a current offer with the exact name Harrow Enablement Service or its eligibility and referral route. Keep the previous successful date.",
+      "attempts": [
+        {
+          "day": "2026-12-22",
+          "outcome": "unable_to_verify",
+          "sourceUrls": [
+            "https://www.harrow.gov.uk/contactinformation",
+            "https://www.harrow.gov.uk/send-local-offer/harrow-association-disabled-people"
+          ],
+          "evidence": "Harrow Council’s current general contact page is readable, and indexed council content describes related independent-living, travel, learning and work support, but it does not confirm a current offer with the exact name Harrow Enablement Service or its eligibility and referral route. Keep the previous successful date.",
+          "nextRetry": "2026-12-23"
+        }
+      ],
+      "nextRetry": "2026-12-23",
+      "retryCount": 0,
+      "consecutiveFailures": 1
     },
     "UBoQ6hsH": {
       "title": "B3 peer support in Brent",
@@ -9888,12 +9902,25 @@
       ],
       "sourceUrls": [],
       "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
+      "nextEligibleCheck": "2026-12-23",
       "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastAttempt": "2026-12-22",
+      "lastOutcome": "unable_to_verify",
+      "evidence": "The 22 December board comparison confirms that the source card remains active, but the public card could not be read through the research tool and the published item has no direct destination. Public access to the linked learning-task presentation remains unconfirmed. Keep the restricted-item wording and the previous successful date.",
+      "attempts": [
+        {
+          "day": "2026-12-22",
+          "outcome": "unable_to_verify",
+          "sourceUrls": [
+            "https://trello.com/c/rWocPU9r"
+          ],
+          "evidence": "The 22 December board comparison confirms that the source card remains active, but the public card could not be read through the research tool and the published item has no direct destination. Public access to the linked learning-task presentation remains unconfirmed. Keep the restricted-item wording and the previous successful date.",
+          "nextRetry": "2026-12-23"
+        }
+      ],
+      "nextRetry": "2026-12-23",
+      "retryCount": 0,
+      "consecutiveFailures": 1
     },
     "rcBDDslX": {
       "title": "ASSIST London social support",
@@ -10037,12 +10064,25 @@
       ],
       "sourceUrls": [],
       "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
+      "nextEligibleCheck": "2026-12-23",
       "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastAttempt": "2026-12-22",
+      "lastOutcome": "unable_to_verify",
+      "evidence": "The 22 December board comparison confirms that the source card remains active, but the public card could not be read through the research tool and the published historical item has no direct destination. The status of the removed Reddit list could not be independently rechecked. Keep the historical wording and the previous successful date.",
+      "attempts": [
+        {
+          "day": "2026-12-22",
+          "outcome": "unable_to_verify",
+          "sourceUrls": [
+            "https://trello.com/c/sLnheP41"
+          ],
+          "evidence": "The 22 December board comparison confirms that the source card remains active, but the public card could not be read through the research tool and the published historical item has no direct destination. The status of the removed Reddit list could not be independently rechecked. Keep the historical wording and the previous successful date.",
+          "nextRetry": "2026-12-23"
+        }
+      ],
+      "nextRetry": "2026-12-23",
+      "retryCount": 0,
+      "consecutiveFailures": 1
     },
     "sowESaaP": {
       "title": "Which? power of attorney service",
@@ -10728,12 +10768,12 @@
     "asOf": "2026-12-22",
     "total": 293,
     "sourceChecksOverdue": 0,
-    "eligibleRemaining": 26,
+    "eligibleRemaining": 23,
     "firstDueOn": "2026-12-22",
     "remainingDueByFirstDeadline": 31,
-    "remainingCapacityByFirstDeadline": 24,
-    "minimumShortfallByFirstDeadline": 7,
+    "remainingCapacityByFirstDeadline": 16,
+    "minimumShortfallByFirstDeadline": 15,
     "capacitySufficient": false,
-    "note": "A supplementary review on 18 December matched 160 named resources to their linked content. It is separate from the 120 routine attempts since 15 December. 31 remain due by 22 December, including 8 unresolved retries. The remaining scheduled capacity is 24, leaving a minimum shortfall of 7. The named EACH employment offer remains unconfirmed."
+    "note": "A supplementary review on 18 December matched 160 named resources to their linked content. It is separate from the 120 routine attempts since 15 December. 31 remain due by 22 December, including 11 unresolved retries. The remaining scheduled capacity is 16, leaving a minimum shortfall of 15. The named EACH employment offer remains unconfirmed."
   }
 }

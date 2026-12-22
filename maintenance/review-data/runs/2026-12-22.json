@@ -727,6 +727,224 @@
       "findings": [],
       "kind": "regular",
       "fingerprint": "48cfb8cd34af88aec5cfd3ec898ff8f9d454d68651684e72ad487359a43b4cf1"
+    },
+    {
+      "id": "wider-homeless-england",
+      "status": "no_change_found",
+      "summary": "Homeless Link still describes Homeless England as its database of homelessness services in England, including accommodation and day centres, and recommends the local council housing service as the first call for most people facing homelessness. Individual access, charges and availability were not inferred.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://homeless.org.uk/homeless-england/",
+          "ownerType": "official_network",
+          "retrieval": "page",
+          "note": "Readable current Homeless Link page confirming the named England-wide directory, service search, listed access information and council-first guidance."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "db7497d203592e76bd8c5e50dbe7e7344b645f7e18e5ab506d26ac82bb089235"
+    },
+    {
+      "id": "wider-housing-loss-prevention",
+      "status": "no_change_found",
+      "summary": "Current government guidance still confirms free Housing Loss Prevention Advice Service help in England and Wales from receipt of written possession notice, regardless of finances, with postcode search and court-adviser access. Representation remains dependent on the case.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://www.gov.uk/guidance/legal-aid-for-possession-proceedings",
+          "ownerType": "official_network",
+          "retrieval": "page",
+          "note": "Readable current government page confirming coverage, written-notice threshold, free access, postcode search and court support."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "2fb8076f5dfd20eb97193403ff2d5c729a7cbdd00791e0365c777be6f9d8cc88"
+    },
+    {
+      "id": "wider-housingcare-older-housing",
+      "status": "no_change_found",
+      "summary": "HousingCare still provides a UK directory of retirement, sheltered and extra-care housing for older people, with area browsing and filters for housing type and tenure. Scheme criteria, costs and vacancies were not checked.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://housingcare.org/elderly-uk-sheltered-housing",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable current directory page confirming the named UK housing finder, audience, area browsing and housing and tenure categories."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "72367e2e9df7593c8d1facd685defd4fee49c4e1a828c6d0f26cd6a7ab10e4af"
+    },
+    {
+      "id": "wider-op-fortitude",
+      "status": "no_change_found",
+      "summary": "Current government and Riverside pages still confirm UK-wide Op FORTITUDE support for single veterans who are homeless, at risk or struggling with a tenancy, with self-referral, freephone access around the clock and assessment of safety, housing and support needs. A housing place is not guaranteed.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://valour.campaign.gov.uk/support-for-homeless-veterans-op-fortitude/",
+          "ownerType": "official_network",
+          "retrieval": "page",
+          "note": "Readable current government page confirming UK coverage, homelessness prevention, online referral, freephone and 24-hour service."
+        },
+        {
+          "url": "https://www.riverside.org.uk/care-and-support-services/services-for-veterans/op-fortitude/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable current delivery-partner page confirming single-veteran eligibility, referral sources, assessment and support limitations."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "b3bed218946754e07c86eac23f86ecc3db93a43ff4dad3f0256eb67bf152c4f6"
+    },
+    {
+      "id": "wider-rethink-supported-housing",
+      "status": "no_change_found",
+      "summary": "Rethink still explains supported housing in England for adults aged 18 or over living with mental illness, their loved ones and carers. Its current guide confirms mental-health-team or social-care routes, variable waits and separate rent and care charges; individual access and costs were not inferred.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://www.rethink.org/advice-and-information/living-with-mental-illness/treatment-and-support/supported-housing-for-adults-living-with-mental-illness/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable current provider guide confirming audience, England coverage, assessment routes, variable waits and separate rent and care funding."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "9be4c4b4e22b210e37778666f8b7e86a0fe4eb5f9a8ccf0a661c7516f46e6614"
+    },
+    {
+      "id": "wider-stonewall-housing",
+      "status": "no_change_found",
+      "summary": "Stonewall Housing still offers free, confidential nationwide housing advice to LGBTQ+ people of every age in the UK. Its current page confirms self-referral, weekday advice-line and live-chat hours, the published number and that it cannot provide emergency accommodation.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://stonewallhousing.org/gethelp/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable current provider page confirming nationwide audience, free and confidential advice, contact routes and emergency-accommodation limitation."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "3dbd7bfdb35256acf40a7cd09fb1f1df048b5742849ada4bf6f49996ef32a7f7"
+    },
+    {
+      "id": "barnet-discovered-fde4b129238c",
+      "status": "no_change_found",
+      "summary": "Finchley Foodbank still provides three days of emergency food and some essentials to Barnet residents of any age without a voucher. Its current page confirms in-person registration, Tuesday or Saturday arrival before 1pm, the East Finchley address and evidence requirements; holiday hours were not inferred.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://www.finchleyfoodbank.org.uk/get-help",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable current provider page confirming the offer, Barnet eligibility, no-referral route, registration times, address and household evidence rules."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "2d43ce8104a1ba010894f4fbd3e6a8e48d12e6db85c28da45156f7944fc141ad"
+    },
+    {
+      "id": "brent-foodbank",
+      "status": "no_change_found",
+      "summary": "Brent Foodbank still requires a voucher code for each visit and publishes the existing Brent Hubs and Help Through Hardship routes. Its current December 2026 pages confirm the published Christmas arrangements: Neasden has an extra 23 December session and reopens 5 January, while Kingsbury reopens 6 January. No availability beyond the stated sessions was inferred.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://brent.foodbank.org.uk/get-help/foodbank-vouchers/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable current provider page confirming voucher access, one code per visit and the Brent Hubs and Help Through Hardship routes."
+        },
+        {
+          "url": "https://brent.foodbank.org.uk/locations/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable current provider locations page confirming the centre number, ordinary centre hours and dated Christmas closures and reopenings."
+        },
+        {
+          "url": "https://brent.foodbank.org.uk/get-help/outreach-timetable/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable December 2026 provider timetable confirming the extra Neasden session on 23 December and Kingsbury closure."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "2e6e2124202b8a200efe2840bd01430e6cafccffb7c4526c4d8341b3533d30d7"
     }
   ]
 }
