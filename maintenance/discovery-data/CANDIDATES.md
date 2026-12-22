@@ -1,7 +1,7 @@
 # New resource suggestions
 
-Last saved search: 2026-12-21. 156 of 300 area/category combinations attempted.
-27 resources await publication. Search coverage is limited, not exhaustive.
+Last saved search: 2026-12-22. 162 of 300 area/category combinations attempted.
+31 resources await publication. Search coverage is limited, not exhaustive.
 
 Candidates are public-source research only. They have not been added to the public directory. Eligible additions publish automatically after the normal quality checks; uncertain cases remain flagged. Existing listing reviews have their own progress and limits.
 
@@ -372,4 +372,57 @@ Category: Culture, identity and belonging
 - Evidence: Westminster Council's current page establishes an open community venue with a clear address, hours and drop-in route, plus regular creative, cultural and social activities intended to connect local residents.
 - Limitations: The current page does not state that every activity is free or publish complete booking, age and accessibility details for each session. People should check the latest programme before attending.
 - Source: <https://www.westminster.gov.uk/leisure-libraries-and-community/community-hubs/lilestone-street-community-hub> — The current council page describes the Church Street location, regular public opening hours, drop-in access, community café, free creative sessions, social groups, cultural events, family activity and current contact route.
+
+## Independent Health Complaints Advocacy — Surrey — surrey
+Candidate: discovery-42dfe302ea14c5654f36. Source checked: 2026-12-22.
+Category: Voice and advocacy
+- What it offers: Independent advocacy for people who need help to understand and use the NHS complaints process, including preparing written complaints and attending meetings.
+- Who: People living in Surrey who want support to make a complaint about NHS care or treatment they have received.
+- Access: Contact Surrey Independent Living Charity using the contact details on the service page to ask for advocacy support or more information.
+- Costs/checks: The NHS commissioning page describes the support as free, confidential and independent. The service does not provide legal or medical advice and cannot pursue compensation or complaints about private healthcare.
+- Coverage: Residents of Surrey making a complaint about an NHS service.
+- Website: <https://luminus-cic.uk/services/independent-health-complaints-advocacy-service/>
+- Evidence: Luminus states that it is responsible for the Surrey service and works with Surrey Independent Living Charity to help people understand the NHS complaints process, prepare complaints and attend meetings. The NHS commissioning page confirms the service for Surrey residents and its independent, confidential access.
+- Limitations: Current waiting times and the level of casework offered in each situation are not published. The service is limited to NHS complaints and does not provide legal or medical advice.
+- Source: <https://luminus-cic.uk/services/independent-health-complaints-advocacy-service/> — The current service page confirms the Surrey complaints advocacy programme, its practical support, Surrey Independent Living Charity access route and service limits.
+- Source: <https://www.surreysussex.icb.nhs.uk/feedback-concerns-and-complaints> — The current NHS commissioning page confirms Surrey coverage and that the support is free, confidential and independent.
+
+## Surrey Gypsy, Roma and Traveller support — surrey
+Candidate: discovery-88d33774a1519af9b48c. Source checked: 2026-12-22.
+Category: Culture, identity and belonging
+- What it offers: One-to-one practical advice, guidance, information and signposting on finance, housing, health, wellbeing, family issues and forms.
+- Who: Gypsy, Roma and Traveller adults and families in Surrey.
+- Access: Contact Surrey Community Action's Gypsy, Roma and Traveller Advice and Guidance Officer directly, or ask another organisation to refer you. Support can be in person, by phone, email, video or text app.
+- Costs/checks: Costs are not published. Contact the project to confirm current availability and the type of support it can provide for your situation.
+- Coverage: Gypsy, Roma and Traveller adults and families across Surrey.
+- Website: <https://surreyca.org.uk/strengthening-communities/gypsy-roma-and-traveller-grt-support/>
+- Evidence: Surrey Community Action's current page describes a county-wide outreach project for Gypsy, Roma and Traveller adults and families, with direct access and one-to-one help across several practical areas.
+- Limitations: The page does not publish current capacity, response times, costs or detailed eligibility beyond the stated community and Surrey coverage.
+- Source: <https://surreyca.org.uk/strengthening-communities/gypsy-roma-and-traveller-grt-support/> — The current provider page confirms the Surrey-wide audience, one-to-one practical support, direct or professional referral routes and available contact methods.
+
+## Ealing Community Benefits Team — ealing
+Candidate: discovery-16394e301f5528acffb8. Source checked: 2026-12-22.
+Category: Money and benefits
+- What it offers: Council advice about UK welfare benefits, from initial claims through to social security appeal tribunal, with signposting to other local support.
+- Who: Ealing residents who need information or advice about welfare benefits. A separate visiting service is available through internal referral for some residents receiving homecare or residential care.
+- Access: Call the public benefits advice line during the opening times shown on the council page. Reception visits are by appointment, and the visiting service requires referral by a care manager or the financial assessment team.
+- Costs/checks: The public advice line is for Ealing residents. The home-visiting route has additional social-care eligibility and an internal referral process; ask the team what support applies to you.
+- Coverage: Residents of the London Borough of Ealing.
+- Website: <https://www.ealing.gov.uk/info/201148/community_advice/254/community_benefits_team>
+- Evidence: Ealing Council's current page provides a direct public advice route for borough residents and explains that the team covers welfare benefits from first claims to appeals, with additional visiting support for a narrower social-care group.
+- Limitations: The page does not publish waiting times or say that every case will receive representation. The visiting service is not open self-referral and applies only to specified social-care circumstances.
+- Source: <https://www.ealing.gov.uk/info/201148/community_advice/254/community_benefits_team> — The current council page confirms the Ealing-resident advice line, welfare-benefit scope, opening pattern, signposting and the separate eligibility and referral route for home visits.
+
+## Ealing Mental Health and Suicide Prevention Partnership Board — ealing
+Candidate: discovery-75811fea1e8a3b6063ba. Source checked: 2026-12-22.
+Category: Voice and advocacy
+- What it offers: A quarterly partnership board where residents with lived experience work with the NHS, voluntary sector and Ealing Council to improve and connect local mental health support.
+- Who: People with lived experience of mental health challenges and people who use mental health support services in Ealing.
+- Access: Email Beinvolved\_ASC@ealing.gov.uk to ask about joining and the next meeting. Meetings may be online or in person.
+- Costs/checks: No participation payment, expenses or accessibility arrangements are published. Ask the council contact about current meeting dates and support for taking part.
+- Coverage: People with relevant lived experience in the London Borough of Ealing.
+- Website: <https://dosomethinggood.ealing.gov.uk/mental-health-and-suicide-prevention-partnership-board/>
+- Evidence: The council's current page describes a quarterly local partnership board bringing residents with lived experience together with statutory and voluntary-sector partners, and gives a direct email route to join.
+- Limitations: The page does not publish the next meeting date, participation payment, expenses, accessibility arrangements or whether everyone who enquires can join.
+- Source: <https://dosomethinggood.ealing.gov.uk/mental-health-and-suicide-prevention-partnership-board/> — The current Ealing Council community page confirms the quarterly board, its lived-experience and service-user audience, local improvement purpose, online or in-person format and joining email.
 

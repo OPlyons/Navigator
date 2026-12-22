@@ -1,0 +1,219 @@
+{
+  "schemaVersion": 1,
+  "day": "2026-12-22",
+  "results": [
+    {
+      "key": "[\"surrey\",\"Voice and advocacy\"]",
+      "outcome": "completed",
+      "queries": [
+        "site:surreycc.gov.uk OR site:healthwatchsurrey.co.uk Surrey advocacy support independent advocacy service",
+        "site:surreyinformationpoint.org.uk Surrey advocacy voice community support service",
+        "Surrey Independent Living Charity independent health complaints advocacy service official"
+      ],
+      "summary": "The bounded search found one distinct Surrey-wide complaints advocacy service with current provider and NHS commissioning evidence. POhWER and Healthwatch Surrey were already represented in the directory, so they were not proposed again.",
+      "candidates": [
+        {
+          "resource": {
+            "name": "Independent Health Complaints Advocacy — Surrey",
+            "directoryId": "surrey",
+            "category": "Voice and advocacy",
+            "description": "Independent advocacy for people who need help to understand and use the NHS complaints process, including preparing written complaints and attending meetings.",
+            "who": "People living in Surrey who want support to make a complaint about NHS care or treatment they have received.",
+            "access": "Contact Surrey Independent Living Charity using the contact details on the service page to ask for advocacy support or more information.",
+            "check": "The NHS commissioning page describes the support as free, confidential and independent. The service does not provide legal or medical advice and cannot pursue compensation or complaints about private healthcare.",
+            "url": "https://luminus-cic.uk/services/independent-health-complaints-advocacy-service/",
+            "sourceUrl": "https://luminus-cic.uk/services/independent-health-complaints-advocacy-service/",
+            "sourceOwner": "Luminus and Healthwatch Surrey",
+            "coverage": "Residents of Surrey making a complaint about an NHS service."
+          },
+          "checkedFields": [
+            "name",
+            "description",
+            "who",
+            "access",
+            "check",
+            "url",
+            "coverage"
+          ],
+          "sources": [
+            {
+              "url": "https://luminus-cic.uk/services/independent-health-complaints-advocacy-service/",
+              "ownerType": "provider",
+              "retrieval": "page",
+              "note": "The current service page confirms the Surrey complaints advocacy programme, its practical support, Surrey Independent Living Charity access route and service limits."
+            },
+            {
+              "url": "https://www.surreysussex.icb.nhs.uk/feedback-concerns-and-complaints",
+              "ownerType": "nhs",
+              "retrieval": "page",
+              "note": "The current NHS commissioning page confirms Surrey coverage and that the support is free, confidential and independent."
+            }
+          ],
+          "evidence": "Luminus states that it is responsible for the Surrey service and works with Surrey Independent Living Charity to help people understand the NHS complaints process, prepare complaints and attend meetings. The NHS commissioning page confirms the service for Surrey residents and its independent, confidential access.",
+          "limitations": "Current waiting times and the level of casework offered in each situation are not published. The service is limited to NHS complaints and does not provide legal or medical advice."
+        }
+      ]
+    },
+    {
+      "key": "[\"surrey\",\"Culture, identity and belonging\"]",
+      "outcome": "completed",
+      "queries": [
+        "site:surreycc.gov.uk Surrey cultural community groups identity inclusion local support",
+        "site:surreyinformationpoint.org.uk Surrey community cultural groups identity belonging",
+        "Surrey Gypsy Traveller community cultural identity support group official"
+      ],
+      "summary": "The bounded search found one current Surrey-wide service with a clear identity-specific audience, direct access route and practical support. Other results were school resources, general directories or groups already represented in the directory.",
+      "candidates": [
+        {
+          "resource": {
+            "name": "Surrey Gypsy, Roma and Traveller support",
+            "directoryId": "surrey",
+            "category": "Culture, identity and belonging",
+            "description": "One-to-one practical advice, guidance, information and signposting on finance, housing, health, wellbeing, family issues and forms.",
+            "who": "Gypsy, Roma and Traveller adults and families in Surrey.",
+            "access": "Contact Surrey Community Action's Gypsy, Roma and Traveller Advice and Guidance Officer directly, or ask another organisation to refer you. Support can be in person, by phone, email, video or text app.",
+            "check": "Costs are not published. Contact the project to confirm current availability and the type of support it can provide for your situation.",
+            "url": "https://surreyca.org.uk/strengthening-communities/gypsy-roma-and-traveller-grt-support/",
+            "sourceUrl": "https://surreyca.org.uk/strengthening-communities/gypsy-roma-and-traveller-grt-support/",
+            "sourceOwner": "Surrey Community Action",
+            "coverage": "Gypsy, Roma and Traveller adults and families across Surrey."
+          },
+          "checkedFields": [
+            "name",
+            "description",
+            "who",
+            "access",
+            "url",
+            "coverage"
+          ],
+          "sources": [
+            {
+              "url": "https://surreyca.org.uk/strengthening-communities/gypsy-roma-and-traveller-grt-support/",
+              "ownerType": "provider",
+              "retrieval": "page",
+              "note": "The current provider page confirms the Surrey-wide audience, one-to-one practical support, direct or professional referral routes and available contact methods."
+            }
+          ],
+          "evidence": "Surrey Community Action's current page describes a county-wide outreach project for Gypsy, Roma and Traveller adults and families, with direct access and one-to-one help across several practical areas.",
+          "limitations": "The page does not publish current capacity, response times, costs or detailed eligibility beyond the stated community and Surrey coverage."
+        }
+      ]
+    },
+    {
+      "key": "[\"surrey\",\"Learning, work and volunteering\"]",
+      "outcome": "completed",
+      "queries": [
+        "site:surreycc.gov.uk OR site:surreycaretrust.org.uk Surrey adult skills employment volunteering community programme",
+        "site:surreyinformationpoint.org.uk Surrey learning work volunteering support adults local programme"
+      ],
+      "summary": "The limited search mainly returned Surrey Care Trust programmes and volunteer-centre routes already represented by existing listings. Some programme pages appeared more specific, but their relationship to the existing Surrey Care Trust listing was too ambiguous to propose a duplicate safely.",
+      "candidates": []
+    },
+    {
+      "key": "[\"ealing\",\"Urgent help\"]",
+      "outcome": "completed",
+      "queries": [
+        "site:ealing.gov.uk OR site:westlondon.nhs.uk Ealing urgent help community crisis support service",
+        "site:directory.ealing.gov.uk Ealing urgent help crisis support service community"
+      ],
+      "summary": "The bounded search returned the existing Ealing Safe Space and West London NHS crisis route already in the catalogue. A recovery-house result used a more restricted clinical pathway and the short search did not establish a clear public self-access route, so no additional urgent-help listing was proposed.",
+      "candidates": []
+    },
+    {
+      "key": "[\"ealing\",\"Money and benefits\"]",
+      "outcome": "completed",
+      "queries": [
+        "site:ealing.gov.uk OR site:citizensealing.org.uk Ealing benefits debt money advice local service",
+        "site:directory.ealing.gov.uk Ealing money benefits debt advice support"
+      ],
+      "summary": "The search found one council benefits-advice service with a distinct public telephone route for all Ealing residents. Ealing Advice Service and the Crisis and Resilience Fund were already listed, while other results had narrower eligibility or overlapped existing support.",
+      "candidates": [
+        {
+          "resource": {
+            "name": "Ealing Community Benefits Team",
+            "directoryId": "ealing",
+            "category": "Money and benefits",
+            "description": "Council advice about UK welfare benefits, from initial claims through to social security appeal tribunal, with signposting to other local support.",
+            "who": "Ealing residents who need information or advice about welfare benefits. A separate visiting service is available through internal referral for some residents receiving homecare or residential care.",
+            "access": "Call the public benefits advice line during the opening times shown on the council page. Reception visits are by appointment, and the visiting service requires referral by a care manager or the financial assessment team.",
+            "check": "The public advice line is for Ealing residents. The home-visiting route has additional social-care eligibility and an internal referral process; ask the team what support applies to you.",
+            "url": "https://www.ealing.gov.uk/info/201148/community_advice/254/community_benefits_team",
+            "sourceUrl": "https://www.ealing.gov.uk/info/201148/community_advice/254/community_benefits_team",
+            "sourceOwner": "Ealing Council",
+            "coverage": "Residents of the London Borough of Ealing."
+          },
+          "checkedFields": [
+            "name",
+            "description",
+            "who",
+            "access",
+            "check",
+            "url",
+            "coverage"
+          ],
+          "sources": [
+            {
+              "url": "https://www.ealing.gov.uk/info/201148/community_advice/254/community_benefits_team",
+              "ownerType": "council",
+              "retrieval": "page",
+              "note": "The current council page confirms the Ealing-resident advice line, welfare-benefit scope, opening pattern, signposting and the separate eligibility and referral route for home visits."
+            }
+          ],
+          "evidence": "Ealing Council's current page provides a direct public advice route for borough residents and explains that the team covers welfare benefits from first claims to appeals, with additional visiting support for a narrower social-care group.",
+          "limitations": "The page does not publish waiting times or say that every case will receive representation. The visiting service is not open self-referral and applies only to specified social-care circumstances."
+        }
+      ]
+    },
+    {
+      "key": "[\"ealing\",\"Voice and advocacy\"]",
+      "outcome": "completed",
+      "queries": [
+        "site:ealing.gov.uk OR site:healthwatchealing.org.uk Ealing advocacy voice support residents service",
+        "site:directory.ealing.gov.uk Ealing advocacy independent voice service"
+      ],
+      "summary": "The bounded search found a current council-hosted participation board with a clear lived-experience audience and joining email. Healthwatch and statutory advocacy services were already represented in the directory.",
+      "candidates": [
+        {
+          "resource": {
+            "name": "Ealing Mental Health and Suicide Prevention Partnership Board",
+            "directoryId": "ealing",
+            "category": "Voice and advocacy",
+            "description": "A quarterly partnership board where residents with lived experience work with the NHS, voluntary sector and Ealing Council to improve and connect local mental health support.",
+            "who": "People with lived experience of mental health challenges and people who use mental health support services in Ealing.",
+            "access": "Email Beinvolved_ASC@ealing.gov.uk to ask about joining and the next meeting. Meetings may be online or in person.",
+            "check": "No participation payment, expenses or accessibility arrangements are published. Ask the council contact about current meeting dates and support for taking part.",
+            "url": "https://dosomethinggood.ealing.gov.uk/mental-health-and-suicide-prevention-partnership-board/",
+            "sourceUrl": "https://dosomethinggood.ealing.gov.uk/mental-health-and-suicide-prevention-partnership-board/",
+            "sourceOwner": "Ealing Council",
+            "coverage": "People with relevant lived experience in the London Borough of Ealing."
+          },
+          "checkedFields": [
+            "name",
+            "description",
+            "who",
+            "access",
+            "url",
+            "coverage"
+          ],
+          "sources": [
+            {
+              "url": "https://dosomethinggood.ealing.gov.uk/mental-health-and-suicide-prevention-partnership-board/",
+              "ownerType": "council",
+              "retrieval": "page",
+              "note": "The current Ealing Council community page confirms the quarterly board, its lived-experience and service-user audience, local improvement purpose, online or in-person format and joining email."
+            }
+          ],
+          "evidence": "The council's current page describes a quarterly local partnership board bringing residents with lived experience together with statutory and voluntary-sector partners, and gives a direct email route to join.",
+          "limitations": "The page does not publish the next meeting date, participation payment, expenses, accessibility arrangements or whether everyone who enquires can join."
+        }
+      ]
+    }
+  ],
+  "newCandidateIds": [
+    "discovery-42dfe302ea14c5654f36",
+    "discovery-88d33774a1519af9b48c",
+    "discovery-16394e301f5528acffb8",
+    "discovery-75811fea1e8a3b6063ba"
+  ],
+  "skippedCandidates": []
+}
