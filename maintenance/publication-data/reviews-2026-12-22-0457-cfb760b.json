@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "kind": "source_reviews",
+  "sourceDay": "2026-12-22",
+  "applied": [
+    {
+      "id": "camden-housing-after-hospital",
+      "checkedOn": "2026-12-22",
+      "fields": [],
+      "beforeFingerprint": "a0367a087924929dddb8162bc94253e97482f1613e4150dbaed2358ae62255c7",
+      "afterFingerprint": "a0367a087924929dddb8162bc94253e97482f1613e4150dbaed2358ae62255c7"
+    },
+    {
+      "id": "ealing-law-centre",
+      "checkedOn": "2026-12-22",
+      "fields": [],
+      "beforeFingerprint": "4fde710b478edb3e3bc5bb0b37b7488f2e30ebcc8d0f09085b60e5fe2d8878f8",
+      "afterFingerprint": "4fde710b478edb3e3bc5bb0b37b7488f2e30ebcc8d0f09085b60e5fe2d8878f8"
+    },
+    {
+      "id": "harrow-discovered-4a4be2415f45",
+      "checkedOn": "2026-12-22",
+      "fields": [
+        "phone"
+      ],
+      "beforeFingerprint": "307e98b34ead05d36831accf6db5d319bf1f1c1fee8569376de342661a1b89cf",
+      "afterFingerprint": "4df52d18dcc230f78b321d083f7c0d59ea599db7b4242f84f5e25b3a77783299"
+    },
+    {
+      "id": "harrow-housing",
+      "checkedOn": "2026-12-22",
+      "fields": [],
+      "beforeFingerprint": "f4009ec5b81e1aaa30c1c07841535b4387fe02d5875900dfae8d2dceca7294c8",
+      "afterFingerprint": "f4009ec5b81e1aaa30c1c07841535b4387fe02d5875900dfae8d2dceca7294c8"
+    },
+    {
+      "id": "hillingdon-trinity",
+      "checkedOn": "2026-12-22",
+      "fields": [],
+      "beforeFingerprint": "07ec4823c9cff31284ab762189137c5974f31ccff4261326b1411ca7477e66d0",
+      "afterFingerprint": "07ec4823c9cff31284ab762189137c5974f31ccff4261326b1411ca7477e66d0"
+    },
+    {
+      "id": "kensington-chelsea-housing-solutions",
+      "checkedOn": "2026-12-22",
+      "fields": [],
+      "beforeFingerprint": "ee1f078fcbf46683ba694ef4a82813cc3a166e82f21c36e94ac3b875b326680e",
+      "afterFingerprint": "ee1f078fcbf46683ba694ef4a82813cc3a166e82f21c36e94ac3b875b326680e"
+    },
+    {
+      "id": "milton-keynes-housing-solutions",
+      "checkedOn": "2026-12-22",
+      "fields": [],
+      "beforeFingerprint": "7b2314a3996f5a8eaf829ce914995d53b873aa5f4aebf3a8c58c6bb42c5e29bb",
+      "afterFingerprint": "7b2314a3996f5a8eaf829ce914995d53b873aa5f4aebf3a8c58c6bb42c5e29bb"
+    },
+    {
+      "id": "milton-keynes-shelter-mk",
+      "checkedOn": "2026-12-22",
+      "fields": [],
+      "beforeFingerprint": "e25f2bb9d9de90d1ff5120b70002a02bd3fd731fca5b2f25db7cfcf8c99aef3c",
+      "afterFingerprint": "e25f2bb9d9de90d1ff5120b70002a02bd3fd731fca5b2f25db7cfcf8c99aef3c"
+    }
+  ],
+  "skipped": []
+}
