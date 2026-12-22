@@ -1213,6 +1213,256 @@
       "findings": [],
       "kind": "regular",
       "fingerprint": "232a0c6bfa9d04af187687dcaaed9df5855e990a75e1627c29a5cc7c1f917d32"
+    },
+    {
+      "id": "kensington-chelsea-refettorio-felix",
+      "status": "no_change_found",
+      "summary": "Refettorio Felix's readable provider pages confirm the open-door community kitchen, weekday three-course lunch, Earl's Court location, listed telephone number and support for people experiencing homelessness, loneliness, substance use, mental-health difficulties or other hardship. The normal lunch remains Monday to Friday, noon to 2pm, on a first-come basis. Holiday hours and prices were not inferred.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.refettoriofelix.com/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable provider homepage confirms the community-kitchen and drop-in offer in Earl's Court and the groups it supports."
+        },
+        {
+          "url": "https://www.refettoriofelix.com/programmes-1",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable provider programme page confirms the food, company and practical-support offer."
+        },
+        {
+          "url": "https://www.refettoriofelix.com/lunch-service",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable provider lunch page confirms the three-course weekday lunch, noon–2pm timing, open-door access, first-come arrangement, address and telephone number."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "316ac26af6a6a12447219a5e341dcb6779e50de7e3229179ea81db8803192c77"
+    },
+    {
+      "id": "kensington-chelsea-restart-react",
+      "status": "no_change_found",
+      "summary": "RESTART Lives' readable REACT page confirms the Friday adults-only drop-in at St Columba's, the 6.30pm–8.30pm session, food from around 7pm, hot meal, company and optional one-to-one support. It remains for people sleeping rough, homeless, at risk of homelessness or rebuilding life after homelessness. No change was found in the checked fields.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.restartlives.org/react-drop-in",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable provider page confirms the named offer, audience, location, Friday schedule, food timing, optional support and alcohol/drug restriction."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "2825da3fbea7f7e5ee9eee09d2aa00bfa699b7f3e9a2b4af53d8e0a4eef835bf"
+    },
+    {
+      "id": "milton-keynes-community-fridges",
+      "status": "no_change_found",
+      "summary": "MK Community Fridge's readable provider pages confirm that everyone can use the network without eligibility criteria or a referral. They retain the one-bag-per-household and item limits, and describe the £1 contribution as voluntary for people who can afford it. Current stock and individual location hours were not inferred.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.mkcommunityfridge.org/how-to-use-the-fridge.html",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable provider page confirms the reusable-bag request, one bag per household, maximum 10 items and maximum three of the same item."
+        },
+        {
+          "url": "https://www.mkcommunityfridge.org/faq--further-information.html",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable provider FAQ confirms open access, no referral or eligibility criteria and a voluntary £1 contribution where affordable."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "cb163b05b603f88265eef1059642331affba1aa30f41352f69a0f4c8bcdfc031"
+    },
+    {
+      "id": "milton-keynes-food-bank",
+      "status": "no_change_found",
+      "summary": "MK Food Bank's readable provider pages confirm direct requests, the listed telephone route, weekday helpline, six-digit collection number, household identification and limit of six parcels per year before further support is discussed. Its current seasonal notice says it closes after 23 December 2026 and reopens on 4 January 2027, with limited emergency opening at Unity Park and Hedgerows. Exact holiday slots were not independently verified.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://mkfoodbank.org.uk/contact-us-2/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable provider page confirms current contact routes, weekday helpline, collection process, parcel limit and seasonal closure notice."
+        },
+        {
+          "url": "https://mkfoodbank.org.uk/i-need-help/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable provider help page confirms direct access, household identification, dietary/cooking-needs discussion and collection process."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "82effe861ca1e8b41cfa898a3eb582c9767c3bf8000abcc8702d9692ddf754c7"
+    },
+    {
+      "id": "richmond-upon-thames-discovered-d274dd1c200f",
+      "status": "changes_found",
+      "summary": "Richmond Foodbank's readable provider pages confirm the voucher route, Citizens Advice access, collection-centre coverage and Ham Youth Centre's temporary refurbishment closure. Its current contact page explicitly says the former mobile number is no longer in use and directs people to 020 8940 0274, with the line monitored on Monday or Thursday afternoons. The supported telephone addition is ready to publish; no reopening date or festive hours were inferred.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "coverage",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://richmond.foodbank.org.uk/get-help/how-to-get-help/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable provider help page confirms the voucher route, Citizens Advice access, dietary-needs discussion and agency signposting."
+        },
+        {
+          "url": "https://richmond.foodbank.org.uk/locations/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable provider locations page confirms collection centres and marks Ham Youth Centre temporarily closed for refurbishment."
+        },
+        {
+          "url": "https://richmond.foodbank.org.uk/contact-us/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable current provider contact page explicitly says the mobile number is no longer in use and gives the replacement landline, monitored on Monday or Thursday afternoons."
+        }
+      ],
+      "findings": [
+        {
+          "field": "phone",
+          "currentValue": "",
+          "proposedValue": "020 8940 0274",
+          "reason": "Richmond Foodbank's current contact page explicitly directs callers to this landline and says its former mobile number is no longer in use.",
+          "sourceUrl": "https://richmond.foodbank.org.uk/contact-us/",
+          "evidence": "The provider states that its mobile phone is no longer in use, gives 020 8940 0274 as the current number and says the line is monitored on Monday or Thursday afternoons.",
+          "priority": "urgent"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "a187241596bb7a3d61d21cdc0fbc6bb5489c05d330344cc68826d34d3f5bd43d"
+    },
+    {
+      "id": "surrey-epsom-ewell-foodbank",
+      "status": "no_change_found",
+      "summary": "Epsom and Ewell Foodbank's readable provider pages confirm the local-agency voucher route, listed telephone number, collection sites and discussion of dietary needs. The locations page distinguishes food collection from warehouse donation hours. Exact postcode eligibility was not confirmed.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://epsomewell.foodbank.org.uk/get-help/how-to-get-help/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable provider help page confirms the voucher route, telephone contact and dietary-needs discussion."
+        },
+        {
+          "url": "https://epsomewell.foodbank.org.uk/locations/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable provider locations page confirms collection centres and distinguishes them from warehouse donation hours."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "17cf05442ddc0fd326a405012ed4a7282cd145f17269e47c8445d80fd7ebbcd5"
+    },
+    {
+      "id": "westminster-abbey-centre-pantry",
+      "status": "no_change_found",
+      "summary": "The Abbey Centre's readable pantry page confirms the £5 weekly cost, at least 10 items, address- or school-based eligibility, priority near the centre in south Westminster, membership registration and appointment route. It retains Wednesday and Friday shopping from 9am to 3pm and the listed telephone number. Current places were not inferred.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.theabbeycentre.org.uk/community-pantry/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable provider page confirms the cost, item allowance, eligibility, priority area, membership and appointment process, hours and telephone number."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "aa9dd463f128c82c64a067479ee020f66575b25d2ee070c34710cf94daf617a3"
+    },
+    {
+      "id": "wider-foodbank-how-to",
+      "status": "no_change_found",
+      "summary": "Citizens Advice's readable England guide confirms that most food banks use a referral and voucher, while some do not require one. It confirms Citizens Advice eligibility checks, the option to ask the food bank which local organisation can help, specific-day checks and discussion of allergies or dietary needs. No change was found in the checked fields.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.citizensadvice.org.uk/debt-and-money/food-bank/using-a-food-bank/",
+          "ownerType": "official_network",
+          "retrieval": "page",
+          "note": "Readable Citizens Advice guide confirms the England referral and voucher process, exceptions, day restrictions and dietary-needs advice."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "baf7191f7bd20a76671137b27c5d1bc324a9750bd95adf0b21017d5ca88eb788"
     }
   ]
 }

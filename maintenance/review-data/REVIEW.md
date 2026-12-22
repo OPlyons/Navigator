@@ -9,6 +9,15 @@ Automated source checks do not confirm availability. Evidence-backed factual upd
 
 ## Findings
 
+### Richmond Foodbank — food parcels and vouchers — richmond-upon-thames
+Field: **phone** · **Priority review**
+- Current: 
+- Suggested: 020 8940 0274
+- Why: Richmond Foodbank's current contact page explicitly directs callers to this landline and says its former mobile number is no longer in use.
+- Evidence summary: The provider states that its mobile phone is no longer in use, gives 020 8940 0274 as the current number and says the line is monitored on Monday or Thursday afternoons.
+- Source: <https://richmond.foodbank.org.uk/contact-us/>
+- First found: 2026-12-22; last seen: 2026-12-22.
+
 ### Surrey and North East Hampshire mental health crisis line — surrey
 Field: **who** · **Priority review**
 - Current: People of all ages in Surrey or North East Hampshire who need urgent mental health support.
@@ -26,33 +35,6 @@ Field: **phone**
 - Evidence summary: The provider’s indexed contact section displays Tel: 020 8437 6796; the live page was not readable through the research tool.
 - Source: <https://www.dawncharitabletrust.org.uk/about-us/>
 - First found: 2026-12-21; last seen: 2026-12-22.
-
-### Hammersmith and Fulham Foodbank — getting a food parcel — hammersmith-fulham
-Field: **phone**
-- Current: 
-- Suggested: 020 7731 3693
-- Why: The provider’s current locations page publishes this number for foodbank enquiries and exceptional delivery enquiries.
-- Evidence summary: The readable provider locations page says to ring 020 7731 3693 for the foodbank and for exceptional delivery enquiries.
-- Source: <https://hammersmithfulham.foodbank.org.uk/locations/>
-- First found: 2026-12-22; last seen: 2026-12-22.
-
-### Hounslow FoodBox — emergency food parcels — hounslow
-Field: **access**
-- Current: Ask a registered FoodBox partner, such as the council Community Hub, about a voucher. If you are unsure where to start, email info@hounslowfoodbox.org.uk and ask for help finding a partner.
-- Suggested: Ask a registered FoodBox partner, such as the council Community Hub, about a voucher. If you are unsure where to start, call 07719 891787 or email info@hounslowfoodbox.org.uk and ask for help finding a partner.
-- Why: The provider’s current support page says people cannot self-refer but may call the office or email for help finding a referral partner.
-- Evidence summary: The readable provider page lists the office number and email immediately after explaining that self-referral is not available.
-- Source: <https://hounslowfoodbox.org.uk/need-support/>
-- First found: 2026-12-22; last seen: 2026-12-22.
-
-### Hounslow FoodBox — emergency food parcels — hounslow
-Field: **phone**
-- Current: 
-- Suggested: 07719 891787
-- Why: The provider’s current support page publishes this office number for help finding a referral partner and for food-parcel collections and donations.
-- Evidence summary: The readable provider page lists 07719 891787 in its support instructions and contact section.
-- Source: <https://hounslowfoodbox.org.uk/need-support/>
-- First found: 2026-12-22; last seen: 2026-12-22.
 
 
 ## Could not verify

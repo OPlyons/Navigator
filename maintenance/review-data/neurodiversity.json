@@ -9253,12 +9253,12 @@
       "sourceUrls": [
         "https://www.rbkc.gov.uk/kb5/rbkc/fis/service.page?id=VBn3dIQmVq0"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": "2026-12-21",
-      "lastOutcome": "unable_to_verify",
-      "evidence": "The displayed RBKC council destination could not be read. An indexed official booklet mentions NAS ASSIST Ealing and Hammersmith and Fulham, but it is undated in the search result and does not establish that current groups are meeting. The previous successful date is preserved and the offer remains labelled for provider confirmation.",
+      "lastSuccessfulCheck": "2026-12-22",
+      "nextEligibleCheck": "2027-01-12",
+      "dueOn": "2027-01-19",
+      "lastAttempt": "2026-12-22",
+      "lastOutcome": "source_confirmed",
+      "evidence": "The displayed RBKC service destination was not readable, but a current readable Hammersmith and Fulham Council ASSIST London guide confirms the National Autistic Society service is commissioned for adults in Ealing and three other boroughs. It confirms free one-to-one appointments and groups for autistic adults, including people seeking diagnosis, subject to the stated social-care eligibility condition. This is limited council confirmation; current group dates and places were not verified.",
       "attempts": [
         {
           "day": "2026-12-21",
@@ -9269,11 +9269,20 @@
           ],
           "evidence": "The displayed RBKC council destination could not be read. An indexed official booklet mentions NAS ASSIST Ealing and Hammersmith and Fulham, but it is undated in the search result and does not establish that current groups are meeting. The previous successful date is preserved and the offer remains labelled for provider confirmation.",
           "nextRetry": "2026-12-22"
+        },
+        {
+          "day": "2026-12-22",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://www.rbkc.gov.uk/kb5/rbkc/fis/service.page?id=VBn3dIQmVq0",
+            "https://www.lbhf.gov.uk/sites/default/files/2023-07/about_assist.pdf"
+          ],
+          "evidence": "The displayed RBKC service destination was not readable, but a current readable Hammersmith and Fulham Council ASSIST London guide confirms the National Autistic Society service is commissioned for adults in Ealing and three other boroughs. It confirms free one-to-one appointments and groups for autistic adults, including people seeking diagnosis, subject to the stated social-care eligibility condition. This is limited council confirmation; current group dates and places were not verified."
         }
       ],
       "retryCount": 0,
-      "consecutiveFailures": 1,
-      "nextRetry": "2026-12-22"
+      "consecutiveFailures": 0,
+      "nextRetry": null
     },
     "mfXb5f5n": {
       "title": "Brilliant Minds",
@@ -9363,12 +9372,12 @@
         "https://www.entitledto.co.uk/",
         "https://benefits-calculator.turn2us.org.uk/AboutYou"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-22",
-      "dueOn": "2026-12-22",
-      "lastAttempt": "2026-12-21",
-      "lastOutcome": "unable_to_verify",
-      "evidence": "The current Turn2us calculator and official guidance confirm its free benefits estimate. The displayed Entitledto destination was not readable and current official indexing did not establish its content, so both displayed calculators could not be confirmed. Keep both links and retry; no closure is inferred.",
+      "lastSuccessfulCheck": "2026-12-22",
+      "nextEligibleCheck": "2027-01-12",
+      "dueOn": "2027-01-19",
+      "lastAttempt": "2026-12-22",
+      "lastOutcome": "source_confirmed",
+      "evidence": "Both displayed calculator routes were checked. Turn2us has a current readable free and confidential calculator. Entitledto's direct page was not readable, but current GOV.UK guidance names both Entitledto and Turn2us as independent, free and anonymous benefits calculators. This is limited authoritative-network confirmation; individual entitlement estimates and the calculators' accuracy for a particular person were not verified.",
       "attempts": [
         {
           "day": "2026-12-21",
@@ -9379,11 +9388,21 @@
           ],
           "evidence": "The current Turn2us calculator and official guidance confirm its free benefits estimate. The displayed Entitledto destination was not readable and current official indexing did not establish its content, so both displayed calculators could not be confirmed. Keep both links and retry; no closure is inferred.",
           "nextRetry": "2026-12-22"
+        },
+        {
+          "day": "2026-12-22",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://www.entitledto.co.uk/",
+            "https://benefits-calculator.turn2us.org.uk/AboutYou",
+            "https://www.gov.uk/benefits-calculators"
+          ],
+          "evidence": "Both displayed calculator routes were checked. Turn2us has a current readable free and confidential calculator. Entitledto's direct page was not readable, but current GOV.UK guidance names both Entitledto and Turn2us as independent, free and anonymous benefits calculators. This is limited authoritative-network confirmation; individual entitlement estimates and the calculators' accuracy for a particular person were not verified."
         }
       ],
-      "nextRetry": "2026-12-22",
+      "nextRetry": null,
       "retryCount": 0,
-      "consecutiveFailures": 1
+      "consecutiveFailures": 0
     },
     "nf0ZpXPt": {
       "title": "Daisy Connections speed friending",
@@ -10348,13 +10367,26 @@
       "sourceUrls": [
         "https://www.youtube.com/watch?v=u65fTxM-W2k"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-22",
+      "nextEligibleCheck": "2027-01-12",
+      "dueOn": "2027-01-19",
+      "lastAttempt": "2026-12-22",
+      "lastOutcome": "source_confirmed",
+      "evidence": "The displayed YouTube destination is currently indexed with the exact Autistic Selves video title and publisher. Its description identifies the lived-experience discussion of autistic masking, camouflaging and dissociative identity disorder and includes the creator's disclaimer that it is personal experience rather than professional advice. This confirms the named video and route; the video's clinical claims were not independently assessed.",
+      "attempts": [
+        {
+          "day": "2026-12-22",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=u65fTxM-W2k"
+          ],
+          "evidence": "The displayed YouTube destination is currently indexed with the exact Autistic Selves video title and publisher. Its description identifies the lived-experience discussion of autistic masking, camouflaging and dissociative identity disorder and includes the creator's disclaimer that it is personal experience rather than professional advice. This confirms the named video and route; the video's clinical claims were not independently assessed.",
+          "kind": "routine_review"
+        }
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
     },
     "unZLg7TS": {
       "title": "Monotropism",
@@ -10809,12 +10841,12 @@
     "asOf": "2026-12-22",
     "total": 293,
     "sourceChecksOverdue": 0,
-    "eligibleRemaining": 19,
+    "eligibleRemaining": 17,
     "firstDueOn": "2026-12-22",
-    "remainingDueByFirstDeadline": 30,
-    "remainingCapacityByFirstDeadline": 3,
+    "remainingDueByFirstDeadline": 27,
+    "remainingCapacityByFirstDeadline": 0,
     "minimumShortfallByFirstDeadline": 27,
     "capacitySufficient": false,
-    "note": "A supplementary review on 18 December matched 160 named resources to their linked content. It is separate from the 123 routine attempts since 15 December. 30 remain due by 22 December, including 13 unresolved retries. One scheduled batch remains today with capacity for 3 resources, leaving a minimum shortfall of 27. The named EACH employment offer remains unconfirmed."
+    "note": "A supplementary review on 18 December matched 160 named resources to their linked content. It is separate from the 126 routine attempts since 15 December. 27 remain due by 22 December, including 11 unresolved retries. No scheduled capacity remains today, leaving a minimum shortfall of 27. The named EACH employment offer remains unconfirmed."
   }
 }
