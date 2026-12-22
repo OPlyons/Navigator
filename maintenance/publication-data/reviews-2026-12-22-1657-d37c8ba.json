@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "kind": "source_reviews",
+  "sourceDay": "2026-12-22",
+  "applied": [
+    {
+      "id": "brent-sufra-food",
+      "checkedOn": "2026-12-22",
+      "fields": [],
+      "beforeFingerprint": "6ed4e562bafdb3f9b91f82c93da7d956edd8b3fd40924623c3615da7e3a2806a",
+      "afterFingerprint": "6ed4e562bafdb3f9b91f82c93da7d956edd8b3fd40924623c3615da7e3a2806a"
+    },
+    {
+      "id": "brent-sufra-kitchen",
+      "checkedOn": "2026-12-22",
+      "fields": [],
+      "beforeFingerprint": "8293328e65058861c46da932a34c6a9bfa95f16b0dfe248caf9209ee9f535464",
+      "afterFingerprint": "8293328e65058861c46da932a34c6a9bfa95f16b0dfe248caf9209ee9f535464"
+    },
+    {
+      "id": "hammersmith-fulham-discovered-82ad1b34fa3f",
+      "checkedOn": "2026-12-22",
+      "fields": [
+        "phone"
+      ],
+      "beforeFingerprint": "f5516914357323e7865e8b811564e3c01bae12868ba9477c6b05258a3ff732c4",
+      "afterFingerprint": "8dc1488fcce9a44d74f2572330c8346c1b6ab71a2480844dcd52c6b512e2e770"
+    },
+    {
+      "id": "hillingdon-foodbank",
+      "checkedOn": "2026-12-22",
+      "fields": [],
+      "beforeFingerprint": "d364e956dc21a4ed0313c2fe5bdf2fdbfccf9cde9aa73118c2022ce1e413d25c",
+      "afterFingerprint": "d364e956dc21a4ed0313c2fe5bdf2fdbfccf9cde9aa73118c2022ce1e413d25c"
+    },
+    {
+      "id": "hounslow-discovered-6895c1c99c9d",
+      "checkedOn": "2026-12-22",
+      "fields": [
+        "access",
+        "phone"
+      ],
+      "beforeFingerprint": "6aaa75336ba61b95d409c645e651219ead4379e13bc1931066c2903f3dd0b54f",
+      "afterFingerprint": "a5b40ef135b042ffcff620e10d46106b6998b674899451d3310cc7356405e730"
+    },
+    {
+      "id": "islington-access-hubs",
+      "checkedOn": "2026-12-22",
+      "fields": [],
+      "beforeFingerprint": "3382a96203a819d53877e489388fc85313dd697d0c7ee153b90c61a17026b00e",
+      "afterFingerprint": "3382a96203a819d53877e489388fc85313dd697d0c7ee153b90c61a17026b00e"
+    },
+    {
+      "id": "islington-discovered-05f45a946bb5",
+      "checkedOn": "2026-12-22",
+      "fields": [],
+      "beforeFingerprint": "0ff2918934458e75b58d05d5165de501aca7b2f54aeaf2d68bfe716fefe133b0",
+      "afterFingerprint": "0ff2918934458e75b58d05d5165de501aca7b2f54aeaf2d68bfe716fefe133b0"
+    },
+    {
+      "id": "kensington-chelsea-foodbank",
+      "checkedOn": "2026-12-22",
+      "fields": [],
+      "beforeFingerprint": "232a0c6bfa9d04af187687dcaaed9df5855e990a75e1627c29a5cc7c1f917d32",
+      "afterFingerprint": "232a0c6bfa9d04af187687dcaaed9df5855e990a75e1627c29a5cc7c1f917d32"
+    }
+  ],
+  "skipped": []
+}
