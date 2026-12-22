@@ -6639,7 +6639,7 @@
     },
     {
       "id": "discovery-42dfe302ea14c5654f36",
-      "status": "proposed",
+      "status": "added",
       "firstSeen": "2026-12-22",
       "sourceCheckedOn": "2026-12-22",
       "resource": {
@@ -6679,11 +6679,14 @@
         "coverage"
       ],
       "evidence": "Luminus states that it is responsible for the Surrey service and works with Surrey Independent Living Charity to help people understand the NHS complaints process, prepare complaints and attend meetings. The NHS commissioning page confirms the service for Surrey residents and its independent, confidential access.",
-      "limitations": "Current waiting times and the level of casework offered in each situation are not published. The service is limited to NHS complaints and does not provide legal or medical advice."
+      "limitations": "Current waiting times and the level of casework offered in each situation are not published. The service is limited to NHS complaints and does not provide legal or medical advice.",
+      "publishedResourceId": "surrey-discovered-f6a691445b29",
+      "publishedCommit": "cd7f3e0d8b0951b40fcc51d069b7235df9bde798",
+      "publishedOn": "2026-12-22"
     },
     {
       "id": "discovery-88d33774a1519af9b48c",
-      "status": "proposed",
+      "status": "added",
       "firstSeen": "2026-12-22",
       "sourceCheckedOn": "2026-12-22",
       "resource": {
@@ -6716,11 +6719,14 @@
         "coverage"
       ],
       "evidence": "Surrey Community Action's current page describes a county-wide outreach project for Gypsy, Roma and Traveller adults and families, with direct access and one-to-one help across several practical areas.",
-      "limitations": "The page does not publish current capacity, response times, costs or detailed eligibility beyond the stated community and Surrey coverage."
+      "limitations": "The page does not publish current capacity, response times, costs or detailed eligibility beyond the stated community and Surrey coverage.",
+      "publishedResourceId": "surrey-discovered-a4d338afa028",
+      "publishedCommit": "cd7f3e0d8b0951b40fcc51d069b7235df9bde798",
+      "publishedOn": "2026-12-22"
     },
     {
       "id": "discovery-16394e301f5528acffb8",
-      "status": "proposed",
+      "status": "added",
       "firstSeen": "2026-12-22",
       "sourceCheckedOn": "2026-12-22",
       "resource": {
@@ -6754,11 +6760,14 @@
         "coverage"
       ],
       "evidence": "Ealing Council's current page provides a direct public advice route for borough residents and explains that the team covers welfare benefits from first claims to appeals, with additional visiting support for a narrower social-care group.",
-      "limitations": "The page does not publish waiting times or say that every case will receive representation. The visiting service is not open self-referral and applies only to specified social-care circumstances."
+      "limitations": "The page does not publish waiting times or say that every case will receive representation. The visiting service is not open self-referral and applies only to specified social-care circumstances.",
+      "publishedResourceId": "ealing-discovered-c9d6a683f306",
+      "publishedCommit": "cd7f3e0d8b0951b40fcc51d069b7235df9bde798",
+      "publishedOn": "2026-12-22"
     },
     {
       "id": "discovery-75811fea1e8a3b6063ba",
-      "status": "proposed",
+      "status": "added",
       "firstSeen": "2026-12-22",
       "sourceCheckedOn": "2026-12-22",
       "resource": {
@@ -6791,7 +6800,10 @@
         "coverage"
       ],
       "evidence": "The council's current page describes a quarterly local partnership board bringing residents with lived experience together with statutory and voluntary-sector partners, and gives a direct email route to join.",
-      "limitations": "The page does not publish the next meeting date, participation payment, expenses, accessibility arrangements or whether everyone who enquires can join."
+      "limitations": "The page does not publish the next meeting date, participation payment, expenses, accessibility arrangements or whether everyone who enquires can join.",
+      "publishedResourceId": "ealing-discovered-38088076fda6",
+      "publishedCommit": "cd7f3e0d8b0951b40fcc51d069b7235df9bde798",
+      "publishedOn": "2026-12-22"
     }
   ]
 }
