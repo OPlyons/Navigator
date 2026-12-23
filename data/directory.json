@@ -26750,8 +26750,8 @@
         "benefits",
         "forms"
       ],
-      "lastChecked": "2026-12-17",
-      "nextReview": "2027-01-14",
+      "lastChecked": "2026-12-23",
+      "nextReview": "2027-01-20",
       "sourceUrl": "https://www.gov.uk/attendance-allowance/how-to-claim",
       "sourceOwner": "Department for Work and Pensions",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -26760,7 +26760,7 @@
         "older"
       ],
       "sourceCheck": {
-        "date": "2026-12-17",
+        "date": "2026-12-23",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -26771,7 +26771,7 @@
           "phone",
           "url"
         ],
-        "notes": "GOV.UK confirms the State Pension age and care or supervision requirements, online and postal claims, the helpline, Relay UK and BSL. Its dated Christmas and New Year hours match the existing notice.",
+        "notes": "GOV.UK still confirms State Pension age and care or supervision eligibility, online or postal claims, the listed helpline, Relay UK and BSL. The dated Christmas and New Year opening notice still matches the listing.",
         "evidenceUrls": [
           "https://www.gov.uk/attendance-allowance/how-to-claim",
           "https://www.gov.uk/attendance-allowance/eligibility"
@@ -27359,8 +27359,8 @@
         "forms",
         "local adviser"
       ],
-      "lastChecked": "2026-12-17",
-      "nextReview": "2027-01-14",
+      "lastChecked": "2026-12-23",
+      "nextReview": "2027-01-20",
       "sourceUrl": "https://www.citizensadvice.org.uk/about-us/contact-us/",
       "sourceOwner": "Citizens Advice",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -27377,7 +27377,7 @@
         "money"
       ],
       "sourceCheck": {
-        "date": "2026-12-17",
+        "date": "2026-12-23",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -27389,10 +27389,9 @@
           "url",
           "coverage"
         ],
-        "notes": "Citizens Advice confirms the free England Adviceline, usual weekday hours, Relay UK and the local finder for England and Wales. Local coverage and opening hours vary.",
+        "notes": "Citizens Advice still lists the free England Adviceline, its usual weekday hours, Relay UK and the England and Wales local finder. It also says most local offices can only help people who live or work in their area.",
         "evidenceUrls": [
-          "https://www.citizensadvice.org.uk/about-us/contact-us/",
-          "https://www.citizensadvice.org.uk/about-us/contact-us/nearby/"
+          "https://www.citizensadvice.org.uk/about-us/contact-us/"
         ]
       }
     },
@@ -28329,8 +28328,8 @@
         "debt",
         "financial hardship"
       ],
-      "lastChecked": "2026-12-17",
-      "nextReview": "2027-01-14",
+      "lastChecked": "2026-12-23",
+      "nextReview": "2027-01-20",
       "sourceUrl": "https://www.trussell.org.uk/help-and-advice/help-through-hardship-helpline",
       "sourceOwner": "Trussell and Citizens Advice",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -28344,7 +28343,7 @@
       ],
       "national": true,
       "sourceCheck": {
-        "date": "2026-12-17",
+        "date": "2026-12-23",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -28356,11 +28355,9 @@
           "url",
           "coverage"
         ],
-        "notes": "Trussell confirms free advice for people in England and Wales, weekday hours, interpreting, BSL and Relay UK. The published Christmas break matches the listed days and times. Advisers can help people find where to get a food voucher.",
+        "notes": "Trussell still confirms free confidential advice and emergency support for people in England and Wales, the listed weekday hours and phone, and help with benefits, grants and emergency essentials. The dated holiday closure still matches the listing.",
         "evidenceUrls": [
-          "https://www.trussell.org.uk/help-and-advice/help-through-hardship-helpline",
-          "https://www.trussell.org.uk/help-and-advice/getting-help-over-christmas",
-          "https://www.trussell.org.uk/our-work/what-we-do/how-food-banks-work"
+          "https://www.trussell.org.uk/help-and-advice/help-through-hardship-helpline"
         ]
       },
       "serviceNotice": {
@@ -29507,8 +29504,8 @@
         "low income",
         "forms"
       ],
-      "lastChecked": "2026-12-17",
-      "nextReview": "2027-01-14",
+      "lastChecked": "2026-12-23",
+      "nextReview": "2027-01-20",
       "sourceUrl": "https://www.gov.uk/pension-credit/how-to-claim",
       "sourceOwner": "Department for Work and Pensions",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -29516,7 +29513,7 @@
         "older"
       ],
       "sourceCheck": {
-        "date": "2026-12-17",
+        "date": "2026-12-23",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -29525,13 +29522,13 @@
           "access",
           "check",
           "phone",
-          "url"
+          "url",
+          "coverage"
         ],
-        "notes": "GOV.UK confirms when you can start a claim, which online route to use and how to apply by phone or post.",
+        "notes": "GOV.UK still confirms State Pension age eligibility, partner and residence rules, applications from four months before State Pension age, the online requirement, phone claims and the listed claim-line number.",
         "evidenceUrls": [
           "https://www.gov.uk/pension-credit/how-to-claim",
-          "https://www.gov.uk/pension-credit/eligibility",
-          "https://www.gov.uk/pension-credit"
+          "https://www.gov.uk/pension-credit/eligibility"
         ]
       }
     },
@@ -32885,8 +32882,8 @@
         "free"
       ],
       "audiences": [],
-      "lastChecked": "2026-12-17",
-      "nextReview": "2027-01-14",
+      "lastChecked": "2026-12-23",
+      "nextReview": "2027-01-20",
       "sourceUrl": "https://www.gov.uk/appeal-benefit-decision",
       "sourceOwner": "HM Courts and Tribunals Service — GOV.UK",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -32900,7 +32897,7 @@
         "money"
       ],
       "sourceCheck": {
-        "date": "2026-12-17",
+        "date": "2026-12-23",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -32911,10 +32908,9 @@
           "url",
           "coverage"
         ],
-        "notes": "GOV.UK confirms independent tribunal appeals for eligible benefits and Child Maintenance decisions. It explains free appeals, reconsideration, time limits and exceptions. Separate processes apply in Northern Ireland and for Social Security Scotland decisions.",
+        "notes": "GOV.UK still confirms independent tribunal appeals for eligible benefits and Child Maintenance decisions, the usual mandatory reconsideration step, free appeals and the usual one-month limit. Separate processes remain linked for Northern Ireland and Social Security Scotland.",
         "evidenceUrls": [
-          "https://www.gov.uk/appeal-benefit-decision",
-          "https://www.gov.uk/appeal-benefit-decision/submit-appeal"
+          "https://www.gov.uk/appeal-benefit-decision"
         ]
       }
     },
@@ -37282,13 +37278,13 @@
       "verificationStatus": "Automated source check; current availability not confirmed",
       "coverage": "Great Britain; check the route for each benefit",
       "nextStep": "Tell the benefit-paying office your discharge date and ask what needs to happen next.",
-      "lastChecked": "2026-12-17",
-      "nextReview": "2027-01-14",
+      "lastChecked": "2026-12-23",
+      "nextReview": "2027-01-20",
       "national": true,
       "phone": "",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-12-17",
+        "date": "2026-12-23",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -37298,7 +37294,7 @@
           "check",
           "url"
         ],
-        "notes": "GOV.UK asks for exact dates and the discharge destination, and lists different reporting routes by benefit. A friend or relative can call on your behalf. The guide does not confirm how any individual payment will change.",
+        "notes": "GOV.UK still says to report hospital stays and discharge details promptly, including exact dates and where the person was discharged to. It confirms that a friend or relative can call and that more than one organisation may need to be told.",
         "evidenceUrls": [
           "https://www.gov.uk/going-to-hospital-benefits"
         ]
@@ -37544,12 +37540,12 @@
       "verificationStatus": "Automated source check; current availability not confirmed",
       "coverage": "England",
       "nextStep": "Ask your hospital or clinic whether your journey qualifies and how to claim.",
-      "lastChecked": "2026-12-17",
-      "nextReview": "2027-01-14",
+      "lastChecked": "2026-12-23",
+      "nextReview": "2027-01-20",
       "national": true,
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-12-17",
+        "date": "2026-12-23",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -37558,13 +37554,11 @@
           "access",
           "check",
           "phone",
-          "url",
-          "coverage"
+          "url"
         ],
-        "notes": "The NHS confirms the financial and referral rules, a separate trip for the appointment, exclusions and advance help in some cases. NHSBSA lists the HC5(T) travel refund form for England.",
+        "notes": "The NHS still confirms the financial and specialist-referral rules, a separate trip for the appointment, routine-care exclusions, advance help in some cases, the three-month claim window, the listed NHSBSA number and the HC5(T) postal route.",
         "evidenceUrls": [
-          "https://www.nhs.uk/nhs-services/help-with-health-costs/healthcare-travel-costs-scheme-htcs/",
-          "https://faq.nhsbsa.nhs.uk/knowledgebase/article/KA-03885/en-us"
+          "https://www.nhs.uk/nhs-services/help-with-health-costs/healthcare-travel-costs-scheme-htcs/"
         ]
       }
     },
@@ -37599,13 +37593,13 @@
       "verificationStatus": "Automated source check; current availability not confirmed",
       "coverage": "England, Scotland and Wales",
       "nextStep": "Ask your energy supplier about extra support while you recover at home.",
-      "lastChecked": "2026-12-17",
-      "nextReview": "2027-01-14",
+      "lastChecked": "2026-12-23",
+      "nextReview": "2027-01-20",
       "national": true,
       "phone": "",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-12-17",
+        "date": "2026-12-23",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -37615,7 +37609,7 @@
           "check",
           "url"
         ],
-        "notes": "Ofgem confirms extra help during disruption, accessible bills and how to join. The page gives examples of who can ask for support but does not list the countries covered.",
+        "notes": "Ofgem still confirms extra help from suppliers and network operators, eligible circumstances including disability, mental health conditions and recovery after hospital, and direct registration with each supplier or operator. It also confirms the need to re-register after switching supplier.",
         "evidenceUrls": [
           "https://www.ofgem.gov.uk/your-energy-supply/how-manage-your-energy-supply/join-your-suppliers-priority-services-register"
         ]
