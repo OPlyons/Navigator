@@ -6703,11 +6703,11 @@
       ],
       "sourceUrls": [],
       "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-23",
+      "nextEligibleCheck": "2026-12-26",
       "dueOn": "2026-12-22",
-      "lastAttempt": "2026-12-22",
+      "lastAttempt": "2026-12-23",
       "lastOutcome": "unable_to_verify",
-      "evidence": "The source card remained active in today's public-board comparison, but no direct destination is displayed. A readable 2021 Hammersmith United Charities article and a 2022 news report describe Happily as a West London friendship and dating project for adults with learning disabilities and autism. No current provider page or current membership information was found, so availability remains unconfirmed and the previous successful date is preserved.",
+      "evidence": "The displayed public source card did not render and no direct route is published. The funder’s older article describes the project during the pandemic; public searches did not establish current operation or joining. Keep the existing unconfirmed wording and the previous successful date.",
       "attempts": [
         {
           "day": "2026-12-22",
@@ -6718,11 +6718,22 @@
           "evidence": "The source card remained active in today's public-board comparison, but no direct destination is displayed. A readable 2021 Hammersmith United Charities article and a 2022 news report describe Happily as a West London friendship and dating project for adults with learning disabilities and autism. No current provider page or current membership information was found, so availability remains unconfirmed and the previous successful date is preserved.",
           "nextRetry": "2026-12-23",
           "kind": "routine_review"
+        },
+        {
+          "day": "2026-12-23",
+          "outcome": "unable_to_verify",
+          "sourceUrls": [
+            "https://trello.com/c/UO6p1uRz",
+            "https://hamunitedcharities.org.uk/events/"
+          ],
+          "evidence": "The displayed public source card did not render and no direct route is published. The funder’s older article describes the project during the pandemic; public searches did not establish current operation or joining. Keep the existing unconfirmed wording and the previous successful date.",
+          "kind": "retry",
+          "nextRetry": "2026-12-26"
         }
       ],
-      "consecutiveFailures": 1,
-      "retryCount": 0,
-      "nextRetry": "2026-12-23"
+      "consecutiveFailures": 2,
+      "retryCount": 1,
+      "nextRetry": "2026-12-26"
     },
     "Ua2rdYvC": {
       "title": "One You Westminster",
@@ -7281,13 +7292,41 @@
         "https://www.mencap.org.uk/advice-and-support/social-care/advocacy",
         "https://www.pohwer.net/"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-23",
+      "nextEligibleCheck": "2027-01-13",
+      "dueOn": "2027-01-20",
+      "lastAttempt": "2026-12-23",
+      "lastOutcome": "source_confirmed",
+      "evidence": "All nine displayed destinations were readable. The pages distinguish advocacy services and self-advocacy from general advice and information. Mencap’s page explains advocacy and expressly says Mencap does not provide an advocacy service; label this as a guide. Local eligibility and places were not established.",
+      "attempts": [
+        {
+          "day": "2026-12-23",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://www.equalityadvisoryservice.com/",
+            "https://drcarlyjonesmbe.uk/",
+            "https://www.voiceability.org/",
+            "https://www.theadvocacypeople.org.uk/",
+            "https://www.peoplefirstltd.com/",
+            "https://www.citizensadvice.org.uk/",
+            "https://www.autism.org.uk/advice-and-guidance/help-and-support",
+            "https://www.mencap.org.uk/advice-and-support/social-care/advocacy",
+            "https://www.pohwer.net/"
+          ],
+          "evidence": "All nine displayed destinations were readable. The pages distinguish advocacy services and self-advocacy from general advice and information. Mencap’s page explains advocacy and expressly says Mencap does not provide an advocacy service; label this as a guide. Local eligibility and places were not established.",
+          "kind": "routine_review",
+          "finding": {
+            "field": "links[7].label",
+            "currentValue": "Mencap",
+            "proposedValue": "Mencap guide to advocacy",
+            "sourceUrls": [
+              "https://www.mencap.org.uk/advice-and-support/social-care/advocacy"
+            ]
+          }
+        }
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0
     },
     "XZMQpZ3d": {
       "title": "NeuroRocket coaching and webinars",
@@ -7459,13 +7498,25 @@
       "sourceUrls": [
         "https://www.westlondon.nhs.uk/hounslow-talking-therapies"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-23",
+      "nextEligibleCheck": "2027-01-13",
+      "dueOn": "2027-01-20",
+      "lastAttempt": "2026-12-23",
+      "lastOutcome": "source_confirmed",
+      "evidence": "West London NHS displays the Hounslow Talking Therapies service and its self-referral options, with separate instructions for 16- and 17-year-olds. The public service page was confirmed; no forms were submitted and availability was not verified.",
+      "attempts": [
+        {
+          "day": "2026-12-23",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://www.westlondon.nhs.uk/hounslow-talking-therapies"
+          ],
+          "evidence": "West London NHS displays the Hounslow Talking Therapies service and its self-referral options, with separate instructions for 16- and 17-year-olds. The public service page was confirmed; no forms were submitted and availability was not verified.",
+          "kind": "routine_review"
+        }
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0
     },
     "YN7B06dF": {
       "title": "Travel training in Barnet",
@@ -11028,13 +11079,13 @@
   "summary": {
     "asOf": "2026-12-23",
     "total": 293,
-    "sourceChecksOverdue": 18,
-    "eligibleRemaining": 8,
+    "sourceChecksOverdue": 16,
+    "eligibleRemaining": 5,
     "firstDueOn": "2026-12-22",
-    "remainingDueByFirstDeadline": 18,
+    "remainingDueByFirstDeadline": 16,
     "remainingCapacityByFirstDeadline": 0,
-    "minimumShortfallByFirstDeadline": 18,
+    "minimumShortfallByFirstDeadline": 16,
     "capacitySufficient": false,
-    "note": "A supplementary review on 18 December matched 160 named resources to their linked content. It is separate from the routine attempts since 15 December. This run checked three due historical or restricted items, but their public source cards were unreadable and no current direct destinations were available; failed attempts did not advance successful dates. 18 source checks remain overdue from 22 December, including eight still eligible later today."
+    "note": "The supplementary review on 18 December is separate from routine checks since 15 December. The advocacy links and Hounslow Talking Therapies were confirmed on 23 December. Happily remains unconfirmed; its last successful date was preserved. Overdue checks are shown separately from those eligible now."
   }
 }

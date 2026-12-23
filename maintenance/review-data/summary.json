@@ -81,6 +81,23 @@
       "firstSeen": "2026-12-23",
       "lastSeen": "2026-12-23",
       "occurrences": 1
+    },
+    {
+      "kind": "change",
+      "resourceId": "wider-universal-credit-claim",
+      "name": "Universal Credit — how to apply",
+      "area": "wider-support",
+      "field": "phone",
+      "currentValue": "",
+      "proposedValue": "0800 328 5644",
+      "reason": "Make the official phone application route usable when someone cannot apply online.",
+      "sourceUrl": "https://www.gov.uk/universal-credit/how-to-claim",
+      "evidence": "The DWP claim page gives this number under Universal Credit helpline and says people who cannot apply online can claim using the helpline.",
+      "key": "9399771dfcb79bad3fe06c2b587e55c97ab5d29b22f8f5b5ae891f6871b13324",
+      "status": "open",
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "occurrences": 1
     }
   ],
   "unableToVerify": [
@@ -4156,7 +4173,7 @@
     },
     {
       "day": "2026-12-23",
-      "regular": 40,
+      "regular": 48,
       "retries": 4
     }
   ]

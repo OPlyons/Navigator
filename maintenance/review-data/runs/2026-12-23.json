@@ -1413,6 +1413,263 @@
       "findings": [],
       "kind": "regular",
       "fingerprint": "5d0db79e52d5e8fde9336a503d36781f4d9b6b6599e8706c3aaf595131077ed7"
+    },
+    {
+      "id": "wider-universal-credit-claim",
+      "status": "changes_found",
+      "summary": "GOV.UK explains the information needed to claim, online applications, the free phone route if online claiming is not possible and free Citizens Advice Help to Claim support. The eligibility page describes qualifying conditions and the claim page links to holiday opening times.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.gov.uk/universal-credit/how-to-claim",
+          "ownerType": "official_network",
+          "retrieval": "page",
+          "note": "GOV.UK explains how to apply, lists the telephone number and links to holiday hours."
+        },
+        {
+          "url": "https://www.gov.uk/universal-credit/who-can-get-universal-credit",
+          "ownerType": "official_network",
+          "retrieval": "page",
+          "note": "GOV.UK explains who can apply."
+        }
+      ],
+      "findings": [
+        {
+          "field": "phone",
+          "currentValue": "",
+          "proposedValue": "0800 328 5644",
+          "reason": "Make the official phone application route usable when someone cannot apply online.",
+          "sourceUrl": "https://www.gov.uk/universal-credit/how-to-claim",
+          "evidence": "The DWP claim page gives this number under Universal Credit helpline and says people who cannot apply online can claim using the helpline."
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "dd36a6fc0c83bb09f2d8324393c079cf5dea9cf4906f60356e757ae582c093a0"
+    },
+    {
+      "id": "barnet-discovered-8a0ac1893f2c",
+      "status": "no_change_found",
+      "summary": "artsdepot lists Monday poetry and prose sessions from 4 January to 22 March 2027, a free taster via the box office and the published standard, supporter, subsidised and block booking prices. Check availability for individual sessions.",
+      "checkedFields": [
+        "name",
+        "description",
+        "access",
+        "check",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://www.artsdepot.co.uk/project/creative-circle/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The project page shows the activity, dates, taster and prices; the venue details are on the same page."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "9548cbb7de6eb1149cf3562517adf27544a81690aeefb48047b1adf04e56e6fe"
+    },
+    {
+      "id": "harrow-conversation-cafe",
+      "status": "no_change_found",
+      "summary": "Harrow Council confirms the support offered, proof of Harrow address, the noon Tuesday registration cutoff, what weekly sessions cannot help with and the listed contact. Its Christmas notice still says sessions resume at St Peter’s on 5 January. A separate January launch announcement has inconsistent weekday and date wording; no new venue date has been added.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.harrow.gov.uk/adult-social-care/conversation-cafe",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "Council timetable shows the Tuesday cutoff and restart; the page lists restrictions and the Café contact."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "047c75bed03690cf747e3f932c20278a17c4508b077220280e7ead00171d6207"
+    },
+    {
+      "id": "harrow-libraries",
+      "status": "no_change_found",
+      "summary": "The council describes free library membership, card and PIN computer bookings, the ten-minute grace period and two free one-hour sessions. It still lists the Roxeth refurbishment with a spring 2027 target. No assumption was made about paid time beyond the free sessions.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.harrow.gov.uk/libraries",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "Library services and the existing Roxeth notice."
+        },
+        {
+          "url": "https://www.harrow.gov.uk/libraries/public-computers-harrow-libraries",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "Computer booking rules and free allowance."
+        },
+        {
+          "url": "https://www.harrow.gov.uk/libraries/join-library",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "Online and in-person joining and PIN details."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "10de98b6e5e799e2e580bd213ac1c9abd671937f4b6a4408cc2d8c8e127fdadc"
+    },
+    {
+      "id": "hillingdon-libraries",
+      "status": "no_change_found",
+      "summary": "Hillingdon Council confirms membership for people living, working or studying in the borough, the online and full membership routes, ID and under-16 requirements, guest and member computer bookings and shutdown before closing. Branch hours vary.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://pre.hillingdon.gov.uk/libraries",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "The council library index lists services and links to holiday hours."
+        },
+        {
+          "url": "https://pre.hillingdon.gov.uk/libraries/library-membership",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "Membership rules and registration."
+        },
+        {
+          "url": "https://pre.hillingdon.gov.uk/libraries/booking-library-computer",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "Guest and member session limits and shutdown times."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "4476f96a26159193924b7909365378fea60c6dda28a6f45a0fb4a5d815dc28ce"
+    },
+    {
+      "id": "westminster-porchester-centre",
+      "status": "no_change_found",
+      "summary": "Westminster’s readable leisure directory confirms the Queensway centre, pool, gym, group exercise studio and listed phone. Indexed council holiday hours agree with the existing notice. The operator’s site was unreadable, so normal last entry, prices, individual timetables and operator access details were not confirmed.",
+      "checkedFields": [
+        "name",
+        "description",
+        "phone"
+      ],
+      "sources": [
+        {
+          "url": "https://active.westminster.gov.uk/leisure-centres/",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "Readable council directory gives the location, facilities and phone."
+        },
+        {
+          "url": "https://active.westminster.gov.uk/opening-hours-festive-period/",
+          "ownerType": "council",
+          "retrieval": "official_indexed",
+          "note": "Indexed council schedule matches the existing holiday notice."
+        },
+        {
+          "url": "https://www.everyoneactive.com/centre/porchester-centre/",
+          "ownerType": "provider",
+          "retrieval": "failed",
+          "note": "Operator page was not readable in this check."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "98f8bf0b31809972fd507a6fe77f2a1a7c7e176142b02dfbf88cdd44ee8bcd84"
+    },
+    {
+      "id": "westminster-queen-mother-sports",
+      "status": "no_change_found",
+      "summary": "Westminster’s readable leisure directory confirms the Victoria centre, pools, gym, group exercise studio and listed phone. Indexed council holiday hours agree with the existing notice. The operator’s site was unreadable, so session prices, card procedures and the individual timetable were not confirmed.",
+      "checkedFields": [
+        "name",
+        "description",
+        "phone"
+      ],
+      "sources": [
+        {
+          "url": "https://active.westminster.gov.uk/leisure-centres/",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "Readable council directory gives the location, facilities and phone."
+        },
+        {
+          "url": "https://active.westminster.gov.uk/opening-hours-festive-period/",
+          "ownerType": "council",
+          "retrieval": "official_indexed",
+          "note": "Indexed council schedule matches the existing holiday notice."
+        },
+        {
+          "url": "https://www.everyoneactive.com/centre/queen-mother-sports-centre/",
+          "ownerType": "provider",
+          "retrieval": "failed",
+          "note": "Operator page was not readable in this check."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "535ba487e874efe8230c2e12476e12c52abf341adc32c026db1b74aef09fdd80"
+    },
+    {
+      "id": "wider-london-lgbtq-centre",
+      "status": "no_change_found",
+      "summary": "The centre’s calendar and FAQ confirm community activities, its under-16 accompanied-visit rule, event-specific booking and prices, and its Southwark location. The calendar still shows the winter closure from 25 December with reopening on 7 January.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://londonlgbtqcentre.org/whats-on/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Current calendar shows event dates, booking instructions and the existing winter notice."
+        },
+        {
+          "url": "https://londonlgbtqcentre.org/faqs/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The centre explains visiting, children’s access, ticketing, prices and accessibility."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "a5db2a54dcd9064b4f87897bb13447df169f83bab569db6f166fdcf221e3dbb9"
     }
   ]
 }

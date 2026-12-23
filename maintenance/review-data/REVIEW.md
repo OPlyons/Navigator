@@ -36,6 +36,15 @@ Field: **phone**
 - Source: <https://www.dawncharitabletrust.org.uk/about-us/>
 - First found: 2026-12-21; last seen: 2026-12-23.
 
+### Universal Credit — how to apply — wider-support
+Field: **phone**
+- Current: 
+- Suggested: 0800 328 5644
+- Why: Make the official phone application route usable when someone cannot apply online.
+- Evidence summary: The DWP claim page gives this number under Universal Credit helpline and says people who cannot apply online can claim using the helpline.
+- Source: <https://www.gov.uk/universal-credit/how-to-claim>
+- First found: 2026-12-23; last seen: 2026-12-23.
+
 
 ## Could not verify
 
