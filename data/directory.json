@@ -9084,8 +9084,8 @@
         "carers",
         "navigation"
       ],
-      "lastChecked": "2026-12-17",
-      "nextReview": "2027-01-14",
+      "lastChecked": "2026-12-23",
+      "nextReview": "2027-01-20",
       "sourceUrl": "https://communitylivingwell.co.uk/how-we-can-help-mental-health/navigators-kensington-chelsea-westminster/",
       "sourceOwner": "Community Living Well",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -9093,7 +9093,7 @@
         "carers"
       ],
       "sourceCheck": {
-        "date": "2026-12-17",
+        "date": "2026-12-23",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -9103,11 +9103,11 @@
           "check",
           "url"
         ],
-        "notes": "Community Living Well describes practical help for people over 16 under GP care for mental health needs and their carers. It lists eligible practices and offers self-referral or referral through a GP. Support is usually up to six sessions.",
+        "notes": "Readable provider pages confirm practical benefits, debt and housing support, self-referral for people aged 16 and over registered with an eligible GP, and the published GP-practice list.",
         "evidenceUrls": [
           "https://communitylivingwell.co.uk/how-we-can-help-mental-health/navigators-kensington-chelsea-westminster/",
-          "https://communitylivingwell.co.uk/eligible-gp-surgeries/",
-          "https://communitylivingwell.co.uk/wellbeing-services-referral-form/"
+          "https://communitylivingwell.co.uk/self-referral-form-mental-health/",
+          "https://communitylivingwell.co.uk/eligible-gp-surgeries/"
         ]
       }
     },
@@ -11150,27 +11150,25 @@
         "money",
         "essentials"
       ],
-      "lastChecked": "2026-12-17",
-      "nextReview": "2027-01-14",
+      "lastChecked": "2026-12-23",
+      "nextReview": "2027-01-20",
       "sourceUrl": "https://www.westminster.gov.uk/cost-of-living-support",
       "sourceOwner": "Westminster City Council",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-12-17",
+        "date": "2026-12-23",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
-          "who",
           "access",
           "check",
           "url"
         ],
-        "notes": "Westminster’s hub links to support with bills, energy, food and clothing. The council lists food services by day, with different access rules, and describes its Crisis and Resilience Fund for residents in financial hardship.",
+        "notes": "Readable council pages confirm the cost-of-living hub for bills, benefits, food, energy, clothing and other essentials, with different application, referral, location and cost rules for individual services.",
         "evidenceUrls": [
           "https://www.westminster.gov.uk/cost-of-living-support",
-          "https://www.westminster.gov.uk/cost-of-living-support/the-crisis-and-resilience-fund",
           "https://www.westminster.gov.uk/cost-of-living-support/food-support-services"
         ]
       }
@@ -11193,14 +11191,14 @@
         "council tax",
         "money"
       ],
-      "lastChecked": "2026-12-17",
-      "nextReview": "2027-01-14",
+      "lastChecked": "2026-12-23",
+      "nextReview": "2027-01-20",
       "sourceUrl": "https://www.westminster.gov.uk/benefits/contact-us-about-housing-benefit-and-council-tax-support",
       "sourceOwner": "Westminster City Council",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-12-17",
+        "date": "2026-12-23",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -11211,9 +11209,9 @@
           "phone",
           "url"
         ],
-        "notes": "Westminster City Council confirms its freephone service, language support and home visit enquiries. Residents can apply, report changes and upload evidence online. Individual benefit entitlement was not assessed.",
+        "notes": "Readable council content confirms the freephone number and hours, language support, resident home visits and online applications, changes and evidence upload. Individual entitlement was not assessed.",
         "evidenceUrls": [
-          "https://www.westminster.gov.uk/benefits/contact-us-about-housing-benefit-and-council-tax-support"
+          "https://www.westminster.gov.uk/hb-and-cts"
         ]
       }
     },
@@ -19741,14 +19739,14 @@
         "Ewell",
         "advice"
       ],
-      "lastChecked": "2026-12-16",
-      "nextReview": "2027-01-13",
+      "lastChecked": "2026-12-23",
+      "nextReview": "2027-01-20",
       "sourceUrl": "https://caee.org.uk/get-advice/",
       "sourceOwner": "Citizens Advice Epsom and Ewell",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-12-16",
+        "date": "2026-12-23",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -19758,11 +19756,10 @@
           "phone",
           "url"
         ],
-        "notes": "The local charity confirms free advice for people living, working or studying in Epsom and Ewell, weekday phone hours, voicemail and drop-ins at the Old Town Hall. A callback time is not guaranteed.",
+        "notes": "Readable provider pages confirm the name, Epsom and Ewell local connection, free weekday phone service, voicemail/callback route, drop-in timetable and current phone and URL.",
         "evidenceUrls": [
           "https://caee.org.uk/get-advice/",
-          "https://caee.org.uk/",
-          "https://caee.org.uk/get-advice/what-to-expect-when-you-call-us"
+          "https://caee.org.uk/get-advice/what-to-expect-when-you-call-us/"
         ]
       }
     },
@@ -19788,14 +19785,14 @@
         "Redhill",
         "advice"
       ],
-      "lastChecked": "2026-12-16",
-      "nextReview": "2027-01-13",
+      "lastChecked": "2026-12-23",
+      "nextReview": "2027-01-20",
       "sourceUrl": "https://www.carbs.org.uk/get-advice/call-us/",
       "sourceOwner": "Citizens Advice Reigate and Banstead",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-12-16",
+        "date": "2026-12-23",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -19804,11 +19801,11 @@
           "phone",
           "url"
         ],
-        "notes": "Citizens Advice Reigate and Banstead confirms freephone access, an initial assessment and separate morning drop-ins in Redhill and Banstead. The pages do not establish a precise eligibility boundary.",
+        "notes": "Readable provider pages confirm the free local Adviceline, initial assessment, phone hours and the Redhill and Banstead drop-in timetable. The precise eligibility boundary remains unconfirmed.",
         "evidenceUrls": [
           "https://www.carbs.org.uk/get-advice/call-us/",
-          "https://www.carbs.org.uk/get-advice/visit-us/",
-          "https://www.carbs.org.uk/drop-ins/"
+          "https://www.carbs.org.uk/drop-ins/",
+          "https://www.carbs.org.uk/who-we-are/"
         ]
       }
     },
@@ -19927,14 +19924,14 @@
         "bills",
         "forms"
       ],
-      "lastChecked": "2026-12-17",
-      "nextReview": "2027-01-14",
+      "lastChecked": "2026-12-23",
+      "nextReview": "2027-01-20",
       "sourceUrl": "https://www.citizensadvicesurreyheath.org.uk/",
       "sourceOwner": "Citizens Advice Surrey Heath",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-12-17",
+        "date": "2026-12-23",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -19945,7 +19942,7 @@
           "phone",
           "url"
         ],
-        "notes": "Citizens Advice Surrey Heath confirms free advice, its weekday advice line and online request form. Camberley drop-ins are limited to urgent cases and depend on adviser availability. No specific postcode list was confirmed.",
+        "notes": "Readable provider pages confirm free, confidential and impartial advice, the subject areas, Surrey Heath coverage, weekday Adviceline hours, online request route, office hours and restricted urgent drop-ins.",
         "evidenceUrls": [
           "https://www.citizensadvicesurreyheath.org.uk/",
           "https://www.citizensadvicesurreyheath.org.uk/get-advice/",
@@ -19974,14 +19971,14 @@
         "forms",
         "advice"
       ],
-      "lastChecked": "2026-12-17",
-      "nextReview": "2027-01-14",
+      "lastChecked": "2026-12-23",
+      "nextReview": "2027-01-20",
       "sourceUrl": "https://citizensadvicewoking.org/get-in-touch/",
       "sourceOwner": "Citizens Advice Woking",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-12-17",
+        "date": "2026-12-23",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -19991,11 +19988,10 @@
           "phone",
           "url"
         ],
-        "notes": "Citizens Advice Woking confirms free advice, weekday Adviceline hours, the Provincial House drop-in and local outreach sessions. The pages checked do not define the precise residence or workplace rule.",
+        "notes": "Readable provider pages confirm free advice, weekday Adviceline hours, the Provincial House drop-in, outreach sessions and the current phone and URL. The precise live-or-work eligibility wording was not re-confirmed.",
         "evidenceUrls": [
           "https://citizensadvicewoking.org/get-in-touch/",
-          "https://citizensadvicewoking.org/get-advice/",
-          "https://citizensadvicewoking.org/"
+          "https://citizensadvicewoking.org/get-advice/"
         ]
       }
     },
@@ -21067,15 +21063,28 @@
       "audiences": [
         "women"
       ],
-      "lastChecked": "2026-10-25",
-      "nextReview": "2026-11-22",
+      "lastChecked": "2026-12-23",
+      "nextReview": "2027-01-20",
       "sourceUrl": "https://communitymarketplace.surreycc.gov.uk/organisation-profile/829",
       "sourceOwner": "Surrey County Council Community Marketplace",
-      "verificationStatus": "Council organisation listing checked",
+      "verificationStatus": "Automated source check; current availability not confirmed",
       "lastUnconfirmedOn": "2026-12-12",
       "unconfirmedContact": {
         "label": "Council listing for Liaise",
         "url": "https://communitymarketplace.surreycc.gov.uk/organisation-profile/829"
+      },
+      "sourceCheck": {
+        "date": "2026-12-23",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who"
+        ],
+        "notes": "Current indexed Surrey County Council Marketplace text still identifies Liaise Women’s Centre at the Maybury Centre and supports the published women-led purpose and Woking audience. The live council page was unreadable, so sessions, joining arrangements, costs, phone and availability were not checked.",
+        "evidenceUrls": [
+          "https://communitymarketplace.surreycc.gov.uk/organisation-profile/829"
+        ]
       }
     },
     {
