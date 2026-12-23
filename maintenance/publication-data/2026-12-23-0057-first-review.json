@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "kind": "source_reviews",
+  "sourceDay": "2026-12-23",
+  "applied": [
+    {
+      "id": "wider-national-databank",
+      "checkedOn": "2026-12-23",
+      "fields": [],
+      "beforeFingerprint": "127b3508306c14b8f6f202b461f52208dcecb62f532a382b7c6a206661e53da6",
+      "afterFingerprint": "127b3508306c14b8f6f202b461f52208dcecb62f532a382b7c6a206661e53da6"
+    },
+    {
+      "id": "advice",
+      "checkedOn": "2026-12-23",
+      "fields": [],
+      "beforeFingerprint": "9ed054f0b10e2a19d4361b81ebb161ef831f7dad6692b4a57495fa2264fe1d0a",
+      "afterFingerprint": "9ed054f0b10e2a19d4361b81ebb161ef831f7dad6692b4a57495fa2264fe1d0a"
+    },
+    {
+      "id": "barnet-citizens-advice",
+      "checkedOn": "2026-12-23",
+      "fields": [],
+      "beforeFingerprint": "2d4e78d5105e94b85d7fbe884b3319570dca3e0e2205177847da3a2ef2a835a1",
+      "afterFingerprint": "2d4e78d5105e94b85d7fbe884b3319570dca3e0e2205177847da3a2ef2a835a1"
+    },
+    {
+      "id": "brent-awrc-welfare-advice",
+      "checkedOn": "2026-12-23",
+      "fields": [],
+      "beforeFingerprint": "f902294b0c250b5973a795de464c3075cd2efc3b7473950bd64a92bf563437cd",
+      "afterFingerprint": "f902294b0c250b5973a795de464c3075cd2efc3b7473950bd64a92bf563437cd"
+    },
+    {
+      "id": "brent-citizens-advice",
+      "checkedOn": "2026-12-23",
+      "fields": [],
+      "beforeFingerprint": "47a45533d5ae69f8af6f81c33725f67c83aa5126e4b8becc93174e1a7361b0da",
+      "afterFingerprint": "47a45533d5ae69f8af6f81c33725f67c83aa5126e4b8becc93174e1a7361b0da"
+    },
+    {
+      "id": "brent-crisis-fund",
+      "checkedOn": "2026-12-23",
+      "fields": [],
+      "beforeFingerprint": "7037c37b8579baa9d4d1547d19afa2779c2294a2f0f05b0cbd861a79bb91f585",
+      "afterFingerprint": "7037c37b8579baa9d4d1547d19afa2779c2294a2f0f05b0cbd861a79bb91f585"
+    }
+  ],
+  "skipped": []
+}
