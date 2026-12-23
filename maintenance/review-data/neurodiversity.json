@@ -6626,11 +6626,11 @@
         "https://www.harrow.gov.uk/contactinformation"
       ],
       "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-23",
+      "nextEligibleCheck": "2026-12-26",
       "dueOn": "2026-12-22",
-      "lastAttempt": "2026-12-22",
+      "lastAttempt": "2026-12-23",
       "lastOutcome": "unable_to_verify",
-      "evidence": "Harrow Council’s current general contact page is readable, and indexed council content describes related independent-living, travel, learning and work support, but it does not confirm a current offer with the exact name Harrow Enablement Service or its eligibility and referral route. Keep the previous successful date.",
+      "evidence": "Harrow Council’s current contact page and targeted council results confirm routes for adult social care and related independent-living, travel, learning and employment support. They do not identify a current offer with the exact name Harrow Enablement Service or confirm its eligibility and referral route. Keep the general enquiry link; no closure is inferred.",
       "attempts": [
         {
           "day": "2026-12-22",
@@ -6641,6 +6641,17 @@
           ],
           "evidence": "Harrow Council’s current general contact page is readable, and indexed council content describes related independent-living, travel, learning and work support, but it does not confirm a current offer with the exact name Harrow Enablement Service or its eligibility and referral route. Keep the previous successful date.",
           "nextRetry": "2026-12-23"
+        },
+        {
+          "day": "2026-12-23",
+          "outcome": "unable_to_verify",
+          "sourceUrls": [
+            "https://www.harrow.gov.uk/contactinformation",
+            "https://www.harrow.gov.uk/send-local-offer/harrow-association-disabled-people"
+          ],
+          "evidence": "Harrow Council’s current contact page and targeted council results confirm routes for adult social care and related independent-living, travel, learning and employment support. They do not identify a current offer with the exact name Harrow Enablement Service or confirm its eligibility and referral route. Keep the general enquiry link; no closure is inferred.",
+          "nextRetry": "2026-12-26",
+          "kind": "routine_review"
         }
       ],
       "nextRetry": "2026-12-23",
@@ -7003,13 +7014,25 @@
         "https://tfl.gov.uk/help-with-travel/accessible-and-step-free-travel/travel-mentoring",
         "https://tfl.gov.uk/api/document/accessibletravelinlondonleaflet.pdf?id=15f49baf-3558-4550-a82e-b8158b65aeb2&type=document"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-23",
+      "nextEligibleCheck": "2027-01-13",
+      "dueOn": "2027-01-20",
+      "lastAttempt": "2026-12-23",
+      "lastOutcome": "source_confirmed",
+      "evidence": "TfL’s readable accessible-travel guide confirms journey-planning tools, staff assistance, turn-up-and-go support and travel mentors who help people practise independent journeys. Current official indexed TfL content confirms that travel mentoring is free and available on weekdays. The dedicated mentoring page itself was not readable in this check.",
+      "attempts": [
+        {
+          "day": "2026-12-23",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://tfl.gov.uk/help-with-travel/accessible-and-step-free-travel/travel-mentoring",
+            "https://tfl.gov.uk/api/document/accessibletravelinlondonleaflet.pdf?id=15f49baf-3558-4550-a82e-b8158b65aeb2&type=document",
+            "https://content.tfl.gov.uk/lu-making-rail-accessible.pdf"
+          ],
+          "evidence": "TfL’s readable accessible-travel guide confirms journey-planning tools, staff assistance, turn-up-and-go support and travel mentors who help people practise independent journeys. Current official indexed TfL content confirms that travel mentoring is free and available on weekdays. The dedicated mentoring page itself was not readable in this check.",
+          "kind": "routine_review"
+        }
+      ]
     },
     "WUNPPcgz": {
       "title": "AMOS mentoring in Harrow",
@@ -7057,13 +7080,23 @@
       "sourceUrls": [
         "https://www.worldofbooks.com/en-gb/products/help-for-women-with-adhd-my-simple-strategies-for-conquering-chaos-book-joan-wilder-9781544182704"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-23",
+      "nextEligibleCheck": "2027-01-13",
+      "dueOn": "2027-01-20",
+      "lastAttempt": "2026-12-23",
+      "lastOutcome": "source_confirmed",
+      "evidence": "The displayed World of Books page confirms the exact title, author, ISBN, paperback format and 2017 publication date. It currently labels the item unavailable; the collection links to book details and does not claim stock or recommend the content clinically.",
+      "attempts": [
+        {
+          "day": "2026-12-23",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://www.worldofbooks.com/en-gb/products/help-for-women-with-adhd-my-simple-strategies-for-conquering-chaos-book-joan-wilder-9781544182704"
+          ],
+          "evidence": "The displayed World of Books page confirms the exact title, author, ISBN, paperback format and 2017 publication date. It currently labels the item unavailable; the collection links to book details and does not claim stock or recommend the content clinically.",
+          "kind": "routine_review"
+        }
+      ]
     },
     "WYr2Smf9": {
       "title": "Making an NHS complaint in West and North London",
@@ -10889,13 +10922,13 @@
   "summary": {
     "asOf": "2026-12-23",
     "total": 293,
-    "sourceChecksOverdue": 25,
-    "eligibleRemaining": 20,
+    "sourceChecksOverdue": 23,
+    "eligibleRemaining": 17,
     "firstDueOn": "2026-12-22",
-    "remainingDueByFirstDeadline": 25,
+    "remainingDueByFirstDeadline": 23,
     "remainingCapacityByFirstDeadline": 0,
-    "minimumShortfallByFirstDeadline": 25,
+    "minimumShortfallByFirstDeadline": 23,
     "capacitySufficient": false,
-    "note": "A supplementary review on 18 December matched 160 named resources to their linked content. It is separate from the routine attempts since 15 December. 25 source checks are now overdue from 22 December, including unresolved retries. The first deadline has passed, so no capacity remains before it. This run completed two source confirmations and one failed retry; later 23 December batches can reduce the overdue queue. The named EACH employment offer remains unconfirmed."
+    "note": "A supplementary review on 18 December matched 160 named resources to their linked content. It is separate from the routine attempts since 15 December. 23 source checks remain overdue from 22 December, including unresolved retries. The first deadline has passed, so no capacity remains before it. This run completed two further source confirmations and one failed retry; later 23 December batches can reduce the overdue queue. The exact Harrow Enablement Service offer remains unconfirmed."
   }
 }

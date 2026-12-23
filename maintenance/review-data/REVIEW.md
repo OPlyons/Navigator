@@ -30,7 +30,7 @@ Field: **phone**
 
 ## Could not verify
 
-- **Sangam Advice Centre — legal advice** (harrow): The general contact route is confirmed, but Sangam’s description of planned legal advice does not establish whether it is available now or how to book. Retain the previous source date. [Source](<https://www.nhs.uk/services/service-directory/sangam-centre/N10498810>). Last attempt: 2026-12-16.
+- **Sangam Advice Centre — legal advice** (harrow): Readable and indexed current provider content does not confirm that the named legal-advice offer has launched or is presently available. [Source](<https://www.nhs.uk/services/service-directory/sangam-centre/N10498810>). Last attempt: 2026-12-23.
 - **Liaise Women’s Centre — Woking** (surrey): Surrey’s profile is readable, but the linked programme route was inaccessible and the council grant material is historical. Current sessions, joining arrangements, accessibility and costs remain unverified. [Source](<https://communitymarketplace.surreycc.gov.uk/organisation-profile/829>). Last attempt: 2026-12-16.
 - **Canons Park parkrun** (harrow): Current official parkrun content was not readable, so the listing could not be reverified. [Source](<https://www.parkrun.org.uk/canonspark/>). Last attempt: 2026-12-23.
 - **Harrow parkrun** (harrow): No readable current provider or authoritative page confirmed enough event-specific fields for a successful source check. [Source](<https://www.parkrun.org.uk/harrow/>). Last attempt: 2026-12-20.

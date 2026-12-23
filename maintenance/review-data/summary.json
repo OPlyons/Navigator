@@ -77,14 +77,14 @@
       "resourceId": "harrow-discovered-5b9ab492f902",
       "name": "Sangam Advice Centre — legal advice",
       "area": "harrow",
-      "reason": "The general contact route is confirmed, but Sangam’s description of planned legal advice does not establish whether it is available now or how to book. Retain the previous source date.",
+      "reason": "Readable and indexed current provider content does not confirm that the named legal-advice offer has launched or is presently available.",
       "sourceUrl": "https://www.nhs.uk/services/service-directory/sangam-centre/N10498810",
       "priority": "normal",
       "key": "813d4747d08397d2879a5b6549e8c56a70bef95452672133185e0f4c3236874b",
       "status": "open",
       "firstSeen": "2026-11-24",
-      "lastSeen": "2026-12-16",
-      "occurrences": 7
+      "lastSeen": "2026-12-23",
+      "occurrences": 8
     },
     {
       "kind": "verification",
@@ -4142,8 +4142,8 @@
     },
     {
       "day": "2026-12-23",
-      "regular": 8,
-      "retries": 1
+      "regular": 16,
+      "retries": 2
     }
   ]
 }
