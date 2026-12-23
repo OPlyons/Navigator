@@ -1,7 +1,7 @@
 # New resource suggestions
 
-Last saved search: 2026-12-22. 162 of 300 area/category combinations attempted.
-27 resources await publication. Search coverage is limited, not exhaustive.
+Last saved search: 2026-12-23. 168 of 300 area/category combinations attempted.
+31 resources await publication. Search coverage is limited, not exhaustive.
 
 Candidates are public-source research only. They have not been added to the public directory. Eligible additions publish automatically after the normal quality checks; uncertain cases remain flagged. Existing listing reviews have their own progress and limits.
 
@@ -372,4 +372,59 @@ Category: Culture, identity and belonging
 - Evidence: Westminster Council's current page establishes an open community venue with a clear address, hours and drop-in route, plus regular creative, cultural and social activities intended to connect local residents.
 - Limitations: The current page does not state that every activity is free or publish complete booking, age and accessibility details for each session. People should check the latest programme before attending.
 - Source: <https://www.westminster.gov.uk/leisure-libraries-and-community/community-hubs/lilestone-street-community-hub> — The current council page describes the Church Street location, regular public opening hours, drop-in access, community café, free creative sessions, social groups, cultural events, family activity and current contact route.
+
+## The Creative Hearts — Barnet creative workshops — barnet
+Candidate: discovery-006c4403dfc91dd60d8e. Source checked: 2026-12-23.
+Category: Arts and creativity
+- What it offers: Creative arts, movement and wellbeing activities designed to help local people connect, express themselves, build confidence and reduce isolation.
+- Who: Children, young people, adults, families and older people in Barnet. Individual activities may have their own age group or audience.
+- Access: Check the provider's home page for current activities and use the relevant Book your place link. Follow the provider's updates for new workshop locations and dates.
+- Costs/checks: Some current activities are explicitly free, but costs and eligibility vary by activity. Check the current listing before booking.
+- Coverage: Community activities held at changing venues in the London Borough of Barnet.
+- Website: <https://www.thecreativehearts.org.uk/>
+- Evidence: The provider's current pages describe creative workshops and related movement and wellbeing activities for Barnet residents, show changing local venues and provide direct booking links for current opportunities.
+- Limitations: Workshop schedules, capacity, accessibility arrangements, age limits and charges vary. The provider does not publish one fixed timetable or venue for every activity, so people should check the current listing before attending.
+- Source: <https://www.thecreativehearts.org.uk/> — The current provider home page describes arts, movement and wellbeing activities, identifies Barnet as the venue area, and provides public booking links for listed activities.
+- Source: <https://www.thecreativehearts.org.uk/what-we-do> — The current programme page confirms inclusive arts activities for different ages and abilities, including community art sessions and activities intended to reduce isolation.
+
+## Barnet Young Carers — barnet
+Candidate: discovery-ce731bf67be3e7836da7. Source checked: 2026-12-23.
+Category: Carers and family
+- What it offers: Support for young carers through mentoring, educational help, activities and work with families, schools and other professionals.
+- Who: Children and young people in Barnet who provide care or are affected by a family member's support needs, and their families.
+- Access: A parent or guardian can register a young carer through the provider's website. Young carers, families and professionals can also contact the dedicated team to ask for help.
+- Costs/checks: The provider says support is available for young carers of all ages in Barnet. Ask the team which programme, assessment or activity is suitable and currently available.
+- Coverage: Young carers and families in the London Borough of Barnet.
+- Website: <https://barnetyoungcarers.org.uk/>
+- Evidence: Barnet Young Carers' current pages describe a distinct programme for young carers in the borough, including mentoring, educational support and activities, with registration and direct contact routes for families and professionals.
+- Limitations: The pages do not publish waiting times, detailed assessment criteria, accessibility arrangements or which activities currently have places. Costs are not stated for every activity.
+- Source: <https://barnetyoungcarers.org.uk/> — The current provider page confirms Barnet coverage, mentoring, tuition, activities, family support and a parent or guardian registration route.
+- Source: <https://barnetyoungcarers.org.uk/get-in-contact/> — The current contact page provides a direct route to the dedicated young carers team and its service hours.
+
+## Healthwatch Islington — share your health and care experience — islington
+Candidate: discovery-8685b0b3c469b6e9d5e4. Source checked: 2026-12-23.
+Category: Voice and advocacy
+- What it offers: An independent local health and care champion that listens to people's experiences and shares themes with services and decision-makers to help improve care.
+- Who: People who use or have recently used health or social care services in Islington, including carers or relatives sharing an experience with permission.
+- Access: Use the Share your views form to describe what worked and what could be improved in a health or social care service.
+- Costs/checks: This is a feedback and collective voice route, not individual case advocacy, clinical advice or an emergency service. Use the separate local advocacy service if you need an advocate for a personal care or complaint process.
+- Coverage: Experiences of health and social care services affecting people in Islington.
+- Website: <https://www.healthwatchislington.co.uk/share-your-views>
+- Evidence: Healthwatch Islington states that it is the independent champion for local health and care users and provides a direct form for people to share experiences that can inform service improvement.
+- Limitations: Healthwatch does not promise to resolve an individual case and the feedback form is not a substitute for a formal complaint, independent advocacy, medical advice or urgent support.
+- Source: <https://www.healthwatchislington.co.uk/what-we-do> — The current organisation page confirms Healthwatch Islington's independent local role, its Islington audience and how it shares people's experiences with those who can act.
+- Source: <https://www.healthwatchislington.co.uk/share-your-views> — The current form provides a direct public route to share an experience across a range of health and social care services and explains how the information is used.
+
+## Inroads Islington — drug and alcohol outreach — islington
+Candidate: discovery-98c673150aa0bbf9830d. Source checked: 2026-12-23.
+Category: Alcohol and drug support
+- What it offers: Outreach support for people who are sleeping rough or vulnerably housed and want help with drug or alcohol issues, including harm-reduction advice, one-to-one support, prescribing and links to treatment and housing help.
+- Who: People in Islington who are sleeping rough or vulnerably housed and have drug or alcohol support needs.
+- Access: Ask a professional working with you to contact or refer you to Inroads. The provider page has an online professional referral form and team contact details.
+- Costs/checks: The provider says any professional can refer. It does not publish a self-referral route, so ask a housing, outreach, health or support worker to make contact.
+- Coverage: People sleeping rough or vulnerably housed in the London Borough of Islington.
+- Website: <https://www.viaorg.uk/services/islington-inroads/>
+- Evidence: Via's current service page describes a distinct Islington outreach programme for people sleeping rough or vulnerably housed, lists practical drug and alcohol interventions and provides a professional referral route.
+- Limitations: The page does not publish waiting times, current capacity, costs or a self-referral route. Eligibility and the exact support offered are determined by the service.
+- Source: <https://www.viaorg.uk/services/islington-inroads/> — The current provider page confirms the Islington outreach service, its rough-sleeping and vulnerable-housing audience, support offered and professional referral route.
 

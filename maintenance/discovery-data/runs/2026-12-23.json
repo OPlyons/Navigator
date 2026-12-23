@@ -1,0 +1,231 @@
+{
+  "schemaVersion": 1,
+  "day": "2026-12-23",
+  "results": [
+    {
+      "key": "[\"barnet\",\"Alcohol and drug support\"]",
+      "outcome": "completed",
+      "queries": [
+        "Barnet alcohol drug support community service official Barnet council provider"
+      ],
+      "summary": "The bounded search found Barnet Council and provider pages for Change Grow Live, which is already in the current catalogue. Other indexed references did not provide enough distinct, current primary-page evidence for another eligible service, so no candidate was proposed.",
+      "candidates": []
+    },
+    {
+      "key": "[\"barnet\",\"Arts and creativity\"]",
+      "outcome": "completed",
+      "queries": [
+        "Barnet arts creativity community groups official provider",
+        "Barnet inclusive arts community activity provider official",
+        "site:communityfocus.co.uk Barnet inclusive arts courses join"
+      ],
+      "summary": "Council and provider results included several arts organisations. One distinct provider had readable current pages confirming Barnet workshops, public booking links and local coverage, and was retained as a candidate. Other results either duplicated an existing artsdepot listing or did not establish a current public joining route.",
+      "candidates": [
+        {
+          "resource": {
+            "name": "The Creative Hearts — Barnet creative workshops",
+            "directoryId": "barnet",
+            "category": "Arts and creativity",
+            "description": "Creative arts, movement and wellbeing activities designed to help local people connect, express themselves, build confidence and reduce isolation.",
+            "who": "Children, young people, adults, families and older people in Barnet. Individual activities may have their own age group or audience.",
+            "access": "Check the provider's home page for current activities and use the relevant Book your place link. Follow the provider's updates for new workshop locations and dates.",
+            "check": "Some current activities are explicitly free, but costs and eligibility vary by activity. Check the current listing before booking.",
+            "url": "https://www.thecreativehearts.org.uk/",
+            "sourceUrl": "https://www.thecreativehearts.org.uk/",
+            "sourceOwner": "The Creative Hearts CIC",
+            "coverage": "Community activities held at changing venues in the London Borough of Barnet."
+          },
+          "checkedFields": [
+            "name",
+            "description",
+            "who",
+            "access",
+            "check",
+            "url",
+            "coverage"
+          ],
+          "sources": [
+            {
+              "url": "https://www.thecreativehearts.org.uk/",
+              "ownerType": "provider",
+              "retrieval": "page",
+              "note": "The current provider home page describes arts, movement and wellbeing activities, identifies Barnet as the venue area, and provides public booking links for listed activities."
+            },
+            {
+              "url": "https://www.thecreativehearts.org.uk/what-we-do",
+              "ownerType": "provider",
+              "retrieval": "page",
+              "note": "The current programme page confirms inclusive arts activities for different ages and abilities, including community art sessions and activities intended to reduce isolation."
+            }
+          ],
+          "evidence": "The provider's current pages describe creative workshops and related movement and wellbeing activities for Barnet residents, show changing local venues and provide direct booking links for current opportunities.",
+          "limitations": "Workshop schedules, capacity, accessibility arrangements, age limits and charges vary. The provider does not publish one fixed timetable or venue for every activity, so people should check the current listing before attending."
+        }
+      ]
+    },
+    {
+      "key": "[\"barnet\",\"Carers and family\"]",
+      "outcome": "completed",
+      "queries": [
+        "Barnet carers family support groups official provider",
+        "Barnet young carers family support official provider"
+      ],
+      "summary": "The search confirmed that the existing Adult Carers Team listing does not cover the provider's distinct young-carer programme. Current provider pages substantiate mentoring, tuition, activities, a family approach and direct registration or contact, so Barnet Young Carers was retained as a separate candidate.",
+      "candidates": [
+        {
+          "resource": {
+            "name": "Barnet Young Carers",
+            "directoryId": "barnet",
+            "category": "Carers and family",
+            "description": "Support for young carers through mentoring, educational help, activities and work with families, schools and other professionals.",
+            "who": "Children and young people in Barnet who provide care or are affected by a family member's support needs, and their families.",
+            "access": "A parent or guardian can register a young carer through the provider's website. Young carers, families and professionals can also contact the dedicated team to ask for help.",
+            "check": "The provider says support is available for young carers of all ages in Barnet. Ask the team which programme, assessment or activity is suitable and currently available.",
+            "url": "https://barnetyoungcarers.org.uk/",
+            "sourceUrl": "https://barnetyoungcarers.org.uk/",
+            "sourceOwner": "Barnet Young Carers",
+            "coverage": "Young carers and families in the London Borough of Barnet."
+          },
+          "checkedFields": [
+            "name",
+            "description",
+            "who",
+            "access",
+            "check",
+            "url",
+            "coverage"
+          ],
+          "sources": [
+            {
+              "url": "https://barnetyoungcarers.org.uk/",
+              "ownerType": "provider",
+              "retrieval": "page",
+              "note": "The current provider page confirms Barnet coverage, mentoring, tuition, activities, family support and a parent or guardian registration route."
+            },
+            {
+              "url": "https://barnetyoungcarers.org.uk/get-in-contact/",
+              "ownerType": "provider",
+              "retrieval": "page",
+              "note": "The current contact page provides a direct route to the dedicated young carers team and its service hours."
+            }
+          ],
+          "evidence": "Barnet Young Carers' current pages describe a distinct programme for young carers in the borough, including mentoring, educational support and activities, with registration and direct contact routes for families and professionals.",
+          "limitations": "The pages do not publish waiting times, detailed assessment criteria, accessibility arrangements or which activities currently have places. Costs are not stated for every activity."
+        }
+      ]
+    },
+    {
+      "key": "[\"islington\",\"Urgent help\"]",
+      "outcome": "completed",
+      "queries": [
+        "Islington urgent mental health help crisis official NHS council",
+        "site:hestia.org Islington Lantern crisis support self referral"
+      ],
+      "summary": "Current NHS, council and Hestia pages were reviewed. The Lantern and the NHS urgent-help routes found are already represented in the catalogue under Camden or Wider support with the same canonical pages and explicit cross-borough or national coverage. No duplicate Islington proposal was made. Potential crisis contact details were not copied into the research record.",
+      "candidates": []
+    },
+    {
+      "key": "[\"islington\",\"Voice and advocacy\"]",
+      "outcome": "completed",
+      "queries": [
+        "Islington independent advocacy voice official council NHS provider",
+        "site:healthwatchislington.co.uk Islington share your experience health social care contact"
+      ],
+      "summary": "Rethink's Camden and Islington advocacy service is already represented in the current catalogue. Healthwatch Islington provides a distinct, readable route for local people to share health and social care experiences so they can be raised with decision-makers, and was retained with clear limits on its role.",
+      "candidates": [
+        {
+          "resource": {
+            "name": "Healthwatch Islington — share your health and care experience",
+            "directoryId": "islington",
+            "category": "Voice and advocacy",
+            "description": "An independent local health and care champion that listens to people's experiences and shares themes with services and decision-makers to help improve care.",
+            "who": "People who use or have recently used health or social care services in Islington, including carers or relatives sharing an experience with permission.",
+            "access": "Use the Share your views form to describe what worked and what could be improved in a health or social care service.",
+            "check": "This is a feedback and collective voice route, not individual case advocacy, clinical advice or an emergency service. Use the separate local advocacy service if you need an advocate for a personal care or complaint process.",
+            "url": "https://www.healthwatchislington.co.uk/share-your-views",
+            "sourceUrl": "https://www.healthwatchislington.co.uk/share-your-views",
+            "sourceOwner": "Healthwatch Islington",
+            "coverage": "Experiences of health and social care services affecting people in Islington."
+          },
+          "checkedFields": [
+            "name",
+            "description",
+            "who",
+            "access",
+            "check",
+            "url",
+            "coverage"
+          ],
+          "sources": [
+            {
+              "url": "https://www.healthwatchislington.co.uk/what-we-do",
+              "ownerType": "provider",
+              "retrieval": "page",
+              "note": "The current organisation page confirms Healthwatch Islington's independent local role, its Islington audience and how it shares people's experiences with those who can act."
+            },
+            {
+              "url": "https://www.healthwatchislington.co.uk/share-your-views",
+              "ownerType": "provider",
+              "retrieval": "page",
+              "note": "The current form provides a direct public route to share an experience across a range of health and social care services and explains how the information is used."
+            }
+          ],
+          "evidence": "Healthwatch Islington states that it is the independent champion for local health and care users and provides a direct form for people to share experiences that can inform service improvement.",
+          "limitations": "Healthwatch does not promise to resolve an individual case and the feedback form is not a substitute for a formal complaint, independent advocacy, medical advice or urgent support."
+        }
+      ]
+    },
+    {
+      "key": "[\"islington\",\"Alcohol and drug support\"]",
+      "outcome": "completed",
+      "queries": [
+        "Islington alcohol drug support community service official council provider",
+        "site:viaorg.uk/services/islington-inroads referral Islington rough sleeping alcohol drugs"
+      ],
+      "summary": "The council and NHS results confirmed the existing Better Lives listing. Via's current provider page describes a separate Islington outreach service for people sleeping rough or vulnerably housed, with professional referral and clear local coverage, so it was retained as a candidate.",
+      "candidates": [
+        {
+          "resource": {
+            "name": "Inroads Islington — drug and alcohol outreach",
+            "directoryId": "islington",
+            "category": "Alcohol and drug support",
+            "description": "Outreach support for people who are sleeping rough or vulnerably housed and want help with drug or alcohol issues, including harm-reduction advice, one-to-one support, prescribing and links to treatment and housing help.",
+            "who": "People in Islington who are sleeping rough or vulnerably housed and have drug or alcohol support needs.",
+            "access": "Ask a professional working with you to contact or refer you to Inroads. The provider page has an online professional referral form and team contact details.",
+            "check": "The provider says any professional can refer. It does not publish a self-referral route, so ask a housing, outreach, health or support worker to make contact.",
+            "url": "https://www.viaorg.uk/services/islington-inroads/",
+            "sourceUrl": "https://www.viaorg.uk/services/islington-inroads/",
+            "sourceOwner": "Via",
+            "coverage": "People sleeping rough or vulnerably housed in the London Borough of Islington."
+          },
+          "checkedFields": [
+            "name",
+            "description",
+            "who",
+            "access",
+            "check",
+            "url",
+            "coverage"
+          ],
+          "sources": [
+            {
+              "url": "https://www.viaorg.uk/services/islington-inroads/",
+              "ownerType": "provider",
+              "retrieval": "page",
+              "note": "The current provider page confirms the Islington outreach service, its rough-sleeping and vulnerable-housing audience, support offered and professional referral route."
+            }
+          ],
+          "evidence": "Via's current service page describes a distinct Islington outreach programme for people sleeping rough or vulnerably housed, lists practical drug and alcohol interventions and provides a professional referral route.",
+          "limitations": "The page does not publish waiting times, current capacity, costs or a self-referral route. Eligibility and the exact support offered are determined by the service."
+        }
+      ]
+    }
+  ],
+  "newCandidateIds": [
+    "discovery-006c4403dfc91dd60d8e",
+    "discovery-ce731bf67be3e7836da7",
+    "discovery-8685b0b3c469b6e9d5e4",
+    "discovery-98c673150aa0bbf9830d"
+  ],
+  "skippedCandidates": []
+}
