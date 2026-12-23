@@ -2499,14 +2499,14 @@
         "advice",
         "foodbank"
       ],
-      "lastChecked": "2026-12-16",
-      "nextReview": "2027-01-13",
+      "lastChecked": "2026-12-23",
+      "nextReview": "2027-01-20",
       "sourceUrl": "https://www.sufra-nwlondon.org.uk/our-services/advice-service/",
       "sourceOwner": "Sufra NW London",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-12-16",
+        "date": "2026-12-23",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -2517,7 +2517,7 @@
           "phone",
           "url"
         ],
-        "notes": "Sufra confirms that the free advice service is for its Food Bank guests. The triage line opens Monday and Wednesday mornings. Face-to-face appointments are subject to availability. Holiday arrangements were not confirmed.",
+        "notes": "Sufra confirms its free Advice Service for Food Bank guests. The triage line remains open on Monday and Wednesday mornings, volunteers assess the issue, and face-to-face appointments on the following Tuesday or Thursday depend on availability.",
         "evidenceUrls": [
           "https://www.sufra-nwlondon.org.uk/our-services/advice-service/"
         ]
@@ -3079,13 +3079,13 @@
         "women",
         "culture-faith"
       ],
-      "lastChecked": "2026-12-16",
-      "nextReview": "2027-01-13",
+      "lastChecked": "2026-12-23",
+      "nextReview": "2027-01-20",
       "sourceUrl": "https://www.awrc.org.uk/services/do-you-need-welfare-advice",
       "sourceOwner": "Asian Women’s Resource Centre",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "sourceCheck": {
-        "date": "2026-12-16",
+        "date": "2026-12-23",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -3096,7 +3096,7 @@
           "phone",
           "url"
         ],
-        "notes": "The centre confirms bilingual welfare advice for women in Brent and Harrow, the contact routes, the Wednesday phone line and free individual appointments.",
+        "notes": "The Asian Women’s Resource Centre confirms free, confidential, impartial bilingual welfare advice for women in Brent and Harrow, covering benefits, forms, housing, employment and training. One-to-one advice remains appointment-only and the welfare line is listed for Wednesday afternoons.",
         "evidenceUrls": [
           "https://www.awrc.org.uk/services/do-you-need-welfare-advice"
         ]
@@ -3712,14 +3712,14 @@
         "money",
         "cost of living"
       ],
-      "lastChecked": "2026-12-16",
-      "nextReview": "2027-01-13",
+      "lastChecked": "2026-12-23",
+      "nextReview": "2027-01-20",
       "sourceUrl": "https://www.harrow.gov.uk/benefits",
       "sourceOwner": "Harrow Council",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-12-16",
+        "date": "2026-12-23",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -3729,7 +3729,7 @@
           "check",
           "url"
         ],
-        "notes": "Harrow Council confirms its benefits routes, different eligibility rules and the guest option for uploading evidence for your own claim.",
+        "notes": "Harrow Council confirms its current routes for Council Tax Support, Housing Benefit, the Crisis and Resilience Fund, benefit calculation and cost-of-living help. Claimants can upload evidence with a benefit reference and continue as a guest; scheme eligibility and evidence requirements vary.",
         "evidenceUrls": [
           "https://www.harrow.gov.uk/benefits",
           "https://www.harrow.gov.uk/council-tax/council-tax-evidence-upload-form/2",
@@ -4141,14 +4141,14 @@
         "essentials",
         "housing costs"
       ],
-      "lastChecked": "2026-12-16",
-      "nextReview": "2027-01-13",
+      "lastChecked": "2026-12-23",
+      "nextReview": "2027-01-20",
       "sourceUrl": "https://www.citizensadviceharrow.org.uk/crisis-and-resilience-fund/",
       "sourceOwner": "Citizens Advice Harrow",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-12-16",
+        "date": "2026-12-23",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -4159,7 +4159,7 @@
           "phone",
           "url"
         ],
-        "notes": "Citizens Advice Harrow has paused its Crisis Payment application form from 5pm on 11 December 2026 until 9am on 4 January 2027. Rent and other housing costs have separate council routes. Awards are discretionary.",
+        "notes": "Citizens Advice Harrow and Harrow Council confirm the three Crisis and Resilience Fund routes, eligibility, evidence rules and discretionary decisions. The Crisis Payment application form remains explicitly paused until 9am on 4 January 2027; the separate rent and other housing-cost routes remain on the council site.",
         "evidenceUrls": [
           "https://www.citizensadviceharrow.org.uk/crisis-and-resilience-fund/",
           "https://www.harrow.gov.uk/homepage/10416/crisis-and-resilience-fund"
@@ -11392,8 +11392,8 @@
         "housing",
         "advice"
       ],
-      "lastChecked": "2026-12-16",
-      "nextReview": "2027-01-13",
+      "lastChecked": "2026-12-23",
+      "nextReview": "2027-01-20",
       "sourceUrl": "https://www.ageuk.org.uk/camden/",
       "sourceOwner": "Age UK Camden",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -11401,17 +11401,18 @@
         "older"
       ],
       "sourceCheck": {
-        "date": "2026-12-16",
+        "date": "2026-12-23",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
+          "who",
           "access",
           "check",
           "phone",
           "url"
         ],
-        "notes": "Age UK Camden confirms free independent advice on benefits, money, housing and care. The advice team takes appointment requests at Henderson Court and by phone, and offers home visits to people who cannot leave home. A precise age threshold and holiday hours were not confirmed.",
+        "notes": "Age UK Camden confirms free information and advice for older Camden residents on benefits, money, housing, services, care and later-life planning. The current service number, Henderson Court information desk, weekday phone and face-to-face appointments and home visits for people unable to leave home remain published.",
         "evidenceUrls": [
           "https://www.ageuk.org.uk/camden/",
           "https://www.ageuk.org.uk/camden/our-services/information-advice-0edb3c91-563b-ed11-97b0-0003ff4b081d/"
@@ -11601,14 +11602,14 @@
         "grants",
         "money"
       ],
-      "lastChecked": "2026-12-16",
-      "nextReview": "2027-01-13",
+      "lastChecked": "2026-12-23",
+      "nextReview": "2027-01-20",
       "sourceUrl": "https://www.camden.gov.uk/benefits-support",
       "sourceOwner": "Camden Council",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-12-16",
+        "date": "2026-12-23",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -11618,11 +11619,11 @@
           "check",
           "url"
         ],
-        "notes": "Camden lists benefits, Council Tax help and grants. Its Money Advice team explains how to apply and what evidence may be needed. Eligibility varies by scheme.",
+        "notes": "Camden Council confirms its benefits, Council Tax support, grants, crisis and housing-payment routes. The Money Advice form covers emergency essentials, housing costs, income maximisation and debt, with scheme-specific eligibility and evidence requirements plus Easy Read and BSL information.",
         "evidenceUrls": [
           "https://www.camden.gov.uk/benefits-support",
-          "https://www.camden.gov.uk/grants-funds-and-loans",
-          "https://www.camden.gov.uk/en/financial-support-and-money-advice"
+          "https://www.camden.gov.uk/en/financial-support-and-money-advice",
+          "https://www.camden.gov.uk/grants-funds-and-loans"
         ]
       }
     },
@@ -24089,14 +24090,14 @@
         "advice",
         "money"
       ],
-      "lastChecked": "2026-12-16",
-      "nextReview": "2027-01-13",
+      "lastChecked": "2026-12-23",
+      "nextReview": "2027-01-20",
       "sourceUrl": "https://ealingadvice.org/",
       "sourceOwner": "Ealing Advice Service",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-12-16",
+        "date": "2026-12-23",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -24107,9 +24108,9 @@
           "phone",
           "url"
         ],
-        "notes": "The advice service confirms its advice topics, phone number, option 1 and usual weekday hours. Advisers assess what help they can offer. Holiday hours were not verified.",
+        "notes": "Ealing Advice Service confirms advice for Ealing residents across benefits, housing, debt and other practical topics. Its current advice-line page lists the primary number and option, an alternative 03 number, weekday 10am to 4pm hours and assessment before immediate advice or specialist signposting.",
         "evidenceUrls": [
-          "https://ealingadvice.org/",
+          "https://www.ealingadvice.org/",
           "https://www.ealingadvice.org/advice/ealing-advice-line/ealing-advice-line/"
         ]
       }
@@ -24470,14 +24471,14 @@
         "housing costs",
         "grants"
       ],
-      "lastChecked": "2026-12-16",
-      "nextReview": "2027-01-13",
+      "lastChecked": "2026-12-23",
+      "nextReview": "2027-01-20",
       "sourceUrl": "https://www.ealing.gov.uk/info/201103/benefits_and_financial_support/3043/crisis_and_resilience_fund",
       "sourceOwner": "Ealing Council",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-12-16",
+        "date": "2026-12-23",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -24487,7 +24488,7 @@
           "check",
           "url"
         ],
-        "notes": "Ealing Council describes separate Crisis and Housing Payments, evidence requirements and application support. The housing benefit condition applies to Housing Payments, not the whole fund.",
+        "notes": "Ealing Council confirms separate Crisis and Housing Payments under the Crisis and Resilience Fund. Crisis Payments cover urgent essentials for eligible residents and are discretionary; Housing Payments cover specified housing costs and require Housing Benefit or the Universal Credit housing-costs element.",
         "evidenceUrls": [
           "https://www.ealing.gov.uk/info/201103/benefits_and_financial_support/3043/crisis_and_resilience_fund",
           "https://www.ealing.gov.uk/info/201103/benefits_and_financial_support/3043/crisis_and_resilience_fund/2",
