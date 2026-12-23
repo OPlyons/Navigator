@@ -6859,7 +6859,7 @@
     },
     {
       "id": "discovery-006c4403dfc91dd60d8e",
-      "status": "proposed",
+      "status": "added",
       "firstSeen": "2026-12-23",
       "sourceCheckedOn": "2026-12-23",
       "resource": {
@@ -6899,11 +6899,14 @@
         "coverage"
       ],
       "evidence": "The provider's current pages describe creative workshops and related movement and wellbeing activities for Barnet residents, show changing local venues and provide direct booking links for current opportunities.",
-      "limitations": "Workshop schedules, capacity, accessibility arrangements, age limits and charges vary. The provider does not publish one fixed timetable or venue for every activity, so people should check the current listing before attending."
+      "limitations": "Workshop schedules, capacity, accessibility arrangements, age limits and charges vary. The provider does not publish one fixed timetable or venue for every activity, so people should check the current listing before attending.",
+      "publishedResourceId": "barnet-discovered-427f5c2089ee",
+      "publishedCommit": "0897d98d50485cd0450268075f75572f2e62064f",
+      "publishedOn": "2026-12-23"
     },
     {
       "id": "discovery-ce731bf67be3e7836da7",
-      "status": "proposed",
+      "status": "added",
       "firstSeen": "2026-12-23",
       "sourceCheckedOn": "2026-12-23",
       "resource": {
@@ -6943,11 +6946,14 @@
         "coverage"
       ],
       "evidence": "Barnet Young Carers' current pages describe a distinct programme for young carers in the borough, including mentoring, educational support and activities, with registration and direct contact routes for families and professionals.",
-      "limitations": "The pages do not publish waiting times, detailed assessment criteria, accessibility arrangements or which activities currently have places. Costs are not stated for every activity."
+      "limitations": "The pages do not publish waiting times, detailed assessment criteria, accessibility arrangements or which activities currently have places. Costs are not stated for every activity.",
+      "publishedResourceId": "barnet-discovered-459d91a8affa",
+      "publishedCommit": "0897d98d50485cd0450268075f75572f2e62064f",
+      "publishedOn": "2026-12-23"
     },
     {
       "id": "discovery-8685b0b3c469b6e9d5e4",
-      "status": "proposed",
+      "status": "added",
       "firstSeen": "2026-12-23",
       "sourceCheckedOn": "2026-12-23",
       "resource": {
@@ -6987,11 +6993,14 @@
         "coverage"
       ],
       "evidence": "Healthwatch Islington states that it is the independent champion for local health and care users and provides a direct form for people to share experiences that can inform service improvement.",
-      "limitations": "Healthwatch does not promise to resolve an individual case and the feedback form is not a substitute for a formal complaint, independent advocacy, medical advice or urgent support."
+      "limitations": "Healthwatch does not promise to resolve an individual case and the feedback form is not a substitute for a formal complaint, independent advocacy, medical advice or urgent support.",
+      "publishedResourceId": "islington-discovered-7836f011f33e",
+      "publishedCommit": "0897d98d50485cd0450268075f75572f2e62064f",
+      "publishedOn": "2026-12-23"
     },
     {
       "id": "discovery-98c673150aa0bbf9830d",
-      "status": "proposed",
+      "status": "added",
       "firstSeen": "2026-12-23",
       "sourceCheckedOn": "2026-12-23",
       "resource": {
@@ -7025,7 +7034,10 @@
         "coverage"
       ],
       "evidence": "Via's current service page describes a distinct Islington outreach programme for people sleeping rough or vulnerably housed, lists practical drug and alcohol interventions and provides a professional referral route.",
-      "limitations": "The page does not publish waiting times, current capacity, costs or a self-referral route. Eligibility and the exact support offered are determined by the service."
+      "limitations": "The page does not publish waiting times, current capacity, costs or a self-referral route. Eligibility and the exact support offered are determined by the service.",
+      "publishedResourceId": "islington-discovered-b2ec5da74c43",
+      "publishedCommit": "0897d98d50485cd0450268075f75572f2e62064f",
+      "publishedOn": "2026-12-23"
     }
   ]
 }
