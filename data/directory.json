@@ -4660,23 +4660,25 @@
         "free",
         "volunteering"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-23",
+      "nextReview": "2027-01-20",
       "sourceUrl": "https://www.parkrun.org.uk/harrow/",
       "sourceOwner": "parkrun",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-23",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
-          "url"
+          "who",
+          "access",
+          "check"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "The official parkrun page could not be read directly. A readable Harrow Recreation Ground partner page confirms the named free weekly 5 km event, Saturday morning location, walkers, joggers, runners and volunteers, plus one-time registration. This is a limited authoritative-network check and does not confirm a particular week’s cancellation status.",
         "evidenceUrls": [
-          "https://www.parkrun.org.uk/harrow/"
+          "https://www.harrowrec.org.uk/partners"
         ]
       }
     },
@@ -6530,14 +6532,14 @@
         "immigration",
         "employment"
       ],
-      "lastChecked": "2026-12-16",
-      "nextReview": "2027-01-13",
+      "lastChecked": "2026-12-23",
+      "nextReview": "2027-01-20",
       "sourceUrl": "https://www.citizensadvicekc.org.uk/",
       "sourceOwner": "Citizens Advice Kensington & Chelsea",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-12-16",
+        "date": "2026-12-23",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -6548,7 +6550,7 @@
           "phone",
           "url"
         ],
-        "notes": "Citizens Advice Kensington & Chelsea confirms free local advice, phone and hub access. The last drop-in before Christmas is 23 December 2026. Limited phone cover runs 29 to 31 December, with normal service due back on 4 January 2027.",
+        "notes": "The provider confirms free local advice, the current Adviceline and hubs, and the published 2026–27 holiday arrangements already shown in Navigator.",
         "evidenceUrls": [
           "https://www.citizensadvicekc.org.uk/",
           "https://www.citizensadvicekc.org.uk/christmas-opening-hours",
@@ -6663,8 +6665,8 @@
         "carers",
         "navigation"
       ],
-      "lastChecked": "2026-12-16",
-      "nextReview": "2027-01-13",
+      "lastChecked": "2026-12-23",
+      "nextReview": "2027-01-20",
       "sourceUrl": "https://communitylivingwell.co.uk/how-we-can-help-mental-health/navigators-kensington-chelsea-westminster/",
       "sourceOwner": "Community Living Well",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -6672,7 +6674,7 @@
         "carers"
       ],
       "sourceCheck": {
-        "date": "2026-12-16",
+        "date": "2026-12-23",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -6682,7 +6684,7 @@
           "check",
           "url"
         ],
-        "notes": "Community Living Well confirms practical support for people over 16 with mental health difficulties under GP care and their carers. The service has a GP practice list and a Navigators option on its self-referral form.",
+        "notes": "Community Living Well confirms the named navigator service, its practical benefits, debt and housing support, over-16 GP-care eligibility including carers, short-term support and self- or professional-referral routes.",
         "evidenceUrls": [
           "https://communitylivingwell.co.uk/how-we-can-help-mental-health/navigators-kensington-chelsea-westminster/",
           "https://communitylivingwell.co.uk/eligible-gp-surgeries/",
@@ -14727,14 +14729,14 @@
         "housing costs",
         "financial support"
       ],
-      "lastChecked": "2026-12-16",
-      "nextReview": "2027-01-13",
+      "lastChecked": "2026-12-23",
+      "nextReview": "2027-01-20",
       "sourceUrl": "https://pre.hillingdon.gov.uk/benefits",
       "sourceOwner": "London Borough of Hillingdon",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-12-16",
+        "date": "2026-12-23",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -14744,10 +14746,9 @@
           "check",
           "url"
         ],
-        "notes": "Hillingdon Council confirms the housing benefit, Council Tax Reduction and account routes. Its main benefits address redirects to the listed page. Each scheme has its own rules.",
+        "notes": "Hillingdon Council’s readable benefits pages still provide the benefit-account, change-reporting, housing-cost and Council Tax Reduction routes. The council states that scheme rules differ and publishes current eligibility rules for Council Tax Reduction.",
         "evidenceUrls": [
           "https://pre.hillingdon.gov.uk/benefits",
-          "https://www.hillingdon.gov.uk/benefits",
           "https://pre.hillingdon.gov.uk/benefits/council-tax-reduction-scheme"
         ]
       }
@@ -16937,14 +16938,14 @@
         "forms",
         "energy"
       ],
-      "lastChecked": "2026-12-16",
-      "nextReview": "2027-01-13",
+      "lastChecked": "2026-12-23",
+      "nextReview": "2027-01-20",
       "sourceUrl": "https://www.miltonkeynescab.org.uk/",
       "sourceOwner": "Citizens Advice Milton Keynes",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-12-16",
+        "date": "2026-12-23",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -16954,7 +16955,7 @@
           "phone",
           "url"
         ],
-        "notes": "Citizens Advice Milton Keynes confirms free, confidential advice, the phone number, digital options and the move from Acorn House. Local outreach depends on where you live. The linked service guide did not yield readable text.",
+        "notes": "Citizens Advice Milton Keynes confirms free and confidential advice, its current freephone, digital drop-in and other remote routes, the move from Acorn House, and address-checked local outreach.",
         "evidenceUrls": [
           "https://www.miltonkeynescab.org.uk/",
           "https://www.miltonkeynescab.org.uk/get-advice/outreach-locations/"
@@ -29277,14 +29278,14 @@
         "eye care",
         "low income"
       ],
-      "lastChecked": "2026-12-16",
-      "nextReview": "2027-01-13",
+      "lastChecked": "2026-12-23",
+      "nextReview": "2027-01-20",
       "sourceUrl": "https://www.nhsbsa.nhs.uk/nhs-low-income-scheme",
       "sourceOwner": "NHS Business Services Authority",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-12-16",
+        "date": "2026-12-23",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -29294,7 +29295,7 @@
           "check",
           "url"
         ],
-        "notes": "NHSBSA confirms income and capital checks, different rules for online applications and the HC1 postal route. An award may provide full or partial help with costs.",
+        "notes": "NHSBSA confirms the Low Income Scheme, its income and capital assessment, online and HC1 postal routes, refund route and full or partial help with eligible NHS costs.",
         "evidenceUrls": [
           "https://www.nhsbsa.nhs.uk/nhs-low-income-scheme",
           "https://www.nhsbsa.nhs.uk/nhs-low-income-scheme/if-you-cannot-apply-online-nhs-low-income-scheme",
@@ -30695,8 +30696,8 @@
         "budgeting",
         "bills"
       ],
-      "lastChecked": "2026-12-16",
-      "nextReview": "2027-01-13",
+      "lastChecked": "2026-12-23",
+      "nextReview": "2027-01-20",
       "sourceUrl": "https://www.stepchange.org/",
       "sourceOwner": "StepChange Debt Charity",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -30708,7 +30709,7 @@
       ],
       "national": true,
       "sourceCheck": {
-        "date": "2026-12-16",
+        "date": "2026-12-23",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -30720,11 +30721,10 @@
           "url",
           "coverage"
         ],
-        "notes": "StepChange confirms free online and phone debt advice, a British Sign Language video service and specialist routes for self-employed people. UK-wide coverage is described in indexed charity guidance, not confirmed for every solution.",
+        "notes": "StepChange confirms free online and phone debt advice, current phone hours, BSL access and specialist alternatives for self-employed people. Its direct pages support the published UK qualification note without implying every solution applies everywhere.",
         "evidenceUrls": [
           "https://www.stepchange.org/",
-          "https://www.stepchange.org/contact-us.aspx",
-          "https://www.stepchange.org/how-we-help/debt-advice/DebthelpguidePlymo.aspx"
+          "https://www.stepchange.org/contact-us.aspx"
         ]
       }
     },
@@ -38674,11 +38674,11 @@
         "drop in"
       ],
       "audiences": [],
-      "lastChecked": "2026-12-16",
-      "nextReview": "2027-01-13",
+      "lastChecked": "2026-12-23",
+      "nextReview": "2027-01-20",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "sourceCheck": {
-        "date": "2026-12-16",
+        "date": "2026-12-23",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -38690,7 +38690,7 @@
           "url",
           "coverage"
         ],
-        "notes": "Citizens Advice Hounslow specifies borough residency for its in-person service. It offers free advice, with limited drop-in tickets at Chiswick and Feltham. No place is guaranteed.",
+        "notes": "Citizens Advice Hounslow confirms free advice on benefits, debt, housing, work and related problems, its current freephone and weekday hours, and first-come drop-ins with limited tickets at its Hounslow locations.",
         "evidenceUrls": [
           "https://hounslowcabs.org.uk/advice/",
           "https://hounslowcabs.org.uk/advice/in-person/",
@@ -38721,11 +38721,11 @@
         "advice"
       ],
       "audiences": [],
-      "lastChecked": "2026-12-16",
-      "nextReview": "2027-01-13",
+      "lastChecked": "2026-12-23",
+      "nextReview": "2027-01-20",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "sourceCheck": {
-        "date": "2026-12-16",
+        "date": "2026-12-23",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -38736,7 +38736,7 @@
           "url",
           "coverage"
         ],
-        "notes": "Citizens Advice Richmond confirms free advice for people who live, work or study in the borough. Its Christmas notice gives separate dates for the Adviceline and local drop-ins, including a January change for Hampton Hill.",
+        "notes": "Citizens Advice Richmond confirms the online enquiry route, borough audience, dated Christmas closure and the January Hampton Hill relocation already described in Navigator.",
         "evidenceUrls": [
           "https://www.citizensadvicerichmond.org/get-advice/",
           "https://www.citizensadvicerichmond.org/get-advice/visit-us/",
