@@ -63,6 +63,24 @@
       "firstSeen": "2026-12-21",
       "lastSeen": "2026-12-23",
       "occurrences": 3
+    },
+    {
+      "kind": "change",
+      "resourceId": "camden-mary-ward",
+      "name": "Mary Ward Legal Centre",
+      "area": "camden",
+      "field": "check",
+      "currentValue": "Housing capacity is limited. If you get no reply within five days, seek another adviser. The pro bono clinic offers one-off advice by phone, by appointment only. Check the centre’s website for availability.",
+      "proposedValue": "Christmas access information is inconsistent: the homepage says the centre is closed and shows 4 January 2026, the housing page says 4 January 2027, and the debt page still lists its ordinary route. Check the provider before relying on an access route. Housing capacity is limited; if you get no reply within five days, seek another adviser.",
+      "reason": "Current readable provider pages conflict about Christmas access. Publishing the inconsistency would warn users without guessing the reopening date.",
+      "sourceUrl": "https://www.marywardlegal.org.uk/legal-advice/housing-advice/",
+      "evidence": "The housing page states that the centre is closed for Christmas and will reopen on 4 January 2027; the homepage displays 4 January 2026 and the debt page continues to show ordinary access.",
+      "priority": "urgent",
+      "key": "b0359b982524334f599ccffbc694c8a0949849060d6e437185ab98a585adf61b",
+      "status": "open",
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "occurrences": 1
     }
   ],
   "unableToVerify": [
@@ -79,20 +97,6 @@
       "firstSeen": "2026-11-24",
       "lastSeen": "2026-12-23",
       "occurrences": 8
-    },
-    {
-      "kind": "verification",
-      "resourceId": "surrey-liaise-womens-centre",
-      "name": "Liaise Women’s Centre — Woking",
-      "area": "surrey",
-      "reason": "Surrey’s profile is readable, but the linked programme route was inaccessible and the council grant material is historical. Current sessions, joining arrangements, accessibility and costs remain unverified.",
-      "sourceUrl": "https://communitymarketplace.surreycc.gov.uk/organisation-profile/829",
-      "priority": "normal",
-      "key": "e5e49d3eac70d681dae9dc74f5335784dba654de715d6818f47a5d7b3028d47d",
-      "status": "open",
-      "firstSeen": "2026-12-12",
-      "lastSeen": "2026-12-16",
-      "occurrences": 3
     },
     {
       "kind": "verification",
@@ -138,6 +142,21 @@
       "lastSeen": "2026-12-16",
       "occurrences": 7,
       "closedOn": "2026-12-18"
+    },
+    {
+      "kind": "verification",
+      "resourceId": "surrey-liaise-womens-centre",
+      "name": "Liaise Women’s Centre — Woking",
+      "area": "surrey",
+      "reason": "Surrey’s profile is readable, but the linked programme route was inaccessible and the council grant material is historical. Current sessions, joining arrangements, accessibility and costs remain unverified.",
+      "sourceUrl": "https://communitymarketplace.surreycc.gov.uk/organisation-profile/829",
+      "priority": "normal",
+      "key": "e5e49d3eac70d681dae9dc74f5335784dba654de715d6818f47a5d7b3028d47d",
+      "status": "source_access_restored",
+      "firstSeen": "2026-12-12",
+      "lastSeen": "2026-12-16",
+      "occurrences": 3,
+      "closedOn": "2026-12-23"
     },
     {
       "kind": "change",
@@ -4137,8 +4156,8 @@
     },
     {
       "day": "2026-12-23",
-      "regular": 24,
-      "retries": 3
+      "regular": 32,
+      "retries": 4
     }
   ]
 }

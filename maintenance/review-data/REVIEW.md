@@ -9,6 +9,15 @@ Automated source checks do not confirm availability. Evidence-backed factual upd
 
 ## Findings
 
+### Mary Ward Legal Centre — camden
+Field: **check** · **Priority review**
+- Current: Housing capacity is limited. If you get no reply within five days, seek another adviser. The pro bono clinic offers one-off advice by phone, by appointment only. Check the centre’s website for availability.
+- Suggested: Christmas access information is inconsistent: the homepage says the centre is closed and shows 4 January 2026, the housing page says 4 January 2027, and the debt page still lists its ordinary route. Check the provider before relying on an access route. Housing capacity is limited; if you get no reply within five days, seek another adviser.
+- Why: Current readable provider pages conflict about Christmas access. Publishing the inconsistency would warn users without guessing the reopening date.
+- Evidence summary: The housing page states that the centre is closed for Christmas and will reopen on 4 January 2027; the homepage displays 4 January 2026 and the debt page continues to show ordinary access.
+- Source: <https://www.marywardlegal.org.uk/legal-advice/housing-advice/>
+- First found: 2026-12-23; last seen: 2026-12-23.
+
 ### Surrey and North East Hampshire mental health crisis line — surrey
 Field: **who** · **Priority review**
 - Current: People of all ages in Surrey or North East Hampshire who need urgent mental health support.
@@ -31,6 +40,5 @@ Field: **phone**
 ## Could not verify
 
 - **Sangam Advice Centre — legal advice** (harrow): Readable and indexed current provider content does not confirm that the named legal-advice offer has launched or is presently available. [Source](<https://www.nhs.uk/services/service-directory/sangam-centre/N10498810>). Last attempt: 2026-12-23.
-- **Liaise Women’s Centre — Woking** (surrey): Surrey’s profile is readable, but the linked programme route was inaccessible and the council grant material is historical. Current sessions, joining arrangements, accessibility and costs remain unverified. [Source](<https://communitymarketplace.surreycc.gov.uk/organisation-profile/829>). Last attempt: 2026-12-16.
 - **Canons Park parkrun** (harrow): Current official parkrun content was not readable, so the listing could not be reverified. [Source](<https://www.parkrun.org.uk/canonspark/>). Last attempt: 2026-12-23.
 - **Linford Wood parkrun** (milton-keynes): The provider page was blocked. Authoritative network pages support the core offer but do not provide readable primary evidence for the listing’s eligibility wording or current route-condition and cancellation advice. [Source](<https://www.parkrun.org.uk/linfordwood/>). Last attempt: 2026-12-21.

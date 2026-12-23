@@ -904,6 +904,302 @@
       "findings": [],
       "kind": "retry",
       "fingerprint": "50e2345eed1d2fc746267663e0ddb3e45b2092fc4dbcc8766010e0b8523f2c7d"
+    },
+    {
+      "id": "surrey-citizens-advice-epsom-ewell",
+      "status": "no_change_found",
+      "summary": "Readable provider pages confirm the name, Epsom and Ewell local connection, free weekday phone service, voicemail/callback route, drop-in timetable and current phone and URL.",
+      "checkedFields": [
+        "name",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://caee.org.uk/get-advice/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Provider page confirms weekday Adviceline hours, voicemail, callback request and Old Town Hall drop-ins."
+        },
+        {
+          "url": "https://caee.org.uk/get-advice/what-to-expect-when-you-call-us/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Provider page confirms services are free, the live/work/study boundary, phone number and callback limitations."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "201d3e6bad1549abaf640e56870543786b4b9b6e562f810ada5f4bb63429b9ea"
+    },
+    {
+      "id": "surrey-citizens-advice-reigate-banstead",
+      "status": "no_change_found",
+      "summary": "Readable provider pages confirm the free local Adviceline, initial assessment, phone hours and the Redhill and Banstead drop-in timetable. The precise eligibility boundary remains unconfirmed.",
+      "checkedFields": [
+        "name",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.carbs.org.uk/get-advice/call-us/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Provider page confirms freephone number, weekday hours and initial assessment."
+        },
+        {
+          "url": "https://www.carbs.org.uk/drop-ins/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Provider page confirms Redhill and Banstead drop-in days and times."
+        },
+        {
+          "url": "https://www.carbs.org.uk/who-we-are/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Provider page confirms local charity identity and general advice purpose but not a precise eligibility boundary."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "051a5711face3a72c3c6b9056a65fd0f39375ae3257df663d270e53304578fc0"
+    },
+    {
+      "id": "camden-mary-ward",
+      "status": "changes_found",
+      "summary": "Mary Ward confirms its services and Camden housing eligibility exception, but its current access pages conflict: the homepage says it is closed until 4 January 2026, the housing page says 4 January 2027, and the debt page still shows ordinary access. A cautious public warning is proposed for human judgement; no reopening date should be guessed.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.marywardlegal.org.uk/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Homepage confirms free specialist legal advice and says the centre is closed for Christmas, but displays an already-past 4 January 2026 reopening date."
+        },
+        {
+          "url": "https://www.marywardlegal.org.uk/legal-advice/housing-advice/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Housing page confirms the Camden exception and says the centre is closed until 4 January 2027."
+        },
+        {
+          "url": "https://www.marywardlegal.org.uk/legal-advice/debt-advice/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Debt page still lists the ordinary form and weekday phone route, without the closure notice."
+        }
+      ],
+      "findings": [
+        {
+          "field": "check",
+          "currentValue": "Housing capacity is limited. If you get no reply within five days, seek another adviser. The pro bono clinic offers one-off advice by phone, by appointment only. Check the centre’s website for availability.",
+          "proposedValue": "Christmas access information is inconsistent: the homepage says the centre is closed and shows 4 January 2026, the housing page says 4 January 2027, and the debt page still lists its ordinary route. Check the provider before relying on an access route. Housing capacity is limited; if you get no reply within five days, seek another adviser.",
+          "reason": "Current readable provider pages conflict about Christmas access. Publishing the inconsistency would warn users without guessing the reopening date.",
+          "sourceUrl": "https://www.marywardlegal.org.uk/legal-advice/housing-advice/",
+          "evidence": "The housing page states that the centre is closed for Christmas and will reopen on 4 January 2027; the homepage displays 4 January 2026 and the debt page continues to show ordinary access.",
+          "priority": "urgent"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "3d4f03c1407df370fadf521e1102fbe257cfc5b96f3bef6b1d5eaaae0764d4cc"
+    },
+    {
+      "id": "surrey-citizens-advice-surrey-heath",
+      "status": "no_change_found",
+      "summary": "Readable provider pages confirm free, confidential and impartial advice, the subject areas, Surrey Heath coverage, weekday Adviceline hours, online request route, office hours and restricted urgent drop-ins.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.citizensadvicesurreyheath.org.uk/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Provider homepage confirms free advice for people in Surrey Heath and the main advice subjects."
+        },
+        {
+          "url": "https://www.citizensadvicesurreyheath.org.uk/get-advice/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Provider page confirms advice categories, phone and address."
+        },
+        {
+          "url": "https://www.citizensadvicesurreyheath.org.uk/contact-us/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Provider page confirms weekday phone hours, office hours, bank-holiday closure, appointments and limited urgent drop-ins."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "00fab7422e5a822d50d70aa065123f2835867e3e872587c6666b2e99d4970852"
+    },
+    {
+      "id": "surrey-citizens-advice-woking",
+      "status": "no_change_found",
+      "summary": "Readable provider pages confirm free advice, weekday Adviceline hours, the Provincial House drop-in, outreach sessions and the current phone and URL. The precise live-or-work eligibility wording was not re-confirmed.",
+      "checkedFields": [
+        "name",
+        "description",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://citizensadvicewoking.org/get-in-touch/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Provider page confirms freephone hours, address, drop-in timetable and outreach sessions."
+        },
+        {
+          "url": "https://citizensadvicewoking.org/get-advice/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Provider page confirms advice subjects and contact routes."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "b01b6b6009f318dd76b15845dd96edc589f22c1723214b028ff82f0bc3385905"
+    },
+    {
+      "id": "westminster-benefit-support",
+      "status": "no_change_found",
+      "summary": "Readable council content confirms the freephone number and hours, language support, resident home visits and online applications, changes and evidence upload. Individual entitlement was not assessed.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.westminster.gov.uk/hb-and-cts",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "Council page, updated 4 December 2026, confirms phone, online routes, language support and home visits for residents."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "256b4759231595b752318dd5165cf37bcfbd49e6ef5f91f9c687106dba5b742c"
+    },
+    {
+      "id": "westminster-clw-navigators",
+      "status": "no_change_found",
+      "summary": "Readable provider pages confirm practical benefits, debt and housing support, self-referral for people aged 16 and over registered with an eligible GP, and the published GP-practice list.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://communitylivingwell.co.uk/how-we-can-help-mental-health/navigators-kensington-chelsea-westminster/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Provider page confirms the Navigator offer for people over 16 under GP care and carers."
+        },
+        {
+          "url": "https://communitylivingwell.co.uk/self-referral-form-mental-health/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Provider page confirms the wellbeing self-referral route, practical support areas and GP-area eligibility."
+        },
+        {
+          "url": "https://communitylivingwell.co.uk/eligible-gp-surgeries/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Provider page lists eligible GP surgeries in Kensington and Chelsea, Queen’s Park and Paddington."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "114ab7e9a0b7e071b1ce845eba1e542f6d7365649df1f5b4b9560764883167db"
+    },
+    {
+      "id": "westminster-living-costs",
+      "status": "no_change_found",
+      "summary": "Readable council pages confirm the cost-of-living hub for bills, benefits, food, energy, clothing and other essentials, with different application, referral, location and cost rules for individual services.",
+      "checkedFields": [
+        "name",
+        "description",
+        "access",
+        "check",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.westminster.gov.uk/cost-of-living-support",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "Council hub confirms the support categories and directs people to current local advice and urgent essential-cost help."
+        },
+        {
+          "url": "https://www.westminster.gov.uk/cost-of-living-support/food-support-services",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "Council page confirms that individual food services have differing registration, referral, locality, opening and price rules."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "f645d96ccc7cd7b5586e40bb1aa8a7b77f1ee71bccb1b97ddc9c437f651b6d24"
+    },
+    {
+      "id": "surrey-liaise-womens-centre",
+      "status": "no_change_found",
+      "summary": "Current indexed Surrey County Council Marketplace text still identifies Liaise Women’s Centre at the Maybury Centre and supports the published women-led purpose and Woking audience. The live council page was unreadable, so sessions, joining arrangements, costs, phone and availability were not checked.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who"
+      ],
+      "sources": [
+        {
+          "url": "https://communitymarketplace.surreycc.gov.uk/organisation-profile/829",
+          "ownerType": "council",
+          "retrieval": "failed",
+          "note": "The council page could not be opened by the research tool."
+        },
+        {
+          "url": "https://communitymarketplace.surreycc.gov.uk/organisation-profile/829",
+          "ownerType": "official_network",
+          "retrieval": "official_indexed",
+          "note": "Indexed council content identifies the women-led service for women who live or work in Woking, particularly disadvantaged communities, and its anti-isolation and skills purpose."
+        }
+      ],
+      "findings": [],
+      "kind": "retry",
+      "fingerprint": "66f260f2d980f487949f65ce41154ef8145dff862c7edbccd6b1f94a8aaea6d1"
     }
   ]
 }

@@ -7238,15 +7238,26 @@
         }
       ],
       "sourceUrls": [
-        "https://www.sky.com/help/articles/supporting-vulnerable-customers-policy"
+        "https://www.sky.com/help/articles/supporting-vulnerable-customers-policy",
+        "https://www.sky.com/help/articles/accessibility-information-sky-mobile-broadband-and-talk-customers"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-23",
+      "nextEligibleCheck": "2027-01-13",
+      "dueOn": "2027-01-20",
+      "lastAttempt": "2026-12-23",
+      "lastOutcome": "source_confirmed",
+      "evidence": "Sky’s live support page was only partly readable, but current indexed Sky content confirms accessibility registration, contact options and support services. This is a limited official-indexed check.",
+      "attempts": [
+        {
+          "day": "2026-12-23",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://www.sky.com/help/articles/supporting-vulnerable-customers-policy",
+            "https://www.sky.com/help/articles/accessibility-information-sky-mobile-broadband-and-talk-customers"
+          ],
+          "evidence": "Sky’s live support page was only partly readable, but current indexed Sky content confirms accessibility registration, contact options and support services. This is a limited official-indexed check."
+        }
+      ]
     },
     "XGYEYxIl": {
       "title": "Advocacy organisations and advice",
@@ -7315,13 +7326,23 @@
         "https://www.ilanet.co.uk/",
         "https://www.disabilityrightsuk.org/resources/being-control-getting-personal-assistants-pas"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-23",
+      "nextEligibleCheck": "2027-01-13",
+      "dueOn": "2027-01-20",
+      "lastAttempt": "2026-12-23",
+      "lastOutcome": "source_confirmed",
+      "evidence": "Independent Living Alternatives confirms its peer-led personal-assistance services, and Disability Rights UK provides current guidance on employing and finding a personal assistant.",
+      "attempts": [
+        {
+          "day": "2026-12-23",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://www.ilanet.co.uk/",
+            "https://www.disabilityrightsuk.org/resources/being-control-getting-personal-assistants-pas"
+          ],
+          "evidence": "Independent Living Alternatives confirms its peer-led personal-assistance services, and Disability Rights UK provides current guidance on employing and finding a personal assistant."
+        }
+      ]
     },
     "Xkobx0gR": {
       "title": "Sexual Health London",
@@ -7335,15 +7356,28 @@
         }
       ],
       "sourceUrls": [
-        "https://www.shl.uk/"
+        "https://www.shl.uk/",
+        "https://www.shl.uk/en-gb/article/about",
+        "https://www.shl.uk/article/how-it-works"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-23",
+      "nextEligibleCheck": "2027-01-13",
+      "dueOn": "2027-01-20",
+      "lastAttempt": "2026-12-23",
+      "lastOutcome": "source_confirmed",
+      "evidence": "Current official SHL content confirms free online STI testing for people aged 16 and over in most London boroughs, with registration and an online consultation used to request a kit.",
+      "attempts": [
+        {
+          "day": "2026-12-23",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://www.shl.uk/",
+            "https://www.shl.uk/en-gb/article/about",
+            "https://www.shl.uk/article/how-it-works"
+          ],
+          "evidence": "Current official SHL content confirms free online STI testing for people aged 16 and over in most London boroughs, with registration and an online consultation used to request a kit."
+        }
+      ]
     },
     "XrdD76F5": {
       "title": "Autism and LGBTQ+ experiences survey",
@@ -10956,13 +10990,13 @@
   "summary": {
     "asOf": "2026-12-23",
     "total": 293,
-    "sourceChecksOverdue": 21,
-    "eligibleRemaining": 14,
+    "sourceChecksOverdue": 18,
+    "eligibleRemaining": 11,
     "firstDueOn": "2026-12-22",
-    "remainingDueByFirstDeadline": 21,
+    "remainingDueByFirstDeadline": 18,
     "remainingCapacityByFirstDeadline": 0,
-    "minimumShortfallByFirstDeadline": 21,
+    "minimumShortfallByFirstDeadline": 18,
     "capacitySufficient": false,
-    "note": "A supplementary review on 18 December matched 160 named resources to their linked content. It is separate from the routine attempts since 15 December. This run confirmed Green Doctor and Disability Rights UK’s student advice service, published the student helpline’s dated holiday access change, and recorded a failed retry for the restricted learning presentation. 21 source checks remain overdue from 22 December; later 23 December batches can reduce the queue."
+    "note": "A supplementary review on 18 December matched 160 named resources to their linked content. It is separate from the routine attempts since 15 December. This run confirmed Sky accessibility support, the two displayed personal-assistant destinations and Sexual Health London. 18 source checks remain overdue from 22 December; later 23 December batches can reduce the queue."
   }
 }
