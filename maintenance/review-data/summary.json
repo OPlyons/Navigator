@@ -3,18 +3,12 @@
   "total": 1071,
   "attempted": 1071,
   "attemptedInLast28Days": 1071,
-  "sourceReadInLast28Days": 1067,
+  "sourceReadInLast28Days": 1068,
   "lastRecordedRun": "2026-12-23",
   "monthlySourceChecksOverdue": [
     {
       "id": "harrow-canons-park-parkrun",
       "name": "Canons Park parkrun",
-      "area": "harrow",
-      "lastSourceRead": "2026-11-23"
-    },
-    {
-      "id": "harrow-parkrun",
-      "name": "Harrow parkrun",
       "area": "harrow",
       "lastSourceRead": "2026-11-23"
     },
@@ -113,20 +107,6 @@
       "firstSeen": "2026-12-19",
       "lastSeen": "2026-12-23",
       "occurrences": 3
-    },
-    {
-      "kind": "verification",
-      "resourceId": "harrow-parkrun",
-      "name": "Harrow parkrun",
-      "area": "harrow",
-      "reason": "No readable current provider or authoritative page confirmed enough event-specific fields for a successful source check.",
-      "sourceUrl": "https://www.parkrun.org.uk/harrow/",
-      "priority": "normal",
-      "key": "ee1e1fc62a71f6a18c1214d3e91947eaec320462564905bf7344e91cbc0a797c",
-      "status": "open",
-      "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-20",
-      "occurrences": 2
     },
     {
       "kind": "verification",
@@ -3386,6 +3366,21 @@
       "closedOn": "2026-12-19"
     },
     {
+      "kind": "verification",
+      "resourceId": "harrow-parkrun",
+      "name": "Harrow parkrun",
+      "area": "harrow",
+      "reason": "No readable current provider or authoritative page confirmed enough event-specific fields for a successful source check.",
+      "sourceUrl": "https://www.parkrun.org.uk/harrow/",
+      "priority": "normal",
+      "key": "ee1e1fc62a71f6a18c1214d3e91947eaec320462564905bf7344e91cbc0a797c",
+      "status": "source_access_restored",
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-20",
+      "occurrences": 2,
+      "closedOn": "2026-12-23"
+    },
+    {
       "kind": "change",
       "resourceId": "hillingdon-mind-recovery",
       "name": "Mind in Hillingdon: recovery and wellbeing",
@@ -4142,8 +4137,8 @@
     },
     {
       "day": "2026-12-23",
-      "regular": 16,
-      "retries": 2
+      "regular": 24,
+      "retries": 3
     }
   ]
 }

@@ -599,6 +599,311 @@
       "failureReason": "Readable and indexed current provider content does not confirm that the named legal-advice offer has launched or is presently available.",
       "kind": "retry",
       "fingerprint": "445d72549c96f85614d6a2b14670c881560d21ec01fff5bdcadadb3d52d14bae"
+    },
+    {
+      "id": "hillingdon-benefits",
+      "status": "no_change_found",
+      "summary": "Hillingdon Council’s readable benefits pages still provide the benefit-account, change-reporting, housing-cost and Council Tax Reduction routes. The council states that scheme rules differ and publishes current eligibility rules for Council Tax Reduction.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://pre.hillingdon.gov.uk/benefits",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "Readable council page confirming resident benefits guidance, account access, change reporting and housing-cost support."
+        },
+        {
+          "url": "https://pre.hillingdon.gov.uk/benefits/council-tax-reduction-scheme",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "Readable council scheme page confirming current application criteria and that working-age rules changed in April 2026."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "d6ce0e162e4653973b544fa480663c2c955e8bc52267da2d5a04c7201cb134b3"
+    },
+    {
+      "id": "hounslow-citizens-advice",
+      "status": "no_change_found",
+      "summary": "Citizens Advice Hounslow confirms free advice on benefits, debt, housing, work and related problems, its current freephone and weekday hours, and first-come drop-ins with limited tickets at its Hounslow locations.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://hounslowcabs.org.uk/advice/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable provider page confirming the freephone, weekday opening hours, drop-in route and advice subjects."
+        },
+        {
+          "url": "https://hounslowcabs.org.uk/advice/in-person/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable provider page confirming free initial assessments and limited first-come drop-in tickets."
+        },
+        {
+          "url": "https://hounslowcabs.org.uk/about-us/our-service/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable provider page confirming free independent advice, borough outreach, Chiswick and Feltham offices, and the principal advice areas."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "344fdb5013a07682ae14d8a1e395efde155e52124fd30bb3163a1bc1eeba7a53"
+    },
+    {
+      "id": "kensington-chelsea-citizens-advice",
+      "status": "no_change_found",
+      "summary": "The provider confirms free local advice, the current Adviceline and hubs, and the published 2026–27 holiday arrangements already shown in Navigator.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.citizensadvicekc.org.uk/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable provider homepage confirming audience, advice areas, phone hours, hubs and online route."
+        },
+        {
+          "url": "https://www.citizensadvicekc.org.uk/christmas-opening-hours",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable dated provider notice confirming the 23 December final drop-in, 25 December–4 January closure and limited 29–31 December phone service."
+        },
+        {
+          "url": "https://www.citizensadvicekc.org.uk/in-person",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable provider page confirming current drop-in hubs and hours."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "40e156f859d2a5efa848563f274080857969f7e03f5917535268b000c8ba32f9"
+    },
+    {
+      "id": "kensington-chelsea-clw-navigators",
+      "status": "no_change_found",
+      "summary": "Community Living Well confirms the named navigator service, its practical benefits, debt and housing support, over-16 GP-care eligibility including carers, short-term support and self- or professional-referral routes.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://communitylivingwell.co.uk/how-we-can-help-mental-health/navigators-kensington-chelsea-westminster/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable provider page confirming scope, eligibility, usual six-session duration and access routes."
+        },
+        {
+          "url": "https://communitylivingwell.co.uk/eligible-gp-surgeries/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable provider page listing eligible GP practices and catchments."
+        },
+        {
+          "url": "https://communitylivingwell.co.uk/wellbeing-services-referral-form/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable provider form confirming the Navigators option and practical-support description."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "ba19a78a39ff4d1b9d245d7a53f0330c191a707a54452f2785fc102ef60c6d2e"
+    },
+    {
+      "id": "milton-keynes-citizens-advice",
+      "status": "no_change_found",
+      "summary": "Citizens Advice Milton Keynes confirms free and confidential advice, its current freephone, digital drop-in and other remote routes, the move from Acorn House, and address-checked local outreach.",
+      "checkedFields": [
+        "name",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.miltonkeynescab.org.uk/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable provider homepage confirming free confidential advice, freephone, digital drop-in, remote routes and the move from Acorn House."
+        },
+        {
+          "url": "https://www.miltonkeynescab.org.uk/get-advice/outreach-locations/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable provider page confirming address checks and area-specific outreach appointments."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "45e6c8415fa18c8c4104dfe65a347e7211ca0e571b87c5cfeaaa688f448c7b61"
+    },
+    {
+      "id": "nhs-low-income",
+      "status": "no_change_found",
+      "summary": "NHSBSA confirms the Low Income Scheme, its income and capital assessment, online and HC1 postal routes, refund route and full or partial help with eligible NHS costs.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.nhsbsa.nhs.uk/nhs-low-income-scheme",
+          "ownerType": "nhs",
+          "retrieval": "page",
+          "note": "Readable NHSBSA page confirming scope, savings limits, benefit interactions and refunds."
+        },
+        {
+          "url": "https://www.nhsbsa.nhs.uk/nhs-low-income-scheme/if-you-cannot-apply-online-nhs-low-income-scheme",
+          "ownerType": "nhs",
+          "retrieval": "page",
+          "note": "Readable NHSBSA page confirming the HC1 postal route and income evidence."
+        },
+        {
+          "url": "https://www.nhsbsa.nhs.uk/nhs-low-income-scheme/hc2-certificates-full-help-health-costs",
+          "ownerType": "nhs",
+          "retrieval": "page",
+          "note": "Readable NHSBSA page confirming the eligible costs covered by an HC2 certificate."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "00de2819c48f8219381e62c6035216afb6ed39e8e36bc4bf0d4db4982b6ca958"
+    },
+    {
+      "id": "richmond-upon-thames-citizens-advice",
+      "status": "no_change_found",
+      "summary": "Citizens Advice Richmond confirms the online enquiry route, borough audience, dated Christmas closure and the January Hampton Hill relocation already described in Navigator.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://www.citizensadvicerichmond.org/get-advice/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable provider page confirming the online enquiry and advice routes."
+        },
+        {
+          "url": "https://www.citizensadvicerichmond.org/get-advice/visit-us/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable provider page confirming the 23 December closure, 4 January reopening, borough audience and Hampton Hill January changes."
+        },
+        {
+          "url": "https://www.citizensadvicerichmond.org/get-advice/call-for-advice/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable provider page confirming the borough audience, telephone route and normal phone hours."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "00ef257b1a1d1036e49c9a1ecd6154b34931f19d2035d1b96bf15898f9c88389"
+    },
+    {
+      "id": "stepchange",
+      "status": "no_change_found",
+      "summary": "StepChange confirms free online and phone debt advice, current phone hours, BSL access and specialist alternatives for self-employed people. Its direct pages support the published UK qualification note without implying every solution applies everywhere.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://www.stepchange.org/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable provider homepage confirming free online debt advice and the listed freephone."
+        },
+        {
+          "url": "https://www.stepchange.org/contact-us.aspx",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable provider page confirming 24/7 online access, phone hours, BSL access, self-employed alternatives and territorial limits."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "ee6a39faf84aad356a45024882a3cfb188e993c5fa53e89d71f9487e71d8e0a0"
+    },
+    {
+      "id": "harrow-parkrun",
+      "status": "no_change_found",
+      "summary": "The official parkrun page could not be read directly. A readable Harrow Recreation Ground partner page confirms the named free weekly 5 km event, Saturday morning location, walkers, joggers, runners and volunteers, plus one-time registration. This is a limited authoritative-network check and does not confirm a particular week’s cancellation status.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check"
+      ],
+      "sources": [
+        {
+          "url": "https://www.parkrun.org.uk/harrow/",
+          "ownerType": "provider",
+          "retrieval": "failed",
+          "note": "The exact official event page was inaccessible to the research tool; no closure or cancellation was inferred."
+        },
+        {
+          "url": "https://www.harrowrec.org.uk/partners",
+          "ownerType": "official_network",
+          "retrieval": "page",
+          "note": "Readable Harrow Recreation Ground partner page confirming the event, location, weekly time, free access, participant types and registration."
+        }
+      ],
+      "findings": [],
+      "kind": "retry",
+      "fingerprint": "50e2345eed1d2fc746267663e0ddb3e45b2092fc4dbcc8766010e0b8523f2c7d"
     }
   ]
 }

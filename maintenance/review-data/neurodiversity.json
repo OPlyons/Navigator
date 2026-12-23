@@ -10044,11 +10044,11 @@
       ],
       "sourceUrls": [],
       "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-23",
+      "nextEligibleCheck": "2026-12-26",
       "dueOn": "2026-12-22",
-      "lastAttempt": "2026-12-22",
+      "lastAttempt": "2026-12-23",
       "lastOutcome": "unable_to_verify",
-      "evidence": "The 22 December board comparison confirms that the source card remains active, but the public card could not be read through the research tool and the published item has no direct destination. Public access to the linked learning-task presentation remains unconfirmed. Keep the restricted-item wording and the previous successful date.",
+      "evidence": "The public-board comparison already completed on 23 December confirms that the source card remains active. The exact Trello card, its JSON route and the public card API were all unreadable through the research tool, while the collection still has no direct destination. Public access to the learning-task presentation remains unconfirmed; keep the restricted-item wording and the previous successful date.",
       "attempts": [
         {
           "day": "2026-12-22",
@@ -10058,11 +10058,23 @@
           ],
           "evidence": "The 22 December board comparison confirms that the source card remains active, but the public card could not be read through the research tool and the published item has no direct destination. Public access to the linked learning-task presentation remains unconfirmed. Keep the restricted-item wording and the previous successful date.",
           "nextRetry": "2026-12-23"
+        },
+        {
+          "day": "2026-12-23",
+          "outcome": "unable_to_verify",
+          "sourceUrls": [
+            "https://trello.com/c/rWocPU9r",
+            "https://trello.com/c/rWocPU9r.json",
+            "https://trello.com/1/cards/rWocPU9r?fields=name,desc,url,closed,idList&attachments=true"
+          ],
+          "evidence": "The public-board comparison already completed on 23 December confirms that the source card remains active. The exact Trello card, its JSON route and the public card API were all unreadable through the research tool, while the collection still has no direct destination. Public access to the learning-task presentation remains unconfirmed; keep the restricted-item wording and the previous successful date.",
+          "nextRetry": "2026-12-26",
+          "kind": "routine_review"
         }
       ],
-      "nextRetry": "2026-12-23",
-      "retryCount": 0,
-      "consecutiveFailures": 1
+      "nextRetry": "2026-12-26",
+      "retryCount": 1,
+      "consecutiveFailures": 2
     },
     "rcBDDslX": {
       "title": "ASSIST London social support",
@@ -10516,13 +10528,23 @@
       "sourceUrls": [
         "https://www.groundwork.org.uk/london/all-london-projects/green-doctors-london/"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-23",
+      "nextEligibleCheck": "2027-01-13",
+      "dueOn": "2027-01-20",
+      "lastAttempt": "2026-12-23",
+      "lastOutcome": "source_confirmed",
+      "evidence": "Groundwork London’s readable current page confirms free phone consultations and home visits for London households, advice on bills and energy efficiency, free small measures and routes to further support. The collection’s title, description and displayed destination remain accurate.",
+      "attempts": [
+        {
+          "day": "2026-12-23",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://www.groundwork.org.uk/london/all-london-projects/green-doctors-london/"
+          ],
+          "evidence": "Groundwork London’s readable current page confirms free phone consultations and home visits for London households, advice on bills and energy efficiency, free small measures and routes to further support. The collection’s title, description and displayed destination remain accurate.",
+          "kind": "routine_review"
+        }
+      ]
     },
     "vTQt8qWw": {
       "title": "London Freedom Pass",
@@ -10600,15 +10622,27 @@
         }
       ],
       "sourceUrls": [
-        "https://www.disabilityrightsuk.org/disabled-students-helpline"
+        "https://www.disabilityrightsuk.org/disabled-students-helpline",
+        "https://www.disabilityrightsuk.org/news/changes-helpline-services-over-christmas-and-new-year-period"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-23",
+      "nextEligibleCheck": "2027-01-13",
+      "dueOn": "2027-01-20",
+      "lastAttempt": "2026-12-23",
+      "lastOutcome": "source_confirmed",
+      "evidence": "Disability Rights UK’s readable helpline page confirms advice for disabled students, apprentices and trainees in England. Its dated 17 December notice says the student helpline is closed from 21 December 2026 and normal service resumes on 5 January 2027. The public collection now states this temporary access change.",
+      "attempts": [
+        {
+          "day": "2026-12-23",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://www.disabilityrightsuk.org/disabled-students-helpline",
+            "https://www.disabilityrightsuk.org/news/changes-helpline-services-over-christmas-and-new-year-period"
+          ],
+          "evidence": "Disability Rights UK’s readable helpline page confirms advice for disabled students, apprentices and trainees in England. Its dated 17 December notice says the student helpline is closed from 21 December 2026 and normal service resumes on 5 January 2027. The public collection now states this temporary access change.",
+          "kind": "routine_review"
+        }
+      ]
     },
     "wur392kQ": {
       "title": "Purple Ella",
@@ -10922,13 +10956,13 @@
   "summary": {
     "asOf": "2026-12-23",
     "total": 293,
-    "sourceChecksOverdue": 23,
-    "eligibleRemaining": 17,
+    "sourceChecksOverdue": 21,
+    "eligibleRemaining": 14,
     "firstDueOn": "2026-12-22",
-    "remainingDueByFirstDeadline": 23,
+    "remainingDueByFirstDeadline": 21,
     "remainingCapacityByFirstDeadline": 0,
-    "minimumShortfallByFirstDeadline": 23,
+    "minimumShortfallByFirstDeadline": 21,
     "capacitySufficient": false,
-    "note": "A supplementary review on 18 December matched 160 named resources to their linked content. It is separate from the routine attempts since 15 December. 23 source checks remain overdue from 22 December, including unresolved retries. The first deadline has passed, so no capacity remains before it. This run completed two further source confirmations and one failed retry; later 23 December batches can reduce the overdue queue. The exact Harrow Enablement Service offer remains unconfirmed."
+    "note": "A supplementary review on 18 December matched 160 named resources to their linked content. It is separate from the routine attempts since 15 December. This run confirmed Green Doctor and Disability Rights UK’s student advice service, published the student helpline’s dated holiday access change, and recorded a failed retry for the restricted learning presentation. 21 source checks remain overdue from 22 December; later 23 December batches can reduce the queue."
   }
 }
