@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "day": "2026-12-23",
-  "catalogueCount": 1071,
+  "catalogueCount": 1075,
   "results": [
     {
       "id": "surrey-crisis-line",
@@ -1200,6 +1200,219 @@
       "findings": [],
       "kind": "retry",
       "fingerprint": "66f260f2d980f487949f65ce41154ef8145dff862c7edbccd6b1f94a8aaea6d1"
+    },
+    {
+      "id": "wider-attendance-allowance-claim",
+      "status": "no_change_found",
+      "summary": "GOV.UK still confirms State Pension age and care or supervision eligibility, online or postal claims, the listed helpline, Relay UK and BSL. The dated Christmas and New Year opening notice still matches the listing.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.gov.uk/attendance-allowance/how-to-claim",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable GOV.UK claim page confirmed routes, phone and dated opening hours."
+        },
+        {
+          "url": "https://www.gov.uk/attendance-allowance/eligibility",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable GOV.UK eligibility page confirmed the stated age and care or supervision rules."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "75da17f4383ab8ccb56d64373f58ccd04f1e3ce6aa8f951d2d4cfd4aaf4b1899"
+    },
+    {
+      "id": "wider-benefit-appeal-guidance",
+      "status": "no_change_found",
+      "summary": "GOV.UK still confirms independent tribunal appeals for eligible benefits and Child Maintenance decisions, the usual mandatory reconsideration step, free appeals and the usual one-month limit. Separate processes remain linked for Northern Ireland and Social Security Scotland.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://www.gov.uk/appeal-benefit-decision",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable GOV.UK guide confirmed appeal scope, process, cost, time limit and separate routes."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "5fcc779795420c3af2e83604b0622385cb4798d18c8ca9ab142077716f882e9c"
+    },
+    {
+      "id": "wider-benefits-after-hospital",
+      "status": "no_change_found",
+      "summary": "GOV.UK still says to report hospital stays and discharge details promptly, including exact dates and where the person was discharged to. It confirms that a friend or relative can call and that more than one organisation may need to be told.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.gov.uk/going-to-hospital-benefits",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable GOV.UK page confirmed reporting details, support by a friend or relative and benefit-specific routes."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "028e6eb7fb9a9a1fc8d296a364d588c28887dd230e5592435a3c02d4cdfab84f"
+    },
+    {
+      "id": "wider-citizens-advice",
+      "status": "no_change_found",
+      "summary": "Citizens Advice still lists the free England Adviceline, its usual weekday hours, Relay UK and the England and Wales local finder. It also says most local offices can only help people who live or work in their area.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://www.citizensadvice.org.uk/about-us/contact-us/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable provider page confirmed national phone service, hours, local finder, coverage limits and free calls."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "620acd3646d688249365c97ed33688675a4f1d318f697d0fb89b7baa80222ce7"
+    },
+    {
+      "id": "wider-healthcare-travel-costs",
+      "status": "no_change_found",
+      "summary": "The NHS still confirms the financial and specialist-referral rules, a separate trip for the appointment, routine-care exclusions, advance help in some cases, the three-month claim window, the listed NHSBSA number and the HC5(T) postal route.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.nhs.uk/nhs-services/help-with-health-costs/healthcare-travel-costs-scheme-htcs/",
+          "ownerType": "nhs",
+          "retrieval": "page",
+          "note": "Readable NHS page confirmed eligibility, exclusions, transport rules, claim route, deadline and phone."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "19efd0715b32dc5ea638462dc9b2d4f1b8e12bcfd1690543cdc2ba5135af4b75"
+    },
+    {
+      "id": "wider-help-through-hardship",
+      "status": "no_change_found",
+      "summary": "Trussell still confirms free confidential advice and emergency support for people in England and Wales, the listed weekday hours and phone, and help with benefits, grants and emergency essentials. The dated holiday closure still matches the listing.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://www.trussell.org.uk/help-and-advice/help-through-hardship-helpline",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable provider page confirmed scope, free phone, hours, coverage and holiday closure."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "6ddbd85981c5d59cd0abc403a1859746d0c862ad790e771615184bc5163c4501"
+    },
+    {
+      "id": "wider-pension-credit-claim",
+      "status": "no_change_found",
+      "summary": "GOV.UK still confirms State Pension age eligibility, partner and residence rules, applications from four months before State Pension age, the online requirement, phone claims and the listed claim-line number.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://www.gov.uk/pension-credit/how-to-claim",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable GOV.UK claim page confirmed timing, online and phone routes and the listed number."
+        },
+        {
+          "url": "https://www.gov.uk/pension-credit/eligibility",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable GOV.UK eligibility page confirmed State Pension age, partner rules and Great Britain coverage."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "36f56866fcc72f00583705203b7580668a92e4702f74d9a217d3745c5e2dd2df"
+    },
+    {
+      "id": "wider-priority-services-register",
+      "status": "no_change_found",
+      "summary": "Ofgem still confirms extra help from suppliers and network operators, eligible circumstances including disability, mental health conditions and recovery after hospital, and direct registration with each supplier or operator. It also confirms the need to re-register after switching supplier.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.ofgem.gov.uk/your-energy-supply/how-manage-your-energy-supply/join-your-suppliers-priority-services-register",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable regulator page confirmed support, examples of eligibility and how to join."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "5d0db79e52d5e8fde9336a503d36781f4d9b6b6599e8706c3aaf595131077ed7"
     }
   ]
 }

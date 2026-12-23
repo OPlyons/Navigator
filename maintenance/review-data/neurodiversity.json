@@ -7392,12 +7392,26 @@
       ],
       "sourceUrls": [],
       "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
+      "nextEligibleCheck": "2026-12-24",
       "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastAttempt": "2026-12-23",
+      "lastOutcome": "unable_to_verify",
+      "evidence": "The public source card could not be read through the research tool, and the published historical survey item has no current direct destination. Its 18 December published snapshot already says the original survey link no longer opens. No current recruitment or status could be independently confirmed, so the historical wording and previous successful date are preserved.",
+      "attempts": [
+        {
+          "day": "2026-12-23",
+          "outcome": "unable_to_verify",
+          "sourceUrls": [
+            "https://trello.com/c/XrdD76F5"
+          ],
+          "evidence": "The public source card could not be read through the research tool, and the published historical survey item has no current direct destination. Its 18 December published snapshot already says the original survey link no longer opens. No current recruitment or status could be independently confirmed, so the historical wording and previous successful date are preserved.",
+          "nextRetry": "2026-12-24",
+          "kind": "routine_review"
+        }
+      ],
+      "nextRetry": "2026-12-24",
+      "consecutiveFailures": 1,
+      "retryCount": 0
     },
     "YJ6PUJPy": {
       "title": "TaxAid",
@@ -10252,11 +10266,11 @@
       ],
       "sourceUrls": [],
       "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-23",
+      "nextEligibleCheck": "2026-12-26",
       "dueOn": "2026-12-22",
-      "lastAttempt": "2026-12-22",
+      "lastAttempt": "2026-12-23",
       "lastOutcome": "unable_to_verify",
-      "evidence": "The 22 December board comparison confirms that the source card remains active, but the public card could not be read through the research tool and the published historical item has no direct destination. The status of the removed Reddit list could not be independently rechecked. Keep the historical wording and the previous successful date.",
+      "evidence": "On this one-day retry, the public source card was still unreadable through the research tool and the published historical item still has no direct destination. The status of the removed Reddit list could not be independently rechecked. Keep the historical wording and preserve the previous successful date.",
       "attempts": [
         {
           "day": "2026-12-22",
@@ -10266,11 +10280,21 @@
           ],
           "evidence": "The 22 December board comparison confirms that the source card remains active, but the public card could not be read through the research tool and the published historical item has no direct destination. The status of the removed Reddit list could not be independently rechecked. Keep the historical wording and the previous successful date.",
           "nextRetry": "2026-12-23"
+        },
+        {
+          "day": "2026-12-23",
+          "outcome": "unable_to_verify",
+          "sourceUrls": [
+            "https://trello.com/c/sLnheP41"
+          ],
+          "evidence": "On this one-day retry, the public source card was still unreadable through the research tool and the published historical item still has no direct destination. The status of the removed Reddit list could not be independently rechecked. Keep the historical wording and preserve the previous successful date.",
+          "nextRetry": "2026-12-26",
+          "kind": "retry"
         }
       ],
-      "nextRetry": "2026-12-23",
-      "retryCount": 0,
-      "consecutiveFailures": 1
+      "nextRetry": "2026-12-26",
+      "retryCount": 1,
+      "consecutiveFailures": 2
     },
     "sowESaaP": {
       "title": "Which? power of attorney service",
@@ -10945,12 +10969,26 @@
       ],
       "sourceUrls": [],
       "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
+      "nextEligibleCheck": "2026-12-24",
       "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastAttempt": "2026-12-23",
+      "lastOutcome": "unable_to_verify",
+      "evidence": "The public source card could not be read through the research tool, and the published Facebook item has no displayed direct destination. The 18 December published snapshot already labels the provider details as unconfirmed and warns that Facebook may require sign-in. No current page details could be verified, so the restricted-item wording and previous successful date are preserved.",
+      "attempts": [
+        {
+          "day": "2026-12-23",
+          "outcome": "unable_to_verify",
+          "sourceUrls": [
+            "https://trello.com/c/ynV2ApqQ"
+          ],
+          "evidence": "The public source card could not be read through the research tool, and the published Facebook item has no displayed direct destination. The 18 December published snapshot already labels the provider details as unconfirmed and warns that Facebook may require sign-in. No current page details could be verified, so the restricted-item wording and previous successful date are preserved.",
+          "nextRetry": "2026-12-24",
+          "kind": "routine_review"
+        }
+      ],
+      "nextRetry": "2026-12-24",
+      "consecutiveFailures": 1,
+      "retryCount": 0
     },
     "dQ3KCyvv": {
       "title": "My Autism Passport — ASD Helping Hands",
@@ -10991,12 +11029,12 @@
     "asOf": "2026-12-23",
     "total": 293,
     "sourceChecksOverdue": 18,
-    "eligibleRemaining": 11,
+    "eligibleRemaining": 8,
     "firstDueOn": "2026-12-22",
     "remainingDueByFirstDeadline": 18,
     "remainingCapacityByFirstDeadline": 0,
     "minimumShortfallByFirstDeadline": 18,
     "capacitySufficient": false,
-    "note": "A supplementary review on 18 December matched 160 named resources to their linked content. It is separate from the routine attempts since 15 December. This run confirmed Sky accessibility support, the two displayed personal-assistant destinations and Sexual Health London. 18 source checks remain overdue from 22 December; later 23 December batches can reduce the queue."
+    "note": "A supplementary review on 18 December matched 160 named resources to their linked content. It is separate from the routine attempts since 15 December. This run checked three due historical or restricted items, but their public source cards were unreadable and no current direct destinations were available; failed attempts did not advance successful dates. 18 source checks remain overdue from 22 December, including eight still eligible later today."
   }
 }
