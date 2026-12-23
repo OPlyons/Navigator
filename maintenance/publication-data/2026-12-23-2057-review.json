@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "kind": "source_reviews",
+  "sourceDay": "2026-12-23",
+  "applied": [
+    {
+      "id": "wider-universal-credit-claim",
+      "checkedOn": "2026-12-23",
+      "fields": [
+        "phone"
+      ],
+      "beforeFingerprint": "dd36a6fc0c83bb09f2d8324393c079cf5dea9cf4906f60356e757ae582c093a0",
+      "afterFingerprint": "9d1f7b58a12cc229efb9a3b179a220b56e06349e47f32bd98f7a4e52938f475d"
+    },
+    {
+      "id": "barnet-discovered-8a0ac1893f2c",
+      "checkedOn": "2026-12-23",
+      "fields": [],
+      "beforeFingerprint": "9548cbb7de6eb1149cf3562517adf27544a81690aeefb48047b1adf04e56e6fe",
+      "afterFingerprint": "9548cbb7de6eb1149cf3562517adf27544a81690aeefb48047b1adf04e56e6fe"
+    },
+    {
+      "id": "harrow-conversation-cafe",
+      "checkedOn": "2026-12-23",
+      "fields": [],
+      "beforeFingerprint": "047c75bed03690cf747e3f932c20278a17c4508b077220280e7ead00171d6207",
+      "afterFingerprint": "047c75bed03690cf747e3f932c20278a17c4508b077220280e7ead00171d6207"
+    },
+    {
+      "id": "harrow-libraries",
+      "checkedOn": "2026-12-23",
+      "fields": [],
+      "beforeFingerprint": "10de98b6e5e799e2e580bd213ac1c9abd671937f4b6a4408cc2d8c8e127fdadc",
+      "afterFingerprint": "10de98b6e5e799e2e580bd213ac1c9abd671937f4b6a4408cc2d8c8e127fdadc"
+    },
+    {
+      "id": "hillingdon-libraries",
+      "checkedOn": "2026-12-23",
+      "fields": [],
+      "beforeFingerprint": "4476f96a26159193924b7909365378fea60c6dda28a6f45a0fb4a5d815dc28ce",
+      "afterFingerprint": "4476f96a26159193924b7909365378fea60c6dda28a6f45a0fb4a5d815dc28ce"
+    },
+    {
+      "id": "westminster-porchester-centre",
+      "checkedOn": "2026-12-23",
+      "fields": [],
+      "beforeFingerprint": "98f8bf0b31809972fd507a6fe77f2a1a7c7e176142b02dfbf88cdd44ee8bcd84",
+      "afterFingerprint": "98f8bf0b31809972fd507a6fe77f2a1a7c7e176142b02dfbf88cdd44ee8bcd84"
+    },
+    {
+      "id": "westminster-queen-mother-sports",
+      "checkedOn": "2026-12-23",
+      "fields": [],
+      "beforeFingerprint": "535ba487e874efe8230c2e12476e12c52abf341adc32c026db1b74aef09fdd80",
+      "afterFingerprint": "535ba487e874efe8230c2e12476e12c52abf341adc32c026db1b74aef09fdd80"
+    },
+    {
+      "id": "wider-london-lgbtq-centre",
+      "checkedOn": "2026-12-23",
+      "fields": [],
+      "beforeFingerprint": "a5db2a54dcd9064b4f87897bb13447df169f83bab569db6f166fdcf221e3dbb9",
+      "afterFingerprint": "a5db2a54dcd9064b4f87897bb13447df169f83bab569db6f166fdcf221e3dbb9"
+    }
+  ],
+  "skipped": [],
+  "neurodiversity": [
+    {
+      "sourceCard": "XGYEYxIl",
+      "field": "links[7].label",
+      "before": "Mencap",
+      "after": "Mencap guide to advocacy",
+      "evidenceUrl": "https://www.mencap.org.uk/advice-and-support/social-care/advocacy",
+      "checkedOn": "2026-12-23"
+    }
+  ]
+}
