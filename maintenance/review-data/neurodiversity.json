@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-12-22",
+  "updatedOn": "2026-12-23",
   "sourceSnapshot": {
     "url": "https://trello.com/b/qVjC7adv",
     "publisher": "Centre for ADHD & Autism Support (CAAS)",
@@ -10,7 +10,7 @@
     "publishedOutboundLinksReviewed": 375
   },
   "board": {
-    "lastComparedOn": "2026-12-22",
+    "lastComparedOn": "2026-12-23",
     "status": "active_cards_compared",
     "activePublishedCardIds": [
       "0IRkC4Om",
@@ -342,7 +342,7 @@
       }
     ],
     "archivedCards": [],
-    "evidence": "On 22 December, the public board still had 337 active cards on 30 open lists, matching 310 active published IDs and 27 known navigation cards. The board activity timestamp remains 14 December and no new resource cards appeared. Card 8XkMEmWG remains absent after its recorded deletion; the published collection continues to label the study as absent from the public board and recruitment as unconfirmed.",
+    "evidence": "On 23 December, the public board still had 337 active cards on 30 open lists, matching 310 active published IDs and 27 known navigation cards. The board activity timestamp remains 14 December and no new resource cards appeared. Card 8XkMEmWG remains absent; the collection continues to label the study as absent from the public board and recruitment as unconfirmed.",
     "boardLastActivity": "2026-12-14T10:19:30.395Z",
     "activeCardCount": 337,
     "ignoredNavigationCardIds": [
@@ -537,6 +537,17 @@
       },
       {
         "day": "2026-12-22",
+        "activeCards": 337,
+        "publishedCards": 311,
+        "unseenCards": 27,
+        "ignoredNavigationCards": 27,
+        "newResourceCards": [],
+        "missingPublishedCards": [
+          "8XkMEmWG"
+        ]
+      },
+      {
+        "day": "2026-12-23",
         "activeCards": 337,
         "publishedCards": 311,
         "unseenCards": 27,
@@ -3870,11 +3881,11 @@
         "https://eachcounselling.org.uk/"
       ],
       "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-23",
+      "nextEligibleCheck": "2026-12-30",
       "dueOn": "2026-12-22",
-      "lastAttempt": "2026-12-20",
+      "lastAttempt": "2026-12-23",
       "lastOutcome": "unable_to_verify",
-      "evidence": "The current EACH homepage and provider-domain search results list counselling, domestic-abuse, housing, substance-misuse and peer-support services, but do not identify the board’s named CV-writing, courses or job-club offer. Retain the historical listing and retry; no closure is inferred.",
+      "evidence": "EACH’s readable current homepage lists its live counselling, domestic-abuse, housing, substance-misuse and peer-support services but does not identify the board’s named CV-writing, courses or job-club offer. A 2021–22 annual review mentions employment support and current indexed test-site text mentions education, training and employment, but neither confirms the named current offer. Retain the historical listing and retry; no closure is inferred.",
       "attempts": [
         {
           "day": "2026-12-19",
@@ -3893,11 +3904,21 @@
           ],
           "evidence": "The current EACH homepage and provider-domain search results list counselling, domestic-abuse, housing, substance-misuse and peer-support services, but do not identify the board’s named CV-writing, courses or job-club offer. Retain the historical listing and retry; no closure is inferred.",
           "nextRetry": "2026-12-23"
+        },
+        {
+          "day": "2026-12-23",
+          "outcome": "unable_to_verify",
+          "sourceUrls": [
+            "https://eachcounselling.org.uk/"
+          ],
+          "evidence": "EACH’s readable current homepage lists its live counselling, domestic-abuse, housing, substance-misuse and peer-support services but does not identify the board’s named CV-writing, courses or job-club offer. A 2021–22 annual review mentions employment support and current indexed test-site text mentions education, training and employment, but neither confirms the named current offer. Retain the historical listing and retry; no closure is inferred.",
+          "nextRetry": "2026-12-30",
+          "kind": "routine_review"
         }
       ],
-      "nextRetry": "2026-12-23",
-      "retryCount": 1,
-      "consecutiveFailures": 2
+      "nextRetry": "2026-12-30",
+      "retryCount": 2,
+      "consecutiveFailures": 3
     },
     "DrjBVCLX": {
       "title": "22 Things a Woman with Asperger’s Syndrome Wants Her Partner to Know",
@@ -6806,13 +6827,26 @@
       "sourceUrls": [
         "https://www.heathrow.com/at-the-airport/assistance-and-accessibility/non-visible-disabilities"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-23",
+      "nextEligibleCheck": "2027-01-13",
+      "dueOn": "2027-01-20",
+      "lastAttempt": "2026-12-23",
+      "lastOutcome": "source_confirmed",
+      "evidence": "Heathrow’s current readable page confirms assistance for people with non-visible disabilities, free Sunflower lanyards at terminal assistance desks, free sensory packs, an Explorer Passport for autistic and neurodivergent children, and a separately limited ballot-based airport tour. The collection links only to the general non-visible-disabilities page and does not claim tour places.",
+      "attempts": [
+        {
+          "day": "2026-12-23",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://www.heathrow.com/at-the-airport/assistance-and-accessibility/non-visible-disabilities"
+          ],
+          "evidence": "Heathrow’s current readable page confirms assistance for people with non-visible disabilities, free Sunflower lanyards at terminal assistance desks, free sensory packs, an Explorer Passport for autistic and neurodivergent children, and a separately limited ballot-based airport tour. The collection links only to the general non-visible-disabilities page and does not claim tour places.",
+          "kind": "routine_review"
+        }
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
     },
     "VSdxBBv9": {
       "title": "NICE guidance on autism in adults",
@@ -6929,15 +6963,30 @@
         }
       ],
       "sourceUrls": [
-        "https://cleartalentsatwork.com/app/dashboard"
+        "https://cleartalentsatwork.com/app/dashboard",
+        "https://cleartalents.com/faqs/"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-23",
+      "nextEligibleCheck": "2027-01-13",
+      "dueOn": "2027-01-20",
+      "lastAttempt": "2026-12-23",
+      "lastOutcome": "source_confirmed",
+      "evidence": "ClearTalents’ current readable official FAQ confirms its workplace profile/questionnaire and reports for discussing adjustments with employers. The displayed dashboard route returned no readable public content and may require an account, as the collection already warns. No availability, employer participation or confidentiality beyond the provider’s statements was inferred.",
+      "attempts": [
+        {
+          "day": "2026-12-23",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://cleartalentsatwork.com/app/dashboard",
+            "https://cleartalents.com/faqs/"
+          ],
+          "evidence": "ClearTalents’ current readable official FAQ confirms its workplace profile/questionnaire and reports for discussing adjustments with employers. The displayed dashboard route returned no readable public content and may require an account, as the collection already warns. No availability, employer participation or confidentiality beyond the provider’s statements was inferred.",
+          "kind": "routine_review"
+        }
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
     },
     "W8e6ADBQ": {
       "title": "TfL travel mentoring and assistance",
@@ -10838,15 +10887,15 @@
     }
   },
   "summary": {
-    "asOf": "2026-12-22",
+    "asOf": "2026-12-23",
     "total": 293,
-    "sourceChecksOverdue": 0,
-    "eligibleRemaining": 17,
+    "sourceChecksOverdue": 25,
+    "eligibleRemaining": 20,
     "firstDueOn": "2026-12-22",
-    "remainingDueByFirstDeadline": 27,
+    "remainingDueByFirstDeadline": 25,
     "remainingCapacityByFirstDeadline": 0,
-    "minimumShortfallByFirstDeadline": 27,
+    "minimumShortfallByFirstDeadline": 25,
     "capacitySufficient": false,
-    "note": "A supplementary review on 18 December matched 160 named resources to their linked content. It is separate from the 126 routine attempts since 15 December. 27 remain due by 22 December, including 11 unresolved retries. No scheduled capacity remains today, leaving a minimum shortfall of 27. The named EACH employment offer remains unconfirmed."
+    "note": "A supplementary review on 18 December matched 160 named resources to their linked content. It is separate from the routine attempts since 15 December. 25 source checks are now overdue from 22 December, including unresolved retries. The first deadline has passed, so no capacity remains before it. This run completed two source confirmations and one failed retry; later 23 December batches can reduce the overdue queue. The named EACH employment offer remains unconfirmed."
   }
 }

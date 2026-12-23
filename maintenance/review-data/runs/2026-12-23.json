@@ -1,0 +1,316 @@
+{
+  "schemaVersion": 1,
+  "day": "2026-12-23",
+  "catalogueCount": 1071,
+  "results": [
+    {
+      "id": "surrey-crisis-line",
+      "status": "changes_found",
+      "summary": "Two current Trust pages still conflict on the lower age boundary. The consolidated crisis-support result says the free service is for people aged 6 and over, while the readable helpline page says anyone may call. The 24-hour Surrey and North East Hampshire route, direct-call and NHS 111 options, accessibility routes and no-appointment wording remain present. The eligibility correction remains queued and the public source-check date must not advance.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://www.sabp.nhs.uk/crisis-helpline",
+          "ownerType": "nhs",
+          "retrieval": "page",
+          "note": "Readable Trust page confirms the named crisis helpline, 24-hour availability, Surrey and North East Hampshire route, NHS 111 option, accessibility routes and no appointment requirement; it says anyone can call."
+        },
+        {
+          "url": "https://www.sabp.nhs.uk/our-services/mental-health/mental-health-crisis-support",
+          "ownerType": "nhs",
+          "retrieval": "official_indexed",
+          "note": "Current indexed Trust content confirms the consolidated crisis-support route and explicitly describes the line as free for people aged 6 and over."
+        },
+        {
+          "url": "https://www.sabp.nhs.uk/our-services/mental-health/safe-havens",
+          "ownerType": "nhs",
+          "retrieval": "page",
+          "note": "Readable Trust page confirms the separate adult Safe Haven offer across Surrey and North East Hampshire; it does not resolve the helpline age conflict."
+        }
+      ],
+      "findings": [
+        {
+          "field": "who",
+          "currentValue": "People of all ages in Surrey or North East Hampshire who need urgent mental health support.",
+          "proposedValue": "People aged 6 and over in Surrey or North East Hampshire who need urgent mental health support.",
+          "reason": "The current consolidated Trust crisis-support content gives a lower age boundary of 6+, while the older readable helpline page says anyone may call. This consequential eligibility change needs human resolution before publication.",
+          "sourceUrl": "https://www.sabp.nhs.uk/our-services/mental-health/mental-health-crisis-support",
+          "evidence": "Current indexed NHS Trust content explicitly states that the free service is open to people aged 6 and over in Surrey and North East Hampshire; the other current Trust page still conflicts.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "615d2f407f512b1878ed2426d8901ed11febd8d61702e0ada6738a20b518257b"
+    },
+    {
+      "id": "harrow-dawn-counselling",
+      "status": "changes_found",
+      "summary": "Official indexed DAWN content continues to confirm multilingual, culturally appropriate counselling, women-only and gender-neutral spaces, family and relationship work, and young-adult provision. Harrow Council confirms Harrow eligibility, ages 13 and over and a sliding fee scale. DAWN’s indexed About page gives a different digit in the telephone number from the council page and current public listing. The provider pages remain unreadable, so the contact correction stays queued and the public source-check date must not advance.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.dawncharitabletrust.org.uk/counselling-services/",
+          "ownerType": "provider",
+          "retrieval": "official_indexed",
+          "note": "Indexed official counselling page confirms the named multilingual service, culturally appropriate delivery, women-only and gender-neutral spaces, family and relationship therapy and provision for ages 13 to 18."
+        },
+        {
+          "url": "https://www.dawncharitabletrust.org.uk/about-us/",
+          "ownerType": "provider",
+          "retrieval": "official_indexed",
+          "note": "Indexed official About page confirms DAWN’s counselling mission and displays a telephone number that differs by one digit from the listing and council page."
+        },
+        {
+          "url": "https://www.harrow.gov.uk/bereavement",
+          "ownerType": "council",
+          "retrieval": "official_indexed",
+          "note": "Indexed council content confirms counselling for Harrow residents aged 13 and over, a sliding fee scale, languages and the telephone number currently published in Navigator."
+        },
+        {
+          "url": "https://www.dawncharitabletrust.org.uk/counselling-services/",
+          "ownerType": "provider",
+          "retrieval": "failed",
+          "note": "The official page could not be opened as readable primary content in this check; only its current indexed content was available."
+        }
+      ],
+      "findings": [
+        {
+          "field": "phone",
+          "currentValue": "020 8427 6796",
+          "proposedValue": "020 8437 6796",
+          "reason": "The current provider About page and Harrow Council page conflict on one digit. Because the provider page was only available as indexed content and the council still supports the existing value, a person must resolve the contact before publication.",
+          "sourceUrl": "https://www.dawncharitabletrust.org.uk/about-us/",
+          "evidence": "DAWN’s indexed About page displays 020 8437 6796, while Harrow Council displays the current Navigator value 020 8427 6796.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "7b1fbfa87043c7d41b2f37f2cbd941c3a4ad054925e56392dc205dadb5270f6a"
+    },
+    {
+      "id": "wider-national-databank",
+      "status": "no_change_found",
+      "summary": "Good Things Foundation confirms the National Databank, free mobile data through participating local hubs across the UK, the age and low-income criteria, the insufficient-internet criteria and the requirement for a person to access support for themselves. Local SIM availability is not guaranteed.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://www.goodthingsfoundation.org/our-services/national-databank",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable provider page confirms the named service, UK hub model, free mobile data, eligibility, self-access rule and find-support route."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "127b3508306c14b8f6f202b461f52208dcecb62f532a382b7c6a206661e53da6"
+    },
+    {
+      "id": "advice",
+      "status": "no_change_found",
+      "summary": "Citizens Advice Harrow confirms free, confidential, independent and impartial advice, no drop-in service, the weekday freephone route and opening hours excluding bank holidays. Its webform is currently closed because of high demand while the phone service continues. The pages do not explicitly restate residency eligibility.",
+      "checkedFields": [
+        "name",
+        "description",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.citizensadviceharrow.org.uk/how-to-get-help/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable provider page confirms the named advice service, free independent advice, no drop-in service and the phone route."
+        },
+        {
+          "url": "https://www.citizensadviceharrow.org.uk/email/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable provider page confirms the webform is closed because of demand and says the advice line continues."
+        },
+        {
+          "url": "https://www.citizensadviceharrow.org.uk/phone/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable provider page confirms the weekday freephone hours and bank-holiday exception."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "9ed054f0b10e2a19d4361b81ebb161ef831f7dad6692b4a57495fa2264fe1d0a"
+    },
+    {
+      "id": "barnet-citizens-advice",
+      "status": "no_change_found",
+      "summary": "Citizens Advice Barnet confirms free weekday telephone advice, the email route for people who live, work or study in Barnet, and the current phone number and hours. The national Citizens Advice listing says the Hendon hub is temporarily closed and that people should check outreach options; Navigator does not promise a walk-in route or available appointments.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://barnetcab.org.uk/get-advice/email-us/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable provider page confirms email advice for people who live, work or study in Barnet, weekday operation and a current high-demand response-time warning."
+        },
+        {
+          "url": "https://barnetcab.org.uk/get-advice/call-us/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable provider page confirms the current freephone number, weekday hours and assessment and appointment process."
+        },
+        {
+          "url": "https://www.citizensadvice.org.uk/about-us/contact-us/local-citizens-advice/0014K000009EMHSQA4/",
+          "ownerType": "official_network",
+          "retrieval": "official_indexed",
+          "note": "Current national Citizens Advice content confirms the Barnet coverage, phone route and temporary Hendon hub closure, and advises checking outreach locations."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "2d4e78d5105e94b85d7fbe884b3319570dca3e0e2205177847da3a2ef2a835a1"
+    },
+    {
+      "id": "brent-awrc-welfare-advice",
+      "status": "no_change_found",
+      "summary": "The Asian Women’s Resource Centre confirms free, confidential, impartial bilingual welfare advice for women in Brent and Harrow, covering benefits, forms, housing, employment and training. One-to-one advice remains appointment-only and the welfare line is listed for Wednesday afternoons.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.awrc.org.uk/services/do-you-need-welfare-advice",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable provider page confirms the named service, coverage, audiences, topics, free cost, appointment route, welfare-line hours, phone and email."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "f902294b0c250b5973a795de464c3075cd2efc3b7473950bd64a92bf563437cd"
+    },
+    {
+      "id": "brent-citizens-advice",
+      "status": "no_change_found",
+      "summary": "Citizens Advice Brent confirms its residents-only information and guidance line, current number and four weekday opening pattern. The online form may pause at high demand, and general guidance at Brent Hubs uses a first-come queue with days and locations published. The pages read do not independently confirm that every advice route is free.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.citizensadvicebrent.org.uk/get-advice/call-our-helplines/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable provider page confirms the Brent residents line, number, opening pattern and face-to-face routes."
+        },
+        {
+          "url": "https://www.citizensadvicebrent.org.uk/get-advice/make-an-online-enquiry/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable provider page confirms the online request route and that it may be disabled during high demand."
+        },
+        {
+          "url": "https://www.citizensadvicebrent.org.uk/get-advice/brent-hubs-general-infomation-service/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable provider page confirms the first-come guidance queue and current hub days and locations."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "47a45533d5ae69f8af6f81c33725f67c83aa5126e4b8becc93174e1a7361b0da"
+    },
+    {
+      "id": "brent-crisis-fund",
+      "status": "no_change_found",
+      "summary": "Brent Council confirms the Resident Support Fund Crisis Payment, eligibility, savings threshold, covered essentials, rolling 12-month rule, couple assessment, evidence requirements, online application and Hub support. The page reports a temporary forms and account outage around 22–23 December; no closure or permanent access change was inferred.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.brent.gov.uk/benefits-and-money-advice/resident-support-fund",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "Readable council page confirms the named fund, eligibility, evidence, covered costs, application limit, online route, Hub help and contact route; it also carries a temporary system-maintenance notice."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "7037c37b8579baa9d4d1547d19afa2779c2294a2f0f05b0cbd861a79bb91f585"
+    },
+    {
+      "id": "harrow-canons-park-parkrun",
+      "status": "unable_to_verify",
+      "summary": "The official Canons Park parkrun event and course pages remained unreadable in this retry. No current official content was available to confirm the named event, schedule, registration route, free-cost note or meeting point. A failed URL was not treated as closure.",
+      "checkedFields": [],
+      "sources": [
+        {
+          "url": "https://www.parkrun.org.uk/canonspark/",
+          "ownerType": "provider",
+          "retrieval": "failed",
+          "note": "The official event page could not be opened as readable content."
+        },
+        {
+          "url": "https://www.parkrun.org.uk/canonspark/course/",
+          "ownerType": "provider",
+          "retrieval": "failed",
+          "note": "The official course page could not be opened as readable content."
+        }
+      ],
+      "findings": [],
+      "failureReason": "Current official parkrun content was not readable, so the listing could not be reverified.",
+      "kind": "retry",
+      "fingerprint": "cb6e9acb38098b9ec6a7e3e2f7e5de9a44da5ddc4a6ba655197b4c8dd7416dbf"
+    }
+  ]
+}

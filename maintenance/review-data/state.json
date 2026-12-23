@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-12-22",
+  "updatedOn": "2026-12-23",
   "entries": {
     "acas": {
       "name": "Acas employment advice",
@@ -48,12 +48,12 @@
     "advice": {
       "name": "Citizens Advice Harrow",
       "area": "harrow",
-      "fingerprint": "62465182385f11c72ac56fd7983a1ad983a750a5481d0a009b8b0a56b749a452",
-      "lastAttempt": "2026-12-16",
-      "lastRegularAttempt": "2026-12-16",
-      "lastSourceRead": "2026-12-16",
-      "lastOutcome": "changes_found",
-      "lastSummary": "Citizens Advice Harrow says its enquiry form is closed due to high demand. Its freephone service continues on weekdays, 9am to 5pm except bank holidays. Appointments must be booked. The contact pages do not spell out residency rules.",
+      "fingerprint": "9ed054f0b10e2a19d4361b81ebb161ef831f7dad6692b4a57495fa2264fe1d0a",
+      "lastAttempt": "2026-12-23",
+      "lastRegularAttempt": "2026-12-23",
+      "lastSourceRead": "2026-12-23",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "Citizens Advice Harrow confirms free, confidential, independent and impartial advice, no drop-in service, the weekday freephone route and opening hours excluding bank holidays. Its webform is currently closed because of high demand while the phone service continues. The pages do not explicitly restate residency eligibility.",
       "checkedFields": [
         "name",
         "description",
@@ -242,12 +242,12 @@
     "brent-awrc-welfare-advice": {
       "name": "Asian Women’s Resource Centre — welfare advice",
       "area": "brent",
-      "fingerprint": "5003ae254505b73134cdb9cf1c3e28fc6bce18cdfdb3ff5de851c98647774315",
-      "lastAttempt": "2026-12-16",
-      "lastRegularAttempt": "2026-12-16",
-      "lastSourceRead": "2026-12-16",
-      "lastOutcome": "changes_found",
-      "lastSummary": "The Asian Women’s Resource Centre confirms free bilingual welfare advice for women in Brent or Harrow. Individual advice is by appointment and the welfare line runs on Wednesday afternoons. A particular language or appointment cannot be guaranteed.",
+      "fingerprint": "f902294b0c250b5973a795de464c3075cd2efc3b7473950bd64a92bf563437cd",
+      "lastAttempt": "2026-12-23",
+      "lastRegularAttempt": "2026-12-23",
+      "lastSourceRead": "2026-12-23",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "The Asian Women’s Resource Centre confirms free, confidential, impartial bilingual welfare advice for women in Brent and Harrow, covering benefits, forms, housing, employment and training. One-to-one advice remains appointment-only and the welfare line is listed for Wednesday afternoons.",
       "checkedFields": [
         "name",
         "description",
@@ -453,18 +453,17 @@
     "brent-citizens-advice": {
       "name": "Citizens Advice Brent",
       "area": "brent",
-      "fingerprint": "b14c2ae5a4803419429769a1f0f303ff7217913cb9aed2c821286f6c83065df9",
-      "lastAttempt": "2026-12-16",
-      "lastRegularAttempt": "2026-12-16",
-      "lastSourceRead": "2026-12-16",
-      "lastOutcome": "changes_found",
-      "lastSummary": "Citizens Advice Brent confirms the residents’ guidance line, number and four opening days. Online requests may pause during high demand. General guidance at Brent Hubs uses a queue. Charges for every advice route were not independently confirmed.",
+      "fingerprint": "47a45533d5ae69f8af6f81c33725f67c83aa5126e4b8becc93174e1a7361b0da",
+      "lastAttempt": "2026-12-23",
+      "lastRegularAttempt": "2026-12-23",
+      "lastSourceRead": "2026-12-23",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "Citizens Advice Brent confirms its residents-only information and guidance line, current number and four weekday opening pattern. The online form may pause at high demand, and general guidance at Brent Hubs uses a first-come queue with days and locations published. The pages read do not independently confirm that every advice route is free.",
       "checkedFields": [
         "name",
         "description",
         "who",
         "access",
-        "check",
         "phone",
         "url"
       ],
@@ -518,12 +517,12 @@
     "brent-crisis-fund": {
       "name": "Brent Resident Support Fund — crisis payment",
       "area": "brent",
-      "fingerprint": "7549048dce2765c07a94054b9dfb0f6e0286c3f0e3dde3a27d06917679850a50",
-      "lastAttempt": "2026-12-16",
-      "lastRegularAttempt": "2026-12-16",
-      "lastSourceRead": "2026-12-16",
-      "lastOutcome": "changes_found",
-      "lastSummary": "Brent Council confirms the savings threshold, the rolling 12-month limit for couples and individuals, and mandatory bank statements. Applications are online and Brent Hubs can help. Awards are discretionary and other conditions apply.",
+      "fingerprint": "7037c37b8579baa9d4d1547d19afa2779c2294a2f0f05b0cbd861a79bb91f585",
+      "lastAttempt": "2026-12-23",
+      "lastRegularAttempt": "2026-12-23",
+      "lastSourceRead": "2026-12-23",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "Brent Council confirms the Resident Support Fund Crisis Payment, eligibility, savings threshold, covered essentials, rolling 12-month rule, couple assessment, evidence requirements, online application and Hub support. The page reports a temporary forms and account outage around 22–23 December; no closure or permanent access change was inferred.",
       "checkedFields": [
         "name",
         "description",
@@ -2199,18 +2198,19 @@
       "name": "Surrey and North East Hampshire mental health crisis line",
       "area": "surrey",
       "fingerprint": "615d2f407f512b1878ed2426d8901ed11febd8d61702e0ada6738a20b518257b",
-      "lastAttempt": "2026-12-22",
-      "lastRegularAttempt": "2026-12-22",
-      "lastSourceRead": "2026-12-22",
+      "lastAttempt": "2026-12-23",
+      "lastRegularAttempt": "2026-12-23",
+      "lastSourceRead": "2026-12-23",
       "lastOutcome": "changes_found",
-      "lastSummary": "Two readable Trust pages still conflict on the lower age boundary. The current consolidated crisis-support page explicitly says the free service is for people aged 6 and over, while the legacy service page says anyone can call. The round-the-clock Surrey and North East Hampshire route, direct-call/NHS route, accessibility routes and no-appointment wording remain present. The consequential eligibility wording stays queued for human resolution and the public source-check date must not advance.",
+      "lastSummary": "Two current Trust pages still conflict on the lower age boundary. The consolidated crisis-support result says the free service is for people aged 6 and over, while the readable helpline page says anyone may call. The 24-hour Surrey and North East Hampshire route, direct-call and NHS 111 options, accessibility routes and no-appointment wording remain present. The eligibility correction remains queued and the public source-check date must not advance.",
       "checkedFields": [
         "name",
         "description",
         "who",
         "access",
         "check",
-        "url"
+        "url",
+        "coverage"
       ],
       "consecutiveFailures": 0,
       "retryCount": 0,
@@ -3848,12 +3848,12 @@
     "wider-national-databank": {
       "name": "National Databank — free mobile data",
       "area": "wider-support",
-      "fingerprint": "e95cd728e353683b74327049e6c3c2e0d150d4b80bb737c65b0934bcdd4da57d",
-      "lastAttempt": "2026-12-16",
-      "lastRegularAttempt": "2026-12-16",
-      "lastSourceRead": "2026-12-16",
-      "lastOutcome": "changes_found",
-      "lastSummary": "Good Things Foundation confirms the UK hub route, free mobile data, age, household income and internet access criteria. People must access the service themselves. The map does not guarantee that a hub has data available.",
+      "fingerprint": "127b3508306c14b8f6f202b461f52208dcecb62f532a382b7c6a206661e53da6",
+      "lastAttempt": "2026-12-23",
+      "lastRegularAttempt": "2026-12-23",
+      "lastSourceRead": "2026-12-23",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "Good Things Foundation confirms the National Databank, free mobile data through participating local hubs across the UK, the age and low-income criteria, the insufficient-internet criteria and the requirement for a person to access support for themselves. Local SIM availability is not guaranteed.",
       "checkedFields": [
         "name",
         "description",
@@ -3888,12 +3888,12 @@
     "barnet-citizens-advice": {
       "name": "Citizens Advice Barnet",
       "area": "barnet",
-      "fingerprint": "1d3a5bad2422b189f0029578acbf80ef9aede1b6fb891caefc8307f541309775",
-      "lastAttempt": "2026-12-16",
-      "lastRegularAttempt": "2026-12-16",
-      "lastSourceRead": "2026-12-16",
-      "lastOutcome": "changes_found",
-      "lastSummary": "Citizens Advice Barnet confirms free weekday advice, the phone number and appointment-only visits. Its email form is for people who live, work or study in Barnet to use for their own issues. The team cannot handle urgent deadlines by email.",
+      "fingerprint": "2d4e78d5105e94b85d7fbe884b3319570dca3e0e2205177847da3a2ef2a835a1",
+      "lastAttempt": "2026-12-23",
+      "lastRegularAttempt": "2026-12-23",
+      "lastSourceRead": "2026-12-23",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "Citizens Advice Barnet confirms free weekday telephone advice, the email route for people who live, work or study in Barnet, and the current phone number and hours. The national Citizens Advice listing says the Hendon hub is temporarily closed and that people should check outreach options; Navigator does not promise a walk-in route or available appointments.",
       "checkedFields": [
         "name",
         "description",
@@ -5893,15 +5893,15 @@
       "name": "Canons Park parkrun",
       "area": "harrow",
       "fingerprint": "cb6e9acb38098b9ec6a7e3e2f7e5de9a44da5ddc4a6ba655197b4c8dd7416dbf",
-      "lastAttempt": "2026-12-20",
+      "lastAttempt": "2026-12-23",
       "lastRegularAttempt": "2026-12-19",
       "lastSourceRead": null,
       "lastOutcome": "unable_to_verify",
-      "lastSummary": "The official parkrun event page remained unreadable. The current Harrow council page confirms Canons Park and its access points, but does not confirm the named parkrun event, schedule, registration route or free-cost note.",
+      "lastSummary": "The official Canons Park parkrun event and course pages remained unreadable in this retry. No current official content was available to confirm the named event, schedule, registration route, free-cost note or meeting point. A failed URL was not treated as closure.",
       "checkedFields": [],
-      "consecutiveFailures": 2,
-      "retryCount": 1,
-      "nextRetry": "2026-12-23"
+      "consecutiveFailures": 3,
+      "retryCount": 2,
+      "nextRetry": "2026-12-30"
     },
     "harrow-community-connex": {
       "name": "Community ConneX",
@@ -7632,16 +7632,19 @@
       "name": "DAWN Charitable Trust — multilingual counselling",
       "area": "harrow",
       "fingerprint": "7b1fbfa87043c7d41b2f37f2cbd941c3a4ad054925e56392dc205dadb5270f6a",
-      "lastAttempt": "2026-12-22",
-      "lastRegularAttempt": "2026-12-22",
-      "lastSourceRead": "2026-12-22",
+      "lastAttempt": "2026-12-23",
+      "lastRegularAttempt": "2026-12-23",
+      "lastSourceRead": "2026-12-23",
       "lastOutcome": "changes_found",
-      "lastSummary": "Official indexed DAWN pages confirm the multilingual, culturally appropriate counselling offer, women-only and gender-neutral sessions, relationship/family work and young-adult sessions. DAWN's indexed About page gives a different digit in the telephone number from its homepage and other current service pages. Because the provider pages could not be opened as readable primary content and the official pages conflict, the contact correction remains queued and the public source-check date must not advance.",
+      "lastSummary": "Official indexed DAWN content continues to confirm multilingual, culturally appropriate counselling, women-only and gender-neutral spaces, family and relationship work, and young-adult provision. Harrow Council confirms Harrow eligibility, ages 13 and over and a sliding fee scale. DAWN’s indexed About page gives a different digit in the telephone number from the council page and current public listing. The provider pages remain unreadable, so the contact correction stays queued and the public source-check date must not advance.",
       "checkedFields": [
         "name",
         "description",
+        "who",
         "access",
-        "phone"
+        "check",
+        "phone",
+        "url"
       ],
       "consecutiveFailures": 0,
       "retryCount": 0,
@@ -9000,6 +9003,21 @@
         "wider-foodbank-how-to"
       ],
       "retry": []
+    },
+    "2026-12-23": {
+      "regular": [
+        "surrey-crisis-line",
+        "harrow-dawn-counselling",
+        "wider-national-databank",
+        "advice",
+        "barnet-citizens-advice",
+        "brent-awrc-welfare-advice",
+        "brent-citizens-advice",
+        "brent-crisis-fund"
+      ],
+      "retry": [
+        "harrow-canons-park-parkrun"
+      ]
     }
   },
   "queue": [
@@ -14346,14 +14364,14 @@
       "resourceId": "harrow-canons-park-parkrun",
       "name": "Canons Park parkrun",
       "area": "harrow",
-      "reason": "No readable current provider or authoritative-network page confirmed enough fields for the named parkrun event.",
+      "reason": "Current official parkrun content was not readable, so the listing could not be reverified.",
       "sourceUrl": "https://www.parkrun.org.uk/canonspark/",
       "priority": "normal",
       "key": "07bd091bc9dd0deae92665a1c797ce8b63e710084f98ba618b28de57bc85d976",
       "status": "open",
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-20",
-      "occurrences": 2
+      "lastSeen": "2026-12-23",
+      "occurrences": 3
     },
     {
       "kind": "verification",
@@ -14615,15 +14633,15 @@
       "field": "phone",
       "currentValue": "020 8427 6796",
       "proposedValue": "020 8437 6796",
-      "reason": "DAWN’s current indexed About page shows a different digit in the telephone number. Readable primary confirmation is required before publication.",
+      "reason": "The current provider About page and Harrow Council page conflict on one digit. Because the provider page was only available as indexed content and the council still supports the existing value, a person must resolve the contact before publication.",
       "sourceUrl": "https://www.dawncharitabletrust.org.uk/about-us/",
       "evidence": "The provider’s indexed contact section displays Tel: 020 8437 6796; the live page was not readable through the research tool.",
       "priority": "normal",
       "key": "44a09fc099ef30b186946d4e1d6ad050216566d94eb48ba4bbb5dae520612a93",
       "status": "open",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
-      "occurrences": 2
+      "lastSeen": "2026-12-23",
+      "occurrences": 3
     },
     {
       "kind": "change",
@@ -15032,15 +15050,15 @@
       "field": "who",
       "currentValue": "People of all ages in Surrey or North East Hampshire who need urgent mental health support.",
       "proposedValue": "People aged 6 and over in Surrey or North East Hampshire who need urgent mental health support.",
-      "reason": "The Trust's current mental-health crisis-support page explicitly says the free service is open to people aged 6 and over. The legacy crisis-line page still says anyone can call, so this consequential eligibility correction should remain in review until a person resolves the Trust's conflicting wording.",
+      "reason": "The current consolidated Trust crisis-support content gives a lower age boundary of 6+, while the older readable helpline page says anyone may call. This consequential eligibility change needs human resolution before publication.",
       "sourceUrl": "https://www.sabp.nhs.uk/our-services/mental-health/mental-health-crisis-support",
       "evidence": "The current Trust page states that the service is open to people of all ages from 6 years onward in Surrey and North East Hampshire.",
       "priority": "urgent",
       "key": "7d1854b00ccce068a2839502a85f04f90044954923f619e176dd8edb5d6e3832",
       "status": "open",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
-      "occurrences": 2
+      "lastSeen": "2026-12-23",
+      "occurrences": 3
     },
     {
       "kind": "change",
@@ -15131,10 +15149,11 @@
       "evidence": "The provider states that its mobile phone is no longer in use, gives 020 8940 0274 as the current number and says the line is monitored on Monday or Thursday afternoons.",
       "priority": "urgent",
       "key": "a003eafbff708110f1c2ce49847745e7f9f586da6bb8ac73fb3d3fac3a951eda",
-      "status": "open",
+      "status": "applied",
       "firstSeen": "2026-12-22",
       "lastSeen": "2026-12-22",
-      "occurrences": 1
+      "occurrences": 1,
+      "closedOn": "2026-12-23"
     }
   ]
 }
