@@ -1,7 +1,7 @@
 # New resource suggestions
 
-Last saved search: 2026-12-23. 168 of 300 area/category combinations attempted.
-27 resources await publication. Search coverage is limited, not exhaustive.
+Last saved search: 2026-12-24. 174 of 300 area/category combinations attempted.
+31 resources await publication. Search coverage is limited, not exhaustive.
 
 Candidates are public-source research only. They have not been added to the public directory. Eligible additions publish automatically after the normal quality checks; uncertain cases remain flagged. Existing listing reviews have their own progress and limits.
 
@@ -372,4 +372,58 @@ Category: Culture, identity and belonging
 - Evidence: Westminster Council's current page establishes an open community venue with a clear address, hours and drop-in route, plus regular creative, cultural and social activities intended to connect local residents.
 - Limitations: The current page does not state that every activity is free or publish complete booking, age and accessibility details for each session. People should check the latest programme before attending.
 - Source: <https://www.westminster.gov.uk/leisure-libraries-and-community/community-hubs/lilestone-street-community-hub> — The current council page describes the Church Street location, regular public opening hours, drop-in access, community café, free creative sessions, social groups, cultural events, family activity and current contact route.
+
+## Hammersmith and Fulham Safe Space — hammersmith-fulham
+Candidate: discovery-35559a06635d0ebfaef8. Source checked: 2026-12-24.
+Category: Urgent help
+- What it offers: Drop-in, non-clinical support for people experiencing mental distress. Staff can help with ways to cope in the moment and connect people with local support.
+- Who: Adults aged 18 or over who live in Hammersmith and Fulham, use a GP in the borough, or care for someone who lives there.
+- Access: Drop in at Dawes Road Hub, 20 Dawes Road, Fulham, SW6 7EN. Check the NHS page for the last drop-in time before travelling.
+- Costs/checks: Check current drop-in times and ask the provider about accessibility if needed.
+- Coverage: Hammersmith and Fulham branch of the West London Safe Spaces service.
+- Website: <https://www.westlondon.nhs.uk/our-services/adult/mental-health-services/safe-spaces>
+- Evidence: The trust lists a dedicated Hammersmith and Fulham site and the conditions for using it. Hestia confirms people may drop in at the venue without an appointment.
+- Limitations: Current capacity and venue accessibility were not established. Crisis contact numbers were omitted and should be checked by a person before inclusion.
+- Source: <https://www.westlondon.nhs.uk/our-services/adult/mental-health-services/safe-spaces> — Confirms the borough-specific age and catchment criteria, drop-in access and support offered at Dawes Road Hub.
+- Source: <https://www.hestia.org/hammersmith-and-fulham-safe-space> — Identifies the Fulham drop-in venue and describes support for immediate anxiety or distress.
+
+## Hammersmith and Fulham Advocacy Network — community advocacy — hammersmith-fulham
+Candidate: discovery-d0ca6475d31662bd6d27. Source checked: 2026-12-24.
+Category: Voice and advocacy
+- What it offers: Independent advocacy to help adults understand information, prepare for meetings and make their views heard on issues such as housing, healthcare and social care.
+- Who: Adults aged 18 or over living in Hammersmith and Fulham who meet the eligibility criteria on the provider page, including some people with disabilities, long-term illness or mental health needs.
+- Access: Contact the team directly or use the referral link on the provider page. A health or care professional can also refer.
+- Costs/checks: Ask the team about eligibility, current waiting times and access needs.
+- Coverage: Residents of the London Borough of Hammersmith and Fulham who meet the community advocacy criteria.
+- Website: <https://hfmencap.org/what-we-do/community-advocacy-hfan/>
+- Evidence: HF Mencap describes its role in the local advocacy partnership, examples of community advocacy and how eligible residents can contact the team themselves.
+- Limitations: Current waiting times and availability are not published. The provider does not offer legal advice through this service.
+- Source: <https://hfmencap.org/what-we-do/community-advocacy-hfan/> — Lists borough residency, age and other eligibility criteria, practical independent advocacy, and direct contact and referral routes.
+
+## Brent Community Mental Health Hubs — brent
+Candidate: discovery-acbce149853afbcf02d5. Source checked: 2026-12-24.
+Category: Mental health and wellbeing
+- What it offers: NHS community mental health teams for adults. Staff assess what support a person needs and work with them to create a care plan.
+- Who: Adults aged 18 or over who need community mental health support within the Brent service’s GP-linked catchment.
+- Access: Speak to your GP, social services or your named healthcare professional about a referral. The team provides the hub address after referral.
+- Costs/checks: Ask your referrer about eligibility and current waiting times. The hubs do not take self-referrals.
+- Coverage: Hubs across Brent. The assigned hub depends on the patient’s GP service.
+- Website: <https://www.cnwl.nhs.uk/services/mental-health-services/adult-and-older-adult/Brent-community-mental-health-hubs>
+- Evidence: CNWL’s page describes an adult community mental health service across Brent. It explains who can refer and how hub locations are allocated.
+- Limitations: The page does not publish an individual GP practice list or current waiting times. The hubs do not provide urgent crisis support.
+- Source: <https://www.cnwl.nhs.uk/services/mental-health-services/adult-and-older-adult/Brent-community-mental-health-hubs> — Confirms adult support, care planning, referral through healthcare professionals or social services, and assignment by GP service.
+
+## Mosque and Islamic Centre of Brent — prayer and interfaith visits — brent
+Candidate: discovery-d71b4d6185bdbabdfa37. Source checked: 2026-12-24.
+Category: Faith and belief communities
+- What it offers: A Cricklewood mosque offering daily prayers and opportunities for visitors to learn about Islam through arranged visits and interfaith contact.
+- Who: Worshippers and people or groups interested in learning about Islam or arranging a visit.
+- Access: Check the services page for prayer times. Use the centre’s contact page to enquire about a visit or interfaith activity.
+- Costs/checks: Ask the centre about availability and accessibility before arranging a visit.
+- Coverage: Based at 33a Howard Road, Cricklewood, in the London Borough of Brent.
+- Website: <https://micb.org.uk/services/>
+- Evidence: The centre describes daily worship and arranged learning visits for people from other faiths or groups. The council confirms the Howard Road site.
+- Limitations: The pages do not establish accessibility arrangements, visit availability or any charges for individual activities.
+- Source: <https://micb.org.uk/services/> — Describes prayer services, educational and interfaith visits, and how to contact the centre.
+- Source: <https://www.brent.gov.uk/neighbourhoods-and-communities/community-directory/mosque-and-islamic-centre-of-brent> — Confirms the organisation, Brent location and facilities for the local community.
 

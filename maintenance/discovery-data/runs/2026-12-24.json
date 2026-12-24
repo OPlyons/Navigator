@@ -1,0 +1,219 @@
+{
+  "schemaVersion": 1,
+  "day": "2026-12-24",
+  "results": [
+    {
+      "key": "[\"hammersmith-fulham\",\"Sport and movement\"]",
+      "outcome": "completed",
+      "queries": [
+        "Hammersmith Fulham council free community walking group sport movement wellbeing",
+        "site:lbhf.gov.uk Hammersmith Fulham health walks free walking groups",
+        "Hammersmith Fulham free walking running Fulham Palace parkrun official register Hammersmith Fulham"
+      ],
+      "summary": "Council searches surfaced general park information and older reports. Third-party results pointed to Fulham Palace parkrun, but the organiser’s event page was unreadable in the lookup, so the search did not produce a verified proposal.",
+      "candidates": []
+    },
+    {
+      "key": "[\"hammersmith-fulham\",\"Urgent help\"]",
+      "outcome": "completed",
+      "queries": [
+        "Hammersmith Fulham urgent mental health crisis cafe Hammersmith Fulham NHS official"
+      ],
+      "summary": "The NHS and Hestia describe a distinct Hammersmith and Fulham Safe Space. The existing Ealing Safe Space listing is for a separate venue and access area. Crisis contact numbers were omitted and should be checked by a person before inclusion.",
+      "candidates": [
+        {
+          "resource": {
+            "name": "Hammersmith and Fulham Safe Space",
+            "directoryId": "hammersmith-fulham",
+            "category": "Urgent help",
+            "description": "Drop-in, non-clinical support for people experiencing mental distress. Staff can help with ways to cope in the moment and connect people with local support.",
+            "who": "Adults aged 18 or over who live in Hammersmith and Fulham, use a GP in the borough, or care for someone who lives there.",
+            "access": "Drop in at Dawes Road Hub, 20 Dawes Road, Fulham, SW6 7EN. Check the NHS page for the last drop-in time before travelling.",
+            "check": "Check current drop-in times and ask the provider about accessibility if needed.",
+            "url": "https://www.westlondon.nhs.uk/our-services/adult/mental-health-services/safe-spaces",
+            "sourceUrl": "https://www.westlondon.nhs.uk/our-services/adult/mental-health-services/safe-spaces",
+            "sourceOwner": "West London NHS Trust and Hestia",
+            "coverage": "Hammersmith and Fulham branch of the West London Safe Spaces service."
+          },
+          "checkedFields": [
+            "name",
+            "description",
+            "who",
+            "access",
+            "url",
+            "coverage"
+          ],
+          "sources": [
+            {
+              "url": "https://www.westlondon.nhs.uk/our-services/adult/mental-health-services/safe-spaces",
+              "ownerType": "nhs",
+              "retrieval": "page",
+              "note": "Confirms the borough-specific age and catchment criteria, drop-in access and support offered at Dawes Road Hub."
+            },
+            {
+              "url": "https://www.hestia.org/hammersmith-and-fulham-safe-space",
+              "ownerType": "provider",
+              "retrieval": "page",
+              "note": "Identifies the Fulham drop-in venue and describes support for immediate anxiety or distress."
+            }
+          ],
+          "evidence": "The trust lists a dedicated Hammersmith and Fulham site and the conditions for using it. Hestia confirms people may drop in at the venue without an appointment.",
+          "limitations": "Current capacity and venue accessibility were not established. Crisis contact numbers were omitted and should be checked by a person before inclusion."
+        }
+      ]
+    },
+    {
+      "key": "[\"hammersmith-fulham\",\"Voice and advocacy\"]",
+      "outcome": "completed",
+      "queries": [
+        "Hammersmith and Fulham healthwatch independent advocacy local residents council"
+      ],
+      "summary": "HF Mencap’s programme page confirmed independent community advocacy and a direct enquiry route. Healthwatch’s feedback role and the other statutory advocacy routes were not combined with this programme.",
+      "candidates": [
+        {
+          "resource": {
+            "name": "Hammersmith and Fulham Advocacy Network — community advocacy",
+            "directoryId": "hammersmith-fulham",
+            "category": "Voice and advocacy",
+            "description": "Independent advocacy to help adults understand information, prepare for meetings and make their views heard on issues such as housing, healthcare and social care.",
+            "who": "Adults aged 18 or over living in Hammersmith and Fulham who meet the eligibility criteria on the provider page, including some people with disabilities, long-term illness or mental health needs.",
+            "access": "Contact the team directly or use the referral link on the provider page. A health or care professional can also refer.",
+            "check": "Ask the team about eligibility, current waiting times and access needs.",
+            "url": "https://hfmencap.org/what-we-do/community-advocacy-hfan/",
+            "sourceUrl": "https://hfmencap.org/what-we-do/community-advocacy-hfan/",
+            "sourceOwner": "HF Mencap and Libra Partnership",
+            "coverage": "Residents of the London Borough of Hammersmith and Fulham who meet the community advocacy criteria."
+          },
+          "checkedFields": [
+            "name",
+            "description",
+            "who",
+            "access",
+            "url",
+            "coverage"
+          ],
+          "sources": [
+            {
+              "url": "https://hfmencap.org/what-we-do/community-advocacy-hfan/",
+              "ownerType": "provider",
+              "retrieval": "page",
+              "note": "Lists borough residency, age and other eligibility criteria, practical independent advocacy, and direct contact and referral routes."
+            }
+          ],
+          "evidence": "HF Mencap describes its role in the local advocacy partnership, examples of community advocacy and how eligible residents can contact the team themselves.",
+          "limitations": "Current waiting times and availability are not published. The provider does not offer legal advice through this service."
+        }
+      ]
+    },
+    {
+      "key": "[\"brent\",\"Mental health and wellbeing\"]",
+      "outcome": "completed",
+      "queries": [
+        "Brent community mental health wellbeing group self referral Brent Mind wellbeing official",
+        "Brent mental wellbeing Harlesden Brent wellbeing West Central Mind community self referral"
+      ],
+      "summary": "CNWL gave a readable referral route for its adult community mental health hubs. Talking Therapies is already listed and has a separate route. Community Mind Thrive’s indexed pages did not yield readable service and contact content in the page lookup.",
+      "candidates": [
+        {
+          "resource": {
+            "name": "Brent Community Mental Health Hubs",
+            "directoryId": "brent",
+            "category": "Mental health and wellbeing",
+            "description": "NHS community mental health teams for adults. Staff assess what support a person needs and work with them to create a care plan.",
+            "who": "Adults aged 18 or over who need community mental health support within the Brent service’s GP-linked catchment.",
+            "access": "Speak to your GP, social services or your named healthcare professional about a referral. The team provides the hub address after referral.",
+            "check": "Ask your referrer about eligibility and current waiting times. The hubs do not take self-referrals.",
+            "url": "https://www.cnwl.nhs.uk/services/mental-health-services/adult-and-older-adult/Brent-community-mental-health-hubs",
+            "sourceUrl": "https://www.cnwl.nhs.uk/services/mental-health-services/adult-and-older-adult/Brent-community-mental-health-hubs",
+            "sourceOwner": "Central and North West London NHS Foundation Trust",
+            "coverage": "Hubs across Brent. The assigned hub depends on the patient’s GP service."
+          },
+          "checkedFields": [
+            "name",
+            "description",
+            "who",
+            "access",
+            "url",
+            "coverage"
+          ],
+          "sources": [
+            {
+              "url": "https://www.cnwl.nhs.uk/services/mental-health-services/adult-and-older-adult/Brent-community-mental-health-hubs",
+              "ownerType": "nhs",
+              "retrieval": "page",
+              "note": "Confirms adult support, care planning, referral through healthcare professionals or social services, and assignment by GP service."
+            }
+          ],
+          "evidence": "CNWL’s page describes an adult community mental health service across Brent. It explains who can refer and how hub locations are allocated.",
+          "limitations": "The page does not publish an individual GP practice list or current waiting times. The hubs do not provide urgent crisis support."
+        }
+      ]
+    },
+    {
+      "key": "[\"brent\",\"Faith and belief communities\"]",
+      "outcome": "completed",
+      "queries": [
+        "Brent faith community mosque temple church open visit community activities official Brent"
+      ],
+      "summary": "The council directory distinguishes the Mosque and Islamic Centre of Brent on Howard Road from the Central Mosque of Brent in Willesden. The former’s service page confirms prayer access and an interfaith enquiry route.",
+      "candidates": [
+        {
+          "resource": {
+            "name": "Mosque and Islamic Centre of Brent — prayer and interfaith visits",
+            "directoryId": "brent",
+            "category": "Faith and belief communities",
+            "description": "A Cricklewood mosque offering daily prayers and opportunities for visitors to learn about Islam through arranged visits and interfaith contact.",
+            "who": "Worshippers and people or groups interested in learning about Islam or arranging a visit.",
+            "access": "Check the services page for prayer times. Use the centre’s contact page to enquire about a visit or interfaith activity.",
+            "check": "Ask the centre about availability and accessibility before arranging a visit.",
+            "url": "https://micb.org.uk/services/",
+            "sourceUrl": "https://micb.org.uk/services/",
+            "sourceOwner": "Mosque and Islamic Centre of Brent",
+            "coverage": "Based at 33a Howard Road, Cricklewood, in the London Borough of Brent."
+          },
+          "checkedFields": [
+            "name",
+            "description",
+            "who",
+            "access",
+            "url",
+            "coverage"
+          ],
+          "sources": [
+            {
+              "url": "https://micb.org.uk/services/",
+              "ownerType": "provider",
+              "retrieval": "page",
+              "note": "Describes prayer services, educational and interfaith visits, and how to contact the centre."
+            },
+            {
+              "url": "https://www.brent.gov.uk/neighbourhoods-and-communities/community-directory/mosque-and-islamic-centre-of-brent",
+              "ownerType": "council",
+              "retrieval": "page",
+              "note": "Confirms the organisation, Brent location and facilities for the local community."
+            }
+          ],
+          "evidence": "The centre describes daily worship and arranged learning visits for people from other faiths or groups. The council confirms the Howard Road site.",
+          "limitations": "The pages do not establish accessibility arrangements, visit availability or any charges for individual activities."
+        }
+      ]
+    },
+    {
+      "key": "[\"brent\",\"Food and essentials\"]",
+      "outcome": "completed",
+      "queries": [
+        "Brent food essentials community pantry food redistribution Brent council local provider self referral",
+        "Brent Laurence Larder food open kitchen provider"
+      ],
+      "summary": "Brent Foodbank and Sufra are already listed. Laurence’s Larder appears in the current catalogue as an art café and as a Sufra community-kitchen venue. Its overlapping food provision was not proposed again during this search.",
+      "candidates": []
+    }
+  ],
+  "newCandidateIds": [
+    "discovery-35559a06635d0ebfaef8",
+    "discovery-d0ca6475d31662bd6d27",
+    "discovery-acbce149853afbcf02d5",
+    "discovery-d71b4d6185bdbabdfa37"
+  ],
+  "skippedCandidates": []
+}
