@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "day": "2026-12-24",
-  "catalogueCount": 1075,
+  "catalogueCount": 1079,
   "results": [
     {
       "id": "surrey-crisis-line",
@@ -1042,6 +1042,264 @@
       "findings": [],
       "kind": "regular",
       "fingerprint": "fcfcfc83d6e0a9064c933700e553e3a98cba3fb457ca66f1c878bef2657da769"
+    },
+    {
+      "id": "brent-cycletastic",
+      "status": "no_change_found",
+      "summary": "Cycletastic's 2026 page confirms volunteer-led repairs, advance booking for free Learn to Fix workshops at Clitterhouse Farm, and winter shed closure. No 2027 workshop or reopening date was confirmed. The listed phone appears on an older contact page that still gives the old venue, so it was not treated as current.",
+      "checkedFields": [
+        "name",
+        "description",
+        "access",
+        "check",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://cycletastic.org.uk/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Current programme page confirms the 2026 workshops, the Clitterhouse Farm venue, advance booking, free tuition and the winter pause; parts and repairs were not freshly priced."
+        },
+        {
+          "url": "https://cycletastic.org.uk/contacts/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Older contact page lists the same number but gives the previous site for the shed; the number was not reverified."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "404abd49a76d31ef3f8793603358de66700d4459c384c118dd5fb36d9725f256"
+    },
+    {
+      "id": "brent-cycling-campaign",
+      "status": "changes_found",
+      "summary": "The council confirms the group and its rides but its July 2024 listing does not show the email mentioned in Navigator. The London Cycling Campaign index corroborates the usual online meeting and indicates a route to request the link. The local group's linked site could not be read; the suggested access change needs a readable current source.",
+      "checkedFields": [
+        "name",
+        "description",
+        "access",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.brent.gov.uk/parks-leisure-and-healthy-living/sports-clubs-and-activities/sport-activity-finder/brent-cycling-campaign-formerly-brent-cyclists",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "The older council entry describes the local group, its rides and usual online meeting, but does not display an email route."
+        },
+        {
+          "url": "https://www.brentcyclists.org.uk/",
+          "ownerType": "provider",
+          "retrieval": "failed",
+          "note": "The link from the council entry did not return readable content."
+        },
+        {
+          "url": "https://lcc.org.uk/groups/lcc-local-groups/",
+          "ownerType": "official_network",
+          "retrieval": "official_indexed",
+          "note": "Indexed Brent section gives the first-Tuesday 7pm meeting and says to email the group for the link; the live page was not opened for this run."
+        }
+      ],
+      "findings": [
+        {
+          "field": "access",
+          "currentValue": "Use the email address on the council page to ask about rides or joining the group’s online meeting. The group meets online at 7pm on the first Tuesday of each month.",
+          "proposedValue": "Use the Brent entry in London Cycling Campaign’s local groups directory to find the group's email and ask for a meeting link. The group meets online at 7pm on the first Tuesday of each month.",
+          "reason": "The currently readable council listing does not display the email route described by Navigator.",
+          "sourceUrl": "https://lcc.org.uk/groups/lcc-local-groups/",
+          "evidence": "The indexed Brent section lists an email route and says to email for the link to the first-Tuesday 7pm online meeting. Confirm on a readable current page before publication."
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "863d765eb84abbebda03e1bf6646a89530996829330321fabfa04546eab95174"
+    },
+    {
+      "id": "brent-diya",
+      "status": "no_change_found",
+      "summary": "Mind in Harrow confirms the free peer group for South Asian residents of Harrow and Brent who are experiencing mental health challenges, the usual Harrow Baptist Church venue and the listed organisation phone. The provider lists upcoming 2027 sessions; check its dates for exceptions to the usual schedule.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.mindinharrow.org.uk/services/diya-south-asian-group/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The provider confirms the named offer, two-borough eligibility, usual venue, free cost, access enquiries and organisation phone."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "6d67da8c2f10550dcec1752f946dfd6ca6c3e5c895e9fed59abbc81322c08399"
+    },
+    {
+      "id": "brent-elders-voice-activities",
+      "status": "no_change_found",
+      "summary": "The current activities page confirms the Brent over-55s audience, the over-65s retirees' drop-in, the existing fees, the activities number and advance booking for yoga and weight training. An older copy differed on weight-training and drop-in costs; the newer readable schedule confirms the published values. Upcoming availability was not confirmed.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.eldersvoice.org.uk/what-we-do/wellbeing-centre/activities/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The newer readable provider schedule lists singing as free with optional donations, £2 art, £4 movement sessions and a free over-65s drop-in with optional donations; it gives booking and phone details."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "128e35e425212a0ecc01db99b390f6b7e0d702f048853fa1cf5d0796e6c1753e"
+    },
+    {
+      "id": "brent-gladstone-parkrun",
+      "status": "no_change_found",
+      "summary": "Brent Council confirms the free weekly 5 km event and that people can walk, jog, run or volunteer. It links to one-time registration and asks participants to bring a scannable barcode for a time. The event organiser's own page could not be read, so special dates and cancellations were not confirmed.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.brent.gov.uk/events-in-brent/regular-events/park-run",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "The current council listing gives the offer, cost, attendance options, registration link and timing barcode rules."
+        },
+        {
+          "url": "https://www.parkrun.org.uk/gladstone/",
+          "ownerType": "provider",
+          "retrieval": "failed",
+          "note": "The organiser's local event page did not return readable content."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "51f38b47a7e65e63964458f16cdb2afc082b5e8910308b61a6942adb2dc17836"
+    },
+    {
+      "id": "brent-global-cooperation-meditation",
+      "status": "unable_to_verify",
+      "summary": "The provider's live home page confirms meditation activities in Willesden and the organisation phone number. The stored meditation source did not return readable text. Indexed official pages give potentially conflicting Quiet Room and building opening times, particularly on Sundays; the room's practical access could not be confirmed.",
+      "checkedFields": [
+        "name",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://gch.brahmakumaris.uk/meditation",
+          "ownerType": "provider",
+          "retrieval": "failed",
+          "note": "The stored meditation source did not return readable text."
+        },
+        {
+          "url": "https://globalcooperationhouse.org/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The provider's current home page lists meditation events, the Willesden location and the organisation phone."
+        },
+        {
+          "url": "https://globalcooperationhouse.org/meditation",
+          "ownerType": "provider",
+          "retrieval": "official_indexed",
+          "note": "Indexed provider meditation text describes a walk-in Quiet Room from 8am; the same search surfaced provider building hours that start at 11am on Sundays. Holiday or room access could not be established."
+        }
+      ],
+      "findings": [],
+      "failureReason": "The named centre and meditation programme are visible, but the current Quiet Room opening arrangements could not be verified. Indexed provider text about opening hours is inconsistent for Sundays; do not assume the room is accessible before the building opens.",
+      "kind": "regular",
+      "fingerprint": "426158054551362a4543d990d3cee9e90a4412452601fd2e9d956d1eeadd741d"
+    },
+    {
+      "id": "brent-goodgym-community",
+      "status": "no_change_found",
+      "summary": "The council and GoodGym confirm the Brent offer to walk, run or cycle to help with practical tasks. The provider lists upcoming sessions and a sign-up route. Its FAQ question headings were readable, but the answers did not render, so pricing, age rules and any task-specific checks were not reverified.",
+      "checkedFields": [
+        "name",
+        "description",
+        "access",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://brent.gov.uk/parks-leisure-and-healthy-living/sports-clubs-and-activities/sport-activity-finder/goodgym-brent",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "The council describes GoodGym Brent's practical volunteering and links to the local GoodGym page."
+        },
+        {
+          "url": "https://www.goodgym.org/v3/areas/brent",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The provider's local page describes the activity and links to sign up and see upcoming sessions."
+        },
+        {
+          "url": "https://www.goodgym.org/v3/frequently-asked-questions",
+          "ownerType": "provider",
+          "retrieval": "link_only",
+          "note": "Only question headings were readable; the answers about cost, age and checks were not retrieved."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "ed8e3c64efecebf2125504fba0c2867fbc393f8c6e673cd4d81b90c5c5116259"
+    },
+    {
+      "id": "brent-hayaan",
+      "status": "changes_found",
+      "summary": "Mind in Harrow's Harrow and Brent page confirms Monday Hayaan outreach at Chalkhill Community Centre and lists 11.30am to 2.30pm, extending the published noon to 2pm window. The wider project page describes the Somali mental wellbeing offer and gives the existing organisation number. No holiday date or eligibility for each element of the wider project was confirmed.",
+      "checkedFields": [
+        "name",
+        "description",
+        "access",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.mindinharrow.org.uk/services/somali-hayaan-project/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The wider project page describes culturally specific support and workshops and lists the matching organisation number. It does not give the Brent outreach timetable."
+        },
+        {
+          "url": "https://www.mindinharrow.org.uk/supporting-mental-health-across-harrow-and-brent/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Mind in Harrow names Hayaan as open to Brent residents and identifies the regular Monday Chalkhill outreach window as 11.30am to 2.30pm."
+        }
+      ],
+      "findings": [
+        {
+          "field": "access",
+          "currentValue": "Mind in Harrow lists outreach at Chalkhill Community Centre in Wembley Park on Mondays from noon to 2pm. Contact the team before travelling.",
+          "proposedValue": "Mind in Harrow lists outreach at Chalkhill Community Centre in Wembley Park on Mondays from 11.30am to 2.30pm. Contact the team before travelling.",
+          "reason": "The provider's current Harrow and Brent service page gives a different time window for the same Monday outreach session.",
+          "sourceUrl": "https://www.mindinharrow.org.uk/supporting-mental-health-across-harrow-and-brent/",
+          "evidence": "Mind in Harrow's Harrow and Brent page gives Monday outreach at Chalkhill Community Centre, Wembley, from 11.30am to 2.30pm. It does not confirm a specific next session."
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "0abbe78b4e0f41c28fe2cd038103454e714c582eb9dab473c21963d06d077d2c"
     }
   ]
 }

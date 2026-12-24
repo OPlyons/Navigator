@@ -1,9 +1,9 @@
 {
   "asOf": "2026-12-24",
-  "total": 1075,
-  "attempted": 1075,
-  "attemptedInLast28Days": 1075,
-  "sourceReadInLast28Days": 1072,
+  "total": 1079,
+  "attempted": 1079,
+  "attemptedInLast28Days": 1079,
+  "sourceReadInLast28Days": 1076,
   "lastRecordedRun": "2026-12-24",
   "monthlySourceChecksOverdue": [
     {
@@ -81,6 +81,40 @@
       "firstSeen": "2026-12-23",
       "lastSeen": "2026-12-24",
       "occurrences": 2
+    },
+    {
+      "kind": "change",
+      "resourceId": "brent-cycling-campaign",
+      "name": "Brent Cycling Campaign",
+      "area": "brent",
+      "field": "access",
+      "currentValue": "Use the email address on the council page to ask about rides or joining the group’s online meeting. The group meets online at 7pm on the first Tuesday of each month.",
+      "proposedValue": "Use the Brent entry in London Cycling Campaign’s local groups directory to find the group's email and ask for a meeting link. The group meets online at 7pm on the first Tuesday of each month.",
+      "reason": "The currently readable council listing does not display the email route described by Navigator.",
+      "sourceUrl": "https://lcc.org.uk/groups/lcc-local-groups/",
+      "evidence": "The indexed Brent section lists an email route and says to email for the link to the first-Tuesday 7pm online meeting. Confirm on a readable current page before publication.",
+      "key": "53896eb771c9e9fc173f8f6c9a324cd278594786b84a1c3d4b2fef5073e2fea8",
+      "status": "open",
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "occurrences": 1
+    },
+    {
+      "kind": "change",
+      "resourceId": "brent-hayaan",
+      "name": "Hayaan — Somali mental wellbeing support",
+      "area": "brent",
+      "field": "access",
+      "currentValue": "Mind in Harrow lists outreach at Chalkhill Community Centre in Wembley Park on Mondays from noon to 2pm. Contact the team before travelling.",
+      "proposedValue": "Mind in Harrow lists outreach at Chalkhill Community Centre in Wembley Park on Mondays from 11.30am to 2.30pm. Contact the team before travelling.",
+      "reason": "The provider's current Harrow and Brent service page gives a different time window for the same Monday outreach session.",
+      "sourceUrl": "https://www.mindinharrow.org.uk/supporting-mental-health-across-harrow-and-brent/",
+      "evidence": "Mind in Harrow's Harrow and Brent page gives Monday outreach at Chalkhill Community Centre, Wembley, from 11.30am to 2.30pm. It does not confirm a specific next session.",
+      "key": "4aefe83d0546585d82099e49c935f01002704e895992777def3db912aebda938",
+      "status": "open",
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "occurrences": 1
     }
   ],
   "unableToVerify": [
@@ -135,6 +169,20 @@
       "sourceUrl": "https://www.brent.gov.uk/neighbourhoods-and-communities/community-directory/barham-community-library",
       "priority": "normal",
       "key": "702bde816ab7297bf66dc07b3a9f3d969c264b6bd68b64a6b7ff9cf26c5d7236",
+      "status": "open",
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "occurrences": 1
+    },
+    {
+      "kind": "verification",
+      "resourceId": "brent-global-cooperation-meditation",
+      "name": "Global Co-operation House — meditation in Willesden Green",
+      "area": "brent",
+      "reason": "The named centre and meditation programme are visible, but the current Quiet Room opening arrangements could not be verified. Indexed provider text about opening hours is inconsistent for Sundays; do not assume the room is accessible before the building opens.",
+      "sourceUrl": "https://gch.brahmakumaris.uk/meditation",
+      "priority": "normal",
+      "key": "e5358c8c06cfe8e9ee2555045f6de41d5a768d6efe2b44ffeaf38c3bac8430e0",
       "status": "open",
       "firstSeen": "2026-12-24",
       "lastSeen": "2026-12-24",
@@ -3314,7 +3362,7 @@
     },
     {
       "day": "2026-12-24",
-      "regular": 32,
+      "regular": 40,
       "retries": 1
     }
   ]

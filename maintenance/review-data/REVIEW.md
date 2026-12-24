@@ -1,7 +1,7 @@
 # Directory review queue
 
-Updated: 2026-12-24. 1075 of 1075 listings attempted in the last 28 days.
-1072 listings had provider or official source content read in that period.
+Updated: 2026-12-24. 1079 of 1079 listings attempted in the last 28 days.
+1076 listings had provider or official source content read in that period.
 Last recorded run: 2026-12-24.
 3 listings are overdue for a source check. Routine capacity: 1344 per 28 days.
 
@@ -27,6 +27,15 @@ Field: **who** · **Priority review**
 - Source: <https://www.sabp.nhs.uk/our-services/mental-health/mental-health-crisis-support>
 - First found: 2026-12-21; last seen: 2026-12-24.
 
+### Brent Cycling Campaign — brent
+Field: **access**
+- Current: Use the email address on the council page to ask about rides or joining the group’s online meeting. The group meets online at 7pm on the first Tuesday of each month.
+- Suggested: Use the Brent entry in London Cycling Campaign’s local groups directory to find the group's email and ask for a meeting link. The group meets online at 7pm on the first Tuesday of each month.
+- Why: The currently readable council listing does not display the email route described by Navigator.
+- Evidence summary: The indexed Brent section lists an email route and says to email for the link to the first-Tuesday 7pm online meeting. Confirm on a readable current page before publication.
+- Source: <https://lcc.org.uk/groups/lcc-local-groups/>
+- First found: 2026-12-24; last seen: 2026-12-24.
+
 ### DAWN Charitable Trust — multilingual counselling — harrow
 Field: **phone**
 - Current: 020 8427 6796
@@ -36,6 +45,15 @@ Field: **phone**
 - Source: <https://www.dawncharitabletrust.org.uk/about-us/>
 - First found: 2026-12-21; last seen: 2026-12-24.
 
+### Hayaan — Somali mental wellbeing support — brent
+Field: **access**
+- Current: Mind in Harrow lists outreach at Chalkhill Community Centre in Wembley Park on Mondays from noon to 2pm. Contact the team before travelling.
+- Suggested: Mind in Harrow lists outreach at Chalkhill Community Centre in Wembley Park on Mondays from 11.30am to 2.30pm. Contact the team before travelling.
+- Why: The provider's current Harrow and Brent service page gives a different time window for the same Monday outreach session.
+- Evidence summary: Mind in Harrow's Harrow and Brent page gives Monday outreach at Chalkhill Community Centre, Wembley, from 11.30am to 2.30pm. It does not confirm a specific next session.
+- Source: <https://www.mindinharrow.org.uk/supporting-mental-health-across-harrow-and-brent/>
+- First found: 2026-12-24; last seen: 2026-12-24.
+
 
 ## Could not verify
 
@@ -43,3 +61,4 @@ Field: **phone**
 - **Canons Park parkrun** (harrow): Current official parkrun content was not readable, so the listing could not be reverified. [Source](<https://www.parkrun.org.uk/canonspark/>). Last attempt: 2026-12-23.
 - **Linford Wood parkrun** (milton-keynes): The official event page was unreadable; current operator guidance on the event and possible cancellations could not be verified. [Source](<https://www.parkrun.org.uk/linfordwood/>). Last attempt: 2026-12-24.
 - **Barham Community Library — community activities** (brent): Older council and Alzheimer's Society listings identify the library and Memory Lounge but do not confirm current activities or attendance arrangements. No evidence of closure. [Source](<https://www.brent.gov.uk/neighbourhoods-and-communities/community-directory/barham-community-library>). Last attempt: 2026-12-24.
+- **Global Co-operation House — meditation in Willesden Green** (brent): The named centre and meditation programme are visible, but the current Quiet Room opening arrangements could not be verified. Indexed provider text about opening hours is inconsistent for Sundays; do not assume the room is accessible before the building opens. [Source](<https://gch.brahmakumaris.uk/meditation>). Last attempt: 2026-12-24.
