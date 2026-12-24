@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "kind": "source_reviews",
+  "sourceDay": "2026-12-24",
+  "applied": [
+    {
+      "id": "milton-keynes-unity",
+      "checkedOn": "2026-12-24",
+      "fields": [],
+      "beforeFingerprint": "b085ead5932b166ec6d7265d7545f123df5c2c257cfbd79ee12280ebee909767",
+      "afterFingerprint": "b085ead5932b166ec6d7265d7545f123df5c2c257cfbd79ee12280ebee909767"
+    },
+    {
+      "id": "wider-centrepoint-helpline",
+      "checkedOn": "2026-12-24",
+      "fields": [],
+      "beforeFingerprint": "c6134452100aea03b4435e5bced8751bf336f5317b3d310a53394ac1004be08f",
+      "afterFingerprint": "c6134452100aea03b4435e5bced8751bf336f5317b3d310a53394ac1004be08f"
+    },
+    {
+      "id": "ealing-foodbank",
+      "checkedOn": "2026-12-24",
+      "fields": [],
+      "beforeFingerprint": "2f3fb2058f768750c62b1849e10477d9cc06a152ab22bb064761d78b68e28be9",
+      "afterFingerprint": "2f3fb2058f768750c62b1849e10477d9cc06a152ab22bb064761d78b68e28be9"
+    },
+    {
+      "id": "ealing-advice-service",
+      "checkedOn": "2026-12-24",
+      "fields": [],
+      "beforeFingerprint": "3d7d528773fe392a307e571720a2803cb1d241052fe8ea8e24e00ccd5943d9d8",
+      "afterFingerprint": "3d7d528773fe392a307e571720a2803cb1d241052fe8ea8e24e00ccd5943d9d8"
+    },
+    {
+      "id": "hillingdon-citizens-advice",
+      "checkedOn": "2026-12-24",
+      "fields": [],
+      "beforeFingerprint": "d2e09ae2d38c2e45ba87dad1b5aef4694a21600d103488a350923005f499e879",
+      "afterFingerprint": "d2e09ae2d38c2e45ba87dad1b5aef4694a21600d103488a350923005f499e879"
+    },
+    {
+      "id": "westminster-citizens-advice",
+      "checkedOn": "2026-12-24",
+      "fields": [],
+      "beforeFingerprint": "3c8d395176242a7aed87b685587bbe0db341e9c9cd8f5fd14653d50cc5759b73",
+      "afterFingerprint": "3c8d395176242a7aed87b685587bbe0db341e9c9cd8f5fd14653d50cc5759b73"
+    },
+    {
+      "id": "barnet-discovered-591ab712c7e1",
+      "checkedOn": "2026-12-24",
+      "fields": [],
+      "beforeFingerprint": "8a7349bac7ac9b2b64ba11412f5a3c4411345f36d48eb115a9d380d123403740",
+      "afterFingerprint": "8a7349bac7ac9b2b64ba11412f5a3c4411345f36d48eb115a9d380d123403740"
+    },
+    {
+      "id": "barnet-discovered-83d776b02ee9",
+      "checkedOn": "2026-12-24",
+      "fields": [],
+      "beforeFingerprint": "fa63a34abc7747006e75c05e18a45b675a63f98f81049b8dc69050e4766d0ac5",
+      "afterFingerprint": "fa63a34abc7747006e75c05e18a45b675a63f98f81049b8dc69050e4766d0ac5"
+    }
+  ],
+  "skipped": [],
+  "neurodiversity": [
+    {
+      "sourceCard": "XZMQpZ3d",
+      "field": "description",
+      "before": "Explore independent coaching, group sessions and Access to Work webinars. Check current dates and fees.",
+      "after": "NeuroRocket offers independent coaching and group programmes. Its Access to Work webinars are free and online. Check webinar dates and ask about fees for coaching or group programmes.",
+      "evidenceUrl": "https://neurorocket.co.uk/access-to-work-webinars/",
+      "checkedOn": "2026-12-24"
+    }
+  ]
+}
