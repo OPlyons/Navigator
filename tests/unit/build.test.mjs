@@ -18,22 +18,19 @@ test('original directory identities and branding assets are preserved during evi
 test('public pages credit independent development and route site feedback to the project',()=>{
  const pages=fs.readdirSync(path.join(root,'dist'),{recursive:true}).filter(file=>file.endsWith('.html'));
  assert.ok(pages.includes('index.html'));
+ assert.doesNotMatch(read('dist/_headers').toString(),/gofundme\.com/i);
+ assert.ok(!fs.readdirSync(path.join(root,'dist/assets')).some(file=>file.startsWith('shangela')));
  for(const page of pages){
   const {window}=new JSDOM(read('dist/'+page).toString());
   const doc=window.document;
   assert.equal(doc.querySelector('meta[name="author"]')?.content,'Oscar Patton-Lyons',page);
   assert.ok(doc.body.textContent.includes('Independently developed and funded by Oscar Patton-Lyons'),page);
-  assert.equal(doc.querySelectorAll("a.shangela-link").length,1,page);
-  assert.equal(doc.querySelectorAll('#thanks').length,page==='index.html'?1:0,page);
-  const script=doc.querySelector('#shangela-card + script')?.getAttribute('src');
-  assert.match(script,/^\/assets\/shangela-[a-f0-9]{16}\.js$/,page);
-  assert.deepEqual(read('dist'+script),read('public/assets/shangela.js'),page);
-  assert.equal(doc.querySelector("#shangela-card a")?.href,doc.querySelector("a.shangela-link").href,page);
-  assert.ok(!doc.querySelector("#shangela-card iframe, script[src*=gofundme]"),page);
+  assert.equal(doc.querySelector('#thanks, #show-thanks, .shangela-link, #shangela-card'),null,page);
+  assert.equal(doc.querySelector('[href*="shangela" i], [src*="shangela" i], [data-widget*="shangela" i]'),null,page);
+  assert.doesNotMatch(doc.querySelector('meta[http-equiv="Content-Security-Policy" i]')?.content??'',/gofundme\.com/i,page);
   assert.ok(!doc.querySelector('meta[name="cnwl-build"]'),page);
   if(page==='index.html'){
-   assert.ok(doc.querySelector('#support > #thanks + .support-heading'));
-   assert.equal(doc.querySelector('#thanks a')?.href,doc.querySelector('a.shangela-link').href);
+   assert.ok(doc.querySelector('#support > .support-heading:first-child'));
    const contact=doc.querySelector('#contact a[href^="mailto:"]');
    assert.ok(contact);
    assert.equal(contact.getAttribute('href'),'mailto:'+contact.textContent.trim());
