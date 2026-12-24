@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "kind": "source_reviews",
+  "sourceDay": "2026-12-24",
+  "applied": [
+    {
+      "id": "brent-cycletastic",
+      "checkedOn": "2026-12-24",
+      "fields": [],
+      "beforeFingerprint": "404abd49a76d31ef3f8793603358de66700d4459c384c118dd5fb36d9725f256",
+      "afterFingerprint": "404abd49a76d31ef3f8793603358de66700d4459c384c118dd5fb36d9725f256"
+    },
+    {
+      "id": "brent-diya",
+      "checkedOn": "2026-12-24",
+      "fields": [],
+      "beforeFingerprint": "6d67da8c2f10550dcec1752f946dfd6ca6c3e5c895e9fed59abbc81322c08399",
+      "afterFingerprint": "6d67da8c2f10550dcec1752f946dfd6ca6c3e5c895e9fed59abbc81322c08399"
+    },
+    {
+      "id": "brent-elders-voice-activities",
+      "checkedOn": "2026-12-24",
+      "fields": [],
+      "beforeFingerprint": "128e35e425212a0ecc01db99b390f6b7e0d702f048853fa1cf5d0796e6c1753e",
+      "afterFingerprint": "128e35e425212a0ecc01db99b390f6b7e0d702f048853fa1cf5d0796e6c1753e"
+    },
+    {
+      "id": "brent-gladstone-parkrun",
+      "checkedOn": "2026-12-24",
+      "fields": [],
+      "beforeFingerprint": "51f38b47a7e65e63964458f16cdb2afc082b5e8910308b61a6942adb2dc17836",
+      "afterFingerprint": "51f38b47a7e65e63964458f16cdb2afc082b5e8910308b61a6942adb2dc17836"
+    },
+    {
+      "id": "brent-goodgym-community",
+      "checkedOn": "2026-12-24",
+      "fields": [],
+      "beforeFingerprint": "ed8e3c64efecebf2125504fba0c2867fbc393f8c6e673cd4d81b90c5c5116259",
+      "afterFingerprint": "ed8e3c64efecebf2125504fba0c2867fbc393f8c6e673cd4d81b90c5c5116259"
+    },
+    {
+      "id": "brent-hayaan",
+      "checkedOn": "2026-12-24",
+      "fields": [
+        "access"
+      ],
+      "beforeFingerprint": "0abbe78b4e0f41c28fe2cd038103454e714c582eb9dab473c21963d06d077d2c",
+      "afterFingerprint": "1dabbe3c26ddac169f7d2557bbd168e3cebe3c375886791a62650c12e47a4c45"
+    }
+  ],
+  "skipped": []
+}
