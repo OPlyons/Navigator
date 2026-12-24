@@ -821,6 +821,227 @@
       ],
       "kind": "regular",
       "fingerprint": "c2ac0750f202ab5ae96d16e31e137b754e1a784a6eaa9709a13d0d3fb303c71e"
+    },
+    {
+      "id": "brent-barham-community-library",
+      "status": "unable_to_verify",
+      "summary": "Brent Council's directory confirms the volunteer-run library and lists Sewcial, but the entry was last updated in June 2024. Alzheimer's Society lists Ashford Place's Memory Lounge at the library; the accessible copy was crawled about six months ago and there is no current session date. The current mix of activities and attendance arrangements could not be confirmed.",
+      "checkedFields": [
+        "name",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.brent.gov.uk/neighbourhoods-and-communities/community-directory/barham-community-library",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "Council listing names the library and Sewcial; it was last updated on 3 June 2024."
+        },
+        {
+          "url": "https://www.alzheimers.org.uk/support-services/Ashford%2BPlace/Memory%2BLounge%2BBarham%2BCommunity%2BLibrary/local",
+          "ownerType": "official_network",
+          "retrieval": "page",
+          "note": "The directory lists a Memory Lounge at the library and tells visitors to ask the provider about times and booking. The accessible copy was crawled about six months ago."
+        }
+      ],
+      "findings": [],
+      "failureReason": "Older council and Alzheimer's Society listings identify the library and Memory Lounge but do not confirm current activities or attendance arrangements. No evidence of closure.",
+      "kind": "regular",
+      "fingerprint": "3a52c6976c190142cba183be9a6887c43c5c06826a211a724d4c5ed55c63af5b"
+    },
+    {
+      "id": "brent-barn-hill-conservation",
+      "status": "no_change_found",
+      "summary": "The group confirms Sunday morning conservation work at Fryent Country Park, welcomes new volunteers and gives the listed group number. Its page links to both a schedule and meeting points. Costs and individual access needs were not confirmed.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.barnhillconservationgroup.org/get-involved",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The volunteering page describes conservation tasks, gives the Sunday morning pattern and contact number, and links to the schedule and meeting points."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "b9f1407a90383a44ad6f54546ce51b387fa6dd64270aa915a43ba150811f4301"
+    },
+    {
+      "id": "brent-bhcac-dzezva-cafe",
+      "status": "no_change_found",
+      "summary": "The provider confirms the Willesden café, its 50+ audience and welcome to all backgrounds, the usual Wednesday hours and both seasonal breaks. The £2 contribution is suggested, with pay what you feel; no next session date was confirmed.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://bhcac.org.uk/what-we-do/social-activities/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The café page gives the venue, regular hours, seasonal breaks and suggested donation. It lists the general organisation email on the same page; no specific next café date is given."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "6f6e6d2c4530cd4dd9f23431223ee9fd5c6ff5dbb033ef822edcb6394124ccfe"
+    },
+    {
+      "id": "brent-bias-active-ageing",
+      "status": "no_change_found",
+      "summary": "The provider confirms weekly lunch clubs, drop-in attendance without membership, a £5 entry fee, refreshments and the published number. Brent Council describes the Irish community focus, work with older people and services for Irish Travellers. Transport and individual access needs were not confirmed.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.brent.gov.uk/neighbourhoods-and-communities/community-directory/brent-irish-advisory-service",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "Brent Council describes the charity's local focus, active pensioners group and services for Irish Travellers, and lists the same phone number."
+        },
+        {
+          "url": "https://biasbrent.co.uk/get-support/active-ageing/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The provider lists lunch club venues and times, activities, refreshments, weekly attendance without membership and a £5 entry charge."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "7f8047049e749511d2d9545fb20ecdc985228eb90ac64512f9000aec5b880ba2"
+    },
+    {
+      "id": "brent-black-girls-do-run",
+      "status": "no_change_found",
+      "summary": "The North West London page confirms the free social run for Black women aged 18 and over, including beginners; Tuesday term-time sessions meet at 6.50pm for a 7pm start. The provider points to Heylo for dates and says there is no bag drop. A specific next run was not verified.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.blackgirlsdorun.co.uk/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The provider describes its free London running groups and links to the North West London group and upcoming runs."
+        },
+        {
+          "url": "https://www.blackgirlsdorun.co.uk/north-west-london",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The group's page states the audience, free participation, timing, meeting point and bag-drop policy, and links to Heylo for dates."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "5aada3ff090bf397f4f8d80f79d98c076fd5b2c59c9d664aa3cf8b8bbc829a6c"
+    },
+    {
+      "id": "brent-carers-centre",
+      "status": "no_change_found",
+      "summary": "The provider confirms support for unpaid adult and young carers, registration through the team, weekday office hours and the listed phone number. Its pages describe assessments, advice, respite and mental health carer support; individual eligibility and any applicable costs were not confirmed.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://brentcarerscentre.org.uk/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The provider home page describes support for unpaid adult and young carers, with links to respite and mental health carer support."
+        },
+        {
+          "url": "https://brentcarerscentre.org.uk/what-we-do/hub-services-carers/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The support page describes registration, carers assessments and practical advice for Brent carers."
+        },
+        {
+          "url": "https://brentcarerscentre.org.uk/contact-us/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The provider lists the same main phone number and Monday–Friday office hours, 9am to 5pm."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "b4952250c95ca51f340d031d10849a9a5d481ce27c49772caf2618dfe2881286"
+    },
+    {
+      "id": "brent-changing-mindsets",
+      "status": "no_change_found",
+      "summary": "Ashford Place confirms the Brent lived experience group, the route to ask about joining, and the regular Thursday member session from 11am to 1pm. The published service number matches. No specific upcoming date, fee or individual access arrangements were confirmed.",
+      "checkedFields": [
+        "name",
+        "description",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.ashfordplace.org.uk/our-work/supporting-health-wellbeing/brent-changing-mindsets",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Ashford Place describes the group and its lived experience aims, membership enquiries, the usual Thursday session and the phone number for enquiries."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "8b36bf2f5664a2637c73830723cca599392b6cb9684b6bd66a833fc864b8b336"
+    },
+    {
+      "id": "brent-club-brent-sport",
+      "status": "no_change_found",
+      "summary": "The provider confirms adapted multisport at Willesden Sports Centre for disabled people aged eight and over. Carers can take part. The page links to booking and lists £4 for Saturday sessions from 2pm to 4pm in term time. Places and a specific upcoming date were not verified.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://disabilitysportscoach.org.uk/get-active/community-clubs/club-brent/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The Club Brent page lists the venue, eligibility, age floor, carer involvement, booking link, price and term-time schedule."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "fcfcfc83d6e0a9064c933700e553e3a98cba3fb457ca66f1c878bef2657da769"
     }
   ]
 }

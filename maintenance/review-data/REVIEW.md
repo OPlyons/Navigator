@@ -9,15 +9,6 @@ Automated source checks do not confirm availability. Evidence-backed factual upd
 
 ## Findings
 
-### Ashford Place — community support — brent
-Field: **access** · **Priority review**
-- Current: Call Ashford Place or use Ask us for help on its website. For housing or benefits advice, choose option 3. For befriending, ask for extension 219.
-- Suggested: Call Ashford Place or use Ask us for help on its website. For housing or benefits advice, choose option 3. For befriending, ask for extension 227.
-- Why: Correct the befriending extension using the provider’s public advice page.
-- Evidence summary: The provider’s Telephone Advice and Contacts section lists befriending at extension 227 and housing at option 3.
-- Source: <https://www.ashfordplace.org.uk/get-help-or-join/general-help-advice>
-- First found: 2026-12-24; last seen: 2026-12-24.
-
 ### Mary Ward Legal Centre — camden
 Field: **check** · **Priority review**
 - Current: Housing capacity is limited. If you get no reply within five days, seek another adviser. The pro bono clinic offers one-off advice by phone, by appointment only. Check the centre’s website for availability.
@@ -36,33 +27,6 @@ Field: **who** · **Priority review**
 - Source: <https://www.sabp.nhs.uk/our-services/mental-health/mental-health-crisis-support>
 - First found: 2026-12-21; last seen: 2026-12-24.
 
-### Allkind — Community Befriending — brent
-Field: **who**
-- Current: Brent adults aged 18+ with moderate to high mental health needs and social isolation.
-- Suggested: Adults aged 18 or over who live in Brent, Wandsworth or Westminster, have moderate to high mental health needs, and feel socially isolated or disconnected.
-- Why: Reflect all three areas named in the provider’s eligibility section.
-- Evidence summary: Under Who it’s for, Allkind names adults aged 18 or over living in Brent, Wandsworth or Westminster with moderate to high mental health needs who feel socially isolated or disconnected.
-- Source: <https://allkind.org.uk/adult-services/community-befriending/>
-- First found: 2026-12-24; last seen: 2026-12-24.
-
-### Barnet Recovery College — barnet
-Field: **access**
-- Current: You can email wellbeingactivities@mindeb.org.uk yourself or use the Hub’s self-referral form on the Recovery College page. Mind will ask about your goals before you enrol.
-- Suggested: Email wellbeinglearning@mindeb.org.uk or use the enquiry form on Mind in Enfield and Barnet’s Recovery College page. You can also use the Hub’s self-referral form on this page. Mind will ask about your goals before you enrol.
-- Why: Give the route Mind publishes for course enquiries while keeping the Hub’s self-referral option.
-- Evidence summary: Mind’s current Recovery College course page directs attendance enquiries to the Wellbeing Learning mailbox or its enquiry form. The Hub separately confirms self-referral and a goals assessment.
-- Source: <https://www.mindeb.org.uk/services-for-individuals/wellbeing/recovery-college-courses/>
-- First found: 2026-12-24; last seen: 2026-12-24.
-
-### Brent Adult Social Care — brent
-Field: **access**
-- Current: Contact Brent Adult Social Care to ask for a care needs assessment. You can also complete the online self-assessment and send it to the team to discuss what might help.
-- Suggested: Contact Brent Adult Social Care to ask for a care needs assessment. You can also send the online self-assessment to the team. If the form is unavailable, call Adult Social Care.
-- Why: Give people the council’s existing telephone option if they cannot use the online form.
-- Evidence summary: The council lists its care needs assessment, online self-assessment and telephone contact as public routes.
-- Source: <https://www.brent.gov.uk/adult-social-care/how-to-get-adult-care-and-support>
-- First found: 2026-12-24; last seen: 2026-12-24.
-
 ### DAWN Charitable Trust — multilingual counselling — harrow
 Field: **phone**
 - Current: 020 8427 6796
@@ -78,3 +42,4 @@ Field: **phone**
 - **Sangam Advice Centre — legal advice** (harrow): Readable and indexed current provider content does not confirm that the named legal-advice offer has launched or is presently available. [Source](<https://www.nhs.uk/services/service-directory/sangam-centre/N10498810>). Last attempt: 2026-12-23.
 - **Canons Park parkrun** (harrow): Current official parkrun content was not readable, so the listing could not be reverified. [Source](<https://www.parkrun.org.uk/canonspark/>). Last attempt: 2026-12-23.
 - **Linford Wood parkrun** (milton-keynes): The official event page was unreadable; current operator guidance on the event and possible cancellations could not be verified. [Source](<https://www.parkrun.org.uk/linfordwood/>). Last attempt: 2026-12-24.
+- **Barham Community Library — community activities** (brent): Older council and Alzheimer's Society listings identify the library and Memory Lounge but do not confirm current activities or attendance arrangements. No evidence of closure. [Source](<https://www.brent.gov.uk/neighbourhoods-and-communities/community-directory/barham-community-library>). Last attempt: 2026-12-24.
