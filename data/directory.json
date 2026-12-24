@@ -46556,6 +46556,168 @@
           "https://www.viaorg.uk/services/islington-inroads/"
         ]
       }
+    },
+    {
+      "id": "hammersmith-fulham-discovered-ac201e8d3aa8",
+      "directoryId": "hammersmith-fulham",
+      "name": "Hammersmith and Fulham Safe Space",
+      "category": "Urgent help",
+      "description": "Drop-in, non-clinical support for people experiencing mental distress. Staff can help with ways to cope in the moment and connect people with local support.",
+      "who": "Adults aged 18 or over who live in Hammersmith and Fulham, use a GP in the borough, or care for someone who lives there.",
+      "access": "Drop in at Dawes Road Hub, 20 Dawes Road, Fulham, SW6 7EN. Check the NHS page for the last drop-in time before travelling.",
+      "check": "Check current drop-in times and ask the provider about accessibility if needed.",
+      "coverage": "Hammersmith and Fulham branch of the West London Safe Spaces service.",
+      "url": "https://www.westlondon.nhs.uk/our-services/adult/mental-health-services/safe-spaces",
+      "sourceUrl": "https://www.westlondon.nhs.uk/our-services/adult/mental-health-services/safe-spaces",
+      "sourceOwner": "West London NHS Trust and Hestia",
+      "phone": "",
+      "picture": "phone",
+      "tags": [
+        "Hammersmith and Fulham Safe Space",
+        "Urgent help"
+      ],
+      "audiences": [],
+      "lastChecked": "2026-12-24",
+      "nextReview": "2027-01-21",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-12-24",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "url",
+          "coverage"
+        ],
+        "notes": "Current capacity and venue accessibility were not established. Crisis contact numbers were omitted and should be checked by a person before inclusion.",
+        "evidenceUrls": [
+          "https://www.westlondon.nhs.uk/our-services/adult/mental-health-services/safe-spaces",
+          "https://www.hestia.org/hammersmith-and-fulham-safe-space"
+        ]
+      }
+    },
+    {
+      "id": "hammersmith-fulham-discovered-03bf5ab1dea6",
+      "directoryId": "hammersmith-fulham",
+      "name": "Hammersmith and Fulham Advocacy Network — community advocacy",
+      "category": "Voice and advocacy",
+      "description": "Independent advocacy to help adults understand information, prepare for meetings and make their views heard on issues such as housing, healthcare and social care.",
+      "who": "Adults aged 18 or over living in Hammersmith and Fulham who meet the eligibility criteria on the provider page, including some people with disabilities, long-term illness or mental health needs.",
+      "access": "Contact the team directly or use the referral link on the provider page. A health or care professional can also refer.",
+      "check": "Ask the team about eligibility, current waiting times and access needs.",
+      "coverage": "Residents of the London Borough of Hammersmith and Fulham who meet the community advocacy criteria.",
+      "url": "https://hfmencap.org/what-we-do/community-advocacy-hfan/",
+      "sourceUrl": "https://hfmencap.org/what-we-do/community-advocacy-hfan/",
+      "sourceOwner": "HF Mencap and Libra Partnership",
+      "phone": "",
+      "picture": "talk",
+      "tags": [
+        "Hammersmith and Fulham Advocacy Network — community advocacy",
+        "Voice and advocacy"
+      ],
+      "audiences": [],
+      "lastChecked": "2026-12-24",
+      "nextReview": "2027-01-21",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-12-24",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "url",
+          "coverage"
+        ],
+        "notes": "Current waiting times and availability are not published. The provider does not offer legal advice through this service.",
+        "evidenceUrls": [
+          "https://hfmencap.org/what-we-do/community-advocacy-hfan/"
+        ]
+      }
+    },
+    {
+      "id": "brent-discovered-5377c808d52c",
+      "directoryId": "brent",
+      "name": "Brent Community Mental Health Hubs",
+      "category": "Mental health and wellbeing",
+      "description": "NHS community mental health teams for adults. Staff assess what support a person needs and work with them to create a care plan.",
+      "who": "Adults aged 18 or over who need community mental health support within the Brent service’s GP-linked catchment.",
+      "access": "Speak to your GP, social services or your named healthcare professional about a referral. The team provides the hub address after referral.",
+      "check": "Ask your referrer about eligibility and current waiting times. The hubs do not take self-referrals.",
+      "coverage": "Hubs across Brent. The assigned hub depends on the patient’s GP service.",
+      "url": "https://www.cnwl.nhs.uk/services/mental-health-services/adult-and-older-adult/Brent-community-mental-health-hubs",
+      "sourceUrl": "https://www.cnwl.nhs.uk/services/mental-health-services/adult-and-older-adult/Brent-community-mental-health-hubs",
+      "sourceOwner": "Central and North West London NHS Foundation Trust",
+      "phone": "",
+      "picture": "talk",
+      "tags": [
+        "Brent Community Mental Health Hubs",
+        "Mental health and wellbeing"
+      ],
+      "audiences": [],
+      "lastChecked": "2026-12-24",
+      "nextReview": "2027-01-21",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-12-24",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "url",
+          "coverage"
+        ],
+        "notes": "The page does not publish an individual GP practice list or current waiting times. The hubs do not provide urgent crisis support.",
+        "evidenceUrls": [
+          "https://www.cnwl.nhs.uk/services/mental-health-services/adult-and-older-adult/Brent-community-mental-health-hubs"
+        ]
+      }
+    },
+    {
+      "id": "brent-discovered-a454b42a7063",
+      "directoryId": "brent",
+      "name": "Mosque and Islamic Centre of Brent — prayer and interfaith visits",
+      "category": "Faith and belief communities",
+      "description": "A Cricklewood mosque offering daily prayers and opportunities for visitors to learn about Islam through arranged visits and interfaith contact.",
+      "who": "Worshippers and people or groups interested in learning about Islam or arranging a visit.",
+      "access": "Check the services page for prayer times. Use the centre’s contact page to enquire about a visit or interfaith activity.",
+      "check": "Ask the centre about availability and accessibility before arranging a visit.",
+      "coverage": "Based at 33a Howard Road, Cricklewood, in the London Borough of Brent.",
+      "url": "https://micb.org.uk/services/",
+      "sourceUrl": "https://micb.org.uk/services/",
+      "sourceOwner": "Mosque and Islamic Centre of Brent",
+      "phone": "",
+      "picture": "people",
+      "tags": [
+        "Mosque and Islamic Centre of Brent — prayer and interfaith visits",
+        "Faith and belief communities"
+      ],
+      "audiences": [],
+      "lastChecked": "2026-12-24",
+      "nextReview": "2027-01-21",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-12-24",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "url",
+          "coverage"
+        ],
+        "notes": "The pages do not establish accessibility arrangements, visit availability or any charges for individual activities.",
+        "evidenceUrls": [
+          "https://micb.org.uk/services/",
+          "https://www.brent.gov.uk/neighbourhoods-and-communities/community-directory/mosque-and-islamic-centre-of-brent"
+        ]
+      }
     }
   ],
   "areaDownloads": {
