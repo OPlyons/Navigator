@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "kind": "source_reviews",
+  "sourceDay": "2026-12-24",
+  "applied": [
+    {
+      "id": "brent-healthy-walks",
+      "checkedOn": "2026-12-24",
+      "fields": [],
+      "beforeFingerprint": "21f6019a98665e7974a2ca28823776b415687b2fbc640975f4ff5ab57f51391d",
+      "afterFingerprint": "21f6019a98665e7974a2ca28823776b415687b2fbc640975f4ff5ab57f51391d"
+    },
+    {
+      "id": "brent-hubs",
+      "checkedOn": "2026-12-24",
+      "fields": [],
+      "beforeFingerprint": "b573ed63e7cf065db413acd3b0ff6bc81524833e98c7678a58257b72bd930c7e",
+      "afterFingerprint": "b573ed63e7cf065db413acd3b0ff6bc81524833e98c7678a58257b72bd930c7e"
+    },
+    {
+      "id": "brent-indian-association",
+      "checkedOn": "2026-12-24",
+      "fields": [],
+      "beforeFingerprint": "0d4057f262fd3e614cb4e3f574357a99697e0a398f58acf162038e9cbc3e2276",
+      "afterFingerprint": "0d4057f262fd3e614cb4e3f574357a99697e0a398f58acf162038e9cbc3e2276"
+    },
+    {
+      "id": "brent-indian-community-centre",
+      "checkedOn": "2026-12-24",
+      "fields": [
+        "check"
+      ],
+      "beforeFingerprint": "a684ee6e6b2e5c4534fc47c959bc2bec49b07c47bdd0c27d3b8ec778b6ea6b68",
+      "afterFingerprint": "7b48366e18cf83870e3c9a1cffc8d919a46353319058a0d9cd48115ef7802c24"
+    },
+    {
+      "id": "brent-keep-well",
+      "checkedOn": "2026-12-24",
+      "fields": [],
+      "beforeFingerprint": "e61f7932abbfb57c5b668e2198a45a1f255693deda49c964fe105623c9a34e36",
+      "afterFingerprint": "e61f7932abbfb57c5b668e2198a45a1f255693deda49c964fe105623c9a34e36"
+    },
+    {
+      "id": "camden-board-game-club",
+      "checkedOn": "2026-12-24",
+      "fields": [],
+      "beforeFingerprint": "7e5229a82240af2f00b8949d56bb622e5ce98588a42514f0441a0850f95ec170",
+      "afterFingerprint": "7e5229a82240af2f00b8949d56bb622e5ce98588a42514f0441a0850f95ec170"
+    },
+    {
+      "id": "camden-talking-therapies",
+      "checkedOn": "2026-12-24",
+      "fields": [
+        "url"
+      ],
+      "beforeFingerprint": "e945fd76e1eacb1d754f8fe6113f6e49a5fd7402ca7bf7f8c2141b77b2701106",
+      "afterFingerprint": "a9c2b028b57489d898238b826d5118ff8d2503e03b4a0069ac90e7e5db5f3d78"
+    },
+    {
+      "id": "ealing-bloom",
+      "checkedOn": "2026-12-24",
+      "fields": [],
+      "beforeFingerprint": "2059b5ac01903788e9755b1bc1a05e56d09ebc2fdaa9add5468279c627a5907d",
+      "afterFingerprint": "2059b5ac01903788e9755b1bc1a05e56d09ebc2fdaa9add5468279c627a5907d"
+    }
+  ],
+  "skipped": []
+}
