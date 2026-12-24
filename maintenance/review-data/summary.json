@@ -81,6 +81,78 @@
       "firstSeen": "2026-12-23",
       "lastSeen": "2026-12-24",
       "occurrences": 2
+    },
+    {
+      "kind": "change",
+      "resourceId": "barnet-recovery-college",
+      "name": "Barnet Recovery College",
+      "area": "barnet",
+      "field": "access",
+      "currentValue": "You can email wellbeingactivities@mindeb.org.uk yourself or use the Hub’s self-referral form on the Recovery College page. Mind will ask about your goals before you enrol.",
+      "proposedValue": "Email wellbeinglearning@mindeb.org.uk or use the enquiry form on Mind in Enfield and Barnet’s Recovery College page. You can also use the Hub’s self-referral form on this page. Mind will ask about your goals before you enrol.",
+      "reason": "Give the route Mind publishes for course enquiries while keeping the Hub’s self-referral option.",
+      "sourceUrl": "https://www.mindeb.org.uk/services-for-individuals/wellbeing/recovery-college-courses/",
+      "evidence": "Mind’s current Recovery College course page directs attendance enquiries to the Wellbeing Learning mailbox or its enquiry form. The Hub separately confirms self-referral and a goals assessment.",
+      "priority": "normal",
+      "key": "82715d97fa58a1abc284ac75b48eaa2dc3ecc3d6b524d2060909a57f3e8dbb49",
+      "status": "open",
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "occurrences": 1
+    },
+    {
+      "kind": "change",
+      "resourceId": "brent-adult-care",
+      "name": "Brent Adult Social Care",
+      "area": "brent",
+      "field": "access",
+      "currentValue": "Contact Brent Adult Social Care to ask for a care needs assessment. You can also complete the online self-assessment and send it to the team to discuss what might help.",
+      "proposedValue": "Contact Brent Adult Social Care to ask for a care needs assessment. You can also send the online self-assessment to the team. If the form is unavailable, call Adult Social Care.",
+      "reason": "Give people the council’s existing telephone option if they cannot use the online form.",
+      "sourceUrl": "https://www.brent.gov.uk/adult-social-care/how-to-get-adult-care-and-support",
+      "evidence": "The council lists its care needs assessment, online self-assessment and telephone contact as public routes.",
+      "priority": "normal",
+      "key": "70e91aff943b5ecd8a0d8313074d8f290cb50518a1d13b0bcb11d50d81a44b86",
+      "status": "open",
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "occurrences": 1
+    },
+    {
+      "kind": "change",
+      "resourceId": "brent-allkind-befriending",
+      "name": "Allkind — Community Befriending",
+      "area": "brent",
+      "field": "who",
+      "currentValue": "Brent adults aged 18+ with moderate to high mental health needs and social isolation.",
+      "proposedValue": "Adults aged 18 or over who live in Brent, Wandsworth or Westminster, have moderate to high mental health needs, and feel socially isolated or disconnected.",
+      "reason": "Reflect all three areas named in the provider’s eligibility section.",
+      "sourceUrl": "https://allkind.org.uk/adult-services/community-befriending/",
+      "evidence": "Under Who it’s for, Allkind names adults aged 18 or over living in Brent, Wandsworth or Westminster with moderate to high mental health needs who feel socially isolated or disconnected.",
+      "priority": "normal",
+      "key": "ba0192a9f0577eec2c2b33bbf24e733e735bdf81f078eb407fd8b01c89ab29ae",
+      "status": "open",
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "occurrences": 1
+    },
+    {
+      "kind": "change",
+      "resourceId": "brent-ashford-place",
+      "name": "Ashford Place — community support",
+      "area": "brent",
+      "field": "access",
+      "currentValue": "Call Ashford Place or use Ask us for help on its website. For housing or benefits advice, choose option 3. For befriending, ask for extension 219.",
+      "proposedValue": "Call Ashford Place or use Ask us for help on its website. For housing or benefits advice, choose option 3. For befriending, ask for extension 227.",
+      "reason": "Correct the befriending extension using the provider’s public advice page.",
+      "sourceUrl": "https://www.ashfordplace.org.uk/get-help-or-join/general-help-advice",
+      "evidence": "The provider’s Telephone Advice and Contacts section lists befriending at extension 227 and housing at option 3.",
+      "priority": "urgent",
+      "key": "d7a69a9d27d1f0ae7110ae571cd6895bb09536d31a53e3eb7d11a25e6df638b8",
+      "status": "open",
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "occurrences": 1
     }
   ],
   "unableToVerify": [
@@ -3224,7 +3296,7 @@
     },
     {
       "day": "2026-12-24",
-      "regular": 16,
+      "regular": 24,
       "retries": 1
     }
   ]

@@ -11143,12 +11143,12 @@
         "https://www.asdhelpinghands.org.uk/supporting-you/my-autism-passport/",
         "https://play.google.com/store/apps/details?id=uk.org.asdhelpinghands.myautismpassport"
       ],
-      "lastSuccessfulCheck": "2026-11-30",
-      "nextEligibleCheck": "2026-12-21",
-      "dueOn": "2026-12-28",
-      "lastAttempt": "2026-11-30",
+      "lastSuccessfulCheck": "2026-12-24",
+      "nextEligibleCheck": "2027-01-14",
+      "dueOn": "2027-01-21",
+      "lastAttempt": "2026-12-24",
       "lastOutcome": "source_confirmed",
-      "evidence": "The Apps card links to ASD Helping Hands. The provider describes the free app and its passport, communication and preparation tools, and lists iOS as coming soon. The developer’s Google Play listing provides the current Android route. No app privacy or clinical effectiveness claims were independently verified.",
+      "evidence": "ASD Helping Hands confirms the free app and its passport, communication and preparation tools. Google Play lists the named Android app. The provider still labels its Apple release as coming soon; no Apple launch date or privacy claims were verified.",
       "attempts": [
         {
           "day": "2026-11-30",
@@ -11159,20 +11159,32 @@
             "https://play.google.com/store/apps/details?id=uk.org.asdhelpinghands.myautismpassport"
           ],
           "evidence": "The Apps card links to ASD Helping Hands. The provider describes the free app and its passport, communication and preparation tools, and lists iOS as coming soon. The developer’s Google Play listing provides the current Android route. No app privacy or clinical effectiveness claims were independently verified."
+        },
+        {
+          "day": "2026-12-24",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://www.asdhelpinghands.org.uk/supporting-you/my-autism-passport/",
+            "https://play.google.com/store/apps/details?id=uk.org.asdhelpinghands.myautismpassport"
+          ],
+          "evidence": "ASD Helping Hands confirms the free app and its passport, communication and preparation tools. Google Play lists the named Android app. The provider still labels its Apple release as coming soon; no Apple launch date or privacy claims were verified.",
+          "kind": "routine_review"
         }
-      ]
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0
     }
   },
   "summary": {
     "asOf": "2026-12-24",
     "total": 293,
     "sourceChecksOverdue": 12,
-    "eligibleRemaining": 1,
+    "eligibleRemaining": 0,
     "firstDueOn": "2026-12-22",
     "remainingDueByFirstDeadline": 12,
     "remainingCapacityByFirstDeadline": 0,
     "minimumShortfallByFirstDeadline": 12,
     "capacitySufficient": false,
-    "note": "The supplementary review on 18 December is separate from routine attempts. This batch confirmed NeuroRocket and the Turn2us PIP Helper with the recorded limits. The private assessment item retains its previous confirmed date; only its NHS guide was verified. The public board comparison for 24 December was already recorded."
+    "note": "The supplementary review on 18 December is separate from routine attempts. My Autism Passport was the only other eligible item in this 24 December batch. The provider and Google Play confirmed the Android listing, and the provider still describes Apple as coming soon. The daily public board comparison was already recorded. Overdue items waiting for scheduled retries remain visible."
   }
 }
