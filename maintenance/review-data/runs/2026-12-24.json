@@ -1300,6 +1300,266 @@
       ],
       "kind": "regular",
       "fingerprint": "0abbe78b4e0f41c28fe2cd038103454e714c582eb9dab473c21963d06d077d2c"
+    },
+    {
+      "id": "brent-healthy-walks",
+      "status": "no_change_found",
+      "summary": "Brent Council confirms free weekly group walks in local parks, no advance booking, a gentle to moderate pace and an hour or 30-minute option. The page lists locations and says there are no walks on bank holidays. No specific upcoming session or individual adjustments were confirmed.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.brent.gov.uk/parks-leisure-and-healthy-living/sports-clubs-and-activities/sport-activity-finder/healthy-walks-in-brent",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "The council’s group-walk page lists the offer, attendance route, duration and pace, and the bank-holiday exception."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "21f6019a98665e7974a2ca28823776b415687b2fbc640975f4ff5ab57f51391d"
+    },
+    {
+      "id": "brent-hubs",
+      "status": "no_change_found",
+      "summary": "Brent Council confirms free help with housing, money, food, work and digital skills. Its holiday notice confirms the existing partner pauses over 21 December to 3 January, and its visit page explains opening times, tickets and relevant documents. Individual appointment availability was not confirmed.",
+      "checkedFields": [
+        "name",
+        "description",
+        "access",
+        "check",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.brent.gov.uk/brent-hubs",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "The council describes the free hubs and confirms that Citizens Advice general and debt advice are unavailable 21–27 December and that Citizens Advice general and debt advice, NWLLC and BHCAC are unavailable 28 December–3 January."
+        },
+        {
+          "url": "https://www.brent.gov.uk/brent-hubs/plan-your-visit",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "The council explains tickets where applicable, local opening times and bringing relevant paperwork or reference numbers."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "b573ed63e7cf065db413acd3b0ff6bc81524833e98c7678a58257b72bd930c7e"
+    },
+    {
+      "id": "brent-indian-association",
+      "status": "no_change_found",
+      "summary": "A limited check supports the Wembley association’s advice and education offer: the council lists English classes with Brent Start and the matching centre contact number. The provider’s linked site could not be read directly, but its indexed contact page says to call before visiting and that some services may require membership. Class dates, charges and language support remain unconfirmed.",
+      "checkedFields": [
+        "name",
+        "description",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.brent.gov.uk/neighbourhoods-and-communities/community-directory/brent-indian-association",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "The council page, updated November 2025, lists advice, advocacy and English classes and the same centre number."
+        },
+        {
+          "url": "https://www.biauk.com/",
+          "ownerType": "provider",
+          "retrieval": "failed",
+          "note": "The council’s linked provider home page did not return readable content."
+        },
+        {
+          "url": "https://biauk.com/contact/",
+          "ownerType": "provider",
+          "retrieval": "official_indexed",
+          "note": "Indexed official contact text confirms the public centre number, calling before visiting, and possible membership for some services; the current live provider page was not read."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "0d4057f262fd3e614cb4e3f574357a99697e0a398f58acf162038e9cbc3e2276"
+    },
+    {
+      "id": "brent-indian-community-centre",
+      "status": "changes_found",
+      "summary": "The council and centre confirm activities and trips at SWAGAT Hall and smartphone and tablet support for older people. The centre’s Classes page lists the named senior tech sessions as free and displays the existing centre number. Membership, places and other activity charges remain unconfirmed.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.brent.gov.uk/neighbourhoods-and-communities/community-directory/brent-indian-community-centre",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "The council describes the centre’s focus on diverse Brent communities and older people, events, trips and device training, and provides the venue and centre number."
+        },
+        {
+          "url": "https://bi-cc.org.uk/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The provider describes its activities, trips and a structured smartphone and tablet programme for seniors."
+        },
+        {
+          "url": "https://bi-cc.org.uk/classes/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The provider labels Tech Made Easy for Seniors as free and lists the matching centre number and hall."
+        }
+      ],
+      "findings": [
+        {
+          "field": "check",
+          "currentValue": "Ask about membership, costs, places and the support available for your visit.",
+          "proposedValue": "The centre lists Tech Made Easy for Seniors as free. Ask about membership, costs for other activities, places and the support available for your visit.",
+          "reason": "The provider now supplies a specific price for the named senior tech programme.",
+          "sourceUrl": "https://bi-cc.org.uk/classes/",
+          "evidence": "The Classes page marks Tech Made Easy for Seniors as free. This does not confirm that other sessions are free or that places are available."
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "a684ee6e6b2e5c4534fc47c959bc2bec49b07c47bdd0c27d3b8ec778b6ea6b68"
+    },
+    {
+      "id": "brent-keep-well",
+      "status": "no_change_found",
+      "summary": "Ashford Place confirms Keep Well support after discharge in Brent, the focus on milder mental health difficulties, learning disabilities and dementia, and self-contact or referral by an organisation. The service page gives the same centre number and extension 209. Costs and individual eligibility were not confirmed.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.ashfordplace.org.uk/our-work/supporting-health-wellbeing/keep-well-discharge-support",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Ashford Place describes discharge and community support, priority audiences, self-referral and organisational referral, and the contact number and extension."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "e61f7932abbfb57c5b668e2198a45a1f255693deda49c964fe105623c9a34e36"
+    },
+    {
+      "id": "camden-board-game-club",
+      "status": "no_change_found",
+      "summary": "The organiser still describes its free monthly London games night for adults, with no experience needed and people welcome to attend alone. Its site points to a planned return in 2027 and a mailing list; no booking or specific session date was listed. Venue, age threshold and access details for the next event were not confirmed.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.boardgameclub.net/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The organiser page describes the offer, free cost, adults, solo attendance and the mailing list; the next event section only announces a planned return in 2027."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "7e5229a82240af2f00b8949d56bb622e5ce98588a42514f0441a0850f95ec170"
+    },
+    {
+      "id": "camden-talking-therapies",
+      "status": "changes_found",
+      "summary": "North London NHS Foundation Trust’s current Camden page describes therapy for adults, names conditions it supports and provides a direct self-referral route. The old stored appointment URL did not return readable text. The Camden page mentions a Camden GP; indexed trust-wide guidance also mentions residents without a GP. The full rules for Camden residents without a Camden GP were not independently confirmed.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.camdenandislingtontalkingtherapies.nhs.uk/request-an-appointment/",
+          "ownerType": "nhs",
+          "retrieval": "failed",
+          "note": "The previous appointment link did not return readable content in this check."
+        },
+        {
+          "url": "https://talkingtherapies.northlondonmentalhealth.nhs.uk/camden",
+          "ownerType": "nhs",
+          "retrieval": "page",
+          "note": "The live Camden service page identifies the offer and provides a visible self-referral route and team contact page. It specifically mentions adults registered with a Camden GP."
+        },
+        {
+          "url": "https://talkingtherapies.northlondonmentalhealth.nhs.uk/about-us",
+          "ownerType": "nhs",
+          "retrieval": "official_indexed",
+          "note": "Indexed trust-wide guidance mentions adults registered with a GP in one of four boroughs and residents of those boroughs without a GP. Its scope does not settle every Camden case."
+        }
+      ],
+      "findings": [
+        {
+          "field": "url",
+          "currentValue": "https://www.camdenandislingtontalkingtherapies.nhs.uk/request-an-appointment/",
+          "proposedValue": "https://talkingtherapies.northlondonmentalhealth.nhs.uk/camden",
+          "reason": "Link to the NHS trust’s current Camden page, which presents a current self-referral entry point.",
+          "sourceUrl": "https://talkingtherapies.northlondonmentalhealth.nhs.uk/camden",
+          "evidence": "The current Camden page identifies North London NHS Foundation Trust and displays a Camden self-referral button. No form was completed."
+        },
+        {
+          "field": "who",
+          "currentValue": "Adults aged 18+ who live in Camden or are registered with a Camden GP.",
+          "proposedValue": "Adults aged 18+ who are registered with a Camden GP. If you live in Camden without a Camden GP, ask the Camden team to confirm the route for you.",
+          "reason": "The published wording may be too broad, but it should be reviewed before inferring a restriction from the Camden page.",
+          "sourceUrl": "https://talkingtherapies.northlondonmentalhealth.nhs.uk/about-us",
+          "evidence": "The Camden page names a Camden GP. Indexed trust-wide information explicitly includes borough residents without a GP, but does not settle a Camden resident’s route when they have a GP elsewhere. Keep the current wording pending fuller confirmation."
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "e945fd76e1eacb1d754f8fe6113f6e49a5fd7402ca7bf7f8c2141b77b2701106"
+    },
+    {
+      "id": "ealing-bloom",
+      "status": "no_change_found",
+      "summary": "West London Mind confirms support for adults aged 18+ in participating Ealing hotels, including English practice, group activities and one-to-one wellbeing support. Residents can approach the team in the hotel; the provider separately gives a contact route for professional referrals. Its usual sessions are Monday to Wednesday, noon to 4pm. Participating hotels, specific dates and costs were not confirmed.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.wlmind.org.uk/get-support/bloom-assylum-seeker-support-ealing/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The provider describes the hotel-based offer, 18+ eligibility and participating Ealing hotels, usual session hours, and separate resident and professional contact routes."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "2059b5ac01903788e9755b1bc1a05e56d09ebc2fdaa9add5468279c627a5907d"
     }
   ]
 }

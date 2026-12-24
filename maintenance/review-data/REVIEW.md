@@ -36,6 +36,33 @@ Field: **access**
 - Source: <https://lcc.org.uk/groups/lcc-local-groups/>
 - First found: 2026-12-24; last seen: 2026-12-24.
 
+### Brent Indian Community Centre — brent
+Field: **check**
+- Current: Ask about membership, costs, places and the support available for your visit.
+- Suggested: The centre lists Tech Made Easy for Seniors as free. Ask about membership, costs for other activities, places and the support available for your visit.
+- Why: The provider now supplies a specific price for the named senior tech programme.
+- Evidence summary: The Classes page marks Tech Made Easy for Seniors as free. This does not confirm that other sessions are free or that places are available.
+- Source: <https://bi-cc.org.uk/classes/>
+- First found: 2026-12-24; last seen: 2026-12-24.
+
+### Camden NHS Talking Therapies — camden
+Field: **url**
+- Current: https://www.camdenandislingtontalkingtherapies.nhs.uk/request-an-appointment/
+- Suggested: https://talkingtherapies.northlondonmentalhealth.nhs.uk/camden
+- Why: Link to the NHS trust’s current Camden page, which presents a current self-referral entry point.
+- Evidence summary: The current Camden page identifies North London NHS Foundation Trust and displays a Camden self-referral button. No form was completed.
+- Source: <https://talkingtherapies.northlondonmentalhealth.nhs.uk/camden>
+- First found: 2026-12-24; last seen: 2026-12-24.
+
+### Camden NHS Talking Therapies — camden
+Field: **who**
+- Current: Adults aged 18+ who live in Camden or are registered with a Camden GP.
+- Suggested: Adults aged 18+ who are registered with a Camden GP. If you live in Camden without a Camden GP, ask the Camden team to confirm the route for you.
+- Why: The published wording may be too broad, but it should be reviewed before inferring a restriction from the Camden page.
+- Evidence summary: The Camden page names a Camden GP. Indexed trust-wide information explicitly includes borough residents without a GP, but does not settle a Camden resident’s route when they have a GP elsewhere. Keep the current wording pending fuller confirmation.
+- Source: <https://talkingtherapies.northlondonmentalhealth.nhs.uk/about-us>
+- First found: 2026-12-24; last seen: 2026-12-24.
+
 ### DAWN Charitable Trust — multilingual counselling — harrow
 Field: **phone**
 - Current: 020 8427 6796
@@ -44,15 +71,6 @@ Field: **phone**
 - Evidence summary: The provider’s indexed contact section displays Tel: 020 8437 6796; the live page was not readable through the research tool.
 - Source: <https://www.dawncharitabletrust.org.uk/about-us/>
 - First found: 2026-12-21; last seen: 2026-12-24.
-
-### Hayaan — Somali mental wellbeing support — brent
-Field: **access**
-- Current: Mind in Harrow lists outreach at Chalkhill Community Centre in Wembley Park on Mondays from noon to 2pm. Contact the team before travelling.
-- Suggested: Mind in Harrow lists outreach at Chalkhill Community Centre in Wembley Park on Mondays from 11.30am to 2.30pm. Contact the team before travelling.
-- Why: The provider's current Harrow and Brent service page gives a different time window for the same Monday outreach session.
-- Evidence summary: Mind in Harrow's Harrow and Brent page gives Monday outreach at Chalkhill Community Centre, Wembley, from 11.30am to 2.30pm. It does not confirm a specific next session.
-- Source: <https://www.mindinharrow.org.uk/supporting-mental-health-across-harrow-and-brent/>
-- First found: 2026-12-24; last seen: 2026-12-24.
 
 
 ## Could not verify
