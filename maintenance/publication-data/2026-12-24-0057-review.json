@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "kind": "source_reviews",
+  "sourceDay": "2026-12-24",
+  "applied": [
+    {
+      "id": "acas",
+      "checkedOn": "2026-12-24",
+      "fields": [],
+      "beforeFingerprint": "eff9db17875c874bec423afdc2c66367476745277200507a0a14d15e4c9e0436",
+      "afterFingerprint": "eff9db17875c874bec423afdc2c66367476745277200507a0a14d15e4c9e0436"
+    },
+    {
+      "id": "adhd-uk",
+      "checkedOn": "2026-12-24",
+      "fields": [],
+      "beforeFingerprint": "526f083e22e4e46d6c8c2a51dc598d7c6fb2c0331eb2d1ab5f59bf6e70eab8c6",
+      "afterFingerprint": "526f083e22e4e46d6c8c2a51dc598d7c6fb2c0331eb2d1ab5f59bf6e70eab8c6"
+    },
+    {
+      "id": "barnet-adult-carers",
+      "checkedOn": "2026-12-24",
+      "fields": [],
+      "beforeFingerprint": "59b586d72fbdb4f901dfaa27a1ebadd119cdafbfcadf89ce58b99cbe80259726",
+      "afterFingerprint": "59b586d72fbdb4f901dfaa27a1ebadd119cdafbfcadf89ce58b99cbe80259726"
+    },
+    {
+      "id": "camden-new-horizon",
+      "checkedOn": "2026-12-24",
+      "fields": [],
+      "beforeFingerprint": "3d94aac8edfd5058530183e79a557deba39d063a0576d8f981d01d2750f1ea73",
+      "afterFingerprint": "3d94aac8edfd5058530183e79a557deba39d063a0576d8f981d01d2750f1ea73"
+    }
+  ],
+  "skipped": []
+}

@@ -13123,8 +13123,8 @@
         "housing",
         "skills"
       ],
-      "lastChecked": "2026-12-18",
-      "nextReview": "2027-01-15",
+      "lastChecked": "2026-12-24",
+      "nextReview": "2027-01-21",
       "sourceUrl": "https://www.camden.gov.uk/camden-advice-network",
       "sourceOwner": "Camden Council / Camden Advice Network",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -13132,17 +13132,18 @@
         "young-adults"
       ],
       "sourceCheck": {
-        "date": "2026-12-18",
+        "date": "2026-12-24",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
           "who",
           "access",
+          "check",
           "url",
-          "check"
+          "coverage"
         ],
-        "notes": "New Horizon confirms day centre access for ages 16 to 24 and advice and advocacy for ages 16 and 17. Its online self-referral guidance covers ages 18 to 25. The London Youth Gateway page gives a temporary closure and a reopening date for that form.",
+        "notes": "Camden Council and New Horizon confirm support for young people aged 16 to 24 facing homelessness in London, usual morning drop-in access, and advice for 16- and 17-year-olds. London Youth Gateway still says its referral form is closed until 5 January 2027. The day centre’s holiday hours were not independently confirmed.",
         "evidenceUrls": [
           "https://www.camden.gov.uk/camden-advice-network",
           "https://nhyouthcentre.org.uk/young-person/get-help/",
@@ -26399,14 +26400,14 @@
         "reasonable adjustments",
         "return to work"
       ],
-      "lastChecked": "2026-12-17",
-      "nextReview": "2027-01-14",
+      "lastChecked": "2026-12-24",
+      "nextReview": "2027-01-21",
       "sourceUrl": "https://www.acas.org.uk/contact/get-advice",
       "sourceOwner": "Acas",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-12-17",
+        "date": "2026-12-24",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -26417,7 +26418,7 @@
           "phone",
           "url"
         ],
-        "notes": "Acas confirms its free advice, possible call charges and accessible ways to call. Check the holiday timetable for shorter hours and closures.",
+        "notes": "Acas confirms free confidential employment advice, possible call charges, its published helpline and language, text relay and BSL support. The December 2026 and January 2027 opening hours match the listing.",
         "evidenceUrls": [
           "https://www.acas.org.uk/contact/get-advice"
         ]
@@ -26525,8 +26526,8 @@
         "work",
         "daily living"
       ],
-      "lastChecked": "2026-12-17",
-      "nextReview": "2027-01-14",
+      "lastChecked": "2026-12-24",
+      "nextReview": "2027-01-21",
       "sourceUrl": "https://adhduk.co.uk/",
       "sourceOwner": "ADHD UK",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -26534,7 +26535,7 @@
         "neurodivergent"
       ],
       "sourceCheck": {
-        "date": "2026-12-17",
+        "date": "2026-12-24",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -26544,10 +26545,9 @@
           "check",
           "url"
         ],
-        "notes": "ADHD UK confirms peer support groups, online booking and free tickets with optional donations. Separate marketplace services were not priced in this check.",
+        "notes": "ADHD UK lists information and online peer support and says support group tickets are free with optional donations. Its event site is the booking route; the checkout wording and the costs of separate marketplace services were not independently verified.",
         "evidenceUrls": [
           "https://adhduk.co.uk/",
-          "https://adhduk.co.uk/support/",
           "https://events.adhduk.co.uk/events/"
         ]
       }
@@ -38220,11 +38220,11 @@
         "carers"
       ],
       "sourceUrl": "https://barnetcarers.org/adult-carers/",
-      "lastChecked": "2026-12-17",
-      "nextReview": "2027-01-14",
+      "lastChecked": "2026-12-24",
+      "nextReview": "2027-01-21",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "sourceCheck": {
-        "date": "2026-12-17",
+        "date": "2026-12-24",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -38236,11 +38236,9 @@
           "url",
           "coverage"
         ],
-        "notes": "Barnet Carers confirms individual support, local events, telephone assessments and the appointment requirement for office visits.",
+        "notes": "Barnet Carers confirms support for informal carers across Barnet, the adult team’s listed contact, telephone assessment booking, events and visits by appointment. The published service page does not independently confirm both age cutoffs for the assessment.",
         "evidenceUrls": [
-          "https://barnetcarers.org/adult-carers/",
-          "https://barnetcarers.org/carers-assessments/",
-          "https://www.barnet.gov.uk/adult-social-care/carers/advice-and-support-carers/request-carers-assessment"
+          "https://barnetcarers.org/adult-carers/"
         ]
       }
     },
