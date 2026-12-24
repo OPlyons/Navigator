@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-12-23",
+  "updatedOn": "2026-12-24",
   "entries": {
     "acas": {
       "name": "Acas employment advice",
       "area": "wider-support",
-      "fingerprint": "dcad2dfbe8a21acf13ccc1e7727915d5a2c2c59897f127d6c4d46c85f2738928",
-      "lastAttempt": "2026-12-17",
-      "lastRegularAttempt": "2026-12-17",
-      "lastSourceRead": "2026-12-17",
-      "lastOutcome": "changes_found",
-      "lastSummary": "Acas confirms its free advice, possible call charges and accessible ways to call. Check the holiday timetable for shorter hours and closures.",
+      "fingerprint": "eff9db17875c874bec423afdc2c66367476745277200507a0a14d15e4c9e0436",
+      "lastAttempt": "2026-12-24",
+      "lastRegularAttempt": "2026-12-24",
+      "lastSourceRead": "2026-12-24",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "Acas confirms free confidential employment advice, possible call charges, its published helpline and language, text relay and BSL support. The December 2026 and January 2027 opening hours match the listing.",
       "checkedFields": [
         "name",
         "description",
@@ -27,12 +27,12 @@
     "adhd-uk": {
       "name": "ADHD UK",
       "area": "wider-support",
-      "fingerprint": "210f985582d006e08f43a5d2ce22913acf41daab8d6eda1ed124204811e19816",
-      "lastAttempt": "2026-12-17",
-      "lastRegularAttempt": "2026-12-17",
-      "lastSourceRead": "2026-12-17",
-      "lastOutcome": "changes_found",
-      "lastSummary": "ADHD UK confirms peer support groups, online booking and free tickets with optional donations. Separate marketplace services were not priced in this check.",
+      "fingerprint": "526f083e22e4e46d6c8c2a51dc598d7c6fb2c0331eb2d1ab5f59bf6e70eab8c6",
+      "lastAttempt": "2026-12-24",
+      "lastRegularAttempt": "2026-12-24",
+      "lastSourceRead": "2026-12-24",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "ADHD UK lists information and online peer support and says support group tickets are free with optional donations. Its event site is the booking route; the checkout wording and the costs of separate marketplace services were not independently verified.",
       "checkedFields": [
         "name",
         "description",
@@ -1548,11 +1548,11 @@
       "name": "Mary Ward Legal Centre",
       "area": "camden",
       "fingerprint": "3d4f03c1407df370fadf521e1102fbe257cfc5b96f3bef6b1d5eaaae0764d4cc",
-      "lastAttempt": "2026-12-23",
-      "lastRegularAttempt": "2026-12-23",
-      "lastSourceRead": "2026-12-23",
+      "lastAttempt": "2026-12-24",
+      "lastRegularAttempt": "2026-12-24",
+      "lastSourceRead": "2026-12-24",
       "lastOutcome": "changes_found",
-      "lastSummary": "Mary Ward confirms its services and Camden housing eligibility exception, but its current access pages conflict: the homepage says it is closed until 4 January 2026, the housing page says 4 January 2027, and the debt page still shows ordinary access. A cautious public warning is proposed for human judgement; no reopening date should be guessed.",
+      "lastSummary": "The provider confirms its legal advice areas and housing exception for people who live, work or study in Camden. Its homepage and housing page both report a Christmas closure but give different reopening years, and the debt page describes the routine route. The previously flagged holiday access issue still needs review.",
       "checkedFields": [
         "name",
         "description",
@@ -1612,18 +1612,20 @@
     "camden-new-horizon": {
       "name": "New Horizon Youth Centre",
       "area": "camden",
-      "fingerprint": "36ed80c15c3e05f4262f4583af0523d0b36b5d998d648acd071f5aee28240434",
-      "lastAttempt": "2026-12-18",
-      "lastRegularAttempt": "2026-12-18",
-      "lastSourceRead": "2026-12-18",
+      "fingerprint": "3d94aac8edfd5058530183e79a557deba39d063a0576d8f981d01d2750f1ea73",
+      "lastAttempt": "2026-12-24",
+      "lastRegularAttempt": "2026-12-24",
+      "lastSourceRead": "2026-12-24",
       "lastOutcome": "no_change_found",
-      "lastSummary": "Camden and New Horizon confirm help with housing, health and skills for 16 to 24 year olds. The London day centre has weekday morning drop-ins. Afternoon access is for workshops, activities or appointments. No separate gateway eligibility check was made.",
+      "lastSummary": "Camden Council and New Horizon confirm support for young people aged 16 to 24 facing homelessness in London, usual morning drop-in access, and advice for 16- and 17-year-olds. London Youth Gateway still says its referral form is closed until 5 January 2027. The day centre’s holiday hours were not independently confirmed.",
       "checkedFields": [
         "name",
         "description",
         "who",
         "access",
-        "url"
+        "check",
+        "url",
+        "coverage"
       ],
       "consecutiveFailures": 0,
       "retryCount": 0,
@@ -2201,18 +2203,17 @@
       "name": "Surrey and North East Hampshire mental health crisis line",
       "area": "surrey",
       "fingerprint": "615d2f407f512b1878ed2426d8901ed11febd8d61702e0ada6738a20b518257b",
-      "lastAttempt": "2026-12-23",
-      "lastRegularAttempt": "2026-12-23",
-      "lastSourceRead": "2026-12-23",
+      "lastAttempt": "2026-12-24",
+      "lastRegularAttempt": "2026-12-24",
+      "lastSourceRead": "2026-12-24",
       "lastOutcome": "changes_found",
-      "lastSummary": "Two current Trust pages still conflict on the lower age boundary. The consolidated crisis-support result says the free service is for people aged 6 and over, while the readable helpline page says anyone may call. The 24-hour Surrey and North East Hampshire route, direct-call and NHS 111 options, accessibility routes and no-appointment wording remain present. The eligibility correction remains queued and the public source-check date must not advance.",
+      "lastSummary": "The trust confirms round-the-clock crisis support and the listed geographical area. Its current urgent help page specifies age six and above, while the standalone helpline page says anyone can call. The existing age finding remains for human review; no change to crisis contact details is proposed.",
       "checkedFields": [
         "name",
         "description",
         "who",
         "access",
         "check",
-        "url",
         "coverage"
       ],
       "consecutiveFailures": 0,
@@ -2394,20 +2395,20 @@
     "milton-keynes-saass": {
       "name": "Sexual Assault and Abuse Support Service",
       "area": "milton-keynes",
-      "fingerprint": "44a3249953e9ccf35485d72bf3778b7a0aa60a8fa61517f30de545b4cf441052",
-      "lastAttempt": "2026-12-18",
-      "lastRegularAttempt": "2026-12-18",
-      "lastSourceRead": "2026-12-18",
-      "lastOutcome": "changes_found",
-      "lastSummary": "SAASS says it cannot take new referrals for adult counselling in Milton Keynes. Peer support, services for children and young people and adult counselling in Buckinghamshire remain open for referrals. Check the undated Christmas arrangements directly.",
+      "fingerprint": "a23e16d23876766ff40762f03a0691739df979865e6f2ba743a7c7e36ee75ed3",
+      "lastAttempt": "2026-12-24",
+      "lastRegularAttempt": "2026-12-24",
+      "lastSourceRead": "2026-12-24",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "The council directory confirms the named service. The provider’s indexed referral page still distinguishes Milton Keynes adult counselling from its other referral routes and Buckinghamshire adult counselling. The referral page was not readable directly, and its Christmas notice still does not give a year; no dated closure or referral change is inferred.",
       "checkedFields": [
         "name",
         "description",
-        "who",
         "access",
         "check",
         "phone",
-        "url"
+        "url",
+        "coverage"
       ],
       "consecutiveFailures": 0,
       "retryCount": 0,
@@ -5178,12 +5179,12 @@
     "barnet-adult-carers": {
       "name": "Barnet Carers — Adult Carers Team",
       "area": "barnet",
-      "fingerprint": "b162ded1746f2e0163f1e0d1f0191878d23751017913032247f1756c4353f3ff",
-      "lastAttempt": "2026-12-17",
-      "lastRegularAttempt": "2026-12-17",
-      "lastSourceRead": "2026-12-17",
-      "lastOutcome": "changes_found",
-      "lastSummary": "Barnet Carers confirms individual support, local events, telephone assessments and the appointment requirement for office visits.",
+      "fingerprint": "59b586d72fbdb4f901dfaa27a1ebadd119cdafbfcadf89ce58b99cbe80259726",
+      "lastAttempt": "2026-12-24",
+      "lastRegularAttempt": "2026-12-24",
+      "lastSourceRead": "2026-12-24",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "Barnet Carers confirms support for informal carers across Barnet, the adult team’s listed contact, telephone assessment booking, events and visits by appointment. The published service page does not independently confirm both age cutoffs for the assessment.",
       "checkedFields": [
         "name",
         "description",
@@ -6745,19 +6746,15 @@
       "name": "Linford Wood parkrun",
       "area": "milton-keynes",
       "fingerprint": "c19c26c330b92181d857511853eef319ec1c48323939cf2813f36c7f3b481f15",
-      "lastAttempt": "2026-12-21",
+      "lastAttempt": "2026-12-24",
       "lastRegularAttempt": "2026-12-20",
       "lastSourceRead": null,
       "lastOutcome": "unable_to_verify",
-      "lastSummary": "Current local authoritative pages still describe Linford Wood parkrun as a free weekly 5km event for walking, jogging, running or volunteering, but the provider page remained unreadable and primary eligibility and cancellation information could not be confirmed.",
-      "checkedFields": [
-        "name",
-        "description",
-        "access"
-      ],
-      "consecutiveFailures": 2,
-      "retryCount": 1,
-      "nextRetry": "2026-12-24"
+      "lastSummary": "The named event’s official parkrun page could not be read. Search results from general parkrun directories were not enough to confirm current official event details, especially route notices or cancellations. The prior successful date was preserved.",
+      "checkedFields": [],
+      "consecutiveFailures": 3,
+      "retryCount": 2,
+      "nextRetry": "2026-12-31"
     },
     "milton-keynes-mind-carers": {
       "name": "Mind BLMK: MK carers support",
@@ -7632,19 +7629,17 @@
       "name": "DAWN Charitable Trust — multilingual counselling",
       "area": "harrow",
       "fingerprint": "7b1fbfa87043c7d41b2f37f2cbd941c3a4ad054925e56392dc205dadb5270f6a",
-      "lastAttempt": "2026-12-23",
-      "lastRegularAttempt": "2026-12-23",
-      "lastSourceRead": "2026-12-23",
+      "lastAttempt": "2026-12-24",
+      "lastRegularAttempt": "2026-12-24",
+      "lastSourceRead": "2026-12-24",
       "lastOutcome": "changes_found",
-      "lastSummary": "Official indexed DAWN content continues to confirm multilingual, culturally appropriate counselling, women-only and gender-neutral spaces, family and relationship work, and young-adult provision. Harrow Council confirms Harrow eligibility, ages 13 and over and a sliding fee scale. DAWN’s indexed About page gives a different digit in the telephone number from the council page and current public listing. The provider pages remain unreadable, so the contact correction stays queued and the public source-check date must not advance.",
+      "lastSummary": "Indexed provider and council content supports the named multilingual counselling and sliding scale of fees. The provider contact pages were not readable directly; indexed provider pages disagree, and Harrow Council lists the existing number. The previous phone finding remains for human review.",
       "checkedFields": [
         "name",
         "description",
         "who",
-        "access",
         "check",
-        "phone",
-        "url"
+        "phone"
       ],
       "consecutiveFailures": 0,
       "retryCount": 0,
@@ -9060,6 +9055,21 @@
         "harrow-discovered-5b9ab492f902",
         "harrow-parkrun",
         "surrey-liaise-womens-centre"
+      ]
+    },
+    "2026-12-24": {
+      "regular": [
+        "surrey-crisis-line",
+        "camden-mary-ward",
+        "harrow-dawn-counselling",
+        "acas",
+        "adhd-uk",
+        "barnet-adult-carers",
+        "milton-keynes-saass",
+        "camden-new-horizon"
+      ],
+      "retry": [
+        "milton-keynes-linford-wood-parkrun"
       ]
     }
   },
@@ -14566,14 +14576,14 @@
       "resourceId": "milton-keynes-linford-wood-parkrun",
       "name": "Linford Wood parkrun",
       "area": "milton-keynes",
-      "reason": "The provider page was blocked. Authoritative network pages support the core offer but do not provide readable primary evidence for the listing’s eligibility wording or current route-condition and cancellation advice.",
+      "reason": "The official event page was unreadable; current operator guidance on the event and possible cancellations could not be verified.",
       "sourceUrl": "https://www.parkrun.org.uk/linfordwood/",
       "priority": "normal",
       "key": "cc8353e57b337aa42df53a728edf0be27df76c84bc6666f460080372dab247ae",
       "status": "open",
       "firstSeen": "2026-12-20",
-      "lastSeen": "2026-12-21",
-      "occurrences": 2
+      "lastSeen": "2026-12-24",
+      "occurrences": 3
     },
     {
       "kind": "change",
@@ -14685,8 +14695,8 @@
       "key": "44a09fc099ef30b186946d4e1d6ad050216566d94eb48ba4bbb5dae520612a93",
       "status": "open",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-23",
-      "occurrences": 3
+      "lastSeen": "2026-12-24",
+      "occurrences": 4
     },
     {
       "kind": "change",
@@ -15102,8 +15112,8 @@
       "key": "7d1854b00ccce068a2839502a85f04f90044954923f619e176dd8edb5d6e3832",
       "status": "open",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-23",
-      "occurrences": 3
+      "lastSeen": "2026-12-24",
+      "occurrences": 4
     },
     {
       "kind": "change",
@@ -15215,8 +15225,8 @@
       "key": "b0359b982524334f599ccffbc694c8a0949849060d6e437185ab98a585adf61b",
       "status": "open",
       "firstSeen": "2026-12-23",
-      "lastSeen": "2026-12-23",
-      "occurrences": 1
+      "lastSeen": "2026-12-24",
+      "occurrences": 2
     },
     {
       "kind": "change",
@@ -15230,10 +15240,11 @@
       "sourceUrl": "https://www.gov.uk/universal-credit/how-to-claim",
       "evidence": "The DWP claim page gives this number under Universal Credit helpline and says people who cannot apply online can claim using the helpline.",
       "key": "9399771dfcb79bad3fe06c2b587e55c97ab5d29b22f8f5b5ae891f6871b13324",
-      "status": "open",
+      "status": "applied",
       "firstSeen": "2026-12-23",
       "lastSeen": "2026-12-23",
-      "occurrences": 1
+      "occurrences": 1,
+      "closedOn": "2026-12-24"
     }
   ]
 }

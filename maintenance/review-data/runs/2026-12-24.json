@@ -1,0 +1,312 @@
+{
+  "schemaVersion": 1,
+  "day": "2026-12-24",
+  "catalogueCount": 1075,
+  "results": [
+    {
+      "id": "surrey-crisis-line",
+      "status": "changes_found",
+      "summary": "The trust confirms round-the-clock crisis support and the listed geographical area. Its current urgent help page specifies age six and above, while the standalone helpline page says anyone can call. The existing age finding remains for human review; no change to crisis contact details is proposed.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://www.sabp.nhs.uk/our-services/mental-health/mental-health-crisis-support",
+          "ownerType": "nhs",
+          "retrieval": "page",
+          "note": "Current trust page gives the scope, eligibility, hours and accessible contact options."
+        },
+        {
+          "url": "https://www.sabp.nhs.uk/crisis-helpline",
+          "ownerType": "nhs",
+          "retrieval": "page",
+          "note": "Standalone trust page uses broader wording about who can call."
+        },
+        {
+          "url": "https://www.sabp.nhs.uk/our-services/mental-health/safe-havens",
+          "ownerType": "nhs",
+          "retrieval": "page",
+          "note": "The trust presents Safe Havens as a separate route for adults."
+        }
+      ],
+      "findings": [
+        {
+          "field": "who",
+          "currentValue": "People of all ages in Surrey or North East Hampshire who need urgent mental health support.",
+          "proposedValue": "People aged 6 and over in Surrey or North East Hampshire who need urgent mental health support.",
+          "reason": "The current consolidated Trust crisis-support content gives a lower age boundary of 6+, while the older readable helpline page says anyone may call. This consequential eligibility change needs human resolution before publication.",
+          "sourceUrl": "https://www.sabp.nhs.uk/our-services/mental-health/mental-health-crisis-support",
+          "evidence": "The current Trust page states that the service is open to people of all ages from 6 years onward in Surrey and North East Hampshire.",
+          "priority": "urgent"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "615d2f407f512b1878ed2426d8901ed11febd8d61702e0ada6738a20b518257b"
+    },
+    {
+      "id": "camden-mary-ward",
+      "status": "changes_found",
+      "summary": "The provider confirms its legal advice areas and housing exception for people who live, work or study in Camden. Its homepage and housing page both report a Christmas closure but give different reopening years, and the debt page describes the routine route. The previously flagged holiday access issue still needs review.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.marywardlegal.org.uk/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The main page describes the legal centre and gives a reopening year that conflicts with the housing page."
+        },
+        {
+          "url": "https://www.marywardlegal.org.uk/legal-advice/housing-advice/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The housing page gives the Camden Legal Help exception, normal contact details and a reopening date in 2027."
+        },
+        {
+          "url": "https://www.marywardlegal.org.uk/legal-advice/debt-advice/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The debt page still describes the usual access route."
+        }
+      ],
+      "findings": [
+        {
+          "field": "check",
+          "currentValue": "Housing capacity is limited. If you get no reply within five days, seek another adviser. The pro bono clinic offers one-off advice by phone, by appointment only. Check the centre’s website for availability.",
+          "proposedValue": "Christmas access information is inconsistent: the homepage says the centre is closed and shows 4 January 2026, the housing page says 4 January 2027, and the debt page still lists its ordinary route. Check the provider before relying on an access route. Housing capacity is limited; if you get no reply within five days, seek another adviser.",
+          "reason": "Current readable provider pages conflict about Christmas access. Publishing the inconsistency would warn users without guessing the reopening date.",
+          "sourceUrl": "https://www.marywardlegal.org.uk/legal-advice/housing-advice/",
+          "evidence": "The housing page states that the centre is closed for Christmas and will reopen on 4 January 2027; the homepage displays 4 January 2026 and the debt page continues to show ordinary access.",
+          "priority": "urgent"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "3d4f03c1407df370fadf521e1102fbe257cfc5b96f3bef6b1d5eaaae0764d4cc"
+    },
+    {
+      "id": "harrow-dawn-counselling",
+      "status": "changes_found",
+      "summary": "Indexed provider and council content supports the named multilingual counselling and sliding scale of fees. The provider contact pages were not readable directly; indexed provider pages disagree, and Harrow Council lists the existing number. The previous phone finding remains for human review.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "check",
+        "phone"
+      ],
+      "sources": [
+        {
+          "url": "https://www.dawncharitabletrust.org.uk/counselling-services/",
+          "ownerType": "provider",
+          "retrieval": "official_indexed",
+          "note": "Indexed service page describes language support and different appointments; the live page did not load."
+        },
+        {
+          "url": "https://www.dawncharitabletrust.org.uk/about-us/",
+          "ownerType": "provider",
+          "retrieval": "official_indexed",
+          "note": "Indexed provider About page differs from its indexed homepage and the council on the phone number; the live page did not load."
+        },
+        {
+          "url": "https://www.harrow.gov.uk/bereavement",
+          "ownerType": "council",
+          "retrieval": "official_indexed",
+          "note": "Indexed council page describes DAWN counselling, sliding fees, and the number currently used in Navigator."
+        }
+      ],
+      "findings": [
+        {
+          "field": "phone",
+          "currentValue": "020 8427 6796",
+          "proposedValue": "020 8437 6796",
+          "reason": "The current provider About page and Harrow Council page conflict on one digit. Because the provider page was only available as indexed content and the council still supports the existing value, a person must resolve the contact before publication.",
+          "sourceUrl": "https://www.dawncharitabletrust.org.uk/about-us/",
+          "evidence": "The provider’s indexed contact section displays Tel: 020 8437 6796; the live page was not readable through the research tool.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "7b1fbfa87043c7d41b2f37f2cbd941c3a4ad054925e56392dc205dadb5270f6a"
+    },
+    {
+      "id": "acas",
+      "status": "no_change_found",
+      "summary": "Acas confirms free confidential employment advice, possible call charges, its published helpline and language, text relay and BSL support. The December 2026 and January 2027 opening hours match the listing.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.acas.org.uk/contact/get-advice",
+          "ownerType": "official_network",
+          "retrieval": "page",
+          "note": "Read the Acas contact and dated holiday schedule, including accessibility routes."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "eff9db17875c874bec423afdc2c66367476745277200507a0a14d15e4c9e0436"
+    },
+    {
+      "id": "adhd-uk",
+      "status": "no_change_found",
+      "summary": "ADHD UK lists information and online peer support and says support group tickets are free with optional donations. Its event site is the booking route; the checkout wording and the costs of separate marketplace services were not independently verified.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://adhduk.co.uk/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The charity describes support, who it is for and free support group tickets with optional donations."
+        },
+        {
+          "url": "https://events.adhduk.co.uk/events/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The linked provider event site is the route to browse events."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "526f083e22e4e46d6c8c2a51dc598d7c6fb2c0331eb2d1ab5f59bf6e70eab8c6"
+    },
+    {
+      "id": "barnet-adult-carers",
+      "status": "no_change_found",
+      "summary": "Barnet Carers confirms support for informal carers across Barnet, the adult team’s listed contact, telephone assessment booking, events and visits by appointment. The published service page does not independently confirm both age cutoffs for the assessment.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://barnetcarers.org/adult-carers/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The Adult Carers Team page lists coordinators, contact, telephone assessment booking and appointment-only office access."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "59b586d72fbdb4f901dfaa27a1ebadd119cdafbfcadf89ce58b99cbe80259726"
+    },
+    {
+      "id": "milton-keynes-saass",
+      "status": "no_change_found",
+      "summary": "The council directory confirms the named service. The provider’s indexed referral page still distinguishes Milton Keynes adult counselling from its other referral routes and Buckinghamshire adult counselling. The referral page was not readable directly, and its Christmas notice still does not give a year; no dated closure or referral change is inferred.",
+      "checkedFields": [
+        "name",
+        "description",
+        "access",
+        "check",
+        "phone",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://www.milton-keynes.gov.uk/adult-social-care/adult-social-care-directory/sexual-assault-and-abuse-support-service",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "Readable council directory confirms the named service and its local remit."
+        },
+        {
+          "url": "https://saassbmk.org.uk/make-a-referral/",
+          "ownerType": "provider",
+          "retrieval": "official_indexed",
+          "note": "Indexed text confirms the existing difference between adult counselling routes; the live referral page was unreadable and the holiday dates were undated by year."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "a23e16d23876766ff40762f03a0691739df979865e6f2ba743a7c7e36ee75ed3"
+    },
+    {
+      "id": "camden-new-horizon",
+      "status": "no_change_found",
+      "summary": "Camden Council and New Horizon confirm support for young people aged 16 to 24 facing homelessness in London, usual morning drop-in access, and advice for 16- and 17-year-olds. London Youth Gateway still says its referral form is closed until 5 January 2027. The day centre’s holiday hours were not independently confirmed.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://www.camden.gov.uk/camden-advice-network",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "Council directory lists New Horizon and its support for ages 16 to 24."
+        },
+        {
+          "url": "https://nhyouthcentre.org.uk/young-person/get-help/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable provider page describes usual day centre access and different routes by age."
+        },
+        {
+          "url": "https://www.londonyouthgateway.org.uk/get-help/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The Gateway publishes the dated referral-form pause and other ways to get help."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "3d94aac8edfd5058530183e79a557deba39d063a0576d8f981d01d2750f1ea73"
+    },
+    {
+      "id": "milton-keynes-linford-wood-parkrun",
+      "status": "unable_to_verify",
+      "summary": "The named event’s official parkrun page could not be read. Search results from general parkrun directories were not enough to confirm current official event details, especially route notices or cancellations. The prior successful date was preserved.",
+      "checkedFields": [],
+      "sources": [
+        {
+          "url": "https://www.parkrun.org.uk/linfordwood/",
+          "ownerType": "provider",
+          "retrieval": "failed",
+          "note": "The official event page could not be opened."
+        }
+      ],
+      "findings": [],
+      "failureReason": "The official event page was unreadable; current operator guidance on the event and possible cancellations could not be verified.",
+      "kind": "retry",
+      "fingerprint": "c19c26c330b92181d857511853eef319ec1c48323939cf2813f36c7f3b481f15"
+    }
+  ]
+}

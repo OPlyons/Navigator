@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-12-23",
+  "updatedOn": "2026-12-24",
   "sourceSnapshot": {
     "url": "https://trello.com/b/qVjC7adv",
     "publisher": "Centre for ADHD & Autism Support (CAAS)",
@@ -10,7 +10,7 @@
     "publishedOutboundLinksReviewed": 375
   },
   "board": {
-    "lastComparedOn": "2026-12-23",
+    "lastComparedOn": "2026-12-24",
     "status": "active_cards_compared",
     "activePublishedCardIds": [
       "0IRkC4Om",
@@ -342,7 +342,7 @@
       }
     ],
     "archivedCards": [],
-    "evidence": "On 23 December, the public board still had 337 active cards on 30 open lists, matching 310 active published IDs and 27 known navigation cards. The board activity timestamp remains 14 December and no new resource cards appeared. Card 8XkMEmWG remains absent; the collection continues to label the study as absent from the public board and recruitment as unconfirmed.",
+    "evidence": "On 24 December, 337 active cards across 30 open lists matched 310 published resource IDs and 27 navigation cards. No new cards or newly absent published cards were found. The previously absent card remains absent; no closure or recruitment change is inferred.",
     "boardLastActivity": "2026-12-14T10:19:30.395Z",
     "activeCardCount": 337,
     "ignoredNavigationCardIds": [
@@ -548,6 +548,17 @@
       },
       {
         "day": "2026-12-23",
+        "activeCards": 337,
+        "publishedCards": 311,
+        "unseenCards": 27,
+        "ignoredNavigationCards": 27,
+        "newResourceCards": [],
+        "missingPublishedCards": [
+          "8XkMEmWG"
+        ]
+      },
+      {
+        "day": "2026-12-24",
         "activeCards": 337,
         "publishedCards": 311,
         "unseenCards": 27,
@@ -7429,13 +7440,15 @@
           "topic": "research"
         }
       ],
-      "sourceUrls": [],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-24",
-      "dueOn": "2026-12-22",
-      "lastAttempt": "2026-12-23",
-      "lastOutcome": "unable_to_verify",
-      "evidence": "The public source card could not be read through the research tool, and the published historical survey item has no current direct destination. Its 18 December published snapshot already says the original survey link no longer opens. No current recruitment or status could be independently confirmed, so the historical wording and previous successful date are preserved.",
+      "sourceUrls": [
+        "https://trello.com/c/XrdD76F5"
+      ],
+      "lastSuccessfulCheck": "2026-12-24",
+      "nextEligibleCheck": "2027-01-14",
+      "dueOn": "2027-01-21",
+      "lastAttempt": "2026-12-24",
+      "lastOutcome": "source_confirmed",
+      "evidence": "The public source card remains active; its last recorded activity was 11 February 2021. The original public survey start link returned HTTP 404. This confirms the published historical/link-only status, not current recruitment or a formal closing date.",
       "attempts": [
         {
           "day": "2026-12-23",
@@ -7446,10 +7459,18 @@
           "evidence": "The public source card could not be read through the research tool, and the published historical survey item has no current direct destination. Its 18 December published snapshot already says the original survey link no longer opens. No current recruitment or status could be independently confirmed, so the historical wording and previous successful date are preserved.",
           "nextRetry": "2026-12-24",
           "kind": "routine_review"
+        },
+        {
+          "day": "2026-12-24",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://trello.com/c/XrdD76F5"
+          ],
+          "evidence": "The public source card remains active; its last recorded activity was 11 February 2021. The original public survey start link returned HTTP 404. This confirms the published historical/link-only status, not current recruitment or a formal closing date.",
+          "kind": "retry"
         }
       ],
-      "nextRetry": "2026-12-24",
-      "consecutiveFailures": 1,
+      "consecutiveFailures": 0,
       "retryCount": 0
     },
     "YJ6PUJPy": {
@@ -10913,13 +10934,25 @@
       "sourceUrls": [
         "https://hbr.org/2017/05/neurodiversity-as-a-competitive-advantage"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-24",
+      "nextEligibleCheck": "2027-01-14",
+      "dueOn": "2027-01-21",
+      "lastAttempt": "2026-12-24",
+      "lastOutcome": "source_confirmed",
+      "evidence": "The publisher landing page confirms the article, visible summary and May–June 2017 issue. This is a historical article link; the full article was not verified.",
+      "attempts": [
+        {
+          "day": "2026-12-24",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://hbr.org/2017/05/neurodiversity-as-a-competitive-advantage"
+          ],
+          "evidence": "The publisher landing page confirms the article, visible summary and May–June 2017 issue. This is a historical article link; the full article was not verified.",
+          "kind": "routine_review"
+        }
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0
     },
     "xxVxrCQC": {
       "title": "Autistic Not Weird",
@@ -11020,11 +11053,11 @@
       ],
       "sourceUrls": [],
       "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-24",
+      "nextEligibleCheck": "2026-12-27",
       "dueOn": "2026-12-22",
-      "lastAttempt": "2026-12-23",
+      "lastAttempt": "2026-12-24",
       "lastOutcome": "unable_to_verify",
-      "evidence": "The public source card could not be read through the research tool, and the published Facebook item has no displayed direct destination. The 18 December published snapshot already labels the provider details as unconfirmed and warns that Facebook may require sign-in. No current page details could be verified, so the restricted-item wording and previous successful date are preserved.",
+      "evidence": "The public source card remains active with last recorded activity on 16 June 2020. Its original Facebook destination could not be verified from public results without sign-in or access restrictions. No current offer is established; retain the last confirmed date and the existing restriction.",
       "attempts": [
         {
           "day": "2026-12-23",
@@ -11035,11 +11068,21 @@
           "evidence": "The public source card could not be read through the research tool, and the published Facebook item has no displayed direct destination. The 18 December published snapshot already labels the provider details as unconfirmed and warns that Facebook may require sign-in. No current page details could be verified, so the restricted-item wording and previous successful date are preserved.",
           "nextRetry": "2026-12-24",
           "kind": "routine_review"
+        },
+        {
+          "day": "2026-12-24",
+          "outcome": "unable_to_verify",
+          "sourceUrls": [
+            "https://trello.com/c/ynV2ApqQ"
+          ],
+          "evidence": "The public source card remains active with last recorded activity on 16 June 2020. Its original Facebook destination could not be verified from public results without sign-in or access restrictions. No current offer is established; retain the last confirmed date and the existing restriction.",
+          "kind": "retry",
+          "nextRetry": "2026-12-27"
         }
       ],
-      "nextRetry": "2026-12-24",
-      "consecutiveFailures": 1,
-      "retryCount": 0
+      "nextRetry": "2026-12-27",
+      "consecutiveFailures": 2,
+      "retryCount": 1
     },
     "dQ3KCyvv": {
       "title": "My Autism Passport — ASD Helping Hands",
@@ -11077,15 +11120,15 @@
     }
   },
   "summary": {
-    "asOf": "2026-12-23",
+    "asOf": "2026-12-24",
     "total": 293,
-    "sourceChecksOverdue": 16,
-    "eligibleRemaining": 5,
+    "sourceChecksOverdue": 14,
+    "eligibleRemaining": 4,
     "firstDueOn": "2026-12-22",
-    "remainingDueByFirstDeadline": 16,
+    "remainingDueByFirstDeadline": 14,
     "remainingCapacityByFirstDeadline": 0,
-    "minimumShortfallByFirstDeadline": 16,
+    "minimumShortfallByFirstDeadline": 14,
     "capacitySufficient": false,
-    "note": "The supplementary review on 18 December is separate from routine checks since 15 December. The advocacy links and Hounslow Talking Therapies were confirmed on 23 December. Happily remains unconfirmed; its last successful date was preserved. Overdue checks are shown separately from those eligible now."
+    "note": "The supplementary review on 18 December is separate from routine attempts. The 24 December checks confirmed the historical survey’s unavailable link and the Harvard Business Review article’s dated public record. The Facebook destination remains unverified; its last confirmed date was retained. The daily board comparison found no new or newly missing published resources."
   }
 }
