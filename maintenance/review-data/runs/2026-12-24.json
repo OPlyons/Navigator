@@ -307,6 +307,242 @@
       "failureReason": "The official event page was unreadable; current operator guidance on the event and possible cancellations could not be verified.",
       "kind": "retry",
       "fingerprint": "c19c26c330b92181d857511853eef319ec1c48323939cf2813f36c7f3b481f15"
+    },
+    {
+      "id": "milton-keynes-unity",
+      "status": "no_change_found",
+      "summary": "UnityMK confirms homelessness prevention and support at Unity Park Station, usual welfare drop-in hours and the weekday breakfast and washing facilities for people sleeping rough or experiencing homelessness. Its restricted bank-holiday hours omit a year; the existing advice to check before travelling remains appropriate.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.unitymk.org/need-help",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The provider describes who the services are for, usual breakfast access, welfare support and seasonal shelters."
+        },
+        {
+          "url": "https://www.unitymk.org/ups-welfare-centre",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The welfare centre page confirms the address, usual hours and a bank-holiday notice that does not identify the year."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "b085ead5932b166ec6d7265d7545f123df5c2c257cfbd79ee12280ebee909767"
+    },
+    {
+      "id": "wider-centrepoint-helpline",
+      "status": "no_change_found",
+      "summary": "Centrepoint confirms its advice offer for ages 16 to 25 in England and for family and friends, phone and online routes, translation and normal hours. The helpline and WhatsApp sections both give the holiday dates already shown in Navigator without a year. The accommodation referral rules were not independently rechecked.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://centrepoint.org.uk/do-you-need-help/i-need-help-now/speak-someone",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The provider identifies the advice line, audience, geographic coverage, phone, contact routes and published holiday opening information."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "c6134452100aea03b4435e5bced8751bf336f5317b3d310a53394ac1004be08f"
+    },
+    {
+      "id": "ealing-foodbank",
+      "status": "no_change_found",
+      "summary": "The foodbank confirms Ealing residency and need, the published contact, voucher routes and the separate dated festive timetable. Its main text and Locations introduction describe a first-visit exception, while Locations also gives blanket voucher wording. Keep the existing caveat to check directly before travelling.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://ealing.foodbank.org.uk/get-help/extra-help-and-foodbank-vouchers/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The primary page describes voucher sources, first-visit wording and local eligibility."
+        },
+        {
+          "url": "https://ealing.foodbank.org.uk/locations/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The locations page lists the contact and contains both general voucher wording and the first-visit exception."
+        },
+        {
+          "url": "https://ealing.foodbank.org.uk/2026/12/09/holiday-opening-hours-2026/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The provider’s dated 2026 table confirms the current notice and named sites."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "2f3fb2058f768750c62b1849e10477d9cc06a152ab22bb064761d78b68e28be9"
+    },
+    {
+      "id": "ealing-advice-service",
+      "status": "no_change_found",
+      "summary": "West London Mind confirms free social welfare advice, its over-18 wording, the Ealing mental health route and the listed phone option. Indexed Ealing Mencap guidance corroborates overall hours and the Christmas and New Year break; the provider page was not directly readable. No change to the age wording or dates.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.wlmind.org.uk/get-support/ealing-advice-service/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Readable service page distinguishes the mental-health advice route and directs people to the consortium."
+        },
+        {
+          "url": "https://www.ealingmencap.org.uk/help-services/advice-and-support/advice-service/",
+          "ownerType": "provider",
+          "retrieval": "official_indexed",
+          "note": "Indexed consortium lead information supports the general holiday practice and usual hours; the direct page was not readable."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "3d7d528773fe392a307e571720a2803cb1d241052fe8ea8e24e00ccd5943d9d8"
+    },
+    {
+      "id": "hillingdon-citizens-advice",
+      "status": "no_change_found",
+      "summary": "Local and national Citizens Advice pages confirm the freephone route, Hillingdon residency and advice scope. The national page says the Uxbridge office is closed to the public with drop-ins suspended. Telephone days still differ; the local page says weekdays and the national page lists Wednesday and Thursday. Keep the existing caution.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.hillingdoncab.org.uk/contact/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The local page gives the assessor line and weekday hours."
+        },
+        {
+          "url": "https://www.citizensadvice.org.uk/about-us/contact-us/local-citizens-advice/0014K000009EMMuQAO/",
+          "ownerType": "official_network",
+          "retrieval": "page",
+          "note": "The national listing gives the same phone number, residency, no drop-in access and different phone days."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "d2e09ae2d38c2e45ba87dad1b5aef4694a21600d103488a350923005f499e879"
+    },
+    {
+      "id": "westminster-citizens-advice",
+      "status": "no_change_found",
+      "summary": "The provider confirms free confidential advice, phone option 4, online enquiries and information hubs with first-come assessment. Its homepage confirms the existing holiday closure and reopening times. The core Westminster remit is clear; exceptions for people placed out of borough were not independently rechecked.",
+      "checkedFields": [
+        "name",
+        "description",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.westminstercab.org.uk/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Provider homepage publishes the phone option, hours, advice topics and hub arrangements."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "3c8d395176242a7aed87b685587bbe0db341e9c9cd8f5fd14653d50cc5759b73"
+    },
+    {
+      "id": "barnet-discovered-591ab712c7e1",
+      "status": "no_change_found",
+      "summary": "Volunteering Barnet confirms free registration using an email address, postcode search, support with access concerns and a drop-in calendar. Its contact page confirms the published number and normal weekday hours. Individual vacancies or requirements were not checked.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://volunteeringbarnet.org.uk/find-a-role/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The provider explains the registration process, postcode search, accessibility help and drop-in route."
+        },
+        {
+          "url": "https://volunteeringbarnet.org.uk/contact-us/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The provider confirms the phone and normal weekday hours."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "8a7349bac7ac9b2b64ba11412f5a3c4411345f36d48eb115a9d380d123403740"
+    },
+    {
+      "id": "barnet-discovered-83d776b02ee9",
+      "status": "no_change_found",
+      "summary": "The programme page confirms a Monday wellbeing club, mainly in Cantonese and open to all, with tai chi, dance, singing and celebrations. The wider offer serves Chinese and South-East Asian communities. The page provides a contact route, Hendon base and telephone number; prices and individual dates were not confirmed.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "phone",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://www.meridianwellbeing.com/chinese-wellbeing-services",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Primary programme page lists the club, language and access, activities, contact route and Hendon location."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "fa63a34abc7747006e75c05e18a45b675a63f98f81049b8dc69050e4766d0ac5"
     }
   ]
 }

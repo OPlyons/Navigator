@@ -6793,11 +6793,11 @@
         "https://www.nhs.uk/conditions/autism/assessments/"
       ],
       "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-23",
+      "nextEligibleCheck": "2026-12-27",
       "dueOn": "2026-12-22",
-      "lastAttempt": "2026-12-22",
+      "lastAttempt": "2026-12-24",
       "lastOutcome": "unable_to_verify",
-      "evidence": "The source card remained active in today's public-board comparison and the displayed NHS autism-assessment guide was readable and current. The published item says the original private-provider link no longer opens, but it does not identify that provider or display a current private ADHD-assessment destination. The named private offer therefore could not be fully rechecked; the NHS route stays published and the previous successful date is preserved.",
+      "evidence": "The displayed NHS autism assessment guide is readable. No current private-provider route is displayed, and the original named private offer could not be independently verified. Keep the NHS link and the previous confirmed date.",
       "attempts": [
         {
           "day": "2026-12-22",
@@ -6808,11 +6808,21 @@
           "evidence": "The source card remained active in today's public-board comparison and the displayed NHS autism-assessment guide was readable and current. The published item says the original private-provider link no longer opens, but it does not identify that provider or display a current private ADHD-assessment destination. The named private offer therefore could not be fully rechecked; the NHS route stays published and the previous successful date is preserved.",
           "nextRetry": "2026-12-23",
           "kind": "routine_review"
+        },
+        {
+          "day": "2026-12-24",
+          "outcome": "unable_to_verify",
+          "sourceUrls": [
+            "https://www.nhs.uk/conditions/autism/assessments/"
+          ],
+          "evidence": "The displayed NHS autism assessment guide is readable. No current private-provider route is displayed, and the original named private offer could not be independently verified. Keep the NHS link and the previous confirmed date.",
+          "kind": "retry",
+          "nextRetry": "2026-12-27"
         }
       ],
-      "consecutiveFailures": 1,
-      "retryCount": 0,
-      "nextRetry": "2026-12-23"
+      "consecutiveFailures": 2,
+      "retryCount": 1,
+      "nextRetry": "2026-12-27"
     },
     "V5lnhfpM": {
       "title": "Acas podcast on neurodiversity at work",
@@ -7353,13 +7363,33 @@
       "sourceUrls": [
         "https://neurorocket.co.uk/access-to-work-webinars/"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-24",
+      "nextEligibleCheck": "2027-01-14",
+      "dueOn": "2027-01-21",
+      "lastAttempt": "2026-12-24",
+      "lastOutcome": "source_confirmed",
+      "evidence": "The provider’s displayed page lists coaching and group programmes and explicitly describes its three Access to Work webinars as free, online and open to people who are not existing clients. Places and coaching fees were not checked.",
+      "attempts": [
+        {
+          "day": "2026-12-24",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://neurorocket.co.uk/access-to-work-webinars/"
+          ],
+          "evidence": "The provider’s displayed page lists coaching and group programmes and explicitly describes its three Access to Work webinars as free, online and open to people who are not existing clients. Places and coaching fees were not checked.",
+          "kind": "routine_review",
+          "finding": {
+            "field": "description",
+            "currentValue": "Explore independent coaching, group sessions and Access to Work webinars. Check current dates and fees.",
+            "proposedValue": "NeuroRocket offers independent coaching and group programmes. Its Access to Work webinars are free and online. Check webinar dates and ask about fees for coaching or group programmes.",
+            "sourceUrls": [
+              "https://neurorocket.co.uk/access-to-work-webinars/"
+            ]
+          }
+        }
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0
     },
     "XhRgXfb7": {
       "title": "Finding a personal assistant",
@@ -10998,15 +11028,29 @@
         }
       ],
       "sourceUrls": [
-        "https://pip.turn2us.org.uk/"
+        "https://pip.turn2us.org.uk/",
+        "https://www.turn2us.org.uk/get-support/information-for-your-situation/claiming-personal-independence-payment-pip/getting-a-personal-independence-payment-pip-decision"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-15",
-      "dueOn": "2026-12-22",
-      "lastAttempt": null,
-      "lastOutcome": "published_snapshot_baseline",
-      "evidence": "Initial confirmed date inherited from the dated published collection snapshot; no new provider check was made during ledger initialisation.",
-      "attempts": []
+      "lastSuccessfulCheck": "2026-12-24",
+      "nextEligibleCheck": "2027-01-14",
+      "dueOn": "2027-01-21",
+      "lastAttempt": "2026-12-24",
+      "lastOutcome": "source_confirmed",
+      "evidence": "Turn2us guidance links to the displayed address and explains what the PIP Helper does. The direct link responds but requires scripts; official indexed text supports the claim and decision stages. The interactive questionnaire was not exercised and no details were submitted.",
+      "attempts": [
+        {
+          "day": "2026-12-24",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://pip.turn2us.org.uk/",
+            "https://www.turn2us.org.uk/get-support/information-for-your-situation/claiming-personal-independence-payment-pip/getting-a-personal-independence-payment-pip-decision"
+          ],
+          "evidence": "Turn2us guidance links to the displayed address and explains what the PIP Helper does. The direct link responds but requires scripts; official indexed text supports the claim and decision stages. The interactive questionnaire was not exercised and no details were submitted.",
+          "kind": "routine_review"
+        }
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0
     },
     "yNvye7Mo": {
       "title": "Delivered from Distraction",
@@ -11122,13 +11166,13 @@
   "summary": {
     "asOf": "2026-12-24",
     "total": 293,
-    "sourceChecksOverdue": 14,
-    "eligibleRemaining": 4,
+    "sourceChecksOverdue": 12,
+    "eligibleRemaining": 1,
     "firstDueOn": "2026-12-22",
-    "remainingDueByFirstDeadline": 14,
+    "remainingDueByFirstDeadline": 12,
     "remainingCapacityByFirstDeadline": 0,
-    "minimumShortfallByFirstDeadline": 14,
+    "minimumShortfallByFirstDeadline": 12,
     "capacitySufficient": false,
-    "note": "The supplementary review on 18 December is separate from routine attempts. The 24 December checks confirmed the historical survey’s unavailable link and the Harvard Business Review article’s dated public record. The Facebook destination remains unverified; its last confirmed date was retained. The daily board comparison found no new or newly missing published resources."
+    "note": "The supplementary review on 18 December is separate from routine attempts. This batch confirmed NeuroRocket and the Turn2us PIP Helper with the recorded limits. The private assessment item retains its previous confirmed date; only its NHS guide was verified. The public board comparison for 24 December was already recorded."
   }
 }
