@@ -174,7 +174,7 @@
       "name": "Allkind — Community Befriending",
       "category": "Social connection and activities",
       "description": "One-to-one companionship and practical support to get out, attend appointments and rebuild confidence.",
-      "who": "Brent adults aged 18+ with moderate to high mental health needs and social isolation.",
+      "who": "Adults aged 18 or over who live in Brent, Wandsworth or Westminster, have moderate to high mental health needs, and feel socially isolated or disconnected.",
       "access": "Ask a healthcare professional to refer you; contact the team to discuss funding.",
       "check": "Sessions last at least two hours. You can use a personal budget or pay yourself. Allkind lists self-funded support from £19.75 per hour, plus activity and travel costs. Ask the team for the full cost before you book.",
       "url": "https://allkind.org.uk/adult-services/community-befriending/",
@@ -188,14 +188,14 @@
         "paid support",
         "formerly BWW Mind"
       ],
-      "lastChecked": "2026-12-18",
-      "nextReview": "2027-01-15",
+      "lastChecked": "2026-12-24",
+      "nextReview": "2027-01-21",
       "sourceUrl": "https://allkind.org.uk/adult-services/community-befriending/",
       "sourceOwner": "Allkind",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-12-18",
+        "date": "2026-12-24",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -204,9 +204,10 @@
           "access",
           "check",
           "phone",
-          "url"
+          "url",
+          "coverage"
         ],
-        "notes": "Allkind confirms paid one-to-one support for eligible adults in Brent, with a healthcare professional referral. It lists sessions of at least two hours and additional activity and travel costs. Confirm the full price with the team.",
+        "notes": "Allkind lists the named paid befriending offer for eligible adults in Brent, Wandsworth and Westminster. It confirms healthcare professional referral, a two-hour session minimum, the service contact and funding options including self-funded support from £19.75 per hour plus activity and travel costs.",
         "evidenceUrls": [
           "https://allkind.org.uk/adult-services/community-befriending/"
         ]
@@ -219,7 +220,7 @@
       "category": "Social connection and activities",
       "description": "A community centre offering social connections, wellbeing activities and housing-related support.",
       "who": "People in the local community; individual projects have their own criteria.",
-      "access": "Call Ashford Place or use Ask us for help on its website. For housing or benefits advice, choose option 3. For befriending, ask for extension 219.",
+      "access": "Call Ashford Place or use Ask us for help on its website. For housing or benefits advice, choose option 3. For befriending, ask for extension 227.",
       "check": "Ask about current activities, discharge support, referral routes and costs.",
       "url": "https://www.ashfordplace.org.uk/about-us",
       "phone": "020 8208 8590",
@@ -232,27 +233,25 @@
         "discharge",
         "befriending"
       ],
-      "lastChecked": "2026-12-18",
-      "nextReview": "2027-01-15",
+      "lastChecked": "2026-12-24",
+      "nextReview": "2027-01-21",
       "sourceUrl": "https://www.ashfordplace.org.uk/about-us",
       "sourceOwner": "Ashford Place",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-12-18",
+        "date": "2026-12-24",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
-          "who",
           "access",
           "phone",
           "url"
         ],
-        "notes": "Ashford Place confirms local wellbeing support, housing and benefits help, befriending and telephone advice. The general advice page gives separate phone options. Project-specific costs and hospital discharge support were not verified.",
+        "notes": "Ashford Place’s main and advice pages confirm the community support, main number, help link and housing option. Its dedicated advice page gives extension 227 for befriending rather than the currently listed extension. Programme availability and fees were not established.",
         "evidenceUrls": [
           "https://www.ashfordplace.org.uk/about-us",
-          "https://www.ashfordplace.org.uk/about-us/our-approach",
           "https://www.ashfordplace.org.uk/get-help-or-join/general-help-advice"
         ]
       }
@@ -587,7 +586,7 @@
       "category": "Physical health and care",
       "description": "Advice and assessment if you need support with everyday life, care or staying safe at home.",
       "who": "Adults in Brent who may need care and support, and people caring for them.",
-      "access": "Contact Brent Adult Social Care to ask for a care needs assessment. You can also complete the online self-assessment and send it to the team to discuss what might help.",
+      "access": "Contact Brent Adult Social Care to ask for a care needs assessment. You can also send the online self-assessment to the team. If the form is unavailable, call Adult Social Care.",
       "check": "The care needs assessment is free. Some ongoing care services have a charge. If you need one of these services, the council will assess your finances to work out what you may need to pay.",
       "url": "https://www.brent.gov.uk/adult-social-care",
       "phone": "020 8937 4300",
@@ -600,8 +599,8 @@
         "safeguarding",
         "independent living"
       ],
-      "lastChecked": "2026-12-18",
-      "nextReview": "2027-01-15",
+      "lastChecked": "2026-12-24",
+      "nextReview": "2027-01-21",
       "sourceUrl": "https://www.brent.gov.uk/adult-social-care",
       "sourceOwner": "Brent Council",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -609,7 +608,7 @@
         "carers"
       ],
       "sourceCheck": {
-        "date": "2026-12-18",
+        "date": "2026-12-24",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -620,11 +619,10 @@
           "phone",
           "url"
         ],
-        "notes": "Brent confirms that the care needs assessment is free. Some ongoing services may cost money. Completing the online self-assessment does not establish eligibility for care.",
+        "notes": "Brent Council confirms the online self-assessment and contact routes, the listed phone, and a free needs assessment. The council reports that some online forms may be unavailable, without saying whether the self-assessment is affected. The phone route remains listed; no particular form failure or change to care charges was inferred.",
         "evidenceUrls": [
           "https://www.brent.gov.uk/adult-social-care",
-          "https://www.brent.gov.uk/adult-social-care/how-to-get-adult-care-and-support",
-          "https://www.brent.gov.uk/adult-social-care/care-needs-assessment"
+          "https://www.brent.gov.uk/adult-social-care/how-to-get-adult-care-and-support"
         ]
       }
     },
@@ -1547,8 +1545,8 @@
         "Taxicard",
         "community transport"
       ],
-      "lastChecked": "2026-12-18",
-      "nextReview": "2027-01-15",
+      "lastChecked": "2026-12-24",
+      "nextReview": "2027-01-21",
       "sourceUrl": "https://www.brent.gov.uk/adult-social-care/travel-and-transport",
       "sourceOwner": "Brent Council",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -1556,7 +1554,7 @@
         "disabled"
       ],
       "sourceCheck": {
-        "date": "2026-12-18",
+        "date": "2026-12-24",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -1567,10 +1565,11 @@
           "phone",
           "url"
         ],
-        "notes": "Brent Council confirms concessionary travel, mobility schemes, community transport and general advice hours. The council’s number is for Adult Social Care advice; individual schemes have their own routes.",
+        "notes": "Brent Council lists Blue Badges, Freedom Passes, Taxicards, shop mobility and community transport, with separate eligibility and access details by scheme. Adult Social Care publishes the listed phone and usual weekday hours. Council holiday changes can affect phone availability; no scheme hours or prices were inferred.",
         "evidenceUrls": [
           "https://www.brent.gov.uk/adult-social-care/travel-and-transport",
-          "https://www.brent.gov.uk/neighbourhoods-and-communities/community-directory/brent-community-transport"
+          "https://www.brent.gov.uk/adult-social-care/how-to-get-adult-care-and-support",
+          "https://www.brent.gov.uk/the-council-and-democracy/contact-us/holiday-opening-hours"
         ]
       }
     },
@@ -38073,11 +38072,11 @@
         "older"
       ],
       "sourceUrl": "https://www.ageuk.org.uk/barnet/our-services/befriending-94c1bc3e-a6fa-eb11-ba5e-00155d585af3/",
-      "lastChecked": "2026-12-18",
-      "nextReview": "2027-01-15",
+      "lastChecked": "2026-12-24",
+      "nextReview": "2027-01-21",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "sourceCheck": {
-        "date": "2026-12-18",
+        "date": "2026-12-24",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -38089,7 +38088,7 @@
           "url",
           "coverage"
         ],
-        "notes": "Age UK Barnet confirms the free Enabling Connections service, eligibility, referral options and volunteer support for up to six months. New referrals go to Enabling Connections rather than the older befriending schemes. Volunteers do not provide personal care or clinical services.",
+        "notes": "Age UK Barnet confirms volunteer support following isolation or life changes such as discharge, its published eligibility, the contact and referral routes, and free support for up to six months without personal care or clinical support. Its separate legacy befriending routes are not taking new referrals; the named Enabling Connections route remains listed.",
         "evidenceUrls": [
           "https://www.ageuk.org.uk/barnet/our-services/befriending-94c1bc3e-a6fa-eb11-ba5e-00155d585af3/"
         ]
@@ -38150,7 +38149,7 @@
       "category": "Mental health and wellbeing",
       "description": "Learn with others through courses such as gardening, art and ways to manage stress. Mind in Enfield and Barnet runs the college with Barnet and Southgate College.",
       "who": "Barnet residents interested in a wellbeing course.",
-      "access": "You can email wellbeingactivities@mindeb.org.uk yourself or use the Hub’s self-referral form on the Recovery College page. Mind will ask about your goals before you enrol.",
+      "access": "Email wellbeinglearning@mindeb.org.uk or use the enquiry form on Mind in Enfield and Barnet’s Recovery College page. You can also use the Hub’s self-referral form on this page. Mind will ask about your goals before you enrol.",
       "check": "Check which courses are running, whether there is a fee and when the next one starts.",
       "coverage": "Barnet.",
       "url": "https://www.barnetwellbeing.org.uk/the-recovery-college",
@@ -38167,11 +38166,11 @@
       ],
       "audiences": [],
       "sourceUrl": "https://www.barnetwellbeing.org.uk/the-recovery-college",
-      "lastChecked": "2026-12-18",
-      "nextReview": "2027-01-15",
+      "lastChecked": "2026-12-24",
+      "nextReview": "2027-01-21",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "sourceCheck": {
-        "date": "2026-12-18",
+        "date": "2026-12-24",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -38182,7 +38181,7 @@
           "url",
           "coverage"
         ],
-        "notes": "Barnet Wellbeing confirms the course examples, Barnet resident route, self-referral and short assessment. Mind offers an enquiry form. The pages give different callback numbers, so no number was added. Course fees and availability were not confirmed.",
+        "notes": "Barnet Wellbeing confirms the courses, Barnet access, the Hub’s referral route and the short goals assessment. Mind’s own course page gives a dedicated enquiry form and Wellbeing Learning email. The pages give different callback numbers; no phone number or course fees were added.",
         "evidenceUrls": [
           "https://www.barnetwellbeing.org.uk/the-recovery-college",
           "https://www.mindeb.org.uk/services-for-individuals/wellbeing/recovery-college-courses/"
@@ -38936,11 +38935,11 @@
         "disabled",
         "neurodivergent"
       ],
-      "lastChecked": "2026-12-18",
-      "nextReview": "2027-01-15",
+      "lastChecked": "2026-12-24",
+      "nextReview": "2027-01-21",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "sourceCheck": {
-        "date": "2026-12-18",
+        "date": "2026-12-24",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -38952,7 +38951,7 @@
           "url",
           "coverage"
         ],
-        "notes": "Inclusion Barnet confirms free, individual peer support, the Barnet connection criteria, self-referral and help with the form. Waiting times vary and the provider accepts up to two referrals per person in 12 months.",
+        "notes": "Inclusion Barnet confirms free one-to-one peer support for people who identify as disabled and live, work or study in Barnet, support access and goal setting, self-referral and the listed contact. It states a two-referral limit in 12 months and says waiting times fluctuate.",
         "evidenceUrls": [
           "https://www.inclusionbarnet.org.uk/touchpoint-support/"
         ]
@@ -38983,11 +38982,11 @@
         "mental health"
       ],
       "audiences": [],
-      "lastChecked": "2026-12-18",
-      "nextReview": "2027-01-15",
+      "lastChecked": "2026-12-24",
+      "nextReview": "2027-01-21",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "sourceCheck": {
-        "date": "2026-12-18",
+        "date": "2026-12-24",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -38999,7 +38998,7 @@
           "url",
           "coverage"
         ],
-        "notes": "The Hub confirms self-referral and appointments by email or phone, with no walk-ins. The service’s referral section says access is free for Barnet residents aged 17½ or over registered with a Barnet GP.",
+        "notes": "Barnet Wellbeing confirms free support, eligibility from age 17½ for Barnet residents registered with a Barnet GP, and self-referral or appointments by phone and email. The Hub page still says it is closed to walk-ins. No appointment availability was established.",
         "evidenceUrls": [
           "https://www.barnetwellbeing.org.uk/wellbeing-hub",
           "https://www.barnetwellbeing.org.uk/"

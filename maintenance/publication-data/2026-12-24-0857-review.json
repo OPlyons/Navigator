@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "kind": "source_reviews",
+  "sourceDay": "2026-12-24",
+  "applied": [
+    {
+      "id": "barnet-discovered-b3f8d7031e91",
+      "checkedOn": "2026-12-24",
+      "fields": [],
+      "beforeFingerprint": "486f18b627081dab232e23a37d5b2962077475fa3251fb42b1fab0fd2bd7da99",
+      "afterFingerprint": "486f18b627081dab232e23a37d5b2962077475fa3251fb42b1fab0fd2bd7da99"
+    },
+    {
+      "id": "barnet-discovered-bfded5e51953",
+      "checkedOn": "2026-12-24",
+      "fields": [],
+      "beforeFingerprint": "818a1d44b2fa384846e3e97598d7c052676b490d447d166b297d0e2e39e5b157",
+      "afterFingerprint": "818a1d44b2fa384846e3e97598d7c052676b490d447d166b297d0e2e39e5b157"
+    },
+    {
+      "id": "barnet-enabling-connections",
+      "checkedOn": "2026-12-24",
+      "fields": [],
+      "beforeFingerprint": "0aadb3884c152adbc0ffcbe8acab247e48e1c6a40f9017fb296b98fe97d55dee",
+      "afterFingerprint": "0aadb3884c152adbc0ffcbe8acab247e48e1c6a40f9017fb296b98fe97d55dee"
+    },
+    {
+      "id": "barnet-recovery-college",
+      "checkedOn": "2026-12-24",
+      "fields": [
+        "access"
+      ],
+      "beforeFingerprint": "3f164b4c8d7fcb581ec44bf2bca1b0894e2602b32409bc08603077c69a3b00b2",
+      "afterFingerprint": "1a21dc0a02f98bc84bd7abf443a0749c3eb7504972ec5567ba1cd2d012fe13d9"
+    },
+    {
+      "id": "brent-accessible-travel",
+      "checkedOn": "2026-12-24",
+      "fields": [],
+      "beforeFingerprint": "a22f3754a3805a197d55a9a9d7cc4b051feb8241980705d7d26e84838d5e397a",
+      "afterFingerprint": "a22f3754a3805a197d55a9a9d7cc4b051feb8241980705d7d26e84838d5e397a"
+    },
+    {
+      "id": "brent-adult-care",
+      "checkedOn": "2026-12-24",
+      "fields": [
+        "access"
+      ],
+      "beforeFingerprint": "49901d3570b04adb3f96f4e7ab4c0aaa0a76e96cc747ebf8006e67c9cee128e1",
+      "afterFingerprint": "e7837f3df5545778ec523737878596ba89a5ea457bf4d521f21bb7097f61d1ab"
+    },
+    {
+      "id": "brent-allkind-befriending",
+      "checkedOn": "2026-12-24",
+      "fields": [
+        "who"
+      ],
+      "beforeFingerprint": "ebd7896f94a0ed5b5cb3d26b8a6123c54d5f640d4e791fc5d13fb438161f36ad",
+      "afterFingerprint": "6f3c33d00430db392283205b21ee62a9188ada206dc240a4e29f54f763d12252"
+    },
+    {
+      "id": "brent-ashford-place",
+      "checkedOn": "2026-12-24",
+      "fields": [
+        "access"
+      ],
+      "beforeFingerprint": "c2ac0750f202ab5ae96d16e31e137b754e1a784a6eaa9709a13d0d3fb303c71e",
+      "afterFingerprint": "b44a06e0a899e3b58ba77698b7e47a9addf327b91d82abb490390b6d0609fd5e"
+    }
+  ],
+  "skipped": []
+}
