@@ -1,0 +1,332 @@
+{
+  "schemaVersion": 1,
+  "day": "2026-12-25",
+  "catalogueCount": 1079,
+  "results": [
+    {
+      "id": "surrey-crisis-line",
+      "status": "changes_found",
+      "summary": "The NHS trust confirms that this free urgent mental health service operates round the clock in Surrey and North East Hampshire. Its dedicated urgent-help page explicitly gives a lower age of six; the separate Safe Havens have their own eligibility. The service page still lists the existing direct contact and the accessible contact routes.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.sabp.nhs.uk/our-services/mental-health/safe-havens",
+          "ownerType": "nhs",
+          "retrieval": "page",
+          "note": "The trust distinguishes adult evening Safe Havens from the round-the-clock local telephone service."
+        },
+        {
+          "url": "https://www.sabp.nhs.uk/crisis-helpline",
+          "ownerType": "nhs",
+          "retrieval": "page",
+          "note": "The NHS service page lists round-the-clock access, the existing direct contact and accessible contact options."
+        },
+        {
+          "url": "https://www.sabp.nhs.uk/our-services/mental-health/mental-health-crisis-support",
+          "ownerType": "nhs",
+          "retrieval": "page",
+          "note": "The trust’s urgent-help page explicitly says age six and over, with no charge, in both named areas."
+        }
+      ],
+      "findings": [
+        {
+          "field": "who",
+          "currentValue": "People of all ages in Surrey or North East Hampshire who need urgent mental health support.",
+          "proposedValue": "People aged 6 and over in Surrey or North East Hampshire who need urgent mental health support.",
+          "sourceUrl": "https://www.sabp.nhs.uk/our-services/mental-health/mental-health-crisis-support",
+          "reason": "The trust’s urgent-help page states a minimum age of six for this service.",
+          "evidence": "The page explicitly gives a 6+ minimum and identifies the Surrey and North East Hampshire coverage.",
+          "priority": "urgent"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "615d2f407f512b1878ed2426d8901ed11febd8d61702e0ada6738a20b518257b"
+    },
+    {
+      "id": "camden-mary-ward",
+      "status": "changes_found",
+      "summary": "The provider confirms its free specialist housing, welfare and debt advice, and the Camden housing exception to Legal Help eligibility. The housing advice page has a Christmas closure notice and gives 4 January 2027 as its planned reopening; the homepage shows a conflicting year. The normal post-holiday appointment and telephone schedules were not confirmed.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.marywardlegal.org.uk/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The homepage describes the free advice offer and main centre number, but its Christmas notice gives a conflicting reopening year."
+        },
+        {
+          "url": "https://www.marywardlegal.org.uk/legal-advice/housing-advice/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The live housing advice page confirms the Camden eligibility exception, states a 4 January 2027 planned reopening and lists alternatives during the closure."
+        }
+      ],
+      "findings": [
+        {
+          "field": "check",
+          "currentValue": "Housing capacity is limited. If you get no reply within five days, seek another adviser. The pro bono clinic offers one-off advice by phone, by appointment only. Check the centre’s website for availability.",
+          "proposedValue": "The housing advice page says the centre is closed for Christmas and plans to reopen on 4 January 2027. It links to alternative advice services if you cannot wait. At other times, housing capacity is limited. If you get no reply within five days, seek another adviser. The pro bono clinic offers one-off advice by phone, by appointment only. Check the centre’s website for availability.",
+          "sourceUrl": "https://www.marywardlegal.org.uk/legal-advice/housing-advice/",
+          "reason": "The current housing advice page announces the holiday closure and gives alternatives.",
+          "evidence": "The provider’s housing page states the reopening date and links to other advice providers; the homepage displays a conflicting year, so this is specifically attributed to the housing page.",
+          "priority": "urgent"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "3d4f03c1407df370fadf521e1102fbe257cfc5b96f3bef6b1d5eaaae0764d4cc"
+    },
+    {
+      "id": "brent-cycling-campaign",
+      "status": "no_change_found",
+      "summary": "Brent Council’s current readable listing now displays the group email mentioned on Navigator. The council and London Cycling Campaign both confirm the usual online meeting on the first Tuesday at 7pm and the group's rides and cycling work. No specific upcoming ride, cost or equipment requirement was confirmed.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.brent.gov.uk/parks-leisure-and-healthy-living/sports-clubs-and-activities/sport-activity-finder/brent-cycling-campaign-formerly-brent-cyclists",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "The readable council listing describes the service, usual online meeting and group contact email."
+        },
+        {
+          "url": "https://lcc.org.uk/groups/lcc-local-groups/",
+          "ownerType": "official_network",
+          "retrieval": "page",
+          "note": "London Cycling Campaign’s Brent entry confirms the online meeting schedule and says to email for the link."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "863d765eb84abbebda03e1bf6646a89530996829330321fabfa04546eab95174"
+    },
+    {
+      "id": "camden-talking-therapies",
+      "status": "changes_found",
+      "summary": "The Camden NHS page confirms the adult talking therapy offer and its self-referral link. The Trust’s readable About page gives the separate route for borough residents with no GP. Neither source confirms eligibility for a Camden resident registered with a GP elsewhere; the update advises checking with the team in that case.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.camdenandislingtontalkingtherapies.nhs.uk/request-an-appointment/",
+          "ownerType": "nhs",
+          "retrieval": "failed",
+          "note": "The former appointment page did not return readable content."
+        },
+        {
+          "url": "https://talkingtherapies.northlondonmentalhealth.nhs.uk/camden",
+          "ownerType": "nhs",
+          "retrieval": "page",
+          "note": "The current Camden NHS page gives a Camden GP route and a direct self-referral entry point."
+        },
+        {
+          "url": "https://talkingtherapies.northlondonmentalhealth.nhs.uk/about-us",
+          "ownerType": "nhs",
+          "retrieval": "page",
+          "note": "The trust-wide service page explicitly includes adults registered with GPs in its four boroughs and residents of those boroughs who have no GP."
+        }
+      ],
+      "findings": [
+        {
+          "field": "who",
+          "currentValue": "Adults aged 18+ who live in Camden or are registered with a Camden GP.",
+          "proposedValue": "Adults aged 18+ registered with a Camden GP, or Camden residents who do not have a GP. If you live in Camden and your GP is elsewhere, ask the Camden team to confirm whether you can use the service.",
+          "sourceUrl": "https://talkingtherapies.northlondonmentalhealth.nhs.uk/about-us",
+          "reason": "The trust-wide eligibility page differentiates residents without a GP from people registered with a GP in a covered borough.",
+          "evidence": "Readable trust-wide guidance explicitly includes residents without a GP; the Camden page specifically names adults registered with a Camden GP. Eligibility with a GP elsewhere is not assumed.",
+          "priority": "urgent"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "a9c2b028b57489d898238b826d5118ff8d2503e03b4a0069ac90e7e5db5f3d78"
+    },
+    {
+      "id": "harrow-dawn-counselling",
+      "status": "unable_to_verify",
+      "summary": "The provider’s indexed service text describes multilingual counselling, women-only and gender-neutral appointment options and family counselling. Both attempts to open the live counselling page failed. Current fees, practical appointment arrangements and coverage could not be verified.",
+      "checkedFields": [
+        "name",
+        "description"
+      ],
+      "sources": [
+        {
+          "url": "https://www.dawncharitabletrust.org.uk/counselling-services/",
+          "ownerType": "provider",
+          "retrieval": "official_indexed",
+          "note": "Indexed official content gives the named counselling offer and appointment types, but the live page did not return readable text and the current sliding scale was not confirmed."
+        }
+      ],
+      "findings": [],
+      "failureReason": "The provider page could not be read directly, and indexed descriptions do not confirm current prices or practical access. No evidence of closure.",
+      "kind": "regular",
+      "fingerprint": "7b1fbfa87043c7d41b2f37f2cbd941c3a4ad054925e56392dc205dadb5270f6a"
+    },
+    {
+      "id": "ealing-recovery-college",
+      "status": "no_change_found",
+      "summary": "West London NHS Trust confirms free courses for people aged 18 or over living, working or studying in the three boroughs, with peer and practitioner trainers. It explains online enrolment, booking and orientation appointments and lists the current college number. Places and individual learning adjustments were not confirmed.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.westlondon.nhs.uk/our-services/adult/mental-health-services/recovery-college",
+          "ownerType": "nhs",
+          "retrieval": "page",
+          "note": "The NHS service page gives the age and borough criteria, free cost, co-delivery model, current prospectus route, enrolment, course booking, orientation and college number."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "70dfa7b596592b65e9a27fedbfb93a78934e597d450214ca5daacb579d825892"
+    },
+    {
+      "id": "ealing-solace-centre",
+      "status": "changes_found",
+      "summary": "The NHS page and Social Interest Group both confirm the Ealing service and a professional referral route. The operator now lists the Hub as open Monday, Wednesday and Friday, 3–7pm; the NHS still lists weekdays and weekday bank holidays. The NHS lists £20 annual membership. The revised note shows both schedules and asks visitors to confirm before travelling.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.westlondon.nhs.uk/our-services/adult/mental-health-services/solace-centre",
+          "ownerType": "nhs",
+          "retrieval": "page",
+          "note": "The NHS describes diagnosis and Ealing eligibility, referral and induction, the centre number, £20 membership and the weekday timetable, including weekday bank holidays."
+        },
+        {
+          "url": "https://socialinterestgroup.org.uk/our-services/solace-community-outreach-and-resettlement/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The operator’s current page identifies the Solace Hub, the same centre number, professional referral and 3–7pm hours on Mondays, Wednesdays and Fridays. It does not confirm bank holiday hours or the price."
+        }
+      ],
+      "findings": [
+        {
+          "field": "check",
+          "currentValue": "Professional referral and induction are required; it is not a drop-in. Membership is £20 a year. Open Monday to Friday, 3–7pm, including bank holidays that fall on a weekday.",
+          "proposedValue": "Professional referral and induction are required; it is not a drop-in. The NHS page lists membership at £20 a year. The operator lists Hub hours as Monday, Wednesday and Friday, 3–7pm; the NHS page still lists Monday to Friday. Confirm opening days, bank holiday hours and the membership fee with the centre before travelling.",
+          "sourceUrl": "https://socialinterestgroup.org.uk/our-services/solace-community-outreach-and-resettlement/",
+          "reason": "The operator's current hub schedule differs from the weekday schedule on the NHS page.",
+          "evidence": "Social Interest Group lists Mondays, Wednesdays and Fridays, 3–7pm. The NHS page lists weekdays and weekday bank holidays, so the differences are stated without assuming Tuesday, Thursday or bank holiday opening.",
+          "priority": "urgent"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "a25044d5e674ec4c1e2fc9f2e84d1ae3223597c22a07451c5984926e753c216a"
+    },
+    {
+      "id": "ealing-talking-therapies",
+      "status": "changes_found",
+      "summary": "The NHS confirms free talking therapy for people who live in Ealing or have an Ealing GP, with online self-referral for adults and the existing team number. It specifically says that people aged 16–17 can be seen through their GP or CAMHS and cannot self-refer.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.westlondon.nhs.uk/Ealing-talking-therapies",
+          "ownerType": "nhs",
+          "retrieval": "page",
+          "note": "The NHS page gives Ealing residence or GP coverage, free cost, the clinical offer, the team telephone number, and separate adult and 16–17 referral routes."
+        }
+      ],
+      "findings": [
+        {
+          "field": "who",
+          "currentValue": "Adults aged 18+ who live in Ealing or have a GP in the London Borough of Ealing.",
+          "proposedValue": "People who live in Ealing or have an Ealing GP. Adults aged 18+ can self-refer. People aged 16–17 can use the service only if their GP or Child and Adolescent Mental Health Services (CAMHS) team refers them.",
+          "sourceUrl": "https://www.westlondon.nhs.uk/Ealing-talking-therapies",
+          "reason": "The provider explicitly describes a route for ages 16–17 missing from the adults-only listing.",
+          "evidence": "The NHS page says that younger people aged 16–17 can be seen through referral by their GP or CAMHS, and self-referrals are only accepted for adults.",
+          "priority": "urgent"
+        },
+        {
+          "field": "access",
+          "currentValue": "Refer yourself online or call the team. A GP can also refer.",
+          "proposedValue": "If you’re aged 18 or over, refer yourself online or call the team. A GP can also refer. If you’re 16 or 17, ask your GP or CAMHS team to refer you.",
+          "sourceUrl": "https://www.westlondon.nhs.uk/Ealing-talking-therapies",
+          "reason": "The access text needs to distinguish adult self-referral from professional referral for 16–17-year-olds.",
+          "evidence": "The NHS service page explicitly restricts self-referral to adults and names GP or CAMHS referral for ages 16–17.",
+          "priority": "urgent"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "e5aed6fe57f5cbe8ba45ef2161c168e2ef84f1ae75657d8c89d60341b83a35d5"
+    },
+    {
+      "id": "brent-barham-community-library",
+      "status": "unable_to_verify",
+      "summary": "The council and Friends of Barham Library identify the volunteer-run library and older accounts of Sewcial and the Memory Lounge. The records did not confirm the current programme or joining arrangements. The listing remains in the queue without a fresh public source date.",
+      "checkedFields": [
+        "name",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.brent.gov.uk/neighbourhoods-and-communities/community-directory/barham-community-library",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "The council entry names the library and Sewcial; it was last updated in June 2024."
+        },
+        {
+          "url": "https://barhamlibrary.tumblr.com/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The group’s site describes the library and past Sewcial and Memory Lounge activities, but does not date a current session."
+        },
+        {
+          "url": "https://www.alzheimers.org.uk/support-services/Ashford%2BPlace/Memory%2BLounge%2BBarham%2BCommunity%2BLibrary/local",
+          "ownerType": "official_network",
+          "retrieval": "official_indexed",
+          "note": "Indexed Alzheimer’s Society content links the Memory Lounge with the library but does not confirm a current session date."
+        }
+      ],
+      "findings": [],
+      "failureReason": "Older official sources identify the groups, but current activity dates and arrangements are still unconfirmed. No evidence of closure.",
+      "kind": "retry",
+      "fingerprint": "3a52c6976c190142cba183be9a6887c43c5c06826a211a724d4c5ed55c63af5b"
+    }
+  ]
+}

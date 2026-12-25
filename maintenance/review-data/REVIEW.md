@@ -1,13 +1,40 @@
 # Directory review queue
 
-Updated: 2026-12-24. 1079 of 1079 listings attempted in the last 28 days.
+Updated: 2026-12-25. 1079 of 1079 listings attempted in the last 28 days.
 1076 listings had provider or official source content read in that period.
-Last recorded run: 2026-12-24.
+Last recorded run: 2026-12-25.
 3 listings are overdue for a source check. Routine capacity: 1344 per 28 days.
 
 Automated source checks do not confirm availability. Evidence-backed factual updates and actual source-check dates are published through the normal quality checks; ambiguous findings stay here.
 
 ## Findings
+
+### Camden NHS Talking Therapies — camden
+Field: **who** · **Priority review**
+- Current: Adults aged 18+ who live in Camden or are registered with a Camden GP.
+- Suggested: Adults aged 18+ registered with a Camden GP, or Camden residents who do not have a GP. If you live in Camden and your GP is elsewhere, ask the Camden team to confirm whether you can use the service.
+- Why: The trust-wide eligibility page differentiates residents without a GP from people registered with a GP in a covered borough.
+- Evidence summary: Readable trust-wide guidance explicitly includes residents without a GP; the Camden page specifically names adults registered with a Camden GP. Eligibility with a GP elsewhere is not assumed.
+- Source: <https://talkingtherapies.northlondonmentalhealth.nhs.uk/about-us>
+- First found: 2026-12-25; last seen: 2026-12-25.
+
+### Ealing NHS Talking Therapies — ealing
+Field: **who** · **Priority review**
+- Current: Adults aged 18+ who live in Ealing or have a GP in the London Borough of Ealing.
+- Suggested: People who live in Ealing or have an Ealing GP. Adults aged 18+ can self-refer. People aged 16–17 can use the service only if their GP or Child and Adolescent Mental Health Services (CAMHS) team refers them.
+- Why: The provider explicitly describes a route for ages 16–17 missing from the adults-only listing.
+- Evidence summary: The NHS page says that younger people aged 16–17 can be seen through referral by their GP or CAMHS, and self-referrals are only accepted for adults.
+- Source: <https://www.westlondon.nhs.uk/Ealing-talking-therapies>
+- First found: 2026-12-25; last seen: 2026-12-25.
+
+### Ealing NHS Talking Therapies — ealing
+Field: **access** · **Priority review**
+- Current: Refer yourself online or call the team. A GP can also refer.
+- Suggested: If you’re aged 18 or over, refer yourself online or call the team. A GP can also refer. If you’re 16 or 17, ask your GP or CAMHS team to refer you.
+- Why: The access text needs to distinguish adult self-referral from professional referral for 16–17-year-olds.
+- Evidence summary: The NHS service page explicitly restricts self-referral to adults and names GP or CAMHS referral for ages 16–17.
+- Source: <https://www.westlondon.nhs.uk/Ealing-talking-therapies>
+- First found: 2026-12-25; last seen: 2026-12-25.
 
 ### Mary Ward Legal Centre — camden
 Field: **check** · **Priority review**
@@ -18,14 +45,32 @@ Field: **check** · **Priority review**
 - Source: <https://www.marywardlegal.org.uk/legal-advice/housing-advice/>
 - First found: 2026-12-23; last seen: 2026-12-24.
 
+### Mary Ward Legal Centre — camden
+Field: **check** · **Priority review**
+- Current: Housing capacity is limited. If you get no reply within five days, seek another adviser. The pro bono clinic offers one-off advice by phone, by appointment only. Check the centre’s website for availability.
+- Suggested: The housing advice page says the centre is closed for Christmas and plans to reopen on 4 January 2027. It links to alternative advice services if you cannot wait. At other times, housing capacity is limited. If you get no reply within five days, seek another adviser. The pro bono clinic offers one-off advice by phone, by appointment only. Check the centre’s website for availability.
+- Why: The current housing advice page announces the holiday closure and gives alternatives.
+- Evidence summary: The provider’s housing page states the reopening date and links to other advice providers; the homepage displays a conflicting year, so this is specifically attributed to the housing page.
+- Source: <https://www.marywardlegal.org.uk/legal-advice/housing-advice/>
+- First found: 2026-12-25; last seen: 2026-12-25.
+
 ### Surrey and North East Hampshire mental health crisis line — surrey
 Field: **who** · **Priority review**
 - Current: People of all ages in Surrey or North East Hampshire who need urgent mental health support.
 - Suggested: People aged 6 and over in Surrey or North East Hampshire who need urgent mental health support.
-- Why: The current consolidated Trust crisis-support content gives a lower age boundary of 6+, while the older readable helpline page says anyone may call. This consequential eligibility change needs human resolution before publication.
+- Why: The trust’s urgent-help page states a minimum age of six for this service.
 - Evidence summary: The current Trust page states that the service is open to people of all ages from 6 years onward in Surrey and North East Hampshire.
 - Source: <https://www.sabp.nhs.uk/our-services/mental-health/mental-health-crisis-support>
-- First found: 2026-12-21; last seen: 2026-12-24.
+- First found: 2026-12-21; last seen: 2026-12-25.
+
+### The Solace Centre — ealing
+Field: **check** · **Priority review**
+- Current: Professional referral and induction are required; it is not a drop-in. Membership is £20 a year. Open Monday to Friday, 3–7pm, including bank holidays that fall on a weekday.
+- Suggested: Professional referral and induction are required; it is not a drop-in. The NHS page lists membership at £20 a year. The operator lists Hub hours as Monday, Wednesday and Friday, 3–7pm; the NHS page still lists Monday to Friday. Confirm opening days, bank holiday hours and the membership fee with the centre before travelling.
+- Why: The operator's current hub schedule differs from the weekday schedule on the NHS page.
+- Evidence summary: Social Interest Group lists Mondays, Wednesdays and Fridays, 3–7pm. The NHS page lists weekdays and weekday bank holidays, so the differences are stated without assuming Tuesday, Thursday or bank holiday opening.
+- Source: <https://socialinterestgroup.org.uk/our-services/solace-community-outreach-and-resettlement/>
+- First found: 2026-12-25; last seen: 2026-12-25.
 
 ### Brent Cycling Campaign — brent
 Field: **access**
@@ -34,24 +79,6 @@ Field: **access**
 - Why: The currently readable council listing does not display the email route described by Navigator.
 - Evidence summary: The indexed Brent section lists an email route and says to email for the link to the first-Tuesday 7pm online meeting. Confirm on a readable current page before publication.
 - Source: <https://lcc.org.uk/groups/lcc-local-groups/>
-- First found: 2026-12-24; last seen: 2026-12-24.
-
-### Brent Indian Community Centre — brent
-Field: **check**
-- Current: Ask about membership, costs, places and the support available for your visit.
-- Suggested: The centre lists Tech Made Easy for Seniors as free. Ask about membership, costs for other activities, places and the support available for your visit.
-- Why: The provider now supplies a specific price for the named senior tech programme.
-- Evidence summary: The Classes page marks Tech Made Easy for Seniors as free. This does not confirm that other sessions are free or that places are available.
-- Source: <https://bi-cc.org.uk/classes/>
-- First found: 2026-12-24; last seen: 2026-12-24.
-
-### Camden NHS Talking Therapies — camden
-Field: **url**
-- Current: https://www.camdenandislingtontalkingtherapies.nhs.uk/request-an-appointment/
-- Suggested: https://talkingtherapies.northlondonmentalhealth.nhs.uk/camden
-- Why: Link to the NHS trust’s current Camden page, which presents a current self-referral entry point.
-- Evidence summary: The current Camden page identifies North London NHS Foundation Trust and displays a Camden self-referral button. No form was completed.
-- Source: <https://talkingtherapies.northlondonmentalhealth.nhs.uk/camden>
 - First found: 2026-12-24; last seen: 2026-12-24.
 
 ### Camden NHS Talking Therapies — camden
@@ -78,5 +105,6 @@ Field: **phone**
 - **Sangam Advice Centre — legal advice** (harrow): Readable and indexed current provider content does not confirm that the named legal-advice offer has launched or is presently available. [Source](<https://www.nhs.uk/services/service-directory/sangam-centre/N10498810>). Last attempt: 2026-12-23.
 - **Canons Park parkrun** (harrow): Current official parkrun content was not readable, so the listing could not be reverified. [Source](<https://www.parkrun.org.uk/canonspark/>). Last attempt: 2026-12-23.
 - **Linford Wood parkrun** (milton-keynes): The official event page was unreadable; current operator guidance on the event and possible cancellations could not be verified. [Source](<https://www.parkrun.org.uk/linfordwood/>). Last attempt: 2026-12-24.
-- **Barham Community Library — community activities** (brent): Older council and Alzheimer's Society listings identify the library and Memory Lounge but do not confirm current activities or attendance arrangements. No evidence of closure. [Source](<https://www.brent.gov.uk/neighbourhoods-and-communities/community-directory/barham-community-library>). Last attempt: 2026-12-24.
+- **Barham Community Library — community activities** (brent): Older official sources identify the groups, but current activity dates and arrangements are still unconfirmed. No evidence of closure. [Source](<https://www.brent.gov.uk/neighbourhoods-and-communities/community-directory/barham-community-library>). Last attempt: 2026-12-25.
 - **Global Co-operation House — meditation in Willesden Green** (brent): The named centre and meditation programme are visible, but the current Quiet Room opening arrangements could not be verified. Indexed provider text about opening hours is inconsistent for Sundays; do not assume the room is accessible before the building opens. [Source](<https://gch.brahmakumaris.uk/meditation>). Last attempt: 2026-12-24.
+- **DAWN Charitable Trust — multilingual counselling** (harrow): The provider page could not be read directly, and indexed descriptions do not confirm current prices or practical access. No evidence of closure. [Source](<https://www.dawncharitabletrust.org.uk/counselling-services/>). Last attempt: 2026-12-25.

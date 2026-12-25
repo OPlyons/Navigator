@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-12-24",
+  "updatedOn": "2026-12-25",
   "sourceSnapshot": {
     "url": "https://trello.com/b/qVjC7adv",
     "publisher": "Centre for ADHD & Autism Support (CAAS)",
@@ -10,7 +10,7 @@
     "publishedOutboundLinksReviewed": 375
   },
   "board": {
-    "lastComparedOn": "2026-12-24",
+    "lastComparedOn": "2026-12-25",
     "status": "active_cards_compared",
     "activePublishedCardIds": [
       "0IRkC4Om",
@@ -342,7 +342,7 @@
       }
     ],
     "archivedCards": [],
-    "evidence": "On 24 December, 337 active cards across 30 open lists matched 310 published resource IDs and 27 navigation cards. No new cards or newly absent published cards were found. The previously absent card remains absent; no closure or recruitment change is inferred.",
+    "evidence": "On 25 December, 337 active cards across 30 open lists matched 310 published resource IDs and 27 known navigation cards. No new cards or newly absent published cards were found. The same previously absent source card remains absent; no closure or recruitment change is inferred.",
     "boardLastActivity": "2026-12-14T10:19:30.395Z",
     "activeCardCount": 337,
     "ignoredNavigationCardIds": [
@@ -559,6 +559,17 @@
       },
       {
         "day": "2026-12-24",
+        "activeCards": 337,
+        "publishedCards": 311,
+        "unseenCards": 27,
+        "ignoredNavigationCards": 27,
+        "newResourceCards": [],
+        "missingPublishedCards": [
+          "8XkMEmWG"
+        ]
+      },
+      {
+        "day": "2026-12-25",
         "activeCards": 337,
         "publishedCards": 311,
         "unseenCards": 27,
@@ -9286,14 +9297,15 @@
         }
       ],
       "sourceUrls": [
-        "https://www.ealingcarerspartnership.org/contact"
+        "https://www.ealingcarerspartnership.org/contact",
+        "https://ehcvs.org.uk/creative-opportunities-for-carers-and-young-adults-in-ealing/"
       ],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-25",
-      "dueOn": "2026-12-22",
-      "lastAttempt": "2026-12-22",
-      "lastOutcome": "unable_to_verify",
-      "evidence": "Ealing Carers Partnership’s current contact page remains readable, but its current activities, services and news results do not identify the historical eight-week creative-art group or confirm the stated 20 October 2026 end date. Keep the item labelled as historical and retry; no current availability or closure beyond the published wording is inferred.",
+      "lastSuccessfulCheck": "2026-12-25",
+      "nextEligibleCheck": "2027-01-15",
+      "dueOn": "2027-01-22",
+      "lastAttempt": "2026-12-25",
+      "lastOutcome": "source_confirmed",
+      "evidence": "Ealing and Hounslow CVS’s notice dated 21 August 2026 names the eight-week programme for neurodivergent young adults aged 18–25 and lists its 1 September to 20 October 2026 schedule. The displayed Ealing Carers Partnership contact page still works for enquiries about future groups. The evidence is for the historical programme only; there is no current recruitment claim.",
       "attempts": [
         {
           "day": "2026-12-21",
@@ -9315,11 +9327,20 @@
           ],
           "evidence": "Ealing Carers Partnership’s current contact page remains readable, but its current activities, services and news results do not identify the historical eight-week creative-art group or confirm the stated 20 October 2026 end date. Keep the item labelled as historical and retry; no current availability or closure beyond the published wording is inferred.",
           "nextRetry": "2026-12-25"
+        },
+        {
+          "day": "2026-12-25",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://www.ealingcarerspartnership.org/contact",
+            "https://ehcvs.org.uk/creative-opportunities-for-carers-and-young-adults-in-ealing/"
+          ],
+          "evidence": "Ealing and Hounslow CVS’s notice dated 21 August 2026 names the eight-week programme for neurodivergent young adults aged 18–25 and lists its 1 September to 20 October 2026 schedule. The displayed Ealing Carers Partnership contact page still works for enquiries about future groups. The evidence is for the historical programme only; there is no current recruitment claim.",
+          "kind": "retry"
         }
       ],
-      "nextRetry": "2026-12-25",
-      "retryCount": 1,
-      "consecutiveFailures": 2
+      "retryCount": 0,
+      "consecutiveFailures": 0
     },
     "lZEljch5": {
       "title": "Intensive Personalised Employment Support",
@@ -11176,15 +11197,15 @@
     }
   },
   "summary": {
-    "asOf": "2026-12-24",
+    "asOf": "2026-12-25",
     "total": 293,
-    "sourceChecksOverdue": 12,
+    "sourceChecksOverdue": 11,
     "eligibleRemaining": 0,
     "firstDueOn": "2026-12-22",
-    "remainingDueByFirstDeadline": 12,
+    "remainingDueByFirstDeadline": 11,
     "remainingCapacityByFirstDeadline": 0,
-    "minimumShortfallByFirstDeadline": 12,
+    "minimumShortfallByFirstDeadline": 11,
     "capacitySufficient": false,
-    "note": "The supplementary review on 18 December is separate from routine attempts. My Autism Passport was the only other eligible item in this 24 December batch. The provider and Google Play confirmed the Android listing, and the provider still describes Apple as coming soon. The daily public board comparison was already recorded. Overdue items waiting for scheduled retries remain visible."
+    "note": "The historical Ealing creative art group’s 2026 schedule was confirmed independently, and its future-enquiries route remains readable. The public board comparison found no new or newly absent resources. Overdue listings awaiting retry remain visible."
   }
 }
