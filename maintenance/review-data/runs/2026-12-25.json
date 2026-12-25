@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "day": "2026-12-25",
-  "catalogueCount": 1079,
+  "catalogueCount": 1082,
   "results": [
     {
       "id": "surrey-crisis-line",
@@ -1230,6 +1230,245 @@
       "findings": [],
       "kind": "regular",
       "fingerprint": "3cdd1a1e007405559896e4d7a08eac6b5a03a6e9910d421a84a102c10bb40ac7"
+    },
+    {
+      "id": "wider-universal-credit-claim",
+      "status": "changes_found",
+      "summary": "GOV.UK confirms that people can apply online or use the free phone route if they cannot claim online, with free Help to Claim support. DWP publishes dated reductions and closures to the phone line for Christmas and New Year. The stated holiday hours are for phone enquiries, not the online claim route.",
+      "checkedFields": [
+        "name",
+        "description",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.gov.uk/universal-credit/how-to-claim",
+          "note": "DWP’s claim guide states the online and phone routes, the same main Universal Credit number, and free Citizens Advice Help to Claim.",
+          "ownerType": "official_network",
+          "retrieval": "page"
+        },
+        {
+          "url": "https://www.gov.uk/universal-credit/contact-universal-credit",
+          "note": "DWP’s official contact page confirms the phone holiday closures and reduced hours.",
+          "ownerType": "official_network",
+          "retrieval": "page"
+        }
+      ],
+      "findings": [
+        {
+          "field": "check",
+          "currentValue": "Before you apply, check whether you’ll be better off. Some benefits may stop and you may not be able to claim them again, even if your Universal Credit claim is refused. Citizens Advice’s Help to Claim service can advise you for free.",
+          "proposedValue": "Before you apply, check whether you’ll be better off. Some benefits may stop and you may not be able to claim them again, even if your Universal Credit claim is refused. Citizens Advice’s Help to Claim service can advise you for free. The Universal Credit phone line is closed on 25 and 28 December 2026 and 1 January 2027. DWP lists 8am–5pm on 31 December and a return to usual weekday hours on 4 January. Check the GOV.UK contact page for the full schedule.",
+          "sourceUrl": "https://www.gov.uk/universal-credit/contact-universal-credit",
+          "reason": "DWP gives dated holiday exceptions that affect access to the phone route.",
+          "evidence": "DWP’s table explicitly lists the three closure days, 8am–5pm on 31 December, and 8am–6pm on 4 January.",
+          "priority": "urgent"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "9d1f7b58a12cc229efb9a3b179a220b56e06349e47f32bd98f7a4e52938f475d"
+    },
+    {
+      "id": "barnet-recovery-college",
+      "status": "changes_found",
+      "summary": "Barnet Wellbeing confirms the college, Barnet resident route, course examples and short goal-setting assessment. Mind in Enfield and Barnet confirms its own enquiry form and learning email and explicitly says its Recovery College courses are free. The next course date and individual places were not confirmed.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://www.barnetwellbeing.org.uk/the-recovery-college",
+          "note": "Barnet Wellbeing states the partnership, local criteria, course examples and its existing referral route.",
+          "ownerType": "provider",
+          "retrieval": "page"
+        },
+        {
+          "url": "https://www.mindeb.org.uk/services-for-individuals/wellbeing/recovery-college-courses/",
+          "note": "The delivery partner shows the named college, learning contact and enquiry form, and explicitly states the named programme’s courses are free.",
+          "ownerType": "provider",
+          "retrieval": "page"
+        }
+      ],
+      "findings": [
+        {
+          "field": "check",
+          "currentValue": "Check which courses are running, whether there is a fee and when the next one starts.",
+          "proposedValue": "Mind in Enfield and Barnet lists its Recovery College courses as free. Check which courses are running, when they start and whether places are available.",
+          "sourceUrl": "https://www.mindeb.org.uk/services-for-individuals/wellbeing/recovery-college-courses/",
+          "reason": "The delivery partner explicitly addresses the cost of the college’s named courses.",
+          "evidence": "The Recovery College page states that its courses are free and run with Barnet and Southgate College.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "1a21dc0a02f98bc84bd7abf443a0749c3eb7504972ec5567ba1cd2d012fe13d9"
+    },
+    {
+      "id": "brent-adult-care",
+      "status": "no_change_found",
+      "summary": "Brent Council confirms the existing Adult Social Care number, the contact and online self-assessment routes, and a free needs assessment. Its money guidance says care may be chargeable and explains financial assessment. The council warns that some forms are temporarily affected; no specific form outage, personal eligibility decision or holiday opening time was confirmed.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.brent.gov.uk/adult-social-care",
+          "note": "The main council page identifies the service and publishes the existing phone, online contact and ordinary opening details.",
+          "ownerType": "council",
+          "retrieval": "page"
+        },
+        {
+          "url": "https://www.brent.gov.uk/adult-social-care/how-to-get-adult-care-and-support",
+          "note": "It describes self-assessment submission and explicitly states free care needs assessment for the named criteria.",
+          "ownerType": "council",
+          "retrieval": "page"
+        },
+        {
+          "url": "https://www.brent.gov.uk/adult-social-care/paying-for-social-care",
+          "note": "It confirms that care may be chargeable and gives guidance on financial assessments.",
+          "ownerType": "council",
+          "retrieval": "page"
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "e7837f3df5545778ec523737878596ba89a5ea457bf4d521f21bb7097f61d1ab"
+    },
+    {
+      "id": "brent-allkind-befriending",
+      "status": "no_change_found",
+      "summary": "Allkind confirms the three-borough 18+ offer, moderate to high mental health needs, social isolation criteria, at least two hours per session, the existing service telephone and the stated individual funding and starting price. The access section says healthcare referral is required, although nearby wording about who can fill in a form is ambiguous. No self-referral right was confirmed.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://allkind.org.uk/adult-services/community-befriending/",
+          "note": "The provider specifies eligibility, available funding options, starting cost and extra expenses, the healthcare referral route and the service number. The payment figure is a starting rate.",
+          "ownerType": "provider",
+          "retrieval": "page"
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "6f3c33d00430db392283205b21ee62a9188ada206dc240a4e29f54f763d12252"
+    },
+    {
+      "id": "brent-ashford-place",
+      "status": "no_change_found",
+      "summary": "Ashford Place’s pages confirm its community offer, wellbeing and housing information, the Ask us for help route and existing centre telephone. Its housing page confirms option 3 for housing. The dedicated befriending extension, benefits workflow, holiday hours and costs were not independently confirmed.",
+      "checkedFields": [
+        "name",
+        "description",
+        "access",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.ashfordplace.org.uk/about-us",
+          "note": "The provider’s About page describes the community centre and links to activities, support and the Ask us for help route.",
+          "ownerType": "provider",
+          "retrieval": "page"
+        },
+        {
+          "url": "https://www.ashfordplace.org.uk/get-help-or-join/help-housing-or-homelessness",
+          "note": "The provider gives the main number and explicitly identifies option 3 as Housing; it does not describe befriending.",
+          "ownerType": "provider",
+          "retrieval": "page"
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "b44a06e0a899e3b58ba77698b7e47a9addf327b91d82abb490390b6d0609fd5e"
+    },
+    {
+      "id": "brent-hayaan",
+      "status": "no_change_found",
+      "summary": "The provider’s readable Hayaan page confirms culturally tailored support, workshops and casework, the Harrow project’s 18+ route and the existing organisation number. Indexed official text confirms the published Brent outreach time and place, although the older readable copy of that same Brent page omits the schedule. No specific upcoming or holiday session or expanded eligibility was confirmed.",
+      "checkedFields": [
+        "name",
+        "description",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.mindinharrow.org.uk/services/somali-hayaan-project/",
+          "note": "Mind describes the named offer, the Harrow criteria and contact. This older readable copy does not establish a specific Chalkhill session date.",
+          "ownerType": "provider",
+          "retrieval": "page"
+        },
+        {
+          "url": "https://www.mindinharrow.org.uk/supporting-mental-health-across-harrow-and-brent/",
+          "note": "The indexed provider version describes Monday 11.30am–2.30pm at Chalkhill; the older readable copy does not show that timetable. This is a limited check.",
+          "ownerType": "provider",
+          "retrieval": "official_indexed"
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "1dabbe3c26ddac169f7d2557bbd168e3cebe3c375886791a62650c12e47a4c45"
+    },
+    {
+      "id": "brent-indian-community-centre",
+      "status": "no_change_found",
+      "summary": "Brent Council and the provider confirm the SWAGAT Hall centre, its social activities and older residents’ tech support, and the matching organisation number. The provider homepage still lists Tech Made Easy for Seniors as free. Places, wider membership rules and other costs were not confirmed.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.brent.gov.uk/neighbourhoods-and-communities/community-directory/brent-indian-community-centre",
+          "note": "The council lists the centre’s audience, social activities and tech training at SWAGAT Hall, with its published contact.",
+          "ownerType": "council",
+          "retrieval": "page"
+        },
+        {
+          "url": "https://bi-cc.org.uk/classes/",
+          "note": "The separate classes page did not return readable content.",
+          "ownerType": "provider",
+          "retrieval": "failed"
+        },
+        {
+          "url": "https://bi-cc.org.uk/",
+          "note": "The provider homepage shows the matching centre information and labels Tech Made Easy for Seniors as free.",
+          "ownerType": "provider",
+          "retrieval": "page"
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "7b48366e18cf83870e3c9a1cffc8d919a46353319058a0d9cd48115ef7802c24"
     }
   ]
 }
