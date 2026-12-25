@@ -865,22 +865,23 @@
         "social",
         "volunteering"
       ],
-      "lastChecked": "2026-12-18",
-      "nextReview": "2027-01-15",
+      "lastChecked": "2026-12-25",
+      "nextReview": "2027-01-22",
       "sourceUrl": "https://www.brent.gov.uk/parks-leisure-and-healthy-living/sports-clubs-and-activities/sport-activity-finder/brent-cycling-campaign-formerly-brent-cyclists",
       "sourceOwner": "Brent Council",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-12-18",
+        "date": "2026-12-25",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
+          "who",
           "access",
           "url"
         ],
-        "notes": "Brent Council lists the local cycling group, rides, social events, email contact and monthly online meeting. The club site was not readable, so individual ride details and costs are unconfirmed.",
+        "notes": "Brent Council’s current readable listing now displays the group email mentioned on Navigator. The council and London Cycling Campaign both confirm the usual online meeting on the first Tuesday at 7pm and the group's rides and cycling work. No specific upcoming ride, cost or equipment requirement was confirmed.",
         "evidenceUrls": [
           "https://www.brent.gov.uk/parks-leisure-and-healthy-living/sports-clubs-and-activities/sport-activity-finder/brent-cycling-campaign-formerly-brent-cyclists",
           "https://lcc.org.uk/groups/lcc-local-groups/"
@@ -12094,7 +12095,7 @@
       "name": "Camden NHS Talking Therapies",
       "category": "Mental health and wellbeing",
       "description": "Free talking therapy for difficulties such as anxiety, depression, stress and sleep problems.",
-      "who": "Adults aged 18+ who live in Camden or are registered with a Camden GP.",
+      "who": "Adults aged 18+ registered with a Camden GP, or Camden residents who do not have a GP. If you live in Camden and your GP is elsewhere, ask the Camden team to confirm whether you can use the service.",
       "access": "Request an appointment online, call the Camden team or ask your GP to refer.",
       "check": "The team will assess which support fits your needs. This is not an urgent crisis service.",
       "url": "https://talkingtherapies.northlondonmentalhealth.nhs.uk/camden",
@@ -12107,22 +12108,23 @@
         "sleep",
         "self-referral"
       ],
-      "lastChecked": "2026-12-24",
-      "nextReview": "2027-01-21",
+      "lastChecked": "2026-12-25",
+      "nextReview": "2027-01-22",
       "sourceUrl": "https://www.camdenandislingtontalkingtherapies.nhs.uk/request-an-appointment/",
       "sourceOwner": "Camden and Islington NHS Talking Therapies",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-12-24",
+        "date": "2026-12-25",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
+          "who",
           "access",
           "url"
         ],
-        "notes": "North London NHS Foundation Trust’s current Camden page describes therapy for adults, names conditions it supports and provides a direct self-referral route. The old stored appointment URL did not return readable text. The Camden page mentions a Camden GP; indexed trust-wide guidance also mentions residents without a GP. The full rules for Camden residents without a Camden GP were not independently confirmed.",
+        "notes": "The Camden NHS page confirms the adult talking therapy offer and its self-referral link. The Trust’s readable About page gives the separate route for borough residents with no GP. Neither source confirms eligibility for a Camden resident registered with a GP elsewhere; the update advises checking with the team in that case.",
         "evidenceUrls": [
           "https://talkingtherapies.northlondonmentalhealth.nhs.uk/camden",
           "https://talkingtherapies.northlondonmentalhealth.nhs.uk/about-us"
@@ -12949,7 +12951,7 @@
       "description": "Specialist legal advice on housing, debt and welfare benefits, with some additional legal advice services.",
       "who": "Londoners on low incomes are the priority. For housing advice, people who live, work or study in Camden do not need to qualify for Legal Help. Eligibility differs by service.",
       "access": "For housing, use the online form on Monday. If you cannot complete it, call Monday or Wednesday, 10am to noon. Help filling it in is available on Monday only. For debt, call 020 7269 5455 Monday to Friday, 10am to 5pm, or use the debt form on the homepage. For welfare benefits, call the main number and leave a message.",
-      "check": "Housing capacity is limited. If you get no reply within five days, seek another adviser. The pro bono clinic offers one-off advice by phone, by appointment only. Check the centre’s website for availability.",
+      "check": "The housing advice page says the centre is closed for Christmas and plans to reopen on 4 January 2027. It links to alternative advice services if you cannot wait. At other times, housing capacity is limited. If you get no reply within five days, seek another adviser. The pro bono clinic offers one-off advice by phone, by appointment only. Check the centre’s website for availability.",
       "url": "https://www.marywardlegal.org.uk/",
       "phone": "020 7831 7079",
       "picture": "home",
@@ -12959,29 +12961,27 @@
         "benefits",
         "legal advice"
       ],
-      "lastChecked": "2026-12-17",
-      "nextReview": "2027-01-14",
+      "lastChecked": "2026-12-25",
+      "nextReview": "2027-01-22",
       "sourceUrl": "https://www.marywardlegal.org.uk/",
       "sourceOwner": "Mary Ward Legal Centre",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-12-17",
+        "date": "2026-12-25",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
           "who",
-          "access",
           "check",
           "phone",
           "url"
         ],
-        "notes": "Mary Ward confirms the housing, debt and benefits routes and the Camden exception to Legal Help eligibility for housing advice. Its pro bono page describes one-off telephone advice by appointment. The page still mentions a November target for the form, so check availability.",
+        "notes": "The provider confirms its free specialist housing, welfare and debt advice, and the Camden housing exception to Legal Help eligibility. The housing advice page has a Christmas closure notice and gives 4 January 2027 as its planned reopening; the homepage shows a conflicting year. The normal post-holiday appointment and telephone schedules were not confirmed.",
         "evidenceUrls": [
           "https://www.marywardlegal.org.uk/",
-          "https://www.marywardlegal.org.uk/legal-advice/housing-advice/",
-          "https://www.marywardlegal.org.uk/legal-advice/general-legal-advice/"
+          "https://www.marywardlegal.org.uk/legal-advice/housing-advice/"
         ]
       }
     },
@@ -22197,7 +22197,7 @@
       "name": "Surrey and North East Hampshire mental health crisis line",
       "category": "Urgent help",
       "description": "Round-the-clock telephone support during a mental health crisis for you or someone you are concerned about.",
-      "who": "People of all ages in Surrey or North East Hampshire who need urgent mental health support.",
+      "who": "People aged 6 and over in Surrey or North East Hampshire who need urgent mental health support.",
       "access": "Call the free crisis line or choose the mental health option when calling NHS 111. The NHS page lists Relay UK and an SMS option for adults aged 18 and over who have hearing or speech difficulties.",
       "check": "Available 24 hours a day. In immediate danger or a medical emergency, call 999.",
       "url": "https://www.sabp.nhs.uk/crisis-helpline",
@@ -22210,14 +22210,14 @@
         "mental health",
         "North East Hampshire"
       ],
-      "lastChecked": "2026-12-14",
-      "nextReview": "2027-01-11",
+      "lastChecked": "2026-12-25",
+      "nextReview": "2027-01-22",
       "sourceUrl": "https://www.sabp.nhs.uk/our-services/mental-health/safe-havens",
       "sourceOwner": "Surrey and Borders Partnership NHS Foundation Trust",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-12-14",
+        "date": "2026-12-25",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -22228,11 +22228,11 @@
           "phone",
           "url"
         ],
-        "notes": "The Trust confirms the listed phone contact, NHS mental health option, round-the-clock support without an appointment, Relay access and the adult SMS route for people with speech or hearing difficulties. The Trust confirms that the free telephone service covers all ages in Surrey and North East Hampshire.",
+        "notes": "The NHS trust confirms that this free urgent mental health service operates round the clock in Surrey and North East Hampshire. Its dedicated urgent-help page explicitly gives a lower age of six; the separate Safe Havens have their own eligibility. The service page still lists the existing direct contact and the accessible contact routes.",
         "evidenceUrls": [
-          "https://www.sabp.nhs.uk/crisis-helpline",
           "https://www.sabp.nhs.uk/our-services/mental-health/safe-havens",
-          "https://www.sabp.nhs.uk/help"
+          "https://www.sabp.nhs.uk/crisis-helpline",
+          "https://www.sabp.nhs.uk/our-services/mental-health/mental-health-crisis-support"
         ]
       }
     },
@@ -24856,8 +24856,8 @@
       "name": "Ealing NHS Talking Therapies",
       "category": "Mental health and wellbeing",
       "description": "Free talking therapies for difficulties such as anxiety, low mood and stress.",
-      "who": "Adults aged 18+ who live in Ealing or have a GP in the London Borough of Ealing.",
-      "access": "Refer yourself online or call the team. A GP can also refer.",
+      "who": "People who live in Ealing or have an Ealing GP. Adults aged 18+ can self-refer. People aged 16–17 can use the service only if their GP or Child and Adolescent Mental Health Services (CAMHS) team refers them.",
+      "access": "If you’re aged 18 or over, refer yourself online or call the team. A GP can also refer. If you’re 16 or 17, ask your GP or CAMHS team to refer you.",
       "check": "An assessment helps decide the support offered. This is not an urgent crisis service.",
       "url": "https://www.westlondon.nhs.uk/Ealing-talking-therapies",
       "phone": "020 3830 5640",
@@ -24868,14 +24868,14 @@
         "therapy",
         "self-referral"
       ],
-      "lastChecked": "2026-12-19",
-      "nextReview": "2027-01-16",
+      "lastChecked": "2026-12-25",
+      "nextReview": "2027-01-22",
       "sourceUrl": "https://www.westlondon.nhs.uk/Ealing-talking-therapies",
       "sourceOwner": "West London NHS Trust",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-12-19",
+        "date": "2026-12-25",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -24886,7 +24886,7 @@
           "phone",
           "url"
         ],
-        "notes": "The current NHS page confirms free talking therapies for adults who either live in Ealing or have an Ealing GP, with self-referral available. The existing eligibility wording is less precise than the source.",
+        "notes": "The NHS confirms free talking therapy for people who live in Ealing or have an Ealing GP, with online self-referral for adults and the existing team number. It specifically says that people aged 16–17 can be seen through their GP or CAMHS and cannot self-refer.",
         "evidenceUrls": [
           "https://www.westlondon.nhs.uk/Ealing-talking-therapies"
         ]
@@ -25923,7 +25923,7 @@
       "description": "A community space for friendship, activities and support with mental health and wellbeing.",
       "who": "People in Ealing with a mental health diagnosis.",
       "access": "Ask a mental health practitioner, occupational therapist, social prescriber or GP to refer.",
-      "check": "Professional referral and induction are required; it is not a drop-in. Membership is £20 a year. Open Monday to Friday, 3–7pm, including bank holidays that fall on a weekday.",
+      "check": "Professional referral and induction are required; it is not a drop-in. The NHS page lists membership at £20 a year. The operator lists Hub hours as Monday, Wednesday and Friday, 3–7pm; the NHS page still lists Monday to Friday. Confirm opening days, bank holiday hours and the membership fee with the centre before travelling.",
       "url": "https://www.westlondon.nhs.uk/our-services/adult/mental-health-services/solace-centre",
       "phone": "020 8567 6189",
       "picture": "community",
@@ -25933,14 +25933,14 @@
         "activities",
         "peer support"
       ],
-      "lastChecked": "2026-12-19",
-      "nextReview": "2027-01-16",
+      "lastChecked": "2026-12-25",
+      "nextReview": "2027-01-22",
       "sourceUrl": "https://www.westlondon.nhs.uk/our-services/adult/mental-health-services/solace-centre",
       "sourceOwner": "West London NHS Trust",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-12-19",
+        "date": "2026-12-25",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -25951,9 +25951,10 @@
           "phone",
           "url"
         ],
-        "notes": "The current NHS page confirms the Solace Centre offer, Ealing eligibility, professional referral and induction, annual membership charge, weekday opening hours and contact details. The timetable note can be made specific.",
+        "notes": "The NHS page and Social Interest Group both confirm the Ealing service and a professional referral route. The operator now lists the Hub as open Monday, Wednesday and Friday, 3–7pm; the NHS still lists weekdays and weekday bank holidays. The NHS lists £20 annual membership. The revised note shows both schedules and asks visitors to confirm before travelling.",
         "evidenceUrls": [
-          "https://www.westlondon.nhs.uk/our-services/adult/mental-health-services/solace-centre"
+          "https://www.westlondon.nhs.uk/our-services/adult/mental-health-services/solace-centre",
+          "https://socialinterestgroup.org.uk/our-services/solace-community-outreach-and-resettlement/"
         ]
       }
     },
@@ -26182,8 +26183,8 @@
         "carers",
         "wellbeing"
       ],
-      "lastChecked": "2026-12-19",
-      "nextReview": "2027-01-16",
+      "lastChecked": "2026-12-25",
+      "nextReview": "2027-01-22",
       "sourceUrl": "https://www.westlondon.nhs.uk/our-services/adult/mental-health-services/recovery-college",
       "sourceOwner": "West London NHS Trust",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -26191,7 +26192,7 @@
         "carers"
       ],
       "sourceCheck": {
-        "date": "2026-12-19",
+        "date": "2026-12-25",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -26202,7 +26203,7 @@
           "phone",
           "url"
         ],
-        "notes": "The NHS page confirms the free co-produced college and enrolment route, and explicitly states that it is for people aged 18 and over.",
+        "notes": "West London NHS Trust confirms free courses for people aged 18 or over living, working or studying in the three boroughs, with peer and practitioner trainers. It explains online enrolment, booking and orientation appointments and lists the current college number. Places and individual learning adjustments were not confirmed.",
         "evidenceUrls": [
           "https://www.westlondon.nhs.uk/our-services/adult/mental-health-services/recovery-college"
         ]

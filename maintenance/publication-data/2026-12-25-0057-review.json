@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "kind": "source_reviews",
+  "sourceDay": "2026-12-25",
+  "applied": [
+    {
+      "id": "surrey-crisis-line",
+      "checkedOn": "2026-12-25",
+      "fields": [
+        "who"
+      ],
+      "beforeFingerprint": "615d2f407f512b1878ed2426d8901ed11febd8d61702e0ada6738a20b518257b",
+      "afterFingerprint": "70057fefa27412e4f86366c1211db64b1afc825abc2fde55b5c94443e07f1b3e"
+    },
+    {
+      "id": "camden-mary-ward",
+      "checkedOn": "2026-12-25",
+      "fields": [
+        "check"
+      ],
+      "beforeFingerprint": "3d4f03c1407df370fadf521e1102fbe257cfc5b96f3bef6b1d5eaaae0764d4cc",
+      "afterFingerprint": "7ddebc0519e1bf64988eb86b49242ba13e670b6d1a78be684b2e31f66fa26aea"
+    },
+    {
+      "id": "brent-cycling-campaign",
+      "checkedOn": "2026-12-25",
+      "fields": [],
+      "beforeFingerprint": "863d765eb84abbebda03e1bf6646a89530996829330321fabfa04546eab95174",
+      "afterFingerprint": "863d765eb84abbebda03e1bf6646a89530996829330321fabfa04546eab95174"
+    },
+    {
+      "id": "camden-talking-therapies",
+      "checkedOn": "2026-12-25",
+      "fields": [
+        "who"
+      ],
+      "beforeFingerprint": "a9c2b028b57489d898238b826d5118ff8d2503e03b4a0069ac90e7e5db5f3d78",
+      "afterFingerprint": "24d4c0ce32e3177bd89f2d5dea721c24c97bc91afb22dd5950028283e3ddb9e5"
+    },
+    {
+      "id": "ealing-recovery-college",
+      "checkedOn": "2026-12-25",
+      "fields": [],
+      "beforeFingerprint": "70dfa7b596592b65e9a27fedbfb93a78934e597d450214ca5daacb579d825892",
+      "afterFingerprint": "70dfa7b596592b65e9a27fedbfb93a78934e597d450214ca5daacb579d825892"
+    },
+    {
+      "id": "ealing-solace-centre",
+      "checkedOn": "2026-12-25",
+      "fields": [
+        "check"
+      ],
+      "beforeFingerprint": "a25044d5e674ec4c1e2fc9f2e84d1ae3223597c22a07451c5984926e753c216a",
+      "afterFingerprint": "b6b5c75689c3e4ed8c459487739646578d74d5b0e2d4e5b5f07c4503b713c4f2"
+    },
+    {
+      "id": "ealing-talking-therapies",
+      "checkedOn": "2026-12-25",
+      "fields": [
+        "who",
+        "access"
+      ],
+      "beforeFingerprint": "e5aed6fe57f5cbe8ba45ef2161c168e2ef84f1ae75657d8c89d60341b83a35d5",
+      "afterFingerprint": "c85587d27ec5512eec7070ba3ec601a3aec87f16424e9d7435eec6254ae53b46"
+    }
+  ],
+  "skipped": []
+}
