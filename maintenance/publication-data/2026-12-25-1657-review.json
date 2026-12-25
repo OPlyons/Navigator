@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "kind": "source_reviews",
+  "sourceDay": "2026-12-25",
+  "applied": [
+    {
+      "id": "wider-universal-credit-claim",
+      "checkedOn": "2026-12-25",
+      "fields": [
+        "check"
+      ],
+      "beforeFingerprint": "9d1f7b58a12cc229efb9a3b179a220b56e06349e47f32bd98f7a4e52938f475d",
+      "afterFingerprint": "0b70a8617b1235e06a562620567e4446d3ce2e937ea5358e4d91ed81e8c13325"
+    },
+    {
+      "id": "barnet-recovery-college",
+      "checkedOn": "2026-12-25",
+      "fields": [
+        "check"
+      ],
+      "beforeFingerprint": "1a21dc0a02f98bc84bd7abf443a0749c3eb7504972ec5567ba1cd2d012fe13d9",
+      "afterFingerprint": "47e073cef20b6b2a81e6b58c818ee9e02cc5a44508e94b1478160ced854cdb7d"
+    },
+    {
+      "id": "brent-adult-care",
+      "checkedOn": "2026-12-25",
+      "fields": [],
+      "beforeFingerprint": "e7837f3df5545778ec523737878596ba89a5ea457bf4d521f21bb7097f61d1ab",
+      "afterFingerprint": "e7837f3df5545778ec523737878596ba89a5ea457bf4d521f21bb7097f61d1ab"
+    },
+    {
+      "id": "brent-allkind-befriending",
+      "checkedOn": "2026-12-25",
+      "fields": [],
+      "beforeFingerprint": "6f3c33d00430db392283205b21ee62a9188ada206dc240a4e29f54f763d12252",
+      "afterFingerprint": "6f3c33d00430db392283205b21ee62a9188ada206dc240a4e29f54f763d12252"
+    },
+    {
+      "id": "brent-ashford-place",
+      "checkedOn": "2026-12-25",
+      "fields": [],
+      "beforeFingerprint": "b44a06e0a899e3b58ba77698b7e47a9addf327b91d82abb490390b6d0609fd5e",
+      "afterFingerprint": "b44a06e0a899e3b58ba77698b7e47a9addf327b91d82abb490390b6d0609fd5e"
+    },
+    {
+      "id": "brent-hayaan",
+      "checkedOn": "2026-12-25",
+      "fields": [],
+      "beforeFingerprint": "1dabbe3c26ddac169f7d2557bbd168e3cebe3c375886791a62650c12e47a4c45",
+      "afterFingerprint": "1dabbe3c26ddac169f7d2557bbd168e3cebe3c375886791a62650c12e47a4c45"
+    },
+    {
+      "id": "brent-indian-community-centre",
+      "checkedOn": "2026-12-25",
+      "fields": [],
+      "beforeFingerprint": "7b48366e18cf83870e3c9a1cffc8d919a46353319058a0d9cd48115ef7802c24",
+      "afterFingerprint": "7b48366e18cf83870e3c9a1cffc8d919a46353319058a0d9cd48115ef7802c24"
+    }
+  ],
+  "skipped": []
+}
