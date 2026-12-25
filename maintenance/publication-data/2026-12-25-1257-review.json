@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "kind": "source_reviews",
+  "sourceDay": "2026-12-25",
+  "applied": [
+    {
+      "id": "camden-discovered-dcd22999580d",
+      "checkedOn": "2026-12-25",
+      "fields": [
+        "check"
+      ],
+      "beforeFingerprint": "e74d4fb0e5973c9213a5e74cb7168f474060a8ae515031184aeb989885387747",
+      "afterFingerprint": "13020ef18a9aeb683f5d95d96dad33a4b78da8ff2d940afe24b0e84b4e107415"
+    },
+    {
+      "id": "hillingdon-healthwatch",
+      "checkedOn": "2026-12-25",
+      "fields": [],
+      "beforeFingerprint": "4235d845779e4270fd725dfee03dd3fff433d462c33153fdcf01e7de802dcfcb",
+      "afterFingerprint": "4235d845779e4270fd725dfee03dd3fff433d462c33153fdcf01e7de802dcfcb"
+    },
+    {
+      "id": "milton-keynes-healthwatch",
+      "checkedOn": "2026-12-25",
+      "fields": [
+        "phone",
+        "access"
+      ],
+      "beforeFingerprint": "658b608767190910b386d804a0d110ccb65470e19f5f1d5ad48524bc95bcc18d",
+      "afterFingerprint": "913326d7f16cb733d2a9334ee7102402925279ff072f90ffc3fd3307cd009a6c"
+    },
+    {
+      "id": "milton-keynes-moon-stars-yoga",
+      "checkedOn": "2026-12-25",
+      "fields": [
+        "access",
+        "check"
+      ],
+      "beforeFingerprint": "8999d4249258bc63fef9c3b0b75c63e7f7dad2f519f607301b1c8b867bba0331",
+      "afterFingerprint": "32856a5a59bb8d6718b30c9b6cf71d7530102212da86097fdfb6c086c11704c4"
+    },
+    {
+      "id": "harrow-discovered-4a4be2415f45",
+      "checkedOn": "2026-12-25",
+      "fields": [],
+      "beforeFingerprint": "4df52d18dcc230f78b321d083f7c0d59ea599db7b4242f84f5e25b3a77783299",
+      "afterFingerprint": "4df52d18dcc230f78b321d083f7c0d59ea599db7b4242f84f5e25b3a77783299"
+    },
+    {
+      "id": "hammersmith-fulham-discovered-82ad1b34fa3f",
+      "checkedOn": "2026-12-25",
+      "fields": [],
+      "beforeFingerprint": "8dc1488fcce9a44d74f2572330c8346c1b6ab71a2480844dcd52c6b512e2e770",
+      "afterFingerprint": "8dc1488fcce9a44d74f2572330c8346c1b6ab71a2480844dcd52c6b512e2e770"
+    },
+    {
+      "id": "hounslow-discovered-6895c1c99c9d",
+      "checkedOn": "2026-12-25",
+      "fields": [
+        "check"
+      ],
+      "beforeFingerprint": "a5b40ef135b042ffcff620e10d46106b6998b674899451d3310cc7356405e730",
+      "afterFingerprint": "2d329e299a6045153a84f7a969ef2cc75820930a5f4056f2d32811dcaace50c1"
+    },
+    {
+      "id": "richmond-upon-thames-discovered-d274dd1c200f",
+      "checkedOn": "2026-12-25",
+      "fields": [],
+      "beforeFingerprint": "3cdd1a1e007405559896e4d7a08eac6b5a03a6e9910d421a84a102c10bb40ac7",
+      "afterFingerprint": "3cdd1a1e007405559896e4d7a08eac6b5a03a6e9910d421a84a102c10bb40ac7"
+    }
+  ],
+  "skipped": []
+}
