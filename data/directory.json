@@ -14549,8 +14549,8 @@
         "social care",
         "complaints"
       ],
-      "lastChecked": "2026-12-21",
-      "nextReview": "2027-01-18",
+      "lastChecked": "2026-12-25",
+      "nextReview": "2027-01-22",
       "sourceUrl": "https://www.cnwl.nhs.uk/patients-and-carers/patient-and-carer-involvement/support-and-involvement-organisations",
       "sourceOwner": "CNWL NHS Foundation Trust",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -14558,18 +14558,18 @@
         "carers"
       ],
       "sourceCheck": {
-        "date": "2026-12-21",
+        "date": "2026-12-25",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
           "access",
-          "url"
+          "check"
         ],
-        "notes": "Healthwatch Hillingdon's own website is readable again and provides current routes for feedback, advice, complaints information and involvement. Replace the older NHS directory route and remove the statement that the local website is unavailable.",
+        "notes": "CNWL names Healthwatch Hillingdon, and indexed provider content confirms its feedback and information role and guidance on raising complaints. The provider homepage did not render, so this is a limited check and does not verify every online route. Healthwatch cannot investigate an individual formal complaint or make it on someone’s behalf.",
         "evidenceUrls": [
           "https://www.cnwl.nhs.uk/patients-and-carers/patient-and-carer-involvement/support-and-involvement-organisations",
-          "https://healthwatchhillingdon.org.uk/"
+          "https://healthwatchhillingdon.org.uk/help-making-complaint"
         ]
       }
     },
@@ -17101,10 +17101,10 @@
       "category": "Voice and advocacy",
       "description": "Share experiences of health and social care, or ask for help finding information about local services.",
       "who": "People using health or social care in Milton Keynes, including families and carers.",
-      "access": "Call 01908 698800 or email info@healthwatchmiltonkeynes.co.uk. The council page links to the local Healthwatch website and provides current contact details.",
+      "access": "Call 01908 736005 or email info@healthwatchmiltonkeynes.co.uk. The council page lists these enquiry details and links to the local Healthwatch website.",
       "check": "Healthwatch listens and signposts; it is not a clinical or emergency service. Ask about help with your particular concern.",
       "url": "https://www.milton-keynes.gov.uk/adult-social-care/adult-social-care-directory/healthwatch-milton-keynes",
-      "phone": "01908 698800",
+      "phone": "01908 736005",
       "picture": "talk",
       "tags": [
         "feedback",
@@ -17113,8 +17113,8 @@
         "signposting",
         "voice"
       ],
-      "lastChecked": "2026-12-21",
-      "nextReview": "2027-01-18",
+      "lastChecked": "2026-12-25",
+      "nextReview": "2027-01-22",
       "sourceUrl": "https://www.milton-keynes.gov.uk/adult-social-care/adult-social-care-directory/healthwatch-milton-keynes",
       "sourceOwner": "Milton Keynes City Council",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -17122,18 +17122,20 @@
         "carers"
       ],
       "sourceCheck": {
-        "date": "2026-12-21",
+        "date": "2026-12-25",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
+          "who",
           "access",
           "phone",
           "url"
         ],
-        "notes": "Milton Keynes City Council still describes Healthwatch Milton Keynes as the local health and social-care champion and information route, but now lists 01908 698800 rather than the directory's 01908 736005.",
+        "notes": "Milton Keynes City Council confirms the feedback and information service and now lists 01908 736005 for enquiries. Healthwatch England’s indexed directory corroborates that number, and the council confirms the existing email. An older notice lists the previous number; the current status of that old number is not assumed.",
         "evidenceUrls": [
-          "https://www.milton-keynes.gov.uk/adult-social-care/adult-social-care-directory/healthwatch-milton-keynes"
+          "https://www.milton-keynes.gov.uk/adult-social-care/adult-social-care-directory/healthwatch-milton-keynes",
+          "https://www.healthwatch.co.uk/local-healthwatch/healthwatch-milton-keynes"
         ]
       }
     },
@@ -35227,8 +35229,8 @@
       "category": "Sport and movement",
       "description": "Group Vinyasa yoga in Downs Barn, Milton Keynes. The provider also advertises occasional sound baths.",
       "who": "People interested in local yoga; ask the teacher about age requirements and suitability.",
-      "access": "Use the provider website to enquire or book. It advertises Monday Vinyasa yoga at 7pm in Downs Barn; confirm the next session before travelling.",
-      "check": "Ask about current prices, availability and access needs. The provider says yoga sessions use aromatherapy and candlelight.",
+      "access": "Use the provider website to enquire or book. It lists Monday Vinyasa at 7pm in Downs Barn and advertises a Tuesday class at 6pm from 5 January 2027. Confirm the next session before travelling.",
+      "check": "The provider lists Monday Vinyasa at £10 per session or £30 for four consecutive lessons, with aromatherapy and candlelight. Confirm current charges, availability and access needs before booking.",
       "url": "https://www.moonandstarsyoga.co.uk/",
       "phone": "",
       "picture": "community",
@@ -35238,8 +35240,8 @@
         "Milton Keynes",
         "Cross and Stable Church"
       ],
-      "lastChecked": "2026-12-21",
-      "nextReview": "2027-01-18",
+      "lastChecked": "2026-12-25",
+      "nextReview": "2027-01-22",
       "sourceUrl": "https://www.moonandstarsyoga.co.uk/",
       "sourceOwner": "Moon and Stars Yoga",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -35249,7 +35251,7 @@
         "wellbeing"
       ],
       "sourceCheck": {
-        "date": "2026-12-21",
+        "date": "2026-12-25",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -35258,9 +35260,10 @@
           "check",
           "url"
         ],
-        "notes": "The provider still advertises Monday 7pm Vinyasa yoga with aromatherapy and occasional sound baths, but now gives Downs Barn rather than Cross and Stable Church as the Milton Keynes location.",
+        "notes": "The provider confirms Monday Vinyasa at 7pm in Downs Barn, optional occasional sound baths and a booking route. The home page advertises an additional Tuesday class at 6pm starting 5 January 2027. The Monday class page lists candlelight and aromatherapy and gives £10 per session or £30 for four consecutive lessons. No places, age rules or individual adjustments were confirmed.",
         "evidenceUrls": [
-          "https://www.moonandstarsyoga.co.uk/"
+          "https://www.moonandstarsyoga.co.uk/",
+          "https://www.moonandstarsyoga.co.uk/experiences/yoga-classes/"
         ]
       }
     },
@@ -37790,11 +37793,11 @@
         "Housing and homelessness"
       ],
       "audiences": [],
-      "lastChecked": "2026-12-22",
-      "nextReview": "2027-01-19",
+      "lastChecked": "2026-12-25",
+      "nextReview": "2027-01-22",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "sourceCheck": {
-        "date": "2026-12-22",
+        "date": "2026-12-25",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -37806,7 +37809,7 @@
           "url",
           "coverage"
         ],
-        "notes": "FirmFoundation still lists the Harrow food, shower and chat drop-in for people with no accommodation who are sleeping rough, with the published weekly hours and Welldon Centre address. Its readable current contact page now directly confirms the office number already described in the access text, supporting addition to the structured phone field. Charges and shelter places were not inferred.",
+        "notes": "FirmFoundation confirms its Welldon Centre food and shower drop-in for people without accommodation sleeping rough in Harrow, the existing office number and regular Monday, Wednesday and Friday timetable. Charges, holiday opening and any shelter places were not confirmed.",
         "evidenceUrls": [
           "https://firmfoundation.org.uk/how-to-get-referred/",
           "https://firmfoundation.org.uk/contact-us/"
@@ -39399,11 +39402,11 @@
         "cannot afford food"
       ],
       "audiences": [],
-      "lastChecked": "2026-12-22",
-      "nextReview": "2027-01-19",
+      "lastChecked": "2026-12-25",
+      "nextReview": "2027-01-22",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "sourceCheck": {
-        "date": "2026-12-22",
+        "date": "2026-12-25",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -39411,11 +39414,11 @@
           "who",
           "access",
           "check",
-          "coverage",
           "phone",
-          "url"
+          "url",
+          "coverage"
         ],
-        "notes": "Hammersmith and Fulham Foodbank's readable pages confirm the emergency food-parcel offer, local referral and voucher route, borough-resident collection coverage, collection by another person and exceptional delivery for health-related access barriers. The current locations page also gives a foodbank telephone number that is missing from the listing. Add that supported contact; no availability or delivery entitlement was inferred.",
+        "notes": "Hammersmith and Fulham Foodbank confirms the voucher route for residents, referral from a local agency, routes to find an agency, the public telephone and collection sites. Its FAQ confirms collection by another person and delivery only by exception when health prevents attendance and no one can collect. No holiday collection slot was confirmed.",
         "evidenceUrls": [
           "https://hammersmithfulham.foodbank.org.uk/get-help/how-to-get-help/",
           "https://hammersmithfulham.foodbank.org.uk/locations/",
@@ -39648,7 +39651,7 @@
       "description": "Emergency food parcels and basic supplies for households struggling to afford food.",
       "who": "People living in the London Borough of Hounslow who need emergency food.",
       "access": "Ask a registered FoodBox partner, such as the council Community Hub, about a voucher. If you are unsure where to start, call 07719 891787 or email info@hounslowfoodbox.org.uk and ask for help finding a partner.",
-      "check": "You cannot refer yourself. You need a new voucher for each parcel, with up to eight referrals in 12 months. Wait for FoodBox to confirm your parcel is ready. If you get a text, collect within five days of the text or you’ll need a new voucher. Bring your five-digit collection number.",
+      "check": "You cannot refer yourself. You need a new voucher for each parcel, with up to eight referrals in 12 months. Wait for FoodBox to say your parcel is ready. If you get a text, collect within five days or you’ll need a new voucher. Bring your five-digit collection number. A friend or family member can collect using that number. If you’re isolating or have limited mobility or health issues, ask FoodBox about delivery, which depends on volunteer drivers.",
       "coverage": "London Borough of Hounslow; collection in Brentford.",
       "url": "https://hounslowfoodbox.org.uk/need-support/",
       "sourceUrl": "https://hounslowfoodbox.org.uk/need-support/",
@@ -39665,11 +39668,11 @@
         "Brentford"
       ],
       "audiences": [],
-      "lastChecked": "2026-12-22",
-      "nextReview": "2027-01-19",
+      "lastChecked": "2026-12-25",
+      "nextReview": "2027-01-22",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "sourceCheck": {
-        "date": "2026-12-22",
+        "date": "2026-12-25",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -39677,13 +39680,14 @@
           "who",
           "access",
           "check",
-          "coverage",
           "phone",
-          "url"
+          "url",
+          "coverage"
         ],
-        "notes": "Hounslow Community FoodBox's readable support page confirms the Hounslow-resident offer, partner referral, one voucher per parcel, a maximum of eight referrals in 12 months, collection confirmation, the five-day voucher window and Brentford collection. It also publishes an office telephone number and says people who cannot self-refer may use that number or email for help finding a referral partner. Add the supported phone and phone route; no parcel or delivery availability was inferred.",
+        "notes": "FoodBox confirms borough residency, referral by a registered partner, no self-referral, one voucher per parcel, the published eight-referral cap, the five-day collection deadline after a text, and the collection number. It also describes proxy collection and delivery for people who need to isolate or have limited mobility or health issues, subject to volunteer drivers. Holiday collection times were not confirmed.",
         "evidenceUrls": [
-          "https://hounslowfoodbox.org.uk/need-support/"
+          "https://hounslowfoodbox.org.uk/need-support/",
+          "https://hounslowfoodbox.org.uk/"
         ]
       }
     },
@@ -39987,11 +39991,11 @@
         "cannot afford food"
       ],
       "audiences": [],
-      "lastChecked": "2026-12-22",
-      "nextReview": "2027-01-19",
+      "lastChecked": "2026-12-25",
+      "nextReview": "2027-01-22",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "sourceCheck": {
-        "date": "2026-12-22",
+        "date": "2026-12-25",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -39999,15 +40003,13 @@
           "who",
           "access",
           "check",
-          "coverage",
-          "phone",
-          "url"
+          "url",
+          "coverage"
         ],
-        "notes": "Richmond Foodbank's readable provider pages confirm the voucher route, Citizens Advice access, collection-centre coverage and Ham Youth Centre's temporary refurbishment closure. Its current contact page explicitly says the former mobile number is no longer in use and directs people to 020 8940 0274, with the line monitored on Monday or Thursday afternoons. The supported telephone addition is ready to publish; no reopening date or festive hours were inferred.",
+        "notes": "Richmond Foodbank confirms the emergency voucher requirement, its Citizens Advice Richmond route and help finding a suitable referral agency. Its locations page still marks Ham Youth Centre temporarily closed for refurbishment. Other sites remain listed, but specific holiday openings and the listing’s general phone were not independently confirmed in this check.",
         "evidenceUrls": [
           "https://richmond.foodbank.org.uk/get-help/how-to-get-help/",
-          "https://richmond.foodbank.org.uk/locations/",
-          "https://richmond.foodbank.org.uk/contact-us/"
+          "https://richmond.foodbank.org.uk/locations/"
         ]
       }
     },
@@ -40984,7 +40986,7 @@
       "description": "Free and independent legal advice and representation covering employment, housing, welfare benefits, asylum and immigration law.",
       "who": "People living, working or studying in Camden who need help in one of the law centre's advice areas.",
       "access": "Use the online contact form on the provider website to ask for help.",
-      "check": "Contact the law centre first to confirm that it can take your issue and whether funding or other eligibility criteria apply.",
+      "check": "The law centre says it is closed from 5pm on 23 December 2026 until 10am on 4 January 2027. Its homepage lists other services for holiday enquiries. At other times, contact the centre to confirm it can take your issue and whether funding or other eligibility criteria apply.",
       "coverage": "People living, working or studying in Camden and Brent; this listing records the Camden service.",
       "url": "https://nwllc.org.uk/",
       "sourceUrl": "https://nwllc.org.uk/",
@@ -40996,11 +40998,11 @@
         "Legal advice and rights"
       ],
       "audiences": [],
-      "lastChecked": "2026-12-21",
-      "nextReview": "2027-01-18",
+      "lastChecked": "2026-12-25",
+      "nextReview": "2027-01-22",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "sourceCheck": {
-        "date": "2026-12-21",
+        "date": "2026-12-25",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -41008,14 +41010,13 @@
           "who",
           "access",
           "check",
-          "phone",
-          "url",
-          "coverage"
+          "coverage",
+          "url"
         ],
-        "notes": "The law centre’s current pages confirm free independent legal advice in the listed areas, Camden coverage, the online route and a Camden telephone helpline with limited published hours.",
+        "notes": "North West London Law Centres confirms free specialist advice and representation for people who live, work or study in Camden and Brent. The provider now says it is closed from 5pm on 23 December 2026 and will reopen at 10am on 4 January 2027. Its homepage lists other services for holiday enquiries. Catering for a particular case or eligibility for Legal Aid was not confirmed.",
         "evidenceUrls": [
           "https://nwllc.org.uk/",
-          "https://nwllc.org.uk/contact"
+          "https://nwllc.org.uk/contact-form"
         ]
       }
     },
