@@ -1,7 +1,7 @@
 # New resource suggestions
 
 Last saved search: 2026-12-25. 180 of 300 area/category combinations attempted.
-30 resources await publication. Search coverage is limited, not exhaustive.
+27 resources await publication. Search coverage is limited, not exhaustive.
 
 Candidates are public-source research only. They have not been added to the public directory. Eligible additions publish automatically after the normal quality checks; uncertain cases remain flagged. Existing listing reviews have their own progress and limits.
 
@@ -372,44 +372,4 @@ Category: Culture, identity and belonging
 - Evidence: Westminster Council's current page establishes an open community venue with a clear address, hours and drop-in route, plus regular creative, cultural and social activities intended to connect local residents.
 - Limitations: The current page does not state that every activity is free or publish complete booking, age and accessibility details for each session. People should check the latest programme before attending.
 - Source: <https://www.westminster.gov.uk/leisure-libraries-and-community/community-hubs/lilestone-street-community-hub> — The current council page describes the Church Street location, regular public opening hours, drop-in access, community café, free creative sessions, social groups, cultural events, family activity and current contact route.
-
-## Hounslow Safe Space — hounslow
-Candidate: discovery-351becad985dee780dba. Source checked: 2026-12-25.
-Category: Urgent help
-- What it offers: Drop-in, non-clinical support for people experiencing mental distress. Staff can help people find ways to cope in the moment and connect with local support.
-- Who: Adults aged 18 or over who live in Hounslow, use a GP in the borough, or care for someone who lives there.
-- Access: Drop in at the Bridgelink Centre, 373 Summerwood Road, Isleworth, TW7 7QR. Check the NHS page for the last drop-in time before travelling.
-- Costs/checks: Check current drop-in hours and ask about access needs if relevant.
-- Coverage: Hounslow branch of West London Safe Spaces, based in Isleworth.
-- Website: <https://www.westlondon.nhs.uk/our-services/adult/mental-health-services/safe-spaces>
-- Evidence: The NHS trust lists a separate Hounslow branch under its Safe Spaces service and describes age and catchment criteria, the walk-in access route and the venue.
-- Limitations: Current capacity and accessibility arrangements were not established. Crisis contact numbers were omitted and should be checked by a person before inclusion.
-- Source: <https://www.westlondon.nhs.uk/our-services/adult/mental-health-services/safe-spaces> — Identifies the Hounslow location, age and geographic criteria, drop-in access and types of support.
-
-## POhWER — independent advocacy in Hounslow — hounslow
-Candidate: discovery-e94257cd67e9067db249. Source checked: 2026-12-25.
-Category: Voice and advocacy
-- What it offers: Independent support to help people express their views in decisions about health or social care. Local routes include Care Act advocacy, mental health and mental capacity advocacy, and NHS complaints advocacy.
-- Who: People who meet the criteria for one of POhWER's Hounslow advocacy services. Eligibility differs by type.
-- Access: Contact POhWER using the Hounslow service page to ask about the right route. The page lists contact details and referral forms for the different services.
-- Costs/checks: Hounslow Council says the service is free. Ask POhWER which criteria and referral arrangements apply to your situation.
-- Coverage: London Borough of Hounslow. Some routes have specific care or hospital eligibility.
-- Website: <https://www.pohwer.net/hounslow>
-- Evidence: POhWER describes four local advocacy routes and publishes a central enquiry route as well as forms specific to each type. The council identifies POhWER as its advocacy provider.
-- Limitations: Waiting times were not established. Eligibility and who can refer vary by advocacy route.
-- Source: <https://www.pohwer.net/hounslow> — Lists the local advocacy services and explains routes for enquiries and referral.
-- Source: <https://www.hounslow.gov.uk/money-legal-matters/advocacy-someone-speak> — Confirms POhWER is the provider for Hounslow and that the service is free.
-
-## Faith Tabernacle — Sunday family worship in Harrow — harrow
-Candidate: discovery-5f821ea76fb340aa6963. Source checked: 2026-12-25.
-Category: Faith and belief communities
-- What it offers: A local Christian congregation with a Sunday family service and a children's church for ages 4 to 11.
-- Who: People who would like to visit a Christian service in Harrow, including families.
-- Access: See the provider’s Services & Location page for the Sunday service at John Lyon, 91 Hindes Road, Harrow, HA1 1RX. Let the team know when you arrive if it is your first visit.
-- Costs/checks: Check the service page or contact the church before travelling, especially around holidays or for accessibility questions.
-- Coverage: In-person Sunday worship in Harrow. The page welcomes first-time visitors.
-- Website: <https://www.faithtabernacle.org.uk/find-us>
-- Evidence: The provider identifies its regular family worship and children's church at a Harrow venue and explains how first-time visitors can join.
-- Limitations: Step-free access and any changes to the regular service times were not established.
-- Source: <https://www.faithtabernacle.org.uk/find-us> — Lists Sunday worship, the Harrow venue, first-visit guidance and a public church contact.
 
