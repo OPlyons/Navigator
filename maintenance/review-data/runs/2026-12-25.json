@@ -909,6 +909,327 @@
       "findings": [],
       "kind": "regular",
       "fingerprint": "12787dbe627b3717a2a057848aa704c07e155ec055783165666600fbf2dd53f9"
+    },
+    {
+      "id": "camden-discovered-dcd22999580d",
+      "status": "changes_found",
+      "summary": "North West London Law Centres confirms free specialist advice and representation for people who live, work or study in Camden and Brent. The provider now says it is closed from 5pm on 23 December 2026 and will reopen at 10am on 4 January 2027. Its homepage lists other services for holiday enquiries. Catering for a particular case or eligibility for Legal Aid was not confirmed.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "coverage",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://nwllc.org.uk/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The provider lists its free advice areas, Camden and Brent coverage, and exact holiday closing and reopening times, with signposting to other services."
+        },
+        {
+          "url": "https://nwllc.org.uk/contact-form",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The provider’s online enquiry form is displayed; the form asks eligibility questions and no information was submitted."
+        }
+      ],
+      "findings": [
+        {
+          "field": "check",
+          "currentValue": "Contact the law centre first to confirm that it can take your issue and whether funding or other eligibility criteria apply.",
+          "proposedValue": "The law centre says it is closed from 5pm on 23 December 2026 until 10am on 4 January 2027. Its homepage lists other services for holiday enquiries. At other times, contact the centre to confirm it can take your issue and whether funding or other eligibility criteria apply.",
+          "sourceUrl": "https://nwllc.org.uk/",
+          "reason": "The provider has published an exact Christmas closure period and alternative signposting.",
+          "evidence": "The holiday notice directly states both dates and times and links people to other local and national services.",
+          "priority": "urgent"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "e74d4fb0e5973c9213a5e74cb7168f474060a8ae515031184aeb989885387747"
+    },
+    {
+      "id": "hillingdon-healthwatch",
+      "status": "no_change_found",
+      "summary": "CNWL names Healthwatch Hillingdon, and indexed provider content confirms its feedback and information role and guidance on raising complaints. The provider homepage did not render, so this is a limited check and does not verify every online route. Healthwatch cannot investigate an individual formal complaint or make it on someone’s behalf.",
+      "checkedFields": [
+        "name",
+        "description",
+        "access",
+        "check"
+      ],
+      "sources": [
+        {
+          "url": "https://www.cnwl.nhs.uk/patients-and-carers/patient-and-carer-involvement/support-and-involvement-organisations",
+          "ownerType": "nhs",
+          "retrieval": "page",
+          "note": "CNWL’s public list identifies Hillingdon Healthwatch among support and involvement organisations."
+        },
+        {
+          "url": "https://healthwatchhillingdon.org.uk/",
+          "ownerType": "provider",
+          "retrieval": "failed",
+          "note": "The provider homepage did not return a readable page."
+        },
+        {
+          "url": "https://healthwatchhillingdon.org.uk/help-making-complaint",
+          "ownerType": "provider",
+          "retrieval": "official_indexed",
+          "note": "Indexed local Healthwatch guidance describes help finding the right complaints route and its limits; the full live provider site was not confirmed."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "4235d845779e4270fd725dfee03dd3fff433d462c33153fdcf01e7de802dcfcb"
+    },
+    {
+      "id": "milton-keynes-healthwatch",
+      "status": "changes_found",
+      "summary": "Milton Keynes City Council confirms the feedback and information service and now lists 01908 736005 for enquiries. Healthwatch England’s indexed directory corroborates that number, and the council confirms the existing email. An older notice lists the previous number; the current status of that old number is not assumed.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.milton-keynes.gov.uk/adult-social-care/adult-social-care-directory/healthwatch-milton-keynes",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "The readable council directory currently gives 01908 736005 for enquiries and the listed organisation email."
+        },
+        {
+          "url": "https://www.healthwatchmiltonkeynes.co.uk/",
+          "ownerType": "provider",
+          "retrieval": "failed",
+          "note": "The local website did not return readable content in this check."
+        },
+        {
+          "url": "https://www.healthwatch.co.uk/local-healthwatch/healthwatch-milton-keynes",
+          "ownerType": "official_network",
+          "retrieval": "official_indexed",
+          "note": "Indexed Healthwatch England directory corroborates the current enquiries number; older local indexed materials still show the previous number."
+        }
+      ],
+      "findings": [
+        {
+          "field": "phone",
+          "currentValue": "01908 698800",
+          "proposedValue": "01908 736005",
+          "sourceUrl": "https://www.milton-keynes.gov.uk/adult-social-care/adult-social-care-directory/healthwatch-milton-keynes",
+          "reason": "Update to the current enquiries number listed by Milton Keynes City Council.",
+          "evidence": "The current council listing shows 01908 736005; Healthwatch England corroborates it. No claim is made about whether the older number still works.",
+          "priority": "normal"
+        },
+        {
+          "field": "access",
+          "currentValue": "Call 01908 698800 or email info@healthwatchmiltonkeynes.co.uk. The council page links to the local Healthwatch website and provides current contact details.",
+          "proposedValue": "Call 01908 736005 or email info@healthwatchmiltonkeynes.co.uk. The council page lists these enquiry details and links to the local Healthwatch website.",
+          "sourceUrl": "https://www.milton-keynes.gov.uk/adult-social-care/adult-social-care-directory/healthwatch-milton-keynes",
+          "reason": "The access paragraph repeats the old enquiry number; align it with the current council page.",
+          "evidence": "The current council directory gives 01908 736005 and info@healthwatchmiltonkeynes.co.uk, and links to the local Healthwatch website.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "658b608767190910b386d804a0d110ccb65470e19f5f1d5ad48524bc95bcc18d"
+    },
+    {
+      "id": "milton-keynes-moon-stars-yoga",
+      "status": "changes_found",
+      "summary": "The provider confirms Monday Vinyasa at 7pm in Downs Barn, optional occasional sound baths and a booking route. The home page advertises an additional Tuesday class at 6pm starting 5 January 2027. The Monday class page lists candlelight and aromatherapy and gives £10 per session or £30 for four consecutive lessons. No places, age rules or individual adjustments were confirmed.",
+      "checkedFields": [
+        "name",
+        "description",
+        "access",
+        "check",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.moonandstarsyoga.co.uk/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The provider homepage confirms Monday Vinyasa, the new Tuesday class starting 5 January 2027, occasional sound baths and booking."
+        },
+        {
+          "url": "https://www.moonandstarsyoga.co.uk/experiences/yoga-classes/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The Monday Vinyasa class page confirms candlelight and aromatherapy and gives its price options."
+        }
+      ],
+      "findings": [
+        {
+          "field": "access",
+          "currentValue": "Use the provider website to enquire or book. It advertises Monday Vinyasa yoga at 7pm in Downs Barn; confirm the next session before travelling.",
+          "proposedValue": "Use the provider website to enquire or book. It lists Monday Vinyasa at 7pm in Downs Barn and advertises a Tuesday class at 6pm from 5 January 2027. Confirm the next session before travelling.",
+          "sourceUrl": "https://www.moonandstarsyoga.co.uk/",
+          "reason": "The provider advertises an additional regular class.",
+          "evidence": "Its homepage explicitly lists Tuesdays at 6pm starting on 5 January 2027.",
+          "priority": "normal"
+        },
+        {
+          "field": "check",
+          "currentValue": "Ask about current prices, availability and access needs. The provider says yoga sessions use aromatherapy and candlelight.",
+          "proposedValue": "The provider lists Monday Vinyasa at £10 per session or £30 for four consecutive lessons, with aromatherapy and candlelight. Confirm current charges, availability and access needs before booking.",
+          "sourceUrl": "https://www.moonandstarsyoga.co.uk/experiences/yoga-classes/",
+          "reason": "The provider gives a price for the named Monday class.",
+          "evidence": "The Monday Vinyasa page lists £10 pay as you go or £30 for four consecutive lessons; the price is scoped to that class.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "8999d4249258bc63fef9c3b0b75c63e7f7dad2f519f607301b1c8b867bba0331"
+    },
+    {
+      "id": "harrow-discovered-4a4be2415f45",
+      "status": "no_change_found",
+      "summary": "FirmFoundation confirms its Welldon Centre food and shower drop-in for people without accommodation sleeping rough in Harrow, the existing office number and regular Monday, Wednesday and Friday timetable. Charges, holiday opening and any shelter places were not confirmed.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://firmfoundation.org.uk/how-to-get-referred/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The provider lists the targeted drop-in, rough-sleeping criteria and advertised weekly timetable."
+        },
+        {
+          "url": "https://firmfoundation.org.uk/contact-us/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The provider confirms the Welldon Centre and the existing phone number. It repeats the ordinary drop-in timetable; Christmas arrangements were not verified."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "4df52d18dcc230f78b321d083f7c0d59ea599db7b4242f84f5e25b3a77783299"
+    },
+    {
+      "id": "hammersmith-fulham-discovered-82ad1b34fa3f",
+      "status": "no_change_found",
+      "summary": "Hammersmith and Fulham Foodbank confirms the voucher route for residents, referral from a local agency, routes to find an agency, the public telephone and collection sites. Its FAQ confirms collection by another person and delivery only by exception when health prevents attendance and no one can collect. No holiday collection slot was confirmed.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://hammersmithfulham.foodbank.org.uk/get-help/how-to-get-help/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The provider explains who can issue vouchers and how to seek a local referral agency, and gives the voucher collection process."
+        },
+        {
+          "url": "https://hammersmithfulham.foodbank.org.uk/locations/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The locations page names the borough collection sites for referred borough residents and the existing general number."
+        },
+        {
+          "url": "https://hammersmithfulham.foodbank.org.uk/get-help/faq/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The provider confirms proxy collection and its limited delivery process."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "8dc1488fcce9a44d74f2572330c8346c1b6ab71a2480844dcd52c6b512e2e770"
+    },
+    {
+      "id": "hounslow-discovered-6895c1c99c9d",
+      "status": "changes_found",
+      "summary": "FoodBox confirms borough residency, referral by a registered partner, no self-referral, one voucher per parcel, the published eight-referral cap, the five-day collection deadline after a text, and the collection number. It also describes proxy collection and delivery for people who need to isolate or have limited mobility or health issues, subject to volunteer drivers. Holiday collection times were not confirmed.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://hounslowfoodbox.org.uk/need-support/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The provider sets out the local eligibility rule, referral cap, voucher and pickup steps, collection site and limited delivery route."
+        },
+        {
+          "url": "https://hounslowfoodbox.org.uk/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The provider homepage corroborates the organisation contact and ordinary opening routine; holiday opening was not confirmed."
+        }
+      ],
+      "findings": [
+        {
+          "field": "check",
+          "currentValue": "You cannot refer yourself. You need a new voucher for each parcel, with up to eight referrals in 12 months. Wait for FoodBox to confirm your parcel is ready. If you get a text, collect within five days of the text or you’ll need a new voucher. Bring your five-digit collection number.",
+          "proposedValue": "You cannot refer yourself. You need a new voucher for each parcel, with up to eight referrals in 12 months. Wait for FoodBox to say your parcel is ready. If you get a text, collect within five days or you’ll need a new voucher. Bring your five-digit collection number. A friend or family member can collect using that number. If you’re isolating or have limited mobility or health issues, ask FoodBox about delivery, which depends on volunteer drivers.",
+          "sourceUrl": "https://hounslowfoodbox.org.uk/need-support/",
+          "reason": "The provider explicitly gives alternatives when a person cannot collect their food parcel.",
+          "evidence": "It says a friend or family member can collect with the five-digit number, and it can arrange delivery for people who must isolate or have limited mobility or health issues, depending on volunteer availability.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "a5b40ef135b042ffcff620e10d46106b6998b674899451d3310cc7356405e730"
+    },
+    {
+      "id": "richmond-upon-thames-discovered-d274dd1c200f",
+      "status": "no_change_found",
+      "summary": "Richmond Foodbank confirms the emergency voucher requirement, its Citizens Advice Richmond route and help finding a suitable referral agency. Its locations page still marks Ham Youth Centre temporarily closed for refurbishment. Other sites remain listed, but specific holiday openings and the listing’s general phone were not independently confirmed in this check.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://richmond.foodbank.org.uk/get-help/how-to-get-help/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The provider confirms the voucher, referral-agency and Citizens Advice routes and describes food parcel collection."
+        },
+        {
+          "url": "https://richmond.foodbank.org.uk/locations/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The operator labels Ham temporarily closed for refurbishment and lists its other distribution centres."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "3cdd1a1e007405559896e4d7a08eac6b5a03a6e9910d421a84a102c10bb40ac7"
     }
   ]
 }

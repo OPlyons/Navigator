@@ -9,13 +9,13 @@ Automated source checks do not confirm availability. Evidence-backed factual upd
 
 ## Findings
 
-### Camden Safety Net — camden
-Field: **access** · **Priority review**
-- Current: Contact the duty service by phone or email, or complete the self-referral form linked from Camden Council's page. Professionals use the separate professional referral route.
-- Suggested: Contact the duty service by phone or email, or use the self-referral form on Camden Council’s page. Professionals should follow the council’s separate referral guidance. It directs professionals supporting a 16- or 17-year-old to Children’s Social Services.
-- Why: The generic professional referral wording omitted a specific safeguarding route in the council guidance.
-- Evidence summary: Camden’s public page lists the self-referral route. Its professional referral page specifically directs professionals to Children’s Social Services for 16- and 17-year-olds.
-- Source: <https://www.camden.gov.uk/make-a-professional-referral-to-camden-safety-net>
+### North West London Law Centres — Camden — camden
+Field: **check** · **Priority review**
+- Current: Contact the law centre first to confirm that it can take your issue and whether funding or other eligibility criteria apply.
+- Suggested: The law centre says it is closed from 5pm on 23 December 2026 until 10am on 4 January 2027. Its homepage lists other services for holiday enquiries. At other times, contact the centre to confirm it can take your issue and whether funding or other eligibility criteria apply.
+- Why: The provider has published an exact Christmas closure period and alternative signposting.
+- Evidence summary: The holiday notice directly states both dates and times and links people to other local and national services.
+- Source: <https://nwllc.org.uk/>
 - First found: 2026-12-25; last seen: 2026-12-25.
 
 ### Brent Cycling Campaign — brent
@@ -27,15 +27,6 @@ Field: **access**
 - Source: <https://lcc.org.uk/groups/lcc-local-groups/>
 - First found: 2026-12-24; last seen: 2026-12-24.
 
-### Combat Stress — veterans’ peer-support network — wider-support
-Field: **check**
-- Current: Combat Stress treatment is not required. The network is developing and event listings are being planned; ask the team what is currently available and about any costs.
-- Suggested: Combat Stress treatment is not required. The network lists online and in-person peer groups, including a group in Leatherhead. Ask the team about current dates, availability and any costs. Some future events are still being planned.
-- Why: The provider now lists existing groups, so describing the listings as only planned is outdated.
-- Evidence summary: The Veterans Recovery Network page lists online peer support and multiple in-person groups, including Leatherhead, separately from future events.
-- Source: <https://combatstress.org.uk/get-help/get-support/peer-support/veterans-recovery-network/>
-- First found: 2026-12-25; last seen: 2026-12-25.
-
 ### DAWN Charitable Trust — multilingual counselling — harrow
 Field: **phone**
 - Current: 020 8427 6796
@@ -44,6 +35,51 @@ Field: **phone**
 - Evidence summary: The provider’s indexed contact section displays Tel: 020 8437 6796; the live page was not readable through the research tool.
 - Source: <https://www.dawncharitabletrust.org.uk/about-us/>
 - First found: 2026-12-21; last seen: 2026-12-24.
+
+### Healthwatch Milton Keynes — milton-keynes
+Field: **phone**
+- Current: 01908 698800
+- Suggested: 01908 736005
+- Why: Update to the current enquiries number listed by Milton Keynes City Council.
+- Evidence summary: The current council listing shows 01908 736005; Healthwatch England corroborates it. No claim is made about whether the older number still works.
+- Source: <https://www.milton-keynes.gov.uk/adult-social-care/adult-social-care-directory/healthwatch-milton-keynes>
+- First found: 2026-12-25; last seen: 2026-12-25.
+
+### Healthwatch Milton Keynes — milton-keynes
+Field: **access**
+- Current: Call 01908 698800 or email info@healthwatchmiltonkeynes.co.uk. The council page links to the local Healthwatch website and provides current contact details.
+- Suggested: Call 01908 736005 or email info@healthwatchmiltonkeynes.co.uk. The council page lists these enquiry details and links to the local Healthwatch website.
+- Why: The access paragraph repeats the old enquiry number; align it with the current council page.
+- Evidence summary: The current council directory gives 01908 736005 and info@healthwatchmiltonkeynes.co.uk, and links to the local Healthwatch website.
+- Source: <https://www.milton-keynes.gov.uk/adult-social-care/adult-social-care-directory/healthwatch-milton-keynes>
+- First found: 2026-12-25; last seen: 2026-12-25.
+
+### Hounslow FoodBox — emergency food parcels — hounslow
+Field: **check**
+- Current: You cannot refer yourself. You need a new voucher for each parcel, with up to eight referrals in 12 months. Wait for FoodBox to confirm your parcel is ready. If you get a text, collect within five days of the text or you’ll need a new voucher. Bring your five-digit collection number.
+- Suggested: You cannot refer yourself. You need a new voucher for each parcel, with up to eight referrals in 12 months. Wait for FoodBox to say your parcel is ready. If you get a text, collect within five days or you’ll need a new voucher. Bring your five-digit collection number. A friend or family member can collect using that number. If you’re isolating or have limited mobility or health issues, ask FoodBox about delivery, which depends on volunteer drivers.
+- Why: The provider explicitly gives alternatives when a person cannot collect their food parcel.
+- Evidence summary: It says a friend or family member can collect with the five-digit number, and it can arrange delivery for people who must isolate or have limited mobility or health issues, depending on volunteer availability.
+- Source: <https://hounslowfoodbox.org.uk/need-support/>
+- First found: 2026-12-25; last seen: 2026-12-25.
+
+### Moon and Stars Yoga - Milton Keynes — milton-keynes
+Field: **access**
+- Current: Use the provider website to enquire or book. It advertises Monday Vinyasa yoga at 7pm in Downs Barn; confirm the next session before travelling.
+- Suggested: Use the provider website to enquire or book. It lists Monday Vinyasa at 7pm in Downs Barn and advertises a Tuesday class at 6pm from 5 January 2027. Confirm the next session before travelling.
+- Why: The provider advertises an additional regular class.
+- Evidence summary: Its homepage explicitly lists Tuesdays at 6pm starting on 5 January 2027.
+- Source: <https://www.moonandstarsyoga.co.uk/>
+- First found: 2026-12-25; last seen: 2026-12-25.
+
+### Moon and Stars Yoga - Milton Keynes — milton-keynes
+Field: **check**
+- Current: Ask about current prices, availability and access needs. The provider says yoga sessions use aromatherapy and candlelight.
+- Suggested: The provider lists Monday Vinyasa at £10 per session or £30 for four consecutive lessons, with aromatherapy and candlelight. Confirm current charges, availability and access needs before booking.
+- Why: The provider gives a price for the named Monday class.
+- Evidence summary: The Monday Vinyasa page lists £10 pay as you go or £30 for four consecutive lessons; the price is scoped to that class.
+- Source: <https://www.moonandstarsyoga.co.uk/experiences/yoga-classes/>
+- First found: 2026-12-25; last seen: 2026-12-25.
 
 
 ## Could not verify
