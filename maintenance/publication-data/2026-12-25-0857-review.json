@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "kind": "source_reviews",
+  "sourceDay": "2026-12-25",
+  "applied": [
+    {
+      "id": "westminster-wech-gardening",
+      "checkedOn": "2026-12-25",
+      "fields": [],
+      "beforeFingerprint": "d0fb7f8d63be0709c53f3f8dc866b1e5b508ea9705f32ba4271f91929de4a9aa",
+      "afterFingerprint": "d0fb7f8d63be0709c53f3f8dc866b1e5b508ea9705f32ba4271f91929de4a9aa"
+    },
+    {
+      "id": "wider-combat-stress-peer-network",
+      "checkedOn": "2026-12-25",
+      "fields": [
+        "check"
+      ],
+      "beforeFingerprint": "dbea5ba0e855774290df39b31457ace77977b08a3dac1015211e4c6eaf0f8700",
+      "afterFingerprint": "dc06ab07a2f8c9ada9366511ad8cb649e6bad09f3b4374ad72f7262e2185229c"
+    },
+    {
+      "id": "camden-discovered-55ea4316993a",
+      "checkedOn": "2026-12-25",
+      "fields": [
+        "access"
+      ],
+      "beforeFingerprint": "d2a80b9177217f3f83e709281fcb33304c3d6bac57146aaed6a0c52a9100b794",
+      "afterFingerprint": "75cf438a354cf68b01da3984170cc168063376f75bb9ca74f42b78cfb6ae578b"
+    },
+    {
+      "id": "brent-discovered-e0cab033ff28",
+      "checkedOn": "2026-12-25",
+      "fields": [],
+      "beforeFingerprint": "8fc579ad9ca6772e92258734ff3ab0f93a47bc62f17c4238eaf6a4f6802c14b1",
+      "afterFingerprint": "8fc579ad9ca6772e92258734ff3ab0f93a47bc62f17c4238eaf6a4f6802c14b1"
+    },
+    {
+      "id": "brent-discovered-d56492fdf6e3",
+      "checkedOn": "2026-12-25",
+      "fields": [],
+      "beforeFingerprint": "12787dbe627b3717a2a057848aa704c07e155ec055783165666600fbf2dd53f9",
+      "afterFingerprint": "12787dbe627b3717a2a057848aa704c07e155ec055783165666600fbf2dd53f9"
+    }
+  ],
+  "skipped": []
+}
