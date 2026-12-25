@@ -46718,6 +46718,127 @@
           "https://www.brent.gov.uk/neighbourhoods-and-communities/community-directory/mosque-and-islamic-centre-of-brent"
         ]
       }
+    },
+    {
+      "id": "hounslow-discovered-5f08369c7dbd",
+      "directoryId": "hounslow",
+      "name": "Hounslow Safe Space",
+      "category": "Urgent help",
+      "description": "Drop-in, non-clinical support for people experiencing mental distress. Staff can help people find ways to cope in the moment and connect with local support.",
+      "who": "Adults aged 18 or over who live in Hounslow, use a GP in the borough, or care for someone who lives there.",
+      "access": "Drop in at the Bridgelink Centre, 373 Summerwood Road, Isleworth, TW7 7QR. Check the NHS page for the last drop-in time before travelling.",
+      "check": "Check current drop-in hours and ask about access needs if relevant.",
+      "coverage": "Hounslow branch of West London Safe Spaces, based in Isleworth.",
+      "url": "https://www.westlondon.nhs.uk/our-services/adult/mental-health-services/safe-spaces",
+      "sourceUrl": "https://www.westlondon.nhs.uk/our-services/adult/mental-health-services/safe-spaces",
+      "sourceOwner": "West London NHS Trust and Hestia",
+      "phone": "",
+      "picture": "phone",
+      "tags": [
+        "Hounslow Safe Space",
+        "Urgent help"
+      ],
+      "audiences": [],
+      "lastChecked": "2026-12-25",
+      "nextReview": "2027-01-22",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-12-25",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "url",
+          "coverage"
+        ],
+        "notes": "Current capacity and accessibility arrangements were not established. Crisis contact numbers were omitted and should be checked by a person before inclusion.",
+        "evidenceUrls": [
+          "https://www.westlondon.nhs.uk/our-services/adult/mental-health-services/safe-spaces"
+        ]
+      }
+    },
+    {
+      "id": "hounslow-discovered-a5f2b9646bc4",
+      "directoryId": "hounslow",
+      "name": "POhWER — independent advocacy in Hounslow",
+      "category": "Voice and advocacy",
+      "description": "Independent support to help people express their views in decisions about health or social care. Local routes include Care Act advocacy, mental health and mental capacity advocacy, and NHS complaints advocacy.",
+      "who": "People who meet the criteria for one of POhWER's Hounslow advocacy services. Eligibility differs by type.",
+      "access": "Contact POhWER using the Hounslow service page to ask about the right route. The page lists contact details and referral forms for the different services.",
+      "check": "Hounslow Council says the service is free. Ask POhWER which criteria and referral arrangements apply to your situation.",
+      "coverage": "London Borough of Hounslow. Some routes have specific care or hospital eligibility.",
+      "url": "https://www.pohwer.net/hounslow",
+      "sourceUrl": "https://www.pohwer.net/hounslow",
+      "sourceOwner": "POhWER",
+      "phone": "",
+      "picture": "talk",
+      "tags": [
+        "POhWER — independent advocacy in Hounslow",
+        "Voice and advocacy"
+      ],
+      "audiences": [],
+      "lastChecked": "2026-12-25",
+      "nextReview": "2027-01-22",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-12-25",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "url",
+          "coverage"
+        ],
+        "notes": "Waiting times were not established. Eligibility and who can refer vary by advocacy route.",
+        "evidenceUrls": [
+          "https://www.pohwer.net/hounslow",
+          "https://www.hounslow.gov.uk/money-legal-matters/advocacy-someone-speak"
+        ]
+      }
+    },
+    {
+      "id": "harrow-discovered-3c5de585687b",
+      "directoryId": "harrow",
+      "name": "Faith Tabernacle — Sunday family worship in Harrow",
+      "category": "Faith and belief communities",
+      "description": "A local Christian congregation with a Sunday family service and a children's church for ages 4 to 11.",
+      "who": "People who would like to visit a Christian service in Harrow, including families.",
+      "access": "See the provider’s Services & Location page for the Sunday service at John Lyon, 91 Hindes Road, Harrow, HA1 1RX. Let the team know when you arrive if it is your first visit.",
+      "check": "Check the service page or contact the church before travelling, especially around holidays or for accessibility questions.",
+      "coverage": "In-person Sunday worship in Harrow. The page welcomes first-time visitors.",
+      "url": "https://www.faithtabernacle.org.uk/find-us",
+      "sourceUrl": "https://www.faithtabernacle.org.uk/find-us",
+      "sourceOwner": "Faith Tabernacle",
+      "phone": "",
+      "picture": "people",
+      "tags": [
+        "Faith Tabernacle — Sunday family worship in Harrow",
+        "Faith and belief communities"
+      ],
+      "audiences": [],
+      "lastChecked": "2026-12-25",
+      "nextReview": "2027-01-22",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-12-25",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "url",
+          "coverage"
+        ],
+        "notes": "Step-free access and any changes to the regular service times were not established.",
+        "evidenceUrls": [
+          "https://www.faithtabernacle.org.uk/find-us"
+        ]
+      }
     }
   ],
   "areaDownloads": {
