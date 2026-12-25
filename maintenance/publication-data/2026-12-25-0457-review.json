@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "kind": "source_reviews",
+  "sourceDay": "2026-12-25",
+  "applied": [
+    {
+      "id": "hillingdon-mind-recovery",
+      "checkedOn": "2026-12-25",
+      "fields": [],
+      "beforeFingerprint": "73391502f80ea947d1d5cbb919e59c98e5ee02a7a62856590d718f8f637b7829",
+      "afterFingerprint": "73391502f80ea947d1d5cbb919e59c98e5ee02a7a62856590d718f8f637b7829"
+    },
+    {
+      "id": "hounslow-discovered-723bbafdaf50",
+      "checkedOn": "2026-12-25",
+      "fields": [],
+      "beforeFingerprint": "316b0f0c67f3630cfeb7765459a8acea828a9379f5c4f4c9e9aa8dc9d6f65abe",
+      "afterFingerprint": "316b0f0c67f3630cfeb7765459a8acea828a9379f5c4f4c9e9aa8dc9d6f65abe"
+    },
+    {
+      "id": "kensington-chelsea-all-ability-cycling",
+      "checkedOn": "2026-12-25",
+      "fields": [
+        "access",
+        "check",
+        "url"
+      ],
+      "beforeFingerprint": "1bd69b434ac23313d78f063e22004039d1dde8b1a9ea9cf43ed8e940a9ae6fb8",
+      "afterFingerprint": "33e00e1f03c42a46c378fc92a60e392b53f0bc5e99228604d9530592f9d59cd3"
+    },
+    {
+      "id": "kensington-chelsea-cen-peer",
+      "checkedOn": "2026-12-25",
+      "fields": [
+        "check"
+      ],
+      "beforeFingerprint": "80a0ec549b99b4db5fbff0b88b5e26e5f45ec37915146c71229b6f5231a3e498",
+      "afterFingerprint": "876efb28884cc92206d47af48a12a5485d617abfaa6fb691bf1aeb24aa7cb5af"
+    },
+    {
+      "id": "kensington-chelsea-kitchen-gardens",
+      "checkedOn": "2026-12-25",
+      "fields": [
+        "access"
+      ],
+      "beforeFingerprint": "b2900b9b95aaa9d7e7cbf483f06ddf477bae05488e5b4e070ff9f7c9319175ca",
+      "afterFingerprint": "0a1bdd4eb0cf25949aacaf45f36c2a5de097c7eddb1784ee959850e1335ed53a"
+    },
+    {
+      "id": "kensington-chelsea-space-hub",
+      "checkedOn": "2026-12-25",
+      "fields": [],
+      "beforeFingerprint": "1331a601cb3953c42084f4930bb9a070b7a71f9e0dee52edfaf39f959a31a167",
+      "afterFingerprint": "1331a601cb3953c42084f4930bb9a070b7a71f9e0dee52edfaf39f959a31a167"
+    },
+    {
+      "id": "milton-keynes-parkrun",
+      "checkedOn": "2026-12-25",
+      "fields": [],
+      "beforeFingerprint": "9c16c164bb0cc48a3435bbfa9b2157dc6e5720aa3541cb2e4c6537da2e232e1e",
+      "afterFingerprint": "9c16c164bb0cc48a3435bbfa9b2157dc6e5720aa3541cb2e4c6537da2e232e1e"
+    },
+    {
+      "id": "westminster-cen-peer",
+      "checkedOn": "2026-12-25",
+      "fields": [
+        "check"
+      ],
+      "beforeFingerprint": "5bdf821b2eb3d0f2f4bba651904bf53c02506d99111f88f5cac277db650e72ed",
+      "afterFingerprint": "6fa71349e0088c72fcea1b80a8cd341a02f809ea3963e4986d8f58cd6e4378fc"
+    },
+    {
+      "id": "brent-global-cooperation-meditation",
+      "checkedOn": "2026-12-25",
+      "fields": [
+        "access"
+      ],
+      "beforeFingerprint": "426158054551362a4543d990d3cee9e90a4412452601fd2e9d956d1eeadd741d",
+      "afterFingerprint": "40ef1ec4ac280ad2bfcfb5742bc51c95a1b0743e312dd005de7ea8feb3e401fc"
+    }
+  ],
+  "skipped": []
+}

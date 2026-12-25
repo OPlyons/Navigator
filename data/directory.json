@@ -5992,7 +5992,7 @@
       "description": "Peer groups and one-to-one support for living with intense emotions and relationship difficulties.",
       "who": "Adults 18+ living in K&C or Westminster; no diagnosis is required.",
       "access": "Ask a healthcare professional or a community or voluntary organisation to refer you. Self-enquiries are welcome, though a professional referral may still be needed depending on your needs.",
-      "check": "A referral must be accepted before attending groups.",
+      "check": "A referral must be accepted before attending groups. For the 2026 festive period, Allkind lists closures on 25–28 December 2026 and 1 January 2027. Check the provider’s schedule for other dates.",
       "url": "https://allkind.org.uk/adult-services/cen-peer-support/",
       "phone": "",
       "picture": "talk",
@@ -6003,8 +6003,8 @@
         "relationships",
         "trauma"
       ],
-      "lastChecked": "2026-12-19",
-      "nextReview": "2027-01-16",
+      "lastChecked": "2026-12-25",
+      "nextReview": "2027-01-22",
       "sourceUrl": "https://allkind.org.uk/adult-services/cen-peer-support/",
       "sourceOwner": "Allkind",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -6012,7 +6012,7 @@
         "relationships"
       ],
       "sourceCheck": {
-        "date": "2026-12-19",
+        "date": "2026-12-25",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -6022,7 +6022,7 @@
           "check",
           "url"
         ],
-        "notes": "Allkind confirms the current peer groups, one-to-one support, eligibility and requirement for an accepted referral before joining groups. The current access wording is too narrow because referrals can also come from community or voluntary organisations, and self-enquiries are welcome although a professional referral may still be needed.",
+        "notes": "Allkind confirms the service, eligibility in Kensington and Chelsea and Westminster, self-enquiries and referral routes. An accepted referral is required before attending groups. The provider’s festive notice says peer support is closed on 25–28 December and 1 January. Places and individual arrangements were not confirmed.",
         "evidenceUrls": [
           "https://allkind.org.uk/adult-services/cen-peer-support/"
         ]
@@ -7196,7 +7196,7 @@
       "category": "Nature and outdoors",
       "description": "Grow food locally through community plots and gardening support.",
       "who": "Borough residents, particularly people without their own garden.",
-      "access": "Contact the council community gardens team through the page to ask about a nearby garden.",
+      "access": "If you live in the borough and do not have a garden, use the council’s application link to apply for a plot. Contact the community gardens team if you have questions.",
       "check": "Each garden has a waiting list. Some estate gardens are reserved for residents of that estate; other plots are open to all borough residents. Plots, gardening support, advice and training are free.",
       "url": "https://www.rbkc.gov.uk/environment/ecology-biodiversity-and-nature-conservation/community-gardens",
       "phone": "",
@@ -7207,14 +7207,14 @@
         "community plots",
         "residents"
       ],
-      "lastChecked": "2026-12-20",
-      "nextReview": "2027-01-17",
+      "lastChecked": "2026-12-25",
+      "nextReview": "2027-01-22",
       "sourceUrl": "https://www.rbkc.gov.uk/environment/ecology-biodiversity-and-nature-conservation/community-gardens",
       "sourceOwner": "Royal Borough of Kensington and Chelsea",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-12-20",
+        "date": "2026-12-25",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -7224,7 +7224,7 @@
           "check",
           "url"
         ],
-        "notes": "The council page confirms free community kitchen-garden plots and support, and states that every garden has a waiting list; some estate gardens are reserved for estate residents.",
+        "notes": "Royal Borough of Kensington and Chelsea confirms the existing waiting lists, the estate-specific pools and free plots, advice and training. It explicitly offers a link for borough residents without a garden to apply; the contact team remains available for questions. No vacant plot was confirmed.",
         "evidenceUrls": [
           "https://www.rbkc.gov.uk/environment/ecology-biodiversity-and-nature-conservation/community-gardens"
         ]
@@ -7441,9 +7441,9 @@
       "category": "Sport and movement",
       "description": "Try adapted cycles, tricycles and tandems in an off-road setting.",
       "who": "People of any age or physical ability; the club is designed for people with learning, physical or sensory disabilities, and family members and carers are welcome.",
-      "access": "Contact Bikeworks to check the next all ability cycling session.",
-      "check": "Free sessions with cycles and helmets provided. Confirm times and which cycle suits your needs before travelling.",
-      "url": "https://www.rbkc.gov.uk/streets-and-transport/getting-around/cycling-e-scooters-and-walking/all-ability-cycling-club",
+      "access": "Check Bikeworks’ service update for reopening news. Do not travel to the park for a session while the club is closed.",
+      "check": "Bikeworks says the club will not reopen in January 2027 and remains closed until further notice because funding is not in place.",
+      "url": "https://www.bikeworks.org.uk/all-ability/little-wormwood-scrubs/",
       "phone": "020 8980 7998",
       "picture": "community",
       "tags": [
@@ -7452,8 +7452,8 @@
         "disability",
         "carers"
       ],
-      "lastChecked": "2026-12-19",
-      "nextReview": "2027-01-16",
+      "lastChecked": "2026-12-25",
+      "nextReview": "2027-01-22",
       "sourceUrl": "https://www.rbkc.gov.uk/streets-and-transport/getting-around/cycling-e-scooters-and-walking/all-ability-cycling-club",
       "sourceOwner": "Royal Borough of Kensington and Chelsea",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -7462,7 +7462,7 @@
         "carers"
       ],
       "sourceCheck": {
-        "date": "2026-12-19",
+        "date": "2026-12-25",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -7473,9 +7473,10 @@
           "phone",
           "url"
         ],
-        "notes": "The council confirms that the free all-ability cycling club remains available with adapted cycles, helmets, trained instructors and Bikeworks contact details. Its eligibility is wider than the current directory wording: it is open to people of any age or physical ability, while being designed around disabled participants and welcoming family members and carers.",
+        "notes": "The council page still describes the free adapted cycle sessions and the joining route. Bikeworks’ current service notice says the club will not reopen in January 2027 and will remain closed until further notice because no further funding is in place. The listing is retained with the operator’s closure notice and current information link.",
         "evidenceUrls": [
-          "https://www.rbkc.gov.uk/streets-and-transport/getting-around/cycling-e-scooters-and-walking/all-ability-cycling-club"
+          "https://www.rbkc.gov.uk/streets-and-transport/getting-around/cycling-e-scooters-and-walking/all-ability-cycling-club",
+          "https://www.bikeworks.org.uk/all-ability/little-wormwood-scrubs/"
         ]
       }
     },
@@ -8156,27 +8157,28 @@
         "community hub",
         "practical support"
       ],
-      "lastChecked": "2026-12-20",
-      "nextReview": "2027-01-17",
+      "lastChecked": "2026-12-25",
+      "nextReview": "2027-01-22",
       "sourceUrl": "https://www.rbkc.gov.uk/grenfell-response-and-recovery/progress-grenfell-recovery/grenfell-recovery-strategy/curve-legacy",
       "sourceOwner": "Royal Borough of Kensington and Chelsea",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-12-20",
+        "date": "2026-12-25",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
+          "who",
           "access",
           "phone",
           "url"
         ],
-        "notes": "The current provider website confirms The SPACE as an active community-led hub with services at 214 Freston Road and the published phone number. The existing council destination now describes the permanently closed Curve centre and no longer provides the current SPACE route, so the public destination should point to the provider homepage.",
+        "notes": "The council identifies The SPACE as a community-led wellbeing hub serving Grenfell-affected communities. The provider confirms the Freston Road location and the matching public telephone. Current individual sessions, costs and detailed opening times were not confirmed.",
         "evidenceUrls": [
           "https://www.rbkc.gov.uk/grenfell-response-and-recovery/progress-grenfell-recovery/grenfell-recovery-strategy/curve-legacy",
           "https://www.214space.org/",
-          "https://www.214space.org/copy-of-available-services"
+          "https://www.214space.org/contact-3"
         ]
       }
     },
@@ -8599,7 +8601,7 @@
       "description": "Peer groups and one-to-one support for living with intense emotions and relationship difficulties.",
       "who": "Adults 18+ living in K&C or Westminster; no diagnosis is required.",
       "access": "Ask a healthcare professional or a community or voluntary organisation to refer you. Self-enquiries are welcome, though a professional referral may still be needed depending on your needs.",
-      "check": "A referral must be accepted before attending groups.",
+      "check": "A referral must be accepted before attending groups. For the 2026 festive period, Allkind lists closures on 25–28 December 2026 and 1 January 2027. Check the provider’s schedule for other dates.",
       "url": "https://allkind.org.uk/adult-services/cen-peer-support/",
       "phone": "",
       "picture": "talk",
@@ -8610,8 +8612,8 @@
         "relationships",
         "trauma"
       ],
-      "lastChecked": "2026-12-20",
-      "nextReview": "2027-01-17",
+      "lastChecked": "2026-12-25",
+      "nextReview": "2027-01-22",
       "sourceUrl": "https://allkind.org.uk/adult-services/cen-peer-support/",
       "sourceOwner": "Allkind",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -8619,7 +8621,7 @@
         "relationships"
       ],
       "sourceCheck": {
-        "date": "2026-12-20",
+        "date": "2026-12-25",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -8629,7 +8631,7 @@
           "check",
           "url"
         ],
-        "notes": "The current Allkind page confirms the complex-emotional-needs peer offer and shows broader referral routes than the listing currently states, including referrals from community or voluntary organisations and welcomed self-enquiries.",
+        "notes": "Allkind confirms the service, eligibility in Kensington and Chelsea and Westminster, self-enquiries and referral routes. An accepted referral is required before attending groups. The provider’s festive notice says peer support is closed on 25–28 December and 1 January. Places and individual arrangements were not confirmed.",
         "evidenceUrls": [
           "https://allkind.org.uk/adult-services/cen-peer-support/"
         ]
@@ -15664,14 +15666,14 @@
         "confidence",
         "self-referral"
       ],
-      "lastChecked": "2026-12-19",
-      "nextReview": "2027-01-16",
+      "lastChecked": "2026-12-25",
+      "nextReview": "2027-01-22",
       "sourceUrl": "https://www.mindinhillingdon.org.uk/our-services/adult-mental-health-recovery-and-wellbeing-service/",
       "sourceOwner": "Mind in Hillingdon",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-12-19",
+        "date": "2026-12-25",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -15680,10 +15682,9 @@
           "access",
           "check",
           "phone",
-          "url",
-          "coverage"
+          "url"
         ],
-        "notes": "The current Mind in Hillingdon page confirms the recovery service, assessment-led activities, self-referral and third-party referral, the service phone and appointment-only visits. It states a narrower eligibility condition than the directory currently shows: residents must be aged 18 or over, motivated and well enough to engage, and working towards recovery-focused goals.",
+        "notes": "Mind in Hillingdon confirms adult recovery support for Hillingdon residents, with an assessment, social activities and self-referral by form or phone. The page says referral processing may take up to five working days and hub visits are by appointment. Activity costs and places were not confirmed.",
         "evidenceUrls": [
           "https://www.mindinhillingdon.org.uk/our-services/adult-mental-health-recovery-and-wellbeing-service/"
         ]
@@ -18026,23 +18027,22 @@
         "volunteering",
         "5km"
       ],
-      "lastChecked": "2026-12-20",
-      "nextReview": "2027-01-17",
+      "lastChecked": "2026-12-25",
+      "nextReview": "2027-01-22",
       "sourceUrl": "https://www.parkrun.org.uk/miltonkeynes/",
       "sourceOwner": "parkrun",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-12-20",
+        "date": "2026-12-25",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
           "who",
-          "check",
-          "url"
+          "check"
         ],
-        "notes": "The official parkrun event page was unreadable, but the current Parks Trust page confirms Milton Keynes parkrun as a free weekly timed 5km event from Willen Lake South for people of all ages who walk, jog, run or volunteer. The directory's adults-only audience is too narrow.",
+        "notes": "The local Parks Trust confirms the named Milton Keynes 5km event starting at Willen Lake South, and describes free weekly participation by walking, jogging, running or volunteering. The organiser page could not be read, so the registration details and special holiday dates or cancellations were not verified.",
         "evidenceUrls": [
           "https://www.theparkstrust.com/activities/running-clubs-events/"
         ]
@@ -33241,7 +33241,7 @@
       "category": "Mental health and wellbeing",
       "description": "The centre offers meditation courses, reflective activities and a low-noise room for reflection in Willesden Green.",
       "who": "People interested in the Brahma Kumaris approach to meditation and spiritual wellbeing.",
-      "access": "For the Quiet Room, ask at reception. It is open daily from 8am to 8pm and you do not need to book. For meditation courses, check the programme or contact the centre.",
+      "access": "For the Quiet Room, ask at reception; the provider says no booking is needed. Its meditation page lists the room as open 8am to 8pm daily, but the centre’s contact page lists Sunday building hours as 11am to 8pm. Confirm Sunday and bank holiday access before travelling. For courses, check the programme or contact the centre.",
       "check": "Activities are free, supported by donations. Check booking requirements for each event.",
       "url": "https://globalcooperationhouse.org/",
       "phone": "020 8727 3350",
@@ -33256,8 +33256,8 @@
         "free",
         "spiritual"
       ],
-      "lastChecked": "2026-12-18",
-      "nextReview": "2027-01-15",
+      "lastChecked": "2026-12-25",
+      "nextReview": "2027-01-22",
       "sourceUrl": "https://gch.brahmakumaris.uk/meditation",
       "sourceOwner": "Brahma Kumaris / Global Co-operation House",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -33266,22 +33266,21 @@
         "wellbeing"
       ],
       "sourceCheck": {
-        "date": "2026-12-18",
+        "date": "2026-12-25",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
           "who",
           "access",
-          "check",
           "phone",
           "url"
         ],
-        "notes": "Global Co-operation House confirms Raja Yoga meditation, the Quiet Room in Willesden Green and the main phone. The provider says events and courses are free, with optional donations. Booking arrangements vary by activity.",
+        "notes": "Both provider pages were readable. Its meditation page lists the Quiet Room as walk-in, with no booking and an 8am opening; its contact page lists the building as opening at 11am on Sunday and advises checking bank holiday times. The listing now gives this discrepancy rather than asserting all-day access without qualification.",
         "evidenceUrls": [
           "https://gch.brahmakumaris.uk/meditation",
           "https://globalcooperationhouse.org/",
-          "https://gch.brahmakumaris.uk/donations"
+          "https://globalcooperationhouse.org/contact-us"
         ]
       }
     },
@@ -39809,23 +39808,26 @@
         "crafts"
       ],
       "audiences": [],
-      "lastChecked": "2026-12-19",
-      "nextReview": "2027-01-16",
+      "lastChecked": "2026-12-25",
+      "nextReview": "2027-01-22",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "sourceCheck": {
-        "date": "2026-12-19",
+        "date": "2026-12-25",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
+          "who",
           "access",
+          "check",
           "phone",
           "url",
           "coverage"
         ],
-        "notes": "The current West London NHS Trust page confirms the Hounslow Wellbeing Network's social and community purpose, local venues, email and a service telephone number. It does not state that the offer is free or limited to adults, so those published details were not treated as verified. The missing general service phone can be added from the readable NHS page.",
+        "notes": "The NHS page confirms the social network, the Arts Centre and its other Hounslow sites, and the listed contact details. Indexed local partnership information confirms the free 18+ resident offer, and indexed network information describes a sign-up route and current group types. No individual slot or seasonal schedule was confirmed.",
         "evidenceUrls": [
-          "https://www.westlondon.nhs.uk/our-services/adult/mental-health-services/hounslow"
+          "https://www.westlondon.nhs.uk/our-services/adult/mental-health-services/hounslow",
+          "https://www.hounslowhealthandcare.org/news-and-campaigns/news/free-hounslow-wellbeing-network-residents"
         ]
       }
     },
