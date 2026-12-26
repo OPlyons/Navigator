@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "kind": "source_reviews",
+  "sourceDay": "2026-12-26",
+  "applied": [
+    {
+      "id": "milton-keynes-healthwatch",
+      "checkedOn": "2026-12-26",
+      "fields": [],
+      "beforeFingerprint": "913326d7f16cb733d2a9334ee7102402925279ff072f90ffc3fd3307cd009a6c",
+      "afterFingerprint": "913326d7f16cb733d2a9334ee7102402925279ff072f90ffc3fd3307cd009a6c"
+    },
+    {
+      "id": "westminster-cen-peer",
+      "checkedOn": "2026-12-26",
+      "fields": [],
+      "beforeFingerprint": "6fa71349e0088c72fcea1b80a8cd341a02f809ea3963e4986d8f58cd6e4378fc",
+      "afterFingerprint": "6fa71349e0088c72fcea1b80a8cd341a02f809ea3963e4986d8f58cd6e4378fc"
+    },
+    {
+      "id": "wider-combat-stress-peer-network",
+      "checkedOn": "2026-12-26",
+      "fields": [],
+      "beforeFingerprint": "dc06ab07a2f8c9ada9366511ad8cb649e6bad09f3b4374ad72f7262e2185229c",
+      "afterFingerprint": "dc06ab07a2f8c9ada9366511ad8cb649e6bad09f3b4374ad72f7262e2185229c"
+    }
+  ],
+  "skipped": []
+}
