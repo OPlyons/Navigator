@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-12-25",
+  "updatedOn": "2026-12-26",
   "entries": {
     "acas": {
       "name": "Acas employment advice",
@@ -555,15 +555,14 @@
       "name": "Brent Cycling Campaign",
       "area": "brent",
       "fingerprint": "863d765eb84abbebda03e1bf6646a89530996829330321fabfa04546eab95174",
-      "lastAttempt": "2026-12-25",
-      "lastRegularAttempt": "2026-12-25",
-      "lastSourceRead": "2026-12-25",
+      "lastAttempt": "2026-12-26",
+      "lastRegularAttempt": "2026-12-26",
+      "lastSourceRead": "2026-12-26",
       "lastOutcome": "no_change_found",
-      "lastSummary": "Brent Council’s current readable listing now displays the group email mentioned on Navigator. The council and London Cycling Campaign both confirm the usual online meeting on the first Tuesday at 7pm and the group's rides and cycling work. No specific upcoming ride, cost or equipment requirement was confirmed.",
+      "lastSummary": "Brent Council confirms the campaign’s Brent cycling activities, regular rides and social events, group email route and monthly online meeting. Individual ride logistics were not checked.",
       "checkedFields": [
         "name",
         "description",
-        "who",
         "access",
         "url"
       ],
@@ -1539,12 +1538,12 @@
     "camden-mary-ward": {
       "name": "Mary Ward Legal Centre",
       "area": "camden",
-      "fingerprint": "3d4f03c1407df370fadf521e1102fbe257cfc5b96f3bef6b1d5eaaae0764d4cc",
-      "lastAttempt": "2026-12-25",
-      "lastRegularAttempt": "2026-12-25",
-      "lastSourceRead": "2026-12-25",
-      "lastOutcome": "changes_found",
-      "lastSummary": "The provider confirms its free specialist housing, welfare and debt advice, and the Camden housing exception to Legal Help eligibility. The housing advice page has a Christmas closure notice and gives 4 January 2027 as its planned reopening; the homepage shows a conflicting year. The normal post-holiday appointment and telephone schedules were not confirmed.",
+      "fingerprint": "7ddebc0519e1bf64988eb86b49242ba13e670b6d1a78be684b2e31f66fa26aea",
+      "lastAttempt": "2026-12-26",
+      "lastRegularAttempt": "2026-12-26",
+      "lastSourceRead": "2026-12-26",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "The centre’s housing advice page confirms the Camden Legal Help exception and the Christmas closure with reopening on 4 January 2027, matching the directory. The homepage prints 2026 for the reopening; the dated housing page agrees with the existing notice. Ordinary housing intake timings and the pro bono schedule were not reverified.",
       "checkedFields": [
         "name",
         "description",
@@ -2190,19 +2189,18 @@
     "surrey-crisis-line": {
       "name": "Surrey and North East Hampshire mental health crisis line",
       "area": "surrey",
-      "fingerprint": "615d2f407f512b1878ed2426d8901ed11febd8d61702e0ada6738a20b518257b",
-      "lastAttempt": "2026-12-25",
-      "lastRegularAttempt": "2026-12-25",
-      "lastSourceRead": "2026-12-25",
-      "lastOutcome": "changes_found",
-      "lastSummary": "The NHS trust confirms that this free urgent mental health service operates round the clock in Surrey and North East Hampshire. Its dedicated urgent-help page explicitly gives a lower age of six; the separate Safe Havens have their own eligibility. The service page still lists the existing direct contact and the accessible contact routes.",
+      "fingerprint": "70057fefa27412e4f86366c1211db64b1afc825abc2fde55b5c94443e07f1b3e",
+      "lastAttempt": "2026-12-26",
+      "lastRegularAttempt": "2026-12-26",
+      "lastSourceRead": "2026-12-26",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "NHS helpline pages confirm 24-hour support for ages 6 and over in Surrey and North East Hampshire, free access, Relay UK and text access for adults with hearing or speech difficulties. Safe Haven drop-ins have separate eligibility. No crisis contact number was copied or proposed.",
       "checkedFields": [
         "name",
         "description",
         "who",
         "access",
         "check",
-        "phone",
         "url"
       ],
       "consecutiveFailures": 0,
@@ -3493,12 +3491,12 @@
     "hounslow-discovered-6895c1c99c9d": {
       "name": "Hounslow FoodBox — emergency food parcels",
       "area": "hounslow",
-      "fingerprint": "a5b40ef135b042ffcff620e10d46106b6998b674899451d3310cc7356405e730",
-      "lastAttempt": "2026-12-25",
-      "lastRegularAttempt": "2026-12-25",
-      "lastSourceRead": "2026-12-25",
+      "fingerprint": "2d329e299a6045153a84f7a969ef2cc75820930a5f4056f2d32811dcaace50c1",
+      "lastAttempt": "2026-12-26",
+      "lastRegularAttempt": "2026-12-26",
+      "lastSourceRead": "2026-12-26",
       "lastOutcome": "changes_found",
-      "lastSummary": "FoodBox confirms borough residency, referral by a registered partner, no self-referral, one voucher per parcel, the published eight-referral cap, the five-day collection deadline after a text, and the collection number. It also describes proxy collection and delivery for people who need to isolate or have limited mobility or health issues, subject to volunteer drivers. Holiday collection times were not confirmed.",
+      "lastSummary": "FoodBox confirms Hounslow residency, partner vouchers, collection in Brentford, the eight-referral limit, and a partner review after eight referrals. The requirement for a partner review is missing from the listing. No exception to the limit or current parcel availability was inferred.",
       "checkedFields": [
         "name",
         "description",
@@ -4861,12 +4859,12 @@
     "wider-universal-credit-claim": {
       "name": "Universal Credit — how to apply",
       "area": "wider-support",
-      "fingerprint": "9d1f7b58a12cc229efb9a3b179a220b56e06349e47f32bd98f7a4e52938f475d",
-      "lastAttempt": "2026-12-25",
-      "lastRegularAttempt": "2026-12-25",
-      "lastSourceRead": "2026-12-25",
-      "lastOutcome": "changes_found",
-      "lastSummary": "GOV.UK confirms that people can apply online or use the free phone route if they cannot claim online, with free Help to Claim support. DWP publishes dated reductions and closures to the phone line for Christmas and New Year. The stated holiday hours are for phone enquiries, not the online claim route.",
+      "fingerprint": "0b70a8617b1235e06a562620567e4446d3ce2e937ea5358e4d91ed81e8c13325",
+      "lastAttempt": "2026-12-26",
+      "lastRegularAttempt": "2026-12-26",
+      "lastSourceRead": "2026-12-26",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "GOV.UK confirms the online claim route, phone help, free Citizens Advice Help to Claim support and the phone line’s remaining Christmas and New Year dates, including closure on 28 December and 1 January. The directory already reflects these dates.",
       "checkedFields": [
         "name",
         "description",
@@ -5387,18 +5385,18 @@
     "barnet-recovery-college": {
       "name": "Barnet Recovery College",
       "area": "barnet",
-      "fingerprint": "1a21dc0a02f98bc84bd7abf443a0749c3eb7504972ec5567ba1cd2d012fe13d9",
-      "lastAttempt": "2026-12-25",
-      "lastRegularAttempt": "2026-12-25",
-      "lastSourceRead": "2026-12-25",
+      "fingerprint": "47e073cef20b6b2a81e6b58c818ee9e02cc5a44508e94b1478160ced854cdb7d",
+      "lastAttempt": "2026-12-26",
+      "lastRegularAttempt": "2026-12-26",
+      "lastSourceRead": "2026-12-26",
       "lastOutcome": "changes_found",
-      "lastSummary": "Barnet Wellbeing confirms the college, Barnet resident route, course examples and short goal-setting assessment. Mind in Enfield and Barnet confirms its own enquiry form and learning email and explicitly says its Recovery College courses are free. The next course date and individual places were not confirmed.",
+      "lastSummary": "Barnet Wellbeing confirms the Barnet offer, courses and enrolment routes. Mind in Enfield and Barnet confirms the enquiry form, email and an additional public programme voicemail. No new claim about fees or available places.",
       "checkedFields": [
         "name",
         "description",
         "who",
         "access",
-        "check",
+        "phone",
         "url",
         "coverage"
       ],
@@ -7617,18 +7615,20 @@
       "name": "DAWN Charitable Trust — multilingual counselling",
       "area": "harrow",
       "fingerprint": "7b1fbfa87043c7d41b2f37f2cbd941c3a4ad054925e56392dc205dadb5270f6a",
-      "lastAttempt": "2026-12-25",
-      "lastRegularAttempt": "2026-12-25",
-      "lastSourceRead": "2026-12-24",
-      "lastOutcome": "unable_to_verify",
-      "lastSummary": "The provider’s indexed service text describes multilingual counselling, women-only and gender-neutral appointment options and family counselling. Both attempts to open the live counselling page failed. Current fees, practical appointment arrangements and coverage could not be verified.",
+      "lastAttempt": "2026-12-26",
+      "lastRegularAttempt": "2026-12-26",
+      "lastSourceRead": "2026-12-26",
+      "lastOutcome": "changes_found",
+      "lastSummary": "Harrow Council confirms multilingual counselling for Harrow residents and fees on a sliding scale. Indexed provider text supports women-only and gender-neutral sessions and describes counselling for young people aged 13 to 18. The provider page itself was unreadable; confirm the age wording across counselling routes before publishing it.",
       "checkedFields": [
         "name",
-        "description"
+        "description",
+        "who",
+        "check"
       ],
-      "consecutiveFailures": 1,
+      "consecutiveFailures": 0,
       "retryCount": 0,
-      "nextRetry": "2026-12-26"
+      "nextRetry": null
     },
     "surrey-game-n-play-dorking": {
       "name": "Game n Play — Dorking board-game café",
@@ -7654,11 +7654,11 @@
       "name": "Kensington, Chelsea and Westminster Cove",
       "area": "kensington-chelsea",
       "fingerprint": "10ef99b4a07a7c64b9cd0fb67bb06c323a3b756cd48bc309bed8b583e11f3579",
-      "lastAttempt": "2026-12-25",
+      "lastAttempt": "2026-12-26",
       "lastRegularAttempt": "2026-12-25",
-      "lastSourceRead": "2026-12-21",
-      "lastOutcome": "unable_to_verify",
-      "lastSummary": "CNWL confirms the 18+ walk-in route at Goldney Road from 2pm to 10pm daily, catchment limits and telephone and video sessions. The NHS lists a direct telephone route, but indexed Hestia information says phone access is unavailable and support is limited. The live Hestia FAQ could not be read and the notice did not establish a current date. Ask a person to verify phone access before changing it.",
+      "lastSourceRead": "2026-12-26",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "CNWL confirms that the local Cove is specifically 18 and over, with walk-in support at Goldney Road from 2 pm to 10 pm daily and phone and video options. The page’s broader 16+ statement has a specific exception for this location. Hestia’s direct page was unreadable, so the existing contact discrepancy and provider-only conditions remain for manual review.",
       "checkedFields": [
         "name",
         "description",
@@ -7667,9 +7667,9 @@
         "check",
         "url"
       ],
-      "consecutiveFailures": 1,
+      "consecutiveFailures": 0,
       "retryCount": 0,
-      "nextRetry": "2026-12-26"
+      "nextRetry": null
     },
     "kensington-chelsea-discovered-e4529f62d2cf": {
       "name": "Mental Health Crisis Assessment Service (MHCAS)",
@@ -7875,12 +7875,12 @@
     "camden-discovered-55ea4316993a": {
       "name": "Camden Safety Net",
       "area": "camden",
-      "fingerprint": "d2a80b9177217f3f83e709281fcb33304c3d6bac57146aaed6a0c52a9100b794",
-      "lastAttempt": "2026-12-25",
-      "lastRegularAttempt": "2026-12-25",
-      "lastSourceRead": "2026-12-25",
-      "lastOutcome": "changes_found",
-      "lastSummary": "Camden Council confirms confidential domestic abuse support for people of all genders aged 16+ who live, work or study in the borough. It shows direct contact and self-referral on the public page. Its separate professional guidance directs professionals supporting a 16- or 17-year-old to Children’s Social Services. No holiday duty times were confirmed.",
+      "fingerprint": "75cf438a354cf68b01da3984170cc168063376f75bb9ca74f42b78cfb6ae578b",
+      "lastAttempt": "2026-12-26",
+      "lastRegularAttempt": "2026-12-26",
+      "lastSourceRead": "2026-12-26",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "Camden Council confirms support for people of all genders aged 16 and over who live, work or study in Camden. Its public contact routes and separate professional guidance, including the route for 16- and 17-year-olds, match the listing.",
       "checkedFields": [
         "name",
         "description",
@@ -9133,6 +9133,21 @@
       "retry": [
         "brent-barham-community-library",
         "brent-global-cooperation-meditation"
+      ]
+    },
+    "2026-12-26": {
+      "regular": [
+        "harrow-dawn-counselling",
+        "brent-cycling-campaign",
+        "surrey-crisis-line",
+        "camden-discovered-55ea4316993a",
+        "camden-mary-ward",
+        "hounslow-discovered-6895c1c99c9d",
+        "wider-universal-credit-claim",
+        "barnet-recovery-college"
+      ],
+      "retry": [
+        "kensington-chelsea-cove"
       ]
     }
   },
@@ -15552,10 +15567,11 @@
       "sourceUrl": "https://www.dawncharitabletrust.org.uk/counselling-services/",
       "priority": "normal",
       "key": "eb3a059529f3993e432e9663fa95069a6dcbf827dac626800d47e15d42db8ec4",
-      "status": "open",
+      "status": "source_access_restored",
       "firstSeen": "2026-12-25",
       "lastSeen": "2026-12-25",
-      "occurrences": 1
+      "occurrences": 1,
+      "closedOn": "2026-12-26"
     },
     {
       "kind": "change",
@@ -15775,10 +15791,11 @@
       "sourceUrl": "https://www.cnwl.nhs.uk/services/coves",
       "priority": "normal",
       "key": "1f7909e74f83ca30cb3b08976dde4fb7123e54ef74bf748ab387a1cd6db9e207",
-      "status": "open",
+      "status": "source_access_restored",
       "firstSeen": "2026-12-25",
       "lastSeen": "2026-12-25",
-      "occurrences": 1
+      "occurrences": 1,
+      "closedOn": "2026-12-26"
     },
     {
       "kind": "verification",
@@ -15954,10 +15971,11 @@
       "evidence": "DWP’s table explicitly lists the three closure days, 8am–5pm on 31 December, and 8am–6pm on 4 January.",
       "priority": "urgent",
       "key": "7a0324d05472e8d459a7f982cea83767c66250a2259a60d649cc1b00d2d2ae64",
-      "status": "open",
+      "status": "applied",
       "firstSeen": "2026-12-25",
       "lastSeen": "2026-12-25",
-      "occurrences": 1
+      "occurrences": 1,
+      "closedOn": "2026-12-26"
     },
     {
       "kind": "change",
@@ -15972,9 +15990,64 @@
       "evidence": "The Recovery College page states that its courses are free and run with Barnet and Southgate College.",
       "priority": "normal",
       "key": "6a57ecfd0bd84723003448cd9cb0b5bef3dd1d5f68a9d3a1e45d4dfbe3ceb039",
-      "status": "open",
+      "status": "applied",
       "firstSeen": "2026-12-25",
       "lastSeen": "2026-12-25",
+      "occurrences": 1,
+      "closedOn": "2026-12-26"
+    },
+    {
+      "kind": "change",
+      "resourceId": "harrow-dawn-counselling",
+      "name": "DAWN Charitable Trust — multilingual counselling",
+      "area": "harrow",
+      "field": "who",
+      "currentValue": "Harrow residents seeking individual, relationship or family counselling; ask about age and language options.",
+      "proposedValue": "Harrow residents seeking individual, relationship or family counselling. Harrow Council lists counselling for children aged 13 and over; ask DAWN about the right appointment and language options.",
+      "sourceUrl": "https://www.harrow.gov.uk/bereavement",
+      "reason": "Confirm the age statement against the provider’s general intake before publishing. The readable council entry is in its bereavement guide.",
+      "evidence": "Harrow Council lists DAWN counselling for all Harrow residents including children from age 13. Indexed provider copy refers specifically to counselling for ages 13 to 18.",
+      "priority": "normal",
+      "key": "3c580f8648273f46cdf341642e6a4ffcd1b24bb37bb4dcb4f6b3cb81db42e646",
+      "status": "open",
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-26",
+      "occurrences": 1
+    },
+    {
+      "kind": "change",
+      "resourceId": "hounslow-discovered-6895c1c99c9d",
+      "name": "Hounslow FoodBox — emergency food parcels",
+      "area": "hounslow",
+      "field": "check",
+      "currentValue": "You cannot refer yourself. You need a new voucher for each parcel, with up to eight referrals in 12 months. Wait for FoodBox to say your parcel is ready. If you get a text, collect within five days or you’ll need a new voucher. Bring your five-digit collection number. A friend or family member can collect using that number. If you’re isolating or have limited mobility or health issues, ask FoodBox about delivery, which depends on volunteer drivers.",
+      "proposedValue": "You cannot refer yourself. You need a new voucher for each parcel, with up to eight referrals in 12 months. After eight referrals, your referral partner reviews your circumstances and considers other support options. Wait for FoodBox to say your parcel is ready. If you get a text, collect within five days or you’ll need a new voucher. Bring your five-digit collection number. A friend or family member can collect using that number. If you’re isolating or have limited mobility or health issues, ask FoodBox about delivery, which depends on volunteer drivers.",
+      "sourceUrl": "https://hounslowfoodbox.org.uk/need-support/",
+      "reason": "Tell users what FoodBox says happens at eight referrals, without implying further parcels are available.",
+      "evidence": "On the same page, FoodBox states the eight-referral maximum and says the partner will review a person’s circumstances once they reach eight.",
+      "priority": "normal",
+      "key": "79e35094067da97d8781689a2e5d4785c1f20eeca8845042a9f0366f4ea39351",
+      "status": "open",
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-26",
+      "occurrences": 1
+    },
+    {
+      "kind": "change",
+      "resourceId": "barnet-recovery-college",
+      "name": "Barnet Recovery College",
+      "area": "barnet",
+      "field": "phone",
+      "currentValue": "",
+      "proposedValue": "020 8906 7504",
+      "sourceUrl": "https://www.mindeb.org.uk/services-for-individuals/wellbeing/recovery-college-courses/",
+      "reason": "Add the programme voicemail listed by the provider.",
+      "evidence": "Mind in Enfield and Barnet’s Recovery College page explicitly invites callers to leave a message on the listed programme number.",
+      "priority": "normal",
+      "key": "0967762b910fbdc2639a1a57d1c3952b84d42e02119f5ee39bbc208c41c6d660",
+      "status": "open",
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-26",
       "occurrences": 1
     }
   ]

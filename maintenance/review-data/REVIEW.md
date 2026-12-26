@@ -1,31 +1,22 @@
 # Directory review queue
 
-Updated: 2026-12-25. 1082 of 1082 listings attempted in the last 28 days.
+Updated: 2026-12-26. 1082 of 1082 listings attempted in the last 28 days.
 1079 listings had provider or official source content read in that period.
-Last recorded run: 2026-12-25.
+Last recorded run: 2026-12-26.
 3 listings are overdue for a source check. Routine capacity: 1344 per 28 days.
 
 Automated source checks do not confirm availability. Evidence-backed factual updates and actual source-check dates are published through the normal quality checks; ambiguous findings stay here.
 
 ## Findings
 
-### Universal Credit — how to apply — wider-support
-Field: **check** · **Priority review**
-- Current: Before you apply, check whether you’ll be better off. Some benefits may stop and you may not be able to claim them again, even if your Universal Credit claim is refused. Citizens Advice’s Help to Claim service can advise you for free.
-- Suggested: Before you apply, check whether you’ll be better off. Some benefits may stop and you may not be able to claim them again, even if your Universal Credit claim is refused. Citizens Advice’s Help to Claim service can advise you for free. The Universal Credit phone line is closed on 25 and 28 December 2026 and 1 January 2027. DWP lists 8am–5pm on 31 December and a return to usual weekday hours on 4 January. Check the GOV.UK contact page for the full schedule.
-- Why: DWP gives dated holiday exceptions that affect access to the phone route.
-- Evidence summary: DWP’s table explicitly lists the three closure days, 8am–5pm on 31 December, and 8am–6pm on 4 January.
-- Source: <https://www.gov.uk/universal-credit/contact-universal-credit>
-- First found: 2026-12-25; last seen: 2026-12-25.
-
 ### Barnet Recovery College — barnet
-Field: **check**
-- Current: Check which courses are running, whether there is a fee and when the next one starts.
-- Suggested: Mind in Enfield and Barnet lists its Recovery College courses as free. Check which courses are running, when they start and whether places are available.
-- Why: The delivery partner explicitly addresses the cost of the college’s named courses.
-- Evidence summary: The Recovery College page states that its courses are free and run with Barnet and Southgate College.
+Field: **phone**
+- Current: 
+- Suggested: 020 8906 7504
+- Why: Add the programme voicemail listed by the provider.
+- Evidence summary: Mind in Enfield and Barnet’s Recovery College page explicitly invites callers to leave a message on the listed programme number.
 - Source: <https://www.mindeb.org.uk/services-for-individuals/wellbeing/recovery-college-courses/>
-- First found: 2026-12-25; last seen: 2026-12-25.
+- First found: 2026-12-26; last seen: 2026-12-26.
 
 ### Brent Cycling Campaign — brent
 Field: **access**
@@ -45,6 +36,24 @@ Field: **phone**
 - Source: <https://www.dawncharitabletrust.org.uk/about-us/>
 - First found: 2026-12-21; last seen: 2026-12-24.
 
+### DAWN Charitable Trust — multilingual counselling — harrow
+Field: **who**
+- Current: Harrow residents seeking individual, relationship or family counselling; ask about age and language options.
+- Suggested: Harrow residents seeking individual, relationship or family counselling. Harrow Council lists counselling for children aged 13 and over; ask DAWN about the right appointment and language options.
+- Why: Confirm the age statement against the provider’s general intake before publishing. The readable council entry is in its bereavement guide.
+- Evidence summary: Harrow Council lists DAWN counselling for all Harrow residents including children from age 13. Indexed provider copy refers specifically to counselling for ages 13 to 18.
+- Source: <https://www.harrow.gov.uk/bereavement>
+- First found: 2026-12-26; last seen: 2026-12-26.
+
+### Hounslow FoodBox — emergency food parcels — hounslow
+Field: **check**
+- Current: You cannot refer yourself. You need a new voucher for each parcel, with up to eight referrals in 12 months. Wait for FoodBox to say your parcel is ready. If you get a text, collect within five days or you’ll need a new voucher. Bring your five-digit collection number. A friend or family member can collect using that number. If you’re isolating or have limited mobility or health issues, ask FoodBox about delivery, which depends on volunteer drivers.
+- Suggested: You cannot refer yourself. You need a new voucher for each parcel, with up to eight referrals in 12 months. After eight referrals, your referral partner reviews your circumstances and considers other support options. Wait for FoodBox to say your parcel is ready. If you get a text, collect within five days or you’ll need a new voucher. Bring your five-digit collection number. A friend or family member can collect using that number. If you’re isolating or have limited mobility or health issues, ask FoodBox about delivery, which depends on volunteer drivers.
+- Why: Tell users what FoodBox says happens at eight referrals, without implying further parcels are available.
+- Evidence summary: On the same page, FoodBox states the eight-referral maximum and says the partner will review a person’s circumstances once they reach eight.
+- Source: <https://hounslowfoodbox.org.uk/need-support/>
+- First found: 2026-12-26; last seen: 2026-12-26.
+
 
 ## Could not verify
 
@@ -52,7 +61,5 @@ Field: **phone**
 - **Canons Park parkrun** (harrow): Current official parkrun content was not readable, so the listing could not be reverified. [Source](<https://www.parkrun.org.uk/canonspark/>). Last attempt: 2026-12-23.
 - **Linford Wood parkrun** (milton-keynes): The official event page was unreadable; current operator guidance on the event and possible cancellations could not be verified. [Source](<https://www.parkrun.org.uk/linfordwood/>). Last attempt: 2026-12-24.
 - **Barham Community Library — community activities** (brent): Older official sources identify the groups, but current activity dates and arrangements are still unconfirmed. No evidence of closure. [Source](<https://www.brent.gov.uk/neighbourhoods-and-communities/community-directory/barham-community-library>). Last attempt: 2026-12-25.
-- **DAWN Charitable Trust — multilingual counselling** (harrow): The provider page could not be read directly, and indexed descriptions do not confirm current prices or practical access. No evidence of closure. [Source](<https://www.dawncharitabletrust.org.uk/counselling-services/>). Last attempt: 2026-12-25.
-- **Kensington, Chelsea and Westminster Cove** (kensington-chelsea): CNWL and indexed Hestia information conflict on phone access for the same Cove. A person should verify which route currently applies before revising it; no phone change or closure is assumed. [Source](<https://www.cnwl.nhs.uk/services/coves>). Last attempt: 2026-12-25.
 - **Kensington, Chelsea and Westminster Cove** (westminster): CNWL and indexed Hestia information conflict on phone access for the same Cove. A person should verify which route currently applies before revising it; no phone change or closure is assumed. [Source](<https://www.cnwl.nhs.uk/services/coves>). Last attempt: 2026-12-25.
 - **Cranstoun — Westminster male domestic abuse service** (westminster): The provider no longer shows the Westminster contact section referenced by Navigator. The local council still names the service, but the reliable current local contact route and hours need verification. No closure is inferred. [Source](<https://cranstoun.org/help-and-advice/domestic-abuse/male-victims-service/>). Last attempt: 2026-12-25.
