@@ -309,6 +309,325 @@
       "findings": [],
       "kind": "retry",
       "fingerprint": "10ef99b4a07a7c64b9cd0fb67bb06c323a3b756cd48bc309bed8b583e11f3579"
+    },
+    {
+      "id": "brent-global-cooperation-meditation",
+      "status": "no_change_found",
+      "summary": "The provider confirms meditation and a no-booking Quiet Room. The meditation page lists 8 am to 8 pm every day, while the contact page lists a later Sunday opening and says to check bank holiday times. The existing caveat remains accurate. No across-the-board cost claim was reverified.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://globalcooperationhouse.org/",
+          "ownerType": "provider",
+          "note": "The centre’s current programme shows meditation and related activities.",
+          "retrieval": "page"
+        },
+        {
+          "url": "https://gch.brahmakumaris.uk/meditation",
+          "ownerType": "provider",
+          "note": "The Quiet Room requires no booking: ask at reception. Entry lists 8 am to 8 pm daily.",
+          "retrieval": "page"
+        },
+        {
+          "url": "https://www.globalcooperationhouse.org/contact-us",
+          "ownerType": "provider",
+          "note": "Confirms public phone, location, Sunday 11 am to 8 pm and the need to check timings for bank holidays.",
+          "retrieval": "page"
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "40ef1ec4ac280ad2bfcfb5742bc51c95a1b0743e312dd005de7ea8feb3e401fc"
+    },
+    {
+      "id": "camden-discovered-dcd22999580d",
+      "status": "changes_found",
+      "summary": "The law centre confirms free legal advice and representation for people living, working or studying in Camden or Brent, plus the already published Christmas closure. The contact page lists ordinary Camden telephone helpline hours alongside its preferred online contact route.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://nwllc.org.uk/",
+          "ownerType": "provider",
+          "note": "The homepage lists legal advice subjects, coverage, free advice, preferred online form and the festive closure until 10 am on 4 January 2027.",
+          "retrieval": "page"
+        },
+        {
+          "url": "https://nwllc.org.uk/contact",
+          "ownerType": "provider",
+          "note": "The Camden contact section gives telephone helpline hours of 10 am to noon on Mondays, Wednesdays and Fridays. These differ from the office hours.",
+          "retrieval": "page"
+        }
+      ],
+      "findings": [
+        {
+          "field": "access",
+          "currentValue": "Use the online contact form on the provider website to ask for help.",
+          "proposedValue": "Use the online contact form on the provider website to ask for help. Outside the advertised holiday closure, the Camden telephone helpline is open Mondays, Wednesdays and Fridays, 10am to noon.",
+          "sourceUrl": "https://nwllc.org.uk/contact",
+          "reason": "Add the separate Camden telephone access hours without changing the published holiday closure.",
+          "evidence": "The provider’s Camden contact section explicitly lists the telephone helpline on Monday, Wednesday and Friday from 10 am to noon.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "13020ef18a9aeb683f5d95d96dad33a4b78da8ff2d940afe24b0e84b4e107415"
+    },
+    {
+      "id": "camden-talking-therapies",
+      "status": "changes_found",
+      "summary": "The current NHS Camden overview confirms the service for adults registered with a Camden GP and links to online self-referral. It does not confirm the directory’s route for Camden residents without a GP, and the old appointment page was unreadable. This does not establish that residents without a GP are excluded.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://talkingtherapies.northlondonmentalhealth.nhs.uk/camden",
+          "ownerType": "nhs",
+          "note": "The Camden overview describes talking therapy, delivery formats and adults registered with a Camden GP. It links to self-referral.",
+          "retrieval": "page"
+        },
+        {
+          "url": "https://www.camdenandislingtontalkingtherapies.nhs.uk/request-an-appointment/",
+          "ownerType": "nhs",
+          "note": "The previously recorded appointment page was unreadable.",
+          "retrieval": "failed"
+        },
+        {
+          "url": "https://talkingtherapies.northlondonmentalhealth.nhs.uk/self-referral",
+          "ownerType": "nhs",
+          "note": "The provider confirms online self-referral and assessment, but does not give the Camden no-GP eligibility rule.",
+          "retrieval": "page"
+        }
+      ],
+      "findings": [
+        {
+          "field": "who",
+          "currentValue": "Adults aged 18+ registered with a Camden GP, or Camden residents who do not have a GP. If you live in Camden and your GP is elsewhere, ask the Camden team to confirm whether you can use the service.",
+          "proposedValue": "The current Camden NHS page describes support for adults registered with a Camden GP. Camden residents registered elsewhere or without a GP should ask the team which access route applies.",
+          "sourceUrl": "https://talkingtherapies.northlondonmentalhealth.nhs.uk/camden",
+          "reason": "Verify the no-GP route before revising eligibility. The current Camden page is narrower than the published directory statement, but does not explicitly exclude residents without a GP.",
+          "evidence": "The current Camden page describes adults registered with a Camden GP. The Trust’s general self-referral page does not address the Camden exception.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "24d4c0ce32e3177bd89f2d5dea721c24c97bc91afb22dd5950028283e3ddb9e5"
+    },
+    {
+      "id": "ealing-solace-centre",
+      "status": "no_change_found",
+      "summary": "The NHS confirms the Ealing diagnosis criterion, professional referral, induction, no walk-ins and a listed £20 annual fee. Equinox confirms the named Hub and lists Monday, Wednesday and Friday, 3–7 pm, while the NHS page lists all weekdays. Both sources give the same public contact. Existing caveats remain.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.westlondon.nhs.uk/our-services/adult/mental-health-services/solace-centre",
+          "ownerType": "nhs",
+          "note": "Confirms the referral criteria, induction and fee. Lists 3–7 pm, weekdays, including weekday bank holidays.",
+          "retrieval": "page"
+        },
+        {
+          "url": "https://socialinterestgroup.org.uk/our-services/solace-community-outreach-and-resettlement/",
+          "ownerType": "provider",
+          "note": "The operator’s centre URL redirects to its current combined Solace page, which identifies the Hub and lists its Monday, Wednesday and Friday hours. No holiday or price claim was inferred from this page.",
+          "retrieval": "page"
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "b6b5c75689c3e4ed8c459487739646578d74d5b0e2d4e5b5f07c4503b713c4f2"
+    },
+    {
+      "id": "ealing-talking-therapies",
+      "status": "changes_found",
+      "summary": "The NHS confirms free therapy, the adult phone and online routes, and GP or CAMHS referral for ages 16–17. Its overview says people can have an Ealing GP or live locally, while its self-referral section asks for Ealing GP registration. The route for Ealing residents without a local GP remains unresolved.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.westlondon.nhs.uk/Ealing-talking-therapies",
+          "ownerType": "nhs",
+          "note": "The introduction and self-referral sections give different GP wording. The age and 16–17 referral instructions are explicit.",
+          "retrieval": "page"
+        },
+        {
+          "url": "https://www.westlondon.nhs.uk/talkingtherapies",
+          "ownerType": "nhs",
+          "note": "The Trust’s borough overview also describes an Ealing GP or residence in Ealing, without resolving the route if the applicant lacks local GP registration.",
+          "retrieval": "page"
+        }
+      ],
+      "findings": [
+        {
+          "field": "access",
+          "currentValue": "If you’re aged 18 or over, refer yourself online or call the team. A GP can also refer. If you’re 16 or 17, ask your GP or CAMHS team to refer you.",
+          "proposedValue": "If you’re aged 18 or over and have an Ealing GP, refer yourself online or call the team. If you live in Ealing but do not have an Ealing GP, ask the team which route to use. If you’re 16 or 17, ask your GP or CAMHS team to refer you.",
+          "sourceUrl": "https://www.westlondon.nhs.uk/Ealing-talking-therapies",
+          "reason": "Keep the differing NHS wording flagged until the self-referral route for residents without an Ealing GP is confirmed. Do not infer that such residents are excluded.",
+          "evidence": "The provider opens with residence or local GP registration, but the self-referral instructions ask for registration with an Ealing GP.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "c85587d27ec5512eec7070ba3ec601a3aec87f16424e9d7435eec6254ae53b46"
+    },
+    {
+      "id": "kensington-chelsea-all-ability-cycling",
+      "status": "changes_found",
+      "summary": "Bikeworks confirms the club will not reopen in January 2027 and remains closed until further notice. The council still lists old sessions and different eligibility wording. The existing closure and check-before-travel text remain appropriate; future eligibility needs confirmation if it reopens.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.bikeworks.org.uk/all-ability/little-wormwood-scrubs/",
+          "ownerType": "provider",
+          "note": "The operator gives an explicit closure notice and names disabled people and people with long-term health conditions, plus friends, family and support workers, with priority for two boroughs.",
+          "retrieval": "page"
+        },
+        {
+          "url": "https://www.rbkc.gov.uk/streets-and-transport/getting-around/cycling-e-scooters-and-walking/all-ability-cycling-club",
+          "ownerType": "council",
+          "note": "The current council page still advertises sessions and says open to all ages and abilities. This does not override the operator’s closure notice.",
+          "retrieval": "page"
+        }
+      ],
+      "findings": [
+        {
+          "field": "who",
+          "currentValue": "People of any age or physical ability; the club is designed for people with learning, physical or sensory disabilities, and family members and carers are welcome.",
+          "proposedValue": "Bikeworks describes the club as for disabled people and people with long-term health conditions, plus friends, family and support workers, with priority for Kensington and Chelsea and Westminster residents. Confirm eligibility if the club reopens.",
+          "sourceUrl": "https://www.bikeworks.org.uk/all-ability/little-wormwood-scrubs/",
+          "reason": "The council and provider differ on eligibility; confirm the future arrangements before publishing a restriction. There is no current access while closed.",
+          "evidence": "Bikeworks states the named audiences and borough priorities; the council page says open to all ages and abilities.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "33e00e1f03c42a46c378fc92a60e392b53f0bc5e99228604d9530592f9d59cd3"
+    },
+    {
+      "id": "kensington-chelsea-cen-peer",
+      "status": "no_change_found",
+      "summary": "Allkind confirms groups and one-to-one peer support, age 18+, Kensington and Chelsea or Westminster residence, no diagnosis requirement and the listed referral and self-enquiry routes. The separate festive schedule explicitly names this programme and confirms the published closures.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://allkind.org.uk/adult-services/cen-peer-support/",
+          "ownerType": "provider",
+          "note": "The programme page confirms group and one-to-one support, who it is for, the referral routes and acceptance before attending groups.",
+          "retrieval": "page"
+        },
+        {
+          "url": "https://allkind.org.uk/services-seasonal-opening-hours/",
+          "ownerType": "provider",
+          "note": "The festive schedule explicitly lists this programme as closed 25–28 December 2026 and 1 January 2027.",
+          "retrieval": "page"
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "876efb28884cc92206d47af48a12a5485d617abfaa6fb691bf1aeb24aa7cb5af"
+    },
+    {
+      "id": "kensington-chelsea-kitchen-gardens",
+      "status": "no_change_found",
+      "summary": "The council confirms neighbourhood food-growing plots, resident applications for people without a garden, estate restrictions, waiting lists and free plots, advice and training. No available plot was confirmed.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.rbkc.gov.uk/environment/ecology-biodiversity-and-nature-conservation/community-gardens",
+          "ownerType": "council",
+          "note": "Explains who may apply, links the application, and gives plot cost, estate restrictions and current waiting list policy.",
+          "retrieval": "page"
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "0a1bdd4eb0cf25949aacaf45f36c2a5de097c7eddb1784ee959850e1335ed53a"
+    },
+    {
+      "id": "westminster-cove",
+      "status": "no_change_found",
+      "summary": "The CNWL page confirms the local Cove is for people aged 18 and over, with walk-ins from 2 pm to 10 pm daily and phone/video support. The Hestia page did not open directly. Preserve the existing unresolved contact discrepancy; no crisis contact number was copied or proposed.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.cnwl.nhs.uk/services/coves",
+          "ownerType": "nhs",
+          "note": "The borough-specific age, Goldney Road location, daily access hours, remote option and catchment and intoxication limitations are explicit.",
+          "retrieval": "page"
+        },
+        {
+          "url": "https://www.hestia.org/kensington-chelsea-and-westminster-crisis-cove",
+          "ownerType": "provider",
+          "note": "The provider’s page remained unreadable; no verification of its contact or access conditions was assumed.",
+          "retrieval": "failed"
+        }
+      ],
+      "findings": [],
+      "kind": "retry",
+      "fingerprint": "1b9f13d3f532da71e9410fc1b6d56d4c27488a2a7b87d06b8577b661cfe78170"
     }
   ]
 }

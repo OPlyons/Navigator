@@ -6670,11 +6670,11 @@
         "https://www.harrow.gov.uk/contactinformation"
       ],
       "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-26",
+      "nextEligibleCheck": "2027-01-02",
       "dueOn": "2026-12-22",
-      "lastAttempt": "2026-12-23",
+      "lastAttempt": "2026-12-26",
       "lastOutcome": "unable_to_verify",
-      "evidence": "Harrow Council’s current contact page and targeted council results confirm routes for adult social care and related independent-living, travel, learning and employment support. They do not identify a current offer with the exact name Harrow Enablement Service or confirm its eligibility and referral route. Keep the general enquiry link; no closure is inferred.",
+      "evidence": "The displayed Harrow Council contact page is readable for general adult social care enquiries. A targeted search did not confirm the named Harrow Enablement Service, its eligibility or referral route. Keep the general enquiry link and prior successful date. No closure inferred.",
       "attempts": [
         {
           "day": "2026-12-22",
@@ -6696,11 +6696,21 @@
           "evidence": "Harrow Council’s current contact page and targeted council results confirm routes for adult social care and related independent-living, travel, learning and employment support. They do not identify a current offer with the exact name Harrow Enablement Service or confirm its eligibility and referral route. Keep the general enquiry link; no closure is inferred.",
           "nextRetry": "2026-12-26",
           "kind": "routine_review"
+        },
+        {
+          "day": "2026-12-26",
+          "outcome": "unable_to_verify",
+          "sourceUrls": [
+            "https://www.harrow.gov.uk/contactinformation"
+          ],
+          "evidence": "The displayed Harrow Council contact page is readable for general adult social care enquiries. A targeted search did not confirm the named Harrow Enablement Service, its eligibility or referral route. Keep the general enquiry link and prior successful date. No closure inferred.",
+          "kind": "retry",
+          "nextRetry": "2027-01-02"
         }
       ],
-      "nextRetry": "2026-12-23",
-      "retryCount": 0,
-      "consecutiveFailures": 1
+      "nextRetry": "2027-01-02",
+      "retryCount": 2,
+      "consecutiveFailures": 3
     },
     "UBoQ6hsH": {
       "title": "B3 peer support in Brent",
@@ -10249,11 +10259,11 @@
       ],
       "sourceUrls": [],
       "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-26",
+      "nextEligibleCheck": "2027-01-02",
       "dueOn": "2026-12-22",
-      "lastAttempt": "2026-12-23",
+      "lastAttempt": "2026-12-26",
       "lastOutcome": "unable_to_verify",
-      "evidence": "The public-board comparison already completed on 23 December confirms that the source card remains active. The exact Trello card, its JSON route and the public card API were all unreadable through the research tool, while the collection still has no direct destination. Public access to the learning-task presentation remains unconfirmed; keep the restricted-item wording and the previous successful date.",
+      "evidence": "Today’s saved board comparison confirms the source card remains active, but the public card itself was unreadable and the collection has no separate direct destination. The specific presentation and its accessibility remain unconfirmed. Keep the restricted wording and prior successful date.",
       "attempts": [
         {
           "day": "2026-12-22",
@@ -10275,11 +10285,21 @@
           "evidence": "The public-board comparison already completed on 23 December confirms that the source card remains active. The exact Trello card, its JSON route and the public card API were all unreadable through the research tool, while the collection still has no direct destination. Public access to the learning-task presentation remains unconfirmed; keep the restricted-item wording and the previous successful date.",
           "nextRetry": "2026-12-26",
           "kind": "routine_review"
+        },
+        {
+          "day": "2026-12-26",
+          "outcome": "unable_to_verify",
+          "sourceUrls": [
+            "https://trello.com/c/rWocPU9r"
+          ],
+          "evidence": "Today’s saved board comparison confirms the source card remains active, but the public card itself was unreadable and the collection has no separate direct destination. The specific presentation and its accessibility remain unconfirmed. Keep the restricted wording and prior successful date.",
+          "kind": "retry",
+          "nextRetry": "2027-01-02"
         }
       ],
-      "nextRetry": "2026-12-26",
-      "retryCount": 1,
-      "consecutiveFailures": 2
+      "nextRetry": "2027-01-02",
+      "retryCount": 2,
+      "consecutiveFailures": 3
     },
     "rcBDDslX": {
       "title": "ASSIST London social support",
@@ -11244,12 +11264,12 @@
     "asOf": "2026-12-26",
     "total": 293,
     "sourceChecksOverdue": 11,
-    "eligibleRemaining": 2,
+    "eligibleRemaining": 0,
     "firstDueOn": "2026-12-22",
     "remainingDueByFirstDeadline": 11,
     "remainingCapacityByFirstDeadline": 0,
     "minimumShortfallByFirstDeadline": 11,
     "capacitySufficient": false,
-    "note": "No new or newly absent public board resources. Three due retries could not confirm the named offers or historical status. Previous successful dates remain unchanged. The ASSIST Ealing group has exhausted the scheduled retries and remains overdue; the other two can retry after seven days."
+    "note": "The public board comparison is already complete for the day. Two further retries did not confirm the named offer or the restricted presentation. Their last successful dates are unchanged and both are scheduled for a seven-day retry. Overdue source checks remain visible."
   }
 }

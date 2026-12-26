@@ -9,15 +9,6 @@ Automated source checks do not confirm availability. Evidence-backed factual upd
 
 ## Findings
 
-### Barnet Recovery College — barnet
-Field: **phone**
-- Current: 
-- Suggested: 020 8906 7504
-- Why: Add the programme voicemail listed by the provider.
-- Evidence summary: Mind in Enfield and Barnet’s Recovery College page explicitly invites callers to leave a message on the listed programme number.
-- Source: <https://www.mindeb.org.uk/services-for-individuals/wellbeing/recovery-college-courses/>
-- First found: 2026-12-26; last seen: 2026-12-26.
-
 ### Brent Cycling Campaign — brent
 Field: **access**
 - Current: Use the email address on the council page to ask about rides or joining the group’s online meeting. The group meets online at 7pm on the first Tuesday of each month.
@@ -26,6 +17,15 @@ Field: **access**
 - Evidence summary: The indexed Brent section lists an email route and says to email for the link to the first-Tuesday 7pm online meeting. Confirm on a readable current page before publication.
 - Source: <https://lcc.org.uk/groups/lcc-local-groups/>
 - First found: 2026-12-24; last seen: 2026-12-24.
+
+### Camden NHS Talking Therapies — camden
+Field: **who**
+- Current: Adults aged 18+ registered with a Camden GP, or Camden residents who do not have a GP. If you live in Camden and your GP is elsewhere, ask the Camden team to confirm whether you can use the service.
+- Suggested: The current Camden NHS page describes support for adults registered with a Camden GP. Camden residents registered elsewhere or without a GP should ask the team which access route applies.
+- Why: Verify the no-GP route before revising eligibility. The current Camden page is narrower than the published directory statement, but does not explicitly exclude residents without a GP.
+- Evidence summary: The current Camden page describes adults registered with a Camden GP. The Trust’s general self-referral page does not address the Camden exception.
+- Source: <https://talkingtherapies.northlondonmentalhealth.nhs.uk/camden>
+- First found: 2026-12-26; last seen: 2026-12-26.
 
 ### DAWN Charitable Trust — multilingual counselling — harrow
 Field: **phone**
@@ -45,13 +45,31 @@ Field: **who**
 - Source: <https://www.harrow.gov.uk/bereavement>
 - First found: 2026-12-26; last seen: 2026-12-26.
 
-### Hounslow FoodBox — emergency food parcels — hounslow
-Field: **check**
-- Current: You cannot refer yourself. You need a new voucher for each parcel, with up to eight referrals in 12 months. Wait for FoodBox to say your parcel is ready. If you get a text, collect within five days or you’ll need a new voucher. Bring your five-digit collection number. A friend or family member can collect using that number. If you’re isolating or have limited mobility or health issues, ask FoodBox about delivery, which depends on volunteer drivers.
-- Suggested: You cannot refer yourself. You need a new voucher for each parcel, with up to eight referrals in 12 months. After eight referrals, your referral partner reviews your circumstances and considers other support options. Wait for FoodBox to say your parcel is ready. If you get a text, collect within five days or you’ll need a new voucher. Bring your five-digit collection number. A friend or family member can collect using that number. If you’re isolating or have limited mobility or health issues, ask FoodBox about delivery, which depends on volunteer drivers.
-- Why: Tell users what FoodBox says happens at eight referrals, without implying further parcels are available.
-- Evidence summary: On the same page, FoodBox states the eight-referral maximum and says the partner will review a person’s circumstances once they reach eight.
-- Source: <https://hounslowfoodbox.org.uk/need-support/>
+### Ealing NHS Talking Therapies — ealing
+Field: **access**
+- Current: If you’re aged 18 or over, refer yourself online or call the team. A GP can also refer. If you’re 16 or 17, ask your GP or CAMHS team to refer you.
+- Suggested: If you’re aged 18 or over and have an Ealing GP, refer yourself online or call the team. If you live in Ealing but do not have an Ealing GP, ask the team which route to use. If you’re 16 or 17, ask your GP or CAMHS team to refer you.
+- Why: Keep the differing NHS wording flagged until the self-referral route for residents without an Ealing GP is confirmed. Do not infer that such residents are excluded.
+- Evidence summary: The provider opens with residence or local GP registration, but the self-referral instructions ask for registration with an Ealing GP.
+- Source: <https://www.westlondon.nhs.uk/Ealing-talking-therapies>
+- First found: 2026-12-26; last seen: 2026-12-26.
+
+### Little Wormwood Scrubs — all ability cycling — kensington-chelsea
+Field: **who**
+- Current: People of any age or physical ability; the club is designed for people with learning, physical or sensory disabilities, and family members and carers are welcome.
+- Suggested: Bikeworks describes the club as for disabled people and people with long-term health conditions, plus friends, family and support workers, with priority for Kensington and Chelsea and Westminster residents. Confirm eligibility if the club reopens.
+- Why: The council and provider differ on eligibility; confirm the future arrangements before publishing a restriction. There is no current access while closed.
+- Evidence summary: Bikeworks states the named audiences and borough priorities; the council page says open to all ages and abilities.
+- Source: <https://www.bikeworks.org.uk/all-ability/little-wormwood-scrubs/>
+- First found: 2026-12-26; last seen: 2026-12-26.
+
+### North West London Law Centres — Camden — camden
+Field: **access**
+- Current: Use the online contact form on the provider website to ask for help.
+- Suggested: Use the online contact form on the provider website to ask for help. Outside the advertised holiday closure, the Camden telephone helpline is open Mondays, Wednesdays and Fridays, 10am to noon.
+- Why: Add the separate Camden telephone access hours without changing the published holiday closure.
+- Evidence summary: The provider’s Camden contact section explicitly lists the telephone helpline on Monday, Wednesday and Friday from 10 am to noon.
+- Source: <https://nwllc.org.uk/contact>
 - First found: 2026-12-26; last seen: 2026-12-26.
 
 
@@ -61,5 +79,4 @@ Field: **check**
 - **Canons Park parkrun** (harrow): Current official parkrun content was not readable, so the listing could not be reverified. [Source](<https://www.parkrun.org.uk/canonspark/>). Last attempt: 2026-12-23.
 - **Linford Wood parkrun** (milton-keynes): The official event page was unreadable; current operator guidance on the event and possible cancellations could not be verified. [Source](<https://www.parkrun.org.uk/linfordwood/>). Last attempt: 2026-12-24.
 - **Barham Community Library — community activities** (brent): Older official sources identify the groups, but current activity dates and arrangements are still unconfirmed. No evidence of closure. [Source](<https://www.brent.gov.uk/neighbourhoods-and-communities/community-directory/barham-community-library>). Last attempt: 2026-12-25.
-- **Kensington, Chelsea and Westminster Cove** (westminster): CNWL and indexed Hestia information conflict on phone access for the same Cove. A person should verify which route currently applies before revising it; no phone change or closure is assumed. [Source](<https://www.cnwl.nhs.uk/services/coves>). Last attempt: 2026-12-25.
 - **Cranstoun — Westminster male domestic abuse service** (westminster): The provider no longer shows the Westminster contact section referenced by Navigator. The local council still names the service, but the reliable current local contact route and hours need verification. No closure is inferred. [Source](<https://cranstoun.org/help-and-advice/domestic-abuse/male-victims-service/>). Last attempt: 2026-12-25.
