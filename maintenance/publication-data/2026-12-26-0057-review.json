@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "kind": "source_reviews",
+  "sourceDay": "2026-12-26",
+  "applied": [
+    {
+      "id": "harrow-dawn-counselling",
+      "checkedOn": "2026-12-26",
+      "fields": [],
+      "beforeFingerprint": "7b1fbfa87043c7d41b2f37f2cbd941c3a4ad054925e56392dc205dadb5270f6a",
+      "afterFingerprint": "7b1fbfa87043c7d41b2f37f2cbd941c3a4ad054925e56392dc205dadb5270f6a"
+    },
+    {
+      "id": "brent-cycling-campaign",
+      "checkedOn": "2026-12-26",
+      "fields": [],
+      "beforeFingerprint": "863d765eb84abbebda03e1bf6646a89530996829330321fabfa04546eab95174",
+      "afterFingerprint": "863d765eb84abbebda03e1bf6646a89530996829330321fabfa04546eab95174"
+    },
+    {
+      "id": "surrey-crisis-line",
+      "checkedOn": "2026-12-26",
+      "fields": [],
+      "beforeFingerprint": "70057fefa27412e4f86366c1211db64b1afc825abc2fde55b5c94443e07f1b3e",
+      "afterFingerprint": "70057fefa27412e4f86366c1211db64b1afc825abc2fde55b5c94443e07f1b3e"
+    },
+    {
+      "id": "camden-discovered-55ea4316993a",
+      "checkedOn": "2026-12-26",
+      "fields": [],
+      "beforeFingerprint": "75cf438a354cf68b01da3984170cc168063376f75bb9ca74f42b78cfb6ae578b",
+      "afterFingerprint": "75cf438a354cf68b01da3984170cc168063376f75bb9ca74f42b78cfb6ae578b"
+    },
+    {
+      "id": "camden-mary-ward",
+      "checkedOn": "2026-12-26",
+      "fields": [],
+      "beforeFingerprint": "7ddebc0519e1bf64988eb86b49242ba13e670b6d1a78be684b2e31f66fa26aea",
+      "afterFingerprint": "7ddebc0519e1bf64988eb86b49242ba13e670b6d1a78be684b2e31f66fa26aea"
+    },
+    {
+      "id": "hounslow-discovered-6895c1c99c9d",
+      "checkedOn": "2026-12-26",
+      "fields": [
+        "check"
+      ],
+      "beforeFingerprint": "2d329e299a6045153a84f7a969ef2cc75820930a5f4056f2d32811dcaace50c1",
+      "afterFingerprint": "8ca818245375d1c4314704db01116ae4f0a7bbb109bc98b88eef11891afab731"
+    },
+    {
+      "id": "wider-universal-credit-claim",
+      "checkedOn": "2026-12-26",
+      "fields": [],
+      "beforeFingerprint": "0b70a8617b1235e06a562620567e4446d3ce2e937ea5358e4d91ed81e8c13325",
+      "afterFingerprint": "0b70a8617b1235e06a562620567e4446d3ce2e937ea5358e4d91ed81e8c13325"
+    },
+    {
+      "id": "barnet-recovery-college",
+      "checkedOn": "2026-12-26",
+      "fields": [
+        "phone"
+      ],
+      "beforeFingerprint": "47e073cef20b6b2a81e6b58c818ee9e02cc5a44508e94b1478160ced854cdb7d",
+      "afterFingerprint": "9d289c97da358e7d349f2792fc7df59fa87c634d37271869a25cb3b4cc39adef"
+    },
+    {
+      "id": "kensington-chelsea-cove",
+      "checkedOn": "2026-12-26",
+      "fields": [],
+      "beforeFingerprint": "10ef99b4a07a7c64b9cd0fb67bb06c323a3b756cd48bc309bed8b583e11f3579",
+      "afterFingerprint": "10ef99b4a07a7c64b9cd0fb67bb06c323a3b756cd48bc309bed8b583e11f3579"
+    }
+  ],
+  "skipped": []
+}
