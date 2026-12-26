@@ -7493,7 +7493,7 @@
     },
     {
       "id": "discovery-c944d073b47e95086a51",
-      "status": "proposed",
+      "status": "added",
       "firstSeen": "2026-12-26",
       "sourceCheckedOn": "2026-12-26",
       "resource": {
@@ -7526,11 +7526,14 @@
         "coverage"
       ],
       "evidence": "The Richmond council page explains what independent advocates can help with locally and how to ask for information or a referral. It names Rethink as an advocacy service.",
-      "limitations": "The council page does not give current waits, confirm individual eligibility or describe the full range of advocacy routes. The separate provider page was not readable in the lookup."
+      "limitations": "The council page does not give current waits, confirm individual eligibility or describe the full range of advocacy routes. The separate provider page was not readable in the lookup.",
+      "publishedResourceId": "richmond-upon-thames-discovered-4f0c5bf96746",
+      "publishedCommit": "566af6a4296f120c09619a2f766e8fc8d8620092",
+      "publishedOn": "2026-12-26"
     },
     {
       "id": "discovery-6dfca19a7438320cf7f4",
-      "status": "proposed",
+      "status": "added",
       "firstSeen": "2026-12-26",
       "sourceCheckedOn": "2026-12-26",
       "resource": {
@@ -7569,11 +7572,14 @@
         "coverage"
       ],
       "evidence": "ACAVA describes weekly participant-led sessions at its North Kensington makerspace for practical projects and meeting others.",
-      "limitations": "The programme page does not specify an age range or detailed accessibility arrangements. Session times should be checked before attending."
+      "limitations": "The programme page does not specify an age range or detailed accessibility arrangements. Session times should be checked before attending.",
+      "publishedResourceId": "kensington-chelsea-discovered-921d301e5175",
+      "publishedCommit": "566af6a4296f120c09619a2f766e8fc8d8620092",
+      "publishedOn": "2026-12-26"
     },
     {
       "id": "discovery-93b452213e0437dff160",
-      "status": "proposed",
+      "status": "added",
       "firstSeen": "2026-12-26",
       "sourceCheckedOn": "2026-12-26",
       "resource": {
@@ -7612,7 +7618,10 @@
         "coverage"
       ],
       "evidence": "The church's site publishes its recurring Sunday services and the location for attending in person.",
-      "limitations": "The sources do not establish step-free access or individual support arrangements. The provider publishes occasional changes to its regular timetable."
+      "limitations": "The sources do not establish step-free access or individual support arrangements. The provider publishes occasional changes to its regular timetable.",
+      "publishedResourceId": "kensington-chelsea-discovered-f0e813320863",
+      "publishedCommit": "566af6a4296f120c09619a2f766e8fc8d8620092",
+      "publishedOn": "2026-12-26"
     }
   ]
 }
