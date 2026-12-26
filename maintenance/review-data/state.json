@@ -1973,22 +1973,19 @@
     "milton-keynes-moon-stars-yoga": {
       "name": "Moon and Stars Yoga - Milton Keynes",
       "area": "milton-keynes",
-      "fingerprint": "8999d4249258bc63fef9c3b0b75c63e7f7dad2f519f607301b1c8b867bba0331",
-      "lastAttempt": "2026-12-25",
-      "lastRegularAttempt": "2026-12-25",
+      "fingerprint": "32856a5a59bb8d6718b30c9b6cf71d7530102212da86097fdfb6c086c11704c4",
+      "lastAttempt": "2026-12-26",
+      "lastRegularAttempt": "2026-12-26",
       "lastSourceRead": "2026-12-25",
-      "lastOutcome": "changes_found",
-      "lastSummary": "The provider confirms Monday Vinyasa at 7pm in Downs Barn, optional occasional sound baths and a booking route. The home page advertises an additional Tuesday class at 6pm starting 5 January 2027. The Monday class page lists candlelight and aromatherapy and gives £10 per session or £30 for four consecutive lessons. No places, age rules or individual adjustments were confirmed.",
+      "lastOutcome": "unable_to_verify",
+      "lastSummary": "The readable older homepage describes group Vinyasa and restorative yoga, but its linked lessons page now returns not found. Older index text names a different venue or schedule and cannot verify the newer Downs Barn classes, January start date or current prices. No cancellation inferred.",
       "checkedFields": [
         "name",
-        "description",
-        "access",
-        "check",
-        "url"
+        "description"
       ],
-      "consecutiveFailures": 0,
+      "consecutiveFailures": 1,
       "retryCount": 0,
-      "nextRetry": null
+      "nextRetry": "2026-12-27"
     },
     "harrow-discovered-5b9ab492f902": {
       "name": "Sangam Advice Centre — legal advice",
@@ -7095,12 +7092,12 @@
     "westminster-cen-peer": {
       "name": "Allkind — peer support for complex emotional needs",
       "area": "westminster",
-      "fingerprint": "5bdf821b2eb3d0f2f4bba651904bf53c02506d99111f88f5cac277db650e72ed",
-      "lastAttempt": "2026-12-25",
-      "lastRegularAttempt": "2026-12-25",
-      "lastSourceRead": "2026-12-25",
-      "lastOutcome": "changes_found",
-      "lastSummary": "Allkind confirms the service, eligibility in Kensington and Chelsea and Westminster, self-enquiries and referral routes. An accepted referral is required before attending groups. The provider’s festive notice says peer support is closed on 25–28 December and 1 January. Places and individual arrangements were not confirmed.",
+      "fingerprint": "6fa71349e0088c72fcea1b80a8cd341a02f809ea3963e4986d8f58cd6e4378fc",
+      "lastAttempt": "2026-12-26",
+      "lastRegularAttempt": "2026-12-26",
+      "lastSourceRead": "2026-12-26",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "Allkind confirms the Westminster and Kensington and Chelsea offer, age 18+, group and individual peer support, and that a diagnosis is not required. Its access section confirms self-enquiries and referral routes, and an accepted referral before attending groups. The separate festive schedule confirms the dates already listed.",
       "checkedFields": [
         "name",
         "description",
@@ -7323,12 +7320,12 @@
     "wider-combat-stress-peer-network": {
       "name": "Combat Stress — veterans’ peer-support network",
       "area": "wider-support",
-      "fingerprint": "dbea5ba0e855774290df39b31457ace77977b08a3dac1015211e4c6eaf0f8700",
-      "lastAttempt": "2026-12-25",
-      "lastRegularAttempt": "2026-12-25",
-      "lastSourceRead": "2026-12-25",
-      "lastOutcome": "changes_found",
-      "lastSummary": "Combat Stress still says treatment is not required and that veteran status must be checked. Its current page now lists recurring in-person and online groups, including Leatherhead and online peer support; new groups and some events remain in planning. Costs and individual places were not confirmed.",
+      "fingerprint": "dc06ab07a2f8c9ada9366511ad8cb649e6bad09f3b4374ad72f7262e2185229c",
+      "lastAttempt": "2026-12-26",
+      "lastRegularAttempt": "2026-12-26",
+      "lastSourceRead": "2026-12-26",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "Combat Stress confirms peer groups online and in person across the UK, including Leatherhead, and says treatment with Combat Stress is not required. The public peer support inbox and confirmation of veteran status match. The provider distinguishes current groups from planned dates; prices and individual places were not confirmed.",
       "checkedFields": [
         "name",
         "description",
@@ -7834,16 +7831,15 @@
     "milton-keynes-healthwatch": {
       "name": "Healthwatch Milton Keynes",
       "area": "milton-keynes",
-      "fingerprint": "658b608767190910b386d804a0d110ccb65470e19f5f1d5ad48524bc95bcc18d",
-      "lastAttempt": "2026-12-25",
-      "lastRegularAttempt": "2026-12-25",
-      "lastSourceRead": "2026-12-25",
-      "lastOutcome": "changes_found",
-      "lastSummary": "Milton Keynes City Council confirms the feedback and information service and now lists 01908 736005 for enquiries. Healthwatch England’s indexed directory corroborates that number, and the council confirms the existing email. An older notice lists the previous number; the current status of that old number is not assumed.",
+      "fingerprint": "913326d7f16cb733d2a9334ee7102402925279ff072f90ffc3fd3307cd009a6c",
+      "lastAttempt": "2026-12-26",
+      "lastRegularAttempt": "2026-12-26",
+      "lastSourceRead": "2026-12-26",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "Milton Keynes City Council and the local Healthwatch site confirm health and social care feedback, information and signposting. The Healthwatch network directory corroborates the enquiries phone. Council and network pages list the existing email. No opening or holiday times were checked.",
       "checkedFields": [
         "name",
         "description",
-        "who",
         "access",
         "phone",
         "url"
@@ -7921,20 +7917,20 @@
       "name": "Cranstoun — Westminster male domestic abuse service",
       "area": "westminster",
       "fingerprint": "6a536a898936b93b852be7b625d7705e1f9045d4c09e86b34d97807ebed79ea4",
-      "lastAttempt": "2026-12-25",
+      "lastAttempt": "2026-12-26",
       "lastRegularAttempt": "2026-12-25",
       "lastSourceRead": "2026-12-21",
       "lastOutcome": "unable_to_verify",
-      "lastSummary": "Westminster Council names Cranstoun as the provider for male Westminster residents aged 16+ affected by domestic abuse. The linked Cranstoun page describes the general offer but displays contact details for Herefordshire, not Westminster. Indexed council handbook information still lists the local number, but current local contact and opening arrangements could not be confirmed from a readable primary page.",
+      "lastSummary": "Westminster Council still names Cranstoun for male Westminster residents aged 16 and over. A readable council-hosted Cranstoun leaflet from 2024 supports the historical Westminster contact and weekday self-referral arrangement, but the provider route is unreadable and current local arrangements could not be confirmed. No closure inferred.",
       "checkedFields": [
         "name",
         "description",
         "who",
         "coverage"
       ],
-      "consecutiveFailures": 1,
-      "retryCount": 0,
-      "nextRetry": "2026-12-26"
+      "consecutiveFailures": 2,
+      "retryCount": 1,
+      "nextRetry": "2026-12-29"
     },
     "brent-discovered-e0cab033ff28": {
       "name": "Crisis Skylight Brent",
@@ -9152,11 +9148,16 @@
         "ealing-talking-therapies",
         "kensington-chelsea-all-ability-cycling",
         "kensington-chelsea-cen-peer",
-        "kensington-chelsea-kitchen-gardens"
+        "kensington-chelsea-kitchen-gardens",
+        "milton-keynes-healthwatch",
+        "milton-keynes-moon-stars-yoga",
+        "westminster-cen-peer",
+        "wider-combat-stress-peer-network"
       ],
       "retry": [
         "kensington-chelsea-cove",
-        "westminster-cove"
+        "westminster-cove",
+        "westminster-discovered-3e16e59e10e0"
       ]
     }
   },
@@ -15845,14 +15846,14 @@
       "resourceId": "westminster-discovered-3e16e59e10e0",
       "name": "Cranstoun — Westminster male domestic abuse service",
       "area": "westminster",
-      "reason": "The provider no longer shows the Westminster contact section referenced by Navigator. The local council still names the service, but the reliable current local contact route and hours need verification. No closure is inferred.",
+      "reason": "The current Westminster provider contact section and operating hours remain unconfirmed. Council sources corroborate the older offer and route but do not establish that they still apply.",
       "sourceUrl": "https://cranstoun.org/help-and-advice/domestic-abuse/male-victims-service/",
       "priority": "normal",
       "key": "30bfbfb0e5d0d7b7c6466558022e8e9d6107112b0b42e0c8dfcc53532d58184d",
       "status": "open",
       "firstSeen": "2026-12-25",
-      "lastSeen": "2026-12-25",
-      "occurrences": 1
+      "lastSeen": "2026-12-26",
+      "occurrences": 2
     },
     {
       "kind": "change",
@@ -16075,10 +16076,11 @@
       "evidence": "The provider’s Camden contact section explicitly lists the telephone helpline on Monday, Wednesday and Friday from 10 am to noon.",
       "priority": "normal",
       "key": "a3c5bb71f659c28ec7538a3c7dfc58747706d9892a33eb0bebd5fac279513105",
-      "status": "open",
+      "status": "applied",
       "firstSeen": "2026-12-26",
       "lastSeen": "2026-12-26",
-      "occurrences": 1
+      "occurrences": 1,
+      "closedOn": "2026-12-26"
     },
     {
       "kind": "change",
@@ -16129,6 +16131,20 @@
       "evidence": "Bikeworks states the named audiences and borough priorities; the council page says open to all ages and abilities.",
       "priority": "normal",
       "key": "c7ab3cbbf4bcb88141c168d38cbe6b8e29a7afdde0a89651a3f6812bf1989be5",
+      "status": "open",
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-26",
+      "occurrences": 1
+    },
+    {
+      "kind": "verification",
+      "resourceId": "milton-keynes-moon-stars-yoga",
+      "name": "Moon and Stars Yoga - Milton Keynes",
+      "area": "milton-keynes",
+      "reason": "Current Downs Barn timetable, booking and price could not be confirmed from the readable provider content; retain the previous successful source date.",
+      "sourceUrl": "https://www.moonandstarsyoga.co.uk/",
+      "priority": "normal",
+      "key": "3f3da247dd7f25a928cadd0bfb5521e1ed41b08a3f5e1511e45c96ebd17c3659",
       "status": "open",
       "firstSeen": "2026-12-26",
       "lastSeen": "2026-12-26",

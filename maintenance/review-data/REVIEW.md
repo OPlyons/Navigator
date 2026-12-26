@@ -63,15 +63,6 @@ Field: **who**
 - Source: <https://www.bikeworks.org.uk/all-ability/little-wormwood-scrubs/>
 - First found: 2026-12-26; last seen: 2026-12-26.
 
-### North West London Law Centres — Camden — camden
-Field: **access**
-- Current: Use the online contact form on the provider website to ask for help.
-- Suggested: Use the online contact form on the provider website to ask for help. Outside the advertised holiday closure, the Camden telephone helpline is open Mondays, Wednesdays and Fridays, 10am to noon.
-- Why: Add the separate Camden telephone access hours without changing the published holiday closure.
-- Evidence summary: The provider’s Camden contact section explicitly lists the telephone helpline on Monday, Wednesday and Friday from 10 am to noon.
-- Source: <https://nwllc.org.uk/contact>
-- First found: 2026-12-26; last seen: 2026-12-26.
-
 
 ## Could not verify
 
@@ -79,4 +70,5 @@ Field: **access**
 - **Canons Park parkrun** (harrow): Current official parkrun content was not readable, so the listing could not be reverified. [Source](<https://www.parkrun.org.uk/canonspark/>). Last attempt: 2026-12-23.
 - **Linford Wood parkrun** (milton-keynes): The official event page was unreadable; current operator guidance on the event and possible cancellations could not be verified. [Source](<https://www.parkrun.org.uk/linfordwood/>). Last attempt: 2026-12-24.
 - **Barham Community Library — community activities** (brent): Older official sources identify the groups, but current activity dates and arrangements are still unconfirmed. No evidence of closure. [Source](<https://www.brent.gov.uk/neighbourhoods-and-communities/community-directory/barham-community-library>). Last attempt: 2026-12-25.
-- **Cranstoun — Westminster male domestic abuse service** (westminster): The provider no longer shows the Westminster contact section referenced by Navigator. The local council still names the service, but the reliable current local contact route and hours need verification. No closure is inferred. [Source](<https://cranstoun.org/help-and-advice/domestic-abuse/male-victims-service/>). Last attempt: 2026-12-25.
+- **Cranstoun — Westminster male domestic abuse service** (westminster): The current Westminster provider contact section and operating hours remain unconfirmed. Council sources corroborate the older offer and route but do not establish that they still apply. [Source](<https://cranstoun.org/help-and-advice/domestic-abuse/male-victims-service/>). Last attempt: 2026-12-26.
+- **Moon and Stars Yoga - Milton Keynes** (milton-keynes): Current Downs Barn timetable, booking and price could not be confirmed from the readable provider content; retain the previous successful source date. [Source](<https://www.moonandstarsyoga.co.uk/>). Last attempt: 2026-12-26.

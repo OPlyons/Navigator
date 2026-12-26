@@ -628,6 +628,164 @@
       "findings": [],
       "kind": "retry",
       "fingerprint": "1b9f13d3f532da71e9410fc1b6d56d4c27488a2a7b87d06b8577b661cfe78170"
+    },
+    {
+      "id": "milton-keynes-healthwatch",
+      "status": "no_change_found",
+      "summary": "Milton Keynes City Council and the local Healthwatch site confirm health and social care feedback, information and signposting. The Healthwatch network directory corroborates the enquiries phone. Council and network pages list the existing email. No opening or holiday times were checked.",
+      "checkedFields": [
+        "name",
+        "description",
+        "access",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.milton-keynes.gov.uk/adult-social-care/adult-social-care-directory/healthwatch-milton-keynes",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "The published directory gives the local remit, public phone, email and official website."
+        },
+        {
+          "url": "https://www.healthwatchmiltonkeynes.co.uk/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Describes feedback and information for people in Milton Keynes; dated material and archive links are not current hours."
+        },
+        {
+          "url": "https://www.healthwatch.co.uk/local-healthwatch/healthwatch-milton-keynes",
+          "ownerType": "official_network",
+          "retrieval": "official_indexed",
+          "note": "The indexed national network directory corroborates the public phone and local website; only the indexed entry was read."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "913326d7f16cb733d2a9334ee7102402925279ff072f90ffc3fd3307cd009a6c"
+    },
+    {
+      "id": "milton-keynes-moon-stars-yoga",
+      "status": "unable_to_verify",
+      "summary": "The readable older homepage describes group Vinyasa and restorative yoga, but its linked lessons page now returns not found. Older index text names a different venue or schedule and cannot verify the newer Downs Barn classes, January start date or current prices. No cancellation inferred.",
+      "checkedFields": [
+        "name",
+        "description"
+      ],
+      "sources": [
+        {
+          "url": "https://www.moonandstarsyoga.co.uk/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The readable homepage snapshot confirms group yoga and Vinyasa but does not show the current Downs Barn timetable."
+        },
+        {
+          "url": "https://www.moonandstarsyoga.co.uk/yoga-lessons/",
+          "ownerType": "provider",
+          "retrieval": "failed",
+          "note": "The homepage’s linked older lessons URL was unreadable and returned not found when checked directly."
+        },
+        {
+          "url": "https://www.moonandstarsyoga.co.uk/yoga-lessons/",
+          "ownerType": "provider",
+          "retrieval": "official_indexed",
+          "note": "Older indexed text names a different session and location, so it does not confirm the currently listed timetable or prices."
+        }
+      ],
+      "findings": [],
+      "failureReason": "Current Downs Barn timetable, booking and price could not be confirmed from the readable provider content; retain the previous successful source date.",
+      "kind": "regular",
+      "fingerprint": "32856a5a59bb8d6718b30c9b6cf71d7530102212da86097fdfb6c086c11704c4"
+    },
+    {
+      "id": "westminster-cen-peer",
+      "status": "no_change_found",
+      "summary": "Allkind confirms the Westminster and Kensington and Chelsea offer, age 18+, group and individual peer support, and that a diagnosis is not required. Its access section confirms self-enquiries and referral routes, and an accepted referral before attending groups. The separate festive schedule confirms the dates already listed.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://allkind.org.uk/adult-services/cen-peer-support/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Names the programme, eligible areas, programme routes and group attendance requirements."
+        },
+        {
+          "url": "https://allkind.org.uk/services-seasonal-opening-hours/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The programme is explicitly listed as closed 25–28 December 2026 and 1 January 2027."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "6fa71349e0088c72fcea1b80a8cd341a02f809ea3963e4986d8f58cd6e4378fc"
+    },
+    {
+      "id": "wider-combat-stress-peer-network",
+      "status": "no_change_found",
+      "summary": "Combat Stress confirms peer groups online and in person across the UK, including Leatherhead, and says treatment with Combat Stress is not required. The public peer support inbox and confirmation of veteran status match. The provider distinguishes current groups from planned dates; prices and individual places were not confirmed.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://combatstress.org.uk/get-help/get-support/peer-support/veterans-recovery-network/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Names the Veterans Recovery Network, public registration route, veteran status requirement, delivery modes and Leatherhead example. It describes more groups as planned."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "dc06ab07a2f8c9ada9366511ad8cb649e6bad09f3b4374ad72f7262e2185229c"
+    },
+    {
+      "id": "westminster-discovered-3e16e59e10e0",
+      "status": "unable_to_verify",
+      "summary": "Westminster Council still names Cranstoun for male Westminster residents aged 16 and over. A readable council-hosted Cranstoun leaflet from 2024 supports the historical Westminster contact and weekday self-referral arrangement, but the provider route is unreadable and current local arrangements could not be confirmed. No closure inferred.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://cranstoun.org/help-and-advice/domestic-abuse/male-victims-service/",
+          "ownerType": "provider",
+          "retrieval": "failed",
+          "note": "The provider route was unreadable and an independent direct request received a forbidden response."
+        },
+        {
+          "url": "https://www.westminster.gov.uk/housing/tenants/support-services/domestic-abuse",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "The council’s page, last updated in July 2024, names Cranstoun and the Westminster audience but does not give a current local contact in that section."
+        },
+        {
+          "url": "https://www.westminster.gov.uk/media/document/cranstoun-male-victim-support-service-leaflet#page=1",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "The council-hosted Cranstoun leaflet supports the older contact and referral arrangement. It is labelled February 2024 and is not fresh confirmation of access."
+        }
+      ],
+      "findings": [],
+      "failureReason": "The current Westminster provider contact section and operating hours remain unconfirmed. Council sources corroborate the older offer and route but do not establish that they still apply.",
+      "kind": "retry",
+      "fingerprint": "6a536a898936b93b852be7b625d7705e1f9045d4c09e86b34d97807ebed79ea4"
     }
   ]
 }

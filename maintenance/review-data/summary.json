@@ -83,24 +83,6 @@
     },
     {
       "kind": "change",
-      "resourceId": "camden-discovered-dcd22999580d",
-      "name": "North West London Law Centres — Camden",
-      "area": "camden",
-      "field": "access",
-      "currentValue": "Use the online contact form on the provider website to ask for help.",
-      "proposedValue": "Use the online contact form on the provider website to ask for help. Outside the advertised holiday closure, the Camden telephone helpline is open Mondays, Wednesdays and Fridays, 10am to noon.",
-      "sourceUrl": "https://nwllc.org.uk/contact",
-      "reason": "Add the separate Camden telephone access hours without changing the published holiday closure.",
-      "evidence": "The provider’s Camden contact section explicitly lists the telephone helpline on Monday, Wednesday and Friday from 10 am to noon.",
-      "priority": "normal",
-      "key": "a3c5bb71f659c28ec7538a3c7dfc58747706d9892a33eb0bebd5fac279513105",
-      "status": "open",
-      "firstSeen": "2026-12-26",
-      "lastSeen": "2026-12-26",
-      "occurrences": 1
-    },
-    {
-      "kind": "change",
       "resourceId": "camden-talking-therapies",
       "name": "Camden NHS Talking Therapies",
       "area": "camden",
@@ -216,13 +198,27 @@
       "resourceId": "westminster-discovered-3e16e59e10e0",
       "name": "Cranstoun — Westminster male domestic abuse service",
       "area": "westminster",
-      "reason": "The provider no longer shows the Westminster contact section referenced by Navigator. The local council still names the service, but the reliable current local contact route and hours need verification. No closure is inferred.",
+      "reason": "The current Westminster provider contact section and operating hours remain unconfirmed. Council sources corroborate the older offer and route but do not establish that they still apply.",
       "sourceUrl": "https://cranstoun.org/help-and-advice/domestic-abuse/male-victims-service/",
       "priority": "normal",
       "key": "30bfbfb0e5d0d7b7c6466558022e8e9d6107112b0b42e0c8dfcc53532d58184d",
       "status": "open",
       "firstSeen": "2026-12-25",
-      "lastSeen": "2026-12-25",
+      "lastSeen": "2026-12-26",
+      "occurrences": 2
+    },
+    {
+      "kind": "verification",
+      "resourceId": "milton-keynes-moon-stars-yoga",
+      "name": "Moon and Stars Yoga - Milton Keynes",
+      "area": "milton-keynes",
+      "reason": "Current Downs Barn timetable, booking and price could not be confirmed from the readable provider content; retain the previous successful source date.",
+      "sourceUrl": "https://www.moonandstarsyoga.co.uk/",
+      "priority": "normal",
+      "key": "3f3da247dd7f25a928cadd0bfb5521e1ed41b08a3f5e1511e45c96ebd17c3659",
+      "status": "open",
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-26",
       "occurrences": 1
     }
   ],
@@ -1842,6 +1838,25 @@
       "lastSeen": "2026-12-26",
       "occurrences": 1,
       "closedOn": "2026-12-26"
+    },
+    {
+      "kind": "change",
+      "resourceId": "camden-discovered-dcd22999580d",
+      "name": "North West London Law Centres — Camden",
+      "area": "camden",
+      "field": "access",
+      "currentValue": "Use the online contact form on the provider website to ask for help.",
+      "proposedValue": "Use the online contact form on the provider website to ask for help. Outside the advertised holiday closure, the Camden telephone helpline is open Mondays, Wednesdays and Fridays, 10am to noon.",
+      "sourceUrl": "https://nwllc.org.uk/contact",
+      "reason": "Add the separate Camden telephone access hours without changing the published holiday closure.",
+      "evidence": "The provider’s Camden contact section explicitly lists the telephone helpline on Monday, Wednesday and Friday from 10 am to noon.",
+      "priority": "normal",
+      "key": "a3c5bb71f659c28ec7538a3c7dfc58747706d9892a33eb0bebd5fac279513105",
+      "status": "applied",
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-26",
+      "occurrences": 1,
+      "closedOn": "2026-12-26"
     }
   ],
   "runsInLast7Days": [
@@ -1882,8 +1897,8 @@
     },
     {
       "day": "2026-12-26",
-      "regular": 16,
-      "retries": 2
+      "regular": 20,
+      "retries": 3
     }
   ]
 }
