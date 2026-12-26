@@ -1,7 +1,7 @@
 # New resource suggestions
 
-Last saved search: 2026-12-25. 180 of 300 area/category combinations attempted.
-27 resources await publication. Search coverage is limited, not exhaustive.
+Last saved search: 2026-12-26. 186 of 300 area/category combinations attempted.
+30 resources await publication. Search coverage is limited, not exhaustive.
 
 Candidates are public-source research only. They have not been added to the public directory. Eligible additions publish automatically after the normal quality checks; uncertain cases remain flagged. Existing listing reviews have their own progress and limits.
 
@@ -372,4 +372,45 @@ Category: Culture, identity and belonging
 - Evidence: Westminster Council's current page establishes an open community venue with a clear address, hours and drop-in route, plus regular creative, cultural and social activities intended to connect local residents.
 - Limitations: The current page does not state that every activity is free or publish complete booking, age and accessibility details for each session. People should check the latest programme before attending.
 - Source: <https://www.westminster.gov.uk/leisure-libraries-and-community/community-hubs/lilestone-street-community-hub> — The current council page describes the Church Street location, regular public opening hours, drop-in access, community café, free creative sessions, social groups, cultural events, family activity and current contact route.
+
+## Rethink Advocacy — help with care and support decisions in Richmond — richmond-upon-thames
+Candidate: discovery-c944d073b47e95086a51. Source checked: 2026-12-26.
+Category: Voice and advocacy
+- What it offers: Independent advocacy to help people understand their care options, prepare for assessments or meetings, and make their views heard.
+- Who: People in Richmond who need help with decisions about their care or support. The council says an advocate is usually arranged if no one else can help them speak up.
+- Access: Contact Richmond Adult Social Care to discuss a referral or use the Rethink Advocacy contact details on the council page to ask about the service.
+- Costs/checks: Ask the council or Rethink which advocacy route applies and how long you may need to wait.
+- Coverage: Richmond upon Thames route to independent advocacy for care and support decisions.
+- Website: <https://www.richmond.gov.uk/services/adult_social_care/adult_social_care_information_and_advice/who_we_can_help/someone_to_speak_on_your_behalf_independent_advocacy>
+- Evidence: The Richmond council page explains what independent advocates can help with locally and how to ask for information or a referral. It names Rethink as an advocacy service.
+- Limitations: The council page does not give current waits, confirm individual eligibility or describe the full range of advocacy routes. The separate provider page was not readable in the lookup.
+- Source: <https://www.richmond.gov.uk/services/adult_social_care/adult_social_care_information_and_advice/who_we_can_help/someone_to_speak_on_your_behalf_independent_advocacy> — Describes independent advocacy for care and support, says the council can refer, and names Rethink with a public contact route.
+
+## ACAVA — Tinkering Sessions at Maxilla Men’s Shed — kensington-chelsea
+Candidate: discovery-6dfca19a7438320cf7f4. Source checked: 2026-12-26.
+Category: Arts and creativity
+- What it offers: Free weekly drop-in workshops for working on your own practical or creative projects in a shared workspace. People can share skills and try activities such as woodworking, DIY and crafts.
+- Who: People of all genders and experience levels who want to work on a practical or creative project with others.
+- Access: Check ACAVA’s page for opening times and drop in at Maxilla Walk Studios, 4 Maxilla Walk, London W10 6NQ. No booking or previous experience is needed.
+- Costs/checks: Check current opening times and ask ACAVA if you need details about access or participation requirements.
+- Coverage: In-person sessions at Maxilla Walk Studios in North Kensington, Royal Borough of Kensington and Chelsea.
+- Website: <https://www.acava.org/programmes/tinkering-sessions/>
+- Evidence: ACAVA describes weekly participant-led sessions at its North Kensington makerspace for practical projects and meeting others.
+- Limitations: The programme page does not specify an age range or detailed accessibility arrangements. Session times should be checked before attending.
+- Source: <https://www.acava.org/programmes/tinkering-sessions/> — Confirms a free weekly drop-in in North Kensington with no booking or experience required. The programme explicitly welcomes all genders.
+- Source: <https://www.acava.org/programmes/maxilla-mens-shed/> — The parent programme confirms the activity, no-booking access and links to opening times.
+
+## Kensington Temple — Sunday worship in Notting Hill — kensington-chelsea
+Candidate: discovery-93b452213e0437dff160. Source checked: 2026-12-26.
+Category: Faith and belief communities
+- What it offers: A Christian congregation offering regular Sunday services with worship and a Bible message.
+- Who: People who would like to attend a Christian worship service. The church says it welcomes people from all backgrounds.
+- Access: Check the current service times on the Kensington Temple site and go to the church at Notting Hill Gate. The Find Us page gives directions.
+- Costs/checks: Check for changes to service times before travelling, especially over holidays. Ask the church about accessibility if needed.
+- Coverage: In-person services at Kensington Temple, Notting Hill Gate, in Kensington and Chelsea.
+- Website: <https://www.kt.org/>
+- Evidence: The church's site publishes its recurring Sunday services and the location for attending in person.
+- Limitations: The sources do not establish step-free access or individual support arrangements. The provider publishes occasional changes to its regular timetable.
+- Source: <https://www.kt.org/> — Confirms Sunday services, a public timetable and the church’s welcome to visitors from different backgrounds.
+- Source: <https://www.kt.org/find-us/> — Gives the Notting Hill Gate venue and public transport directions.
 

@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "day": "2026-12-26",
+  "results": [
+    {
+      "key": "[\"richmond-upon-thames\",\"Voice and advocacy\"]",
+      "outcome": "completed",
+      "queries": [
+        "Richmond upon Thames independent advocacy Richmond council NHS complaints learning disability advocacy local"
+      ],
+      "summary": "Richmond Council identifies Rethink Advocacy as a local route for independent help with care and support decisions. The provider page did not open, so the candidate is limited to what the council confirms.",
+      "candidates": [
+        {
+          "resource": {
+            "name": "Rethink Advocacy — help with care and support decisions in Richmond",
+            "directoryId": "richmond-upon-thames",
+            "category": "Voice and advocacy",
+            "description": "Independent advocacy to help people understand their care options, prepare for assessments or meetings, and make their views heard.",
+            "who": "People in Richmond who need help with decisions about their care or support. The council says an advocate is usually arranged if no one else can help them speak up.",
+            "access": "Contact Richmond Adult Social Care to discuss a referral or use the Rethink Advocacy contact details on the council page to ask about the service.",
+            "check": "Ask the council or Rethink which advocacy route applies and how long you may need to wait.",
+            "url": "https://www.richmond.gov.uk/services/adult_social_care/adult_social_care_information_and_advice/who_we_can_help/someone_to_speak_on_your_behalf_independent_advocacy",
+            "sourceUrl": "https://www.richmond.gov.uk/services/adult_social_care/adult_social_care_information_and_advice/who_we_can_help/someone_to_speak_on_your_behalf_independent_advocacy",
+            "sourceOwner": "London Borough of Richmond upon Thames",
+            "coverage": "Richmond upon Thames route to independent advocacy for care and support decisions."
+          },
+          "checkedFields": [
+            "name",
+            "description",
+            "who",
+            "access",
+            "url",
+            "coverage"
+          ],
+          "sources": [
+            {
+              "url": "https://www.richmond.gov.uk/services/adult_social_care/adult_social_care_information_and_advice/who_we_can_help/someone_to_speak_on_your_behalf_independent_advocacy",
+              "ownerType": "council",
+              "retrieval": "page",
+              "note": "Describes independent advocacy for care and support, says the council can refer, and names Rethink with a public contact route."
+            }
+          ],
+          "evidence": "The Richmond council page explains what independent advocates can help with locally and how to ask for information or a referral. It names Rethink as an advocacy service.",
+          "limitations": "The council page does not give current waits, confirm individual eligibility or describe the full range of advocacy routes. The separate provider page was not readable in the lookup."
+        }
+      ]
+    },
+    {
+      "key": "[\"richmond-upon-thames\",\"Alcohol and drug support\"]",
+      "outcome": "completed",
+      "queries": [
+        "Richmond upon Thames young people's substance misuse drug alcohol support council Richmond referral"
+      ],
+      "summary": "The adult Richmond Community Drug and Alcohol Service is already listed. Council pages identify a separate young people's team and its enquiry contact, but do not give clear age or access criteria for that programme. No new listing was proposed.",
+      "candidates": []
+    },
+    {
+      "key": "[\"richmond-upon-thames\",\"Carers and family\"]",
+      "outcome": "completed",
+      "queries": [
+        "Richmond upon Thames young carers family support Richmond carers centre young carers referral",
+        "Richmond upon Thames Richmond Carers Centre young carers self referral activities under 18 Richmond council"
+      ],
+      "summary": "Richmond Carers Centre's adult support is already listed. Its youth programme and referral pages returned a browser challenge. An NHS page describes a separate staff-referral liaison service across boroughs, and the local hub page does not establish the specific young-carer route clearly enough for this addition.",
+      "candidates": []
+    },
+    {
+      "key": "[\"kensington-chelsea\",\"Arts and creativity\"]",
+      "outcome": "completed",
+      "queries": [
+        "Kensington Chelsea free community arts creative workshops adult local ongoing official provider"
+      ],
+      "summary": "ACAVA confirms a free, informal creative workshop with an in-person drop-in route. The Maxilla Men’s Shed and its Tinkering Sessions were treated as one programme for this proposal.",
+      "candidates": [
+        {
+          "resource": {
+            "name": "ACAVA — Tinkering Sessions at Maxilla Men’s Shed",
+            "directoryId": "kensington-chelsea",
+            "category": "Arts and creativity",
+            "description": "Free weekly drop-in workshops for working on your own practical or creative projects in a shared workspace. People can share skills and try activities such as woodworking, DIY and crafts.",
+            "who": "People of all genders and experience levels who want to work on a practical or creative project with others.",
+            "access": "Check ACAVA’s page for opening times and drop in at Maxilla Walk Studios, 4 Maxilla Walk, London W10 6NQ. No booking or previous experience is needed.",
+            "check": "Check current opening times and ask ACAVA if you need details about access or participation requirements.",
+            "url": "https://www.acava.org/programmes/tinkering-sessions/",
+            "sourceUrl": "https://www.acava.org/programmes/tinkering-sessions/",
+            "sourceOwner": "ACAVA",
+            "coverage": "In-person sessions at Maxilla Walk Studios in North Kensington, Royal Borough of Kensington and Chelsea."
+          },
+          "checkedFields": [
+            "name",
+            "description",
+            "who",
+            "access",
+            "url",
+            "coverage"
+          ],
+          "sources": [
+            {
+              "url": "https://www.acava.org/programmes/tinkering-sessions/",
+              "ownerType": "provider",
+              "retrieval": "page",
+              "note": "Confirms a free weekly drop-in in North Kensington with no booking or experience required. The programme explicitly welcomes all genders."
+            },
+            {
+              "url": "https://www.acava.org/programmes/maxilla-mens-shed/",
+              "ownerType": "provider",
+              "retrieval": "page",
+              "note": "The parent programme confirms the activity, no-booking access and links to opening times."
+            }
+          ],
+          "evidence": "ACAVA describes weekly participant-led sessions at its North Kensington makerspace for practical projects and meeting others.",
+          "limitations": "The programme page does not specify an age range or detailed accessibility arrangements. Session times should be checked before attending."
+        }
+      ]
+    },
+    {
+      "key": "[\"kensington-chelsea\",\"Culture, identity and belonging\"]",
+      "outcome": "completed",
+      "queries": [
+        "Kensington Chelsea cultural identity community centre migrant local activities participation official",
+        "site:rbkc.gov.uk Kensington Chelsea cultural community centre Portuguese Filipino African Caribbean community local activities"
+      ],
+      "summary": "The search surfaced existing West London Welcome and Dalgarno Trust provision, plus a council entry focused on welfare information and guidance. The bounded search did not establish a distinct cultural or community activity with a clear joining route for this category.",
+      "candidates": []
+    },
+    {
+      "key": "[\"kensington-chelsea\",\"Faith and belief communities\"]",
+      "outcome": "completed",
+      "queries": [
+        "Kensington Chelsea local faith community worship first visit temple synagogue church official",
+        "site:kt.org Kensington Temple visiting Sunday service Notting Hill Gate"
+      ],
+      "summary": "Kensington Temple's official pages confirm recurring worship, a local venue and public service information. Other Kensington and Chelsea faith listings did not cover this congregation.",
+      "candidates": [
+        {
+          "resource": {
+            "name": "Kensington Temple — Sunday worship in Notting Hill",
+            "directoryId": "kensington-chelsea",
+            "category": "Faith and belief communities",
+            "description": "A Christian congregation offering regular Sunday services with worship and a Bible message.",
+            "who": "People who would like to attend a Christian worship service. The church says it welcomes people from all backgrounds.",
+            "access": "Check the current service times on the Kensington Temple site and go to the church at Notting Hill Gate. The Find Us page gives directions.",
+            "check": "Check for changes to service times before travelling, especially over holidays. Ask the church about accessibility if needed.",
+            "url": "https://www.kt.org/",
+            "sourceUrl": "https://www.kt.org/",
+            "sourceOwner": "Kensington Temple",
+            "coverage": "In-person services at Kensington Temple, Notting Hill Gate, in Kensington and Chelsea."
+          },
+          "checkedFields": [
+            "name",
+            "description",
+            "who",
+            "access",
+            "url",
+            "coverage"
+          ],
+          "sources": [
+            {
+              "url": "https://www.kt.org/",
+              "ownerType": "provider",
+              "retrieval": "page",
+              "note": "Confirms Sunday services, a public timetable and the church’s welcome to visitors from different backgrounds."
+            },
+            {
+              "url": "https://www.kt.org/find-us/",
+              "ownerType": "provider",
+              "retrieval": "page",
+              "note": "Gives the Notting Hill Gate venue and public transport directions."
+            }
+          ],
+          "evidence": "The church's site publishes its recurring Sunday services and the location for attending in person.",
+          "limitations": "The sources do not establish step-free access or individual support arrangements. The provider publishes occasional changes to its regular timetable."
+        }
+      ]
+    }
+  ],
+  "newCandidateIds": [
+    "discovery-c944d073b47e95086a51",
+    "discovery-6dfca19a7438320cf7f4",
+    "discovery-93b452213e0437dff160"
+  ],
+  "skippedCandidates": []
+}
