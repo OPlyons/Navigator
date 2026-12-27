@@ -297,7 +297,8 @@
           "older"
         ],
         "who": "Brent residents aged 55 and over.",
-        "booking": "drop"
+        "booking": "drop",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -1131,7 +1132,8 @@
           "family",
           "children"
         ],
-        "who": "For children aged 5 to 11 and their families."
+        "who": "For children aged 5 to 11 and their families.",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -1265,7 +1267,8 @@
         ],
         "contact": "info@justbeingmeeventscollectivecic.co.uk",
         "join": "Check the time when booking. The ticket lists 6.30 to 9.30pm and the event description says 7 to 10pm.",
-        "notes": "The organiser has published two different start times. Confirm the time before travelling."
+        "notes": "The organiser has published two different start times. Confirm the time before travelling.",
+        "status": "check"
       }
     ]
   },
@@ -1821,7 +1824,11 @@
           "2026-12-30": {
             "link": "https://www.meetup.com/badminton-club-wembley-and-ealing/events/gttjbvyjcqbnc/"
           }
-        }
+        },
+        "checked": "2026-12-27",
+        "cancelled": [
+          "2026-12-23"
+        ]
       }
     ]
   }

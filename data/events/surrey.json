@@ -360,7 +360,8 @@
           "2026-12-22",
           "2026-12-29"
         ],
-        "link": "https://www.maryfrancestrust.org.uk/calendar/"
+        "link": "https://www.maryfrancestrust.org.uk/calendar/",
+        "checked": "2026-12-27"
       },
       {
         "id": "surrey-mft-neurodivergence",
@@ -394,7 +395,8 @@
         "dates": [
           "2026-12-21"
         ],
-        "link": "https://www.maryfrancestrust.org.uk/calendar/"
+        "link": "https://www.maryfrancestrust.org.uk/calendar/",
+        "checked": "2026-12-27"
       },
       {
         "id": "surrey-mft-men-social",
@@ -425,7 +427,11 @@
           "no-referral",
           "men"
         ],
-        "resourceId": "surrey-mft-connections"
+        "resourceId": "surrey-mft-connections",
+        "checked": "2026-12-27",
+        "dates": [
+          "2027-01-05"
+        ]
       },
       {
         "id": "surrey-mft-carers",
@@ -456,7 +462,11 @@
           "no-referral",
           "carers"
         ],
-        "resourceId": "surrey-mft-connections"
+        "resourceId": "surrey-mft-connections",
+        "checked": "2026-12-27",
+        "dates": [
+          "2027-01-05"
+        ]
       },
       {
         "id": "surrey-mft-hersham-peer",
@@ -603,7 +613,12 @@
           "observe"
         ],
         "expect": "You can just listen if you don’t feel like talking.",
-        "resourceId": "surrey-mft-connections"
+        "resourceId": "surrey-mft-connections",
+        "checked": "2026-12-27",
+        "dates": [
+          "2027-01-05",
+          "2027-01-19"
+        ]
       },
       {
         "id": "surrey-mft-bookham-send",
@@ -788,7 +803,9 @@
         ],
         "resourceId": "surrey-mft-connections",
         "dates": [
-          "2026-12-23"
+          "2026-12-23",
+          "2027-01-07",
+          "2027-01-21"
         ],
         "link": "https://www.maryfrancestrust.org.uk/calendar/",
         "changes": {
@@ -796,7 +813,8 @@
             "start": "17:30",
             "notes": "Christmas session on Wednesday at 5.30pm. Confirm the finish time with the team."
           }
-        }
+        },
+        "checked": "2026-12-27"
       },
       {
         "id": "surrey-mft-qigong",
@@ -849,13 +867,24 @@
         "booking": "book",
         "who": "Surrey residents aged 16+ looking for mental health or wellbeing support. You don’t need a diagnosis.",
         "join": "Register with Mary Frances Trust and have an initial appointment. Then contact the team to book and check the meeting point.",
-        "notes": "The Christmas timetable lists an 11am walk in Elmbridge on 24 December and links to Walton. The usual programme gives 1pm. Call to confirm the time and meeting point.",
+        "notes": "The January calendar and activity page give 11am to noon on 7 and 21 January. The linked poster still says 1pm to 2pm. Confirm the time and meeting point with the team before travelling.",
         "tags": [
           "mental-health",
           "no-referral"
         ],
         "resourceId": "surrey-mft-connections",
-        "link": "https://www.maryfrancestrust.org.uk/calendar/"
+        "link": "https://www.maryfrancestrust.org.uk/calendar/",
+        "status": "check",
+        "changes": {
+          "2027-01-07": {
+            "start": "11:00",
+            "end": "12:00"
+          },
+          "2027-01-21": {
+            "start": "11:00",
+            "end": "12:00"
+          }
+        }
       },
       {
         "id": "surrey-mft-yoga-walton",
@@ -1078,7 +1107,8 @@
             "end": "",
             "notes": "On Thursday during the Christmas break. Check the finish time with the team."
           }
-        }
+        },
+        "checked": "2026-12-27"
       },
       {
         "id": "surrey-mft-meditation",
@@ -1108,7 +1138,8 @@
           "2026-12-23",
           "2026-12-30"
         ],
-        "link": "https://www.maryfrancestrust.org.uk/calendar/"
+        "link": "https://www.maryfrancestrust.org.uk/calendar/",
+        "checked": "2026-12-27"
       },
       {
         "id": "surrey-mft-writing",
@@ -1234,7 +1265,8 @@
             "end": "",
             "notes": "Earlier Christmas session at noon. Check the finish time when booking."
           }
-        }
+        },
+        "checked": "2026-12-27"
       },
       {
         "id": "surrey-mft-photo",
@@ -1296,7 +1328,8 @@
           "2026-12-23",
           "2026-12-30"
         ],
-        "link": "https://www.maryfrancestrust.org.uk/calendar/"
+        "link": "https://www.maryfrancestrust.org.uk/calendar/",
+        "checked": "2026-12-27"
       },
       {
         "id": "surrey-mft-walton-garden",
@@ -1355,6 +1388,50 @@
           "2026-12-22"
         ],
         "link": "https://www.maryfrancestrust.org.uk/calendar/"
+      },
+      {
+        "id": "surrey-mft-bipolar",
+        "name": "Bipolar peer support in Leatherhead and online",
+        "description": "Meet others for facilitated peer support and talks from guest speakers.",
+        "category": "peer",
+        "checked": "2026-12-27",
+        "venue": "Leatherhead, Surrey or online on Zoom",
+        "mode": "hybrid",
+        "resourceId": "surrey-mft-connections",
+        "dates": [
+          "2027-01-07"
+        ],
+        "start": "19:00",
+        "booking": "book",
+        "who": "People with symptoms of bipolar disorder or cyclothymia, with or without a diagnosis. Family, friends and supporters are welcome. The service supports Surrey residents aged 16 and over seeking mental health or wellbeing support.",
+        "join": "Register with Mary Frances Trust and have an initial appointment. Then contact the team to book and confirm joining details.",
+        "link": "https://www.maryfrancestrust.org.uk/calendar/",
+        "tags": [
+          "mental-health"
+        ],
+        "end": "20:30"
+      },
+      {
+        "id": "surrey-mft-lgbtq",
+        "name": "LGBTQ+ peer support on Zoom",
+        "description": "Meet others with shared experiences and exchange ways of coping with loneliness.",
+        "category": "peer",
+        "checked": "2026-12-27",
+        "venue": "Online on Zoom",
+        "mode": "online",
+        "resourceId": "surrey-mft-connections",
+        "dates": [
+          "2027-01-14"
+        ],
+        "start": "19:00",
+        "booking": "book",
+        "who": "For the LGBTQ+ community. The service supports Surrey residents aged 16 and over seeking mental health or wellbeing support.",
+        "join": "Register with Mary Frances Trust and have an initial appointment. Then contact the team to book and confirm joining details.",
+        "link": "https://www.maryfrancestrust.org.uk/calendar/",
+        "tags": [
+          "mental-health"
+        ],
+        "notes": "The calendar gives an 8pm finish and the poster says 8.30pm. Check when booking."
       }
     ]
   },

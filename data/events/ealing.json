@@ -938,7 +938,8 @@
         "booking": "book",
         "join": "New volunteers must book an induction with the parks team.",
         "expect": "Enter the courtyard to the right of the public toilets. Tools and gloves are provided. Wear sturdy shoes and clothes for the weather.",
-        "access": "Raised beds are available for people who find it hard to bend or kneel."
+        "access": "Raised beds are available for people who find it hard to bend or kneel.",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -1665,7 +1666,11 @@
           "2027-01-10": {
             "link": "https://www.meetup.com/west-london-squash-meetup/events/fftwqtykccbnb/"
           }
-        }
+        },
+        "checked": "2026-12-27",
+        "cancelled": [
+          "2026-12-27"
+        ]
       }
     ]
   },

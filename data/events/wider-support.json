@@ -304,7 +304,7 @@
   {
     "org": "OCD-UK",
     "url": "https://www.ocduk.org/support-groups/online/",
-    "checked": "2026-12-18",
+    "checked": "2026-12-27",
     "resourceId": "wider-ocduk-online-groups",
     "contact": "groups@ocduk.org",
     "venue": "Online",
@@ -319,34 +319,71 @@
         "name": "OCD-UK evening peer support",
         "description": "Share experiences of obsessive compulsive disorder with other people affected by OCD.",
         "dates": [
-          "2026-12-22"
+          "2026-12-22",
+          "2027-01-05",
+          "2027-01-12",
+          "2027-01-19",
+          "2027-01-26"
         ],
         "start": "19:00",
-        "join": "Sign in to Zoom and register for this date via OCD-UK. Check the email for your joining link.",
+        "join": "Sign in to Zoom and register through OCD-UK before the day of each meeting. Zoom emails your joining link. Registration closes when full.",
         "who": "Adults aged 18+ with OCD and their partners, friends or relatives.",
         "tags": [
           "adults",
           "mental-health",
           "carers"
         ],
-        "status": "check",
-        "notes": "Zoom showed this group was full on 20 December. Check the registration link for places released after cancellations."
+        "changes": {
+          "2026-12-22": {
+            "notes": "Zoom showed this group was full on 20 December. Check the registration link for places released after cancellations."
+          },
+          "2027-01-05": {
+            "deadline": "2027-01-05T00:00:00+00:00"
+          },
+          "2027-01-12": {
+            "deadline": "2027-01-12T00:00:00+00:00"
+          },
+          "2027-01-19": {
+            "deadline": "2027-01-19T00:00:00+00:00"
+          },
+          "2027-01-26": {
+            "deadline": "2027-01-26T00:00:00+00:00"
+          }
+        }
       },
       {
         "id": "wider-ocd-thu",
         "name": "OCD-UK morning peer support",
         "description": "Join others affected by OCD for a conversation about living with the condition.",
         "dates": [
-          "2026-12-31"
+          "2026-12-31",
+          "2027-01-07",
+          "2027-01-14",
+          "2027-01-28"
         ],
         "start": "10:15",
-        "join": "Sign in to Zoom and register for this date via OCD-UK. Check the email for your joining link.",
+        "join": "Sign in to Zoom and register through OCD-UK before the day of each meeting. Zoom emails your joining link. Registration closes when full.",
         "who": "Adults aged 18+ with OCD and their partners, friends or relatives.",
         "tags": [
           "adults",
           "mental-health",
           "carers"
-        ]
+        ],
+        "changes": {
+          "2026-12-31": {
+            "notes": "Zoom showed this session was full on 27 December. Check registration again in case a place opens up.",
+            "deadline": "2026-12-31T00:00:00+00:00"
+          },
+          "2027-01-07": {
+            "deadline": "2027-01-07T00:00:00+00:00"
+          },
+          "2027-01-14": {
+            "deadline": "2027-01-14T00:00:00+00:00"
+          },
+          "2027-01-28": {
+            "deadline": "2027-01-28T00:00:00+00:00"
+          }
+        }
       },
       {
         "id": "wider-ocd-teens",
@@ -362,7 +399,12 @@
           "young",
           "mental-health"
         ],
-        "notes": "First visit? Log in at 5.30pm for the ID check. The group starts at 6pm."
+        "notes": "First visit? Log in at 5.30pm for the ID check. The group starts at 6pm.",
+        "changes": {
+          "2027-01-07": {
+            "deadline": "2027-01-07T00:00:00+00:00"
+          }
+        }
       },
       {
         "id": "wider-ocd-family",
@@ -372,13 +414,59 @@
           "2027-01-21"
         ],
         "start": "19:00",
-        "join": "Sign in to Zoom and register for this date via OCD-UK. Check the email for your joining link.",
+        "join": "Sign in to Zoom and register through OCD-UK before the day of each meeting. Zoom emails your joining link. Registration closes when full.",
         "who": "Adults aged 18+ supporting an adult friend or relative with OCD.",
         "tags": [
           "adults",
           "mental-health",
           "carers"
-        ]
+        ],
+        "changes": {
+          "2027-01-21": {
+            "deadline": "2027-01-21T00:00:00+00:00"
+          }
+        }
+      },
+      {
+        "id": "wider-ocd-parents",
+        "name": "OCD-UK support for parents",
+        "description": "Talk with other parents about supporting a child with OCD. A parent lead and a parent volunteer guide the group.",
+        "who": "Parents aged 18 or over whose child is aged 5 to 18 and has OCD.",
+        "dates": [
+          "2027-01-20"
+        ],
+        "start": "19:15",
+        "tags": [
+          "mental-health",
+          "adults",
+          "carers"
+        ],
+        "join": "Sign in to Zoom and register through OCD-UK before the day of each meeting. Zoom emails your joining link. Registration closes when full.",
+        "changes": {
+          "2027-01-20": {
+            "deadline": "2027-01-20T00:00:00+00:00"
+          }
+        }
+      },
+      {
+        "id": "wider-ocd-young-adults",
+        "name": "OCD-UK young adults group",
+        "description": "Talk with other young adults about how OCD affects you.",
+        "who": "People aged 18 to 25 affected by OCD. Contact the group first if you are just outside this age range.",
+        "dates": [
+          "2027-01-28"
+        ],
+        "start": "19:00",
+        "tags": [
+          "mental-health",
+          "adults"
+        ],
+        "join": "Sign in to Zoom and register through OCD-UK before the day of each meeting. Zoom emails your joining link. Registration closes when full.",
+        "changes": {
+          "2027-01-28": {
+            "deadline": "2027-01-28T00:00:00+00:00"
+          }
+        }
       }
     ]
   },
@@ -2317,7 +2405,8 @@
         "tags": [
           "family",
           "children"
-        ]
+        ],
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -2346,7 +2435,8 @@
         "tags": [
           "family",
           "beginner"
-        ]
+        ],
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -2553,7 +2643,8 @@
           "2026-12-21",
           "2026-12-28",
           "2027-01-04",
-          "2027-01-11"
+          "2027-01-11",
+          "2027-01-18"
         ],
         "start": "18:45",
         "end": "19:45",
@@ -2568,7 +2659,8 @@
         "who": "For people in the UK who have or think they may have anorexia. Beat recommends ages 12 and over.",
         "contact": "help@beateatingdisorders.org.uk",
         "venue": "Online",
-        "mode": "online"
+        "mode": "online",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -2591,7 +2683,8 @@
           "2026-12-22",
           "2026-12-29",
           "2027-01-05",
-          "2027-01-12"
+          "2027-01-12",
+          "2027-01-19"
         ],
         "start": "18:45",
         "end": "19:45",
@@ -2606,7 +2699,8 @@
         "who": "For people in the UK who have or think they may have an eating disorder. Beat recommends ages 12 and over.",
         "contact": "help@beateatingdisorders.org.uk",
         "venue": "Online",
-        "mode": "online"
+        "mode": "online",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -2643,8 +2737,10 @@
           "2026-12-23",
           "2026-12-30",
           "2027-01-06",
-          "2027-01-13"
-        ]
+          "2027-01-13",
+          "2027-01-20"
+        ],
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -2666,7 +2762,9 @@
         "dates": [
           "2026-12-24",
           "2026-12-31",
-          "2027-01-07"
+          "2027-01-07",
+          "2027-01-14",
+          "2027-01-21"
         ],
         "start": "18:45",
         "end": "19:45",
@@ -2681,7 +2779,8 @@
         "who": "For people in the UK who have or think they may have avoidant/restrictive food intake disorder (ARFID). Beat recommends ages 12 and over.",
         "contact": "help@beateatingdisorders.org.uk",
         "venue": "Online",
-        "mode": "online"
+        "mode": "online",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -2704,7 +2803,8 @@
           "2026-12-18",
           "2026-12-25",
           "2027-01-01",
-          "2027-01-08"
+          "2027-01-08",
+          "2027-01-15"
         ],
         "start": "18:45",
         "end": "19:45",
@@ -2717,9 +2817,14 @@
           "young"
         ],
         "who": "For people in the UK who have or think they may have binge eating disorder. Beat recommends ages 12 and over.",
-        "notes": "Beat lists a quiz for the Christmas Day session.",
         "venue": "Online",
-        "mode": "online"
+        "mode": "online",
+        "checked": "2026-12-27",
+        "changes": {
+          "2026-12-25": {
+            "notes": "Beat lists a quiz for the Christmas Day session."
+          }
+        }
       }
     ]
   },
@@ -5985,7 +6090,7 @@
   {
     "org": "OCD-UK",
     "url": "https://www.ocduk.org/support-groups/online/",
-    "checked": "2026-12-20",
+    "checked": "2026-12-27",
     "events": [
       {
         "id": "wider-ocd-50-plus-jan-2027",
@@ -6006,8 +6111,39 @@
           "mental-health"
         ],
         "who": "People aged 50 and over with OCD.",
-        "join": "Sign in to Zoom and register in advance through OCD-UK. Zoom will email you a joining link. Registration closes when the group is full.",
-        "expect": "Allow about 90 minutes. You do not need to be an OCD-UK member."
+        "join": "Sign in to Zoom and register through OCD-UK before the day of each meeting. Zoom emails your joining link. Registration closes when full.",
+        "expect": "Allow about 90 minutes. You do not need to be an OCD-UK member.",
+        "changes": {
+          "2027-01-13": {
+            "deadline": "2027-01-13T00:00:00+00:00"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "org": "Chinese Business & Social Network",
+    "url": "https://www.meetup.com/cbsnuk/events/317240776/",
+    "checked": "2026-12-27",
+    "events": [
+      {
+        "id": "wider-cbsn-lucy-wong-jan-2027",
+        "name": "Chinese Business & Social Network evening at Lucy Wong",
+        "description": "Meet people interested in Chinese culture and UK–China connections. You do not need to run a business or speak Mandarin.",
+        "category": "social",
+        "dates": [
+          "2027-01-27"
+        ],
+        "start": "18:30",
+        "end": "21:00",
+        "venue": "Lucy Wong, 33–34 Rathbone Place, London W1T 1JN",
+        "link": "https://www.meetup.com/cbsnuk/",
+        "price": 5,
+        "booking": "book",
+        "join": "Book on Meetup. If you come alone, introduce yourself to an organiser for help meeting others.",
+        "tags": [
+          "alone"
+        ]
       }
     ]
   }
