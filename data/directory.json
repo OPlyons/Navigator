@@ -865,14 +865,14 @@
         "social",
         "volunteering"
       ],
-      "lastChecked": "2026-12-26",
-      "nextReview": "2027-01-23",
+      "lastChecked": "2026-12-27",
+      "nextReview": "2027-01-24",
       "sourceUrl": "https://www.brent.gov.uk/parks-leisure-and-healthy-living/sports-clubs-and-activities/sport-activity-finder/brent-cycling-campaign-formerly-brent-cyclists",
       "sourceOwner": "Brent Council",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-12-26",
+        "date": "2026-12-27",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -880,7 +880,7 @@
           "access",
           "url"
         ],
-        "notes": "Brent Council confirms the campaign’s Brent cycling activities, regular rides and social events, group email route and monthly online meeting. Individual ride logistics were not checked.",
+        "notes": "Brent Council confirms regular rides and social events, the group email and the first-Tuesday online meeting at 7 pm. The linked group site was not readable. Specific ride dates, costs and accessibility were not confirmed.",
         "evidenceUrls": [
           "https://www.brent.gov.uk/parks-leisure-and-healthy-living/sports-clubs-and-activities/sport-activity-finder/brent-cycling-campaign-formerly-brent-cyclists"
         ]
@@ -7449,8 +7449,8 @@
         "disability",
         "carers"
       ],
-      "lastChecked": "2026-12-26",
-      "nextReview": "2027-01-23",
+      "lastChecked": "2026-12-27",
+      "nextReview": "2027-01-24",
       "sourceUrl": "https://www.rbkc.gov.uk/streets-and-transport/getting-around/cycling-e-scooters-and-walking/all-ability-cycling-club",
       "sourceOwner": "Royal Borough of Kensington and Chelsea",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -7459,7 +7459,7 @@
         "carers"
       ],
       "sourceCheck": {
-        "date": "2026-12-26",
+        "date": "2026-12-27",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -7468,7 +7468,7 @@
           "check",
           "url"
         ],
-        "notes": "Bikeworks still says the club is closed until further notice and will not reopen in January 2027. The council page’s timetable and eligibility wording do not confirm current access. No eligibility change was applied.",
+        "notes": "Bikeworks continues to say that the club is closed until further notice and will not reopen in January 2027. The council still carries a regular timetable. Current attendance and eligibility on any future reopening were not confirmed.",
         "evidenceUrls": [
           "https://www.bikeworks.org.uk/all-ability/little-wormwood-scrubs/",
           "https://www.rbkc.gov.uk/streets-and-transport/getting-around/cycling-e-scooters-and-walking/all-ability-cycling-club"
@@ -12091,7 +12091,7 @@
       "name": "Camden NHS Talking Therapies",
       "category": "Mental health and wellbeing",
       "description": "Free talking therapy for difficulties such as anxiety, depression, stress and sleep problems.",
-      "who": "Adults aged 18+ registered with a Camden GP, or Camden residents who do not have a GP. If you live in Camden and your GP is elsewhere, ask the Camden team to confirm whether you can use the service.",
+      "who": "Adults aged 18+ registered with a Camden GP. The NHS service’s professional guidance also includes Camden residents who do not have a GP. If you live in Camden and your GP is elsewhere, ask the Camden team to confirm whether you can use the service.",
       "access": "Request an appointment online, call the Camden team or ask your GP to refer.",
       "check": "The team will assess which support fits your needs. This is not an urgent crisis service.",
       "url": "https://talkingtherapies.northlondonmentalhealth.nhs.uk/camden",
@@ -12104,25 +12104,26 @@
         "sleep",
         "self-referral"
       ],
-      "lastChecked": "2026-12-26",
-      "nextReview": "2027-01-23",
+      "lastChecked": "2026-12-27",
+      "nextReview": "2027-01-24",
       "sourceUrl": "https://www.camdenandislingtontalkingtherapies.nhs.uk/request-an-appointment/",
       "sourceOwner": "Camden and Islington NHS Talking Therapies",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-12-26",
+        "date": "2026-12-27",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
+          "who",
           "access",
           "url"
         ],
-        "notes": "The current NHS pages confirm Camden talking therapy and online self-referral. The older appointment page was unreadable, and the route for Camden residents without a local GP was not confirmed.",
+        "notes": "Official Camden and Islington professional guidance explicitly includes Camden residents without a GP. The current Camden overview describes adults registered with a Camden GP and links to online self-referral but does not mention this group. The old appointment page is unreadable. The separate route for people with an out-of-area GP was not confirmed.",
         "evidenceUrls": [
           "https://talkingtherapies.northlondonmentalhealth.nhs.uk/camden",
-          "https://talkingtherapies.northlondonmentalhealth.nhs.uk/self-referral"
+          "https://www.camdenandislingtontalkingtherapies.nhs.uk/camden-islington/professionals/who-do-we-see/"
         ]
       }
     },
@@ -24862,14 +24863,14 @@
         "therapy",
         "self-referral"
       ],
-      "lastChecked": "2026-12-26",
-      "nextReview": "2027-01-23",
+      "lastChecked": "2026-12-27",
+      "nextReview": "2027-01-24",
       "sourceUrl": "https://www.westlondon.nhs.uk/Ealing-talking-therapies",
       "sourceOwner": "West London NHS Trust",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-12-26",
+        "date": "2026-12-27",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -24878,9 +24879,9 @@
           "phone",
           "url"
         ],
-        "notes": "The Trust confirmed free NHS talking therapy, an initial assessment and a published programme phone. The NHS pages differ on the adult self-referral route for Ealing residents without an Ealing GP; no change to eligibility or access was applied.",
+        "notes": "The NHS confirms free therapy, phone, assessment and the 16–17 GP or CAMHS referral route. It still gives different geographic wording in the overview and the adult self-referral instructions. No new interpretation of resident eligibility or access was made.",
         "evidenceUrls": [
-          "https://www.westlondon.nhs.uk/Ealing-talking-therapies",
+          "https://www.westlondon.nhs.uk/ealing-talking-therapies",
           "https://www.westlondon.nhs.uk/talkingtherapies"
         ]
       }
@@ -33432,8 +33433,8 @@
         "family",
         "Harrow"
       ],
-      "lastChecked": "2026-12-26",
-      "nextReview": "2027-01-23",
+      "lastChecked": "2026-12-27",
+      "nextReview": "2027-01-24",
       "sourceUrl": "https://www.dawncharitabletrust.org.uk/counselling-services/",
       "sourceOwner": "DAWN Charitable Trust",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -33447,14 +33448,14 @@
         "talking-therapies"
       ],
       "sourceCheck": {
-        "date": "2026-12-26",
+        "date": "2026-12-27",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
           "check"
         ],
-        "notes": "Harrow Council confirms multilingual counselling and sliding-scale fees. Indexed provider text describes women-only and gender-neutral sessions; the direct provider page was unreadable. The age wording and appointment availability were not confirmed for publication.",
+        "notes": "Harrow Council confirms multilingual counselling and sliding-scale fees. The provider’s indexed counselling copy describes women-only and gender-neutral sessions; the provider page itself was unreadable. The already flagged age wording was not resolved for publication.",
         "evidenceUrls": [
           "https://www.harrow.gov.uk/bereavement",
           "https://www.dawncharitabletrust.org.uk/counselling-services/"
@@ -35218,7 +35219,7 @@
       "description": "Group Vinyasa yoga in Downs Barn, Milton Keynes. The provider also advertises occasional sound baths.",
       "who": "People interested in local yoga; ask the teacher about age requirements and suitability.",
       "access": "Use the provider website to enquire or book. It lists Monday Vinyasa at 7pm in Downs Barn and advertises a Tuesday class at 6pm from 5 January 2027. Confirm the next session before travelling.",
-      "check": "The provider lists Monday Vinyasa at £10 per session or £30 for four consecutive lessons, with aromatherapy and candlelight. Confirm current charges, availability and access needs before booking.",
+      "check": "The provider lists Monday Vinyasa at £10 per session or £32 for four consecutive lessons, with aromatherapy and candlelight. Confirm current charges, availability and access needs before booking.",
       "url": "https://www.moonandstarsyoga.co.uk/",
       "phone": "",
       "picture": "community",
@@ -35228,8 +35229,8 @@
         "Milton Keynes",
         "Cross and Stable Church"
       ],
-      "lastChecked": "2026-12-25",
-      "nextReview": "2027-01-22",
+      "lastChecked": "2026-12-27",
+      "nextReview": "2027-01-24",
       "sourceUrl": "https://www.moonandstarsyoga.co.uk/",
       "sourceOwner": "Moon and Stars Yoga",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -35239,7 +35240,7 @@
         "wellbeing"
       ],
       "sourceCheck": {
-        "date": "2026-12-25",
+        "date": "2026-12-27",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -35248,7 +35249,7 @@
           "check",
           "url"
         ],
-        "notes": "The provider confirms Monday Vinyasa at 7pm in Downs Barn, optional occasional sound baths and a booking route. The home page advertises an additional Tuesday class at 6pm starting 5 January 2027. The Monday class page lists candlelight and aromatherapy and gives £10 per session or £30 for four consecutive lessons. No places, age rules or individual adjustments were confirmed.",
+        "notes": "Both provider pages were read directly. They confirm the Monday Downs Barn yoga class and the advertised Tuesday start on 5 January 2027. The linked classes page now shows £10 for one Monday session or £32 for four consecutive lessons. No places or adjustments were verified.",
         "evidenceUrls": [
           "https://www.moonandstarsyoga.co.uk/",
           "https://www.moonandstarsyoga.co.uk/experiences/yoga-classes/"
@@ -38150,11 +38151,11 @@
       ],
       "audiences": [],
       "sourceUrl": "https://www.barnetwellbeing.org.uk/the-recovery-college",
-      "lastChecked": "2026-12-26",
-      "nextReview": "2027-01-23",
+      "lastChecked": "2026-12-27",
+      "nextReview": "2027-01-24",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "sourceCheck": {
-        "date": "2026-12-26",
+        "date": "2026-12-27",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -38165,7 +38166,7 @@
           "url",
           "coverage"
         ],
-        "notes": "Barnet Wellbeing confirms the Barnet offer, courses and enrolment routes. Mind in Enfield and Barnet confirms the enquiry form, email and an additional public programme voicemail. No new claim about fees or available places.",
+        "notes": "Barnet Wellbeing confirms the Barnet offer and enrolment assessment. Indexed Mind content corroborates the programme voicemail, email and enquiry form. The direct Mind page was unreadable, so prices and individual course availability were not reverified.",
         "evidenceUrls": [
           "https://www.barnetwellbeing.org.uk/the-recovery-college",
           "https://www.mindeb.org.uk/services-for-individuals/wellbeing/recovery-college-courses/"
@@ -39656,11 +39657,11 @@
         "Brentford"
       ],
       "audiences": [],
-      "lastChecked": "2026-12-26",
-      "nextReview": "2027-01-23",
+      "lastChecked": "2026-12-27",
+      "nextReview": "2027-01-24",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "sourceCheck": {
-        "date": "2026-12-26",
+        "date": "2026-12-27",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -39672,7 +39673,7 @@
           "url",
           "coverage"
         ],
-        "notes": "FoodBox confirms Hounslow residency, partner vouchers, collection in Brentford, the eight-referral limit, and a partner review after eight referrals. The requirement for a partner review is missing from the listing. No exception to the limit or current parcel availability was inferred.",
+        "notes": "FoodBox confirms Hounslow eligibility, partner vouchers, the eight-referral limit and review, collection in Brentford, collection code and timing, and possible delivery subject to volunteers. The public enquiries phone and email match. No current parcel availability was confirmed.",
         "evidenceUrls": [
           "https://hounslowfoodbox.org.uk/need-support/",
           "https://hounslowfoodbox.org.uk/"
@@ -40986,11 +40987,11 @@
         "Legal advice and rights"
       ],
       "audiences": [],
-      "lastChecked": "2026-12-26",
-      "nextReview": "2027-01-23",
+      "lastChecked": "2026-12-27",
+      "nextReview": "2027-01-24",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "sourceCheck": {
-        "date": "2026-12-26",
+        "date": "2026-12-27",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -41002,7 +41003,7 @@
           "url",
           "coverage"
         ],
-        "notes": "The law centre confirms free legal advice and representation for people living, working or studying in Camden or Brent, plus the already published Christmas closure. The contact page lists ordinary Camden telephone helpline hours alongside its preferred online contact route.",
+        "notes": "The provider confirms free legal advice and representation in Camden and Brent, the online request form, the Camden phone and its ordinary hours, and the Christmas closure until 10 am on 4 January 2027. All match the listing.",
         "evidenceUrls": [
           "https://nwllc.org.uk/",
           "https://nwllc.org.uk/contact"
