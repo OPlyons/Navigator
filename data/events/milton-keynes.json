@@ -29,7 +29,8 @@
         },
         "dates": [
           "2027-01-08"
-        ]
+        ],
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -63,7 +64,8 @@
         },
         "dates": [
           "2027-01-07"
-        ]
+        ],
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -86,14 +88,15 @@
         "booking": "drop",
         "expect": "Find the team on the first floor.",
         "who": "Families applying for Reception, Year 3 or Year 7.",
-        "notes": "The Year 7 deadline has passed. The Year 3 and Reception deadline is 15 January 2027.",
+        "notes": "First floor. Year 7 deadline has passed. The Year 3 and Reception deadline is 15 January 2027. Council reports an outage affecting online forms; the in-person drop-in remains listed.",
         "start": "10:30",
         "end": "14:30",
         "dates": [
           "2027-01-06",
           "2027-01-13"
         ],
-        "resourceId": "milton-keynes-libraries"
+        "resourceId": "milton-keynes-libraries",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -122,7 +125,9 @@
           "days": [
             5
           ]
-        }
+        },
+        "checked": "2026-12-27",
+        "notes": "Construction at Newport Pagnell Library may cause noise. Libraries Xtra is suspended; check with staff before travelling."
       },
       {
         "id": "milton-keynes-olney-games-club",
@@ -143,7 +148,8 @@
           "days": [
             2
           ]
-        }
+        },
+        "checked": "2026-12-27"
       },
       {
         "id": "milton-keynes-stony-stratford-games-club",
@@ -164,7 +170,8 @@
           "days": [
             4
           ]
-        }
+        },
+        "checked": "2026-12-27"
       },
       {
         "id": "milton-keynes-westcroft-games-club",
@@ -185,7 +192,8 @@
           "days": [
             4
           ]
-        }
+        },
+        "checked": "2026-12-27"
       },
       {
         "id": "milton-keynes-bletchley-scrabble",
@@ -201,7 +209,8 @@
           "days": [
             2
           ]
-        }
+        },
+        "checked": "2026-12-27"
       },
       {
         "id": "milton-keynes-central-english",
@@ -220,7 +229,8 @@
           "days": [
             4
           ]
-        }
+        },
+        "checked": "2026-12-27"
       },
       {
         "id": "milton-keynes-bletchley-family-history",
@@ -243,7 +253,8 @@
             3
           ],
           "nth": 1
-        }
+        },
+        "checked": "2026-12-27"
       },
       {
         "id": "milton-keynes-newport-pagnell-family-history",
@@ -266,7 +277,9 @@
             2
           ],
           "nth": 1
-        }
+        },
+        "checked": "2026-12-27",
+        "notes": "Construction at Newport Pagnell Library may cause noise. Libraries Xtra is suspended; check with staff before travelling."
       },
       {
         "id": "milton-keynes-wolverton-family-history",
@@ -289,7 +302,31 @@
             3
           ],
           "nth": -1
-        }
+        },
+        "checked": "2026-12-27"
+      },
+      {
+        "id": "milton-keynes-stony-library-coffee",
+        "name": "Stony Stratford Library coffee morning",
+        "category": "social",
+        "description": "Join the Friends of Stony Stratford Library for tea, coffee, cake and conversation.",
+        "venue": "Stony Stratford Library, 5–7 Church Street, Milton Keynes MK11 1BD",
+        "start": "10:00",
+        "end": "11:00",
+        "price": 0,
+        "booking": "drop",
+        "access": "Level entrance with automatic doors operated by a button. Lift to the adult library. Assistance dogs welcome.",
+        "contact": "01908 562562",
+        "rule": {
+          "days": [
+            3
+          ],
+          "nth": [
+            1,
+            3
+          ]
+        },
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -319,7 +356,10 @@
             3,
             6
           ]
-        }
+        },
+        "checked": "2026-12-27",
+        "who": "Adults who already knit or stitch, including beginners. Sessions are not tuition.",
+        "notes": "If bringing a carer or companion, they must remain with you throughout."
       },
       {
         "id": "milton-keynes-central-knitting",
@@ -338,7 +378,10 @@
           "days": [
             2
           ]
-        }
+        },
+        "checked": "2026-12-27",
+        "who": "Adults who already knit or stitch, including beginners. Sessions are not tuition.",
+        "notes": "If bringing a carer or companion, they must remain with you throughout."
       },
       {
         "id": "milton-keynes-kingston-knitting",
@@ -356,7 +399,10 @@
           "days": [
             3
           ]
-        }
+        },
+        "checked": "2026-12-27",
+        "who": "Adults who already knit or stitch, including beginners. Sessions are not tuition.",
+        "notes": "If bringing a carer or companion, they must remain with you throughout."
       },
       {
         "id": "milton-keynes-westcroft-knitting",
@@ -374,7 +420,10 @@
           "days": [
             3
           ]
-        }
+        },
+        "checked": "2026-12-27",
+        "who": "Adults who already knit or stitch, including beginners. Sessions are not tuition.",
+        "notes": "If bringing a carer or companion, they must remain with you throughout."
       },
       {
         "id": "milton-keynes-woburn-sands-knitting",
@@ -398,7 +447,8 @@
             "2027-01-15"
           ]
         },
-        "notes": "Woburn Sands Library closes for maintenance from 5pm on 22 December 2026 until 10am on 21 January 2027."
+        "notes": "Woburn Sands Library closes for maintenance from 5pm on 22 December 2026 until 10am on 21 January 2027. Beginners and experts of all ages are welcome; sessions are not tuition.",
+        "checked": "2026-12-27"
       },
       {
         "id": "milton-keynes-wolverton-knitting",
@@ -417,7 +467,34 @@
             4
           ],
           "nth": 1
-        }
+        },
+        "checked": "2026-12-27",
+        "who": "Adults who already knit or stitch, including beginners. Sessions are not tuition.",
+        "notes": "If bringing a carer or companion, they must remain with you throughout."
+      },
+      {
+        "id": "milton-keynes-stony-knitting",
+        "name": "Stony Stratford Knit and Natter",
+        "category": "art",
+        "description": "Bring your own knitting, crochet or sewing project and meet others.",
+        "venue": "Stony Stratford Library, 5–7 Church Street, Milton Keynes MK11 1BD",
+        "start": "13:30",
+        "end": "15:30",
+        "price": 0,
+        "who": "Adults who already knit or stitch, including beginners.",
+        "notes": "Sessions are not tuition. If bringing a carer or companion, they must remain with you throughout.",
+        "contact": "pandnbuddies@yahoo.co.uk",
+        "access": "Level entrance with automatic doors operated by a button. Lift to the adult library. Assistance dogs welcome.",
+        "rule": {
+          "days": [
+            4
+          ],
+          "nth": [
+            1,
+            3
+          ]
+        },
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -446,7 +523,8 @@
           ],
           "nth": 2
         },
-        "resourceId": "milton-keynes-libraries"
+        "resourceId": "milton-keynes-libraries",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -475,7 +553,9 @@
             3
           ],
           "nth": -1
-        }
+        },
+        "checked": "2026-12-27",
+        "notes": "Construction at Newport Pagnell Library may cause noise. Libraries Xtra is suspended; check with staff before travelling."
       },
       {
         "id": "milton-keynes-kingston-audio",
@@ -490,7 +570,8 @@
             5
           ],
           "nth": -1
-        }
+        },
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -516,7 +597,8 @@
           ],
           "nth": 1
         },
-        "resourceId": "milton-keynes-libraries"
+        "resourceId": "milton-keynes-libraries",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -542,7 +624,8 @@
           ],
           "nth": 2
         },
-        "resourceId": "milton-keynes-libraries"
+        "resourceId": "milton-keynes-libraries",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -568,7 +651,8 @@
           ],
           "nth": 3
         },
-        "resourceId": "milton-keynes-libraries"
+        "resourceId": "milton-keynes-libraries",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -595,7 +679,8 @@
             3
           ],
           "nth": 3
-        }
+        },
+        "checked": "2026-12-27"
       },
       {
         "id": "milton-keynes-wolverton-book-group",
@@ -611,7 +696,8 @@
             3
           ],
           "nth": -1
-        }
+        },
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -639,7 +725,8 @@
             2,
             5
           ]
-        }
+        },
+        "checked": "2026-12-27"
       },
       {
         "id": "milton-keynes-central-it-buddy-1",
@@ -656,7 +743,8 @@
           "days": [
             1
           ]
-        }
+        },
+        "checked": "2026-12-27"
       },
       {
         "id": "milton-keynes-central-it-buddy-3",
@@ -673,7 +761,8 @@
           "days": [
             3
           ]
-        }
+        },
+        "checked": "2026-12-27"
       },
       {
         "id": "milton-keynes-central-it-buddy-4",
@@ -690,7 +779,8 @@
           "days": [
             4
           ]
-        }
+        },
+        "checked": "2026-12-27"
       },
       {
         "id": "milton-keynes-olney-it-buddy",
@@ -708,7 +798,8 @@
             4
           ],
           "nth": 1
-        }
+        },
+        "checked": "2026-12-27"
       },
       {
         "id": "milton-keynes-stony-stratford-it-buddy",
@@ -726,7 +817,8 @@
             5
           ],
           "nth": -1
-        }
+        },
+        "checked": "2026-12-27"
       },
       {
         "id": "milton-keynes-wolverton-it-buddy",
@@ -743,7 +835,46 @@
           "days": [
             5
           ]
-        }
+        },
+        "checked": "2026-12-27"
+      },
+      {
+        "id": "milton-keynes-central-it-buddy-tuesday",
+        "name": "IT Buddy at Central Library (term time)",
+        "category": "skills",
+        "description": "Free one-to-one support from a volunteer with using a computer, phone or tablet.",
+        "venue": "Central Library, 555 Silbury Boulevard, Milton Keynes MK9 3HL",
+        "start": "10:00",
+        "end": "12:00",
+        "price": 0,
+        "booking": "book",
+        "join": "Arrange an appointment with the library before coming.",
+        "contact": "01908 254050 • library.enquiries@milton-keynes.gov.uk",
+        "access": "Automatic entrance doors, a lift to the first floor and accessible parking. Assistance dogs welcome.",
+        "rule": {
+          "days": [
+            2
+          ],
+          "terms": [
+            [
+              "2027-01-04",
+              "2027-02-12"
+            ],
+            [
+              "2027-02-22",
+              "2027-03-25"
+            ],
+            [
+              "2027-04-12",
+              "2027-05-28"
+            ],
+            [
+              "2027-06-07",
+              "2027-07-21"
+            ]
+          ]
+        },
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -773,7 +904,9 @@
             3
           ],
           "nth": 2
-        }
+        },
+        "checked": "2026-12-27",
+        "notes": "Construction at Newport Pagnell Library may cause noise. Libraries Xtra is suspended; check with staff before travelling."
       },
       {
         "id": "milton-keynes-woburn-sands-tech-cafe",
@@ -793,7 +926,8 @@
             "2027-01-12"
           ]
         },
-        "notes": "Woburn Sands Library closes for maintenance from 5pm on 22 December 2026 until 10am on 21 January 2027."
+        "notes": "Woburn Sands Library closes for maintenance from 5pm on 22 December 2026 until 10am on 21 January 2027.",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -840,7 +974,8 @@
         "start": "10:15",
         "dates": [
           "2027-01-05"
-        ]
+        ],
+        "checked": "2026-12-27"
       },
       {
         "id": "milton-keynes-shenley-2027-01-12-gentle",
@@ -851,7 +986,8 @@
         "start": "10:15",
         "dates": [
           "2027-01-12"
-        ]
+        ],
+        "checked": "2026-12-27"
       },
       {
         "id": "milton-keynes-shenley-2027-01-12-moderate-or-brisk",
@@ -862,7 +998,8 @@
         "start": "10:15",
         "dates": [
           "2027-01-12"
-        ]
+        ],
+        "checked": "2026-12-27"
       },
       {
         "id": "milton-keynes-shenley-2027-01-19",
@@ -873,7 +1010,8 @@
         "start": "10:15",
         "dates": [
           "2027-01-19"
-        ]
+        ],
+        "checked": "2026-12-27"
       },
       {
         "id": "milton-keynes-shenley-2027-01-26-gentle-or-moderate",
@@ -884,7 +1022,8 @@
         "start": "10:15",
         "dates": [
           "2027-01-26"
-        ]
+        ],
+        "checked": "2026-12-27"
       },
       {
         "id": "milton-keynes-shenley-2027-01-26-brisk",
@@ -895,7 +1034,8 @@
         "start": "10:15",
         "dates": [
           "2027-01-26"
-        ]
+        ],
+        "checked": "2026-12-27"
       },
       {
         "id": "milton-keynes-strollers-broughton-and-atterbury",
@@ -906,7 +1046,8 @@
         "dates": [
           "2026-12-22",
           "2027-02-16"
-        ]
+        ],
+        "checked": "2026-12-27"
       },
       {
         "id": "milton-keynes-strollers-bancroft",
@@ -916,7 +1057,8 @@
         "start": "10:15",
         "dates": [
           "2026-12-29"
-        ]
+        ],
+        "checked": "2026-12-27"
       },
       {
         "id": "milton-keynes-strollers-great-linford",
@@ -927,7 +1069,8 @@
         "start": "10:45",
         "dates": [
           "2027-01-05"
-        ]
+        ],
+        "checked": "2026-12-27"
       },
       {
         "id": "milton-keynes-strollers-willen-lake-south",
@@ -937,7 +1080,8 @@
         "start": "10:15",
         "dates": [
           "2027-01-12"
-        ]
+        ],
+        "checked": "2026-12-27"
       },
       {
         "id": "milton-keynes-strollers-oakgrove",
@@ -947,7 +1091,8 @@
         "start": "10:15",
         "dates": [
           "2027-01-19"
-        ]
+        ],
+        "checked": "2026-12-27"
       },
       {
         "id": "milton-keynes-strollers-linford-wood",
@@ -957,7 +1102,8 @@
         "start": "10:15",
         "dates": [
           "2027-01-26"
-        ]
+        ],
+        "checked": "2026-12-27"
       },
       {
         "id": "milton-keynes-strollers-caldecotte",
@@ -967,7 +1113,8 @@
         "start": "10:15",
         "dates": [
           "2027-02-02"
-        ]
+        ],
+        "checked": "2026-12-27"
       },
       {
         "id": "milton-keynes-strollers-gyosei-trail",
@@ -977,7 +1124,8 @@
         "start": "10:15",
         "dates": [
           "2027-02-09"
-        ]
+        ],
+        "checked": "2026-12-27"
       },
       {
         "id": "milton-keynes-strollers-newlands",
@@ -987,7 +1135,8 @@
         "start": "10:15",
         "dates": [
           "2027-02-23"
-        ]
+        ],
+        "checked": "2026-12-27"
       },
       {
         "id": "milton-keynes-trotters-2027-01-01",
@@ -997,7 +1146,8 @@
         "start": "10:15",
         "dates": [
           "2027-01-01"
-        ]
+        ],
+        "checked": "2026-12-27"
       },
       {
         "id": "milton-keynes-trotters-2027-01-08",
@@ -1008,7 +1158,8 @@
         "start": "10:15",
         "dates": [
           "2027-01-08"
-        ]
+        ],
+        "checked": "2026-12-27"
       },
       {
         "id": "milton-keynes-trotters-2027-01-15",
@@ -1018,7 +1169,8 @@
         "start": "10:15",
         "dates": [
           "2027-01-15"
-        ]
+        ],
+        "checked": "2026-12-27"
       },
       {
         "id": "milton-keynes-trotters-2027-01-22",
@@ -1029,7 +1181,8 @@
         "start": "10:15",
         "dates": [
           "2027-01-22"
-        ]
+        ],
+        "checked": "2026-12-27"
       },
       {
         "id": "milton-keynes-trotters-2027-01-29",
@@ -1039,7 +1192,8 @@
         "start": "10:15",
         "dates": [
           "2027-01-29"
-        ]
+        ],
+        "checked": "2026-12-27"
       },
       {
         "id": "milton-keynes-wagtails-2026-12-20",
@@ -1059,7 +1213,8 @@
         "start": "11:00",
         "dates": [
           "2027-01-10"
-        ]
+        ],
+        "checked": "2026-12-27"
       },
       {
         "id": "milton-keynes-wagtails-2027-01-17",
@@ -1069,7 +1224,8 @@
         "start": "11:00",
         "dates": [
           "2027-01-17"
-        ]
+        ],
+        "checked": "2026-12-27"
       },
       {
         "id": "milton-keynes-wagtails-2027-01-24",
@@ -1079,7 +1235,8 @@
         "start": "11:00",
         "dates": [
           "2027-01-24"
-        ]
+        ],
+        "checked": "2026-12-27"
       },
       {
         "id": "milton-keynes-wagtails-2027-01-31",
@@ -1089,7 +1246,8 @@
         "start": "11:00",
         "dates": [
           "2027-01-31"
-        ]
+        ],
+        "checked": "2026-12-27"
       },
       {
         "id": "milton-keynes-wagtails-2027-02-07",
@@ -1099,7 +1257,8 @@
         "start": "11:00",
         "dates": [
           "2027-02-07"
-        ]
+        ],
+        "checked": "2026-12-27"
       },
       {
         "id": "milton-keynes-wagtails-2027-02-14",
@@ -1109,7 +1268,8 @@
         "start": "11:00",
         "dates": [
           "2027-02-14"
-        ]
+        ],
+        "checked": "2026-12-27"
       },
       {
         "id": "milton-keynes-walk-urban-city",
@@ -1121,7 +1281,8 @@
           "days": [
             1
           ]
-        }
+        },
+        "checked": "2026-12-27"
       },
       {
         "id": "milton-keynes-walk-great-linford",
@@ -1133,7 +1294,8 @@
           "days": [
             2
           ]
-        }
+        },
+        "checked": "2026-12-27"
       },
       {
         "id": "milton-keynes-walk-willen",
@@ -1145,7 +1307,8 @@
           "days": [
             4
           ]
-        }
+        },
+        "checked": "2026-12-27"
       },
       {
         "id": "milton-keynes-walk-swans",
@@ -1157,7 +1320,8 @@
           "days": [
             6
           ]
-        }
+        },
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -1185,7 +1349,8 @@
         "dates": [
           "2027-01-07"
         ],
-        "resourceId": "milton-keynes-parks-trust"
+        "resourceId": "milton-keynes-parks-trust",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -1215,7 +1380,8 @@
         "dates": [
           "2027-01-03"
         ],
-        "resourceId": "milton-keynes-parks-trust"
+        "resourceId": "milton-keynes-parks-trust",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -1245,7 +1411,8 @@
         "dates": [
           "2027-02-07"
         ],
-        "resourceId": "milton-keynes-parks-trust"
+        "resourceId": "milton-keynes-parks-trust",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -1296,13 +1463,15 @@
           "beginner"
         ],
         "booking": "book",
-        "join": "Join Redway Runners and book the course through your membership account. Ask for the meeting point.",
+        "join": "Sign up for the beginners course in the Thrive4 shop and join as a member for £7 if needed. Ask the club to confirm the exact meeting point.",
         "expect": "Bring running shoes and a drink. Sessions last about an hour. The club often takes photos and videos to share on social media.",
         "start": "10:00",
         "dates": [
           "2027-01-09"
         ],
-        "resourceId": "milton-keynes-redway-beginners"
+        "resourceId": "milton-keynes-redway-beginners",
+        "checked": "2026-12-27",
+        "notes": "The club says under-16s usually attend an age-appropriate group; ask the run leader first if bringing an under-16. The course aims to finish with the Milton Keynes parkrun on 20 March."
       }
     ]
   },
@@ -1369,7 +1538,8 @@
           "days": [
             1
           ]
-        }
+        },
+        "checked": "2026-12-27"
       },
       {
         "id": "milton-keynes-man-cave-newport",
@@ -1383,7 +1553,8 @@
           "days": [
             3
           ]
-        }
+        },
+        "checked": "2026-12-27"
       },
       {
         "id": "milton-keynes-man-cave-bletchley",
@@ -1397,7 +1568,8 @@
           "days": [
             4
           ]
-        }
+        },
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -1428,7 +1600,8 @@
           "days": [
             1
           ]
-        }
+        },
+        "checked": "2026-12-27"
       },
       {
         "id": "milton-keynes-mind-women",
@@ -1445,7 +1618,8 @@
           "days": [
             1
           ]
-        }
+        },
+        "checked": "2026-12-27"
       },
       {
         "id": "milton-keynes-mind-newcomers",
@@ -1468,7 +1642,8 @@
             1,
             3
           ]
-        }
+        },
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -1502,7 +1677,8 @@
             3
           ]
         },
-        "notes": "Places are limited and the group may meet less often depending on demand. Wait for the team to confirm your dates."
+        "notes": "Places are limited; the group may meet less often depending on demand. The service says referral responses typically take 3–4 weeks. Wait for the team to confirm your dates.",
+        "checked": "2026-12-27"
       },
       {
         "id": "milton-keynes-mind-cen-bletchley",
@@ -1533,7 +1709,8 @@
             3
           ]
         },
-        "notes": "Places are limited and the group may meet less often depending on demand. Wait for the team to confirm your dates."
+        "notes": "Places are limited; the group may meet less often depending on demand. The service says referral responses typically take 3–4 weeks. Wait for the team to confirm your dates.",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -1555,7 +1732,7 @@
           "beginner",
           "observe"
         ],
-        "expect": "These are visiting hours. A first visit includes a tour and a chat about membership. Ask about safety footwear before you go.",
+        "expect": "These are visiting hours. Your first visit includes a tour and membership information. Steel toe-cap boots are required before entering the workshop areas. Members complete a basic workshop safety assessment.",
         "who": "Open to men and women aged 18 and over.",
         "cost": "If you join, the group lists annual membership of £20 and asks for £20 a month towards running costs. Speak to the team about affordability.",
         "start": "10:00",
@@ -1566,7 +1743,8 @@
             3,
             5
           ]
-        }
+        },
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -1668,7 +1846,8 @@
             "venue": "The Grumpy Cook café car park, Loughton Sports and Social Club, Linceslade Grove, Milton Keynes MK5 8DJ"
           }
         },
-        "join": "RSVP on Meetup and check the event comments for changes to the meeting point or time."
+        "join": "RSVP on Meetup and check the event comments for changes to the meeting point or time.",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -1832,7 +2011,9 @@
         },
         "price": 2,
         "cost": "Quiz proceeds go to Willen Hospice.",
-        "join": "Let the group know you are coming on Meetup."
+        "join": "Let the group know you are coming on Meetup.",
+        "checked": "2026-12-27",
+        "notes": "Arrive near 7pm to form teams; actual quiz starts at 7.30pm. The past 21 December listing title referenced Save the Children although text says Willen Hospice; January titles and text consistently say Willen Hospice."
       }
     ]
   },
@@ -1859,7 +2040,8 @@
         "booking": "drop",
         "price": 5,
         "cost": "One lesson costs £5 or pay £8 for the evening. You can watch for free on one visit.",
-        "join": "Use the back entrance by the Lidl side of the building and pay at the door. Bring water."
+        "join": "Use the back entrance by the Lidl side of the building and pay at the door. Bring water.",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -1917,7 +2099,8 @@
         "price": 0,
         "who": "All beliefs and backgrounds are welcome.",
         "expect": "There is time for conversation and refreshments afterwards.",
-        "join": "Use the Meetup page to let the group know you plan to come."
+        "join": "Use the Meetup page to let the group know you plan to come.",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -1953,7 +2136,8 @@
         ],
         "cost": "Suggested donation of £5 to £10.",
         "join": "If you are new to meditation, contact the group before your first visit. If you are comfortable sitting in silence for 25 minutes, you can turn up.",
-        "link": "https://zen-meditation-milton-keynes.org/"
+        "link": "https://zen-meditation-milton-keynes.org/",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -1994,7 +2178,8 @@
         ],
         "who": "Open to everyone, with a focus on women interested in technology.",
         "booking": "book",
-        "join": "Request to join the group and sign up on Meetup. The host sends Zoom details after registration."
+        "join": "Request to join the group and sign up on Meetup. The host sends Zoom details after registration.",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -2027,7 +2212,8 @@
         "tags": [
           "beginner"
         ],
-        "join": "Check the fee and reserve your place through Meetup."
+        "join": "Check the fee and reserve your place through Meetup.",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -2132,7 +2318,8 @@
         "join": "Check the date on Meetup before travelling. No partner or previous experience needed.",
         "cancelled": [
           "2026-12-28"
-        ]
+        ],
+        "checked": "2026-12-27"
       }
     ]
   }

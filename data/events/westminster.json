@@ -23,7 +23,8 @@
         "description": "Join a fitness instructor for an hour of movement and exercise.",
         "venue": "Beethoven Centre, Third Avenue, London W10 4JL",
         "price": 3,
-        "expect": "Refreshments after class until 2.30pm."
+        "expect": "Refreshments after class until 2.30pm.",
+        "checked": "2026-12-27"
       },
       {
         "tags": [
@@ -44,7 +45,8 @@
         "description": "Try yoga from a chair with a qualified instructor.",
         "venue": "Beethoven Centre, Third Avenue, London W10 4JL",
         "price": 0,
-        "expect": "Refreshments before class from 2pm."
+        "expect": "Refreshments before class from 2pm.",
+        "checked": "2026-12-27"
       },
       {
         "tags": [
@@ -61,7 +63,8 @@
         "start": "11:00",
         "end": "12:30",
         "description": "Meet other residents and hear about plans to pedestrianise Oxford Street.",
-        "venue": "Welcome Hub, Regent Hall, 275 Oxford Street, London W1C 2DJ"
+        "venue": "Welcome Hub, Regent Hall, 275 Oxford Street, London W1C 2DJ",
+        "checked": "2026-12-27"
       },
       {
         "tags": [
@@ -78,7 +81,8 @@
         "start": "11:00",
         "end": "12:30",
         "description": "Hear a guest speaker explain how people can get involved in research.",
-        "venue": "Welcome Hub, Regent Hall, 275 Oxford Street, London W1C 2DJ"
+        "venue": "Welcome Hub, Regent Hall, 275 Oxford Street, London W1C 2DJ",
+        "checked": "2026-12-27"
       },
       {
         "tags": [
@@ -96,7 +100,9 @@
         "end": "12:30",
         "description": "Meet for coffee at the cricket ground in St John’s Wood.",
         "venue": "Lord’s Cricket Ground, St John’s Wood Road, London NW8 8QN",
-        "expect": "Go in through the Grace Gate on St John’s Wood Road."
+        "expect": "Go in through the Grace Gate on St John’s Wood Road.",
+        "checked": "2026-12-27",
+        "notes": "Enter via the Grace Gate on St John’s Wood Road."
       },
       {
         "tags": [
@@ -116,7 +122,8 @@
         "venue": "Gordon Hospital, Bloomburg Street, London SW1V 2RH",
         "booking": "book",
         "join": "Contact Stephen to register.",
-        "expect": "The group provides refreshments."
+        "expect": "The group provides refreshments.",
+        "checked": "2026-12-27"
       },
       {
         "tags": [
@@ -140,7 +147,8 @@
         "description": "Explore drawing over six afternoons in Mayfair.",
         "venue": "70 Grosvenor Street, London W1K 3JP",
         "booking": "book",
-        "join": "Ask Age UK Westminster to confirm a place before attending."
+        "join": "Ask Age UK Westminster to confirm a place before attending.",
+        "checked": "2026-12-27"
       },
       {
         "tags": [
@@ -162,7 +170,8 @@
         "price": 0,
         "booking": "drop",
         "access": "Upstairs with a chair lift.",
-        "expect": "Bring a phone, tablet or laptop if you have one. Ask if you can borrow one during the session."
+        "expect": "Bring a phone, tablet or laptop if you have one. Ask if you can borrow one during the session.",
+        "checked": "2026-12-27"
       },
       {
         "tags": [
@@ -182,7 +191,8 @@
         "description": "Get one-to-one help with using apps, going online or learning to use your device.",
         "venue": "Brunel Happy Hub, Brunel Estate, Westbourne Park Road, London W2 5UZ",
         "price": 0,
-        "booking": "drop"
+        "booking": "drop",
+        "checked": "2026-12-27"
       },
       {
         "tags": [
@@ -201,7 +211,8 @@
         "description": "Get one-to-one help with using apps, going online or learning to use your device.",
         "venue": "Marylebone Library, 9–11 New Cavendish Street, London W1G 9UQ",
         "price": 0,
-        "booking": "drop"
+        "booking": "drop",
+        "checked": "2026-12-27"
       },
       {
         "tags": [
@@ -220,7 +231,8 @@
         "description": "Get one-to-one help with using apps, going online or learning to use your device.",
         "venue": "Church Street Library, 67 Church Street, London NW8 8EU",
         "price": 0,
-        "booking": "drop"
+        "booking": "drop",
+        "checked": "2026-12-27"
       },
       {
         "tags": [
@@ -239,7 +251,8 @@
         "description": "Get one-to-one help with using apps, going online or learning to use your device.",
         "venue": "Paddington Library, 45 Porchester Road, London W2 5DU",
         "price": 0,
-        "booking": "drop"
+        "booking": "drop",
+        "checked": "2026-12-27"
       },
       {
         "tags": [
@@ -258,7 +271,8 @@
         "description": "Get one-to-one help with using apps, going online or learning to use your device.",
         "venue": "Pimlico Library, Lupus Street, London SW1V 3AT",
         "price": 0,
-        "booking": "drop"
+        "booking": "drop",
+        "checked": "2026-12-27"
       },
       {
         "tags": [
@@ -277,7 +291,8 @@
         "description": "Get one-to-one help with using apps, going online or learning to use your device.",
         "venue": "Mayfair Library, 25 South Audley Street, London W1K 2PB",
         "price": 0,
-        "booking": "drop"
+        "booking": "drop",
+        "checked": "2026-12-27"
       },
       {
         "who": "Westminster residents with a diagnosis of early-stage dementia.",
@@ -295,7 +310,8 @@
         "description": "Join a weekly group for activities with support from Visiting Angels.",
         "venue": "St Marylebone Parish Church, 17 Marylebone Road, London NW1 5LT",
         "booking": "book",
-        "join": "Contact the dementia team for an assessment before joining."
+        "join": "Contact the dementia team for an assessment before joining.",
+        "checked": "2026-12-27"
       },
       {
         "who": "Everyone is welcome.",
@@ -309,7 +325,8 @@
         "start": "11:00",
         "end": "13:00",
         "description": "Hear a talk from the Wallace Collection at this monthly dementia-friendly café.",
-        "venue": "Welcome Hub, Regent Hall, 275 Oxford Street, London W1C 2DJ"
+        "venue": "Welcome Hub, Regent Hall, 275 Oxford Street, London W1C 2DJ",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -591,7 +608,8 @@
         },
         "start": "13:00",
         "end": "14:00",
-        "description": "Try seated strength exercises, stretches and light aerobics with Aisha."
+        "description": "Try seated strength exercises, stretches and light aerobics with Aisha.",
+        "checked": "2026-12-27"
       },
       {
         "id": "westminster-pepper-social",
@@ -604,7 +622,8 @@
         },
         "start": "14:00",
         "end": "16:00",
-        "description": "Spend an afternoon making things, colouring or playing games over refreshments."
+        "description": "Spend an afternoon making things, colouring or playing games over refreshments.",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -801,7 +820,10 @@
         "start": "10:00",
         "end": "12:30",
         "description": "Try fence weaving to help manage wildlife habitats.",
-        "venue": "Avenue Gardens, Regent’s Park, London"
+        "venue": "Avenue Gardens, Regent’s Park, London",
+        "checked": "2026-12-27",
+        "status": "check",
+        "join": "Applications are currently closed. Existing registered volunteers should check their confirmation email for the meeting point. Check the organiser page for any reopening before travelling."
       },
       {
         "id": "westminster-parks-hedge",
@@ -812,7 +834,10 @@
         "start": "10:00",
         "end": "12:30",
         "description": "Help plant a hedge and spread mulch around new plants.",
-        "venue": "Triangle Pen, Regent’s Park, London"
+        "venue": "Triangle Pen, Regent’s Park, London",
+        "checked": "2026-12-27",
+        "status": "check",
+        "join": "Applications are currently closed. Existing registered volunteers should check their confirmation email for the meeting point. Check the organiser page for any reopening before travelling."
       },
       {
         "id": "westminster-parks-coppice-am",
@@ -823,7 +848,10 @@
         "start": "10:00",
         "end": "12:00",
         "description": "Cut back trees and build a hedge with branches for wildlife.",
-        "venue": "Leafyard Woods, Regent’s Park, London"
+        "venue": "Leafyard Woods, Regent’s Park, London",
+        "checked": "2026-12-27",
+        "status": "check",
+        "join": "Applications are currently closed. Existing registered volunteers should check their confirmation email for the meeting point. Check the organiser page for any reopening before travelling."
       },
       {
         "id": "westminster-parks-coppice-pm",
@@ -834,7 +862,10 @@
         "start": "12:30",
         "end": "14:30",
         "description": "Cut back trees and build a hedge with branches for wildlife.",
-        "venue": "Leafyard Woods, Regent’s Park, London"
+        "venue": "Leafyard Woods, Regent’s Park, London",
+        "checked": "2026-12-27",
+        "status": "check",
+        "join": "Applications are currently closed. Existing registered volunteers should check their confirmation email for the meeting point. Check the organiser page for any reopening before travelling."
       },
       {
         "id": "westminster-parks-gorse",
@@ -845,7 +876,10 @@
         "start": "10:00",
         "end": "12:30",
         "description": "Help plant gorse and work with brambles to look after park habitats.",
-        "venue": "Chat bushes, Regent’s Park, London"
+        "venue": "Chat bushes, Regent’s Park, London",
+        "checked": "2026-12-27",
+        "status": "check",
+        "join": "Applications are currently closed. Existing registered volunteers should check their confirmation email for the meeting point. Check the organiser page for any reopening before travelling."
       }
     ]
   },
@@ -884,7 +918,9 @@
         "start": "14:00",
         "end": "16:00",
         "description": "Play a game and get to know other chess players at the library.",
-        "venue": "Marylebone Library, 9–11 New Cavendish Street, London W1G 9UQ"
+        "venue": "Marylebone Library, 9–11 New Cavendish Street, London W1G 9UQ",
+        "checked": "2026-12-27",
+        "access": "Ground floor is wheelchair accessible and has an accessible toilet; lower level has stairs. Check with library staff where the group meets."
       }
     ]
   },
@@ -918,7 +954,8 @@
         "description": "Bring your knitting or try it for the first time at a fortnightly get-together.",
         "venue": "Victoria Library, 160 Buckingham Palace Road, London SW1W 9UD",
         "contact": "020 7641 6200",
-        "access": "Level access and automatic doors at the entrance. Upstairs is reached by 17 steps. Ask where the group meets."
+        "access": "Level access and automatic doors at the entrance. Upstairs is reached by 17 steps. Ask where the group meets.",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -956,7 +993,9 @@
         "start": "10:30",
         "end": "13:00",
         "description": "Make something for yourself or someone else in a weekly knitting group.",
-        "venue": "Church Street Library, 67 Church Street, London NW8 8EU"
+        "venue": "Church Street Library, 67 Church Street, London NW8 8EU",
+        "checked": "2026-12-27",
+        "access": "Ramped entrance, internal lift and an accessible toilet on the first basement floor."
       }
     ]
   },
@@ -994,7 +1033,9 @@
         "end": "16:00",
         "description": "A volunteer can show you how to use a computer and go online.",
         "venue": "St John’s Wood Library, 20 Circus Road, London NW8 6PD",
-        "expect": "Use a library computer or bring your own device."
+        "expect": "Use a library computer or bring your own device.",
+        "status": "check",
+        "notes": "The event page says 20 Circus Road NW8 6PD; the library’s own page says 13–19 Circus Road NW8 6NX. Confirm the location with library staff before travelling."
       }
     ]
   },
@@ -1034,7 +1075,9 @@
         "end": "18:00",
         "description": "Ask a library volunteer about getting online.",
         "venue": "Paddington Library, 45 Porchester Road, London W2 5DU",
-        "join": "Book a place at Paddington Library."
+        "join": "Book a place at Paddington Library.",
+        "checked": "2026-12-27",
+        "access": "Adult library has level access and an accessible lift."
       }
     ]
   },
@@ -1072,7 +1115,9 @@
         "end": "15:30",
         "description": "Get help with everyday tasks like email and video calls in a group with staff and volunteers.",
         "venue": "Church Street Library, 67 Church Street, London NW8 8EU",
-        "expect": "The group focuses on learning digital skills. Staff cannot repair devices."
+        "expect": "The group focuses on learning digital skills. Staff cannot repair devices.",
+        "checked": "2026-12-27",
+        "access": "Ramped entrance, internal lift and an accessible toilet on the first basement floor."
       }
     ]
   },
@@ -1114,7 +1159,8 @@
         "contact": "020 7641 6200",
         "access": "Level access and automatic doors at the entrance. Upstairs is reached by 17 steps. Ask where the group meets.",
         "join": "Phone the library or visit to reserve a 30-minute slot within this hour.",
-        "expect": "Use a library computer or bring your own laptop."
+        "expect": "Use a library computer or bring your own laptop.",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -1175,7 +1221,8 @@
           "2026-12-23",
           "2026-12-30"
         ],
-        "link": "https://foodcycle.org.uk/community-meals-during-the-festive-period/"
+        "link": "https://foodcycle.org.uk/community-meals-during-the-festive-period/",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -1231,7 +1278,10 @@
         ],
         "who": "For adults.",
         "booking": "book",
-        "join": "Reserve a space through Westminster Writers Group on Meetup."
+        "join": "Reserve a space through Westminster Writers Group on Meetup.",
+        "status": "check",
+        "notes": "The council lists future dates but the Meetup group has not posted the next session. Check the Meetup group before travelling.",
+        "access": "No wheelchair access; five entrance steps and 22 stairs to the meeting room."
       }
     ]
   },
@@ -1258,7 +1308,9 @@
           "adults"
         ],
         "who": "For adults.",
-        "booking": "drop"
+        "booking": "drop",
+        "checked": "2026-12-27",
+        "access": "Level access and automatic doors at the entrance. Upstairs is reached by 17 steps. Ask where the group meets."
       }
     ]
   },
@@ -1287,7 +1339,10 @@
         ],
         "who": "For people aged 18 and over.",
         "booking": "book",
-        "join": "Book through the Eventbrite link on the council page."
+        "join": "Book through the Eventbrite link on the council page.",
+        "status": "check",
+        "notes": "The official booking link could not be checked. Confirm with the library before travelling.",
+        "access": "No wheelchair access; five entrance steps and 22 stairs to the meeting room."
       }
     ]
   },
@@ -1316,7 +1371,9 @@
         ],
         "who": "For adults.",
         "booking": "drop",
-        "join": "Drop in or ask the library in advance what the group is reading."
+        "join": "Drop in or ask the library in advance what the group is reading.",
+        "status": "check",
+        "notes": "The event page says 20 Circus Road NW8 6PD; the library’s own page says 13–19 Circus Road NW8 6NX. Confirm the location with library staff before travelling."
       }
     ]
   },
@@ -1347,7 +1404,9 @@
           "adults"
         ],
         "who": "For adults.",
-        "booking": "drop"
+        "booking": "drop",
+        "checked": "2026-12-27",
+        "access": "Level access and automatic doors at the entrance. Upstairs is reached by 17 steps. Ask where the group meets."
       }
     ]
   },
@@ -1388,7 +1447,9 @@
         ],
         "who": "For children and young people.",
         "booking": "book",
-        "join": "Contact St John’s Wood Library in advance to reserve a place."
+        "join": "Contact St John’s Wood Library in advance to reserve a place.",
+        "status": "check",
+        "notes": "The event page says 20 Circus Road NW8 6PD; the library’s own page says 13–19 Circus Road NW8 6NX. Confirm the location with library staff before travelling."
       }
     ]
   },
@@ -1427,7 +1488,9 @@
           "children"
         ],
         "who": "For children.",
-        "booking": "drop"
+        "booking": "drop",
+        "checked": "2026-12-27",
+        "access": "Ground floor is wheelchair accessible and has an accessible toilet; lower level has stairs. Check with library staff where the group meets."
       }
     ]
   },
@@ -1457,7 +1520,9 @@
           "children"
         ],
         "who": "For children under five.",
-        "booking": "drop"
+        "booking": "drop",
+        "checked": "2026-12-27",
+        "access": "Wheelchair access via lift on Shirland Road; library is on one level."
       }
     ]
   },
@@ -1497,7 +1562,9 @@
           "children"
         ],
         "who": "For children and young people.",
-        "booking": "drop"
+        "booking": "drop",
+        "checked": "2026-12-27",
+        "access": "Ramped entrance, internal lift and an accessible toilet on the first basement floor."
       }
     ]
   },
@@ -1538,7 +1605,9 @@
           "children"
         ],
         "who": "For children under five.",
-        "booking": "drop"
+        "booking": "drop",
+        "checked": "2026-12-27",
+        "access": "Level access and automatic doors at the entrance. Upstairs is reached by 17 steps. Ask where the group meets."
       }
     ]
   },
@@ -1562,7 +1631,8 @@
         "booking": "drop",
         "who": "Everyone is welcome. Blind and partially sighted visitors have priority.",
         "access": "Audio description. Guide and assistance dogs are welcome.",
-        "join": "Places are allocated on arrival."
+        "join": "Places are allocated on arrival.",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -1585,7 +1655,8 @@
         "price": 0,
         "booking": "drop",
         "join": "Arrive early. The free talk has limited places.",
-        "notes": "The free event is the introductory talk. Check separately if you want to visit the exhibition."
+        "notes": "The free event is the introductory talk. Check separately if you want to visit the exhibition.",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -1644,14 +1715,16 @@
         "name": "Half-term family portrait studio",
         "description": "Dress up, pose with props and try drawing faces in ink, inspired by Van Eyck’s portraits.",
         "start": "11:00",
-        "end": "13:00"
+        "end": "13:00",
+        "checked": "2026-12-27"
       },
       {
         "id": "westminster-gallery-family-studio-pm",
         "name": "Half-term family portrait studio",
         "description": "Dress up, pose with props and try drawing faces in ink, inspired by Van Eyck’s portraits.",
         "start": "14:00",
-        "end": "16:00"
+        "end": "16:00",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -1678,7 +1751,8 @@
         "access": "A Deaf lecturer gives the talk in British Sign Language with spoken English interpretation.",
         "tags": [
           "hearing"
-        ]
+        ],
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -1746,7 +1820,8 @@
           "2027-01-03": {
             "end": "12:00"
           }
-        }
+        },
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -1767,7 +1842,8 @@
         "venue": "Costa, 14 Great Marlborough Street, London W1F 7HP",
         "description": "Play cards or board games over coffee. The host welcomes people who feel shy or prefer a calmer social setting.",
         "join": "Check the Meetup page before going. The host asks people to bring a few games to share.",
-        "cost": "Check any costs with the host and allow for café purchases."
+        "cost": "Check any costs with the host and allow for café purchases.",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -1794,7 +1870,8 @@
         ],
         "join": "Check the Meetup page for updates or message the group about any access needs.",
         "cost": "Drinks are optional. Check with the group about any other costs.",
-        "resourceId": "wider-london-bisexuals"
+        "resourceId": "wider-london-bisexuals",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -1820,7 +1897,8 @@
         "expect": "The café can be noisy. Bring writing materials or a charged laptop as there are no sockets.",
         "tags": [
           "beginner"
-        ]
+        ],
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -1846,7 +1924,8 @@
         "expect": "The café can be noisy. Bring writing materials or a charged laptop as there are no sockets.",
         "tags": [
           "beginner"
-        ]
+        ],
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -1872,7 +1951,8 @@
           "together"
         ],
         "booking": "book",
-        "join": "Book on Meetup and add a guest if bringing someone. Look for the black group bag outside before the host goes in at 1.25pm."
+        "join": "Book on Meetup and add a guest if bringing someone. Look for the black group bag outside before the host goes in at 1.25pm.",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -1893,7 +1973,8 @@
         "venue": "Jollibee, 22 Leicester Square, London",
         "description": "Browse three bookshops with fellow readers, including Watkins Books and Henry Pordes Books.",
         "join": "Check Meetup for costs and the host’s description on the day. Meet at 5pm before the group leaves at 5.20pm.",
-        "notes": "The host takes photos and video. Speak to them beforehand if you prefer to stay out of shot."
+        "notes": "The host takes photos and video. Speak to them beforehand if you prefer to stay out of shot.",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -1976,7 +2057,8 @@
         "tags": [
           "older"
         ],
-        "join": "Check the group’s Meetup page for joining details."
+        "join": "Check the group’s Meetup page for joining details.",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -2029,7 +2111,8 @@
         "tags": [
           "beginner"
         ],
-        "join": "Check costs and meeting details with the group on Meetup."
+        "join": "Check costs and meeting details with the group on Meetup.",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -2084,7 +2167,8 @@
           "alone"
         ],
         "booking": "book",
-        "join": "Sign up on Meetup. Bring a valid ticket and physical ID, and wear smart casual clothes."
+        "join": "Sign up on Meetup. Bring a valid ticket and physical ID, and wear smart casual clothes.",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -2158,7 +2242,8 @@
         "venue": "Outside Warwick Avenue Underground station, London W9 2PT",
         "cost": "First three walks free for new walkers. Ramblers membership is then required.",
         "join": "Read the route on Meetup. Ramblers members can turn up without registering.",
-        "who": "Aimed at people of working age."
+        "who": "Aimed at people of working age.",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -2264,7 +2349,8 @@
             "link": "https://www.meetup.com/the-orange-club/events/316346218/"
           }
         },
-        "booking": "book"
+        "booking": "book",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -2360,7 +2446,8 @@
           "no-referral"
         ],
         "join": "No booking needed. Check the meeting page for updates before travelling.",
-        "access": "The organiser says the venue is unsuitable for disabled access."
+        "access": "The organiser says the venue is not suitable for disabled access.",
+        "checked": "2026-12-27"
       }
     ]
   }

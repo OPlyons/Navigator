@@ -24,7 +24,8 @@
             3
           ],
           "nth": 2
-        }
+        },
+        "checked": "2026-12-27"
       },
       {
         "id": "islington-read-central",
@@ -46,7 +47,8 @@
             1
           ],
           "nth": 3
-        }
+        },
+        "checked": "2026-12-27"
       },
       {
         "id": "islington-read-finsbury",
@@ -68,7 +70,8 @@
             1
           ],
           "nth": 1
-        }
+        },
+        "checked": "2026-12-27"
       },
       {
         "id": "islington-read-mildmay",
@@ -90,7 +93,8 @@
             4
           ],
           "nth": 3
-        }
+        },
+        "checked": "2026-12-27"
       },
       {
         "id": "islington-read-n4",
@@ -112,7 +116,8 @@
             1
           ],
           "nth": 1
-        }
+        },
+        "checked": "2026-12-27"
       },
       {
         "id": "islington-read-south",
@@ -133,7 +138,8 @@
             1
           ],
           "nth": 2
-        }
+        },
+        "checked": "2026-12-27"
       },
       {
         "id": "islington-read-west",
@@ -155,7 +161,8 @@
             4
           ],
           "nth": -1
-        }
+        },
+        "checked": "2026-12-27"
       },
       {
         "id": "islington-west-crime",
@@ -174,7 +181,8 @@
             4
           ],
           "nth": 4
-        }
+        },
+        "checked": "2026-12-27"
       },
       {
         "id": "islington-mildmay-poems",
@@ -193,7 +201,8 @@
             4
           ],
           "nth": 1
-        }
+        },
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -235,7 +244,8 @@
         "end": "16:00",
         "dates": [
           "2026-12-30"
-        ]
+        ],
+        "checked": "2026-12-27"
       },
       {
         "id": "islington-winter-26-wreath",
@@ -269,7 +279,8 @@
         "end": "16:00",
         "dates": [
           "2026-12-29"
-        ]
+        ],
+        "checked": "2026-12-27"
       },
       {
         "id": "islington-winter-26-hearts",
@@ -347,7 +358,8 @@
         "end": "15:30",
         "dates": [
           "2026-12-30"
-        ]
+        ],
+        "checked": "2026-12-27"
       },
       {
         "id": "islington-winter-26-robin",
@@ -417,7 +429,8 @@
         "end": "16:00",
         "dates": [
           "2026-12-31"
-        ]
+        ],
+        "checked": "2026-12-27"
       },
       {
         "id": "islington-winter-26-cocoa",
@@ -449,7 +462,8 @@
         "end": "15:30",
         "dates": [
           "2026-12-30"
-        ]
+        ],
+        "checked": "2026-12-27"
       },
       {
         "id": "islington-winter-26-angels",
@@ -487,7 +501,8 @@
         "end": "16:00",
         "dates": [
           "2026-12-29"
-        ]
+        ],
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -540,7 +555,7 @@
         "name": "Junior Chef cooking class",
         "category": "food",
         "description": "Children can practise cooking together after school during term time.",
-        "who": "Centre members aged eight or over.",
+        "who": "Children aged eight or over who are centre members. Membership requires residence in St Luke’s eligible local area.",
         "tags": [
           "children"
         ],
@@ -590,7 +605,8 @@
           "2027-03-22": {
             "link": "https://www.slpt.org.uk/product/junior-chef-cooking-class-22-03-2027/"
           }
-        }
+        },
+        "checked": "2026-12-27"
       },
       {
         "id": "islington-st-lukes-esol-jan-27",
@@ -618,7 +634,8 @@
           "2027-01-25": {
             "link": "https://www.slpt.org.uk/product/esol-25-01-2027/"
           }
-        }
+        },
+        "checked": "2026-12-27"
       },
       {
         "id": "islington-st-lukes-table-tennis-jan-27",
@@ -649,7 +666,9 @@
           "2027-01-25": {
             "link": "https://www.slpt.org.uk/product/kids-dance-25-01-2027/"
           }
-        }
+        },
+        "checked": "2026-12-27",
+        "join": "Reserve online, call 020 7549 8181 or email the centre before attending."
       },
       {
         "id": "islington-st-lukes-taichi-jan-27",
@@ -678,7 +697,8 @@
           "2027-01-26": {
             "link": "https://www.slpt.org.uk/product/tai-chi-26-01-2027/"
           }
-        }
+        },
+        "checked": "2026-12-27"
       },
       {
         "id": "islington-st-lukes-line-dancing-jan-27",
@@ -709,7 +729,8 @@
           "2027-01-26": {
             "link": "https://www.slpt.org.uk/product/line-dancing-26-01-2027/"
           }
-        }
+        },
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -725,7 +746,7 @@
         "description": "A low-impact studio session with cardio and resistance exercises.",
         "venue": "St Luke’s Community Centre, 90 Central Street, South Islington, London EC1V 8AJ",
         "contact": "020 7549 8181",
-        "who": "Adult centre members of all fitness levels.",
+        "who": "Centre members of all ages and exercise abilities. Membership is for people living in the eligible local area.",
         "tags": [
           "adults",
           "beginner"
@@ -746,7 +767,8 @@
           "2027-01-26": {
             "link": "https://www.slpt.org.uk/product/feel-good-fitness-26-01-2027/"
           }
-        }
+        },
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -960,7 +982,9 @@
         },
         "dates": [
           "2027-01-06"
-        ]
+        ],
+        "checked": "2026-12-27",
+        "join": "Drop in; no booking needed. The building on the corner of Arran Walk and Ashby Grove says The Bridge above the door."
       }
     ]
   },
@@ -998,7 +1022,8 @@
         },
         "dates": [
           "2027-01-09"
-        ]
+        ],
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -1031,7 +1056,8 @@
           "days": [
             5
           ]
-        }
+        },
+        "checked": "2026-12-27"
       },
       {
         "id": "islington-elfrida-tennis",
@@ -1044,7 +1070,8 @@
           "days": [
             3
           ]
-        }
+        },
+        "checked": "2026-12-27"
       },
       {
         "id": "islington-elfrida-gym",
@@ -1057,7 +1084,8 @@
           "days": [
             1
           ]
-        }
+        },
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -1090,7 +1118,8 @@
           "days": [
             2
           ]
-        }
+        },
+        "checked": "2026-12-27"
       },
       {
         "id": "islington-outcome-walk",
@@ -1110,7 +1139,8 @@
           "days": [
             2
           ]
-        }
+        },
+        "checked": "2026-12-27"
       },
       {
         "id": "islington-outcome-yoga",
@@ -1131,7 +1161,8 @@
           "days": [
             2
           ]
-        }
+        },
+        "checked": "2026-12-27"
       },
       {
         "id": "islington-outcome-lunch",
@@ -1153,7 +1184,8 @@
           "days": [
             2
           ]
-        }
+        },
+        "checked": "2026-12-27"
       },
       {
         "id": "islington-outcome-women",
@@ -1175,7 +1207,8 @@
           "days": [
             2
           ]
-        }
+        },
+        "checked": "2026-12-27"
       },
       {
         "id": "islington-outcome-men",
@@ -1197,7 +1230,8 @@
           "days": [
             2
           ]
-        }
+        },
+        "checked": "2026-12-27"
       },
       {
         "id": "islington-outcome-trans",
@@ -1218,7 +1252,8 @@
           "days": [
             2
           ]
-        }
+        },
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -1249,7 +1284,8 @@
           "days": [
             3
           ]
-        }
+        },
+        "checked": "2026-12-27"
       },
       {
         "id": "islington-freedom-meal",
@@ -1263,7 +1299,8 @@
           "days": [
             3
           ]
-        }
+        },
+        "checked": "2026-12-27"
       },
       {
         "id": "islington-freedom-art",
@@ -1276,7 +1313,8 @@
           "days": [
             3
           ]
-        }
+        },
+        "checked": "2026-12-27"
       },
       {
         "id": "islington-freedom-group",
@@ -1289,7 +1327,8 @@
           "days": [
             3
           ]
-        }
+        },
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -1309,7 +1348,7 @@
         "category": "skills",
         "description": "Bring your questions about using digital technology.",
         "venue": "Upper Hall, Claremont Project, 24–27 White Lion Street, London N1 9PD",
-        "join": "Book your free membership induction online or by phone. Members can ask at reception for a ticket. Check for available places.",
+        "join": "Book and attend your free membership induction online or by phone. Members can drop in; check with reception for places.",
         "tags": [
           "older",
           "quiet"
@@ -1323,7 +1362,10 @@
           ],
           "from": "2027-01-01",
           "until": "2027-03-31"
-        }
+        },
+        "checked": "2026-12-27",
+        "booking": "drop",
+        "who": "The programme lists digital drop-in for people aged 50+, but normal Claremont membership is for people aged 55+. If aged 50–54, check eligibility before going."
       },
       {
         "id": "islington-claremont-balance",
@@ -1331,7 +1373,7 @@
         "category": "move",
         "description": "Practise strength and balance exercises with other beginners.",
         "venue": "Anya’s Hall, Claremont Project, 24–27 White Lion Street, London N1 9PD",
-        "join": "Book your free membership induction online or by phone. Members can ask at reception for a ticket. Check for available places.",
+        "join": "Book and attend your free membership induction online or by phone. Members can drop in; check with reception for places.",
         "tags": [
           "older",
           "quiet",
@@ -1347,7 +1389,9 @@
           ],
           "from": "2027-01-01",
           "until": "2027-03-31"
-        }
+        },
+        "checked": "2026-12-27",
+        "booking": "drop"
       },
       {
         "id": "islington-claremont-tai-chi",
@@ -1355,7 +1399,7 @@
         "category": "move",
         "description": "Join a group tai chi session on Thursday mornings.",
         "venue": "Garden Hall, Claremont Project, 24–27 White Lion Street, London N1 9PD",
-        "join": "Book your free membership induction online or by phone. Members can ask at reception for a ticket. Check for available places.",
+        "join": "Book and attend your free membership induction online or by phone. Members can drop in; check with reception for places.",
         "tags": [
           "older",
           "quiet"
@@ -1369,7 +1413,9 @@
           ],
           "from": "2027-01-01",
           "until": "2027-03-31"
-        }
+        },
+        "checked": "2026-12-27",
+        "booking": "drop"
       },
       {
         "id": "islington-claremont-int-flamenco",
@@ -1377,7 +1423,7 @@
         "category": "move",
         "description": "Practise flamenco with other dancers at intermediate level.",
         "venue": "Anya’s Hall, Claremont Project, 24–27 White Lion Street, London N1 9PD",
-        "join": "Book your free membership induction online or by phone. Members can ask at reception for a ticket. Check for available places.",
+        "join": "Book and attend your free membership induction online or by phone. Members can drop in; check with reception for places.",
         "tags": [
           "older",
           "quiet"
@@ -1391,7 +1437,9 @@
           ],
           "from": "2027-01-01",
           "until": "2027-03-31"
-        }
+        },
+        "checked": "2026-12-27",
+        "booking": "drop"
       },
       {
         "id": "islington-claremont-fusion",
@@ -1399,7 +1447,7 @@
         "category": "art",
         "description": "Spend two hours exploring art with other members.",
         "venue": "Garden Hall, Claremont Project, 24–27 White Lion Street, London N1 9PD",
-        "join": "Book your free membership induction online or by phone. Members can ask at reception for a ticket. Check for available places.",
+        "join": "Book and attend your free membership induction online or by phone. Members can drop in; check with reception for places.",
         "tags": [
           "older",
           "quiet"
@@ -1413,7 +1461,9 @@
           ],
           "from": "2027-01-01",
           "until": "2027-03-31"
-        }
+        },
+        "checked": "2026-12-27",
+        "booking": "drop"
       },
       {
         "id": "islington-claremont-craft",
@@ -1421,7 +1471,7 @@
         "category": "art",
         "description": "Spend a Tuesday morning making crafts with others.",
         "venue": "Garden Hall, Claremont Project, 24–27 White Lion Street, London N1 9PD",
-        "join": "Book your free membership induction online or by phone. Members can ask at reception for a ticket. Check for available places.",
+        "join": "Book and attend your free membership induction online or by phone. Members can drop in; check with reception for places.",
         "tags": [
           "older",
           "quiet"
@@ -1435,7 +1485,9 @@
           ],
           "from": "2027-01-01",
           "until": "2027-03-31"
-        }
+        },
+        "checked": "2026-12-27",
+        "booking": "drop"
       },
       {
         "id": "islington-claremont-gospel",
@@ -1443,7 +1495,7 @@
         "category": "music",
         "description": "Sing gospel music together on Wednesday mornings.",
         "venue": "Garden Hall, Claremont Project, 24–27 White Lion Street, London N1 9PD",
-        "join": "Book your free membership induction online or by phone. Members can ask at reception for a ticket. Check for available places.",
+        "join": "Book and attend your free membership induction online or by phone. Members can drop in; check with reception for places.",
         "tags": [
           "older",
           "quiet"
@@ -1457,7 +1509,9 @@
           ],
           "from": "2027-01-01",
           "until": "2027-03-31"
-        }
+        },
+        "checked": "2026-12-27",
+        "booking": "drop"
       },
       {
         "id": "islington-claremont-ukulele-int",
@@ -1465,7 +1519,7 @@
         "category": "music",
         "description": "Play ukulele with other musicians at intermediate level.",
         "venue": "Upper Hall, Claremont Project, 24–27 White Lion Street, London N1 9PD",
-        "join": "Book your free membership induction online or by phone. Members can ask at reception for a ticket. Check for available places.",
+        "join": "Book and attend your free membership induction online or by phone. Members can drop in; check with reception for places.",
         "tags": [
           "older",
           "quiet"
@@ -1479,7 +1533,9 @@
           ],
           "from": "2027-01-01",
           "until": "2027-03-31"
-        }
+        },
+        "checked": "2026-12-27",
+        "booking": "drop"
       },
       {
         "id": "islington-claremont-coffee",
@@ -1487,7 +1543,7 @@
         "category": "social",
         "description": "Join a coffee morning run by members themselves.",
         "venue": "Members’ area, Claremont Project, 24–27 White Lion Street, London N1 9PD",
-        "join": "Book your free membership induction online or by phone. Members can ask at reception for a ticket. Check for available places.",
+        "join": "Book and attend your free membership induction online or by phone. Members can drop in; check with reception for places.",
         "tags": [
           "older",
           "quiet"
@@ -1501,7 +1557,9 @@
           ],
           "from": "2027-01-01",
           "until": "2027-03-31"
-        }
+        },
+        "checked": "2026-12-27",
+        "booking": "drop"
       },
       {
         "id": "islington-claremont-ballet-int",
@@ -1509,7 +1567,7 @@
         "category": "move",
         "description": "Practise ballet with others at intermediate level.",
         "venue": "Upper Hall, Claremont Project, 24–27 White Lion Street, London N1 9PD",
-        "join": "Book your free membership induction online or by phone. Members can ask at reception for a ticket. Check for available places.",
+        "join": "Book and attend your free membership induction online or by phone. Members can drop in; check with reception for places.",
         "tags": [
           "older",
           "quiet"
@@ -1524,7 +1582,9 @@
           ],
           "from": "2027-01-01",
           "until": "2027-03-31"
-        }
+        },
+        "checked": "2026-12-27",
+        "booking": "drop"
       },
       {
         "id": "islington-claremont-singers",
@@ -1532,7 +1592,7 @@
         "category": "music",
         "description": "Sing with the Claremont group on Tuesday mornings.",
         "venue": "Anya’s Hall, Claremont Project, 24–27 White Lion Street, London N1 9PD",
-        "join": "Book your free membership induction online or by phone. Members can ask at reception for a ticket. Check for available places.",
+        "join": "Book and attend your free membership induction online or by phone. Members can drop in; check with reception for places.",
         "tags": [
           "older",
           "quiet"
@@ -1546,7 +1606,9 @@
           ],
           "from": "2027-01-01",
           "until": "2027-03-31"
-        }
+        },
+        "checked": "2026-12-27",
+        "booking": "drop"
       },
       {
         "id": "islington-claremont-tap",
@@ -1554,7 +1616,7 @@
         "category": "move",
         "description": "Explore rhythm through tap dance with other members.",
         "venue": "Anya’s Hall, Claremont Project, 24–27 White Lion Street, London N1 9PD",
-        "join": "Book your free membership induction online or by phone. Members can ask at reception for a ticket. Check for available places.",
+        "join": "Book and attend your free membership induction online or by phone. Members can drop in; check with reception for places.",
         "tags": [
           "older",
           "quiet"
@@ -1568,7 +1630,9 @@
           ],
           "from": "2027-01-01",
           "until": "2027-03-31"
-        }
+        },
+        "checked": "2026-12-27",
+        "booking": "drop"
       },
       {
         "id": "islington-claremont-ukulele",
@@ -1576,7 +1640,7 @@
         "category": "music",
         "description": "Learn to play the ukulele with other beginners.",
         "venue": "Upper Hall, Claremont Project, 24–27 White Lion Street, London N1 9PD",
-        "join": "Book your free membership induction online or by phone. Members can ask at reception for a ticket. Check for available places.",
+        "join": "Book and attend your free membership induction online or by phone. Members can drop in; check with reception for places.",
         "tags": [
           "older",
           "quiet",
@@ -1591,7 +1655,9 @@
           ],
           "from": "2027-01-01",
           "until": "2027-03-31"
-        }
+        },
+        "checked": "2026-12-27",
+        "booking": "drop"
       },
       {
         "id": "islington-claremont-writing",
@@ -1599,7 +1665,7 @@
         "category": "art",
         "description": "Give yourself a morning to write with other members.",
         "venue": "Upper Hall, Claremont Project, 24–27 White Lion Street, London N1 9PD",
-        "join": "Book your free membership induction online or by phone. Members can ask at reception for a ticket. Check for available places.",
+        "join": "Book and attend your free membership induction online or by phone. Members can drop in; check with reception for places.",
         "tags": [
           "older",
           "quiet"
@@ -1613,7 +1679,9 @@
           ],
           "from": "2027-01-01",
           "until": "2027-03-31"
-        }
+        },
+        "checked": "2026-12-27",
+        "booking": "drop"
       },
       {
         "id": "islington-claremont-ballet",
@@ -1621,7 +1689,7 @@
         "category": "move",
         "description": "Join the afternoon ballet class at Claremont.",
         "venue": "Upper Hall, Claremont Project, 24–27 White Lion Street, London N1 9PD",
-        "join": "Book your free membership induction online or by phone. Members can ask at reception for a ticket. Check for available places.",
+        "join": "Book and attend your free membership induction online or by phone. Members can drop in; check with reception for places.",
         "tags": [
           "older",
           "quiet"
@@ -1636,7 +1704,9 @@
           ],
           "from": "2027-01-01",
           "until": "2027-03-31"
-        }
+        },
+        "checked": "2026-12-27",
+        "booking": "drop"
       },
       {
         "id": "islington-claremont-salsa",
@@ -1644,7 +1714,7 @@
         "category": "move",
         "description": "Take part in a lunchtime salsa class.",
         "venue": "Garden Hall, Claremont Project, 24–27 White Lion Street, London N1 9PD",
-        "join": "Book your free membership induction online or by phone. Members can ask at reception for a ticket. Check for available places.",
+        "join": "Book and attend your free membership induction online or by phone. Members can drop in; check with reception for places.",
         "tags": [
           "older",
           "quiet"
@@ -1658,7 +1728,9 @@
           ],
           "from": "2027-01-01",
           "until": "2027-03-31"
-        }
+        },
+        "checked": "2026-12-27",
+        "booking": "drop"
       },
       {
         "id": "islington-claremont-castanets",
@@ -1666,7 +1738,7 @@
         "category": "music",
         "description": "Practise castanets with other intermediate players.",
         "venue": "Anya’s Hall, Claremont Project, 24–27 White Lion Street, London N1 9PD",
-        "join": "Book your free membership induction online or by phone. Members can ask at reception for a ticket. Check for available places.",
+        "join": "Book and attend your free membership induction online or by phone. Members can drop in; check with reception for places.",
         "tags": [
           "older",
           "quiet"
@@ -1680,7 +1752,9 @@
           ],
           "from": "2027-01-01",
           "until": "2027-03-31"
-        }
+        },
+        "checked": "2026-12-27",
+        "booking": "drop"
       },
       {
         "id": "islington-claremont-open-studio",
@@ -1688,7 +1762,7 @@
         "category": "art",
         "description": "Use the group’s open studio time to make art.",
         "venue": "Garden Hall, Claremont Project, 24–27 White Lion Street, London N1 9PD",
-        "join": "Book your free membership induction online or by phone. Members can ask at reception for a ticket. Check for available places.",
+        "join": "Book and attend your free membership induction online or by phone. Members can drop in; check with reception for places.",
         "tags": [
           "older",
           "quiet"
@@ -1702,7 +1776,9 @@
           ],
           "from": "2027-01-01",
           "until": "2027-03-31"
-        }
+        },
+        "checked": "2026-12-27",
+        "booking": "drop"
       },
       {
         "id": "islington-claremont-line",
@@ -1710,7 +1786,7 @@
         "category": "move",
         "description": "Practise line dancing at intermediate level.",
         "venue": "Garden Hall, Claremont Project, 24–27 White Lion Street, London N1 9PD",
-        "join": "Book your free membership induction online or by phone. Members can ask at reception for a ticket. Check for available places.",
+        "join": "Book and attend your free membership induction online or by phone. Members can drop in; check with reception for places.",
         "tags": [
           "older",
           "quiet"
@@ -1724,7 +1800,9 @@
           ],
           "from": "2027-01-01",
           "until": "2027-03-31"
-        }
+        },
+        "checked": "2026-12-27",
+        "booking": "drop"
       },
       {
         "id": "islington-claremont-kung-fu",
@@ -1732,7 +1810,7 @@
         "category": "move",
         "description": "Have a go at non-contact kung fu in a beginners’ session.",
         "venue": "Anya’s Hall, Claremont Project, 24–27 White Lion Street, London N1 9PD",
-        "join": "Book your free membership induction online or by phone. Members can ask at reception for a ticket. Check for available places.",
+        "join": "Book and attend your free membership induction online or by phone. Members can drop in; check with reception for places.",
         "tags": [
           "older",
           "quiet",
@@ -1747,7 +1825,9 @@
           ],
           "from": "2027-01-01",
           "until": "2027-03-31"
-        }
+        },
+        "checked": "2026-12-27",
+        "booking": "drop"
       },
       {
         "id": "islington-claremont-flamenco",
@@ -1755,7 +1835,7 @@
         "category": "move",
         "description": "Learn the basics of flamenco dance with others.",
         "venue": "Anya’s Hall, Claremont Project, 24–27 White Lion Street, London N1 9PD",
-        "join": "Book your free membership induction online or by phone. Members can ask at reception for a ticket. Check for available places.",
+        "join": "Book and attend your free membership induction online or by phone. Members can drop in; check with reception for places.",
         "tags": [
           "older",
           "quiet",
@@ -1770,7 +1850,9 @@
           ],
           "from": "2027-01-01",
           "until": "2027-03-31"
-        }
+        },
+        "checked": "2026-12-27",
+        "booking": "drop"
       },
       {
         "id": "islington-claremont-contemporary",
@@ -1778,7 +1860,7 @@
         "category": "move",
         "description": "Take part in a group contemporary dance class.",
         "venue": "Upper Hall, Claremont Project, 24–27 White Lion Street, London N1 9PD",
-        "join": "Book your free membership induction online or by phone. Members can ask at reception for a ticket. Check for available places.",
+        "join": "Book and attend your free membership induction online or by phone. Members can drop in; check with reception for places.",
         "tags": [
           "older",
           "quiet"
@@ -1792,7 +1874,9 @@
           ],
           "from": "2027-01-01",
           "until": "2027-03-31"
-        }
+        },
+        "checked": "2026-12-27",
+        "booking": "drop"
       },
       {
         "id": "islington-claremont-ballroom",
@@ -1800,7 +1884,7 @@
         "category": "move",
         "description": "Try ballroom dance in a class for beginners.",
         "venue": "Garden Hall, Claremont Project, 24–27 White Lion Street, London N1 9PD",
-        "join": "Book your free membership induction online or by phone. Members can ask at reception for a ticket. Check for available places.",
+        "join": "Book and attend your free membership induction online or by phone. Members can drop in; check with reception for places.",
         "tags": [
           "older",
           "quiet",
@@ -1815,7 +1899,9 @@
           ],
           "from": "2027-01-01",
           "until": "2027-03-31"
-        }
+        },
+        "checked": "2026-12-27",
+        "booking": "drop"
       },
       {
         "id": "islington-claremont-life-drawing-27",
@@ -1823,7 +1909,7 @@
         "category": "art",
         "description": "Practise drawing the human figure in a group.",
         "venue": "Anya’s Hall, Claremont Project, 24–27 White Lion Street, London N1 9PD",
-        "join": "Book your free membership induction online or by phone. Members must sign up at the front desk in advance.",
+        "join": "Book and attend your free membership induction online or by phone. Check with reception for places and joining arrangements.",
         "tags": [
           "older",
           "quiet"
@@ -1836,7 +1922,7 @@
           "2027-02-01",
           "2027-03-01"
         ],
-        "booking": "book"
+        "checked": "2026-12-27"
       },
       {
         "id": "islington-claremont-bingo-27",
@@ -1844,7 +1930,7 @@
         "category": "games",
         "description": "Start the year with a Friday afternoon bingo session.",
         "venue": "Garden Hall, Claremont Project, 24–27 White Lion Street, London N1 9PD",
-        "join": "Book your free membership induction online or by phone. Members can ask at reception for a ticket. Check for available places.",
+        "join": "Book and attend your free membership induction online or by phone. Members sign up at the front desk before attending.",
         "tags": [
           "older",
           "quiet"
@@ -1854,7 +1940,9 @@
         "end": "15:30",
         "dates": [
           "2027-01-08"
-        ]
+        ],
+        "checked": "2026-12-27",
+        "booking": "book"
       },
       {
         "id": "islington-claremont-death-cafe-27",
@@ -1862,7 +1950,7 @@
         "category": "social",
         "description": "Join a conversation about death with other members.",
         "venue": "Barnsbury Room, second floor, Claremont Project, 24–27 White Lion Street, London N1 9PD",
-        "join": "Book your free membership induction online or by phone. Members must sign up at the front desk in advance.",
+        "join": "Book and attend your free membership induction online or by phone. Check with reception for places and joining arrangements.",
         "tags": [
           "older",
           "quiet"
@@ -1875,7 +1963,7 @@
           "2027-02-09",
           "2027-03-09"
         ],
-        "booking": "book"
+        "checked": "2026-12-27"
       },
       {
         "id": "islington-claremont-steelpan-27",
@@ -1883,7 +1971,7 @@
         "category": "music",
         "description": "Explore the sound of steel pans with the Metronomes.",
         "venue": "Garden Hall, Claremont Project, 24–27 White Lion Street, London N1 9PD",
-        "join": "Book your free membership induction online or by phone. Members must sign up at the front desk in advance.",
+        "join": "Book and attend your free membership induction online or by phone. Members sign up at the front desk before attending.",
         "tags": [
           "older",
           "quiet"
@@ -1894,7 +1982,8 @@
         "dates": [
           "2027-01-15"
         ],
-        "booking": "book"
+        "booking": "book",
+        "checked": "2026-12-27"
       },
       {
         "id": "islington-claremont-clothes-27",
@@ -1902,7 +1991,7 @@
         "category": "learn",
         "description": "Join Laura Browne for a workshop about clothes.",
         "venue": "Garden Hall, Claremont Project, 24–27 White Lion Street, London N1 9PD",
-        "join": "Book your free membership induction online or by phone. Members must sign up at the front desk in advance.",
+        "join": "Book and attend your free membership induction online or by phone. Members sign up at the front desk before attending.",
         "tags": [
           "older",
           "quiet"
@@ -1913,7 +2002,8 @@
         "dates": [
           "2027-01-22"
         ],
-        "booking": "book"
+        "booking": "book",
+        "checked": "2026-12-27"
       },
       {
         "id": "islington-claremont-art-appreciation-27",
@@ -1921,7 +2011,7 @@
         "category": "culture",
         "description": "Explore and discuss works of art with fellow members.",
         "venue": "Upper Hall, Claremont Project, 24–27 White Lion Street, London N1 9PD",
-        "join": "Book your free membership induction online or by phone. Members can ask at reception for a ticket. Check for available places.",
+        "join": "Book and attend your free membership induction online or by phone. Check with reception for places and joining arrangements.",
         "tags": [
           "older",
           "quiet"
@@ -1933,7 +2023,8 @@
           "2027-01-27",
           "2027-02-24",
           "2027-03-31"
-        ]
+        ],
+        "checked": "2026-12-27"
       },
       {
         "id": "islington-claremont-soup-27",
@@ -1941,7 +2032,7 @@
         "category": "food",
         "description": "Cook and chat with people from different generations.",
         "venue": "Garden Hall, Claremont Project, 24–27 White Lion Street, London N1 9PD",
-        "join": "Book your free membership induction online or by phone. Members must sign up at the front desk in advance.",
+        "join": "Book and attend your free membership induction online or by phone. Members sign up at the front desk before attending.",
         "tags": [
           "older",
           "quiet"
@@ -1952,7 +2043,8 @@
         "dates": [
           "2027-01-29"
         ],
-        "booking": "book"
+        "booking": "book",
+        "checked": "2026-12-27"
       },
       {
         "id": "islington-claremont-friend-27",
@@ -1960,7 +2052,7 @@
         "category": "social",
         "description": "Meet other members through a series of short conversations.",
         "venue": "Garden Hall, Claremont Project, 24–27 White Lion Street, London N1 9PD",
-        "join": "Book your free membership induction online or by phone. Members must sign up at the front desk in advance.",
+        "join": "Book and attend your free membership induction online or by phone. Members sign up at the front desk before attending.",
         "tags": [
           "older",
           "quiet"
@@ -1971,7 +2063,8 @@
         "dates": [
           "2027-02-05"
         ],
-        "booking": "book"
+        "booking": "book",
+        "checked": "2026-12-27"
       },
       {
         "id": "islington-claremont-chinese-new-year-27",
@@ -1979,7 +2072,7 @@
         "category": "culture",
         "description": "Celebrate Chinese New Year with other members at Claremont.",
         "venue": "Garden Hall, Claremont Project, 24–27 White Lion Street, London N1 9PD",
-        "join": "Book your free membership induction online or by phone. Members can ask at reception for a ticket. Check for available places.",
+        "join": "Book and attend your free membership induction online or by phone. Members sign up at the front desk before attending.",
         "tags": [
           "older",
           "quiet"
@@ -1989,7 +2082,9 @@
         "end": "15:30",
         "dates": [
           "2027-02-12"
-        ]
+        ],
+        "checked": "2026-12-27",
+        "booking": "book"
       },
       {
         "id": "islington-claremont-hula-hoop-27",
@@ -1997,7 +2092,7 @@
         "category": "move",
         "description": "Try hula hooping with Angie Mack.",
         "venue": "Garden Hall, Claremont Project, 24–27 White Lion Street, London N1 9PD",
-        "join": "Book your free membership induction online or by phone. Members must sign up at the front desk in advance.",
+        "join": "Book and attend your free membership induction online or by phone. Members sign up at the front desk before attending.",
         "tags": [
           "older",
           "quiet"
@@ -2008,7 +2103,8 @@
         "dates": [
           "2027-02-19"
         ],
-        "booking": "book"
+        "booking": "book",
+        "checked": "2026-12-27"
       },
       {
         "id": "islington-claremont-haiku-27",
@@ -2016,7 +2112,7 @@
         "category": "art",
         "description": "Explore short poems with a fellow member.",
         "venue": "Garden Hall, Claremont Project, 24–27 White Lion Street, London N1 9PD",
-        "join": "Book your free membership induction online or by phone. Members can ask at reception for a ticket. Check for available places.",
+        "join": "Book and attend your free membership induction online or by phone. Members sign up at the front desk before attending.",
         "tags": [
           "older",
           "quiet"
@@ -2026,7 +2122,9 @@
         "end": "16:00",
         "dates": [
           "2027-02-26"
-        ]
+        ],
+        "checked": "2026-12-27",
+        "booking": "book"
       },
       {
         "id": "islington-claremont-magic-27",
@@ -2034,7 +2132,7 @@
         "category": "culture",
         "description": "Enjoy an hour with The Magic Company.",
         "venue": "Garden Hall, Claremont Project, 24–27 White Lion Street, London N1 9PD",
-        "join": "Book your free membership induction online or by phone. Members can ask at reception for a ticket. Check for available places.",
+        "join": "Book and attend your free membership induction online or by phone. Members sign up at the front desk before attending.",
         "tags": [
           "older",
           "quiet"
@@ -2044,7 +2142,9 @@
         "end": "15:00",
         "dates": [
           "2027-03-05"
-        ]
+        ],
+        "checked": "2026-12-27",
+        "booking": "book"
       },
       {
         "id": "islington-claremont-swing-27",
@@ -2052,7 +2152,7 @@
         "category": "move",
         "description": "Try swing dance with Swing Patrol.",
         "venue": "Garden Hall, Claremont Project, 24–27 White Lion Street, London N1 9PD",
-        "join": "Book your free membership induction online or by phone. Members must sign up at the front desk in advance.",
+        "join": "Book and attend your free membership induction online or by phone. Members sign up at the front desk before attending.",
         "tags": [
           "older",
           "quiet"
@@ -2063,7 +2163,8 @@
         "dates": [
           "2027-03-12"
         ],
-        "booking": "book"
+        "booking": "book",
+        "checked": "2026-12-27"
       },
       {
         "id": "islington-claremont-karaoke-27",
@@ -2071,7 +2172,7 @@
         "category": "music",
         "description": "Get together for an afternoon of karaoke.",
         "venue": "Garden Hall, Claremont Project, 24–27 White Lion Street, London N1 9PD",
-        "join": "Book your free membership induction online or by phone. Members can ask at reception for a ticket. Check for available places.",
+        "join": "Book and attend your free membership induction online or by phone. Check with reception for places and joining arrangements.",
         "tags": [
           "older",
           "quiet"
@@ -2081,7 +2182,8 @@
         "end": "15:00",
         "dates": [
           "2027-03-19"
-        ]
+        ],
+        "checked": "2026-12-27"
       },
       {
         "id": "islington-claremont-bowls-27",
@@ -2089,7 +2191,7 @@
         "category": "move",
         "description": "Play bowls with other members at a Friday drop-in.",
         "venue": "Upper Hall, Claremont Project, 24–27 White Lion Street, London N1 9PD",
-        "join": "Book your free membership induction online or by phone. Members can ask at reception for a ticket. Check for available places.",
+        "join": "Book and attend your free membership induction online or by phone. Members can drop in; check with reception for places.",
         "tags": [
           "older",
           "quiet"
@@ -2103,7 +2205,9 @@
           "2027-02-12",
           "2027-02-26",
           "2027-03-12"
-        ]
+        ],
+        "checked": "2026-12-27",
+        "booking": "drop"
       },
       {
         "id": "islington-claremont-creative-music-27",
@@ -2111,7 +2215,7 @@
         "category": "music",
         "description": "Sing, play and create music with Tara Franks and students from the Guildhall School of Music.",
         "venue": "Anya’s Hall, Claremont Project, 24–27 White Lion Street, London N1 9PD",
-        "join": "Book your free membership induction online or by phone. Members can ask at reception for a ticket. Check for available places.",
+        "join": "Book and attend your free membership induction online or by phone. Members sign up at the front desk before attending.",
         "tags": [
           "older",
           "quiet"
@@ -2125,7 +2229,9 @@
           "2027-01-25",
           "2027-02-08",
           "2027-02-22"
-        ]
+        ],
+        "checked": "2026-12-27",
+        "booking": "book"
       },
       {
         "id": "islington-claremont-vocal-recital-27",
@@ -2133,7 +2239,7 @@
         "category": "music",
         "description": "Listen to a Tuesday afternoon vocal recital in the Garden Hall.",
         "venue": "Garden Hall, Claremont Project, 24–27 White Lion Street, London N1 9PD",
-        "join": "Book your free membership induction online or by phone. Members can ask at reception for a ticket. Check for available places.",
+        "join": "Book and attend your free membership induction online or by phone. Check with reception for places and joining arrangements.",
         "tags": [
           "older",
           "quiet"
@@ -2143,7 +2249,8 @@
         "end": "15:00",
         "dates": [
           "2027-01-05"
-        ]
+        ],
+        "checked": "2026-12-27"
       },
       {
         "id": "islington-claremont-harp-27",
@@ -2151,7 +2258,7 @@
         "category": "music",
         "description": "Listen to Elizabeth and Catherine Rajhans play the harp.",
         "venue": "Garden Hall, Claremont Project, 24–27 White Lion Street, London N1 9PD",
-        "join": "Book your free membership induction online or by phone. Members can ask at reception for a ticket. Check for available places.",
+        "join": "Book and attend your free membership induction online or by phone. Check with reception for places and joining arrangements.",
         "tags": [
           "older",
           "quiet"
@@ -2161,7 +2268,8 @@
         "end": "15:00",
         "dates": [
           "2027-01-12"
-        ]
+        ],
+        "checked": "2026-12-27"
       },
       {
         "id": "islington-claremont-iljin-27",
@@ -2169,7 +2277,7 @@
         "category": "music",
         "description": "Spend the afternoon listening to a vocal recital.",
         "venue": "Garden Hall, Claremont Project, 24–27 White Lion Street, London N1 9PD",
-        "join": "Book your free membership induction online or by phone. Members can ask at reception for a ticket. Check for available places.",
+        "join": "Book and attend your free membership induction online or by phone. Check with reception for places and joining arrangements.",
         "tags": [
           "older",
           "quiet"
@@ -2179,7 +2287,8 @@
         "end": "15:00",
         "dates": [
           "2027-01-19"
-        ]
+        ],
+        "checked": "2026-12-27"
       },
       {
         "id": "islington-claremont-anstead-27",
@@ -2187,7 +2296,7 @@
         "category": "music",
         "description": "Hear Liberty Anstead sing in the Tuesday concert series.",
         "venue": "Garden Hall, Claremont Project, 24–27 White Lion Street, London N1 9PD",
-        "join": "Book your free membership induction online or by phone. Members can ask at reception for a ticket. Check for available places.",
+        "join": "Book and attend your free membership induction online or by phone. Check with reception for places and joining arrangements.",
         "tags": [
           "older",
           "quiet"
@@ -2198,7 +2307,8 @@
         "dates": [
           "2027-01-26",
           "2027-03-16"
-        ]
+        ],
+        "checked": "2026-12-27"
       },
       {
         "id": "islington-claremont-guitar-27",
@@ -2206,7 +2316,7 @@
         "category": "music",
         "description": "Hear Harold Gordon Smith play guitar at Claremont.",
         "venue": "Garden Hall, Claremont Project, 24–27 White Lion Street, London N1 9PD",
-        "join": "Book your free membership induction online or by phone. Members can ask at reception for a ticket. Check for available places.",
+        "join": "Book and attend your free membership induction online or by phone. Check with reception for places and joining arrangements.",
         "tags": [
           "older",
           "quiet"
@@ -2216,7 +2326,8 @@
         "end": "15:00",
         "dates": [
           "2027-02-09"
-        ]
+        ],
+        "checked": "2026-12-27"
       },
       {
         "id": "islington-claremont-violin-27",
@@ -2224,7 +2335,7 @@
         "category": "music",
         "description": "Listen to Romana Szczepaniak play violin.",
         "venue": "Garden Hall, Claremont Project, 24–27 White Lion Street, London N1 9PD",
-        "join": "Book your free membership induction online or by phone. Members can ask at reception for a ticket. Check for available places.",
+        "join": "Book and attend your free membership induction online or by phone. Check with reception for places and joining arrangements.",
         "tags": [
           "older",
           "quiet"
@@ -2235,7 +2346,8 @@
         "dates": [
           "2027-02-16",
           "2027-03-30"
-        ]
+        ],
+        "checked": "2026-12-27"
       },
       {
         "id": "islington-claremont-trio-27",
@@ -2243,7 +2355,7 @@
         "category": "music",
         "description": "Listen to a piano trio in Claremont’s Tuesday concert series.",
         "venue": "Garden Hall, Claremont Project, 24–27 White Lion Street, London N1 9PD",
-        "join": "Book your free membership induction online or by phone. Members can ask at reception for a ticket. Check for available places.",
+        "join": "Book and attend your free membership induction online or by phone. Check with reception for places and joining arrangements.",
         "tags": [
           "older",
           "quiet"
@@ -2253,7 +2365,8 @@
         "end": "15:00",
         "dates": [
           "2027-03-02"
-        ]
+        ],
+        "checked": "2026-12-27"
       },
       {
         "id": "islington-claremont-piano-27",
@@ -2261,7 +2374,7 @@
         "category": "music",
         "description": "Hear Maria Saakyan play piano in the Garden Hall.",
         "venue": "Garden Hall, Claremont Project, 24–27 White Lion Street, London N1 9PD",
-        "join": "Book your free membership induction online or by phone. Members can ask at reception for a ticket. Check for available places.",
+        "join": "Book and attend your free membership induction online or by phone. Check with reception for places and joining arrangements.",
         "tags": [
           "older",
           "quiet"
@@ -2271,7 +2384,34 @@
         "end": "15:00",
         "dates": [
           "2027-03-09"
-        ]
+        ],
+        "checked": "2026-12-27"
+      },
+      {
+        "id": "islington-claremont-balance-tuesday",
+        "name": "Beginners’ strength and balance on Tuesdays",
+        "category": "move",
+        "description": "A new Tuesday afternoon exercise class for beginners.",
+        "venue": "Anya’s Hall, Claremont Project, 24–27 White Lion Street, London N1 9PD",
+        "join": "Book and attend your free membership induction online or by phone. Members can drop in; check with reception for places.",
+        "tags": [
+          "older",
+          "quiet",
+          "beginner"
+        ],
+        "price": 4,
+        "notes": "A physical activity readiness form (PAR-Q) is required.",
+        "start": "13:15",
+        "end": "14:15",
+        "rule": {
+          "days": [
+            2
+          ],
+          "from": "2027-01-01",
+          "until": "2027-03-31"
+        },
+        "checked": "2026-12-27",
+        "booking": "drop"
       }
     ]
   },
@@ -2308,7 +2448,8 @@
           "2026-12-22",
           "2027-01-05"
         ],
-        "link": "https://foodcycle.org.uk/community-meals-during-the-festive-period/"
+        "link": "https://foodcycle.org.uk/community-meals-during-the-festive-period/",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -2546,7 +2687,8 @@
         "cost": "Craft materials are provided free of charge.",
         "join": "Drop in. There is no need to register on Meetup.",
         "contact": "crafternoon@londonfriend.org.uk",
-        "access": "Ring the bell at the wheelchair-accessible entrance on Caledonian Road. Groups meet on the ground floor. There is a wheelchair-accessible toilet and no hearing loop."
+        "access": "Ring the bell at the wheelchair-accessible entrance on Caledonian Road. Groups meet on the ground floor. There is a wheelchair-accessible toilet and no hearing loop.",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -2574,14 +2716,15 @@
           "lgbtq",
           "wheelchair"
         ],
-        "join": "Come along without booking. The last time you can join is 7.15pm.",
+        "join": "No advance booking required. Arrive at 7pm; last admission is 7:15pm.",
         "contact": "pinkink@londonfriend.org.uk",
         "changes": {
           "2027-01-28": {
             "link": "https://www.meetup.com/pink-ink-lgbtq-creative-writing-support-group/events/dhnjwtykccblc/"
           }
         },
-        "access": "Ring the bell at the wheelchair-accessible entrance on Caledonian Road. Groups meet on the ground floor. There is a wheelchair-accessible toilet and no hearing loop."
+        "access": "Ring the bell at the wheelchair-accessible entrance on Caledonian Road. Groups meet on the ground floor. There is a wheelchair-accessible toilet and no hearing loop.",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -2626,7 +2769,8 @@
             "link": "https://www.meetup.com/openstage/events/316188111/"
           }
         },
-        "access": "Ring the bell at the wheelchair-accessible entrance on Caledonian Road. Groups meet on the ground floor. There is a wheelchair-accessible toilet and no hearing loop."
+        "access": "Ring the bell at the wheelchair-accessible entrance on Caledonian Road. Groups meet on the ground floor. There is a wheelchair-accessible toilet and no hearing loop.",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -2669,7 +2813,8 @@
             "link": "https://www.meetup.com/lgbtq-over50s/events/316623085/"
           }
         },
-        "access": "Ring the bell at the wheelchair-accessible entrance on Caledonian Road. Groups meet on the ground floor. There is a wheelchair-accessible toilet and no hearing loop."
+        "access": "Ring the bell at the wheelchair-accessible entrance on Caledonian Road. Groups meet on the ground floor. There is a wheelchair-accessible toilet and no hearing loop.",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -2689,7 +2834,8 @@
         "dates": [
           "2026-12-19",
           "2027-01-16",
-          "2027-01-18"
+          "2027-01-18",
+          "2027-02-06"
         ],
         "resourceId": "wider-london-friend-atypical",
         "booking": "book",
@@ -2712,7 +2858,8 @@
             "notes": "The topic is coming out."
           }
         },
-        "access": "Ring the bell at the wheelchair-accessible entrance on Caledonian Road. Groups meet on the ground floor. There is a wheelchair-accessible toilet and no hearing loop."
+        "access": "Ring the bell at the wheelchair-accessible entrance on Caledonian Road. Groups meet on the ground floor. There is a wheelchair-accessible toilet and no hearing loop.",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -2741,7 +2888,8 @@
         "who": "For neurodivergent LGBTQ+ people. Self-diagnosis and formal diagnosis are both welcome.",
         "join": "Sign up through the Meetup group or email atypical@londonfriend.org.uk. Check your place before attending. Last admission is 15 minutes after the start.",
         "mode": "online",
-        "contact": "atypical@londonfriend.org.uk"
+        "contact": "atypical@londonfriend.org.uk",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -2778,7 +2926,8 @@
           "2027-02-22": {
             "link": "https://www.meetup.com/bloomsbury-speakers/events/dchbztykcdbdc/"
           }
-        }
+        },
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -2812,7 +2961,8 @@
           "2027-01-28": {
             "link": "https://www.meetup.com/shutupandwritelondon/events/mmlxztykccblc/"
           }
-        }
+        },
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -2884,7 +3034,8 @@
           "2026-12-22": {
             "join": "Check the December session on Meetup. The venue is near Holloway Road station."
           }
-        }
+        },
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -2908,7 +3059,8 @@
           "beginner"
         ],
         "booking": "book",
-        "join": "RSVP on Meetup. The pub is about five minutes’ walk from Archway station."
+        "join": "RSVP on Meetup. The pub is about five minutes’ walk from Archway station.",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -2931,7 +3083,8 @@
         "price": 4,
         "cost": "You can pay in cash on the day.",
         "booking": "book",
-        "join": "RSVP on Meetup. Meet outside the station at 4.15pm for a 4.30pm start. Wear suitable shoes and warm clothing."
+        "join": "RSVP on Meetup. Meet outside the station at 4.15pm for a 4.30pm start. Wear suitable shoes and warm clothing.",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -2954,7 +3107,8 @@
         "price": 5,
         "cost": "Cash on the day is accepted.",
         "join": "Check the exact meeting spot on Meetup. Meet at 9.45am to set off at 10am.",
-        "expect": "Bring water, snacks, a waterproof and suitable shoes. The walk finishes in a different place."
+        "expect": "Bring water, snacks, a waterproof and suitable shoes. The walk finishes in a different place.",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -2976,7 +3130,8 @@
         ],
         "price": 0,
         "join": "Check Meetup for joining details. Wear suitable shoes for a moderate pace.",
-        "expect": "The group visits a pub after the walk."
+        "expect": "The group visits a pub after the walk.",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -3074,7 +3229,8 @@
         ],
         "access": "Ring the bell at the wheelchair-accessible entrance on Caledonian Road. Groups meet on the ground floor. There is a wheelchair-accessible toilet and no hearing loop.",
         "who": "LGBTQ+ people of all ages.",
-        "join": "No registration needed. Check the London Friend calendar before travelling."
+        "join": "No registration needed. Check the London Friend calendar before travelling.",
+        "checked": "2026-12-27"
       },
       {
         "id": "islington-london-friend-changes",
@@ -3106,7 +3262,8 @@
         "who": "For lesbian, bisexual, pansexual, queer and questioning women.",
         "join": "No sign-up needed. You can email the volunteers before your first visit.",
         "contact": "changes@londonfriend.org.uk",
-        "link": "https://www.meetup.com/changes-coming-out-group-for-lesbian-and-bisexual-women/"
+        "link": "https://www.meetup.com/changes-coming-out-group-for-lesbian-and-bisexual-women/",
+        "checked": "2026-12-27"
       },
       {
         "id": "islington-london-friend-mattrix",
@@ -3136,7 +3293,8 @@
         "access": "Ring the bell at the wheelchair-accessible entrance on Caledonian Road. Groups meet on the ground floor. There is a wheelchair-accessible toilet and no hearing loop.",
         "who": "For gay and bisexual men of all backgrounds.",
         "join": "Check the programme and venue before going. Arrive at 7pm as people arriving 30 minutes late may miss out.",
-        "contact": "mattrix@londonfriend.org.uk"
+        "contact": "mattrix@londonfriend.org.uk",
+        "checked": "2026-12-27"
       },
       {
         "id": "islington-london-friend-turning-point",
@@ -3166,7 +3324,8 @@
         "who": "For gay and bisexual men of all ages and backgrounds.",
         "join": "Arrive at 7pm. People arriving 30 minutes late may be unable to join.",
         "notes": "The timetable and calendar differ on the finish time. Check with the group whether it ends at 9pm or 9.30pm.",
-        "contact": "turningpoint@londonfriend.org.uk"
+        "contact": "turningpoint@londonfriend.org.uk",
+        "status": "check"
       },
       {
         "id": "islington-london-friend-clay",
@@ -3191,7 +3350,8 @@
         ],
         "access": "Ring the bell at the wheelchair-accessible entrance on Caledonian Road. Groups meet on the ground floor. There is a wheelchair-accessible toilet and no hearing loop.",
         "join": "Email the organiser to check this month’s date and sign up. Places are limited.",
-        "contact": "azbel@londonfriend.org.uk"
+        "contact": "azbel@londonfriend.org.uk",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -3230,7 +3390,8 @@
         "join": "Doors open at 7pm. Register on paper at your first meeting and sign in on later visits.",
         "expect": "An alcohol-free space. No photography or recording.",
         "cost": "The group welcomes donations.",
-        "contact": "tontuesday@londonfriend.org.uk"
+        "contact": "tontuesday@londonfriend.org.uk",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -3288,7 +3449,8 @@
         "booking": "drop",
         "price": 0,
         "who": "LGBTQ+ people of any age needing housing advice.",
-        "join": "Drop in for advice. Stonewall Housing cannot provide emergency accommodation."
+        "join": "Drop in for advice. Stonewall Housing cannot provide emergency accommodation.",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -3317,7 +3479,8 @@
         "join": "Use London Friend’s self-referral form in advance. A short assessment with a counsellor is needed before joining. Wait for confirmation of a place and joining details.",
         "cost": "London Friend invites a weekly contribution based on your income. Discuss it at the assessment.",
         "contact": "counselling@londonfriend.org.uk",
-        "resourceId": "wider-london-friend-counselling-groups"
+        "resourceId": "wider-london-friend-counselling-groups",
+        "checked": "2026-12-27"
       },
       {
         "id": "islington-london-friend-counselling-people-of-colour",
@@ -3340,7 +3503,8 @@
         "join": "Use London Friend’s self-referral form in advance. A short assessment with a counsellor is needed before joining. Wait for confirmation of a place and joining details.",
         "cost": "London Friend invites a weekly contribution based on your income. Discuss it at the assessment.",
         "contact": "counselling@londonfriend.org.uk",
-        "resourceId": "wider-london-friend-counselling-groups"
+        "resourceId": "wider-london-friend-counselling-groups",
+        "checked": "2026-12-27"
       },
       {
         "id": "islington-london-friend-counselling-over-50s",
@@ -3362,7 +3526,8 @@
         "join": "Use London Friend’s self-referral form in advance. A short assessment with a counsellor is needed before joining. Wait for confirmation of a place and joining details.",
         "cost": "London Friend invites a weekly contribution based on your income. Discuss it at the assessment.",
         "contact": "counselling@londonfriend.org.uk",
-        "resourceId": "wider-london-friend-counselling-groups"
+        "resourceId": "wider-london-friend-counselling-groups",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -3471,7 +3636,8 @@
         ],
         "notes": "CMA confirms Christmas and New Year meetings. London Friend lists a noon finish and CMA says 12.15pm. Check with the group.",
         "access": "Ring the bell for level access to the ground floor. The venue has an accessible toilet. Assistance animals only.",
-        "link": "https://londonfriend.org.uk/calendar/"
+        "link": "https://londonfriend.org.uk/calendar/",
+        "checked": "2026-12-27"
       }
     ]
   }

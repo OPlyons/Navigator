@@ -51,7 +51,8 @@
         "who": "Everyone is welcome, including first-time visitors.",
         "price": 4,
         "expect": "Choose a meat or vegetarian meal followed by dessert.",
-        "notes": "No lunches in August or on bank holidays."
+        "notes": "No lunches in August or on bank holidays.",
+        "checked": "2026-12-27"
       },
       {
         "contact": "hollylodge.manager@gmail.com",
@@ -61,11 +62,27 @@
         "rule": {
           "days": [
             4
+          ],
+          "skip": [
+            "2027-01-07"
           ]
         },
         "start": "14:00",
         "end": "16:00",
-        "description": "Chat over tea or coffee and find out how to get involved locally."
+        "description": "Chat over tea or coffee and find out how to get involved locally.",
+        "checked": "2026-12-27",
+        "changes": {
+          "2027-01-28": {
+            "end": "18:00"
+          }
+        },
+        "dates": [
+          "2027-01-28"
+        ],
+        "notes": "The last Thursday of the month is a special café from 2pm to 6pm. Centre closed for Christmas until 11 January.",
+        "cancelled": [
+          "2027-01-07"
+        ]
       },
       {
         "contact": "hollylodge.manager@gmail.com",
@@ -77,7 +94,8 @@
             2
           ],
           "skip": [
-            "2026-12-22"
+            "2026-12-22",
+            "2027-01-05"
           ]
         },
         "start": "15:00",
@@ -88,7 +106,12 @@
           "family",
           "children"
         ],
-        "who": "Parents with their children."
+        "who": "Parents with their children.",
+        "status": "check",
+        "notes": "Check with the centre whether this group is still running in 2027. The centre is closed until 11 January.",
+        "cancelled": [
+          "2027-01-05"
+        ]
       },
       {
         "contact": "hollylodge.manager@gmail.com",
@@ -103,10 +126,12 @@
         },
         "start": "19:30",
         "description": "Meet on the first Wednesday evening of the month and choose reading themes together.",
-        "booking": "drop"
+        "booking": "drop",
+        "status": "check",
+        "notes": "The centre lists 6 January but says it is closed until 11 January. Confirm before travelling. Later dates listed are 3 February, 3 March, 7 April and 5 May."
       },
       {
-        "contact": "07827 275821",
+        "contact": "info@taichijay.com",
         "id": "camden-lodge-taichi",
         "name": "Tai chi at Holly Lodge",
         "category": "move",
@@ -121,7 +146,10 @@
         },
         "start": "19:00",
         "end": "20:00",
-        "description": "Meet for an hour of tai chi on Monday evenings in Highgate."
+        "description": "Meet for an hour of tai chi on Monday evenings in Highgate.",
+        "checked": "2026-12-27",
+        "join": "Email the class organiser to book.",
+        "booking": "book"
       }
     ]
   },
@@ -153,7 +181,8 @@
         },
         "start": "09:30",
         "end": "16:30",
-        "description": "Find a warm place to sit, read or meet other local people."
+        "description": "Find a warm place to sit, read or meet other local people.",
+        "checked": "2026-12-27"
       },
       {
         "id": "camden-abbey-warm-fri",
@@ -166,7 +195,8 @@
         },
         "start": "09:30",
         "end": "16:00",
-        "description": "Find a warm place to sit, read or meet other local people."
+        "description": "Find a warm place to sit, read or meet other local people.",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -1196,7 +1226,9 @@
         },
         "start": "11:00",
         "end": "12:00",
-        "description": "Share how anxiety affects you and hear what has helped other people."
+        "description": "Share how anxiety affects you and hear what has helped other people.",
+        "checked": "2026-12-27",
+        "join": "Complete the referral form and wait for an email before attending. Then drop in without weekly booking; arrive 10 minutes early as groups have a maximum of 10 participants."
       },
       {
         "tags": [
@@ -1214,7 +1246,9 @@
         },
         "start": "12:00",
         "end": "13:00",
-        "description": "Talk with others who hear, see or sense things that other people don’t. Different ways of understanding those experiences are welcome."
+        "description": "Talk with others who hear, see or sense things that other people don’t. Different ways of understanding those experiences are welcome.",
+        "checked": "2026-12-27",
+        "join": "Complete the referral form and wait for an email before attending. Then drop in without weekly booking; arrive 10 minutes early as groups have a maximum of 10 participants."
       },
       {
         "tags": [
@@ -1223,9 +1257,9 @@
           "mental-health",
           "women"
         ],
-        "who": "Adult women from any borough. No diagnosis needed.",
+        "who": "Adults from any borough, with or without a diagnosis.",
         "id": "camden-mind-in-camden-women-voices",
-        "name": "Women’s hearing voices group",
+        "name": "Friday hearing voices peer support",
         "rule": {
           "days": [
             5
@@ -1233,7 +1267,9 @@
         },
         "start": "14:30",
         "end": "15:30",
-        "description": "Meet other women who hear voices, see visions or have other sensory experiences."
+        "description": "A peer group for people who hear, see or sense things that others do not.",
+        "checked": "2026-12-27",
+        "join": "Complete the referral form and wait for an email before attending. Then drop in without weekly booking; arrive 10 minutes early as groups have a maximum of 10 participants."
       }
     ]
   },
@@ -1264,7 +1300,8 @@
         "start": "17:00",
         "end": "18:00",
         "description": "Meet other young people on Zoom to talk about experiences like hearing voices or seeing visions.",
-        "who": "Young people aged 11 to 15 with these or similar experiences, wherever they live."
+        "who": "Young people aged 11 to 15 with these or similar experiences, wherever they live.",
+        "checked": "2026-12-27"
       },
       {
         "join": "Email Voice Collective to join.",
@@ -1284,7 +1321,8 @@
         "start": "17:00",
         "end": "18:30",
         "description": "Share experiences with other parents in a monthly Zoom group.",
-        "who": "Parents of people aged 25 or younger who hear voices or have other sensory experiences."
+        "who": "Parents of people aged 25 or younger who hear voices or have other sensory experiences.",
+        "checked": "2026-12-27"
       },
       {
         "join": "Email Voice Collective to join.",
@@ -1304,7 +1342,8 @@
         "start": "18:00",
         "end": "19:30",
         "description": "Talk to other parents of adults who hear voices in a monthly Zoom group.",
-        "who": "Parents of people aged 19 and over who hear voices or have other sensory experiences."
+        "who": "Parents of people aged 19 and over who hear voices or have other sensory experiences.",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -1471,7 +1510,8 @@
         ],
         "dates": [
           "2027-01-09"
-        ]
+        ],
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -1592,14 +1632,15 @@
         "expect": "The community kitchen opens at 4.30pm. FoodCycle lists the meal at 5pm. There are activities for children in the cafeteria.",
         "venue": "St Pancras Community Centre, 67 Plender Street, London NW1 0LB",
         "notes": "No meal on 22 Dec or 29 Dec or 5 Jan.",
-        "access": "Accessible toilet available. Ask the centre about the entrance before travelling. No designated disabled parking.",
+        "access": "Accessible toilet. No designated disabled parking. Standard entrance is down steps to the basement. For accessible entry, use the ramp to the church office and the lift inside.",
         "tags": [
           "family"
         ],
         "dates": [
           "2027-01-12"
         ],
-        "link": "https://www.spca.org.uk/community-kitchen-warm-space"
+        "link": "https://www.spca.org.uk/community-kitchen-warm-space",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -1964,7 +2005,8 @@
         "who": "Men of all ages. No membership needed.",
         "join": "Check the organiser’s walk page for the meeting point and any updates before setting off.",
         "expect": "The walk usually lasts around two hours. Wear comfortable shoes and dress for the weather.",
-        "link": "https://www.andrewwinnicki.com/men-square/men-walk-talk-london/"
+        "link": "https://www.andrewwinnicki.com/men-square/men-walk-talk-london/",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -1986,7 +2028,8 @@
         ],
         "price": 0,
         "join": "Check the Meetup page before you set off. Meet at 1.15pm for a 1.30pm start.",
-        "access": "There is no toilet stop on this walk. Wear walking shoes, boots or trainers."
+        "access": "There is no toilet stop on this walk. Wear walking shoes, boots or trainers.",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -2010,7 +2053,8 @@
         "cost": "You can pay in cash on the day.",
         "booking": "book",
         "join": "RSVP on Meetup. Meet at 1.15pm for a 1.30pm start.",
-        "expect": "The route climbs Primrose Hill. Bring walking shoes, water and clothing for wet weather."
+        "expect": "The route climbs Primrose Hill. Bring walking shoes, water and clothing for wet weather.",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -2033,7 +2077,8 @@
         "price": 5,
         "cost": "Cash on the day is accepted. Bring lunch or buy it at the café.",
         "join": "Check the Meetup page. Meet at noon to set off at 12.15pm.",
-        "expect": "The group walks at 2½ miles per hour. Bring suitable shoes, a waterproof and water. The organiser asks walkers to have appropriate insurance."
+        "expect": "The group walks at 2½ miles per hour. Bring suitable shoes, a waterproof and water. The organiser asks walkers to have appropriate insurance.",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -2057,7 +2102,8 @@
         "join": "Check the Meetup page before you travel. Take the exit towards Eton Avenue and Hampstead Theatre.",
         "who": "For people who can walk four miles without a break. The group asks people to leave large dogs and small children at home.",
         "access": "Some paths may be muddy or uneven. There may be no toilet break.",
-        "notes": "The group’s general fitness guidance mentions walks of 8 and 12 miles. Ask the host whether this route is suitable for you."
+        "notes": "The organiser describes a five-mile route; their general fitness guidance also mentions longer walks. Check whether the group’s pace suits you.",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -2083,7 +2129,8 @@
           "alone",
           "together"
         ],
-        "join": "Check the event on Meetup. Arrive near the start for an introduction or ask the bar staff to help you find the host."
+        "join": "Check the event on Meetup. Arrive near the start for an introduction or ask the bar staff to help you find the host.",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -2109,7 +2156,8 @@
         "price": 0,
         "booking": "book",
         "join": "RSVP on Meetup as places are limited. Doors open at 6.50pm for a 7pm start.",
-        "who": "No background in philosophy needed."
+        "who": "No background in philosophy needed.",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -2130,10 +2178,11 @@
           "2027-01-07"
         ],
         "price": 0,
-        "cost": "Free to take part. A £2 contribution is optional. Optional tuition costs £10.",
+        "cost": "Group attendance free; organiser suggests optional £2 contribution. Separate tuition costs £10.",
         "booking": "book",
-        "join": "Book a free entry ticket on the British Museum website. See Meetup for the group’s instructions.",
-        "access": "Stools are available to borrow."
+        "join": "Book free museum admission in advance and meet opposite the Great Court information desk.",
+        "access": "Stools are available to borrow.",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -2154,12 +2203,13 @@
           "2027-01-23"
         ],
         "price": 0,
-        "cost": "Free session. Please buy something from the café if you can.",
+        "cost": "No group fee. Buy something from the café.",
         "tags": [
           "beginner"
         ],
         "join": "Check Meetup for places. You can also join at the 4pm break.",
-        "access": "The café can be noisy. The organiser suggests bringing headphones."
+        "access": "The café can be noisy. The organiser suggests bringing headphones.",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -2191,7 +2241,8 @@
           "2027-01-19": {
             "link": "https://www.meetup.com/london-sci-fi-fantasy-authors/events/317854269/"
           }
-        }
+        },
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -2213,7 +2264,8 @@
         ],
         "who": "You need to be able to have a conversation in French. Newcomers are welcome.",
         "cost": "There is no group fee, but everyone must buy a drink.",
-        "join": "Check Meetup before travelling. Look at the far side of the café or upstairs, or ask the staff."
+        "join": "Check Meetup before travelling. Look at the far side of the café or upstairs, or ask the staff.",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -2414,7 +2466,8 @@
           "together",
           "beginner"
         ],
-        "join": "Look for a small sign on the table upstairs. If you feel nervous, the host welcomes messages on Meetup before the event."
+        "join": "Look for a small sign on the table upstairs. If you feel nervous, the host welcomes messages on Meetup before the event.",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -2438,7 +2491,8 @@
           "together",
           "beginner"
         ],
-        "join": "Check the Meetup page before travelling. Friends are welcome."
+        "join": "Check the Meetup page before travelling. Friends are welcome.",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -2480,7 +2534,8 @@
           "2026-12-30"
         ],
         "price": 0,
-        "join": "Check the station exit on Meetup before you leave. Wear suitable shoes for a moderate pace."
+        "join": "Check the station exit on Meetup before you leave. Wear suitable shoes for a moderate pace.",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -2545,7 +2600,8 @@
         "cost": "Pay by cash or card on the day.",
         "booking": "drop",
         "join": "Meet opposite the front of the Overground station. Check Meetup before travelling.",
-        "expect": "Allow for hills, uneven cobbles and walking after dark."
+        "expect": "Allow for hills, uneven cobbles and walking after dark.",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -2614,7 +2670,8 @@
         "price": 0,
         "cost": "Optional £5 donation.",
         "booking": "drop",
-        "join": "Drop in during opening hours. There is no led session."
+        "join": "Drop in during opening hours. There is no led session.",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -2672,7 +2729,8 @@
           "no-referral"
         ],
         "join": "The meeting is temporarily at the church. Use the side gate, garden path and side entrance. Check the group page first.",
-        "access": "Ask about steps at the temporary venue before travelling."
+        "access": "The meeting room is on the second floor and accessible only by stairs.",
+        "checked": "2026-12-27"
       }
     ]
   },

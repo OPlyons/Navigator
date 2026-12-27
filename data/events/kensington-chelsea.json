@@ -27,7 +27,8 @@
         },
         "tags": [
           "beginner"
-        ]
+        ],
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -124,7 +125,8 @@
         "end": "15:00",
         "description": "Listen to a story and enjoy a family craft activity on Saturday afternoon.",
         "venue": "North Kensington Library, 108 Ladbroke Grove, London W11 1PZ",
-        "booking": "drop"
+        "booking": "drop",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -151,7 +153,8 @@
         "end": "19:30",
         "description": "Meet other readers once a month in the library.",
         "venue": "North Kensington Library, 108 Ladbroke Grove, London W11 1PZ",
-        "join": "Ask the library which book to read before the meeting."
+        "join": "Ask the library which book to read before the meeting.",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -180,7 +183,8 @@
         "description": "Share your thoughts on a book with a group that welcomes new readers.",
         "venue": "Kensington Central Library, 12 Phillimore Walk, London W8 7RX",
         "booking": "drop",
-        "expect": "Go to the Events Room in the lending library. Ask staff for the current title."
+        "expect": "Go to the Events Room in the lending library. Ask staff for the current title.",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -208,9 +212,10 @@
         "description": "Discuss a classic or a recent prize winner with other readers.",
         "venue": "Brompton Library, 210 Old Brompton Road, London SW5 0BS",
         "booking": "book",
-        "join": "Book a place on Eventbrite.",
+        "join": "Book a free place using the Eventbrite link. Copies of the current book can be picked up at the library.",
         "link": "https://www.eventbrite.co.uk/e/brompton-library-reading-group-tickets-503340965377",
-        "expect": "You can pick up a copy of the book from the library."
+        "expect": "You can pick up a copy of the book from the library.",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -239,7 +244,8 @@
         "venue": "Chelsea Library, King’s Road, London SW3 5EZ",
         "booking": "book",
         "join": "Book a place on Eventbrite.",
-        "link": "https://www.eventbrite.co.uk/e/chelsea-library-book-group-tickets-122966404827"
+        "link": "https://www.eventbrite.co.uk/e/chelsea-library-book-group-tickets-122966404827",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -268,7 +274,8 @@
         "venue": "Brompton Library, 210 Old Brompton Road, London SW5 0BS",
         "booking": "book",
         "join": "Book a place on Eventbrite.",
-        "link": "https://www.eventbrite.co.uk/e/coffee-cake-classics-tickets-713662743477"
+        "link": "https://www.eventbrite.co.uk/e/coffee-cake-classics-tickets-713662743477",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -295,7 +302,8 @@
         "end": "12:00",
         "description": "Take a break for a coffee and a chat over cake at the library.",
         "venue": "North Kensington Library, 108 Ladbroke Grove, London W11 1PZ",
-        "booking": "drop"
+        "booking": "drop",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -327,7 +335,9 @@
         "booking": "book",
         "join": "Book a place on Eventbrite.",
         "link": "https://www.eventbrite.co.uk/e/creative-collage-for-relaxation-tickets-1998635616932",
-        "expect": "There are refreshments and time for a chat."
+        "expect": "There are refreshments and time for a chat.",
+        "checked": "2026-12-27",
+        "notes": "Use the Creative Collage for Relaxation booking link below; the council page also points to an older event whose sales have ended."
       }
     ]
   },
@@ -355,7 +365,8 @@
         "description": "Discuss comics for adults, graphic novels and popular culture on Zoom.",
         "venue": "Online",
         "mode": "online",
-        "join": "Email the library through the council event page for details."
+        "join": "Email the library through the council event page for details.",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -366,7 +377,7 @@
     "events": [
       {
         "price": 0,
-        "who": "People over 50.",
+        "who": "The council lists the clinic for people over 50. Age UK Kensington & Chelsea generally requires local residence and membership for its over-55 activities. Confirm with the organiser if these requirements apply to this drop-in.",
         "tags": [
           "older"
         ],
@@ -382,7 +393,8 @@
         "end": "16:00",
         "description": "Bring your questions about using a laptop, camera, phone or tablet to a group session.",
         "venue": "North Kensington Library, 108 Ladbroke Grove, London W11 1PZ",
-        "booking": "drop"
+        "booking": "drop",
+        "status": "check"
       }
     ]
   },
@@ -393,7 +405,7 @@
     "events": [
       {
         "price": 0,
-        "who": "People over 50.",
+        "who": "The council lists the clinic for people over 50. Age UK Kensington & Chelsea generally requires local residence and membership for its over-55 activities. Confirm with the organiser if these requirements apply to this drop-in.",
         "tags": [
           "older"
         ],
@@ -409,7 +421,8 @@
         "end": "16:00",
         "description": "Bring your questions about using a laptop, camera, phone or tablet to a group session.",
         "venue": "Kensington Central Library, 12 Phillimore Walk, London W8 7RX",
-        "booking": "drop"
+        "booking": "drop",
+        "status": "check"
       }
     ]
   },
@@ -420,7 +433,7 @@
     "events": [
       {
         "price": 0,
-        "who": "People over 50.",
+        "who": "The council lists the clinic for people over 50. Age UK Kensington & Chelsea generally requires local residence and membership for its over-55 activities. Confirm with the organiser if these requirements apply to this drop-in.",
         "tags": [
           "older"
         ],
@@ -436,7 +449,8 @@
         "end": "12:00",
         "description": "Bring your questions about using a laptop, camera, phone or tablet to a group session.",
         "venue": "Chelsea Library, King’s Road, London SW3 5EZ",
-        "booking": "drop"
+        "booking": "drop",
+        "status": "check"
       }
     ]
   },
@@ -475,7 +489,8 @@
         "description": "Play a friendly game of chess over tea or coffee.",
         "venue": "Brompton Library, 210 Old Brompton Road, London SW5 0BS",
         "booking": "drop",
-        "expect": "Ask someone for a game when you arrive."
+        "expect": "Ask someone for a game when you arrive.",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -511,7 +526,8 @@
         "description": "Sew alongside others and contribute to the community quilt in memory of Grenfell.",
         "venue": "North Kensington Library, 108 Ladbroke Grove, London W11 1PZ",
         "booking": "drop",
-        "expect": "The group provides supplies and machines. You can join without sewing experience."
+        "expect": "The group provides supplies and machines. You can join without sewing experience.",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -547,7 +563,8 @@
         "end": "11:00",
         "description": "Sing songs and listen to stories with your little one.",
         "venue": "Kensal Library, 20 Golborne Road, London W10 5PF",
-        "booking": "drop"
+        "booking": "drop",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -585,7 +602,8 @@
         "end": "10:20",
         "description": "Sing familiar songs with your baby in a short morning session.",
         "venue": "Kensington Central Library, 12 Phillimore Walk, London W8 7RX",
-        "booking": "drop"
+        "booking": "drop",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -623,7 +641,8 @@
         "description": "Share songs and rhymes with other families in the library.",
         "venue": "Brompton Library, 210 Old Brompton Road, London SW5 0BS",
         "booking": "book",
-        "join": "Ask library staff for a ticket or use the email link on the event page."
+        "join": "Book a free ticket with library staff or by email.",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -662,7 +681,8 @@
         "end": "16:30",
         "description": "Spend an hour with a story and a craft activity after school.",
         "venue": "Kensal Library, 20 Golborne Road, London W10 5PF",
-        "booking": "drop"
+        "booking": "drop",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -702,7 +722,8 @@
         "venue": "Holland Park café, Ilchester Road, London W8 6LU",
         "booking": "drop",
         "contact": "020 7938 8182",
-        "link": "https://www.better.org.uk/leisure-centre/london/kensington-and-chelsea/kensington-leisure-centre/senior-activities"
+        "link": "https://www.better.org.uk/leisure-centre/london/kensington-and-chelsea/kensington-leisure-centre/senior-activities",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -741,7 +762,8 @@
         "venue": "King’s Arms Gate, next to the Royal Garden Hotel, Kensington High Street, London W8 5NX",
         "booking": "drop",
         "contact": "020 7938 8182",
-        "link": "https://www.better.org.uk/leisure-centre/london/kensington-and-chelsea/kensington-leisure-centre/senior-activities"
+        "link": "https://www.better.org.uk/leisure-centre/london/kensington-and-chelsea/kensington-leisure-centre/senior-activities",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -782,7 +804,8 @@
         "venue": "Albert Bridge by Cadogan Pier, Chelsea, London SW3 5RJ",
         "booking": "drop",
         "contact": "020 7938 8182",
-        "link": "https://www.better.org.uk/leisure-centre/london/kensington-and-chelsea/kensington-leisure-centre/senior-activities"
+        "link": "https://www.better.org.uk/leisure-centre/london/kensington-and-chelsea/kensington-leisure-centre/senior-activities",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -821,7 +844,9 @@
         "venue": "Grand Union Canal, 2 Canal Way, Ladbroke Grove, London W10 5AA",
         "booking": "drop",
         "contact": "020 7938 8182",
-        "link": "https://www.better.org.uk/leisure-centre/london/kensington-and-chelsea/kensington-leisure-centre/senior-activities"
+        "link": "https://www.better.org.uk/leisure-centre/london/kensington-and-chelsea/kensington-leisure-centre/senior-activities",
+        "checked": "2026-12-27",
+        "notes": "No bank holiday walks; the council also displays an old festive break notice. Check with organiser before travelling near holidays."
       }
     ]
   },
@@ -857,7 +882,8 @@
         "end": "12:00",
         "description": "Walk, jog or run two kilometres with others on Sunday morning.",
         "venue": "Little Wormwood Scrubs, 1 Dalgarno Gardens, London W10 5LL",
-        "booking": "drop"
+        "booking": "drop",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -888,7 +914,8 @@
         "who": "Older adults of all abilities.",
         "expect": "Equipment is provided. Tea and coffee are served from 12.30pm.",
         "cost": "Included in the £36.95 monthly senior membership. Ask about individual session prices.",
-        "access": "The centre has wheelchair adaptations, an accessible toilet and a lift."
+        "access": "The centre has wheelchair adaptations, an accessible toilet and a lift.",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -1151,7 +1178,8 @@
         "tags": [
           "young"
         ],
-        "end": "21:00"
+        "end": "21:00",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -1174,11 +1202,11 @@
         "who": "Make and Meet is for young people aged 16–26. Check with the museum if you are 26, as the activity page says under 26.",
         "contact": "020 7942 2000",
         "tags": [
-          "young",
-          "beginner"
+          "young"
         ],
         "booking": "book",
-        "join": "Choose a session at 18:00, 19:00 or 20:00. Register in person at Learning Centre reception from 17:30. Places go in order of arrival."
+        "join": "Choose a session at 18:00, 19:00 or 20:00. Register in person at Learning Centre reception from 17:30. Places go in order of arrival.",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -1204,7 +1232,8 @@
           "young"
         ],
         "end": "21:00",
-        "booking": "drop"
+        "booking": "drop",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -1229,7 +1258,8 @@
         "tags": [
           "young"
         ],
-        "end": "21:00"
+        "end": "21:00",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -1256,7 +1286,8 @@
         ],
         "end": "21:00",
         "booking": "drop",
-        "join": "Places go in order of arrival."
+        "join": "Places go in order of arrival.",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -1281,7 +1312,8 @@
         "tags": [
           "young"
         ],
-        "end": "21:00"
+        "end": "21:00",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -1307,7 +1339,8 @@
           "young"
         ],
         "booking": "drop",
-        "join": "Performances start at 18:50 and 20:00 and last about 35 minutes. Audience places go in order of arrival."
+        "join": "Performances start at 18:50 and 20:00 and last about 35 minutes. Audience places go in order of arrival.",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -1330,7 +1363,9 @@
         "price": 0,
         "cost": "Allow for any drinks afterwards.",
         "join": "Check the Meetup comments to find the group as it moves around the museum.",
-        "expect": "This can be a large group, often with 50 to 100 people."
+        "expect": "This can be a large group, often with 50 to 100 people.",
+        "checked": "2026-12-27",
+        "notes": "This is a social group visit. Museum closes at 10pm; the group plans to move to a nearby bar at around 9pm."
       }
     ]
   },
@@ -1368,7 +1403,8 @@
           "2027-01-03": {
             "link": "https://www.meetup.com/london-photowalk-meetup-group/events/jpwvztykccbfb/"
           }
-        }
+        },
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -1427,7 +1463,8 @@
           "2027-01-02": {
             "link": "https://www.meetup.com/londonsocialrunners/events/rvbnptykccbdb/"
           }
-        }
+        },
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -1525,7 +1562,8 @@
           "together",
           "beginner"
         ],
-        "join": "Check Meetup for joining details. Wear comfortable clothes and shoes that let you turn easily."
+        "join": "Check Meetup for joining details. Wear comfortable clothes and shoes that let you turn easily.",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -1546,8 +1584,9 @@
         "venue": "Millennium Gloucester Hotel, 4–18 Harrington Gardens, London SW7 4LH",
         "description": "Read Fiasco by Stanisław Lem ahead of the meeting and compare your thoughts with other readers.",
         "booking": "book",
-        "join": "Check the cost and reserve a place on Meetup. Regulars have priority on the waiting list. Cancel at least 24 hours ahead if you cannot come.",
-        "notes": "The group can exclude people who miss two sessions without cancelling."
+        "join": "Reserve on Meetup only if you expect to finish the book. Regulars have priority on the waiting list. Cancel at least 24 hours ahead if you cannot come.",
+        "notes": "The group can exclude people who miss two sessions without cancelling.",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -1568,8 +1607,9 @@
         "venue": "Millennium Gloucester Hotel, 4–18 Harrington Gardens, London SW7 4LH",
         "description": "Read Frenchman’s Creek by Daphne du Maurier ahead of the meeting and compare your thoughts with other readers.",
         "booking": "book",
-        "join": "Check the cost and reserve a place on Meetup. Regulars have priority on the waiting list. Cancel at least 24 hours ahead if you cannot come.",
-        "notes": "The group can exclude people who miss two sessions without cancelling."
+        "join": "Reserve on Meetup only if you expect to finish the book. Regulars have priority on the waiting list. Cancel at least 24 hours ahead if you cannot come.",
+        "notes": "The group can exclude people who miss two sessions without cancelling.",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -1591,7 +1631,8 @@
         "description": "Watch the documentary You Can See Everything before meeting to discuss it. No film studies background needed.",
         "booking": "book",
         "join": "Check the cost and reserve a place on Meetup. Cancel promptly if you cannot attend.",
-        "notes": "The group can exclude people who miss two sessions without cancelling."
+        "notes": "The group can exclude people who miss two sessions without cancelling.",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -1612,8 +1653,9 @@
         "venue": "Millennium Gloucester Hotel, 4–18 Harrington Gardens, London SW7 4LH",
         "description": "Watch Before Sunrise, Before Sunset and Before Midnight before joining the discussion. No film studies background needed.",
         "booking": "book",
-        "join": "Check the cost and reserve a place on Meetup. Cancel promptly if you cannot attend.",
-        "notes": "The group can exclude people who miss two sessions without cancelling."
+        "join": "Watch all three films beforehand. Reserve a place on Meetup and cancel promptly if you cannot attend.",
+        "notes": "The group can exclude people who miss two sessions without cancelling.",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -1670,7 +1712,35 @@
           "no-referral"
         ],
         "join": "No booking needed. Check the meeting page for updates before travelling.",
-        "access": "The organiser lists disabled access. Check your individual access needs and the policy on dogs before attending."
+        "access": "The organiser lists disabled access; dogs not allowed.",
+        "checked": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "org": "V&A South Kensington",
+    "url": "https://www.vam.ac.uk/event/B8gKMM5OrM/make-and-meet-fashion-illustration-jan-2027",
+    "checked": "2026-12-27",
+    "events": [
+      {
+        "id": "kc-vam-make-meet-fashion-illustration",
+        "name": "Make and Meet – Fashion illustration with BENJOMO",
+        "description": "Experiment with drawing, colour and composition to turn fashion references into your own illustration. Materials are provided.",
+        "category": "art",
+        "venue": "Digital Studio, Learning Centre, V&A South Kensington, Cromwell Road, London SW7 2RL",
+        "dates": [
+          "2027-01-22"
+        ],
+        "start": "18:00",
+        "price": 0,
+        "who": "Make and Meet is for young people aged 16–26. The individual workshop page says under 26; if aged 26, confirm eligibility.",
+        "contact": "020 7942 2000",
+        "tags": [
+          "young"
+        ],
+        "booking": "book",
+        "join": "Choose a session at 18:00, 19:00 or 20:00. Book from 17:30 at Learning Centre reception. Places allocated in order of arrival.",
+        "access": "Step-free access at Cromwell Road and Exhibition Road entrances; lifts and accessible toilets in the museum."
       }
     ]
   }

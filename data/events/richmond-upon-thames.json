@@ -20,7 +20,8 @@
         },
         "price": 0,
         "join": "Contact the library before joining and ask which book the group is reading.",
-        "contact": "020 8734 3350"
+        "contact": "020 8734 3350",
+        "checked": "2026-12-27"
       },
       {
         "id": "richmond-upon-thames-castelnau-books-afternoon",
@@ -36,7 +37,8 @@
         },
         "price": 0,
         "join": "Contact the library before joining and ask which book the group is reading.",
-        "contact": "020 8734 3350"
+        "contact": "020 8734 3350",
+        "checked": "2026-12-27"
       },
       {
         "id": "richmond-upon-thames-east-sheen-books-afternoon",
@@ -52,7 +54,8 @@
         },
         "price": 0,
         "join": "Contact the library before joining and ask which book the group is reading.",
-        "contact": "020 8734 3337"
+        "contact": "020 8734 3337",
+        "checked": "2026-12-27"
       },
       {
         "id": "richmond-upon-thames-ham-books-afternoon",
@@ -68,7 +71,8 @@
         },
         "price": 0,
         "join": "Contact the library before joining and ask which book the group is reading.",
-        "contact": "020 8734 3354"
+        "contact": "020 8734 3354",
+        "checked": "2026-12-27"
       },
       {
         "id": "richmond-upon-thames-hampton-books-afternoon",
@@ -84,7 +88,8 @@
         },
         "price": 0,
         "join": "Contact the library before joining and ask which book the group is reading.",
-        "contact": "020 8734 3347"
+        "contact": "020 8734 3347",
+        "checked": "2026-12-27"
       },
       {
         "id": "richmond-upon-thames-hampton-hill-books-evening",
@@ -100,7 +105,8 @@
         },
         "price": 0,
         "join": "Contact the library before joining and ask which book the group is reading.",
-        "contact": "020 8734 3320"
+        "contact": "020 8734 3320",
+        "checked": "2026-12-27"
       },
       {
         "id": "richmond-upon-thames-hampton-wick-books-evening",
@@ -116,7 +122,8 @@
         },
         "price": 0,
         "join": "Contact the library before joining and ask which book the group is reading.",
-        "contact": "020 8734 3358"
+        "contact": "020 8734 3358",
+        "checked": "2026-12-27"
       },
       {
         "id": "richmond-upon-thames-kew-books-afternoon",
@@ -132,7 +139,8 @@
         },
         "price": 0,
         "join": "Contact the library before joining and ask which book the group is reading.",
-        "contact": "020 8734 3352"
+        "contact": "020 8734 3352",
+        "checked": "2026-12-27"
       },
       {
         "id": "richmond-upon-thames-richmond-books-evening-wednesday",
@@ -148,7 +156,8 @@
         },
         "price": 0,
         "join": "Contact the library before joining and ask which book the group is reading.",
-        "contact": "020 8734 3330"
+        "contact": "020 8734 3330",
+        "checked": "2026-12-27"
       },
       {
         "id": "richmond-upon-thames-richmond-books-evening-monday",
@@ -164,7 +173,8 @@
         },
         "price": 0,
         "join": "Contact the library before joining and ask which book the group is reading.",
-        "contact": "020 8734 3330"
+        "contact": "020 8734 3330",
+        "checked": "2026-12-27"
       },
       {
         "id": "richmond-upon-thames-teddington-books-evening",
@@ -180,7 +190,8 @@
         },
         "price": 0,
         "join": "Contact the library before joining and ask which book the group is reading.",
-        "contact": "020 8734 3304"
+        "contact": "020 8734 3304",
+        "checked": "2026-12-27"
       },
       {
         "id": "richmond-upon-thames-teddington-books-afternoon",
@@ -196,7 +207,8 @@
         },
         "price": 0,
         "join": "Contact the library before joining and ask which book the group is reading.",
-        "contact": "020 8734 3304"
+        "contact": "020 8734 3304",
+        "checked": "2026-12-27"
       },
       {
         "id": "richmond-upon-thames-twickenham-books-evening",
@@ -212,7 +224,8 @@
         },
         "price": 0,
         "join": "Contact the library before joining and ask which book the group is reading.",
-        "contact": "020 8734 3340"
+        "contact": "020 8734 3340",
+        "checked": "2026-12-27"
       },
       {
         "id": "richmond-upon-thames-whitton-books-evening",
@@ -228,7 +241,8 @@
         },
         "price": 0,
         "join": "Contact the library before joining and ask which book the group is reading.",
-        "contact": "020 8734 3343"
+        "contact": "020 8734 3343",
+        "checked": "2026-12-27"
       },
       {
         "id": "richmond-upon-thames-real-reads-launch",
@@ -244,7 +258,10 @@
         "contact": "promotions@richmond.gov.uk",
         "tags": [
           "beginner"
-        ]
+        ],
+        "checked": "2026-12-27",
+        "join": "Collect a copy of the first book at the Information and Reference Library or email the library promotions team.",
+        "who": "Everyone is welcome."
       }
     ]
   },
@@ -280,7 +297,8 @@
           ],
           "nth": -1,
           "from": "2027-01-29"
-        }
+        },
+        "checked": "2026-12-27"
       },
       {
         "id": "richmond-upon-thames-novel-steps-barnes",
@@ -295,9 +313,10 @@
         "price": 0,
         "booking": "book",
         "expect": "Meet at 10.20am to set off at 10.30am. The library provides books in advance.",
-        "join": "Each walker needs their own booking.",
+        "join": "Each walker needs their own booking. Meet at 10.20am for a 10.30am start.",
         "link": "https://www2.richmond.gov.uk/richmondbookings/Details.aspx?Id=55279",
-        "contact": "libraries@richmond.gov.uk"
+        "contact": "libraries@richmond.gov.uk",
+        "checked": "2026-12-27"
       },
       {
         "id": "richmond-upon-thames-richmond-belle-parole",
@@ -319,7 +338,8 @@
         "contact": "020 8734 3330",
         "price": 0,
         "booking": "drop",
-        "who": "Elementary and intermediate learners (A2 to B1). You need some Italian already."
+        "who": "Elementary and intermediate learners (A2 to B1). You need some Italian already.",
+        "checked": "2026-12-27"
       },
       {
         "id": "richmond-upon-thames-italian-zoom-1",
@@ -346,7 +366,8 @@
         "mode": "online",
         "tags": [
           "beginner"
-        ]
+        ],
+        "checked": "2026-12-27"
       },
       {
         "id": "richmond-upon-thames-italian-zoom-2",
@@ -370,7 +391,8 @@
         "join": "Email to book a place.",
         "who": "Intermediate and advanced learners. You need some knowledge of Italian already.",
         "contact": "libraryvolunteer@richmond.gov.uk",
-        "mode": "online"
+        "mode": "online",
+        "checked": "2026-12-27"
       },
       {
         "id": "richmond-upon-thames-twickenham-curtains-up",
@@ -392,7 +414,8 @@
         "expect": "You can come just to listen. You don’t need to prepare anything.",
         "tags": [
           "observe"
-        ]
+        ],
+        "checked": "2026-12-27"
       },
       {
         "id": "richmond-upon-thames-teddington-french",
@@ -412,7 +435,8 @@
           ]
         },
         "contact": "020 8734 3304",
-        "who": "Intermediate and advanced French speakers."
+        "who": "Intermediate and advanced French speakers.",
+        "checked": "2026-12-27"
       },
       {
         "id": "richmond-upon-thames-twickenham-french",
@@ -432,7 +456,8 @@
           ]
         },
         "contact": "020 8734 3340",
-        "who": "All levels. Some knowledge of French will help."
+        "who": "All levels. Some knowledge of French will help.",
+        "checked": "2026-12-27"
       },
       {
         "id": "richmond-upon-thames-whitton-french",
@@ -448,7 +473,8 @@
           ]
         },
         "contact": "020 8734 3343",
-        "who": "All levels. Some knowledge of French will help."
+        "who": "All levels. Some knowledge of French will help.",
+        "checked": "2026-12-27"
       },
       {
         "id": "richmond-upon-thames-richmond-reference-spanish-3",
@@ -472,7 +498,8 @@
         "booking": "drop",
         "tags": [
           "beginner"
-        ]
+        ],
+        "checked": "2026-12-27"
       },
       {
         "id": "richmond-upon-thames-richmond-reference-spanish-2",
@@ -493,7 +520,8 @@
         },
         "contact": "020 8734 3308",
         "price": 0,
-        "booking": "drop"
+        "booking": "drop",
+        "checked": "2026-12-27"
       },
       {
         "id": "richmond-upon-thames-ham-knit",
@@ -514,7 +542,8 @@
         "tags": [
           "beginner"
         ],
-        "who": "All experience levels welcome."
+        "who": "All experience levels welcome.",
+        "checked": "2026-12-27"
       },
       {
         "id": "richmond-upon-thames-east-sheen-knit",
@@ -535,7 +564,8 @@
         "tags": [
           "beginner"
         ],
-        "who": "All experience levels welcome."
+        "who": "All experience levels welcome.",
+        "checked": "2026-12-27"
       },
       {
         "id": "richmond-upon-thames-teddington-knit",
@@ -556,7 +586,8 @@
         "tags": [
           "beginner"
         ],
-        "who": "All experience levels welcome."
+        "who": "All experience levels welcome.",
+        "checked": "2026-12-27"
       },
       {
         "id": "richmond-upon-thames-twickenham-knit",
@@ -577,7 +608,8 @@
         "tags": [
           "beginner"
         ],
-        "who": "All experience levels welcome."
+        "who": "All experience levels welcome.",
+        "checked": "2026-12-27"
       },
       {
         "id": "richmond-upon-thames-ham-mend",
@@ -594,7 +626,8 @@
           ]
         },
         "contact": "mendmakeandcraft@outlook.com",
-        "cost": "There may be a charge. Ask the group organiser for details."
+        "cost": "There may be a charge. Ask the group organiser for details.",
+        "checked": "2026-12-27"
       },
       {
         "id": "richmond-upon-thames-twickenham-mend",
@@ -610,7 +643,8 @@
           ]
         },
         "contact": "mendmakeandcraft@outlook.com",
-        "cost": "There may be a charge. Ask the group organiser for details."
+        "cost": "There may be a charge. Ask the group organiser for details.",
+        "checked": "2026-12-27"
       },
       {
         "id": "richmond-upon-thames-whitton-mend",
@@ -627,7 +661,8 @@
           ]
         },
         "contact": "mendmakeandcraft@outlook.com",
-        "cost": "There may be a charge. Ask the group organiser for details."
+        "cost": "There may be a charge. Ask the group organiser for details.",
+        "checked": "2026-12-27"
       },
       {
         "id": "richmond-upon-thames-whitton-games",
@@ -649,7 +684,8 @@
         "tags": [
           "beginner"
         ],
-        "who": "New and experienced players."
+        "who": "New and experienced players.",
+        "checked": "2026-12-27"
       },
       {
         "id": "richmond-upon-thames-twickenham-games",
@@ -671,7 +707,8 @@
         "tags": [
           "beginner"
         ],
-        "who": "New and experienced players."
+        "who": "New and experienced players.",
+        "checked": "2026-12-27"
       },
       {
         "id": "richmond-upon-thames-richmond-reference-games",
@@ -693,7 +730,8 @@
         "tags": [
           "beginner"
         ],
-        "who": "New and experienced players."
+        "who": "New and experienced players.",
+        "checked": "2026-12-27"
       },
       {
         "id": "richmond-upon-thames-richmond-reference-poetry",
@@ -709,7 +747,8 @@
           ],
           "nth": 4
         },
-        "contact": "020 8734 3308"
+        "contact": "020 8734 3308",
+        "checked": "2026-12-27"
       },
       {
         "id": "richmond-upon-thames-ham-scrabble",
@@ -726,7 +765,8 @@
         },
         "contact": "020 8734 3354",
         "price": 0,
-        "booking": "drop"
+        "booking": "drop",
+        "checked": "2026-12-27"
       },
       {
         "id": "richmond-upon-thames-twickenham-scrabble",
@@ -743,7 +783,8 @@
         },
         "contact": "020 8734 3340",
         "price": 0,
-        "booking": "drop"
+        "booking": "drop",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -767,7 +808,8 @@
         "dates": [
           "2027-01-26"
         ],
-        "contact": "020 8734 3347"
+        "contact": "020 8734 3347",
+        "checked": "2026-12-27"
       },
       {
         "id": "richmond-upon-thames-age-uk-whitton-2027",
@@ -780,7 +822,8 @@
         "dates": [
           "2027-03-23"
         ],
-        "contact": "020 8734 3343"
+        "contact": "020 8734 3343",
+        "checked": "2026-12-27"
       },
       {
         "id": "richmond-upon-thames-age-uk-richmond-2027",
@@ -793,7 +836,8 @@
         "dates": [
           "2027-02-23"
         ],
-        "contact": "020 8734 3330"
+        "contact": "020 8734 3330",
+        "checked": "2026-12-27"
       },
       {
         "id": "richmond-upon-thames-age-uk-twickenham-2027",
@@ -806,7 +850,8 @@
         "dates": [
           "2027-03-09"
         ],
-        "contact": "020 8734 3340"
+        "contact": "020 8734 3340",
+        "checked": "2026-12-27"
       },
       {
         "id": "richmond-upon-thames-age-uk-teddington-2027",
@@ -819,7 +864,8 @@
         "dates": [
           "2027-02-09"
         ],
-        "contact": "020 8734 3304"
+        "contact": "020 8734 3304",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -831,25 +877,27 @@
       {
         "id": "richmond-upon-thames-twickenham-page-turners",
         "name": "Page Turners • shared reading",
-        "venue": "Twickenham Library, Garfield Road, Twickenham, TW1 3JT",
+        "venue": "Arthur Burrell Room, Twickenham Library, Garfield Road, Twickenham, TW1 3JT",
         "description": "Enjoy a short story, poem or extract together and talk about it as you go.",
         "category": "books",
         "start": "10:30",
         "end": "12:00",
         "dates": [
-          "2026-12-21"
+          "2026-12-21",
+          "2027-01-04"
         ],
         "contact": "020 8734 3340",
         "price": 0,
         "booking": "drop",
         "expect": "Go to the Arthur Burrell Room. You don’t need to read anything beforehand.",
-        "notes": "On 21 December the readings are by John le Carré and Rudyard Kipling.",
+        "notes": "On 4 January the readings are by T.S. Arthur and Christina Rossetti.",
         "resourceId": "richmond-upon-thames-library-book-groups",
         "rule": {
           "days": [
             1
           ]
-        }
+        },
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -877,7 +925,8 @@
         },
         "contact": "020 8734 3308",
         "price": 0,
-        "booking": "drop"
+        "booking": "drop",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -936,7 +985,8 @@
         "link": "https://etnacentre.org/trjfp-cafe/",
         "cost": "Pay what you feel.",
         "booking": "drop",
-        "expect": "Sit indoors or outside, or take food away."
+        "expect": "Sit indoors or outside, or take food away.",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -970,7 +1020,8 @@
         "tags": [
           "alone",
           "together"
-        ]
+        ],
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -1002,7 +1053,8 @@
         "who": "Bereaved residents of Richmond upon Thames.",
         "tags": [
           "bereavement"
-        ]
+        ],
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -1028,7 +1080,8 @@
         "contact": "020 8744 1923 • office@richmondmencap.org.uk",
         "access": "ETNA describes the Community Kitchen as fully accessible. Contact the centre about your access needs.",
         "link": "https://etnacentre.org/mencap-meeting-place/",
-        "who": "People living independently in Richmond upon Thames."
+        "who": "People living independently in Richmond upon Thames.",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -1064,7 +1117,8 @@
         "expect": "Start with a short conversation. The adviser may arrange a longer appointment.",
         "tags": [
           "adults"
-        ]
+        ],
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -1091,7 +1145,8 @@
         "contact": "kathleen.farren@thepeoplehive.org",
         "access": "ETNA describes the Community Kitchen as fully accessible. Contact the centre about your access needs.",
         "link": "https://etnacentre.org/the-people-hive/",
-        "booking": "book"
+        "booking": "book",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -1113,10 +1168,12 @@
             1
           ]
         },
-        "join": "Contact the teacher to arrange a place. A second class runs from 10.30am to 11.30am.",
+        "join": "Contact the teacher to book. Another class runs from 10.30am to 11.30am.",
         "contact": "rutzlerpilates@gmail.com",
         "access": "ETNA describes the Turner Room as fully accessible. Contact the centre about your access needs.",
-        "link": "https://etnacentre.org/rutzler-pilates/"
+        "link": "https://etnacentre.org/rutzler-pilates/",
+        "checked": "2026-12-27",
+        "booking": "book"
       }
     ]
   },
@@ -1146,7 +1203,9 @@
         "link": "https://etnacentre.org/strength-training/",
         "tags": [
           "older"
-        ]
+        ],
+        "status": "check",
+        "notes": "ETNA describes this as a six-week course, but the next course start date is not published. Ask Age UK before travelling."
       },
       {
         "id": "richmond-upon-thames-etna-zumba-gold-age-uk",
@@ -1213,7 +1272,9 @@
             1
           ],
           "nth": 1
-        }
+        },
+        "status": "check",
+        "notes": "ETNA’s main timetable gives the Turner Room; its u3a page gives the Pope Room. Contact Richmond u3a for the meeting room."
       },
       {
         "id": "richmond-upon-thames-etna-u3a-scrabble",
@@ -1307,7 +1368,8 @@
         "who": "People over 50.",
         "tags": [
           "older"
-        ]
+        ],
+        "checked": "2026-12-27"
       },
       {
         "id": "richmond-upon-thames-etna-table-tennis-beginners",
@@ -1322,7 +1384,7 @@
             4
           ]
         },
-        "join": "Email the coach to arrange a place.",
+        "join": "Email the coach to book; sessions cost £5.",
         "contact": "manon75001@gmail.com",
         "access": "ETNA describes the Attenborough Hall as fully accessible. Contact the centre about your access needs.",
         "link": "https://etnacentre.org/table-tennis-beginners/",
@@ -1331,7 +1393,9 @@
         "tags": [
           "older",
           "beginner"
-        ]
+        ],
+        "checked": "2026-12-27",
+        "booking": "book"
       },
       {
         "id": "richmond-upon-thames-etna-duplicate-bridge",
@@ -1346,12 +1410,13 @@
             2
           ]
         },
-        "join": "Contact the organiser before going.",
+        "join": "Arrange a partner before coming, or ask the organiser if a partner is available. No membership is needed.",
         "contact": "020 8894 6786",
         "access": "ETNA describes the Community Kitchen as fully accessible. Contact the centre about your access needs.",
         "link": "https://etnacentre.org/duplicate-bridge/",
         "expect": "Arrange a partner beforehand or ask the organiser whether another player needs one.",
-        "cost": "A small fee includes tea, coffee and biscuits."
+        "cost": "A small fee includes tea, coffee and biscuits.",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -1377,7 +1442,8 @@
         "contact": "07984 850466",
         "access": "ETNA describes the Attenborough Hall as fully accessible. Contact the centre about your access needs.",
         "link": "https://etnacentre.org/yoga-flow/",
-        "expect": "Start with a gentle warm-up and finish with time to relax."
+        "expect": "Start with a gentle warm-up and finish with time to relax.",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -1403,7 +1469,8 @@
         "contact": "07513 273104",
         "access": "ETNA describes the Attenborough Hall as fully accessible. Contact the centre about your access needs.",
         "link": "https://etnacentre.org/tai-chi-chuan/",
-        "expect": "Start with warm-up movements, followed by qigong and a Yang-style tai chi sequence."
+        "expect": "Start with warm-up movements, followed by qigong and a Yang-style tai chi sequence.",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -1433,7 +1500,8 @@
         "tags": [
           "children",
           "beginner"
-        ]
+        ],
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -1465,7 +1533,8 @@
           "adults",
           "beginner"
         ],
-        "notes": "The group takes a Christmas and New Year break. Contact John to confirm the last session in December and the first one in January."
+        "notes": "The group takes a Christmas and New Year break. Contact John to confirm the last session in December and the first one in January.",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -1489,8 +1558,12 @@
             3
           ]
         },
-        "join": "Contact the organiser before going.",
-        "link": "https://etnacentre.org/chair-yoga/"
+        "join": "Book and complete the health form in advance. Bring your own equipment; ask the teacher about online attendance.",
+        "link": "https://etnacentre.org/chair-yoga/",
+        "checked": "2026-12-27",
+        "price": 20,
+        "cost": "£20 drop-in; class packs available.",
+        "booking": "book"
       },
       {
         "id": "richmond-upon-thames-etna-just-enjoy-yoga",
@@ -1503,9 +1576,12 @@
             3
           ]
         },
-        "join": "Contact Caroline to book a place.",
+        "join": "Book and complete the health form in advance. Bring your own equipment; ask the teacher about online attendance.",
         "link": "https://etnacentre.org/just-enjoy-yoga/",
-        "booking": "book"
+        "booking": "book",
+        "checked": "2026-12-27",
+        "price": 20,
+        "cost": "£20 drop-in; class packs available."
       }
     ]
   },
@@ -1536,7 +1612,8 @@
         "tags": [
           "beginner"
         ],
-        "access": "First floor. Contact ETNA for access details."
+        "access": "First floor. Contact ETNA for access details.",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -1565,7 +1642,8 @@
         "cost": "Ask about single sessions and concession prices.",
         "tags": [
           "beginner"
-        ]
+        ],
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -1591,16 +1669,25 @@
             3
           ]
         },
-        "join": "Use the link on ETNA’s group page to register and book.",
+        "join": "Register with After Hours Writers, then reserve your seat as a member. January registration reopens after the festive break.",
         "contact": "ETNA reception 020 8892 3676",
-        "link": "https://etnacentre.org/after-hours-writers/",
+        "link": "https://afterhourswriters.com/schedule",
         "price": 0,
         "cost": "Donations welcome.",
         "booking": "book",
-        "who": "Adults.",
+        "who": "Writers over 18 who work. New members must be accepted after registering.",
         "tags": [
           "adults"
-        ]
+        ],
+        "checked": "2026-12-27",
+        "dates": [
+          "2027-01-08",
+          "2027-01-22"
+        ],
+        "cancelled": [
+          "2027-01-15"
+        ],
+        "notes": "January sessions are on 8 and 22 January; doors open at 5.50pm. Booking for members opens one week ahead. The usual first and third Friday pattern resumes in February."
       }
     ]
   },
@@ -1622,12 +1709,14 @@
             7
           ]
         },
-        "join": "Contact the teacher to book.",
+        "join": "Contact the teacher to book. Mats are provided; bring your own if possible.",
         "contact": "triona@mamahugzyoga.co.uk",
         "access": "ETNA describes the Turner Room as fully accessible. Contact the centre about your access needs.",
-        "link": "https://etnacentre.org/pregnancy-yoga/",
+        "link": "https://mamahugzyoga.co.uk/pregnancy-yoga",
         "booking": "book",
-        "who": "For people who are pregnant."
+        "who": "From 12 weeks pregnant onwards, depending on individual circumstances. No yoga experience needed.",
+        "cost": "£98 for a six-class block; drop-in classes also available (ask for the single-class price).",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -1649,13 +1738,15 @@
         "venue": "Turner Room, ETNA Community Centre, 13 Rosslyn Road, Twickenham TW1 2AR",
         "description": "Meet with others for support around recovery from alcohol use.",
         "start": "20:00",
-        "end": "21:15",
         "rule": {
           "days": [
             1
           ]
         },
-        "access": "Ground floor. Contact ETNA about access."
+        "access": "Ground floor. Contact ETNA about access.",
+        "status": "check",
+        "notes": "The AA directory gives a 9pm finish; ETNA lists 9.15pm. Check with the group before travelling.",
+        "link": "https://www.alcoholics-anonymous.org.uk/meeting/1003/"
       },
       {
         "id": "richmond-upon-thames-etna-aa-step",
@@ -1669,7 +1760,9 @@
             6
           ]
         },
-        "access": "Lower ground floor. Contact ETNA about access."
+        "access": "Lower ground floor. Contact ETNA about access.",
+        "checked": "2026-12-27",
+        "link": "https://www.alcoholics-anonymous.org.uk/meeting/3048/"
       }
     ]
   },
@@ -1693,12 +1786,16 @@
         "name": "Al-Anon morning group",
         "description": "Share experiences with people affected by a friend or relative’s drinking.",
         "start": "10:00",
-        "end": "11:15",
         "rule": {
           "days": [
             3
           ]
-        }
+        },
+        "status": "check",
+        "notes": "The Al-Anon directory gives an 11.30am finish; ETNA lists 11.15am. Check with the group.",
+        "who": "Adults aged 18+ affected by someone else’s drinking.",
+        "access": "First floor, no lift or wheelchair access.",
+        "link": "https://al-anonuk.org.uk/groups/twickenham-east-wednesday/"
       },
       {
         "id": "richmond-upon-thames-etna-alanon-evening",
@@ -1710,7 +1807,12 @@
           "days": [
             5
           ]
-        }
+        },
+        "checked": "2026-12-27",
+        "who": "Adults aged 18+ affected by someone else’s drinking.",
+        "access": "First floor; stairs are required and there is no wheelchair access.",
+        "link": "https://al-anonuk.org.uk/groups/twickenham-east-friday/",
+        "notes": "Do not use the Johnson Room buzzer before 7.30pm."
       }
     ]
   },
@@ -1743,7 +1845,8 @@
         "who": "Open to all ages.",
         "tags": [
           "beginner"
-        ]
+        ],
+        "checked": "2026-12-27"
       },
       {
         "id": "richmond-upon-thames-health-walk-park",
@@ -1756,7 +1859,8 @@
             2
           ]
         },
-        "who": "Open to all ages. For experienced walkers."
+        "who": "Open to all ages. For experienced walkers.",
+        "checked": "2026-12-27"
       },
       {
         "id": "richmond-upon-thames-health-walk-ham",
@@ -1769,7 +1873,8 @@
             3
           ]
         },
-        "who": "Open to all ages."
+        "who": "Open to all ages.",
+        "checked": "2026-12-27"
       },
       {
         "id": "richmond-upon-thames-health-walk-mortlake",
@@ -1782,7 +1887,8 @@
             4
           ]
         },
-        "who": "Open to all ages."
+        "who": "Open to all ages.",
+        "checked": "2026-12-27"
       },
       {
         "id": "richmond-upon-thames-health-walk-bushy-friday",
@@ -1798,7 +1904,8 @@
         "who": "Open to all ages.",
         "tags": [
           "beginner"
-        ]
+        ],
+        "checked": "2026-12-27"
       },
       {
         "id": "richmond-upon-thames-health-walk-bushy-sunday",
@@ -1811,7 +1918,8 @@
             7
           ]
         },
-        "who": "Open to all ages."
+        "who": "Open to all ages.",
+        "checked": "2026-12-27"
       },
       {
         "id": "richmond-upon-thames-health-walk-towpath",
@@ -1825,7 +1933,8 @@
           ],
           "nth": 1
         },
-        "who": "Open to all ages. For experienced walkers."
+        "who": "Open to all ages. For experienced walkers.",
+        "checked": "2026-12-27"
       },
       {
         "id": "richmond-upon-thames-health-walk-ham-park",
@@ -1840,7 +1949,8 @@
           ],
           "nth": 2
         },
-        "who": "Open to all ages. For experienced walkers."
+        "who": "Open to all ages. For experienced walkers.",
+        "checked": "2026-12-27"
       },
       {
         "id": "richmond-upon-thames-health-walk-bushy-long",
@@ -1854,7 +1964,8 @@
           ],
           "nth": 3
         },
-        "who": "Open to all ages. For experienced walkers."
+        "who": "Open to all ages. For experienced walkers.",
+        "checked": "2026-12-27"
       },
       {
         "id": "richmond-upon-thames-health-walk-crane",
@@ -1869,7 +1980,8 @@
           ],
           "nth": 4
         },
-        "who": "Open to all ages. For experienced walkers."
+        "who": "Open to all ages. For experienced walkers.",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -1901,7 +2013,8 @@
           ],
           "from": "2026-11-11",
           "until": "2027-04-29"
-        }
+        },
+        "checked": "2026-12-27"
       },
       {
         "id": "richmond-upon-thames-soup-kitchen-winter-morning",
@@ -1915,7 +2028,8 @@
           ],
           "from": "2026-11-11",
           "until": "2027-04-29"
-        }
+        },
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -1946,7 +2060,9 @@
         "price": 0,
         "cost": "Donations are welcome. You pay for any new parts.",
         "booking": "drop",
-        "join": "Arrive before 12.30pm. The team may stop taking repairs earlier if it gets busy."
+        "join": "Arrive before 12.30pm. The team may stop taking repairs earlier if it gets busy.",
+        "checked": "2026-12-27",
+        "notes": "Bring only one item per person. There is no August café."
       }
     ]
   },
@@ -2026,7 +2142,8 @@
         "end": "15:00",
         "description": "Help plant native trees and shrubs in a community orchard to provide food and shelter for wildlife.",
         "price": 0,
-        "contact": "friendsofarundelorchard@gmail.com"
+        "contact": "friendsofarundelorchard@gmail.com",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -2051,7 +2168,12 @@
           "2027-01-11"
         ],
         "description": "Talk with councillors about Teddington, Hampton Wick and South Teddington. Share ideas or ask questions about local decisions.",
-        "link": "https://www.eventbrite.co.uk/e/teddington-hampton-wick-and-south-teddington-community-conversation-tickets-2005395031523?aff=oddtdtcreator"
+        "link": "https://www.eventbrite.co.uk/e/teddington-hampton-wick-and-south-teddington-community-conversation-tickets-2005395031523?aff=oddtdtcreator",
+        "checked": "2026-12-27",
+        "deadline": "2027-01-11T19:00:00+00:00",
+        "access": "Wheelchair accessible; ask for BSL interpretation when registering for in-person attendance. Online captions available. Guide dogs welcome.",
+        "mode": "hybrid",
+        "notes": "Doors/registration from 6.30pm; conversation starts at 7pm."
       },
       {
         "id": "richmond-upon-thames-community-conversation-east-sheen",
@@ -2062,8 +2184,12 @@
         ],
         "description": "Meet East Sheen councillors, raise a local issue or listen to other residents’ ideas for the area.",
         "link": "https://www.eventbrite.co.uk/e/east-sheen-community-conversation-tickets-2005467616627",
-        "deadline": "2027-01-25T12:00:00Z",
-        "join": "Register in advance for either option. The council will email the Zoom details. Booking closes at 12pm on 25 January."
+        "deadline": "2027-01-25T12:00:00+00:00",
+        "join": "Register in advance for either option. The council will email the Zoom details. Booking closes at 12pm on 25 January.",
+        "checked": "2026-12-27",
+        "access": "Wheelchair accessible; ask for BSL interpretation when registering for in-person attendance. Online captions available. Guide dogs welcome.",
+        "mode": "hybrid",
+        "notes": "Doors/registration from 6.30pm; conversation starts at 7pm."
       },
       {
         "id": "richmond-upon-thames-community-conversation-st-margarets",
@@ -2074,8 +2200,12 @@
         ],
         "description": "Join the discussion about St Margarets, North Twickenham and Twickenham Riverside. You can ask councillors questions in person or online.",
         "link": "https://www.eventbrite.co.uk/e/community-conversation-st-margaretsnorth-twickenhamtwickenham-riverside-tickets-1989213862210?aff=oddtdtcreator",
-        "deadline": "2027-02-03T13:00:00Z",
-        "join": "Register in advance for either option. The council will email the Zoom details. Booking closes at 1pm on 3 February."
+        "deadline": "2027-02-03T13:00:00+00:00",
+        "join": "Register in advance for either option. The council will email the Zoom details. Booking closes at 1pm on 3 February.",
+        "checked": "2026-12-27",
+        "access": "Wheelchair accessible; request BSL interpretation when registering for in-person or online attendance. Service dogs welcome.",
+        "mode": "hybrid",
+        "notes": "Doors/registration from 6.30pm; conversation starts at 7pm."
       }
     ]
   },
@@ -2101,7 +2231,8 @@
         "join": "Reserve a free ticket through Eventbrite. Booking closes at 10am on 23 January.",
         "link": "https://www.eventbrite.co.uk/e/kingston-richmond-efficient-homes-show-tickets-2002299935006?aff=oddtdtcreator",
         "contact": "climate@kingston.gov.uk",
-        "deadline": "2027-01-23T10:00:00Z"
+        "deadline": "2027-01-23T10:00:00Z",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -2135,7 +2266,10 @@
         "booking": "book",
         "join": "The gallery recommends reserving your place in advance.",
         "link": "https://www.ticketsource.com/richmond-arts-service/e-kmlvqzl",
-        "contact": "020 8831 6000 • info@orleanshousegallery.org"
+        "contact": "020 8831 6000 • info@orleanshousegallery.org",
+        "checked": "2026-12-18",
+        "status": "check",
+        "notes": "The gallery describes the group as suitable for adults aged 60+ without children; the booking listing describes adults of all ages. Check eligibility and current ticket prices when booking."
       }
     ]
   },
@@ -2170,7 +2304,8 @@
         ],
         "booking": "drop",
         "join": "Tickets are available on the gallery page. Arrive any time from 10.30am to noon.",
-        "contact": "020 8831 6000 • info@orleanshousegallery.org"
+        "contact": "020 8831 6000 • info@orleanshousegallery.org",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -2205,7 +2340,9 @@
         "start": "10:15",
         "end": "11:00",
         "description": "Explore sounds, songs, instruments and puppets with your baby in a sensory music session led by Finn Chatwyn-Ros.",
-        "link": "https://www.ticketsource.com/richmond-arts-service/curious-tots/e-kmlvqol"
+        "link": "https://www.ticketsource.com/richmond-arts-service/curious-tots/e-kmlvqol",
+        "who": "Babies from birth to toddling toddlers with a parent or carer.",
+        "checked": "2026-12-27"
       },
       {
         "id": "richmond-upon-thames-curious-tots-late",
@@ -2213,7 +2350,9 @@
         "start": "11:30",
         "end": "12:15",
         "description": "Explore sounds, songs, instruments and puppets with your baby in a sensory music session led by Finn Chatwyn-Ros.",
-        "link": "https://www.ticketsource.com/richmond-arts-service/curious-tots/e-kmlvqol"
+        "link": "https://www.ticketsource.com/richmond-arts-service/curious-tots/e-kmlvqol",
+        "who": "Babies from birth to toddling toddlers with a parent or carer.",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -2233,7 +2372,8 @@
         "dates": [
           "2027-01-04"
         ],
-        "description": "Spend an evening with members and visitors at the Twickenham local history society’s winter social."
+        "description": "Spend an evening with members and visitors at the Twickenham local history society’s winter social.",
+        "checked": "2026-12-27"
       },
       {
         "id": "richmond-upon-thames-history-prince-george",
@@ -2242,7 +2382,8 @@
         "dates": [
           "2027-02-01"
         ],
-        "description": "Join local history enthusiasts for an illustrated evening talk by Rosalind Freeborn."
+        "description": "Join local history enthusiasts for an illustrated evening talk by Rosalind Freeborn.",
+        "checked": "2026-12-27"
       },
       {
         "id": "richmond-upon-thames-history-turner-middlesex",
@@ -2251,7 +2392,8 @@
         "dates": [
           "2027-03-01"
         ],
-        "description": "Hear Ricky Pound from Twickenham Museum discuss the life and work of artist J. M. W. Turner in Middlesex."
+        "description": "Hear Ricky Pound from Twickenham Museum discuss the life and work of artist J. M. W. Turner in Middlesex.",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -2380,7 +2522,8 @@
           "2027-03-21": {
             "link": "https://www.meetup.com/s-w-london-richmond-monthly-bulldog-meet-up/events/tcnwcqykcfbcc/"
           }
-        }
+        },
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -2431,7 +2574,8 @@
         ],
         "cost": "Pay £5 in cash at the venue.",
         "price": 5,
-        "join": "Check places and register on Meetup."
+        "join": "Check places and register on Meetup.",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -2482,7 +2626,8 @@
         "expect": "There are few stops. Wear supportive shoes, bring water and read the group’s walking guidance.",
         "join": "Check the Meetup page for weather updates and look for the leader in a red jacket at the station.",
         "cost": "£5 cash on the day. Free for holders of a Ken’s Events membership card.",
-        "notes": "The organiser asks people to leave large dogs and small children at home. There may be no toilet stops. The group’s general fitness guidance mentions walks of 8 and 12 miles. Ask the host whether this route is suitable for you."
+        "notes": "The organiser asks people to leave large dogs and small children at home. There may be no toilet stops. The group’s general fitness guidance mentions walks of 8 and 12 miles. Ask the host whether this route is suitable for you.",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -2512,7 +2657,8 @@
         "who": "Everyone is welcome. Come on your own or with a friend.",
         "booking": "book",
         "join": "Register on Meetup. Meet at 9.45am for a 10am start.",
-        "resourceId": "wider-west-london-queer-project"
+        "resourceId": "wider-west-london-queer-project",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -2566,7 +2712,8 @@
             "link": "https://www.meetup.com/richmond-twickenham-book-club/events/317318137/",
             "notes": "The theme is history. Check the Meetup listing for the selected book."
           }
-        }
+        },
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -2595,7 +2742,8 @@
             "link": "https://www.meetup.com/richmond-twickenham-film-club/events/317318519/",
             "notes": "The theme is love. Check the group’s film choice before attending."
           }
-        }
+        },
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -2618,7 +2766,207 @@
         "join": "Check the date on Meetup. Meet inside at 10.45am and set off at 11.15am. Tell the leader if you would prefer photos or video of you to stay offline.",
         "price": 7,
         "cost": "Bring £7 in exact change for the walk. Drinks cost extra.",
-        "expect": "Bring a packed lunch. The towpaths can be muddy and the organiser suggests walking boots."
+        "expect": "Bring a packed lunch. The towpaths can be muddy and the organiser suggests walking boots.",
+        "checked": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "org": "Richmond Libraries",
+    "url": "https://www.richmond.gov.uk/services/libraries/libraries_whats_on/community_activities_in_libraries",
+    "checked": "2026-12-27",
+    "events": [
+      {
+        "id": "richmond-upon-thames-reminiscence-richmond-bridge",
+        "name": "Reminiscence Café: Richmond Bridge",
+        "description": "A local history talk on the bridge and how it has changed over time, followed by a chance to socialise.",
+        "category": "culture",
+        "venue": "Richmond Library Annexe, Little Green, Richmond TW9 1QL",
+        "start": "11:00",
+        "end": "12:15",
+        "dates": [
+          "2027-01-15"
+        ],
+        "price": 0,
+        "booking": "book",
+        "join": "Reserve a free place on the council booking page.",
+        "link": "https://www2.richmond.gov.uk/richmondbookings/Details.aspx?Id=55282"
+      }
+    ]
+  },
+  {
+    "org": "Rutzler Pilates",
+    "url": "https://etnacentre.org/centre/",
+    "checked": "2026-12-27",
+    "events": [
+      {
+        "id": "richmond-upon-thames-etna-rutzler-pilates-late",
+        "name": "Rutzler Pilates (later class)",
+        "description": "A Pilates class with Caroline at the community centre.",
+        "category": "move",
+        "venue": "Turner Room, ETNA Community Centre, 13 Rosslyn Road, Twickenham TW1 2AR",
+        "start": "10:30",
+        "end": "11:30",
+        "rule": {
+          "days": [
+            1
+          ]
+        },
+        "booking": "book",
+        "join": "Contact the teacher to arrange a place.",
+        "link": "https://etnacentre.org/rutzler-pilates/",
+        "access": "ETNA describes the Turner Room as fully accessible. Contact the centre about your needs.",
+        "contact": "rutzlerpilates@gmail.com"
+      }
+    ]
+  },
+  {
+    "org": "Richmond Libraries",
+    "url": "https://www.richmond.gov.uk/services/libraries/libraries_whats_on/it_taster_sessions",
+    "checked": "2026-12-27",
+    "events": [
+      {
+        "id": "richmond-upon-thames-digital-tour-castelnau",
+        "name": "Digital drop-in tour • Castelnau",
+        "description": "Get practical help with your tablet or mobile phone from library staff.",
+        "category": "skills",
+        "venue": "Castelnau Library, 75 Castelnau, London SW13 9RT",
+        "start": "10:30",
+        "end": "11:30",
+        "dates": [
+          "2027-01-25"
+        ],
+        "price": 0,
+        "booking": "drop",
+        "join": "Bring your tablet or mobile phone. When busy, assistance may be limited to ten minutes per person."
+      }
+    ]
+  },
+  {
+    "org": "Richmond Libraries",
+    "url": "https://www.richmond.gov.uk/services/libraries/libraries_whats_on/it_taster_sessions",
+    "checked": "2026-12-27",
+    "events": [
+      {
+        "id": "richmond-upon-thames-digital-tour-kew",
+        "name": "Digital drop-in tour • Kew",
+        "description": "Get practical help with your tablet or mobile phone from library staff.",
+        "category": "skills",
+        "venue": "Kew Library, 106 North Road, Kew TW9 4HJ",
+        "start": "10:30",
+        "end": "11:30",
+        "dates": [
+          "2027-01-26"
+        ],
+        "price": 0,
+        "booking": "drop",
+        "join": "Bring your tablet or mobile phone. When busy, assistance may be limited to ten minutes per person."
+      }
+    ]
+  },
+  {
+    "org": "Richmond Libraries",
+    "url": "https://www.richmond.gov.uk/services/libraries/libraries_whats_on/it_taster_sessions",
+    "checked": "2026-12-27",
+    "events": [
+      {
+        "id": "richmond-upon-thames-digital-tour-ham",
+        "name": "Digital drop-in tour • Ham",
+        "description": "Get practical help with your tablet or mobile phone from library staff.",
+        "category": "skills",
+        "venue": "Ham Library, Ham Street, TW10 7HR",
+        "start": "10:30",
+        "end": "11:30",
+        "dates": [
+          "2027-01-27"
+        ],
+        "price": 0,
+        "booking": "drop",
+        "join": "Bring your tablet or mobile phone. When busy, assistance may be limited to ten minutes per person."
+      }
+    ]
+  },
+  {
+    "org": "Richmond Libraries",
+    "url": "https://www.richmond.gov.uk/services/libraries/libraries_whats_on/it_taster_sessions",
+    "checked": "2026-12-27",
+    "events": [
+      {
+        "id": "richmond-upon-thames-digital-tour-teddington",
+        "name": "Digital drop-in tour • Teddington",
+        "description": "Get practical help with your tablet or mobile phone from library staff.",
+        "category": "skills",
+        "venue": "Teddington Library, Waldegrave Road, Teddington TW11 8NY",
+        "start": "10:30",
+        "end": "11:30",
+        "dates": [
+          "2027-01-28"
+        ],
+        "price": 0,
+        "booking": "drop",
+        "join": "Bring your tablet or mobile phone. When busy, assistance may be limited to ten minutes per person."
+      }
+    ]
+  },
+  {
+    "org": "Richmond Libraries",
+    "url": "https://www.richmond.gov.uk/services/libraries/libraries_whats_on/it_taster_sessions",
+    "checked": "2026-12-27",
+    "events": [
+      {
+        "id": "richmond-upon-thames-digital-tour-hampton-wick",
+        "name": "Digital drop-in tour • Hampton Wick",
+        "description": "Get practical help with your tablet or mobile phone from library staff.",
+        "category": "skills",
+        "venue": "Hampton Wick Library, Bennet Close, Hampton Wick KT1 4AT",
+        "start": "10:30",
+        "end": "11:30",
+        "dates": [
+          "2027-01-29"
+        ],
+        "price": 0,
+        "booking": "drop",
+        "join": "Bring your tablet or mobile phone. When busy, assistance may be limited to ten minutes per person."
+      }
+    ]
+  },
+  {
+    "org": "Borough of Twickenham Local History Society",
+    "url": "https://botlhs.co.uk/2026/08/programme-of-talks-oct-2026-may-2027/",
+    "checked": "2026-12-27",
+    "events": [
+      {
+        "id": "richmond-upon-thames-history-lady-isabel-burton",
+        "name": "Lady Isabel Burton",
+        "description": "A talk by Dr Helen Brown for the local history society.",
+        "category": "culture",
+        "venue": "St Mary’s Church Hall, Church Street, Twickenham",
+        "start": "20:00",
+        "dates": [
+          "2027-04-05"
+        ],
+        "price": 4,
+        "cost": "£4 for guests and non-members.",
+        "join": "Guests and non-members are welcome. Ask the society for joining details."
+      }
+    ]
+  },
+  {
+    "org": "Borough of Twickenham Local History Society",
+    "url": "https://botlhs.co.uk/2026/08/programme-of-talks-oct-2026-may-2027/",
+    "checked": "2026-12-27",
+    "events": [
+      {
+        "id": "richmond-upon-thames-history-picture-postcards",
+        "name": "Local history society AGM and picture postcards talk",
+        "description": "Annual meeting followed by a short illustrated local-history talk.",
+        "category": "culture",
+        "venue": "St Mary’s Church Hall, Church Street, Twickenham",
+        "start": "20:00",
+        "dates": [
+          "2027-05-10"
+        ],
+        "join": "Contact the society before coming to the AGM and short talk."
       }
     ]
   }

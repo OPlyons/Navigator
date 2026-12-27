@@ -24,7 +24,8 @@
           "days": [
             1
           ]
-        }
+        },
+        "checked": "2026-12-27"
       },
       {
         "id": "barnet-whetstone-pilates",
@@ -44,7 +45,8 @@
           "days": [
             1
           ]
-        }
+        },
+        "checked": "2026-12-27"
       },
       {
         "id": "barnet-vinyl-club",
@@ -64,7 +66,8 @@
           "days": [
             2
           ]
-        }
+        },
+        "checked": "2026-12-27"
       },
       {
         "id": "barnet-edgware-coffee",
@@ -84,7 +87,8 @@
           "days": [
             3
           ]
-        }
+        },
+        "checked": "2026-12-27"
       },
       {
         "id": "barnet-unitas-movement",
@@ -107,7 +111,8 @@
           "days": [
             3
           ]
-        }
+        },
+        "checked": "2026-12-27"
       },
       {
         "id": "barnet-ann-owens-social",
@@ -129,7 +134,8 @@
           "days": [
             3
           ]
-        }
+        },
+        "checked": "2026-12-27"
       },
       {
         "id": "barnet-finchley-chair-yoga",
@@ -151,7 +157,8 @@
           "days": [
             3
           ]
-        }
+        },
+        "checked": "2026-12-27"
       },
       {
         "id": "barnet-lane-end-coffee",
@@ -171,7 +178,8 @@
             3
           ],
           "nth": 3
-        }
+        },
+        "checked": "2026-12-27"
       },
       {
         "id": "barnet-kingsley-coffee",
@@ -191,7 +199,8 @@
             3
           ],
           "nth": -1
-        }
+        },
+        "checked": "2026-12-27"
       },
       {
         "id": "barnet-orchard-coffee",
@@ -211,7 +220,8 @@
             4
           ],
           "nth": 2
-        }
+        },
+        "checked": "2026-12-27"
       },
       {
         "id": "barnet-whetstone-dance",
@@ -224,14 +234,15 @@
         ],
         "who": "For people aged 55 and over.",
         "contact": "07977 459 920",
-        "cost": "Age UK lists both £3 and £4 for this class. Call to confirm the current price.",
+        "cost": "The activities page and 22 December guide list £4; the fitness page lists £3. Check the price before attending.",
         "start": "11:00",
         "end": "12:00",
         "rule": {
           "days": [
             3
           ]
-        }
+        },
+        "status": "check"
       },
       {
         "id": "barnet-st-johnstone",
@@ -252,7 +263,8 @@
           "days": [
             3
           ]
-        }
+        },
+        "checked": "2026-12-27"
       },
       {
         "id": "barnet-stretch-flex",
@@ -275,7 +287,8 @@
           "days": [
             3
           ]
-        }
+        },
+        "checked": "2026-12-27"
       },
       {
         "id": "barnet-edgware-social",
@@ -289,14 +302,15 @@
         "who": "For people aged 55 and over.",
         "contact": "020 8432 1415",
         "price": 2,
-        "booking": "drop",
         "start": "13:30",
         "end": "15:00",
         "rule": {
           "days": [
             4
           ]
-        }
+        },
+        "checked": "2026-12-27",
+        "join": "Contact the organiser to check how to join."
       },
       {
         "id": "barnet-tarling-road-music",
@@ -319,7 +333,8 @@
           "days": [
             5
           ]
-        }
+        },
+        "checked": "2026-12-27"
       },
       {
         "id": "barnet-manor-drive-yoga",
@@ -341,7 +356,8 @@
           "days": [
             5
           ]
-        }
+        },
+        "checked": "2026-12-27"
       },
       {
         "id": "barnet-lunch-club",
@@ -362,7 +378,8 @@
           "days": [
             5
           ]
-        }
+        },
+        "checked": "2026-12-27"
       },
       {
         "id": "barnet-edgware-tai-chi",
@@ -386,7 +403,8 @@
           "days": [
             5
           ]
-        }
+        },
+        "checked": "2026-12-27"
       },
       {
         "id": "barnet-saturday-bridge",
@@ -407,7 +425,9 @@
           "days": [
             6
           ]
-        }
+        },
+        "status": "paused",
+        "notes": "The current guide lists January to March dates that fall on Thursdays, but the same guide and activities page list the club on Saturdays. The next date needs confirmation."
       }
     ]
   },
@@ -434,7 +454,8 @@
           "days": [
             1
           ]
-        }
+        },
+        "checked": "2026-12-27"
       },
       {
         "id": "barnet-mahjong-feb-2027",
@@ -443,14 +464,15 @@
         "description": "Join the first meeting of Age UK Barnet’s new weekly mahjong club.",
         "venue": "Middlesex University London, The Burroughs, London NW4 4BT",
         "contact": "activities@ageukbarnet.org.uk",
-        "cost": "£3 donation.",
+        "cost": "The events page says £3 donation; the 22 December guide also lists £5 on the door. Check the price when booking.",
         "booking": "book",
         "join": "Email Age UK Barnet to book and check the meeting room.",
         "start": "11:30",
         "end": "13:00",
         "dates": [
           "2027-02-04"
-        ]
+        ],
+        "status": "check"
       },
       {
         "id": "barnet-tech-practical-ai",
@@ -465,7 +487,8 @@
         "end": "16:00",
         "dates": [
           "2027-02-01"
-        ]
+        ],
+        "checked": "2026-12-27"
       },
       {
         "id": "barnet-tech-deepfake",
@@ -480,7 +503,8 @@
         "end": "16:00",
         "dates": [
           "2027-03-01"
-        ]
+        ],
+        "checked": "2026-12-27"
       },
       {
         "id": "barnet-tech-sight-loss",
@@ -495,7 +519,8 @@
         "end": "16:00",
         "dates": [
           "2027-04-05"
-        ]
+        ],
+        "checked": "2026-12-27"
       },
       {
         "id": "barnet-tech-courier-fraud",
@@ -510,7 +535,8 @@
         "end": "16:00",
         "dates": [
           "2027-05-10"
-        ]
+        ],
+        "checked": "2026-12-27"
       },
       {
         "id": "barnet-tech-photo-editing",
@@ -525,14 +551,15 @@
         "end": "16:00",
         "dates": [
           "2027-06-07"
-        ]
+        ],
+        "checked": "2026-12-27"
       }
     ]
   },
   {
     "org": "Age UK Barnet",
     "url": "https://www.ageuk.org.uk/barnet/activities-and-events/computers-and-technology/",
-    "checked": "2026-12-18",
+    "checked": "2026-12-27",
     "events": [
       {
         "id": "barnet-mill-hill-it",
@@ -558,7 +585,7 @@
   {
     "org": "Age UK Barnet",
     "url": "https://www.ageuk.org.uk/barnet/activities-and-events/walking-groups/",
-    "checked": "2026-12-18",
+    "checked": "2026-12-27",
     "contact": "07741 877 027",
     "price": 0,
     "cost": "Donations welcome.",
@@ -654,7 +681,7 @@
   {
     "org": "Age UK Barnet",
     "url": "https://www.ageuk.org.uk/barnet/activities-and-events/dementia-activities/",
-    "checked": "2026-12-18",
+    "checked": "2026-12-27",
     "contact": "020 8203 5040",
     "category": "peer",
     "events": [
@@ -678,7 +705,8 @@
           ],
           "nth": 1
         },
-        "access": "Wheelchair access, an accessible toilet and an accessible parking space."
+        "access": "Wheelchair access, an accessible toilet and an accessible parking space.",
+        "notes": "The organiser’s activities guide says 53 Leicester Road but its dementia page and the venue itself say 55. Confirm the entrance before travelling."
       },
       {
         "id": "barnet-candlewood-cafe",
@@ -699,7 +727,10 @@
             2
           ],
           "nth": -1
-        }
+        },
+        "price": 0,
+        "cost": "Donations welcome.",
+        "join": "Book in advance with the dementia team."
       }
     ]
   },
@@ -735,7 +766,7 @@
   {
     "org": "Alzheimer’s Society",
     "url": "https://www.ageuk.org.uk/barnet/activities-and-events/dementia-activities/",
-    "checked": "2026-12-18",
+    "checked": "2026-12-27",
     "events": [
       {
         "id": "barnet-mill-hill-singing",
@@ -756,14 +787,15 @@
           "days": [
             4
           ]
-        }
+        },
+        "join": "Contact the service to book your place."
       }
     ]
   },
   {
     "org": "The Reader",
     "url": "https://www.thereader.org.uk/get-involved/find-a-group/mill-hill-hybrid-library-online-shared-reading-group-thursdays-at-2pm/",
-    "checked": "2026-12-18",
+    "checked": "2026-12-27",
     "events": [
       {
         "id": "barnet-mill-hill-hybrid-reader",
@@ -818,7 +850,7 @@
   {
     "org": "artsdepot",
     "url": "https://www.artsdepot.co.uk/project/knit-natter/",
-    "checked": "2026-12-18",
+    "checked": "2026-12-27",
     "events": [
       {
         "id": "barnet-knit-natter",
@@ -833,7 +865,18 @@
           "2027-01-15",
           "2027-01-22",
           "2027-01-29",
-          "2027-02-05"
+          "2027-02-05",
+          "2027-02-12",
+          "2027-02-19",
+          "2027-02-26",
+          "2027-03-05",
+          "2027-03-12",
+          "2027-03-19",
+          "2027-04-02",
+          "2027-04-09",
+          "2027-04-16",
+          "2027-04-23",
+          "2027-04-30"
         ],
         "price": 0,
         "booking": "drop",
@@ -938,14 +981,17 @@
           "referral",
           "young",
           "children"
-        ]
+        ],
+        "status": "check",
+        "notes": "Artsdepot says referral only; the programme’s booking website offers direct registration. Ask the organiser to confirm eligibility and referral process before joining.",
+        "link": "https://www.thecreativehearts-booking-tcc.org.uk/"
       }
     ]
   },
   {
     "org": "The Finches",
     "url": "https://www.artsdepot.co.uk/project/the-finches/",
-    "checked": "2026-12-18",
+    "checked": "2026-12-27",
     "events": [
       {
         "id": "barnet-finches-choir",
@@ -961,7 +1007,24 @@
           "2027-01-19",
           "2027-01-26",
           "2027-02-02",
-          "2027-02-09"
+          "2027-02-09",
+          "2027-02-23",
+          "2027-03-02",
+          "2027-03-09",
+          "2027-03-16",
+          "2027-03-23",
+          "2027-04-13",
+          "2027-04-20",
+          "2027-04-27",
+          "2027-05-04",
+          "2027-05-11",
+          "2027-05-18",
+          "2027-05-25",
+          "2027-06-08",
+          "2027-06-15",
+          "2027-06-22",
+          "2027-06-29",
+          "2027-07-06"
         ],
         "price": 12,
         "cost": "First session free. After that, pay for the term at £12 per session.",
@@ -978,7 +1041,7 @@
   {
     "org": "New Horizons Theatre Company",
     "url": "https://www.artsdepot.co.uk/project/new-horizons-theatre-company/",
-    "checked": "2026-12-18",
+    "checked": "2026-12-27",
     "events": [
       {
         "id": "barnet-new-horizons-drama",
@@ -993,7 +1056,23 @@
           "2027-01-15",
           "2027-01-22",
           "2027-01-29",
-          "2027-02-05"
+          "2027-02-05",
+          "2027-02-12",
+          "2027-02-26",
+          "2027-03-05",
+          "2027-03-12",
+          "2027-03-19",
+          "2027-03-26",
+          "2027-04-16",
+          "2027-04-23",
+          "2027-04-30",
+          "2027-05-07",
+          "2027-05-14",
+          "2027-05-21",
+          "2027-05-28",
+          "2027-06-11",
+          "2027-06-25",
+          "2027-07-02"
         ],
         "price": 12,
         "cost": "£12 per class, payable by the term or half term.",
@@ -1227,7 +1306,7 @@
   {
     "org": "Middlesex Association for the Blind",
     "url": "https://aftb.org.uk/barnet-vip-social-club/",
-    "checked": "2026-12-18",
+    "checked": "2026-12-27",
     "events": [
       {
         "id": "barnet-vip-social",
@@ -1259,7 +1338,7 @@
   {
     "org": "GoodGym Barnet",
     "url": "https://www.goodgym.org/happenings/goodgym-barnet-new-year-beginners-starter-session",
-    "checked": "2026-12-18",
+    "checked": "2026-12-27",
     "events": [
       {
         "id": "barnet-goodgym-tiny-forest",
@@ -1281,14 +1360,15 @@
           "beginner",
           "alone",
           "together"
-        ]
+        ],
+        "who": "Ages 18 and over. Beginners welcome."
       }
     ]
   },
   {
     "org": "Friends of Finchley Way Open Space",
     "url": "https://www.fofwos.org/",
-    "checked": "2026-12-18",
+    "checked": "2026-12-27",
     "events": [
       {
         "id": "barnet-finchley-way-volunteers",
@@ -1366,7 +1446,7 @@
   {
     "org": "Long Lane Pasture",
     "url": "https://longlanepasture.org/",
-    "checked": "2026-12-18",
+    "checked": "2026-12-27",
     "events": [
       {
         "id": "barnet-long-lane-pasture",
@@ -1381,9 +1461,8 @@
             6
           ]
         },
-        "price": 0,
         "booking": "drop",
-        "notes": "Wear sturdy footwear. Check before visiting in wet weather.",
+        "notes": "Contact volunteers before a winter visit or very wet weather. No toilets at the reserve.",
         "link": "https://longlanepasture.org/visit/"
       }
     ]
@@ -1459,7 +1538,7 @@
   {
     "org": "GoodGym Barnet",
     "url": "https://www.goodgym.org/happenings/pot-luck-helping-friern-barnet-community-library",
-    "checked": "2026-12-20",
+    "checked": "2026-12-27",
     "events": [
       {
         "id": "barnet-goodgym-friern-pots",
@@ -1482,6 +1561,102 @@
         ],
         "who": "Ages 18 and over. Beginners welcome.",
         "expect": "Bring gardening gloves and wear suitable shoes. Check the date before going as the organiser can rearrange it."
+      }
+    ]
+  },
+  {
+    "org": "Age UK Barnet",
+    "url": "https://www.ageuk.org.uk/bp-assets/globalassets/barnet/original-blocks/products/whats-on-website.pdf",
+    "checked": "2026-12-27",
+    "events": [
+      {
+        "id": "barnet-ageuk-mystery-quiz",
+        "name": "Friday mystery quiz",
+        "category": "games",
+        "description": "Try a light-hearted quiz with a few surprises and time to chat.",
+        "start": "14:00",
+        "end": "15:00",
+        "dates": [
+          "2027-01-15",
+          "2027-02-12",
+          "2027-03-12"
+        ],
+        "who": "For people aged 55 and over.",
+        "tags": [
+          "older"
+        ],
+        "contact": "020 8203 5040 or activities@ageukbarnet.org.uk",
+        "venue": "Ann Owens Centre, Oak Lane, East Finchley, London N2 8LT"
+      },
+      {
+        "id": "barnet-ageuk-monthly-bingo",
+        "name": "Monthly Friday bingo",
+        "category": "games",
+        "description": "Play bingo with other people at the Ann Owens Centre.",
+        "price": 3,
+        "start": "14:00",
+        "end": "15:00",
+        "dates": [
+          "2026-12-11",
+          "2027-01-08",
+          "2027-02-05",
+          "2027-03-05"
+        ],
+        "who": "For people aged 55 and over.",
+        "tags": [
+          "older"
+        ],
+        "contact": "020 8203 5040 or activities@ageukbarnet.org.uk",
+        "venue": "Ann Owens Centre, Oak Lane, East Finchley, London N2 8LT"
+      },
+      {
+        "id": "barnet-ageuk-online-book-club",
+        "name": "Online book club",
+        "category": "books",
+        "description": "Discuss Agatha Christie’s Hercule Poirot’s Christmas with other readers.",
+        "venue": "Online (Zoom)",
+        "mode": "online",
+        "who": "For people aged 55 and over.",
+        "tags": [
+          "older"
+        ],
+        "price": 0,
+        "contact": "barnetbookclub@gmail.com",
+        "join": "Email for meeting details.",
+        "start": "18:00",
+        "end": "19:00",
+        "dates": [
+          "2027-01-06"
+        ]
+      },
+      {
+        "id": "barnet-ageuk-dementia-flower-arranging",
+        "name": "Dementia-friendly flower arranging",
+        "category": "art",
+        "description": "Arrange flowers in a supported group. Carers are welcome to stay.",
+        "venue": "Friends Meeting House, Leicester Road, New Barnet EN5 5EL",
+        "who": "For people living with dementia. The team cannot provide personal care or support.",
+        "tags": [
+          "carers",
+          "together"
+        ],
+        "booking": "book",
+        "contact": "07384 466840 or activities@ageukbarnet.org.uk",
+        "join": "Contact Age UK Barnet to book the course.",
+        "cost": "£48 for six weeks, payable in advance.",
+        "start": "10:30",
+        "end": "11:30",
+        "dates": [
+          "2027-01-08",
+          "2027-01-15",
+          "2027-01-29",
+          "2027-02-05",
+          "2027-02-12",
+          "2027-02-19"
+        ],
+        "cancelled": [
+          "2027-01-22"
+        ]
       }
     ]
   }

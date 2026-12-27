@@ -24,7 +24,8 @@
         ],
         "price": 0,
         "cost": "£1 donation suggested.",
-        "expect": "Wool is supplied and new knitters are welcome."
+        "expect": "Wool is supplied and new knitters are welcome.",
+        "checked": "2026-12-27"
       },
       {
         "id": "hounslow-saga",
@@ -44,8 +45,9 @@
           "ethnicity"
         ],
         "price": 4,
-        "cost": "Check the price for non-members with Age UK.",
-        "who": "Gujarati women."
+        "cost": "£4 for members; non-members pay £1 extra. Annual membership costs £15.",
+        "who": "Gujarati women.",
+        "checked": "2026-12-27"
       },
       {
         "id": "hounslow-games",
@@ -63,7 +65,8 @@
           "older"
         ],
         "price": 0,
-        "cost": "£1 donation suggested."
+        "cost": "£1 donation suggested.",
+        "checked": "2026-12-27"
       },
       {
         "id": "hounslow-nepalese",
@@ -84,7 +87,9 @@
         "price": 0,
         "cost": "£1 donation suggested.",
         "expect": "There are activities and refreshments.",
-        "who": "For the Nepalese community."
+        "who": "For the Nepalese community.",
+        "status": "check",
+        "notes": "The social page and main planner say 1.30–3pm; the detailed planner says 1.30–3.30pm. Check the finish time."
       },
       {
         "id": "hounslow-mens-club",
@@ -104,7 +109,8 @@
         ],
         "price": 0,
         "cost": "£1 donation suggested.",
-        "who": "Men."
+        "who": "Men.",
+        "checked": "2026-12-27"
       },
       {
         "id": "hounslow-women-united",
@@ -123,8 +129,9 @@
           "women"
         ],
         "price": 4,
-        "cost": "Check the price for non-members with Age UK.",
-        "who": "Women."
+        "cost": "£4 for members; non-members pay £1 extra. Annual membership costs £15.",
+        "who": "Women.",
+        "checked": "2026-12-27"
       },
       {
         "id": "hounslow-sing",
@@ -143,14 +150,16 @@
           "older"
         ],
         "price": 0,
-        "cost": "£1 donation suggested."
+        "cost": "£1 donation suggested.",
+        "status": "paused",
+        "notes": "The activity page gives the second Tuesday 1.45–2.30pm; the downloadable planner gives the first Thursday 1.15–3.15pm. Confirm the next session."
       }
     ]
   },
   {
     "org": "Age UK Hounslow",
     "url": "https://www.ageuk.org.uk/hounslow/activities-and-events/seated-exercise-classes/",
-    "checked": "2026-12-18",
+    "checked": "2026-12-27",
     "contact": "020 8560 6969",
     "venue": "Southville Community Centre, Southville Road, Feltham TW14 8AP",
     "price": 5,
@@ -170,7 +179,8 @@
           "days": [
             1
           ]
-        }
+        },
+        "cost": "£5 for members; non-members pay £1 extra. Annual membership costs £15."
       },
       {
         "id": "hounslow-chair-tai-chi",
@@ -182,14 +192,15 @@
           "days": [
             3
           ]
-        }
+        },
+        "cost": "£5 for members; non-members pay £1 extra. Annual membership costs £15."
       }
     ]
   },
   {
     "org": "Age UK Hounslow",
     "url": "https://www.ageuk.org.uk/hounslow/activities-and-events/dance-classes/",
-    "checked": "2026-12-18",
+    "checked": "2026-12-27",
     "contact": "020 8560 6969",
     "venue": "Southville Community Centre, Southville Road, Feltham TW14 8AP",
     "price": 5,
@@ -211,7 +222,8 @@
           "days": [
             1
           ]
-        }
+        },
+        "cost": "£5 for members; non-members pay £1 extra. Annual membership costs £15."
       },
       {
         "id": "hounslow-salsa",
@@ -223,7 +235,8 @@
           "days": [
             1
           ]
-        }
+        },
+        "cost": "£5 for members; non-members pay £1 extra. Annual membership costs £15."
       },
       {
         "id": "hounslow-line",
@@ -235,14 +248,15 @@
           "days": [
             3
           ]
-        }
+        },
+        "cost": "£5 for members; non-members pay £1 extra. Annual membership costs £15."
       }
     ]
   },
   {
     "org": "Age UK Hounslow",
     "url": "https://www.ageuk.org.uk/hounslow/activities-and-events/exercise-classes/",
-    "checked": "2026-12-18",
+    "checked": "2026-12-27",
     "contact": "020 8560 6969",
     "venue": "Southville Community Centre, Southville Road, Feltham TW14 8AP",
     "price": 5,
@@ -264,7 +278,8 @@
           "days": [
             1
           ]
-        }
+        },
+        "cost": "£5 for members; non-members pay £1 extra. Annual membership costs £15."
       },
       {
         "id": "hounslow-yoga",
@@ -276,7 +291,8 @@
           "days": [
             2
           ]
-        }
+        },
+        "cost": "£5 for members; non-members pay £1 extra. Annual membership costs £15."
       },
       {
         "id": "hounslow-tai-chi",
@@ -288,7 +304,8 @@
           "days": [
             3
           ]
-        }
+        },
+        "cost": "£5 for members; non-members pay £1 extra. Annual membership costs £15."
       }
     ]
   },
@@ -328,7 +345,7 @@
   {
     "org": "Hounslow Council",
     "url": "https://hounslowconnect.com/services/needle-and-natter-at-chiswick-community-hub-and-library",
-    "checked": "2026-12-18",
+    "checked": "2026-12-27",
     "events": [
       {
         "id": "hounslow-chiswick-needle",
@@ -394,7 +411,7 @@
   {
     "org": "Hounslow Council",
     "url": "https://hounslowconnect.com/services/games-time-for-grown-ups-at-heston-community-hub-and-library",
-    "checked": "2026-12-18",
+    "checked": "2026-12-27",
     "events": [
       {
         "id": "hounslow-heston-games",
@@ -425,7 +442,7 @@
   {
     "org": "Hounslow Council",
     "url": "https://hounslowconnect.com/services/rhymetime-at-chiswick-community-hub-and-library-1",
-    "checked": "2026-12-20",
+    "checked": "2026-12-27",
     "events": [
       {
         "id": "hounslow-chiswick-rhymes",
@@ -530,7 +547,7 @@
   {
     "org": "Hounslow Council parks team",
     "url": "https://talk.hounslow.gov.uk/volunteering-in-hounslow-parks",
-    "checked": "2026-12-18",
+    "checked": "2026-12-27",
     "contact": "parks@hounslow.gov.uk",
     "join": "Check the meeting point and how to join with the parks team before travelling.",
     "category": "volunteer",
@@ -678,7 +695,7 @@
   {
     "org": "Lampton Greenspace Countryside Rangers",
     "url": "https://talk.hounslow.gov.uk/volunteering-in-hounslow-parks",
-    "checked": "2026-12-18",
+    "checked": "2026-12-27",
     "contact": "countryside@hounslow.gov.uk",
     "join": "Check the arrangements with the countryside team before your first visit.",
     "expect": "The session includes a lunch break.",
@@ -742,12 +759,13 @@
         "dates": [
           "2027-05-15"
         ],
-        "notes": "The park has published the date and time. Check for the full programme before travelling."
+        "notes": "The park has published the date and time. Check for the full programme before travelling.",
+        "checked": "2026-12-27"
       },
       {
         "id": "hounslow-boston-dementia-cafe",
         "name": "Nature and wellbeing dementia café",
-        "venue": "Boston Manor House café, Boston Manor Park, Boston Manor Road, Brentford TW8 9JU",
+        "venue": "Manor Kitchen Café, Boston Manor House, Boston Manor Road, Brentford TW8 9JX",
         "start": "14:30",
         "end": "16:00",
         "category": "social",
@@ -764,9 +782,10 @@
           "carers",
           "together"
         ],
-        "who": "Open to all, including carers with the people they support.",
+        "who": "For people living with dementia, their carers, friends and family.",
         "access": "The organisers describe the park and house as dementia friendly.",
-        "join": "Drop in or book through the park programme."
+        "join": "Drop in or let the organiser know you plan to attend through the park programme.",
+        "checked": "2026-12-27"
       },
       {
         "id": "hounslow-boston-birds",
@@ -784,7 +803,8 @@
         "tags": [
           "beginner"
         ],
-        "expect": "No experience needed. Bring binoculars if you have them."
+        "expect": "No experience needed. Bring binoculars if you have them.",
+        "checked": "2026-12-27"
       },
       {
         "id": "hounslow-boston-writing",
@@ -806,7 +826,10 @@
         ],
         "expect": "Materials are provided. Come to one or both workshops.",
         "cost": "Check the ticket price. There is a discount for attending both dates.",
-        "join": "Find the Eventbrite booking link in the park programme."
+        "join": "Find the Eventbrite booking link in the park programme.",
+        "status": "check",
+        "notes": "The winter programme says adults; the booking page says ages 16 and over. Check eligibility and ticket cost with the organiser.",
+        "link": "https://www.eventbrite.co.uk/e/creative-writing-workshop-tickets-2004609107804"
       },
       {
         "id": "hounslow-boston-tai-chi",
@@ -824,7 +847,8 @@
           "beginner"
         ],
         "price": 0,
-        "expect": "Wear warm clothing and comfortable footwear."
+        "expect": "Wear warm clothing and comfortable footwear.",
+        "checked": "2026-12-27"
       },
       {
         "id": "hounslow-boston-cycling-beginners",
@@ -850,7 +874,9 @@
           "beginner"
         ],
         "expect": "Bikes and helmets are provided.",
-        "join": "Follow the adult cycle training link in the programme for details of how to join."
+        "join": "Follow the adult cycle training link in the programme for details of how to join.",
+        "status": "paused",
+        "notes": "The winter park programme lists Thursdays, but Hounslow’s cycle-training page lists Saturdays at Boston Manor Park. Confirm the new timetable before travelling."
       },
       {
         "id": "hounslow-boston-cycling-improvers",
@@ -875,7 +901,9 @@
           "adults"
         ],
         "expect": "Bikes and helmets are provided.",
-        "join": "Follow the adult cycle training link in the programme for details of how to join."
+        "join": "Follow the adult cycle training link in the programme for details of how to join.",
+        "status": "paused",
+        "notes": "The winter park programme lists Thursdays, but Hounslow’s cycle-training page lists Saturdays at Boston Manor Park. Confirm the new timetable before travelling."
       },
       {
         "id": "hounslow-boston-dr-bike",
@@ -889,7 +917,8 @@
           "2027-01-16",
           "2027-02-20"
         ],
-        "price": 0
+        "price": 0,
+        "checked": "2026-12-27"
       },
       {
         "id": "hounslow-boston-fitness",
@@ -915,7 +944,8 @@
           "older",
           "beginner"
         ],
-        "who": "Older adults of all abilities."
+        "who": "Older adults of all abilities.",
+        "checked": "2026-12-27"
       },
       {
         "id": "hounslow-boston-conservation",
@@ -940,7 +970,8 @@
           "beginner"
         ],
         "booking": "drop",
-        "access": "Some work areas can be hard to reach. Ask about the route in advance."
+        "access": "Some work areas can be hard to reach. Ask about the route in advance.",
+        "checked": "2026-12-27"
       },
       {
         "id": "hounslow-boston-growing",
@@ -964,7 +995,8 @@
           "beginner"
         ],
         "booking": "drop",
-        "expect": "You can come when you are free. The team explains each task and works near the walled garden."
+        "expect": "You can come when you are free. The team explains each task and works near the walled garden.",
+        "checked": "2026-12-27"
       },
       {
         "id": "hounslow-boston-families",
@@ -984,14 +1016,15 @@
           "family",
           "together"
         ],
-        "expect": "You can bring your family. Meet by the Service Yard."
+        "expect": "You can bring your family. Meet by the Service Yard.",
+        "checked": "2026-12-27"
       }
     ]
   },
   {
     "org": "Brentford Community Boathouse and Boston Manor Park",
     "url": "https://www.hounslow.gov.uk/downloads/file/14660/boston-manor-park-events-december-january-february-2026-27",
-    "checked": "2026-12-18",
+    "checked": "2026-12-27",
     "events": [
       {
         "id": "hounslow-boston-canoe",
@@ -1015,7 +1048,8 @@
         "price": 20,
         "cost": "Per person. Ask about two-for-one tickets.",
         "booking": "book",
-        "join": "Book on Eventbrite through the park programme. Confirm the meeting point when booking."
+        "join": "Book on Eventbrite through the park programme. Confirm the meeting point when booking.",
+        "link": "https://www.eventbrite.com/e/canoeing-taster-session-and-litter-pick-with-brentford-community-boathouse-tickets-2004707454963"
       }
     ]
   },
@@ -1179,7 +1213,7 @@
   {
     "org": "Hounslow Council",
     "url": "https://hounslowconnect.com/events/writing-from-the-heart-adult-writing-group-at-heston-community-hub-and-library",
-    "checked": "2026-12-18",
+    "checked": "2026-12-27",
     "events": [
       {
         "id": "hounslow-heston-heart",
@@ -1190,7 +1224,8 @@
         "start": "11:00",
         "end": "12:30",
         "dates": [
-          "2027-01-11"
+          "2027-01-11",
+          "2027-01-15"
         ],
         "price": 0,
         "contact": "020 8583 5557",
@@ -1200,14 +1235,18 @@
           "wheelchair",
           "adults"
         ],
-        "access": "Wheelchair access and an accessible toilet."
+        "access": "Wheelchair access and an accessible toilet.",
+        "cancelled": [
+          "2027-01-11"
+        ],
+        "notes": "The council has changed the January session date to Friday 15 January."
       }
     ]
   },
   {
     "org": "Hounslow Council and Alzheimer’s Society",
     "url": "https://hounslowconnect.com/services/dementia-friends-information-sessions",
-    "checked": "2026-12-18",
+    "checked": "2026-12-27",
     "events": [
       {
         "id": "hounslow-chiswick-dementia-friends",
@@ -1228,7 +1267,7 @@
   {
     "org": "Hounslow Council",
     "url": "https://hounslowconnect.com/events/book-club-at-osterley-community-hub-and-library-6",
-    "checked": "2026-12-18",
+    "checked": "2026-12-27",
     "events": [
       {
         "id": "hounslow-osterley-books",
@@ -1288,7 +1327,7 @@
   {
     "org": "Hounslow Council",
     "url": "https://hounslowconnect.com/events/first-day-of-the-soft-toy-sleep-over-at-brentford-community-hub-and-library",
-    "checked": "2026-12-18",
+    "checked": "2026-12-27",
     "events": [
       {
         "id": "hounslow-brentford-toy-sleepover",
@@ -1320,7 +1359,7 @@
   {
     "org": "Hounslow Council",
     "url": "https://hounslowconnect.com/events/lego-for-families-at-heston-community-hub-and-library-1",
-    "checked": "2026-12-18",
+    "checked": "2026-12-27",
     "events": [
       {
         "id": "hounslow-heston-lego",
@@ -1351,7 +1390,7 @@
   {
     "org": "Hounslow Council and partners",
     "url": "https://www.eventbrite.co.uk/e/lgbtq-history-month-2027-tickets-2005076521852?aff=ebdssbdestsearch",
-    "checked": "2026-12-18",
+    "checked": "2026-12-27",
     "events": [
       {
         "id": "hounslow-lgbtq-history-sport",
@@ -1371,14 +1410,15 @@
         "join": "Book on Eventbrite by 1pm on 4 February.",
         "contact": "Equalities@hounslow.gov.uk",
         "access": "Email the council in advance to discuss access needs.",
-        "deadline": "2027-02-04T13:00:00Z"
+        "deadline": "2027-02-04T13:00:00Z",
+        "price": 0
       }
     ]
   },
   {
     "org": "Creative Mile",
     "url": "https://www.creativemile.org/",
-    "checked": "2026-12-18",
+    "checked": "2026-12-27",
     "events": [
       {
         "id": "hounslow-brentford-love-art",
@@ -1401,7 +1441,7 @@
   {
     "org": "Boston Manor House",
     "url": "https://www.inhounslow.com/events/event/206/community-walks-to-osterley",
-    "checked": "2026-12-18",
+    "checked": "2026-12-27",
     "events": [
       {
         "id": "hounslow-boston-osterley-walk",
@@ -1413,7 +1453,9 @@
         "end": "12:30",
         "dates": [
           "2027-01-02",
-          "2027-02-06"
+          "2027-02-06",
+          "2027-03-06",
+          "2027-04-03"
         ],
         "contact": "bostonmanorhouse@hounslow.gov.uk",
         "price": 0,
@@ -1423,6 +1465,14 @@
         "changes": {
           "2027-02-06": {
             "link": "https://bostonmanorhouse.org/event/community-walk-to-osterley-park-2/"
+          },
+          "2027-03-06": {
+            "link": "https://bostonmanorhouse.org/event/community-walk-to-osterley-park-2-copy/",
+            "venue": "Manor Kitchen Café terrace, behind Boston Manor House, Boston Manor Road, Brentford TW8 9JX"
+          },
+          "2027-04-03": {
+            "link": "https://bostonmanorhouse.org/event/community-walk-to-osterley-park-2-copy-copy/",
+            "venue": "Manor Kitchen Café terrace, behind Boston Manor House, Boston Manor Road, Brentford TW8 9JX"
           }
         }
       }
@@ -1431,7 +1481,7 @@
   {
     "org": "Boston Manor House",
     "url": "https://bostonmanorhouse.org/event/boston-manor-house-community-walk-copy/",
-    "checked": "2026-12-18",
+    "checked": "2026-12-27",
     "events": [
       {
         "id": "hounslow-boston-community-walk",
@@ -1443,6 +1493,7 @@
         "end": "12:00",
         "dates": [
           "2027-01-15",
+          "2027-01-22",
           "2027-01-29"
         ],
         "contact": "bostonmanorhouse@hounslow.gov.uk",
@@ -1453,6 +1504,9 @@
         "changes": {
           "2027-01-29": {
             "link": "https://bostonmanorhouse.org/event/boston-manor-house-community-walk-copy-copy-copy/"
+          },
+          "2027-01-22": {
+            "link": "https://bostonmanorhouse.org/event/boston-manor-house-community-walk-copy-copy/"
           }
         }
       }
@@ -1671,7 +1725,7 @@
   {
     "org": "Ken’s £5 Green Walks – London",
     "url": "https://www.meetup.com/kens-green-walks/events/316374347/",
-    "checked": "2026-12-18",
+    "checked": "2026-12-27",
     "events": [
       {
         "id": "hounslow-green-feltham-twickenham",
@@ -1696,7 +1750,7 @@
   {
     "org": "Ken’s £5 Green Walks – London",
     "url": "https://www.meetup.com/kens-green-walks/events/314092142/",
-    "checked": "2026-12-18",
+    "checked": "2026-12-27",
     "events": [
       {
         "id": "hounslow-green-chiswick-putney",
@@ -1749,7 +1803,7 @@
   {
     "org": "Free Taichi Class in London",
     "url": "https://www.meetup.com/free-taichi-class-in-london/events/317674257/",
-    "checked": "2026-12-18",
+    "checked": "2026-12-27",
     "events": [
       {
         "id": "hounslow-gunnersbury-tai-chi",
@@ -1825,14 +1879,16 @@
         "join": "Call the library to ask how to join and what the group is reading.",
         "resourceId": "hounslow-community-hubs",
         "price": 0,
-        "contact": "020 8583 5551"
+        "contact": "020 8583 5551",
+        "status": "check",
+        "notes": "The service description gives 2–3.30pm but the time field gives 3–4pm. Contact the library to confirm."
       }
     ]
   },
   {
     "org": "Chiswick Community Hub & Library",
     "url": "https://hounslowconnect.com/services/colouring-at-chiswick-community-hub-and-library",
-    "checked": "2026-12-20",
+    "checked": "2026-12-27",
     "events": [
       {
         "id": "hounslow-chiswick-colouring",
