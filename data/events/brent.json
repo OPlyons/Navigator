@@ -34,7 +34,7 @@
   {
     "org": "Brent Council Active Lifestyles",
     "url": "https://www.brent.gov.uk/events-in-brent/regular-events/walking-for-health---gladstone-park",
-    "checked": "2026-12-18",
+    "checked": "2026-12-27",
     "events": [
       {
         "id": "brent-walk-gladstone-tue",
@@ -66,7 +66,7 @@
   {
     "org": "Brent Council Active Lifestyles",
     "url": "https://www.brent.gov.uk/events-in-brent/regular-events/walking-for-health---barham-park",
-    "checked": "2026-12-18",
+    "checked": "2026-12-27",
     "events": [
       {
         "id": "brent-walk-barham",
@@ -98,7 +98,7 @@
   {
     "org": "Brent Council Active Lifestyles",
     "url": "https://www.brent.gov.uk/events-in-brent/regular-events/walking-for-health---king-edward-vii-park",
-    "checked": "2026-12-18",
+    "checked": "2026-12-27",
     "events": [
       {
         "id": "brent-walk-king-edward",
@@ -130,7 +130,7 @@
   {
     "org": "Brent Council Active Lifestyles",
     "url": "https://www.brent.gov.uk/events-in-brent/regular-events/walking-for-health---welsh-harp",
-    "checked": "2026-12-18",
+    "checked": "2026-12-27",
     "events": [
       {
         "id": "brent-walk-welsh-harp",
@@ -162,7 +162,7 @@
   {
     "org": "Brent Council Active Lifestyles",
     "url": "https://www.brent.gov.uk/events-in-brent/regular-events/walking-for-health---gladstone-park-2",
-    "checked": "2026-12-18",
+    "checked": "2026-12-27",
     "events": [
       {
         "id": "brent-walk-gladstone-fri",
@@ -194,7 +194,7 @@
   {
     "org": "Brent Council Active Lifestyles",
     "url": "https://www.brent.gov.uk/events-in-brent/regular-events/walking-for-health----willesden-sports-centre",
-    "checked": "2026-12-18",
+    "checked": "2026-12-27",
     "events": [
       {
         "id": "brent-walk-willesden",
@@ -305,7 +305,7 @@
   {
     "org": "Elders Voice",
     "url": "https://www.eldersvoice.org.uk/what-we-do/wellbeing-centre/activities/",
-    "checked": "2026-12-18",
+    "checked": "2026-12-27",
     "resourceId": "brent-elders-voice-activities",
     "contact": "020 8206 7502 or info@eldersvoice.org.uk",
     "venue": "Elders Voice Wellbeing Centre, 181 Mortimer Road, Kensal Green, London, NW10 5TN",
@@ -451,7 +451,7 @@
   {
     "org": "Preston Community Library",
     "url": "https://prestoncommunitylibrary.org/whats-on/activities/",
-    "checked": "2026-12-18",
+    "checked": "2026-12-27",
     "resourceId": "brent-preston-community-library",
     "contact": "020 8908 5700 or prestoncommunitylibrary@gmail.com",
     "events": [
@@ -468,7 +468,8 @@
         },
         "description": "Meet online to practise speaking Italian with the library’s conversation group.",
         "mode": "online",
-        "join": "Contact the library for joining details."
+        "join": "Contact the group to arrange joining via Google Meet.",
+        "end": "12:00"
       },
       {
         "id": "brent-preston-stories",
@@ -487,7 +488,9 @@
           "family",
           "children"
         ],
-        "who": "Children under five."
+        "who": "Children under five.",
+        "booking": "book",
+        "join": "Contact the library for details and to register."
       },
       {
         "id": "brent-preston-arabic",
@@ -502,7 +505,13 @@
           ]
         },
         "description": "Study Arabic with others in a Friday afternoon class at the community library.",
-        "join": "Check the age range and level with the library first."
+        "join": "Call at the library to register.",
+        "who": "Children aged 5–10. Children under 8 must be accompanied.",
+        "tags": [
+          "children",
+          "family"
+        ],
+        "booking": "book"
       },
       {
         "id": "brent-preston-chair-yoga",
@@ -516,14 +525,20 @@
             6
           ]
         },
-        "description": "Try a chair yoga session at the community library on Saturday mornings."
+        "description": "Try a chair yoga session at the community library on Saturday mornings.",
+        "price": 0,
+        "cost": "£5 suggested donation.",
+        "tags": [
+          "beginner"
+        ],
+        "who": "Suitable for beginners and older adults, or anyone looking for a low-impact class."
       }
     ]
   },
   {
     "org": "Preston Community Library",
     "url": "https://prestoncommunitylibrary.org/activity/knitting-for-beginners/",
-    "checked": "2026-12-18",
+    "checked": "2026-12-27",
     "events": [
       {
         "id": "brent-preston-knitting",
@@ -550,7 +565,7 @@
   {
     "org": "Preston Community Library",
     "url": "https://prestoncommunitylibrary.org/activity/yoga/",
-    "checked": "2026-12-18",
+    "checked": "2026-12-27",
     "resourceId": "brent-preston-community-library",
     "contact": "07801 697712",
     "venue": "Preston Community Library, Henry Cooper House, 160 Carlton Avenue East, Wembley, HA9 8PL",
@@ -599,7 +614,7 @@
   {
     "org": "Preston Community Library",
     "url": "https://prestoncommunitylibrary.org/activity/chess-club/",
-    "checked": "2026-12-18",
+    "checked": "2026-12-27",
     "events": [
       {
         "id": "brent-preston-chess",
@@ -630,7 +645,7 @@
   {
     "org": "QPR at Brent Hub",
     "url": "https://www.brenthub.co.uk/events-1",
-    "checked": "2026-12-18",
+    "checked": "2026-12-27",
     "events": [
       {
         "id": "brent-hub-keep-fit",
@@ -656,7 +671,7 @@
   {
     "org": "Destiny House International",
     "url": "https://www.brenthub.co.uk/events-1",
-    "checked": "2026-12-18",
+    "checked": "2026-12-27",
     "events": [
       {
         "id": "brent-hub-cafe",
@@ -697,14 +712,16 @@
         "description": "Learn to play guitar through Musicus classes at the community centre.",
         "contact": "020 3904 1994 or enquiries@brenthub.co.uk",
         "booking": "book",
-        "join": "Contact the hub about signing up."
+        "join": "Contact the hub about signing up.",
+        "status": "check",
+        "notes": "Still on the activities page but missing from the linked weekly timetable. Contact Brent Hub to confirm it is running."
       }
     ]
   },
   {
     "org": "Hillside Performing Arts",
     "url": "https://www.brenthub.co.uk/events-1",
-    "checked": "2026-12-18",
+    "checked": "2026-12-27",
     "events": [
       {
         "id": "brent-hub-street-dance",
@@ -730,7 +747,7 @@
   {
     "org": "Sufra NW London",
     "url": "https://www.sufra-nwlondon.org.uk/our-services/community-kitchen/",
-    "checked": "2026-12-18",
+    "checked": "2026-12-27",
     "events": [
       {
         "id": "brent-new-horizons-meal",
@@ -761,7 +778,7 @@
   {
     "org": "Laurence’s Larder and Sufra NW London",
     "url": "https://www.laurenceslarder.org.uk/",
-    "checked": "2026-12-18",
+    "checked": "2026-12-27",
     "events": [
       {
         "id": "brent-laurences-meal",
@@ -783,7 +800,8 @@
           "no-referral"
         ],
         "expect": "Use the main entrance on Willesden Lane. There’s a vegetarian option.",
-        "who": "Open to everyone. No referral needed."
+        "who": "Open to everyone. No referral needed.",
+        "join": "Use the main entrance on Willesden Lane."
       }
     ]
   },
@@ -811,14 +829,17 @@
           "no-referral"
         ],
         "expect": "Go in through the main entrance on Willesden Lane. Wi-Fi is available.",
-        "who": "Open to everyone. No referral needed."
+        "who": "Open to everyone. No referral needed.",
+        "status": "check",
+        "price": 0,
+        "notes": "The organised café timetable says 10.30am–2pm, but the same page’s FAQ says it closes at 4pm. Check the finish time and arts activity timing before visiting."
       }
     ]
   },
   {
     "org": "Sufra NW London",
     "url": "https://www.sufra-nwlondon.org.uk/our-services/refugee-support/",
-    "checked": "2026-12-18",
+    "checked": "2026-12-27",
     "resourceId": "brent-sufra-openarms",
     "contact": "020 3441 1335 or admin@sufra-nwlondon.org.uk",
     "venue": "New Horizons Centre, 1 Robson Avenue, London, NW10 3SG",
@@ -858,7 +879,7 @@
   {
     "org": "Sufra NW London",
     "url": "https://www.sufra-nwlondon.org.uk/our-services/community-garden/",
-    "checked": "2026-12-18",
+    "checked": "2026-12-27",
     "events": [
       {
         "id": "brent-sufra-volunteering",
@@ -912,7 +933,7 @@
   {
     "org": "Sport in Mind",
     "url": "https://www.sportinmind.org/Event/tai-chi-in-brent",
-    "checked": "2026-12-18",
+    "checked": "2026-12-27",
     "events": [
       {
         "id": "brent-sim-tai-chi",
@@ -929,19 +950,21 @@
         "description": "Join a weekly Tai chi session at any experience level, including for the first time.",
         "price": 0,
         "booking": "book",
-        "join": "Use the sign-up link on the organiser’s page. Check eligibility before attending.",
+        "join": "Register through the organiser’s sign-up form before joining.",
         "tags": [
           "beginner"
         ],
         "expect": "Daniele will meet you at the front door. Wear comfortable clothing. Equipment is provided.",
-        "notes": "No on-site parking."
+        "notes": "No on-site parking.",
+        "who": "People aged 17 and over experiencing mental health difficulties. Age 16 can attend with an accompanying adult after emailing Sport in Mind.",
+        "link": "https://www.sportinmind.org/online-sign-up"
       }
     ]
   },
   {
     "org": "Sport in Mind",
     "url": "https://www.sportinmind.org/event/pilates-in-brent",
-    "checked": "2026-12-18",
+    "checked": "2026-12-27",
     "events": [
       {
         "id": "brent-sim-pilates",
@@ -958,19 +981,21 @@
         "description": "Join a weekly Pilates session at any experience level, including for the first time.",
         "price": 0,
         "booking": "book",
-        "join": "Use the sign-up link on the organiser’s page. Check eligibility before attending.",
+        "join": "Register through the organiser’s sign-up form before joining.",
         "tags": [
           "beginner"
         ],
         "expect": "Christine will meet you inside. The organiser’s page shows which entrance to use. Wear comfortable clothing. Equipment is provided.",
-        "notes": "Paid parking in the Barham Park car park."
+        "notes": "Paid parking in the Barham Park car park.",
+        "who": "People aged 17 and over experiencing mental health difficulties. Age 16 can attend with an accompanying adult after emailing Sport in Mind.",
+        "link": "https://www.sportinmind.org/online-sign-up"
       }
     ]
   },
   {
     "org": "Sport in Mind",
     "url": "https://www.sportinmind.org/event/yoga-in-brent",
-    "checked": "2026-12-18",
+    "checked": "2026-12-27",
     "events": [
       {
         "id": "brent-sim-yoga",
@@ -987,19 +1012,21 @@
         "description": "Join a weekly Yoga session at any experience level, including for the first time.",
         "price": 0,
         "booking": "book",
-        "join": "Use the sign-up link on the organiser’s page. Check eligibility before attending.",
+        "join": "Register through the organiser’s sign-up form before joining.",
         "tags": [
           "beginner"
         ],
         "expect": "Come 5 to 10 minutes early. Reception will let you in, sign you in and show you the way to the hall. Wear comfortable clothing. Equipment is provided.",
-        "notes": "On-street parking nearby."
+        "notes": "On-street parking nearby.",
+        "who": "People aged 17 and over experiencing mental health difficulties. Age 16 can attend with an accompanying adult after emailing Sport in Mind.",
+        "link": "https://www.sportinmind.org/online-sign-up"
       }
     ]
   },
   {
     "org": "Sport in Mind",
     "url": "https://www.sportinmind.org/Event/zumba-in-brent",
-    "checked": "2026-12-18",
+    "checked": "2026-12-27",
     "events": [
       {
         "id": "brent-sim-zumba",
@@ -1016,12 +1043,14 @@
         "description": "Join a weekly Zumba session at any experience level, including for the first time.",
         "price": 0,
         "booking": "book",
-        "join": "Use the sign-up link on the organiser’s page. Check eligibility before attending.",
+        "join": "Register through the organiser’s sign-up form before joining.",
         "tags": [
           "beginner"
         ],
         "expect": "Meet Bea in the upstairs hall. Wear comfortable clothing. Equipment is provided.",
-        "notes": "No on-site parking."
+        "notes": "No on-site parking.",
+        "who": "People aged 17 and over experiencing mental health difficulties. Age 16 can attend with an accompanying adult after emailing Sport in Mind.",
+        "link": "https://www.sportinmind.org/online-sign-up"
       }
     ]
   },
@@ -1140,7 +1169,7 @@
   {
     "org": "Brent Council",
     "url": "https://www.eventbrite.co.uk/e/holocaust-memorial-day-2027-no-place-for-prejudice-tickets-2005013242582",
-    "checked": "2026-12-18",
+    "checked": "2026-12-27",
     "events": [
       {
         "id": "brent-brent-hmd-2027",
@@ -1155,14 +1184,16 @@
         "description": "Hear survivors’ stories and readings, and join a candle lighting ceremony in remembrance of victims of the Holocaust and other genocides.",
         "price": 0,
         "booking": "book",
-        "expect": "Food and refreshments will be available."
+        "expect": "Food and refreshments will be available.",
+        "deadline": "2027-01-28T20:00:00Z",
+        "join": "Register on Eventbrite before ticket sales close."
       }
     ]
   },
   {
     "org": "Brent Libraries, Culture and Heritage",
     "url": "https://www.eventbrite.co.uk/e/wembley-library-coffee-morning-parent-gay-lesbian-and-queer-tickets-2004718505014",
-    "checked": "2026-12-18",
+    "checked": "2026-12-27",
     "events": [
       {
         "id": "brent-helen-spedding",
@@ -1190,7 +1221,7 @@
   {
     "org": "Brent Libraries, Culture and Heritage",
     "url": "https://www.eventbrite.co.uk/e/lgbt-history-month-big-man-by-dean-atta-tickets-2005406061514",
-    "checked": "2026-12-18",
+    "checked": "2026-12-27",
     "events": [
       {
         "id": "brent-dean-atta",
@@ -1209,14 +1240,16 @@
         "tags": [
           "lgbtq"
         ],
-        "expect": "There will be time for audience questions and a book signing."
+        "expect": "There will be time for audience questions and a book signing.",
+        "deadline": "2027-02-04T18:30:00Z",
+        "join": "Register on Eventbrite before ticket sales close."
       }
     ]
   },
   {
     "org": "Streamcast team",
     "url": "https://www.eventbrite.co.uk/e/the-19th-streamcast-club-games-night-tickets-2006033651653",
-    "checked": "2026-12-18",
+    "checked": "2026-12-27",
     "events": [
       {
         "id": "brent-streamcast-club",
@@ -1235,7 +1268,9 @@
           "together"
         ],
         "expect": "You can bring friends. The team may take photos and film the session. Contact them in advance if you have concerns.",
-        "contact": "StreamcastTeam@gmail.com"
+        "contact": "StreamcastTeam@gmail.com",
+        "deadline": "2027-01-07T19:00:00Z",
+        "join": "Register on Eventbrite before ticket sales close."
       }
     ]
   },
@@ -1360,14 +1395,17 @@
         ],
         "join": "Book the course via Eventbrite. Check the finish time, as the listing gives both 5pm and 6pm.",
         "contact": "info@ultra.education",
-        "cost": "Optional donations."
+        "cost": "Optional donations.",
+        "status": "check",
+        "deadline": "2027-01-12T16:30:00Z",
+        "notes": "Provider’s event description says 4–5pm; its booking header says 4–6pm. Check session duration when booking."
       }
     ]
   },
   {
     "org": "Christian Creatives",
     "url": "https://www.eventbrite.co.uk/e/christian-creatives-january-2027-edition-tickets-2005387404711",
-    "checked": "2026-12-18",
+    "checked": "2026-12-27",
     "events": [
       {
         "id": "brent-christian-creatives",
@@ -1485,7 +1523,7 @@
   {
     "org": "St Cuthbert’s Church",
     "url": "https://www.stcuths.org/",
-    "checked": "2026-12-18",
+    "checked": "2026-12-27",
     "events": [
       {
         "id": "brent-cuthberts-memory",
@@ -1538,7 +1576,7 @@
   {
     "org": "St Cuthbert’s Church",
     "url": "https://www.stcuths.org/making-connections",
-    "checked": "2026-12-18",
+    "checked": "2026-12-27",
     "events": [
       {
         "id": "brent-cuthberts-family",
@@ -1568,7 +1606,7 @@
   {
     "org": "Willesden Jewish Cemetery",
     "url": "https://www.willesdenjewishcemetery.org.uk/events/gentle-walks",
-    "checked": "2026-12-18",
+    "checked": "2026-12-27",
     "events": [
       {
         "id": "brent-willesden-gentle",
@@ -1583,19 +1621,20 @@
         "description": "Explore the lives of people buried here on a gentle guided walk with time to sit and rest.",
         "booking": "book",
         "access": "Step-free route suitable for wheelchairs, with places to rest. Wheelchairs available on request. Guide dogs only.",
-        "price": 10,
-        "cost": "£8 concessions.",
+        "price": 15,
+        "cost": "£12 for students, seniors and United Synagogue members.",
         "tags": [
           "wheelchair"
         ],
-        "join": "Book ahead and bring valid photo ID. Up to 15 people can join."
+        "join": "Book ahead and bring valid photo ID. Up to 15 people can join.",
+        "link": "https://www.eventbrite.co.uk/e/2006134432090"
       }
     ]
   },
   {
     "org": "Willesden Jewish Cemetery",
-    "url": "https://www.willesdenjewishcemetery.org.uk/events/holocaust-walk",
-    "checked": "2026-12-18",
+    "url": "https://www.willesdenjewishcemetery.org.uk/events/holocaust-memorial-day",
+    "checked": "2026-12-27",
     "events": [
       {
         "id": "brent-willesden-refuge",
@@ -1611,14 +1650,15 @@
         "access": "Wheelchairs are available on request. Guide dogs only.",
         "price": 15,
         "cost": "£12 for students, seniors and United Synagogue members.",
-        "notes": "Allow about 75 minutes. Check the finish time when booking."
+        "end": "12:30",
+        "link": "https://www.eventbrite.co.uk/e/2007757684281"
       }
     ]
   },
   {
     "org": "Willesden Jewish Cemetery",
     "url": "https://www.willesdenjewishcemetery.org.uk/events/retail",
-    "checked": "2026-12-18",
+    "checked": "2026-12-27",
     "events": [
       {
         "id": "brent-willesden-retail",
@@ -1634,14 +1674,15 @@
         "booking": "book",
         "access": "Wheelchairs are available on request. Guide dogs only.",
         "price": 15,
-        "cost": "£12 for students, seniors and United Synagogue members."
+        "cost": "£12 for students, seniors and United Synagogue members.",
+        "link": "https://www.eventbrite.co.uk/e/2006393534071"
       }
     ]
   },
   {
     "org": "Willesden Jewish Cemetery",
-    "url": "https://www.willesdenjewishcemetery.org.uk/events/womenofwillesden",
-    "checked": "2026-12-18",
+    "url": "https://www.willesdenjewishcemetery.org.uk/events/women-of-willesden-international-womens-day",
+    "checked": "2026-12-27",
     "events": [
       {
         "id": "brent-willesden-women",
@@ -1657,14 +1698,15 @@
         "booking": "book",
         "access": "Wheelchairs are available on request. Guide dogs only.",
         "price": 15,
-        "cost": "£12 for students, seniors and United Synagogue members."
+        "cost": "£12 for students, seniors and United Synagogue members.",
+        "link": "https://www.eventbrite.co.uk/e/2007753525843"
       }
     ]
   },
   {
     "org": "Willesden Jewish Cemetery",
     "url": "https://www.willesdenjewishcemetery.org.uk/events/remembering-war",
-    "checked": "2026-12-18",
+    "checked": "2026-12-27",
     "events": [
       {
         "id": "brent-willesden-war",
@@ -1680,14 +1722,15 @@
         "booking": "book",
         "access": "Wheelchairs are available on request. Guide dogs only.",
         "price": 15,
-        "cost": "£12 for students, seniors and United Synagogue members."
+        "cost": "£12 for students, seniors and United Synagogue members.",
+        "link": "https://www.eventbrite.co.uk/e/2006245266599"
       }
     ]
   },
   {
     "org": "Willesden Jewish Cemetery",
     "url": "https://www.willesdenjewishcemetery.org.uk/events/stories-of-synagogues",
-    "checked": "2026-12-18",
+    "checked": "2026-12-27",
     "events": [
       {
         "id": "brent-willesden-synagogues",
@@ -1700,7 +1743,11 @@
         "start": "11:00",
         "end": "12:30",
         "description": "See foundation stones rescued from former synagogues and learn about the people who shaped their communities.",
-        "access": "Wheelchairs are available on request. Guide dogs only."
+        "access": "Wheelchairs are available on request. Guide dogs only.",
+        "price": 15,
+        "cost": "£12 for students, seniors and United Synagogue members.",
+        "booking": "book",
+        "link": "https://www.eventbrite.co.uk/e/2006245869402"
       }
     ]
   },

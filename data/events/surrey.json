@@ -21,7 +21,8 @@
           "days": [
             1
           ]
-        }
+        },
+        "checked": "2026-12-27"
       },
       {
         "id": "surrey-ymca-townhill",
@@ -34,7 +35,8 @@
           "days": [
             1
           ]
-        }
+        },
+        "checked": "2026-12-27"
       },
       {
         "id": "surrey-ymca-tadworth",
@@ -50,7 +52,8 @@
             1,
             3
           ]
-        }
+        },
+        "checked": "2026-12-27"
       },
       {
         "id": "surrey-ymca-langshott",
@@ -67,7 +70,8 @@
             2,
             4
           ]
-        }
+        },
+        "checked": "2026-12-27"
       },
       {
         "id": "surrey-ymca-redhill-waythrough",
@@ -85,7 +89,8 @@
             4
           ]
         },
-        "notes": "No walks on bank holidays."
+        "notes": "No walks on bank holidays.",
+        "checked": "2026-12-27"
       },
       {
         "id": "surrey-ymca-merstham",
@@ -103,7 +108,8 @@
             3
           ]
         },
-        "notes": "You can also meet the group at 11.30am where Nutfield Road meets Holmesdale Avenue, by the roundabout."
+        "notes": "You can also meet the group at 11.30am where Nutfield Road meets Holmesdale Avenue, by the roundabout.",
+        "checked": "2026-12-27"
       },
       {
         "id": "surrey-ymca-caterham",
@@ -116,7 +122,8 @@
           "days": [
             3
           ]
-        }
+        },
+        "checked": "2026-12-27"
       },
       {
         "id": "surrey-ymca-bletchingley-west",
@@ -130,7 +137,8 @@
             3
           ],
           "nth": 1
-        }
+        },
+        "checked": "2026-12-27"
       },
       {
         "id": "surrey-ymca-godstone",
@@ -146,7 +154,8 @@
             2,
             4
           ]
-        }
+        },
+        "checked": "2026-12-27"
       },
       {
         "id": "surrey-ymca-bletchingley-east",
@@ -160,7 +169,8 @@
             3
           ],
           "nth": 3
-        }
+        },
+        "checked": "2026-12-27"
       },
       {
         "id": "surrey-ymca-burgh-heath",
@@ -172,7 +182,8 @@
           "days": [
             3
           ]
-        }
+        },
+        "checked": "2026-12-27"
       },
       {
         "id": "surrey-ymca-limpsfield",
@@ -185,7 +196,8 @@
           "days": [
             4
           ]
-        }
+        },
+        "checked": "2026-12-27"
       },
       {
         "id": "surrey-ymca-earlswood",
@@ -199,7 +211,8 @@
             4
           ]
         },
-        "notes": "You can also join at Earlswood Lakes car park, Woodhatch Road RH2 7QH, at 11.15am."
+        "notes": "You can also join at Earlswood Lakes car park, Woodhatch Road RH2 7QH, at 11.15am.",
+        "checked": "2026-12-27"
       },
       {
         "id": "surrey-ymca-birchwood",
@@ -213,7 +226,8 @@
             4
           ],
           "nth": 4
-        }
+        },
+        "checked": "2026-12-27"
       },
       {
         "id": "surrey-ymca-priory",
@@ -226,7 +240,8 @@
           "days": [
             5
           ]
-        }
+        },
+        "checked": "2026-12-27"
       },
       {
         "id": "surrey-ymca-banstead",
@@ -239,7 +254,8 @@
           "days": [
             5
           ]
-        }
+        },
+        "checked": "2026-12-27"
       },
       {
         "id": "surrey-ymca-salfords",
@@ -253,7 +269,8 @@
             5
           ],
           "nth": 1
-        }
+        },
+        "checked": "2026-12-27"
       },
       {
         "id": "surrey-ymca-felland",
@@ -270,7 +287,8 @@
             3
           ]
         },
-        "access": "The route includes an uphill section."
+        "access": "The route includes an uphill section.",
+        "checked": "2026-12-27"
       },
       {
         "id": "surrey-ymca-macmillan",
@@ -292,7 +310,8 @@
         "tags": [
           "carers",
           "together"
-        ]
+        ],
+        "checked": "2026-12-27"
       },
       {
         "id": "surrey-ymca-whitebushes",
@@ -306,7 +325,8 @@
             6
           ],
           "nth": 3
-        }
+        },
+        "checked": "2026-12-27"
       },
       {
         "id": "surrey-ymca-roaming",
@@ -320,7 +340,8 @@
             6
           ]
         },
-        "cost": "The walk is free. Café refreshments are optional."
+        "cost": "The walk is free. Café refreshments are optional.",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -493,7 +514,8 @@
           "mental-health",
           "no-referral"
         ],
-        "resourceId": "surrey-mft-connections"
+        "resourceId": "surrey-mft-connections",
+        "checked": "2026-12-27"
       },
       {
         "id": "surrey-mft-molesey",
@@ -523,7 +545,8 @@
         "dates": [
           "2026-12-21"
         ],
-        "link": "https://www.maryfrancestrust.org.uk/calendar/"
+        "link": "https://www.maryfrancestrust.org.uk/calendar/",
+        "checked": "2026-12-27"
       },
       {
         "id": "surrey-mft-epsom-women",
@@ -551,7 +574,8 @@
           "no-referral",
           "women"
         ],
-        "resourceId": "surrey-mft-connections"
+        "resourceId": "surrey-mft-connections",
+        "checked": "2026-12-27"
       },
       {
         "id": "surrey-mft-epsom-coffee",
@@ -577,7 +601,8 @@
           "mental-health",
           "no-referral"
         ],
-        "resourceId": "surrey-mft-connections"
+        "resourceId": "surrey-mft-connections",
+        "checked": "2026-12-27"
       },
       {
         "id": "surrey-mft-epsom-autism",
@@ -682,7 +707,8 @@
         "dates": [
           "2026-12-21"
         ],
-        "link": "https://www.maryfrancestrust.org.uk/calendar/"
+        "link": "https://www.maryfrancestrust.org.uk/calendar/",
+        "checked": "2026-12-27"
       },
       {
         "id": "surrey-mft-leatherhead-men",
@@ -712,7 +738,8 @@
           "observe"
         ],
         "expect": "It’s fine to listen without saying anything. Check with the team about registration before coming.",
-        "resourceId": "surrey-mft-connections"
+        "resourceId": "surrey-mft-connections",
+        "checked": "2026-12-27"
       },
       {
         "id": "surrey-mft-ashtead-coffee",
@@ -733,12 +760,13 @@
         "booking": "book",
         "who": "Surrey residents aged 16+ looking for mental health or wellbeing support. You don’t need a diagnosis.",
         "join": "Register with Mary Frances Trust and have an initial appointment. Then contact the team to book and check the meeting point.",
-        "notes": "No sessions on bank holidays.",
+        "notes": "The activity poster says no booking, but general MFT joining guidance requires registration and reserving a place. Ask the team before attending. No sessions on bank holidays.",
         "tags": [
           "mental-health",
           "no-referral"
         ],
-        "resourceId": "surrey-mft-connections"
+        "resourceId": "surrey-mft-connections",
+        "status": "check"
       },
       {
         "id": "surrey-mft-online-yoga",
@@ -768,7 +796,8 @@
           "no-referral",
           "beginner"
         ],
-        "resourceId": "surrey-mft-connections"
+        "resourceId": "surrey-mft-connections",
+        "checked": "2026-12-27"
       },
       {
         "id": "surrey-mft-zumba",
@@ -969,7 +998,8 @@
           "beginner"
         ],
         "expect": "Bring water and trainers. The group provides tennis equipment.",
-        "resourceId": "surrey-mft-connections"
+        "resourceId": "surrey-mft-connections",
+        "checked": "2026-12-27"
       },
       {
         "id": "surrey-mft-epsom-downs",
@@ -989,7 +1019,7 @@
         },
         "who": "Surrey residents aged 16+ looking for mental health or wellbeing support. You don’t need a diagnosis.",
         "join": "Register with Mary Frances Trust first. Members can then join the walk on the day. Confirm the meeting point with the team.",
-        "notes": "The YMCA East Surrey walk timetable gives this meeting point. No walks on bank holidays.",
+        "notes": "For registered MFT clients. The current January timetable and YMCA timetable both confirm Thursdays at 11am; confirm the meeting point with the team. No walks on bank holidays.",
         "tags": [
           "mental-health",
           "no-referral"
@@ -999,7 +1029,6 @@
           "2026-12-24"
         ],
         "link": "https://www.maryfrancestrust.org.uk/calendar/",
-        "status": "check",
         "changes": {
           "2026-12-24": {
             "venue": "Contact Mary Frances Trust before travelling. The Christmas programme points to Walton, not the usual Epsom meeting point.",
@@ -1007,7 +1036,9 @@
             "notes": "The holiday calendar shows one walk at 11am in Elmbridge and links to the Walton poster. The usual Epsom walk is unconfirmed.",
             "link": "https://mft-wp.s3.eu-west-2.amazonaws.com/content/uploads/2026/12/09115957/MFT-calendar-Christmas-2026.pdf"
           }
-        }
+        },
+        "checked": "2026-12-27",
+        "booking": "drop"
       },
       {
         "id": "surrey-mft-circuits",
@@ -1064,7 +1095,8 @@
           "no-referral",
           "beginner"
         ],
-        "resourceId": "surrey-mft-connections"
+        "resourceId": "surrey-mft-connections",
+        "checked": "2026-12-27"
       },
       {
         "id": "surrey-mft-mindfulness",
@@ -1169,7 +1201,8 @@
           "no-referral",
           "beginner"
         ],
-        "resourceId": "surrey-mft-connections"
+        "resourceId": "surrey-mft-connections",
+        "checked": "2026-12-27"
       },
       {
         "id": "surrey-mft-art-tadworth",
@@ -1197,7 +1230,8 @@
           "no-referral",
           "beginner"
         ],
-        "resourceId": "surrey-mft-connections"
+        "resourceId": "surrey-mft-connections",
+        "checked": "2026-12-27"
       },
       {
         "id": "surrey-mft-craft-leatherhead",
@@ -1228,7 +1262,8 @@
         "dates": [
           "2026-12-22"
         ],
-        "link": "https://www.maryfrancestrust.org.uk/calendar/"
+        "link": "https://www.maryfrancestrust.org.uk/calendar/",
+        "checked": "2026-12-27"
       },
       {
         "id": "surrey-mft-sing",
@@ -1298,7 +1333,8 @@
         "dates": [
           "2026-12-21"
         ],
-        "link": "https://www.maryfrancestrust.org.uk/calendar/"
+        "link": "https://www.maryfrancestrust.org.uk/calendar/",
+        "checked": "2026-12-27"
       },
       {
         "id": "surrey-mft-book",
@@ -1356,7 +1392,8 @@
           "mental-health",
           "no-referral"
         ],
-        "resourceId": "surrey-mft-connections"
+        "resourceId": "surrey-mft-connections",
+        "checked": "2026-12-27"
       },
       {
         "id": "surrey-mft-epsom-garden",
@@ -1387,7 +1424,8 @@
         "dates": [
           "2026-12-22"
         ],
-        "link": "https://www.maryfrancestrust.org.uk/calendar/"
+        "link": "https://www.maryfrancestrust.org.uk/calendar/",
+        "checked": "2026-12-27"
       },
       {
         "id": "surrey-mft-bipolar",
@@ -1493,7 +1531,8 @@
           "adults",
           "disability",
           "together"
-        ]
+        ],
+        "checked": "2026-12-27"
       },
       {
         "id": "surrey-ymca-boccia",
@@ -1516,7 +1555,8 @@
           "together",
           "wheelchair",
           "beginner"
-        ]
+        ],
+        "checked": "2026-12-27"
       },
       {
         "id": "surrey-ymca-trampolining",
@@ -1534,7 +1574,8 @@
         "tags": [
           "adults",
           "disability"
-        ]
+        ],
+        "checked": "2026-12-27"
       },
       {
         "id": "surrey-ymca-multisport-wednesday",
@@ -1554,7 +1595,8 @@
           "adults",
           "disability",
           "together"
-        ]
+        ],
+        "checked": "2026-12-27"
       },
       {
         "id": "surrey-ymca-multisport-friday",
@@ -1574,7 +1616,8 @@
           "adults",
           "disability",
           "together"
-        ]
+        ],
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -1713,11 +1756,14 @@
           "2027-01-07"
         ],
         "booking": "book",
-        "join": "Check price and book the course through the organiser. This listing shows the first session only. Booking closes at 10am on 6 January.",
+        "join": "Book the course through Eventbrite by 10am on 6 January. This listing shows the first class only.",
         "access": "There are stairs with a handrail up to the first-floor classroom.",
         "notes": "Thursday mornings until 22 April with breaks for half term and Easter. The cathedral session meets at the cathedral.",
         "contact": "Guildford Museum 01483 444751",
-        "deadline": "2027-01-06T10:00:00Z"
+        "deadline": "2027-01-06T10:00:00Z",
+        "checked": "2026-12-27",
+        "price": 110,
+        "cost": "£110 for the 13-class course, including Eventbrite booking fees."
       }
     ]
   },
@@ -1803,7 +1849,8 @@
             "notes": "The museum closes early on Christmas Eve."
           }
         },
-        "notes": "Last entry is normally 4pm."
+        "notes": "Last entry is normally 4pm.",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -1830,7 +1877,8 @@
         "price": 0,
         "access": "Steps at the entrance. Ask staff about the portable ramp. The toilet has limited space and cannot accommodate a wheelchair. Hearing loops at reception and in the temporary exhibition gallery.",
         "link": "https://www.guildford.gov.uk/article/21723/Visiting-Guildford-Museum?ccp=true",
-        "notes": "Last entry at 3.30pm."
+        "notes": "Last entry at 3.30pm.",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -1874,7 +1922,9 @@
             "end": "15:00"
           }
         },
-        "notes": "Last entry is half an hour before closing."
+        "notes": "Last entry is half an hour before closing.",
+        "checked": "2026-12-27",
+        "access": "Two steps at the entrance with handrails; a call bell is available. Read the Guildford House access guide before travelling."
       }
     ]
   },
@@ -2531,7 +2581,8 @@
           "2027-02-09": {
             "link": "https://www.meetup.com/guildford-board-games-club/events/rmhdcvykcdbmb/"
           }
-        }
+        },
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -2570,7 +2621,8 @@
             "link": "https://www.meetup.com/guildford-board-games-club/events/317543973/",
             "venue": "Assembly Room, Guildford Institute, Ward Street, Guildford GU1 4LH"
           }
-        }
+        },
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -2609,7 +2661,8 @@
           "2027-01-13": {
             "link": "https://www.meetup.com/surrey-girl-gamers/events/dxtlbvykccbrb/"
           }
-        }
+        },
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -2634,7 +2687,8 @@
           "alone",
           "together"
         ],
-        "join": "Check attendance on Meetup. You can come alone or with a friend."
+        "join": "Check attendance on Meetup. You can come alone or with a friend.",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -2701,7 +2755,8 @@
             "end": "21:00",
             "venue": "Guildford Spectrum Leisure Complex, Arena A, courts 4 and 5, Guildford"
           }
-        }
+        },
+        "checked": "2026-12-27"
       }
     ]
   },

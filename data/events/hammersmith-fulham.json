@@ -284,7 +284,8 @@
           "days": [
             2
           ]
-        }
+        },
+        "checked": "2026-12-27"
       },
       {
         "id": "hammersmith-fulham-na-fri",
@@ -296,7 +297,8 @@
           "days": [
             5
           ]
-        }
+        },
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -321,7 +323,8 @@
         },
         "tags": [
           "recovery"
-        ]
+        ],
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -349,7 +352,8 @@
         ],
         "price": 0,
         "who": "For people who want to stop drinking.",
-        "cost": "No membership fee. Members can contribute voluntarily."
+        "cost": "No membership fee. Members can contribute voluntarily.",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -466,7 +470,8 @@
         ],
         "dates": [
           "2027-01-04"
-        ]
+        ],
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -639,7 +644,8 @@
         "price": 10,
         "booking": "drop",
         "expect": "Materials are provided. There is no tutor.",
-        "join": "Register online or come along on the night."
+        "join": "Register online or come along on the night.",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -666,7 +672,8 @@
         "tags": [
           "adults"
         ],
-        "booking": "book"
+        "booking": "book",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -686,7 +693,8 @@
         "description": "Listen to two hours of live swing and big band jazz.",
         "dates": [
           "2027-01-23"
-        ]
+        ],
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -711,7 +719,9 @@
         ],
         "price": 0,
         "booking": "drop",
-        "cost": "Donations to the musicians are welcome."
+        "cost": "Donations to the musicians are welcome.",
+        "status": "check",
+        "join": "The centre lists this as a free drop-in. Its linked registration page has ended; check with reception before travelling."
       }
     ]
   },
@@ -744,8 +754,9 @@
           "together",
           "carers"
         ],
-        "join": "Book through Eventbrite or at reception.",
-        "expect": "The team will be there to help. There is no pressure to dance."
+        "join": "Book at reception. The linked Eventbrite page shows different dates; check the date with the centre before going.",
+        "expect": "The team will be there to help. There is no pressure to dance.",
+        "status": "check"
       }
     ]
   },
@@ -772,7 +783,9 @@
           "2027-03-22"
         ],
         "price": 15,
-        "booking": "book"
+        "booking": "book",
+        "status": "check",
+        "join": "Book on Eventbrite through the centre page. Check the specific date before booking."
       }
     ]
   },
@@ -802,7 +815,8 @@
           "beginner"
         ],
         "who": "Everyone is welcome, including complete beginners.",
-        "expect": "You can bring vegetables or other ingredients to share."
+        "expect": "You can bring vegetables or other ingredients to share.",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -879,7 +893,8 @@
         "booking": "drop",
         "join": "Use the 4 February booking link or drop in. Booking includes pizza and a soft drink.",
         "link": "https://www.eventbrite.co.uk/e/pizza-programming-we-want-to-hear-from-our-community-tickets-2005291120723?aff=ebdssbdestsearch",
-        "price": 0
+        "price": 0,
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -959,7 +974,8 @@
         "tags": [
           "family",
           "together"
-        ]
+        ],
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -983,7 +999,8 @@
         "who": "People over 50.",
         "tags": [
           "older"
-        ]
+        ],
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -1010,7 +1027,8 @@
         "tags": [
           "alone",
           "together"
-        ]
+        ],
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -1077,7 +1095,8 @@
         ],
         "dates": [
           "2027-01-09"
-        ]
+        ],
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -1529,7 +1548,8 @@
         "end": "21:00",
         "venue": "The Queen’s Head, 13 Brook Green, Hammersmith, London",
         "description": "Meet other readers in a pub to discuss Palace Walk by Naguib Mahfouz.",
-        "join": "Check costs and meeting details on the book club’s Meetup page."
+        "join": "Check costs and meeting details on the book club’s Meetup page.",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -1549,7 +1569,8 @@
         "end": "21:00",
         "venue": "The Queen’s Head, 13 Brook Green, Hammersmith, London",
         "description": "Join a pub discussion of Daphne du Maurier’s novel Jamaica Inn, set on Bodmin Moor.",
-        "join": "Check costs and joining details on the book club’s Meetup page."
+        "join": "Check costs and joining details on the book club’s Meetup page.",
+        "checked": "2026-12-27"
       }
     ]
   }

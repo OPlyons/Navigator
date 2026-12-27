@@ -2,7 +2,7 @@
   {
     "org": "Age UK Hillingdon, Harrow and Brent",
     "url": "https://www.ageuk.org.uk/hillingdonharrowandbrent/activities-and-events/harrow-clubs-and-activities/",
-    "checked": "2026-12-18",
+    "checked": "2026-12-27",
     "resourceId": "harrow-ageuk",
     "events": [
       {
@@ -93,7 +93,9 @@
         },
         "description": "Bring your own materials and meet other people who enjoy making things.",
         "contact": "stanmore.library@harrowlibraries.org.uk",
-        "join": "Contact the library about booking in advance."
+        "join": "Contact the library to book. Bring your own materials.",
+        "checked": "2026-12-27",
+        "booking": "book"
       },
       {
         "id": "harrow-stanmore-chess",
@@ -112,7 +114,8 @@
         "who": "All ages and playing levels welcome.",
         "tags": [
           "beginner"
-        ]
+        ],
+        "checked": "2026-12-27"
       },
       {
         "id": "harrow-greenhill-reading",
@@ -130,7 +133,8 @@
         "description": "Meet other readers for a monthly group at Greenhill Library.",
         "contact": "greenhill.library@harrowlibraries.org.uk",
         "join": "Contact the library to check there’s space.",
-        "who": "Everyone welcome."
+        "who": "Everyone welcome.",
+        "checked": "2026-12-27"
       },
       {
         "id": "harrow-kenton-reading",
@@ -148,7 +152,8 @@
         "description": "Meet other readers for a monthly group at Kenton Library.",
         "contact": "kenton.library@harrowlibraries.org.uk",
         "join": "Contact the library to check there’s space.",
-        "who": "Everyone welcome."
+        "who": "Everyone welcome.",
+        "checked": "2026-12-27"
       },
       {
         "id": "harrow-pinner-reading1",
@@ -184,7 +189,8 @@
         "description": "Meet other readers for a monthly group at Pinner Library.",
         "contact": "pinner.library@harrowlibraries.org.uk",
         "join": "Contact the library to check there’s space.",
-        "who": "Everyone welcome."
+        "who": "Everyone welcome.",
+        "checked": "2026-12-27"
       },
       {
         "id": "harrow-pinner-reading3",
@@ -202,7 +208,8 @@
         "description": "Meet other readers for a monthly group at Pinner Library.",
         "contact": "pinner.library@harrowlibraries.org.uk",
         "join": "Contact the library to check there’s space.",
-        "who": "Everyone welcome."
+        "who": "Everyone welcome.",
+        "checked": "2026-12-27"
       },
       {
         "id": "harrow-wealdstone-reading",
@@ -220,14 +227,15 @@
         "description": "Meet other readers for a monthly group at Wealdstone Library.",
         "contact": "wealdstone.library@harrowlibraries.org.uk",
         "join": "Contact the library to check there’s space.",
-        "who": "Everyone welcome."
+        "who": "Everyone welcome.",
+        "checked": "2026-12-27"
       }
     ]
   },
   {
     "org": "Harrow Libraries",
     "url": "https://www.harrow.gov.uk/libraries/childrens-library-service",
-    "checked": "2026-12-18",
+    "checked": "2026-12-27",
     "resourceId": "harrow-libraries",
     "tags": [
       "family",
@@ -347,7 +355,8 @@
             "link": "https://www.harrow.gov.uk/libraries/childrens-library-service/2",
             "notes": "This interactive session is for children aged 4 and over."
           }
-        }
+        },
+        "price": 0
       },
       {
         "id": "harrow-pinner-story-time",
@@ -363,7 +372,8 @@
         },
         "description": "Listen to children’s stories together at Pinner Library.",
         "contact": "pinner.library@harrowlibraries.org.uk",
-        "who": "For children. Check the age range with the branch."
+        "who": "For children. Check the age range with the branch.",
+        "price": 0
       },
       {
         "id": "harrow-stanmore-story-time",
@@ -379,7 +389,8 @@
         },
         "description": "Listen to children’s stories together at Stanmore Library.",
         "contact": "stanmore.library@harrowlibraries.org.uk",
-        "who": "For children. Check the age range with the branch."
+        "who": "For children. Check the age range with the branch.",
+        "price": 0
       }
     ]
   },
@@ -420,7 +431,7 @@
   {
     "org": "Harrow Health Walks",
     "url": "https://www.harrowrec.org.uk/",
-    "checked": "2026-12-18",
+    "checked": "2026-12-27",
     "events": [
       {
         "id": "harrow-rec-womens-walk",
@@ -450,7 +461,7 @@
   {
     "org": "Harrow Tai Chi for Health",
     "url": "https://www.harrowrec.org.uk/",
-    "checked": "2026-12-18",
+    "checked": "2026-12-27",
     "events": [
       {
         "id": "harrow-rec-tai-chi",
@@ -468,14 +479,14 @@
         "price": 0,
         "booking": "drop",
         "contact": "info@harrowrec.org.uk",
-        "expect": "Look for the group by the green canopy near the café or on the basketball court."
+        "expect": "Meet by the green canopy near the café or at the basketball court."
       }
     ]
   },
   {
     "org": "Harrow Recreation Ground Users Association",
     "url": "https://www.harrowrec.org.uk/",
-    "checked": "2026-12-18",
+    "checked": "2026-12-27",
     "events": [
       {
         "id": "harrow-rec-exercise",
@@ -492,7 +503,7 @@
         "description": "Exercise outdoors in a group and stay for a chat in the café if you like.",
         "booking": "drop",
         "contact": "info@harrowrec.org.uk",
-        "expect": "Look for the group on the grass near the tennis courts or at the basketball court."
+        "expect": "Meet on grass near the tennis courts or at the basketball court."
       }
     ]
   },
@@ -551,7 +562,7 @@
   {
     "org": "Harrow Council",
     "url": "https://www.harrow.gov.uk/conversationcafe",
-    "checked": "2026-12-18",
+    "checked": "2026-12-27",
     "resourceId": "harrow-conversation-cafe",
     "access": "The council describes this venue as accessible. Translation is not provided.",
     "expect": "Arrive at the start as spaces are limited. Bring proof of address. You can bring an English-speaking friend or relative to translate.",
@@ -1046,7 +1057,7 @@
   {
     "org": "Friends of Headstone Manor Park",
     "url": "https://www.headstonemanorpark.org/naturewalks",
-    "checked": "2026-12-18",
+    "checked": "2026-12-27",
     "resourceId": "harrow-headstone-park-friends",
     "venue": "Outside the Moat Café, Headstone Manor Park, Pinner View, Harrow, HA2 6PX",
     "category": "walk",
@@ -1220,7 +1231,7 @@
   {
     "org": "The Conservation Volunteers",
     "url": "https://www2.tcv.org.uk/cgi-bin/volunteer/local-activities?g=4428",
-    "checked": "2026-12-18",
+    "checked": "2026-12-27",
     "category": "volunteer",
     "join": "Contact the team before setting out to check the meeting point, spaces and what to bring.",
     "contact": "07483 045713",
@@ -1465,7 +1476,7 @@
   {
     "org": "Pinner Local History Society",
     "url": "https://www.pinnerlhs.org.uk/programme/",
-    "checked": "2026-12-18",
+    "checked": "2026-12-27",
     "venue": "Pinner Village Hall, Chapel Lane Car Park, Pinner, HA5 1AA",
     "category": "culture",
     "cost": "£3 suggested donation for visitors",

@@ -486,7 +486,6 @@
           ]
         },
         "start": "20:00",
-        "end": "21:00",
         "tags": [
           "mental-health",
           "no-referral",
@@ -494,10 +493,12 @@
         ],
         "price": 0,
         "booking": "book",
-        "join": "Sign up using the group’s website. No diagnosis or referral needed.",
+        "join": "Check the eligibility and peer support code on the join page, then register for free. A host will email with session details. No referral or diagnosis needed.",
         "expect": "After a check-in you’ll join a group of five or six. You can just listen until you feel ready to speak.",
         "venue": "Online",
-        "mode": "online"
+        "mode": "online",
+        "checked": "2026-12-27",
+        "who": "Adults over 18 living in the UK affected by social anxiety. The organiser says the group is not suitable for people with severe depression, bipolar disorder, a personality disorder or experience of psychosis."
       }
     ]
   },
@@ -526,7 +527,8 @@
         "who": "Check the meeting page for attendance guidance.",
         "venue": "Online",
         "mode": "online",
-        "resourceId": "wider-cocaine-anonymous"
+        "resourceId": "wider-cocaine-anonymous",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -554,7 +556,8 @@
         "who": "Open meeting. Anyone may attend.",
         "venue": "Online",
         "mode": "online",
-        "resourceId": "wider-cocaine-anonymous"
+        "resourceId": "wider-cocaine-anonymous",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -583,7 +586,8 @@
         "who": "Check the meeting page for attendance guidance.",
         "venue": "Online",
         "mode": "online",
-        "resourceId": "wider-cocaine-anonymous"
+        "resourceId": "wider-cocaine-anonymous",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -613,7 +617,8 @@
         "who": "Women’s meeting. Check the organiser’s guidance before joining.",
         "venue": "Online",
         "mode": "online",
-        "resourceId": "wider-cocaine-anonymous"
+        "resourceId": "wider-cocaine-anonymous",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -641,7 +646,8 @@
         "who": "Open meeting. Anyone may attend.",
         "venue": "Online",
         "mode": "online",
-        "resourceId": "wider-cocaine-anonymous"
+        "resourceId": "wider-cocaine-anonymous",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -669,7 +675,8 @@
         "who": "Open meeting. Anyone may attend.",
         "venue": "Online",
         "mode": "online",
-        "resourceId": "wider-cocaine-anonymous"
+        "resourceId": "wider-cocaine-anonymous",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -698,7 +705,8 @@
         "who": "Open meeting. Anyone may attend.",
         "venue": "Online",
         "mode": "online",
-        "resourceId": "wider-cocaine-anonymous"
+        "resourceId": "wider-cocaine-anonymous",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -727,7 +735,8 @@
         "who": "Women’s meeting. Check the organiser’s guidance before joining.",
         "venue": "Online",
         "mode": "online",
-        "resourceId": "wider-cocaine-anonymous"
+        "resourceId": "wider-cocaine-anonymous",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -763,7 +772,8 @@
         ],
         "dates": [
           "2027-01-08"
-        ]
+        ],
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -798,7 +808,8 @@
           "2026-12-26",
           "2027-01-02"
         ],
-        "link": "https://foodcycle.org.uk/community-meals-during-the-festive-period/"
+        "link": "https://foodcycle.org.uk/community-meals-during-the-festive-period/",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -833,7 +844,8 @@
           "2026-12-23",
           "2026-12-30"
         ],
-        "link": "https://foodcycle.org.uk/community-meals-during-the-festive-period/"
+        "link": "https://foodcycle.org.uk/community-meals-during-the-festive-period/",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -870,7 +882,8 @@
         ],
         "dates": [
           "2027-01-07"
-        ]
+        ],
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -906,7 +919,8 @@
         ],
         "dates": [
           "2027-01-07"
-        ]
+        ],
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -943,7 +957,8 @@
         ],
         "dates": [
           "2027-01-08"
-        ]
+        ],
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -979,7 +994,8 @@
         ],
         "dates": [
           "2027-01-06"
-        ]
+        ],
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -1050,7 +1066,8 @@
         ],
         "dates": [
           "2027-01-07"
-        ]
+        ],
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -1086,7 +1103,8 @@
         ],
         "dates": [
           "2027-01-06"
-        ]
+        ],
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -1123,7 +1141,8 @@
         ],
         "dates": [
           "2027-01-07"
-        ]
+        ],
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -1160,7 +1179,8 @@
         ],
         "dates": [
           "2027-01-09"
-        ]
+        ],
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -1198,7 +1218,8 @@
         ],
         "dates": [
           "2027-01-12"
-        ]
+        ],
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -1235,7 +1256,8 @@
         ],
         "dates": [
           "2027-01-08"
-        ]
+        ],
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -1272,7 +1294,8 @@
         ],
         "dates": [
           "2027-01-10"
-        ]
+        ],
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -1305,7 +1328,8 @@
         "access": "FoodCycle lists a level venue. Accessible toilet available. No designated disabled parking.",
         "tags": [
           "family"
-        ]
+        ],
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -1481,7 +1505,8 @@
         "tags": [
           "older",
           "women"
-        ]
+        ],
+        "checked": "2026-12-27"
       },
       {
         "id": "wider-portsoken-dance",
@@ -1499,7 +1524,9 @@
         "tags": [
           "older",
           "women"
-        ]
+        ],
+        "status": "paused",
+        "notes": "Current Age UK exercise timetable no longer lists Movement to Music. Check with the organiser before attending."
       },
       {
         "id": "wider-city-yoga",
@@ -1516,7 +1543,9 @@
           "older"
         ],
         "venue": "Online",
-        "mode": "online"
+        "mode": "online",
+        "checked": "2026-12-27",
+        "who": "Men and women aged 55 and over."
       },
       {
         "id": "wider-city-taichi",
@@ -1534,7 +1563,26 @@
         "tags": [
           "older",
           "beginner"
-        ]
+        ],
+        "checked": "2026-12-27"
+      },
+      {
+        "id": "wider-portsoken-seated",
+        "name": "Seated exercise for women aged 55+",
+        "category": "move",
+        "description": "Gentle seated exercise followed by refreshments and a social activity, such as crafts or board games.",
+        "venue": "Portsoken Community Centre, 20 Little Somerset Street, London E1 8AH",
+        "start": "11:00",
+        "end": "12:00",
+        "who": "Women aged 55 and over.",
+        "join": "Email Alice for details and to check whether the group is right for you.",
+        "contact": "Alice.Westlake@ageukcityoflondon.org.uk",
+        "rule": {
+          "days": [
+            3
+          ]
+        },
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -1848,7 +1896,10 @@
         },
         "start": "10:00",
         "end": "13:00",
-        "expect": "Stay for part of the morning or just come for a hot drink and chat at 11.30am."
+        "expect": "Stay for part of the morning or just come for a hot drink and chat at 11.30am.",
+        "checked": "2026-12-27",
+        "who": "All ages. Under-16s must be supervised by a responsible adult and need advance written consent from a parent or guardian.",
+        "notes": "Arrive before 10am, as the group usually leaves the meeting point within minutes. Wear sturdy shoes and clothes for the weather. Tools, gloves and refreshments provided."
       },
       {
         "id": "wider-east-ham-sat",
@@ -1883,11 +1934,13 @@
           ]
         },
         "start": "10:00",
-        "end": "14:00",
+        "end": "13:00",
         "price": 0,
         "who": "Everyone is welcome.",
         "venue": "Lloyd Park, Forest Road, London E17 4PP",
-        "contact": "lloydpark.vols@groundwork.org.uk or 07912 271961"
+        "contact": "lloydpark.vols@groundwork.org.uk or 07912 271961",
+        "status": "check",
+        "notes": "The organiser lists gardening until 1pm, council event header says 2pm and the volunteer opportunity page says it is full. Contact the organiser before attending; do not assume new spaces are available."
       }
     ]
   },
@@ -1913,7 +1966,8 @@
         "who": "Everyone is welcome.",
         "venue": "Church Lane Community Garden, Harold Road, London E11 4QY",
         "contact": "cg@transitionleytonstone.org.uk",
-        "notes": "In December and January the garden only runs Saturday sessions."
+        "notes": "In December and January the garden only runs Saturday sessions.",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -1937,7 +1991,8 @@
         "price": 0,
         "who": "Everyone is welcome.",
         "venue": "Russell Road, Bakers Arms, London E10 7ES",
-        "contact": "enquiries@leytonorienttrust.org"
+        "contact": "enquiries@leytonorienttrust.org",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -1964,7 +2019,8 @@
         "price": 0,
         "who": "Everyone is welcome.",
         "venue": "St Mary’s Church, 8 Church End, London E17 9RJ",
-        "contact": "tim@stmaryswalthamstow.org"
+        "contact": "tim@stmaryswalthamstow.org",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -2022,7 +2078,8 @@
         "end": "12:00",
         "booking": "drop",
         "join": "Meet the group at the starting point. No booking needed.",
-        "venue": "Outside the Chingdale Centre, 19 Chingdale Road, London E4 6HZ"
+        "venue": "Outside the Chingdale Centre, 19 Chingdale Road, London E4 6HZ",
+        "checked": "2026-12-27"
       },
       {
         "id": "wider-walk-bury-stroll",
@@ -2037,7 +2094,8 @@
         "end": "11:00",
         "booking": "drop",
         "join": "Meet the group at the starting point. No booking needed.",
-        "venue": "Outside Bury Road car park, Chingford, London E4 6AR"
+        "venue": "Outside Bury Road car park, Chingford, London E4 6AR",
+        "checked": "2026-12-27"
       },
       {
         "id": "wider-walk-north-chingford",
@@ -2052,7 +2110,8 @@
         "end": "12:30",
         "booking": "drop",
         "join": "Meet the group at the starting point. No booking needed.",
-        "venue": "Outside Bury Road car park, Chingford, London E4 6AR"
+        "venue": "Outside Bury Road car park, Chingford, London E4 6AR",
+        "checked": "2026-12-27"
       },
       {
         "id": "wider-walk-leyton-stroll",
@@ -2066,7 +2125,8 @@
         "start": "11:00",
         "booking": "drop",
         "join": "Meet the group at the starting point. No booking needed.",
-        "venue": "Leyton Sports Ground, London E10 6PV"
+        "venue": "Leyton Sports Ground, London E10 6PV",
+        "checked": "2026-12-27"
       },
       {
         "id": "wider-walk-st-james",
@@ -2081,7 +2141,8 @@
         "end": "12:00",
         "booking": "drop",
         "join": "Meet the group at the starting point. No booking needed.",
-        "venue": "Outside St James Street station, Walthamstow, London E17 7PJ"
+        "venue": "Outside St James Street station, Walthamstow, London E17 7PJ",
+        "checked": "2026-12-27"
       },
       {
         "id": "wider-walk-davies-lane",
@@ -2096,7 +2157,8 @@
         "end": "12:00",
         "booking": "drop",
         "join": "Meet the group at the starting point. No booking needed.",
-        "venue": "Pastures Centre, 15 Davies Lane, Leytonstone, London E11 3DR"
+        "venue": "Pastures Centre, 15 Davies Lane, Leytonstone, London E11 3DR",
+        "checked": "2026-12-27"
       },
       {
         "id": "wider-walk-jubilee-monthly",
@@ -2112,7 +2174,8 @@
         "end": "12:30",
         "booking": "drop",
         "join": "Meet the group at the starting point. No booking needed.",
-        "venue": "KukooLaLa Cafe, Leyton Jubilee Park, London E10 7BL"
+        "venue": "KukooLaLa Cafe, Leyton Jubilee Park, London E10 7BL",
+        "checked": "2026-12-27"
       },
       {
         "id": "wider-walk-langthorne",
@@ -2127,7 +2190,8 @@
         "end": "11:45",
         "booking": "drop",
         "join": "Meet the group at the starting point. No booking needed.",
-        "venue": "Langthorne Park, High Road Leytonstone entrance, London E11 4JT"
+        "venue": "Langthorne Park, High Road Leytonstone entrance, London E11 4JT",
+        "checked": "2026-12-27"
       },
       {
         "id": "wider-walk-walthamstow-village",
@@ -2142,7 +2206,8 @@
         "end": "15:00",
         "booking": "drop",
         "join": "Meet the group at the starting point. No booking needed.",
-        "venue": "Waltham Forest Community Hub, 18A Orford Road, London E17 9LN"
+        "venue": "Waltham Forest Community Hub, 18A Orford Road, London E17 9LN",
+        "checked": "2026-12-27"
       },
       {
         "id": "wider-walk-jubilee-weekly",
@@ -2157,7 +2222,8 @@
         "end": "12:30",
         "booking": "drop",
         "join": "Meet the group at the starting point. No booking needed.",
-        "venue": "KukooLaLa Cafe, Leyton Jubilee Park, London E10 7BL"
+        "venue": "KukooLaLa Cafe, Leyton Jubilee Park, London E10 7BL",
+        "checked": "2026-12-27"
       },
       {
         "id": "wider-walk-claremont",
@@ -2174,7 +2240,8 @@
         "end": "13:30",
         "booking": "drop",
         "join": "Meet the group at the starting point. No booking needed.",
-        "venue": "Claremont Medical Centre, Walthamstow, London E17 5RJ"
+        "venue": "Claremont Medical Centre, Walthamstow, London E17 5RJ",
+        "checked": "2026-12-27"
       },
       {
         "id": "wider-walk-bury-brisk",
@@ -2189,7 +2256,8 @@
         "end": "11:00",
         "booking": "drop",
         "join": "Meet the group at the starting point. No booking needed.",
-        "venue": "Outside Bury Road car park, Chingford, London E4 6AR"
+        "venue": "Outside Bury Road car park, Chingford, London E4 6AR",
+        "checked": "2026-12-27"
       },
       {
         "id": "wider-walk-wood-street",
@@ -2204,7 +2272,8 @@
         "end": "11:45",
         "booking": "drop",
         "join": "Meet the group at the starting point. No booking needed.",
-        "venue": "Outside Wood Street Overground station, Wood Street, Walthamstow, London E17 3LX"
+        "venue": "Outside Wood Street Overground station, Wood Street, Walthamstow, London E17 3LX",
+        "checked": "2026-12-27"
       },
       {
         "id": "wider-walk-leytonstone",
@@ -2219,7 +2288,8 @@
         "end": "11:30",
         "booking": "drop",
         "join": "Meet the group at the starting point. No booking needed.",
-        "venue": "Outside Tesco Superstore, Gainsborough Road, Leytonstone, London E11 1HT"
+        "venue": "Outside Tesco Superstore, Gainsborough Road, Leytonstone, London E11 1HT",
+        "checked": "2026-12-27"
       },
       {
         "id": "wider-walk-highams-park",
@@ -2234,7 +2304,8 @@
         "end": "12:30",
         "booking": "drop",
         "join": "Meet the group at the starting point. No booking needed.",
-        "venue": "Humphrys Cafe, The Highams Park, London IG8 9RF"
+        "venue": "Humphrys Cafe, The Highams Park, London IG8 9RF",
+        "checked": "2026-12-27"
       },
       {
         "id": "wider-walk-peace",
@@ -2249,7 +2320,8 @@
         "end": "11:30",
         "booking": "drop",
         "join": "Meet the group at the starting point. No booking needed.",
-        "venue": "Outside St James Street station, Walthamstow, London E17 7PJ"
+        "venue": "Outside St James Street station, Walthamstow, London E17 7PJ",
+        "checked": "2026-12-27"
       },
       {
         "id": "wider-walk-crawley",
@@ -2266,7 +2338,8 @@
         "end": "12:00",
         "booking": "drop",
         "join": "Meet the group at the starting point. No booking needed.",
-        "venue": "Leyton Sports Ground, opposite Crawley Road Medical Centre, London E10 6PY"
+        "venue": "Leyton Sports Ground, opposite Crawley Road Medical Centre, London E10 6PY",
+        "checked": "2026-12-27"
       },
       {
         "id": "wider-walk-nordic",
@@ -2281,7 +2354,8 @@
         "end": "11:30",
         "booking": "book",
         "join": "Email the Feel Good team to register before attending.",
-        "venue": "Church Lane side of Leytonstone station, London E11 1HE"
+        "venue": "Church Lane side of Leytonstone station, London E11 1HE",
+        "checked": "2026-12-27"
       },
       {
         "id": "wider-walk-steps-checks",
@@ -2300,7 +2374,8 @@
         "who": "Women only.",
         "tags": [
           "women"
-        ]
+        ],
+        "checked": "2026-12-27"
       },
       {
         "id": "wider-walk-ace",
@@ -2315,7 +2390,9 @@
         "end": "14:00",
         "booking": "book",
         "join": "Book through the link on the council page. If no dates appear, contact the Feel Good team before travelling.",
-        "venue": "Outside Lee Valley Ice Centre, Lea Bridge Road, London E10 7QL"
+        "venue": "Outside Lee Valley Ice Centre, Lea Bridge Road, London E10 7QL",
+        "status": "check",
+        "notes": "Council lists Sunday walks, but the booking calendar shows no upcoming dates. Check with the Feel Good team before travelling. No walks on bank holidays."
       }
     ]
   },
@@ -2588,7 +2665,8 @@
         "venue": "The Thirsty Bear, 62 Stamford Street, London SE1 9LX",
         "booking": "drop",
         "cost": "No entry fee. The hosts ask you to support the pub by buying food and drinks.",
-        "expect": "Come and go when you like. Choose a game from the group’s collection or bring one you can teach."
+        "expect": "Come and go when you like. Choose a game from the group’s collection or bring one you can teach.",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -2953,7 +3031,9 @@
           "2027-02-04": {
             "link": "https://thelossfoundation.org/event/online-support-group-partner-loss-to-cancer-for-adults-50-8/"
           }
-        }
+        },
+        "status": "check",
+        "notes": "The organiser publishes both dates, but the linked booking forms could not be opened during review. Check with the organiser before travelling or planning to join."
       }
     ]
   },
@@ -3108,7 +3188,8 @@
         "tags": [
           "young"
         ],
-        "join": "Sign in to The Mix Support Groups and verify your age on your first visit. Use the join button when the chat room opens."
+        "join": "Sign in to The Mix Support Groups and verify your age on your first visit. Use the join button when the chat room opens.",
+        "checked": "2026-12-27"
       },
       {
         "id": "wider-mix-general-eve",
@@ -3127,7 +3208,8 @@
         "tags": [
           "young"
         ],
-        "join": "Sign in to The Mix Support Groups and verify your age on your first visit. Use the join button when the chat room opens."
+        "join": "Sign in to The Mix Support Groups and verify your age on your first visit. Use the join button when the chat room opens.",
+        "checked": "2026-12-27"
       },
       {
         "id": "wider-mix-general-sun",
@@ -3146,8 +3228,10 @@
         ],
         "join": "Sign in to The Mix Support Groups and verify your age on your first visit. Use the join button when the chat room opens.",
         "dates": [
-          "2026-12-20"
-        ]
+          "2026-12-20",
+          "2026-12-27"
+        ],
+        "checked": "2026-12-27"
       },
       {
         "id": "wider-mix-support-eve",
@@ -3166,7 +3250,11 @@
         "tags": [
           "young"
         ],
-        "join": "Sign in to The Mix Support Groups and verify your age on your first visit. Use the join button when the chat room opens."
+        "join": "Sign in to The Mix Support Groups and verify your age on your first visit. Use the join button when the chat room opens.",
+        "checked": "2026-12-27",
+        "dates": [
+          "2026-12-29"
+        ]
       },
       {
         "id": "wider-mix-support-fri",
@@ -3183,7 +3271,8 @@
         "tags": [
           "young"
         ],
-        "join": "Sign in to The Mix Support Groups and verify your age on your first visit. Use the join button when the chat room opens."
+        "join": "Sign in to The Mix Support Groups and verify your age on your first visit. Use the join button when the chat room opens.",
+        "checked": "2026-12-27"
       },
       {
         "id": "wider-mix-support-circle",
@@ -3196,7 +3285,8 @@
           ]
         },
         "dates": [
-          "2026-12-18"
+          "2026-12-18",
+          "2027-01-01"
         ],
         "start": "19:55",
         "end": "21:30",
@@ -3206,7 +3296,14 @@
         ],
         "join": "Use the expression of interest form for Support Circle. The Mix also checks your age when you sign in for the first time.",
         "booking": "book",
-        "expect": "Choose to be a listener or to ask the group for support. Groups usually have four to six people."
+        "expect": "Choose to be a listener or to ask the group for support. Groups usually have four to six people.",
+        "status": "check",
+        "changes": {
+          "2027-01-01": {
+            "deadline": "2027-01-01T16:00:00Z"
+          }
+        },
+        "notes": "The Mix advertises 1 January at 7.55pm. The weekly timetable and fortnightly expression-of-interest form disagree about future frequency. Submit an expression of interest by 4pm on the day; a place is not guaranteed."
       },
       {
         "id": "wider-mix-jd-work",
@@ -3223,7 +3320,8 @@
         "tags": [
           "young"
         ],
-        "join": "Sign in to The Mix Support Groups and verify your age on your first visit. Use the join button when the chat room opens."
+        "join": "Sign in to The Mix Support Groups and verify your age on your first visit. Use the join button when the chat room opens.",
+        "checked": "2026-12-27"
       },
       {
         "id": "wider-mix-weekly-reset",
@@ -3240,7 +3338,8 @@
         "tags": [
           "young"
         ],
-        "join": "Sign in to The Mix Support Groups and verify your age on your first visit. Use the join button when the chat room opens."
+        "join": "Sign in to The Mix Support Groups and verify your age on your first visit. Use the join button when the chat room opens.",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -3271,7 +3370,8 @@
           ]
         },
         "start": "17:00",
-        "end": "17:30"
+        "end": "17:30",
+        "checked": "2026-12-27"
       },
       {
         "id": "wider-dsc-yoga",
@@ -3283,7 +3383,8 @@
           ]
         },
         "start": "17:00",
-        "end": "17:30"
+        "end": "17:30",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -3319,7 +3420,8 @@
         "end": "11:30",
         "who": "Parents who would like some extra support.",
         "expect": "Once registered you can drop in for as long or as little as you like.",
-        "notes": "No calls on 21 or 28 December. Calls do not run on bank holidays."
+        "notes": "The usual Monday ticket page says the event has ended. PANDAS still lists this group, but a working future booking is not confirmed. Check with PANDAS before relying on this session. No calls on bank holidays.",
+        "status": "check"
       },
       {
         "id": "wider-pandas-dads",
@@ -3337,7 +3439,12 @@
         "start": "20:00",
         "end": "21:00",
         "who": "Dads and non-birthing parents looking for support.",
-        "notes": "No call on 28 December during the Christmas closure."
+        "notes": "No call on 28 December during the Christmas closure.",
+        "price": 0,
+        "dates": [
+          "2027-01-25"
+        ],
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -3486,7 +3593,8 @@
           "2026-12-30"
         ],
         "start": "18:00",
-        "end": "19:00"
+        "end": "19:00",
+        "checked": "2026-12-27"
       },
       {
         "id": "wider-food-thought",
@@ -3496,7 +3604,8 @@
           "2026-12-31"
         ],
         "start": "12:30",
-        "end": "13:30"
+        "end": "13:30",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -3524,7 +3633,8 @@
         "mode": "hybrid",
         "expect": "Enter the library from Aldermanbury or join online. The library sends a YouTube link a day before the talk.",
         "deadline": "2027-01-12T12:00:00Z",
-        "join": "Book on Eventbrite by 12pm on 12 January."
+        "join": "Book on Eventbrite by 12pm on 12 January.",
+        "checked": "2026-12-27"
       },
       {
         "id": "wider-gh-monsters",
@@ -3542,7 +3652,8 @@
         "mode": "hybrid",
         "expect": "Enter the library from Aldermanbury or join online. The library sends a YouTube link a day before the talk.",
         "deadline": "2027-01-14T12:00:00Z",
-        "join": "Book on Eventbrite by 12pm on 14 January."
+        "join": "Book on Eventbrite by 12pm on 14 January.",
+        "checked": "2026-12-27"
       },
       {
         "id": "wider-gh-hauntings",
@@ -3555,11 +3666,12 @@
         "start": "14:00",
         "end": "16:00",
         "venue": "Beside Queen Anne’s statue, west end of St Paul’s Cathedral, London EC4M 8AD",
-        "price": 10,
+        "price": 11.55,
         "link": "https://www.eventbrite.co.uk/e/walk-hangings-burnings-and-hauntings-tickets-2005782327937",
-        "cost": "£10 plus a booking fee.",
+        "cost": "£10 plus a booking fee (£11.55 total shown on Eventbrite).",
         "deadline": "2027-01-15T14:00:00Z",
-        "join": "Book on Eventbrite by 2pm on 15 January."
+        "join": "Book on Eventbrite by 2pm on 15 January.",
+        "checked": "2026-12-27"
       },
       {
         "id": "wider-gh-elizabeth",
@@ -3577,7 +3689,8 @@
         "mode": "hybrid",
         "expect": "Enter the library from Aldermanbury or join online. The library sends a YouTube link a day before the talk.",
         "deadline": "2027-01-21T12:00:00Z",
-        "join": "Book on Eventbrite by 12pm on 21 January."
+        "join": "Book on Eventbrite by 12pm on 21 January.",
+        "checked": "2026-12-27"
       },
       {
         "id": "wider-gh-tea",
@@ -3595,7 +3708,8 @@
         "mode": "hybrid",
         "expect": "Enter the library from Aldermanbury or join online. The library sends a YouTube link a day before the talk.",
         "deadline": "2027-01-25T12:00:00Z",
-        "join": "Book on Eventbrite by 12pm on 25 January."
+        "join": "Book on Eventbrite by 12pm on 25 January.",
+        "checked": "2026-12-27"
       },
       {
         "id": "wider-gh-guildhall",
@@ -3611,7 +3725,8 @@
         "price": 0,
         "link": "https://www.eventbrite.co.uk/e/in-person-only-history-and-treasures-of-guildhall-library-tickets-2005787605723?aff=ebdsoporgprofile",
         "deadline": "2027-01-28T12:00:00Z",
-        "join": "Book on Eventbrite by 12pm on 28 January."
+        "join": "Book on Eventbrite by 12pm on 28 January.",
+        "checked": "2026-12-27"
       },
       {
         "id": "wider-gh-temple",
@@ -3629,7 +3744,8 @@
         "mode": "hybrid",
         "expect": "Enter the library from Aldermanbury or join online. The library sends a YouTube link a day before the talk.",
         "deadline": "2027-02-03T12:00:00Z",
-        "join": "Book on Eventbrite by 12pm on 3 February."
+        "join": "Book on Eventbrite by 12pm on 3 February.",
+        "checked": "2026-12-27"
       },
       {
         "id": "wider-gh-other-city",
@@ -3647,7 +3763,8 @@
         "mode": "hybrid",
         "expect": "Use the Aldermanbury entrance for the talk in person. For online bookings the library sends a YouTube link 24 hours before the talk.",
         "deadline": "2027-02-09T12:00:00Z",
-        "join": "Book on Eventbrite by 12pm on 9 February."
+        "join": "Book on Eventbrite by 12pm on 9 February.",
+        "checked": "2026-12-27"
       },
       {
         "id": "wider-gh-schiaparelli",
@@ -3665,7 +3782,8 @@
         "mode": "hybrid",
         "expect": "Enter the library from Aldermanbury or join online. The library sends a YouTube link a day before the talk.",
         "deadline": "2027-02-11T12:00:00Z",
-        "join": "Book on Eventbrite by 12pm on 11 February."
+        "join": "Book on Eventbrite by 12pm on 11 February.",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -3925,7 +4043,9 @@
           "2027-01-04",
           "2027-02-01",
           "2027-03-01"
-        ]
+        ],
+        "checked": "2026-12-27",
+        "join": "Register with Mind in Bexley Recovery Services first, then use the January to March registration form on the timetable. The prospectus also gives 0203 912 0040 or recovery@mindinbexley.org.uk as alternatives for registration."
       },
       {
         "id": "wider-bexley-anxiety",
@@ -3942,7 +4062,9 @@
           "2027-01-05",
           "2027-02-02",
           "2027-03-09"
-        ]
+        ],
+        "checked": "2026-12-27",
+        "join": "Register with Mind in Bexley Recovery Services first, then use the January to March registration form on the timetable. The prospectus also gives 0203 912 0040 or recovery@mindinbexley.org.uk as alternatives for registration."
       },
       {
         "id": "wider-bexley-awareness",
@@ -3959,7 +4081,9 @@
           "2027-01-06",
           "2027-02-24",
           "2027-03-31"
-        ]
+        ],
+        "checked": "2026-12-27",
+        "join": "Register with Mind in Bexley Recovery Services first, then use the January to March registration form on the timetable. The prospectus also gives 0203 912 0040 or recovery@mindinbexley.org.uk as alternatives for registration."
       },
       {
         "id": "wider-bexley-work",
@@ -3986,7 +4110,9 @@
             "start": "10:00",
             "end": "12:00"
           }
-        }
+        },
+        "checked": "2026-12-27",
+        "join": "Register with Mind in Bexley Recovery Services first, then use the January to March registration form on the timetable. The prospectus also gives 0203 912 0040 or recovery@mindinbexley.org.uk as alternatives for registration."
       },
       {
         "id": "wider-bexley-budget",
@@ -4002,7 +4128,9 @@
         "dates": [
           "2027-01-11",
           "2027-03-08"
-        ]
+        ],
+        "checked": "2026-12-27",
+        "join": "Register with Mind in Bexley Recovery Services first, then use the January to March registration form on the timetable. The prospectus also gives 0203 912 0040 or recovery@mindinbexley.org.uk as alternatives for registration."
       },
       {
         "id": "wider-bexley-nd",
@@ -4027,7 +4155,9 @@
           "from": "2027-01-11",
           "until": "2027-03-31"
         },
-        "expect": "You can join if you identify as neurodivergent, with or without a formal diagnosis."
+        "expect": "You can join if you identify as neurodivergent, with or without a formal diagnosis.",
+        "checked": "2026-12-27",
+        "join": "Register with Mind in Bexley Recovery Services first, then use the January to March registration form on the timetable. The prospectus also gives 0203 912 0040 or recovery@mindinbexley.org.uk as alternatives for registration."
       },
       {
         "id": "wider-bexley-low-mood",
@@ -4050,7 +4180,9 @@
             "start": "17:00",
             "end": "19:00"
           }
-        }
+        },
+        "checked": "2026-12-27",
+        "join": "Register with Mind in Bexley Recovery Services first, then use the January to March registration form on the timetable. The prospectus also gives 0203 912 0040 or recovery@mindinbexley.org.uk as alternatives for registration."
       },
       {
         "id": "wider-bexley-autism",
@@ -4072,7 +4204,9 @@
             "start": "10:00",
             "end": "12:00"
           }
-        }
+        },
+        "checked": "2026-12-27",
+        "join": "Register with Mind in Bexley Recovery Services first, then use the January to March registration form on the timetable. The prospectus also gives 0203 912 0040 or recovery@mindinbexley.org.uk as alternatives for registration."
       },
       {
         "id": "wider-bexley-routine",
@@ -4088,7 +4222,9 @@
         "dates": [
           "2027-01-18",
           "2027-03-15"
-        ]
+        ],
+        "checked": "2026-12-27",
+        "join": "Register with Mind in Bexley Recovery Services first, then use the January to March registration form on the timetable. The prospectus also gives 0203 912 0040 or recovery@mindinbexley.org.uk as alternatives for registration."
       },
       {
         "id": "wider-bexley-alcohol",
@@ -4110,7 +4246,9 @@
             "start": "17:00",
             "end": "19:00"
           }
-        }
+        },
+        "checked": "2026-12-27",
+        "join": "Register with Mind in Bexley Recovery Services first, then use the January to March registration form on the timetable. The prospectus also gives 0203 912 0040 or recovery@mindinbexley.org.uk as alternatives for registration."
       },
       {
         "id": "wider-bexley-self-harm",
@@ -4132,7 +4270,9 @@
             "start": "17:00",
             "end": "19:00"
           }
-        }
+        },
+        "checked": "2026-12-27",
+        "join": "Register with Mind in Bexley Recovery Services first, then use the January to March registration form on the timetable. The prospectus also gives 0203 912 0040 or recovery@mindinbexley.org.uk as alternatives for registration."
       },
       {
         "id": "wider-bexley-emotions",
@@ -4154,7 +4294,9 @@
             "start": "10:00",
             "end": "12:00"
           }
-        }
+        },
+        "checked": "2026-12-27",
+        "join": "Register with Mind in Bexley Recovery Services first, then use the January to March registration form on the timetable. The prospectus also gives 0203 912 0040 or recovery@mindinbexley.org.uk as alternatives for registration."
       },
       {
         "id": "wider-bexley-online-safety",
@@ -4176,7 +4318,9 @@
             "start": "10:00",
             "end": "11:30"
           }
-        }
+        },
+        "checked": "2026-12-27",
+        "join": "Register with Mind in Bexley Recovery Services first, then use the January to March registration form on the timetable. The prospectus also gives 0203 912 0040 or recovery@mindinbexley.org.uk as alternatives for registration."
       },
       {
         "id": "wider-bexley-vision",
@@ -4193,7 +4337,9 @@
           "2027-01-25",
           "2027-02-22",
           "2027-03-22"
-        ]
+        ],
+        "checked": "2026-12-27",
+        "join": "Register with Mind in Bexley Recovery Services first, then use the January to March registration form on the timetable. The prospectus also gives 0203 912 0040 or recovery@mindinbexley.org.uk as alternatives for registration."
       },
       {
         "id": "wider-bexley-body-image",
@@ -4210,7 +4356,9 @@
           "2027-01-27",
           "2027-02-03"
         ],
-        "notes": "Book for both sessions. Part one is on 27 January and part two is on 3 February."
+        "notes": "Book for both sessions. Part one is on 27 January and part two is on 3 February.",
+        "checked": "2026-12-27",
+        "join": "Register with Mind in Bexley Recovery Services first, then use the January to March registration form on the timetable. The prospectus also gives 0203 912 0040 or recovery@mindinbexley.org.uk as alternatives for registration."
       },
       {
         "id": "wider-bexley-setbacks",
@@ -4225,7 +4373,9 @@
         ],
         "dates": [
           "2027-02-08"
-        ]
+        ],
+        "checked": "2026-12-27",
+        "join": "Register with Mind in Bexley Recovery Services first, then use the January to March registration form on the timetable. The prospectus also gives 0203 912 0040 or recovery@mindinbexley.org.uk as alternatives for registration."
       },
       {
         "id": "wider-bexley-sleep",
@@ -4247,7 +4397,9 @@
             "start": "10:00",
             "end": "12:00"
           }
-        }
+        },
+        "checked": "2026-12-27",
+        "join": "Register with Mind in Bexley Recovery Services first, then use the January to March registration form on the timetable. The prospectus also gives 0203 912 0040 or recovery@mindinbexley.org.uk as alternatives for registration."
       },
       {
         "id": "wider-bexley-balance",
@@ -4262,7 +4414,9 @@
         ],
         "dates": [
           "2027-02-15"
-        ]
+        ],
+        "checked": "2026-12-27",
+        "join": "Register with Mind in Bexley Recovery Services first, then use the January to March registration form on the timetable. The prospectus also gives 0203 912 0040 or recovery@mindinbexley.org.uk as alternatives for registration."
       },
       {
         "id": "wider-bexley-anger",
@@ -4284,7 +4438,9 @@
             "start": "10:00",
             "end": "12:00"
           }
-        }
+        },
+        "checked": "2026-12-27",
+        "join": "Register with Mind in Bexley Recovery Services first, then use the January to March registration form on the timetable. The prospectus also gives 0203 912 0040 or recovery@mindinbexley.org.uk as alternatives for registration."
       }
     ]
   },
@@ -4313,7 +4469,11 @@
         "dates": [
           "2027-01-04"
         ],
-        "expect": "You can listen with your camera and microphone off. Introduce yourself in the chat at the start and say you would like to observe."
+        "expect": "You can listen with your camera and microphone off. Introduce yourself in the chat at the start and say you would like to observe.",
+        "checked": "2026-12-27",
+        "price": 0,
+        "deadline": "2027-01-04T19:00:00Z",
+        "notes": "Group guidance allows leaving when needed; live transcripts are available. Late arrivals are admitted for up to 15 minutes unless arranged with organisers. Read the safeguarding and confidentiality guidance before attending."
       }
     ]
   },
@@ -4592,7 +4752,9 @@
           "lgbtq",
           "beginner"
         ],
-        "join": "Find the group in the ground-floor café. Come and go during the morning."
+        "join": "Find the group in the ground-floor café. Come and go during the morning.",
+        "checked": "2026-12-27",
+        "notes": "The event title lists Southmere Social; its description calls the café Thamesmead Social. The address is the Lakeside Centre, Bazalgette Way. Check the meeting point with the host."
       }
     ]
   },
@@ -4870,7 +5032,9 @@
         "venue": "Talbot Room, The George Inn, 75 Borough High Street, London",
         "access": "The usual room is up three flights of stairs with no step-free route.",
         "cost": "The pub provides the room free and encourages purchases. Check any group fee.",
-        "join": "See Meetup for the submission instructions if you would like to read. Check the room on arrival."
+        "join": "See Meetup for the submission instructions if you would like to read. Check the room on arrival.",
+        "checked": "2026-12-27",
+        "notes": "Wheelchair access is not available to the usual room. Send work in advance according to the Meetup listing if you wish to read; the group decides on readers at the start."
       }
     ]
   },
@@ -4939,7 +5103,8 @@
         "price": 0,
         "join": "Look for the London Society of Explorers flag. The group sets off at 12:20.",
         "expect": "The organiser allows about three hours for walking, with no fixed distance.",
-        "notes": "The organiser takes photos and videos. Tell the host if you prefer to stay out of them."
+        "notes": "The organiser takes photos and videos. Tell the host if you prefer to stay out of them.",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -4961,7 +5126,8 @@
         "venue": "Tower Hill Underground station, London EC3N 4DJ",
         "cost": "First three walks free for new walkers. Ramblers membership is then required.",
         "join": "Read the walk details on Meetup and meet at Tower Hill station.",
-        "who": "Aimed at people of working age."
+        "who": "Aimed at people of working age.",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -5061,7 +5227,8 @@
           "family",
           "together"
         ],
-        "join": "Meet inside the café from 10:30. Check Meetup for weather changes. Friends, families and dogs welcome."
+        "join": "Meet inside the café from 10:30. Check Meetup for weather changes. Friends, families and dogs welcome.",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -5171,7 +5338,9 @@
           "beginner"
         ],
         "join": "Reserve a place on Meetup. Meet at 18:00 for an 18:10 start.",
-        "expect": "Most people come on their own."
+        "expect": "Most people come on their own.",
+        "checked": "2026-12-27",
+        "notes": "Walk is expected to finish around 7.30pm; optional social drinks afterwards. The published event ends at 8pm."
       }
     ]
   },
@@ -5373,7 +5542,9 @@
           "2027-01-11": {
             "link": "https://www.meetup.com/london-adult-adhd-associated-conditions-meetup/events/317459272/"
           }
-        }
+        },
+        "checked": "2026-12-27",
+        "end": "22:00"
       }
     ]
   },
@@ -5585,7 +5756,8 @@
           "beginner"
         ],
         "join": "No booking needed. Check the meeting page for updates before travelling.",
-        "access": "Dogs are welcome."
+        "access": "Dogs are welcome.",
+        "checked": "2026-12-27"
       },
       {
         "id": "wider-support-cma-yes-we-can",
@@ -5610,7 +5782,8 @@
           "no-referral"
         ],
         "join": "No booking needed. Check the meeting page for updates before travelling.",
-        "access": "The organiser lists disabled access. Ask the group about specific requirements."
+        "access": "The organiser lists disabled access. Ask the group about specific requirements.",
+        "checked": "2026-12-27"
       },
       {
         "id": "wider-support-cma-page-69",
@@ -5635,7 +5808,8 @@
           "no-referral"
         ],
         "join": "No booking needed. Check the meeting page for updates before travelling.",
-        "access": "Assistance dogs only."
+        "access": "Assistance dogs only.",
+        "checked": "2026-12-27"
       },
       {
         "id": "wider-support-cma-saturday-hope",
@@ -5664,7 +5838,8 @@
         "dates": [
           "2026-12-26"
         ],
-        "access": "Wheelchair accessible. Ask about the venue’s policy on dogs if needed."
+        "access": "Wheelchair accessible. Dogs are not allowed in the venue.",
+        "checked": "2026-12-27"
       },
       {
         "id": "wider-support-cma-crystal-clear",
@@ -5689,7 +5864,8 @@
           "no-referral"
         ],
         "join": "No booking needed. Check the meeting page for updates before travelling.",
-        "access": "The organiser says the upstairs room is unsuitable for disabled access."
+        "access": "The organiser says the upstairs room is unsuitable for disabled access.",
+        "checked": "2026-12-27"
       }
     ]
   },
@@ -5721,7 +5897,8 @@
           "no-referral"
         ],
         "join": "Open the CMA UK online timetable and choose this meeting for current Zoom details. No registration needed.",
-        "mode": "online"
+        "mode": "online",
+        "checked": "2026-12-27"
       },
       {
         "id": "wider-support-cma-online-fresh-start",
@@ -5746,7 +5923,8 @@
           "no-referral"
         ],
         "join": "Open the CMA UK online timetable and choose this meeting for current Zoom details. No registration needed.",
-        "mode": "online"
+        "mode": "online",
+        "checked": "2026-12-27"
       },
       {
         "id": "wider-support-cma-online-serenity",
@@ -5771,7 +5949,8 @@
           "no-referral"
         ],
         "join": "Open the CMA UK online timetable and choose this meeting for current Zoom details. No registration needed.",
-        "mode": "online"
+        "mode": "online",
+        "checked": "2026-12-27"
       },
       {
         "id": "wider-support-cma-online-women",
@@ -5798,7 +5977,8 @@
         ],
         "join": "Open the CMA UK online timetable and choose this meeting for current Zoom details. No registration needed.",
         "mode": "online",
-        "notes": "Look for Bitches Breaking Bad in the Tuesday timetable."
+        "notes": "Look for Bitches Breaking Bad in the Tuesday timetable.",
+        "checked": "2026-12-27"
       },
       {
         "id": "wider-support-cma-online-new-dimensions",
@@ -5825,7 +6005,8 @@
         ],
         "join": "Open the CMA UK online timetable and choose this meeting for current Zoom details. No registration needed.",
         "mode": "online",
-        "access": "Closed captions available. The online room opens at 7.50pm for a chat."
+        "access": "Closed captions available. The online room opens at 7.50pm for a chat.",
+        "checked": "2026-12-27"
       },
       {
         "id": "wider-support-cma-online-reflections",
@@ -5851,7 +6032,8 @@
         ],
         "join": "Open the CMA UK online timetable and choose this meeting for current Zoom details. No registration needed.",
         "mode": "online",
-        "notes": "The group can provide proof of attendance."
+        "notes": "The group can provide proof of attendance.",
+        "checked": "2026-12-27"
       },
       {
         "id": "wider-support-cma-online-solution",
@@ -5876,7 +6058,8 @@
           "no-referral"
         ],
         "join": "Open the CMA UK online timetable and choose this meeting for current Zoom details. No registration needed.",
-        "mode": "online"
+        "mode": "online",
+        "checked": "2026-12-27"
       },
       {
         "id": "wider-support-cma-online-borders",
@@ -5902,7 +6085,8 @@
         ],
         "join": "Open the CMA UK online timetable and choose this meeting for current Zoom details. No registration needed.",
         "mode": "online",
-        "notes": "Hosted jointly by the UK and Australian groups."
+        "notes": "Hosted jointly by the UK and Australian groups.",
+        "checked": "2026-12-27"
       },
       {
         "id": "wider-support-cma-online-principles",
@@ -5927,7 +6111,8 @@
           "no-referral"
         ],
         "join": "Open the CMA UK online timetable and choose this meeting for current Zoom details. No registration needed.",
-        "mode": "online"
+        "mode": "online",
+        "checked": "2026-12-27"
       },
       {
         "id": "wider-support-cma-online-slow-learners",
@@ -5952,7 +6137,8 @@
           "no-referral"
         ],
         "join": "Open the CMA UK online timetable and choose this meeting for current Zoom details. No registration needed.",
-        "mode": "online"
+        "mode": "online",
+        "checked": "2026-12-27"
       },
       {
         "id": "wider-support-cma-online-pride",
@@ -5978,7 +6164,8 @@
           "lgbtq"
         ],
         "join": "Open the CMA UK online timetable and choose this meeting for current Zoom details. No registration needed.",
-        "mode": "online"
+        "mode": "online",
+        "checked": "2026-12-27"
       },
       {
         "id": "wider-support-cma-online-today",
@@ -6003,7 +6190,8 @@
           "no-referral"
         ],
         "join": "Open the CMA UK online timetable and choose this meeting for current Zoom details. No registration needed.",
-        "mode": "online"
+        "mode": "online",
+        "checked": "2026-12-27"
       },
       {
         "id": "wider-support-cma-online-fear-less",
@@ -6028,7 +6216,8 @@
           "no-referral"
         ],
         "join": "Open the CMA UK online timetable and choose this meeting for current Zoom details. No registration needed.",
-        "mode": "online"
+        "mode": "online",
+        "checked": "2026-12-27"
       },
       {
         "id": "wider-support-cma-online-all-the-feels",
@@ -6054,7 +6243,8 @@
         ],
         "join": "Open the CMA UK online timetable and choose this meeting for current Zoom details. No registration needed.",
         "mode": "online",
-        "notes": "The group can provide proof of attendance."
+        "notes": "The group can provide proof of attendance.",
+        "checked": "2026-12-27"
       }
     ]
   },
