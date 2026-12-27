@@ -1,10 +1,10 @@
 {
-  "asOf": "2026-12-26",
-  "total": 1082,
-  "attempted": 1082,
-  "attemptedInLast28Days": 1082,
-  "sourceReadInLast28Days": 1079,
-  "lastRecordedRun": "2026-12-26",
+  "asOf": "2026-12-27",
+  "total": 1085,
+  "attempted": 1085,
+  "attemptedInLast28Days": 1085,
+  "sourceReadInLast28Days": 1082,
+  "lastRecordedRun": "2026-12-27",
   "monthlySourceChecksOverdue": [
     {
       "id": "harrow-canons-park-parkrun",
@@ -134,6 +134,42 @@
       "firstSeen": "2026-12-26",
       "lastSeen": "2026-12-26",
       "occurrences": 1
+    },
+    {
+      "kind": "change",
+      "resourceId": "camden-talking-therapies",
+      "name": "Camden NHS Talking Therapies",
+      "area": "camden",
+      "field": "who",
+      "currentValue": "Adults aged 18+ registered with a Camden GP, or Camden residents who do not have a GP. If you live in Camden and your GP is elsewhere, ask the Camden team to confirm whether you can use the service.",
+      "proposedValue": "Adults aged 18+ registered with a Camden GP. The NHS service’s professional guidance also includes Camden residents who do not have a GP. If you live in Camden and your GP is elsewhere, ask the Camden team to confirm whether you can use the service.",
+      "sourceUrl": "https://www.camdenandislingtontalkingtherapies.nhs.uk/camden-islington/professionals/who-do-we-see/",
+      "reason": "Attribute the resident-without-a-GP eligibility route to the NHS guidance that explicitly states it. This addresses the omission in the short public overview without inferring an out-of-area GP rule.",
+      "evidence": "The NHS service’s professional eligibility page explicitly includes adults who have no GP and live in Camden or Islington. The current Camden page describes the local GP route.",
+      "priority": "normal",
+      "key": "8511c91ae15b7bcc5cc88d2ba9b4153913dceb9f123f08451216becec7a8eb7d",
+      "status": "open",
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27",
+      "occurrences": 1
+    },
+    {
+      "kind": "change",
+      "resourceId": "milton-keynes-moon-stars-yoga",
+      "name": "Moon and Stars Yoga - Milton Keynes",
+      "area": "milton-keynes",
+      "field": "check",
+      "currentValue": "The provider lists Monday Vinyasa at £10 per session or £30 for four consecutive lessons, with aromatherapy and candlelight. Confirm current charges, availability and access needs before booking.",
+      "proposedValue": "The provider lists Monday Vinyasa at £10 per session or £32 for four consecutive lessons, with aromatherapy and candlelight. Confirm current charges, availability and access needs before booking.",
+      "sourceUrl": "https://www.moonandstarsyoga.co.uk/experiences/yoga-classes/",
+      "reason": "Update the price of the four-lesson booking; the individual £10 price remains unchanged.",
+      "evidence": "The provider’s current Monday classes section lists £10 pay as you go or £32 for four consecutive lessons.",
+      "priority": "normal",
+      "key": "05b0f381b2205dedf6092a4ee94ae4bd5d802e7790c3cf802f8b98977d77d34c",
+      "status": "open",
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27",
+      "occurrences": 1
     }
   ],
   "unableToVerify": [
@@ -206,20 +242,6 @@
       "firstSeen": "2026-12-25",
       "lastSeen": "2026-12-26",
       "occurrences": 2
-    },
-    {
-      "kind": "verification",
-      "resourceId": "milton-keynes-moon-stars-yoga",
-      "name": "Moon and Stars Yoga - Milton Keynes",
-      "area": "milton-keynes",
-      "reason": "Current Downs Barn timetable, booking and price could not be confirmed from the readable provider content; retain the previous successful source date.",
-      "sourceUrl": "https://www.moonandstarsyoga.co.uk/",
-      "priority": "normal",
-      "key": "3f3da247dd7f25a928cadd0bfb5521e1ed41b08a3f5e1511e45c96ebd17c3659",
-      "status": "open",
-      "firstSeen": "2026-12-26",
-      "lastSeen": "2026-12-26",
-      "occurrences": 1
     }
   ],
   "recentResolved": [
@@ -239,82 +261,6 @@
       "closedOn": "2026-12-23"
     },
     {
-      "kind": "change",
-      "resourceId": "camden-board-game-club",
-      "name": "Board Game Club — social games nights",
-      "area": "camden",
-      "field": "access",
-      "currentValue": "Book the free ticket linked from the provider’s website for the next Lyttelton Arms, Camden event.",
-      "proposedValue": "Join the mailing list or check the website for details of the club’s planned return in 2027. No bookable event is currently listed.",
-      "reason": "Replace instructions to book a Camden event that is no longer listed.",
-      "sourceUrl": "https://www.boardgameclub.net/",
-      "evidence": "The current upcoming-events section says to watch for details of the club’s return in 2027 and provides a mailing-list route.",
-      "priority": "urgent",
-      "key": "c4345dda19a512cd2de3614d77a04c24afc5a1e06ae0919dbb8b5c91e8efa06f",
-      "status": "applied",
-      "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-19",
-      "occurrences": 1,
-      "closedOn": "2026-12-19"
-    },
-    {
-      "kind": "change",
-      "resourceId": "camden-board-game-club",
-      "name": "Board Game Club — social games nights",
-      "area": "camden",
-      "field": "check",
-      "currentValue": "Event admission is advertised as free; refreshments may cost extra. Check the current venue, date, age rules and access before attending.",
-      "proposedValue": "The club describes its games nights as free. Check the next date, venue, age rules and access when 2027 events are announced.",
-      "reason": "Keep the free-admission evidence while making clear that the next arrangements are not yet published.",
-      "sourceUrl": "https://www.boardgameclub.net/",
-      "evidence": "The provider describes the club as a free monthly games night for grown-ups and currently gives no next venue or date.",
-      "priority": "normal",
-      "key": "ec6e20bb8ed05144913f002b01166a0ee06ecea79d74124596d4ced210cef686",
-      "status": "applied",
-      "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-19",
-      "occurrences": 1,
-      "closedOn": "2026-12-19"
-    },
-    {
-      "kind": "change",
-      "resourceId": "camden-talking-therapies",
-      "name": "Camden NHS Talking Therapies",
-      "area": "camden",
-      "field": "who",
-      "currentValue": "Adults aged 18+ registered with a Camden GP.",
-      "proposedValue": "Adults aged 18+ who live in Camden or are registered with a Camden GP.",
-      "reason": "The current wording omits Camden residents whose GP is outside the borough.",
-      "sourceUrl": "https://www.northlondonmentalhealth.nhs.uk/service-details/service/nhs-talking-therapies-service-south-camden-141/",
-      "evidence": "The NHS trust states that adults registered with a Camden or Islington GP are eligible and that residents of either borough with a GP elsewhere are also accepted.",
-      "priority": "normal",
-      "key": "9b962167815dc14844a9f679620f9ce8c2069f52c69ae10d80ecb8c4ce571116",
-      "status": "applied",
-      "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-19",
-      "occurrences": 1,
-      "closedOn": "2026-12-19"
-    },
-    {
-      "kind": "change",
-      "resourceId": "ealing-bloom",
-      "name": "Bloom: Sanctuary Seeker Support",
-      "area": "ealing",
-      "field": "check",
-      "currentValue": "This is a hotel-based service. Check whether the person’s accommodation is taking part and the current session times.",
-      "proposedValue": "This is a hotel-based service. Check whether the person’s accommodation is taking part. The provider lists sessions Monday to Wednesday, 12–4pm.",
-      "reason": "The current provider page now publishes a session window while retaining the participating-hotel restriction.",
-      "sourceUrl": "https://www.wlmind.org.uk/get-support/bloom-assylum-seeker-support-ealing/",
-      "evidence": "West London Mind states that Bloom runs Monday to Wednesday from 12–4pm and is delivered directly at participating sanctuary seeker hotels in Ealing.",
-      "priority": "normal",
-      "key": "a5e529a92ea5e8447bdea82cde18ba495250f97d7a7c263a11d739bae30a82e1",
-      "status": "applied",
-      "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-19",
-      "occurrences": 1,
-      "closedOn": "2026-12-19"
-    },
-    {
       "kind": "verification",
       "resourceId": "ealing-discovered-67b573fba6fa",
       "name": "Ealing Community Advice Programme — free legal advice",
@@ -328,63 +274,6 @@
       "lastSeen": "2026-12-19",
       "occurrences": 1,
       "closedOn": "2026-12-20"
-    },
-    {
-      "kind": "change",
-      "resourceId": "ealing-recovery-college",
-      "name": "West London Wellbeing & Recovery College",
-      "area": "ealing",
-      "field": "who",
-      "currentValue": "People living, working or studying in Ealing, Hounslow or Hammersmith and Fulham, including carers and families.",
-      "proposedValue": "People aged 18+ living, working or studying in Ealing, Hounslow or Hammersmith and Fulham, including carers and families.",
-      "reason": "The current NHS page explicitly states an age threshold of 18 and over.",
-      "sourceUrl": "https://www.westlondon.nhs.uk/our-services/adult/mental-health-services/recovery-college",
-      "evidence": "West London NHS Trust states that the college is for people aged 18 and over who live, work or study in the three named boroughs.",
-      "priority": "normal",
-      "key": "3193038294194371169014b126bb9d11906a7073720313bd908808e2899d847f",
-      "status": "applied",
-      "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-19",
-      "occurrences": 1,
-      "closedOn": "2026-12-19"
-    },
-    {
-      "kind": "change",
-      "resourceId": "ealing-solace-centre",
-      "name": "The Solace Centre",
-      "area": "ealing",
-      "field": "check",
-      "currentValue": "Professional referral and induction are required; it is not a drop-in. Membership is £20 a year. Confirm the current timetable.",
-      "proposedValue": "Professional referral and induction are required; it is not a drop-in. Membership is £20 a year. Open Monday to Friday, 3–7pm, including bank holidays that fall on a weekday.",
-      "reason": "The current NHS page gives the opening timetable explicitly.",
-      "sourceUrl": "https://www.westlondon.nhs.uk/our-services/adult/mental-health-services/solace-centre",
-      "evidence": "West London NHS Trust states that the centre opens 3pm to 7pm, Monday to Friday, and remains open on bank holidays that fall on a weekday.",
-      "priority": "normal",
-      "key": "f1d90f96824988a1965160bfa2a54943372327887f9efc1073b1f0f2515ba868",
-      "status": "applied",
-      "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-19",
-      "occurrences": 1,
-      "closedOn": "2026-12-19"
-    },
-    {
-      "kind": "change",
-      "resourceId": "ealing-talking-therapies",
-      "name": "Ealing NHS Talking Therapies",
-      "area": "ealing",
-      "field": "who",
-      "currentValue": "Adults aged 18+ in Ealing. Check the GP registration requirements when referring.",
-      "proposedValue": "Adults aged 18+ who live in Ealing or have a GP in the London Borough of Ealing.",
-      "reason": "The NHS page gives two alternative eligibility routes: living in Ealing or having an Ealing GP.",
-      "sourceUrl": "https://www.westlondon.nhs.uk/Ealing-talking-therapies",
-      "evidence": "The current NHS service page says people can use the service from age 18 if they live in Ealing or have a GP in the London Borough of Ealing.",
-      "priority": "normal",
-      "key": "5c030f1c616f094b8be3897a251a7394fee69940ff17d695fc9c85c73906b262",
-      "status": "applied",
-      "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-19",
-      "occurrences": 1,
-      "closedOn": "2026-12-19"
     },
     {
       "kind": "verification",
@@ -402,25 +291,6 @@
       "closedOn": "2026-12-23"
     },
     {
-      "kind": "change",
-      "resourceId": "hillingdon-mind-recovery",
-      "name": "Mind in Hillingdon: recovery and wellbeing",
-      "area": "hillingdon",
-      "field": "who",
-      "currentValue": "Hillingdon residents aged 18 and over who want support with their mental health and recovery.",
-      "proposedValue": "Hillingdon residents aged 18 or over who are motivated and well enough to engage with the service and work towards recovery-focused goals.",
-      "reason": "The provider states all of these eligibility conditions explicitly, while the current wording omits the engagement and recovery-goal conditions.",
-      "sourceUrl": "https://www.mindinhillingdon.org.uk/our-services/adult-mental-health-recovery-and-wellbeing-service/",
-      "evidence": "The provider's eligibility section says the person must live in Hillingdon, be aged 18 or over, be motivated and well enough to engage, and work towards recovery-focused goals.",
-      "priority": "normal",
-      "key": "632ad5cabbe7bb68ff964c31ffda57c7e135143698710f8185b167e81ae741bc",
-      "status": "applied",
-      "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-19",
-      "occurrences": 1,
-      "closedOn": "2026-12-19"
-    },
-    {
       "kind": "verification",
       "resourceId": "hillingdon-stockley-country-parkrun",
       "name": "Stockley Country parkrun",
@@ -434,25 +304,6 @@
       "lastSeen": "2026-12-19",
       "occurrences": 1,
       "closedOn": "2026-12-20"
-    },
-    {
-      "kind": "change",
-      "resourceId": "hounslow-discovered-723bbafdaf50",
-      "name": "Hounslow Wellbeing Network",
-      "area": "hounslow",
-      "field": "phone",
-      "currentValue": "",
-      "proposedValue": "07466 736718",
-      "reason": "The current NHS Trust service page publishes this general telephone number for the Hounslow Wellbeing Network.",
-      "sourceUrl": "https://www.westlondon.nhs.uk/our-services/adult/mental-health-services/hounslow",
-      "evidence": "The NHS Trust page's contact section lists the named network, its service email and the telephone number 07466 736718.",
-      "priority": "normal",
-      "key": "ff1e0e47258b1ee16a51005e649929a9a5c5a1fe31910ed421d9a06dfdc8cc48",
-      "status": "applied",
-      "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-19",
-      "occurrences": 1,
-      "closedOn": "2026-12-19"
     },
     {
       "kind": "change",
@@ -1857,14 +1708,24 @@
       "lastSeen": "2026-12-26",
       "occurrences": 1,
       "closedOn": "2026-12-26"
+    },
+    {
+      "kind": "verification",
+      "resourceId": "milton-keynes-moon-stars-yoga",
+      "name": "Moon and Stars Yoga - Milton Keynes",
+      "area": "milton-keynes",
+      "reason": "Current Downs Barn timetable, booking and price could not be confirmed from the readable provider content; retain the previous successful source date.",
+      "sourceUrl": "https://www.moonandstarsyoga.co.uk/",
+      "priority": "normal",
+      "key": "3f3da247dd7f25a928cadd0bfb5521e1ed41b08a3f5e1511e45c96ebd17c3659",
+      "status": "source_access_restored",
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-26",
+      "occurrences": 1,
+      "closedOn": "2026-12-27"
     }
   ],
   "runsInLast7Days": [
-    {
-      "day": "2026-12-19",
-      "regular": 48,
-      "retries": 0
-    },
     {
       "day": "2026-12-20",
       "regular": 48,
@@ -1899,6 +1760,11 @@
       "day": "2026-12-26",
       "regular": 20,
       "retries": 3
+    },
+    {
+      "day": "2026-12-27",
+      "regular": 8,
+      "retries": 1
     }
   ]
 }

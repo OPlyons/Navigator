@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-12-26",
+  "updatedOn": "2026-12-27",
   "sourceSnapshot": {
     "url": "https://trello.com/b/qVjC7adv",
     "publisher": "Centre for ADHD & Autism Support (CAAS)",
@@ -10,7 +10,7 @@
     "publishedOutboundLinksReviewed": 375
   },
   "board": {
-    "lastComparedOn": "2026-12-26",
+    "lastComparedOn": "2026-12-27",
     "status": "active_cards_compared",
     "activePublishedCardIds": [
       "0IRkC4Om",
@@ -342,7 +342,7 @@
       }
     ],
     "archivedCards": [],
-    "evidence": "Read the public board card IDs and open-list IDs. Excluded cards in closed lists. All 310 previously active published IDs and 27 known navigation cards remain active. The previously documented deleted card remains absent. No new or newly absent resource cards.",
+    "evidence": "Compared public card IDs in open lists with all published source card IDs. The 310 previously active published cards and 27 known navigation cards remain active; the previously documented deleted source card remains absent. No new or newly absent resource cards.",
     "boardLastActivity": "2026-12-14T10:19:30.395Z",
     "activeCardCount": 337,
     "ignoredNavigationCardIds": [
@@ -581,6 +581,17 @@
       },
       {
         "day": "2026-12-26",
+        "activeCards": 337,
+        "publishedCards": 311,
+        "unseenCards": 27,
+        "ignoredNavigationCards": 27,
+        "newResourceCards": [],
+        "missingPublishedCards": [
+          "8XkMEmWG"
+        ]
+      },
+      {
+        "day": "2026-12-27",
         "activeCards": 337,
         "publishedCards": 311,
         "unseenCards": 27,
@@ -6848,11 +6859,11 @@
         "https://www.nhs.uk/conditions/autism/assessments/"
       ],
       "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-27",
+      "nextEligibleCheck": "2027-01-03",
       "dueOn": "2026-12-22",
-      "lastAttempt": "2026-12-24",
+      "lastAttempt": "2026-12-27",
       "lastOutcome": "unable_to_verify",
-      "evidence": "The displayed NHS autism assessment guide is readable. No current private-provider route is displayed, and the original named private offer could not be independently verified. Keep the NHS link and the previous confirmed date.",
+      "evidence": "The NHS assessment guide is readable and remains a labelled alternative. The public card ID remains active but the card was unreadable. No current private-provider route or original offer was confirmed; keep the previous confirmation date and only the NHS link.",
       "attempts": [
         {
           "day": "2026-12-22",
@@ -6873,11 +6884,22 @@
           "evidence": "The displayed NHS autism assessment guide is readable. No current private-provider route is displayed, and the original named private offer could not be independently verified. Keep the NHS link and the previous confirmed date.",
           "kind": "retry",
           "nextRetry": "2026-12-27"
+        },
+        {
+          "day": "2026-12-27",
+          "outcome": "unable_to_verify",
+          "sourceUrls": [
+            "https://trello.com/c/UfbUt9t3",
+            "https://www.nhs.uk/conditions/autism/assessments/"
+          ],
+          "evidence": "The NHS assessment guide is readable and remains a labelled alternative. The public card ID remains active but the card was unreadable. No current private-provider route or original offer was confirmed; keep the previous confirmation date and only the NHS link.",
+          "kind": "retry",
+          "nextRetry": "2027-01-03"
         }
       ],
-      "consecutiveFailures": 2,
-      "retryCount": 1,
-      "nextRetry": "2026-12-27"
+      "consecutiveFailures": 3,
+      "retryCount": 2,
+      "nextRetry": "2027-01-03"
     },
     "V5lnhfpM": {
       "title": "Acas podcast on neurodiversity at work",
@@ -11182,11 +11204,11 @@
       ],
       "sourceUrls": [],
       "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-27",
+      "nextEligibleCheck": "2027-01-03",
       "dueOn": "2026-12-22",
-      "lastAttempt": "2026-12-24",
+      "lastAttempt": "2026-12-27",
       "lastOutcome": "unable_to_verify",
-      "evidence": "The public source card remains active with last recorded activity on 16 June 2020. Its original Facebook destination could not be verified from public results without sign-in or access restrictions. No current offer is established; retain the last confirmed date and the existing restriction.",
+      "evidence": "The public board confirms the card ID remains active, but the card was unreadable and there is no direct Facebook link in the collection. The search did not establish the exact current Facebook destination or public access. Retain the existing restriction and last confirmed date.",
       "attempts": [
         {
           "day": "2026-12-23",
@@ -11207,11 +11229,21 @@
           "evidence": "The public source card remains active with last recorded activity on 16 June 2020. Its original Facebook destination could not be verified from public results without sign-in or access restrictions. No current offer is established; retain the last confirmed date and the existing restriction.",
           "kind": "retry",
           "nextRetry": "2026-12-27"
+        },
+        {
+          "day": "2026-12-27",
+          "outcome": "unable_to_verify",
+          "sourceUrls": [
+            "https://trello.com/c/ynV2ApqQ"
+          ],
+          "evidence": "The public board confirms the card ID remains active, but the card was unreadable and there is no direct Facebook link in the collection. The search did not establish the exact current Facebook destination or public access. Retain the existing restriction and last confirmed date.",
+          "kind": "retry",
+          "nextRetry": "2027-01-03"
         }
       ],
-      "nextRetry": "2026-12-27",
-      "consecutiveFailures": 2,
-      "retryCount": 1
+      "nextRetry": "2027-01-03",
+      "consecutiveFailures": 3,
+      "retryCount": 2
     },
     "dQ3KCyvv": {
       "title": "My Autism Passport — ASD Helping Hands",
@@ -11261,7 +11293,7 @@
     }
   },
   "summary": {
-    "asOf": "2026-12-26",
+    "asOf": "2026-12-27",
     "total": 293,
     "sourceChecksOverdue": 11,
     "eligibleRemaining": 0,
@@ -11270,6 +11302,6 @@
     "remainingCapacityByFirstDeadline": 0,
     "minimumShortfallByFirstDeadline": 11,
     "capacitySufficient": false,
-    "note": "The public board comparison is already complete for the day. Two further retries did not confirm the named offer or the restricted presentation. Their last successful dates are unchanged and both are scheduled for a seven-day retry. Overdue source checks remain visible."
+    "note": "The public board comparison found no new or newly absent resources. Two due retries did not confirm the original resources; last successful dates were retained and the retries remain visible."
   }
 }
