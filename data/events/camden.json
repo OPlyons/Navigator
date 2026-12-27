@@ -1350,14 +1350,44 @@
         "name": "Hampstead Heath litter pick",
         "category": "volunteer",
         "dates": [
-          "2027-01-09"
+          "2027-01-09",
+          "2027-01-16",
+          "2027-01-23",
+          "2027-01-30"
         ],
         "start": "11:00",
         "end": "12:00",
         "description": "Spend an hour with neighbours looking after Hampstead Heath.",
-        "expect": "All equipment is provided. Meet at the former tennis bookings hut.",
+        "expect": "All equipment is provided. Check the meeting point for your date.",
         "contact": "bookings@heath-hands.org.uk",
-        "who": "Everyone welcome."
+        "who": "Everyone welcome.",
+        "checked": "2026-12-27",
+        "changes": {
+          "2027-01-09": {
+            "notes": "Meet at the former tennis bookings hut."
+          },
+          "2027-01-16": {
+            "link": "https://www.heath-hands.org.uk/whatson/litter-pick-16012027",
+            "venue": "The Hive, Hampstead Heath, Nassington Road, London NW3 2TY",
+            "start": "10:30",
+            "end": "11:30",
+            "notes": "Meet at The Hive at 10.30am. All equipment is provided."
+          },
+          "2027-01-23": {
+            "link": "https://www.heath-hands.org.uk/whatson/litter-pick-23012027",
+            "venue": "The Hive, Hampstead Heath, Nassington Road, London NW3 2TY",
+            "start": "10:30",
+            "end": "11:30",
+            "notes": "Meet at The Hive at 10.30am. All equipment is provided."
+          },
+          "2027-01-30": {
+            "link": "https://www.heath-hands.org.uk/whatson/litter-pick-30012027",
+            "venue": "The Hive, Hampstead Heath, Nassington Road, London NW3 2TY",
+            "start": "10:30",
+            "end": "11:30",
+            "notes": "Meet at The Hive at 10.30am. All equipment is provided."
+          }
+        }
       }
     ]
   },
@@ -1686,7 +1716,9 @@
         "tags": [
           "children",
           "family"
-        ]
+        ],
+        "status": "paused",
+        "notes": "The event page has gone and the organiser no longer lists this activity for 10 January. Check with the organiser before making plans."
       }
     ]
   },
@@ -2485,7 +2517,11 @@
           "2027-01-09": {
             "link": "https://www.meetup.com/meet-italy-london-italian-social-events/events/317446669/"
           }
-        }
+        },
+        "checked": "2026-12-27",
+        "cancelled": [
+          "2027-01-02"
+        ]
       }
     ]
   },
@@ -2637,6 +2673,59 @@
         ],
         "join": "The meeting is temporarily at the church. Use the side gate, garden path and side entrance. Check the group page first.",
         "access": "Ask about steps at the temporary venue before travelling."
+      }
+    ]
+  },
+  {
+    "org": "Heath Hands",
+    "url": "https://www.heath-hands.org.uk/whatson/drop-in-gardening-16012027",
+    "checked": "2026-12-27",
+    "events": [
+      {
+        "id": "camden-heath-hive-gardening",
+        "name": "Gardening at The Hive",
+        "category": "garden",
+        "venue": "The Hive, Hampstead Heath, Nassington Road, London NW3 2TY",
+        "description": "Help with gardening and light conservation work. The team provides equipment, tea and biscuits.",
+        "dates": [
+          "2027-01-16",
+          "2027-01-23"
+        ],
+        "start": "14:00",
+        "end": "15:00",
+        "booking": "drop",
+        "join": "Arrive by 2pm. No booking needed.",
+        "who": "All ages. Under-11s should come with a responsible adult. An adult can drop off 12 to 17-year-olds. Check arrangements for 11-year-olds with Heath Hands.",
+        "changes": {
+          "2027-01-23": {
+            "link": "https://www.heath-hands.org.uk/whatson/gardening-volunteering-23012027"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "org": "Heath Hands",
+    "url": "https://www.heath-hands.org.uk/whatson/kenwood-dairy-open-10012027",
+    "checked": "2026-12-27",
+    "events": [
+      {
+        "id": "camden-heath-kenwood-dairy",
+        "name": "Kenwood Dairy nature centre open day",
+        "category": "learn",
+        "venue": "The Dairy, Kenwood House, London NW3 7JN",
+        "description": "Explore wildlife specimens and find out what volunteers have spotted on Hampstead Heath.",
+        "dates": [
+          "2027-01-10",
+          "2027-01-30"
+        ],
+        "start": "11:00",
+        "end": "15:00",
+        "changes": {
+          "2027-01-30": {
+            "link": "https://www.heath-hands.org.uk/whatson/kenwood-dairy-open-30012027"
+          }
+        }
       }
     ]
   }
