@@ -7677,7 +7677,7 @@
     },
     {
       "id": "discovery-7da9d6c136ca1d8a57ac",
-      "status": "proposed",
+      "status": "added",
       "firstSeen": "2026-12-27",
       "sourceCheckedOn": "2026-12-27",
       "resource": {
@@ -7711,11 +7711,14 @@
         "coverage"
       ],
       "evidence": "Kinship describes a peer support network and a public group finder for people in kinship care arrangements across England and Wales.",
-      "limitations": "Group schedules, places, accessibility and any local participation conditions vary by group."
+      "limitations": "Group schedules, places, accessibility and any local participation conditions vary by group.",
+      "publishedResourceId": "wider-support-discovered-4ff3f1f6576a",
+      "publishedCommit": "355436edcfabcb7f378949c3ec647facc8f8cc6c",
+      "publishedOn": "2026-12-27"
     },
     {
       "id": "discovery-60876bc3be0f7274639d",
-      "status": "proposed",
+      "status": "added",
       "firstSeen": "2026-12-27",
       "sourceCheckedOn": "2026-12-27",
       "resource": {
@@ -7755,11 +7758,14 @@
         "coverage"
       ],
       "evidence": "Move Against Cancer describes a nationwide, recurring programme for people affected by cancer and provides a direct group search and registration route.",
-      "limitations": "Group dates, venue access and local capacity vary. The provider describes 5k Your Way as a non-medical programme."
+      "limitations": "Group dates, venue access and local capacity vary. The provider describes 5k Your Way as a non-medical programme.",
+      "publishedResourceId": "wider-support-discovered-50a8d8a6967d",
+      "publishedCommit": "355436edcfabcb7f378949c3ec647facc8f8cc6c",
+      "publishedOn": "2026-12-27"
     },
     {
       "id": "discovery-38a7d91e74b85b256513",
-      "status": "proposed",
+      "status": "added",
       "firstSeen": "2026-12-27",
       "sourceCheckedOn": "2026-12-27",
       "resource": {
@@ -7792,11 +7798,14 @@
         "coverage"
       ],
       "evidence": "CLCH lists Westminster in the combined inner-London podiatry section and explains how eligible patients and carers can use the referral checklist and form.",
-      "limitations": "The public page does not confirm an individual’s eligibility, likely waiting time or which clinic they will attend."
+      "limitations": "The public page does not confirm an individual’s eligibility, likely waiting time or which clinic they will attend.",
+      "publishedResourceId": "westminster-discovered-df4e76108897",
+      "publishedCommit": "355436edcfabcb7f378949c3ec647facc8f8cc6c",
+      "publishedOn": "2026-12-27"
     },
     {
       "id": "discovery-52858b74d3c571351cb3",
-      "status": "proposed",
+      "status": "added",
       "firstSeen": "2026-12-27",
       "sourceCheckedOn": "2026-12-27",
       "resource": {
@@ -7835,7 +7844,10 @@
         "coverage"
       ],
       "evidence": "ETAT describes an ongoing programme of group creative activities and gives public ways to find its regular sessions at the Thamesbank Centre.",
-      "limitations": "Costs and booking vary by session. The sources do not confirm accessibility for individual activities."
+      "limitations": "Costs and booking vary by session. The sources do not confirm accessibility for individual activities.",
+      "publishedResourceId": "westminster-discovered-9d566ce6b89c",
+      "publishedCommit": "355436edcfabcb7f378949c3ec647facc8f8cc6c",
+      "publishedOn": "2026-12-27"
     }
   ]
 }
