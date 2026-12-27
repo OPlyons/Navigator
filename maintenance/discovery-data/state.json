@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-12-26",
+  "updatedOn": "2026-12-27",
   "cells": {
     "[\"brent\",\"Legal advice and rights\"]": {
       "directoryId": "brent",
@@ -1117,6 +1117,42 @@
       "category": "Faith and belief communities",
       "lastAttempt": "2026-12-26",
       "outcome": "completed"
+    },
+    "[\"wider-support\",\"Carers and family\"]": {
+      "directoryId": "wider-support",
+      "category": "Carers and family",
+      "lastAttempt": "2026-12-27",
+      "outcome": "completed"
+    },
+    "[\"wider-support\",\"Physical health and care\"]": {
+      "directoryId": "wider-support",
+      "category": "Physical health and care",
+      "lastAttempt": "2026-12-27",
+      "outcome": "completed"
+    },
+    "[\"wider-support\",\"Sport and movement\"]": {
+      "directoryId": "wider-support",
+      "category": "Sport and movement",
+      "lastAttempt": "2026-12-27",
+      "outcome": "completed"
+    },
+    "[\"westminster\",\"Physical health and care\"]": {
+      "directoryId": "westminster",
+      "category": "Physical health and care",
+      "lastAttempt": "2026-12-27",
+      "outcome": "completed"
+    },
+    "[\"westminster\",\"Arts and creativity\"]": {
+      "directoryId": "westminster",
+      "category": "Arts and creativity",
+      "lastAttempt": "2026-12-27",
+      "outcome": "completed"
+    },
+    "[\"westminster\",\"Money and benefits\"]": {
+      "directoryId": "westminster",
+      "category": "Money and benefits",
+      "lastAttempt": "2026-12-27",
+      "outcome": "completed"
     }
   },
   "days": {
@@ -1606,6 +1642,22 @@
         "discovery-c944d073b47e95086a51",
         "discovery-6dfca19a7438320cf7f4",
         "discovery-93b452213e0437dff160"
+      ]
+    },
+    "2026-12-27": {
+      "cells": [
+        "[\"wider-support\",\"Carers and family\"]",
+        "[\"wider-support\",\"Physical health and care\"]",
+        "[\"wider-support\",\"Sport and movement\"]",
+        "[\"westminster\",\"Physical health and care\"]",
+        "[\"westminster\",\"Arts and creativity\"]",
+        "[\"westminster\",\"Money and benefits\"]"
+      ],
+      "candidateIds": [
+        "discovery-7da9d6c136ca1d8a57ac",
+        "discovery-60876bc3be0f7274639d",
+        "discovery-38a7d91e74b85b256513",
+        "discovery-52858b74d3c571351cb3"
       ]
     }
   },
@@ -7622,6 +7674,168 @@
       "publishedResourceId": "kensington-chelsea-discovered-f0e813320863",
       "publishedCommit": "566af6a4296f120c09619a2f766e8fc8d8620092",
       "publishedOn": "2026-12-26"
+    },
+    {
+      "id": "discovery-7da9d6c136ca1d8a57ac",
+      "status": "proposed",
+      "firstSeen": "2026-12-27",
+      "sourceCheckedOn": "2026-12-27",
+      "resource": {
+        "name": "Kinship — peer support groups for kinship carers",
+        "directoryId": "wider-support",
+        "category": "Carers and family",
+        "description": "Online and in-person groups where kinship carers can meet others, share experiences and support each other.",
+        "who": "People raising a relative’s or friend’s child in a kinship care arrangement.",
+        "access": "Use the Find a peer support group link on Kinship’s page to browse groups and check how to join your chosen group.",
+        "check": "Check whether the group meets online or in person, who it is for and its next meeting.",
+        "url": "https://kinship.org.uk/support-and-advice/support-groups/",
+        "sourceUrl": "https://kinship.org.uk/support-and-advice/support-groups/",
+        "sourceOwner": "Kinship",
+        "coverage": "National group finder for kinship carers in England and Wales.",
+        "national": true
+      },
+      "sources": [
+        {
+          "url": "https://kinship.org.uk/support-and-advice/support-groups/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Confirms the peer groups, England and Wales coverage, online and in-person options, and links to a group finder."
+        }
+      ],
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "url",
+        "coverage"
+      ],
+      "evidence": "Kinship describes a peer support network and a public group finder for people in kinship care arrangements across England and Wales.",
+      "limitations": "Group schedules, places, accessibility and any local participation conditions vary by group."
+    },
+    {
+      "id": "discovery-60876bc3be0f7274639d",
+      "status": "proposed",
+      "firstSeen": "2026-12-27",
+      "sourceCheckedOn": "2026-12-27",
+      "resource": {
+        "name": "Move Against Cancer — 5k Your Way",
+        "directoryId": "wider-support",
+        "category": "Sport and movement",
+        "description": "Free, volunteer-led groups at selected parkruns. Walk, jog, run, cheer, volunteer or come for a chat with other people affected by cancer. You can take part at your own pace and choose how far to go.",
+        "who": "People affected by cancer, including family and friends who want to take part or offer support.",
+        "access": "Use the postcode finder to choose a local group. Follow the provider’s registration instructions for 5k Your Way and parkrun. If the form is difficult to use, ask a group ambassador for help when you arrive.",
+        "check": "Check your group’s next date, meeting point and route accessibility before travelling.",
+        "url": "https://www.moveagainstcancer.org/5k-your-way/",
+        "sourceUrl": "https://www.moveagainstcancer.org/5k-your-way/",
+        "sourceOwner": "Move Against Cancer",
+        "coverage": "Groups at selected parkrun events across the UK.",
+        "national": true
+      },
+      "sources": [
+        {
+          "url": "https://www.moveagainstcancer.org/5k-your-way/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Confirms the UK group network, free attendance, who can take part, flexible participation and the group finder."
+        },
+        {
+          "url": "https://www.moveagainstcancer.org/5kyw-registration/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Explains how to register for the programme and parkrun, and how to get help with the form."
+        }
+      ],
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "url",
+        "coverage"
+      ],
+      "evidence": "Move Against Cancer describes a nationwide, recurring programme for people affected by cancer and provides a direct group search and registration route.",
+      "limitations": "Group dates, venue access and local capacity vary. The provider describes 5k Your Way as a non-medical programme."
+    },
+    {
+      "id": "discovery-38a7d91e74b85b256513",
+      "status": "proposed",
+      "firstSeen": "2026-12-27",
+      "sourceCheckedOn": "2026-12-27",
+      "resource": {
+        "name": "CLCH NHS podiatry — Westminster referral route",
+        "directoryId": "westminster",
+        "category": "Physical health and care",
+        "description": "NHS assessment and care for people who meet the community podiatry service’s foot-health criteria.",
+        "who": "Patients covered by the Westminster referral pathway who meet the NHS trust’s clinical criteria.",
+        "access": "Open the Hammersmith & Fulham, Kensington and Chelsea and Westminster section of the NHS page. Check the self-referral checklist and complete the form if directed. The Single Point of Access can help with the form if you cannot complete it digitally.",
+        "check": "Check the NHS page for eligibility and ask the service about which clinic you would attend.",
+        "url": "https://www.clch.nhs.uk/services/podiatry-foot-health",
+        "sourceUrl": "https://www.clch.nhs.uk/services/podiatry-foot-health",
+        "sourceOwner": "Central London Community Healthcare NHS Trust",
+        "coverage": "Westminster pathway. The same NHS page gives the shared referral route for Hammersmith & Fulham and Kensington and Chelsea."
+      },
+      "sources": [
+        {
+          "url": "https://www.clch.nhs.uk/services/podiatry-foot-health",
+          "ownerType": "nhs",
+          "retrieval": "page",
+          "note": "Sets out the borough-specific pathway, clinical checklist, self-referral form and support completing it."
+        }
+      ],
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "url",
+        "coverage"
+      ],
+      "evidence": "CLCH lists Westminster in the combined inner-London podiatry section and explains how eligible patients and carers can use the referral checklist and form.",
+      "limitations": "The public page does not confirm an individual’s eligibility, likely waiting time or which clinic they will attend."
+    },
+    {
+      "id": "discovery-52858b74d3c571351cb3",
+      "status": "proposed",
+      "firstSeen": "2026-12-27",
+      "sourceCheckedOn": "2026-12-27",
+      "resource": {
+        "name": "ETAT — community arts drop-ins in Pimlico",
+        "directoryId": "westminster",
+        "category": "Arts and creativity",
+        "description": "Creative workshops and social activities from Encouragement Through the Arts and Talking, a charity that helps people meet others and try something new.",
+        "who": "Adults looking for creative activities and social connection in South Westminster. Some sessions have their own age range or audience.",
+        "access": "Check ETAT’s current programme and drop in to a regular session at the Thamesbank Centre, Pimlico, SW1V 4BD. Check with ETAT about booking and access for any specific workshop.",
+        "check": "ETAT lists a suggested donation for some sessions. Check the programme for current arrangements and any dates affected by the holiday break.",
+        "url": "https://www.etat.org.uk/",
+        "sourceUrl": "https://www.etat.org.uk/",
+        "sourceOwner": "Encouragement Through the Arts and Talking",
+        "coverage": "In-person sessions at the Thamesbank Centre in Pimlico, South Westminster."
+      },
+      "sources": [
+        {
+          "url": "https://www.etat.org.uk/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Describes the local arts offer and public programme updates, including drop-in arrangements for regular sessions."
+        },
+        {
+          "url": "https://www.etat.org.uk/blank-1",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Confirms the charity’s South Westminster community arts and social programme for adults."
+        }
+      ],
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "url",
+        "coverage"
+      ],
+      "evidence": "ETAT describes an ongoing programme of group creative activities and gives public ways to find its regular sessions at the Thamesbank Centre.",
+      "limitations": "Costs and booking vary by session. The sources do not confirm accessibility for individual activities."
     }
   ]
 }

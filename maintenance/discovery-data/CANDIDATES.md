@@ -1,7 +1,7 @@
 # New resource suggestions
 
-Last saved search: 2026-12-26. 186 of 300 area/category combinations attempted.
-27 resources await publication. Search coverage is limited, not exhaustive.
+Last saved search: 2026-12-27. 192 of 300 area/category combinations attempted.
+31 resources await publication. Search coverage is limited, not exhaustive.
 
 Candidates are public-source research only. They have not been added to the public directory. Eligible additions publish automatically after the normal quality checks; uncertain cases remain flagged. Existing listing reviews have their own progress and limits.
 
@@ -372,4 +372,58 @@ Category: Culture, identity and belonging
 - Evidence: Westminster Council's current page establishes an open community venue with a clear address, hours and drop-in route, plus regular creative, cultural and social activities intended to connect local residents.
 - Limitations: The current page does not state that every activity is free or publish complete booking, age and accessibility details for each session. People should check the latest programme before attending.
 - Source: <https://www.westminster.gov.uk/leisure-libraries-and-community/community-hubs/lilestone-street-community-hub> — The current council page describes the Church Street location, regular public opening hours, drop-in access, community café, free creative sessions, social groups, cultural events, family activity and current contact route.
+
+## Kinship — peer support groups for kinship carers — wider-support
+Candidate: discovery-7da9d6c136ca1d8a57ac. Source checked: 2026-12-27.
+Category: Carers and family
+- What it offers: Online and in-person groups where kinship carers can meet others, share experiences and support each other.
+- Who: People raising a relative’s or friend’s child in a kinship care arrangement.
+- Access: Use the Find a peer support group link on Kinship’s page to browse groups and check how to join your chosen group.
+- Costs/checks: Check whether the group meets online or in person, who it is for and its next meeting.
+- Coverage: National group finder for kinship carers in England and Wales.
+- Website: <https://kinship.org.uk/support-and-advice/support-groups/>
+- Evidence: Kinship describes a peer support network and a public group finder for people in kinship care arrangements across England and Wales.
+- Limitations: Group schedules, places, accessibility and any local participation conditions vary by group.
+- Source: <https://kinship.org.uk/support-and-advice/support-groups/> — Confirms the peer groups, England and Wales coverage, online and in-person options, and links to a group finder.
+
+## Move Against Cancer — 5k Your Way — wider-support
+Candidate: discovery-60876bc3be0f7274639d. Source checked: 2026-12-27.
+Category: Sport and movement
+- What it offers: Free, volunteer-led groups at selected parkruns. Walk, jog, run, cheer, volunteer or come for a chat with other people affected by cancer. You can take part at your own pace and choose how far to go.
+- Who: People affected by cancer, including family and friends who want to take part or offer support.
+- Access: Use the postcode finder to choose a local group. Follow the provider’s registration instructions for 5k Your Way and parkrun. If the form is difficult to use, ask a group ambassador for help when you arrive.
+- Costs/checks: Check your group’s next date, meeting point and route accessibility before travelling.
+- Coverage: Groups at selected parkrun events across the UK.
+- Website: <https://www.moveagainstcancer.org/5k-your-way/>
+- Evidence: Move Against Cancer describes a nationwide, recurring programme for people affected by cancer and provides a direct group search and registration route.
+- Limitations: Group dates, venue access and local capacity vary. The provider describes 5k Your Way as a non-medical programme.
+- Source: <https://www.moveagainstcancer.org/5k-your-way/> — Confirms the UK group network, free attendance, who can take part, flexible participation and the group finder.
+- Source: <https://www.moveagainstcancer.org/5kyw-registration/> — Explains how to register for the programme and parkrun, and how to get help with the form.
+
+## CLCH NHS podiatry — Westminster referral route — westminster
+Candidate: discovery-38a7d91e74b85b256513. Source checked: 2026-12-27.
+Category: Physical health and care
+- What it offers: NHS assessment and care for people who meet the community podiatry service’s foot-health criteria.
+- Who: Patients covered by the Westminster referral pathway who meet the NHS trust’s clinical criteria.
+- Access: Open the Hammersmith & Fulham, Kensington and Chelsea and Westminster section of the NHS page. Check the self-referral checklist and complete the form if directed. The Single Point of Access can help with the form if you cannot complete it digitally.
+- Costs/checks: Check the NHS page for eligibility and ask the service about which clinic you would attend.
+- Coverage: Westminster pathway. The same NHS page gives the shared referral route for Hammersmith & Fulham and Kensington and Chelsea.
+- Website: <https://www.clch.nhs.uk/services/podiatry-foot-health>
+- Evidence: CLCH lists Westminster in the combined inner-London podiatry section and explains how eligible patients and carers can use the referral checklist and form.
+- Limitations: The public page does not confirm an individual’s eligibility, likely waiting time or which clinic they will attend.
+- Source: <https://www.clch.nhs.uk/services/podiatry-foot-health> — Sets out the borough-specific pathway, clinical checklist, self-referral form and support completing it.
+
+## ETAT — community arts drop-ins in Pimlico — westminster
+Candidate: discovery-52858b74d3c571351cb3. Source checked: 2026-12-27.
+Category: Arts and creativity
+- What it offers: Creative workshops and social activities from Encouragement Through the Arts and Talking, a charity that helps people meet others and try something new.
+- Who: Adults looking for creative activities and social connection in South Westminster. Some sessions have their own age range or audience.
+- Access: Check ETAT’s current programme and drop in to a regular session at the Thamesbank Centre, Pimlico, SW1V 4BD. Check with ETAT about booking and access for any specific workshop.
+- Costs/checks: ETAT lists a suggested donation for some sessions. Check the programme for current arrangements and any dates affected by the holiday break.
+- Coverage: In-person sessions at the Thamesbank Centre in Pimlico, South Westminster.
+- Website: <https://www.etat.org.uk/>
+- Evidence: ETAT describes an ongoing programme of group creative activities and gives public ways to find its regular sessions at the Thamesbank Centre.
+- Limitations: Costs and booking vary by session. The sources do not confirm accessibility for individual activities.
+- Source: <https://www.etat.org.uk/> — Describes the local arts offer and public programme updates, including drop-in arrangements for regular sessions.
+- Source: <https://www.etat.org.uk/blank-1> — Confirms the charity’s South Westminster community arts and social programme for adults.
 
