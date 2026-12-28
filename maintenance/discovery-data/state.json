@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-12-27",
+  "updatedOn": "2026-12-28",
   "cells": {
     "[\"brent\",\"Legal advice and rights\"]": {
       "directoryId": "brent",
@@ -1153,6 +1153,42 @@
       "category": "Money and benefits",
       "lastAttempt": "2026-12-27",
       "outcome": "completed"
+    },
+    "[\"camden\",\"Nature and outdoors\"]": {
+      "directoryId": "camden",
+      "category": "Nature and outdoors",
+      "lastAttempt": "2026-12-28",
+      "outcome": "completed"
+    },
+    "[\"camden\",\"Urgent help\"]": {
+      "directoryId": "camden",
+      "category": "Urgent help",
+      "lastAttempt": "2026-12-28",
+      "outcome": "completed"
+    },
+    "[\"camden\",\"Faith and belief communities\"]": {
+      "directoryId": "camden",
+      "category": "Faith and belief communities",
+      "lastAttempt": "2026-12-28",
+      "outcome": "completed"
+    },
+    "[\"hillingdon\",\"Learning, work and volunteering\"]": {
+      "directoryId": "hillingdon",
+      "category": "Learning, work and volunteering",
+      "lastAttempt": "2026-12-28",
+      "outcome": "completed"
+    },
+    "[\"hillingdon\",\"Nature and outdoors\"]": {
+      "directoryId": "hillingdon",
+      "category": "Nature and outdoors",
+      "lastAttempt": "2026-12-28",
+      "outcome": "completed"
+    },
+    "[\"hillingdon\",\"Physical health and care\"]": {
+      "directoryId": "hillingdon",
+      "category": "Physical health and care",
+      "lastAttempt": "2026-12-28",
+      "outcome": "completed"
     }
   },
   "days": {
@@ -1658,6 +1694,22 @@
         "discovery-60876bc3be0f7274639d",
         "discovery-38a7d91e74b85b256513",
         "discovery-52858b74d3c571351cb3"
+      ]
+    },
+    "2026-12-28": {
+      "cells": [
+        "[\"camden\",\"Nature and outdoors\"]",
+        "[\"camden\",\"Urgent help\"]",
+        "[\"camden\",\"Faith and belief communities\"]",
+        "[\"hillingdon\",\"Learning, work and volunteering\"]",
+        "[\"hillingdon\",\"Nature and outdoors\"]",
+        "[\"hillingdon\",\"Physical health and care\"]"
+      ],
+      "candidateIds": [
+        "discovery-e7699ce80a2a9b802c9c",
+        "discovery-8da56fb6583d9400c778",
+        "discovery-6ef1697a347de5355d4c",
+        "discovery-64ce2d8db863b0340f51"
       ]
     }
   },
@@ -7848,6 +7900,154 @@
       "publishedResourceId": "westminster-discovered-9d566ce6b89c",
       "publishedCommit": "355436edcfabcb7f378949c3ec647facc8f8cc6c",
       "publishedOn": "2026-12-27"
+    },
+    {
+      "id": "discovery-e7699ce80a2a9b802c9c",
+      "status": "proposed",
+      "firstSeen": "2026-12-28",
+      "sourceCheckedOn": "2026-12-28",
+      "resource": {
+        "name": "Daleham Gardens Crisis House — Camden and Islington",
+        "directoryId": "camden",
+        "category": "Urgent help",
+        "description": "Short residential stays offering practical and emotional support during an acute mental health crisis. The NHS trust describes stays of up to two weeks in a community setting.",
+        "who": "Adults aged 18 or over who live in Camden or Islington and are experiencing an acute mental health crisis. The trust says people must be able to consent to admission and agree to its admission conditions.",
+        "access": "Use the crisis house number on the NHS trust’s service page to discuss a referral. The team takes referrals by telephone and accepts self-referrals.",
+        "check": "Ask the team about the full admission conditions and whether a place is available.",
+        "url": "https://www.northlondonmentalhealth.nhs.uk/service-details/service/daleham-gardens-crisis-house-121/",
+        "sourceUrl": "https://www.northlondonmentalhealth.nhs.uk/service-details/service/daleham-gardens-crisis-house-121/",
+        "sourceOwner": "North London NHS Foundation Trust",
+        "coverage": "Camden and Islington residents. The crisis house is based at Daleham Gardens, Camden."
+      },
+      "sources": [
+        {
+          "url": "https://www.northlondonmentalhealth.nhs.uk/service-details/service/daleham-gardens-crisis-house-121/",
+          "ownerType": "nhs",
+          "retrieval": "page",
+          "note": "Confirms the residential service, short stays, age and borough criteria and the telephone-only referral route, including self-referral."
+        }
+      ],
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "url",
+        "coverage"
+      ],
+      "evidence": "North London NHS Foundation Trust describes a residential alternative for eligible adults in an acute crisis. Its service page identifies the Camden and Islington catchment and explains how to request referral by telephone.",
+      "limitations": "Live bed availability and individual suitability are unknown. Crisis contact numbers were omitted and should be checked by a person before inclusion."
+    },
+    {
+      "id": "discovery-8da56fb6583d9400c778",
+      "status": "proposed",
+      "firstSeen": "2026-12-28",
+      "sourceCheckedOn": "2026-12-28",
+      "resource": {
+        "name": "Hillingdon Libraries — adult volunteering",
+        "directoryId": "hillingdon",
+        "category": "Learning, work and volunteering",
+        "description": "Volunteer roles in local libraries, including supporting events, reading activities or informal English conversation groups. The library service provides training where needed.",
+        "who": "Adults aged 18 or over who live, study or work in the London Borough of Hillingdon.",
+        "access": "Read the current role profiles, contact your preferred library to check availability and use the application link on the council page.",
+        "check": "Ask the library about current vacancies, time commitments and any support you would need.",
+        "url": "https://pre.hillingdon.gov.uk/volunteer-hillingdon-libraries/adult-volunteering-libraries",
+        "sourceUrl": "https://pre.hillingdon.gov.uk/volunteer-hillingdon-libraries/adult-volunteering-libraries",
+        "sourceOwner": "Hillingdon Council",
+        "coverage": "Volunteer placements in Hillingdon libraries for eligible adults who live, study or work in the borough."
+      },
+      "sources": [
+        {
+          "url": "https://pre.hillingdon.gov.uk/volunteer-hillingdon-libraries/adult-volunteering-libraries",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "Identifies the Hillingdon scheme, role examples, minimum age and borough eligibility, and links to the application."
+        }
+      ],
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "url",
+        "coverage"
+      ],
+      "evidence": "The council’s libraries page describes a specific volunteering scheme and asks applicants to check branch availability before completing the application.",
+      "limitations": "Current vacancies, accessibility arrangements and expenses are not confirmed and may vary by role."
+    },
+    {
+      "id": "discovery-6ef1697a347de5355d4c",
+      "status": "proposed",
+      "firstSeen": "2026-12-28",
+      "sourceCheckedOn": "2026-12-28",
+      "resource": {
+        "name": "Minet Park Green Volunteers",
+        "directoryId": "hillingdon",
+        "category": "Nature and outdoors",
+        "description": "Practical conservation volunteering at Minet Park, with tasks such as maintaining paths and ponds, managing vegetation and picking litter.",
+        "who": "People interested in outdoor conservation volunteering at Minet Park. Ask the ranger whether the planned tasks suit you.",
+        "access": "Use the park ranger email on the Hillingdon Council page to ask about joining. The group meets at Minet Park Lodge on selected Tuesdays.",
+        "check": "Ask the ranger for the next date, what to bring and whether tasks can be adapted to your needs.",
+        "url": "https://pre.hillingdon.gov.uk/volunteering/minet-park-green-volunteers",
+        "sourceUrl": "https://pre.hillingdon.gov.uk/volunteering/minet-park-green-volunteers",
+        "sourceOwner": "Hillingdon Council",
+        "coverage": "Minet Park Lodge and Minet Park, Hillingdon."
+      },
+      "sources": [
+        {
+          "url": "https://pre.hillingdon.gov.uk/volunteering/minet-park-green-volunteers",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "Confirms conservation tasks, the Minet Park Lodge meeting point, selected Tuesday sessions and a direct joining email."
+        }
+      ],
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "url",
+        "coverage"
+      ],
+      "evidence": "Hillingdon Council invites people to contact the ranger about a regular outdoor conservation group based at Minet Park Lodge.",
+      "limitations": "The council does not publish the next date, a minimum age or detailed accessibility arrangements."
+    },
+    {
+      "id": "discovery-64ce2d8db863b0340f51",
+      "status": "proposed",
+      "firstSeen": "2026-12-28",
+      "sourceCheckedOn": "2026-12-28",
+      "resource": {
+        "name": "CNWL Hillingdon Podiatry Service",
+        "directoryId": "hillingdon",
+        "category": "Physical health and care",
+        "description": "NHS foot-health assessment, treatment and advice for people who meet the service’s clinical criteria.",
+        "who": "Adults or children registered with a Hillingdon GP who meet CNWL’s clinical criteria.",
+        "access": "Read the clinical criteria and use the online self-referral link on the NHS page if applicable. You can also ask your GP about a referral. The service runs by appointment.",
+        "check": "Check the clinical criteria before referring. General nail care and other routine foot care are among the exclusions listed by CNWL.",
+        "url": "https://www.cnwl.nhs.uk/services/community-services/hillingdon-podiatry-service",
+        "sourceUrl": "https://www.cnwl.nhs.uk/services/community-services/hillingdon-podiatry-service",
+        "sourceOwner": "Central and North West London NHS Foundation Trust",
+        "coverage": "Patients registered with a Hillingdon GP. Clinics are based in the London Borough of Hillingdon."
+      },
+      "sources": [
+        {
+          "url": "https://www.cnwl.nhs.uk/services/community-services/hillingdon-podiatry-service",
+          "ownerType": "nhs",
+          "retrieval": "page",
+          "note": "Confirms Hillingdon GP registration, the clinical criteria and exclusions, appointment-only access and online self-referral."
+        }
+      ],
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "url",
+        "coverage"
+      ],
+      "evidence": "CNWL publishes this local service and specifies GP registration, clinical eligibility and how patients can ask for an appointment through self-referral.",
+      "limitations": "Waiting times and appointment location are not confirmed for individual patients. The service assesses eligibility."
     }
   ]
 }

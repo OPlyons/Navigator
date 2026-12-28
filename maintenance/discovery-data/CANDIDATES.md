@@ -1,7 +1,7 @@
 # New resource suggestions
 
-Last saved search: 2026-12-27. 192 of 300 area/category combinations attempted.
-27 resources await publication. Search coverage is limited, not exhaustive.
+Last saved search: 2026-12-28. 198 of 300 area/category combinations attempted.
+31 resources await publication. Search coverage is limited, not exhaustive.
 
 Candidates are public-source research only. They have not been added to the public directory. Eligible additions publish automatically after the normal quality checks; uncertain cases remain flagged. Existing listing reviews have their own progress and limits.
 
@@ -372,4 +372,56 @@ Category: Culture, identity and belonging
 - Evidence: Westminster Council's current page establishes an open community venue with a clear address, hours and drop-in route, plus regular creative, cultural and social activities intended to connect local residents.
 - Limitations: The current page does not state that every activity is free or publish complete booking, age and accessibility details for each session. People should check the latest programme before attending.
 - Source: <https://www.westminster.gov.uk/leisure-libraries-and-community/community-hubs/lilestone-street-community-hub> — The current council page describes the Church Street location, regular public opening hours, drop-in access, community café, free creative sessions, social groups, cultural events, family activity and current contact route.
+
+## Daleham Gardens Crisis House — Camden and Islington — camden
+Candidate: discovery-e7699ce80a2a9b802c9c. Source checked: 2026-12-28.
+Category: Urgent help
+- What it offers: Short residential stays offering practical and emotional support during an acute mental health crisis. The NHS trust describes stays of up to two weeks in a community setting.
+- Who: Adults aged 18 or over who live in Camden or Islington and are experiencing an acute mental health crisis. The trust says people must be able to consent to admission and agree to its admission conditions.
+- Access: Use the crisis house number on the NHS trust’s service page to discuss a referral. The team takes referrals by telephone and accepts self-referrals.
+- Costs/checks: Ask the team about the full admission conditions and whether a place is available.
+- Coverage: Camden and Islington residents. The crisis house is based at Daleham Gardens, Camden.
+- Website: <https://www.northlondonmentalhealth.nhs.uk/service-details/service/daleham-gardens-crisis-house-121/>
+- Evidence: North London NHS Foundation Trust describes a residential alternative for eligible adults in an acute crisis. Its service page identifies the Camden and Islington catchment and explains how to request referral by telephone.
+- Limitations: Live bed availability and individual suitability are unknown. Crisis contact numbers were omitted and should be checked by a person before inclusion.
+- Source: <https://www.northlondonmentalhealth.nhs.uk/service-details/service/daleham-gardens-crisis-house-121/> — Confirms the residential service, short stays, age and borough criteria and the telephone-only referral route, including self-referral.
+
+## Hillingdon Libraries — adult volunteering — hillingdon
+Candidate: discovery-8da56fb6583d9400c778. Source checked: 2026-12-28.
+Category: Learning, work and volunteering
+- What it offers: Volunteer roles in local libraries, including supporting events, reading activities or informal English conversation groups. The library service provides training where needed.
+- Who: Adults aged 18 or over who live, study or work in the London Borough of Hillingdon.
+- Access: Read the current role profiles, contact your preferred library to check availability and use the application link on the council page.
+- Costs/checks: Ask the library about current vacancies, time commitments and any support you would need.
+- Coverage: Volunteer placements in Hillingdon libraries for eligible adults who live, study or work in the borough.
+- Website: <https://pre.hillingdon.gov.uk/volunteer-hillingdon-libraries/adult-volunteering-libraries>
+- Evidence: The council’s libraries page describes a specific volunteering scheme and asks applicants to check branch availability before completing the application.
+- Limitations: Current vacancies, accessibility arrangements and expenses are not confirmed and may vary by role.
+- Source: <https://pre.hillingdon.gov.uk/volunteer-hillingdon-libraries/adult-volunteering-libraries> — Identifies the Hillingdon scheme, role examples, minimum age and borough eligibility, and links to the application.
+
+## Minet Park Green Volunteers — hillingdon
+Candidate: discovery-6ef1697a347de5355d4c. Source checked: 2026-12-28.
+Category: Nature and outdoors
+- What it offers: Practical conservation volunteering at Minet Park, with tasks such as maintaining paths and ponds, managing vegetation and picking litter.
+- Who: People interested in outdoor conservation volunteering at Minet Park. Ask the ranger whether the planned tasks suit you.
+- Access: Use the park ranger email on the Hillingdon Council page to ask about joining. The group meets at Minet Park Lodge on selected Tuesdays.
+- Costs/checks: Ask the ranger for the next date, what to bring and whether tasks can be adapted to your needs.
+- Coverage: Minet Park Lodge and Minet Park, Hillingdon.
+- Website: <https://pre.hillingdon.gov.uk/volunteering/minet-park-green-volunteers>
+- Evidence: Hillingdon Council invites people to contact the ranger about a regular outdoor conservation group based at Minet Park Lodge.
+- Limitations: The council does not publish the next date, a minimum age or detailed accessibility arrangements.
+- Source: <https://pre.hillingdon.gov.uk/volunteering/minet-park-green-volunteers> — Confirms conservation tasks, the Minet Park Lodge meeting point, selected Tuesday sessions and a direct joining email.
+
+## CNWL Hillingdon Podiatry Service — hillingdon
+Candidate: discovery-64ce2d8db863b0340f51. Source checked: 2026-12-28.
+Category: Physical health and care
+- What it offers: NHS foot-health assessment, treatment and advice for people who meet the service’s clinical criteria.
+- Who: Adults or children registered with a Hillingdon GP who meet CNWL’s clinical criteria.
+- Access: Read the clinical criteria and use the online self-referral link on the NHS page if applicable. You can also ask your GP about a referral. The service runs by appointment.
+- Costs/checks: Check the clinical criteria before referring. General nail care and other routine foot care are among the exclusions listed by CNWL.
+- Coverage: Patients registered with a Hillingdon GP. Clinics are based in the London Borough of Hillingdon.
+- Website: <https://www.cnwl.nhs.uk/services/community-services/hillingdon-podiatry-service>
+- Evidence: CNWL publishes this local service and specifies GP registration, clinical eligibility and how patients can ask for an appointment through self-referral.
+- Limitations: Waiting times and appointment location are not confirmed for individual patients. The service assesses eligibility.
+- Source: <https://www.cnwl.nhs.uk/services/community-services/hillingdon-podiatry-service> — Confirms Hillingdon GP registration, the clinical criteria and exclusions, appointment-only access and online self-referral.
 
