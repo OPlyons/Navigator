@@ -47115,6 +47115,166 @@
           "https://www.etat.org.uk/blank-1"
         ]
       }
+    },
+    {
+      "id": "camden-discovered-003c2c0343f9",
+      "directoryId": "camden",
+      "name": "Daleham Gardens Crisis House — Camden and Islington",
+      "category": "Urgent help",
+      "description": "Short residential stays offering practical and emotional support during an acute mental health crisis. The NHS trust describes stays of up to two weeks in a community setting.",
+      "who": "Adults aged 18 or over who live in Camden or Islington and are experiencing an acute mental health crisis. The trust says people must be able to consent to admission and agree to its admission conditions.",
+      "access": "Use the crisis house number on the NHS trust’s service page to discuss a referral. The team takes referrals by telephone and accepts self-referrals.",
+      "check": "Ask the team about the full admission conditions and whether a place is available.",
+      "coverage": "Camden and Islington residents. The crisis house is based at Daleham Gardens, Camden.",
+      "url": "https://www.northlondonmentalhealth.nhs.uk/service-details/service/daleham-gardens-crisis-house-121/",
+      "sourceUrl": "https://www.northlondonmentalhealth.nhs.uk/service-details/service/daleham-gardens-crisis-house-121/",
+      "sourceOwner": "North London NHS Foundation Trust",
+      "phone": "",
+      "picture": "phone",
+      "tags": [
+        "Daleham Gardens Crisis House — Camden and Islington",
+        "Urgent help"
+      ],
+      "audiences": [],
+      "lastChecked": "2026-12-28",
+      "nextReview": "2027-01-25",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-12-28",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "url",
+          "coverage"
+        ],
+        "notes": "Live bed availability and individual suitability are unknown. Crisis contact numbers were omitted and should be checked by a person before inclusion.",
+        "evidenceUrls": [
+          "https://www.northlondonmentalhealth.nhs.uk/service-details/service/daleham-gardens-crisis-house-121/"
+        ]
+      }
+    },
+    {
+      "id": "hillingdon-discovered-ff24fa269e22",
+      "directoryId": "hillingdon",
+      "name": "Hillingdon Libraries — adult volunteering",
+      "category": "Learning, work and volunteering",
+      "description": "Volunteer roles in local libraries, including supporting events, reading activities or informal English conversation groups. The library service provides training where needed.",
+      "who": "Adults aged 18 or over who live, study or work in the London Borough of Hillingdon.",
+      "access": "Read the current role profiles, contact your preferred library to check availability and use the application link on the council page.",
+      "check": "Ask the library about current vacancies, time commitments and any support you would need.",
+      "coverage": "Volunteer placements in Hillingdon libraries for eligible adults who live, study or work in the borough.",
+      "url": "https://pre.hillingdon.gov.uk/volunteer-hillingdon-libraries/adult-volunteering-libraries",
+      "sourceUrl": "https://pre.hillingdon.gov.uk/volunteer-hillingdon-libraries/adult-volunteering-libraries",
+      "sourceOwner": "Hillingdon Council",
+      "phone": "",
+      "picture": "book",
+      "tags": [
+        "Hillingdon Libraries — adult volunteering",
+        "Learning, work and volunteering"
+      ],
+      "audiences": [],
+      "lastChecked": "2026-12-28",
+      "nextReview": "2027-01-25",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-12-28",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "url",
+          "coverage"
+        ],
+        "notes": "Current vacancies, accessibility arrangements and expenses are not confirmed and may vary by role.",
+        "evidenceUrls": [
+          "https://pre.hillingdon.gov.uk/volunteer-hillingdon-libraries/adult-volunteering-libraries"
+        ]
+      }
+    },
+    {
+      "id": "hillingdon-discovered-558bef88000e",
+      "directoryId": "hillingdon",
+      "name": "Minet Park Green Volunteers",
+      "category": "Nature and outdoors",
+      "description": "Practical conservation volunteering at Minet Park, with tasks such as maintaining paths and ponds, managing vegetation and picking litter.",
+      "who": "People interested in outdoor conservation volunteering at Minet Park. Ask the ranger whether the planned tasks suit you.",
+      "access": "Use the park ranger email on the Hillingdon Council page to ask about joining. The group meets at Minet Park Lodge on selected Tuesdays.",
+      "check": "Ask the ranger for the next date, what to bring and whether tasks can be adapted to your needs.",
+      "coverage": "Minet Park Lodge and Minet Park, Hillingdon.",
+      "url": "https://pre.hillingdon.gov.uk/volunteering/minet-park-green-volunteers",
+      "sourceUrl": "https://pre.hillingdon.gov.uk/volunteering/minet-park-green-volunteers",
+      "sourceOwner": "Hillingdon Council",
+      "phone": "",
+      "picture": "community",
+      "tags": [
+        "Minet Park Green Volunteers",
+        "Nature and outdoors"
+      ],
+      "audiences": [],
+      "lastChecked": "2026-12-28",
+      "nextReview": "2027-01-25",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-12-28",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "url",
+          "coverage"
+        ],
+        "notes": "The council does not publish the next date, a minimum age or detailed accessibility arrangements.",
+        "evidenceUrls": [
+          "https://pre.hillingdon.gov.uk/volunteering/minet-park-green-volunteers"
+        ]
+      }
+    },
+    {
+      "id": "hillingdon-discovered-c2104fb359a1",
+      "directoryId": "hillingdon",
+      "name": "CNWL Hillingdon Podiatry Service",
+      "category": "Physical health and care",
+      "description": "NHS foot-health assessment, treatment and advice for people who meet the service’s clinical criteria.",
+      "who": "Adults or children registered with a Hillingdon GP who meet CNWL’s clinical criteria.",
+      "access": "Read the clinical criteria and use the online self-referral link on the NHS page if applicable. You can also ask your GP about a referral. The service runs by appointment.",
+      "check": "Check the clinical criteria before referring. General nail care and other routine foot care are among the exclusions listed by CNWL.",
+      "coverage": "Patients registered with a Hillingdon GP. Clinics are based in the London Borough of Hillingdon.",
+      "url": "https://www.cnwl.nhs.uk/services/community-services/hillingdon-podiatry-service",
+      "sourceUrl": "https://www.cnwl.nhs.uk/services/community-services/hillingdon-podiatry-service",
+      "sourceOwner": "Central and North West London NHS Foundation Trust",
+      "phone": "",
+      "picture": "hospital",
+      "tags": [
+        "CNWL Hillingdon Podiatry Service",
+        "Physical health and care"
+      ],
+      "audiences": [],
+      "lastChecked": "2026-12-28",
+      "nextReview": "2027-01-25",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-12-28",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "url",
+          "coverage"
+        ],
+        "notes": "Waiting times and appointment location are not confirmed for individual patients. The service assesses eligibility.",
+        "evidenceUrls": [
+          "https://www.cnwl.nhs.uk/services/community-services/hillingdon-podiatry-service"
+        ]
+      }
     }
   ],
   "areaDownloads": {
