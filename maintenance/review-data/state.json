@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-12-27",
+  "updatedOn": "2026-12-28",
   "entries": {
     "acas": {
       "name": "Acas employment advice",
@@ -264,18 +264,18 @@
       "name": "Barham Community Library — community activities",
       "area": "brent",
       "fingerprint": "3a52c6976c190142cba183be9a6887c43c5c06826a211a724d4c5ed55c63af5b",
-      "lastAttempt": "2026-12-25",
+      "lastAttempt": "2026-12-28",
       "lastRegularAttempt": "2026-12-24",
       "lastSourceRead": "2026-12-18",
       "lastOutcome": "unable_to_verify",
-      "lastSummary": "The council and Friends of Barham Library identify the volunteer-run library and older accounts of Sewcial and the Memory Lounge. The records did not confirm the current programme or joining arrangements. The listing remains in the queue without a fresh public source date.",
+      "lastSummary": "The council’s listing was last updated in June 2024. It names the volunteer library and Sewcial. The linked provider archive describes the Memory Lounge in 2019. Neither confirms the current programme, booking, costs or holiday hours. No closure inferred.",
       "checkedFields": [
         "name",
-        "url"
+        "description"
       ],
-      "consecutiveFailures": 2,
-      "retryCount": 1,
-      "nextRetry": "2026-12-28"
+      "consecutiveFailures": 3,
+      "retryCount": 2,
+      "nextRetry": "2027-01-04"
     },
     "brent-barn-hill-conservation": {
       "name": "Barn Hill Conservation Group",
@@ -555,11 +555,11 @@
       "name": "Brent Cycling Campaign",
       "area": "brent",
       "fingerprint": "863d765eb84abbebda03e1bf6646a89530996829330321fabfa04546eab95174",
-      "lastAttempt": "2026-12-27",
-      "lastRegularAttempt": "2026-12-27",
-      "lastSourceRead": "2026-12-27",
+      "lastAttempt": "2026-12-28",
+      "lastRegularAttempt": "2026-12-28",
+      "lastSourceRead": "2026-12-28",
       "lastOutcome": "no_change_found",
-      "lastSummary": "Brent Council confirms regular rides and social events, the group email and the first-Tuesday online meeting at 7 pm. The linked group site was not readable. Specific ride dates, costs and accessibility were not confirmed.",
+      "lastSummary": "Brent Council confirms the cycling campaign’s regular rides, social events, public email and first-Tuesday online meeting. The linked group site was not readable. No specific ride dates, charges or accessibility arrangements were confirmed.",
       "checkedFields": [
         "name",
         "description",
@@ -1664,12 +1664,12 @@
     "camden-talking-therapies": {
       "name": "Camden NHS Talking Therapies",
       "area": "camden",
-      "fingerprint": "24d4c0ce32e3177bd89f2d5dea721c24c97bc91afb22dd5950028283e3ddb9e5",
-      "lastAttempt": "2026-12-27",
-      "lastRegularAttempt": "2026-12-27",
-      "lastSourceRead": "2026-12-27",
-      "lastOutcome": "changes_found",
-      "lastSummary": "Official Camden and Islington professional guidance explicitly includes Camden residents without a GP. The current Camden overview describes adults registered with a Camden GP and links to online self-referral but does not mention this group. The old appointment page is unreadable. The separate route for people with an out-of-area GP was not confirmed.",
+      "fingerprint": "277eb33ee9409b173ee82c3865f7e01061d8637c6bc3d0d11b071a2aad6807f9",
+      "lastAttempt": "2026-12-28",
+      "lastRegularAttempt": "2026-12-28",
+      "lastSourceRead": "2026-12-28",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "The Camden overview confirms adult NHS talking therapy and links to self-referral. The service’s professional guidance explicitly includes Camden residents without a GP. The old appointment page was unreadable. The route for residents with an out-of-area GP remains unconfirmed.",
       "checkedFields": [
         "name",
         "description",
@@ -1973,12 +1973,12 @@
     "milton-keynes-moon-stars-yoga": {
       "name": "Moon and Stars Yoga - Milton Keynes",
       "area": "milton-keynes",
-      "fingerprint": "32856a5a59bb8d6718b30c9b6cf71d7530102212da86097fdfb6c086c11704c4",
-      "lastAttempt": "2026-12-27",
-      "lastRegularAttempt": "2026-12-26",
-      "lastSourceRead": "2026-12-27",
-      "lastOutcome": "changes_found",
-      "lastSummary": "Both provider pages were read directly. They confirm the Monday Downs Barn yoga class and the advertised Tuesday start on 5 January 2027. The linked classes page now shows £10 for one Monday session or £32 for four consecutive lessons. No places or adjustments were verified.",
+      "fingerprint": "cd0684376e623e963c6a77738d0cae2334676186a5001adfd02126c056dabc1b",
+      "lastAttempt": "2026-12-28",
+      "lastRegularAttempt": "2026-12-28",
+      "lastSourceRead": "2026-12-28",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "The provider homepage and class page confirm Monday Vinyasa at 7 pm in Downs Barn, a Tuesday start advertised for 5 January 2027, and £10 for one Monday session or £32 for four consecutive Monday sessions. Places and individual adjustments were not confirmed.",
       "checkedFields": [
         "name",
         "description",
@@ -5788,11 +5788,11 @@
       "name": "Ealing NHS Talking Therapies",
       "area": "ealing",
       "fingerprint": "c85587d27ec5512eec7070ba3ec601a3aec87f16424e9d7435eec6254ae53b46",
-      "lastAttempt": "2026-12-27",
-      "lastRegularAttempt": "2026-12-27",
-      "lastSourceRead": "2026-12-27",
+      "lastAttempt": "2026-12-28",
+      "lastRegularAttempt": "2026-12-28",
+      "lastSourceRead": "2026-12-28",
       "lastOutcome": "no_change_found",
-      "lastSummary": "The NHS confirms free therapy, phone, assessment and the 16–17 GP or CAMHS referral route. It still gives different geographic wording in the overview and the adult self-referral instructions. No new interpretation of resident eligibility or access was made.",
+      "lastSummary": "West London NHS Trust confirms free therapy, assessment and the public phone. The adult self-referral text still asks for local GP registration, while the introduction describes residence or a local GP. The 16–17 GP or CAMHS route is explicit; no change to the adult access wording is supported.",
       "checkedFields": [
         "name",
         "description",
@@ -6308,11 +6308,11 @@
       "name": "Little Wormwood Scrubs — all ability cycling",
       "area": "kensington-chelsea",
       "fingerprint": "33e00e1f03c42a46c378fc92a60e392b53f0bc5e99228604d9530592f9d59cd3",
-      "lastAttempt": "2026-12-27",
-      "lastRegularAttempt": "2026-12-27",
-      "lastSourceRead": "2026-12-27",
+      "lastAttempt": "2026-12-28",
+      "lastRegularAttempt": "2026-12-28",
+      "lastSourceRead": "2026-12-28",
       "lastOutcome": "no_change_found",
-      "lastSummary": "Bikeworks continues to say that the club is closed until further notice and will not reopen in January 2027. The council still carries a regular timetable. Current attendance and eligibility on any future reopening were not confirmed.",
+      "lastSummary": "Bikeworks still says that the club is closed until further notice and will not reopen in January 2027. This matches the listing. The council still carries an older timetable. No future attendance or eligibility was confirmed.",
       "checkedFields": [
         "name",
         "description",
@@ -7611,11 +7611,11 @@
       "name": "DAWN Charitable Trust — multilingual counselling",
       "area": "harrow",
       "fingerprint": "7b1fbfa87043c7d41b2f37f2cbd941c3a4ad054925e56392dc205dadb5270f6a",
-      "lastAttempt": "2026-12-27",
-      "lastRegularAttempt": "2026-12-27",
-      "lastSourceRead": "2026-12-27",
+      "lastAttempt": "2026-12-28",
+      "lastRegularAttempt": "2026-12-28",
+      "lastSourceRead": "2026-12-28",
       "lastOutcome": "no_change_found",
-      "lastSummary": "Harrow Council confirms multilingual counselling and sliding-scale fees. The provider’s indexed counselling copy describes women-only and gender-neutral sessions; the provider page itself was unreadable. The already flagged age wording was not resolved for publication.",
+      "lastSummary": "Harrow Council confirms that DAWN offers multilingual counselling and charges on a sliding scale. Indexed DAWN content describes women-only and gender-neutral appointments, but the provider page was not directly readable. The age wording and availability remain unconfirmed for publication.",
       "checkedFields": [
         "name",
         "description",
@@ -9172,6 +9172,19 @@
       ],
       "retry": [
         "milton-keynes-moon-stars-yoga"
+      ]
+    },
+    "2026-12-28": {
+      "regular": [
+        "brent-cycling-campaign",
+        "ealing-talking-therapies",
+        "harrow-dawn-counselling",
+        "kensington-chelsea-all-ability-cycling",
+        "camden-talking-therapies",
+        "milton-keynes-moon-stars-yoga"
+      ],
+      "retry": [
+        "brent-barham-community-library"
       ]
     }
   },
@@ -15431,14 +15444,14 @@
       "resourceId": "brent-barham-community-library",
       "name": "Barham Community Library — community activities",
       "area": "brent",
-      "reason": "Older official sources identify the groups, but current activity dates and arrangements are still unconfirmed. No evidence of closure.",
+      "reason": "The readable official and provider material does not establish current activity dates, joining arrangements or holiday hours. Keep the previous successful date.",
       "sourceUrl": "https://www.brent.gov.uk/neighbourhoods-and-communities/community-directory/barham-community-library",
       "priority": "normal",
       "key": "702bde816ab7297bf66dc07b3a9f3d969c264b6bd68b64a6b7ff9cf26c5d7236",
       "status": "open",
       "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-25",
-      "occurrences": 2
+      "lastSeen": "2026-12-28",
+      "occurrences": 3
     },
     {
       "kind": "change",
@@ -16109,10 +16122,11 @@
       "evidence": "The current Camden page describes adults registered with a Camden GP. The Trust’s general self-referral page does not address the Camden exception.",
       "priority": "normal",
       "key": "33ff1a7377a8f851dd191672fc6c3965490bc58b1146fafe9284d542a7aae412",
-      "status": "open",
+      "status": "superseded",
       "firstSeen": "2026-12-26",
       "lastSeen": "2026-12-26",
-      "occurrences": 1
+      "occurrences": 1,
+      "closedOn": "2026-12-28"
     },
     {
       "kind": "change",
@@ -16178,10 +16192,11 @@
       "evidence": "The NHS service’s professional eligibility page explicitly includes adults who have no GP and live in Camden or Islington. The current Camden page describes the local GP route.",
       "priority": "normal",
       "key": "8511c91ae15b7bcc5cc88d2ba9b4153913dceb9f123f08451216becec7a8eb7d",
-      "status": "open",
+      "status": "applied",
       "firstSeen": "2026-12-27",
       "lastSeen": "2026-12-27",
-      "occurrences": 1
+      "occurrences": 1,
+      "closedOn": "2026-12-28"
     },
     {
       "kind": "change",
@@ -16196,10 +16211,11 @@
       "evidence": "The provider’s current Monday classes section lists £10 pay as you go or £32 for four consecutive lessons.",
       "priority": "normal",
       "key": "05b0f381b2205dedf6092a4ee94ae4bd5d802e7790c3cf802f8b98977d77d34c",
-      "status": "open",
+      "status": "applied",
       "firstSeen": "2026-12-27",
       "lastSeen": "2026-12-27",
-      "occurrences": 1
+      "occurrences": 1,
+      "closedOn": "2026-12-28"
     }
   ]
 }

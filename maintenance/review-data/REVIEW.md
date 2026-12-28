@@ -1,8 +1,8 @@
 # Directory review queue
 
-Updated: 2026-12-27. 1085 of 1085 listings attempted in the last 28 days.
-1082 listings had provider or official source content read in that period.
-Last recorded run: 2026-12-27.
+Updated: 2026-12-28. 1089 of 1089 listings attempted in the last 28 days.
+1086 listings had provider or official source content read in that period.
+Last recorded run: 2026-12-28.
 3 listings are overdue for a source check. Routine capacity: 1344 per 28 days.
 
 Automated source checks do not confirm availability. Evidence-backed factual updates and actual source-check dates are published through the normal quality checks; ambiguous findings stay here.
@@ -17,24 +17,6 @@ Field: **access**
 - Evidence summary: The indexed Brent section lists an email route and says to email for the link to the first-Tuesday 7pm online meeting. Confirm on a readable current page before publication.
 - Source: <https://lcc.org.uk/groups/lcc-local-groups/>
 - First found: 2026-12-24; last seen: 2026-12-24.
-
-### Camden NHS Talking Therapies — camden
-Field: **who**
-- Current: Adults aged 18+ registered with a Camden GP, or Camden residents who do not have a GP. If you live in Camden and your GP is elsewhere, ask the Camden team to confirm whether you can use the service.
-- Suggested: The current Camden NHS page describes support for adults registered with a Camden GP. Camden residents registered elsewhere or without a GP should ask the team which access route applies.
-- Why: Verify the no-GP route before revising eligibility. The current Camden page is narrower than the published directory statement, but does not explicitly exclude residents without a GP.
-- Evidence summary: The current Camden page describes adults registered with a Camden GP. The Trust’s general self-referral page does not address the Camden exception.
-- Source: <https://talkingtherapies.northlondonmentalhealth.nhs.uk/camden>
-- First found: 2026-12-26; last seen: 2026-12-26.
-
-### Camden NHS Talking Therapies — camden
-Field: **who**
-- Current: Adults aged 18+ registered with a Camden GP, or Camden residents who do not have a GP. If you live in Camden and your GP is elsewhere, ask the Camden team to confirm whether you can use the service.
-- Suggested: Adults aged 18+ registered with a Camden GP. The NHS service’s professional guidance also includes Camden residents who do not have a GP. If you live in Camden and your GP is elsewhere, ask the Camden team to confirm whether you can use the service.
-- Why: Attribute the resident-without-a-GP eligibility route to the NHS guidance that explicitly states it. This addresses the omission in the short public overview without inferring an out-of-area GP rule.
-- Evidence summary: The NHS service’s professional eligibility page explicitly includes adults who have no GP and live in Camden or Islington. The current Camden page describes the local GP route.
-- Source: <https://www.camdenandislingtontalkingtherapies.nhs.uk/camden-islington/professionals/who-do-we-see/>
-- First found: 2026-12-27; last seen: 2026-12-27.
 
 ### DAWN Charitable Trust — multilingual counselling — harrow
 Field: **phone**
@@ -72,20 +54,11 @@ Field: **who**
 - Source: <https://www.bikeworks.org.uk/all-ability/little-wormwood-scrubs/>
 - First found: 2026-12-26; last seen: 2026-12-26.
 
-### Moon and Stars Yoga - Milton Keynes — milton-keynes
-Field: **check**
-- Current: The provider lists Monday Vinyasa at £10 per session or £30 for four consecutive lessons, with aromatherapy and candlelight. Confirm current charges, availability and access needs before booking.
-- Suggested: The provider lists Monday Vinyasa at £10 per session or £32 for four consecutive lessons, with aromatherapy and candlelight. Confirm current charges, availability and access needs before booking.
-- Why: Update the price of the four-lesson booking; the individual £10 price remains unchanged.
-- Evidence summary: The provider’s current Monday classes section lists £10 pay as you go or £32 for four consecutive lessons.
-- Source: <https://www.moonandstarsyoga.co.uk/experiences/yoga-classes/>
-- First found: 2026-12-27; last seen: 2026-12-27.
-
 
 ## Could not verify
 
 - **Sangam Advice Centre — legal advice** (harrow): Readable and indexed current provider content does not confirm that the named legal-advice offer has launched or is presently available. [Source](<https://www.nhs.uk/services/service-directory/sangam-centre/N10498810>). Last attempt: 2026-12-23.
 - **Canons Park parkrun** (harrow): Current official parkrun content was not readable, so the listing could not be reverified. [Source](<https://www.parkrun.org.uk/canonspark/>). Last attempt: 2026-12-23.
 - **Linford Wood parkrun** (milton-keynes): The official event page was unreadable; current operator guidance on the event and possible cancellations could not be verified. [Source](<https://www.parkrun.org.uk/linfordwood/>). Last attempt: 2026-12-24.
-- **Barham Community Library — community activities** (brent): Older official sources identify the groups, but current activity dates and arrangements are still unconfirmed. No evidence of closure. [Source](<https://www.brent.gov.uk/neighbourhoods-and-communities/community-directory/barham-community-library>). Last attempt: 2026-12-25.
+- **Barham Community Library — community activities** (brent): The readable official and provider material does not establish current activity dates, joining arrangements or holiday hours. Keep the previous successful date. [Source](<https://www.brent.gov.uk/neighbourhoods-and-communities/community-directory/barham-community-library>). Last attempt: 2026-12-28.
 - **Cranstoun — Westminster male domestic abuse service** (westminster): The current Westminster provider contact section and operating hours remain unconfirmed. Council sources corroborate the older offer and route but do not establish that they still apply. [Source](<https://cranstoun.org/help-and-advice/domestic-abuse/male-victims-service/>). Last attempt: 2026-12-26.

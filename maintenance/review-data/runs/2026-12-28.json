@@ -1,0 +1,211 @@
+{
+  "schemaVersion": 1,
+  "day": "2026-12-28",
+  "catalogueCount": 1089,
+  "results": [
+    {
+      "id": "brent-cycling-campaign",
+      "status": "no_change_found",
+      "summary": "Brent Council confirms the cycling campaign’s regular rides, social events, public email and first-Tuesday online meeting. The linked group site was not readable. No specific ride dates, charges or accessibility arrangements were confirmed.",
+      "checkedFields": [
+        "name",
+        "description",
+        "access",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.brent.gov.uk/parks-leisure-and-healthy-living/sports-clubs-and-activities/sport-activity-finder/brent-cycling-campaign-formerly-brent-cyclists",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "The council names the local group and lists ride and social activity, email contact, and the first Tuesday at 7 pm."
+        },
+        {
+          "url": "https://www.brentcyclists.org.uk/",
+          "ownerType": "provider",
+          "retrieval": "failed",
+          "note": "The linked site could not be read directly."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "863d765eb84abbebda03e1bf6646a89530996829330321fabfa04546eab95174"
+    },
+    {
+      "id": "ealing-talking-therapies",
+      "status": "no_change_found",
+      "summary": "West London NHS Trust confirms free therapy, assessment and the public phone. The adult self-referral text still asks for local GP registration, while the introduction describes residence or a local GP. The 16–17 GP or CAMHS route is explicit; no change to the adult access wording is supported.",
+      "checkedFields": [
+        "name",
+        "description",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.westlondon.nhs.uk/ealing-talking-therapies",
+          "ownerType": "nhs",
+          "retrieval": "page",
+          "note": "Confirms free talking therapy, the phone and assessment; the same page gives different adult GP wording in its overview and self-referral section."
+        },
+        {
+          "url": "https://www.westlondon.nhs.uk/talkingtherapies",
+          "ownerType": "nhs",
+          "retrieval": "page",
+          "note": "The wider Trust overview describes adults who have an Ealing GP or live locally, without clarifying self-referral for those without one."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "c85587d27ec5512eec7070ba3ec601a3aec87f16424e9d7435eec6254ae53b46"
+    },
+    {
+      "id": "harrow-dawn-counselling",
+      "status": "no_change_found",
+      "summary": "Harrow Council confirms that DAWN offers multilingual counselling and charges on a sliding scale. Indexed DAWN content describes women-only and gender-neutral appointments, but the provider page was not directly readable. The age wording and availability remain unconfirmed for publication.",
+      "checkedFields": [
+        "name",
+        "description",
+        "check"
+      ],
+      "sources": [
+        {
+          "url": "https://www.harrow.gov.uk/bereavement",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "The council guide names DAWN and describes several languages and a sliding scale of fees."
+        },
+        {
+          "url": "https://www.dawncharitabletrust.org.uk/counselling-services/",
+          "ownerType": "provider",
+          "retrieval": "official_indexed",
+          "note": "Only indexed content was readable; it supports the appointment settings and describes a separate young people’s offer."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "7b1fbfa87043c7d41b2f37f2cbd941c3a4ad054925e56392dc205dadb5270f6a"
+    },
+    {
+      "id": "kensington-chelsea-all-ability-cycling",
+      "status": "no_change_found",
+      "summary": "Bikeworks still says that the club is closed until further notice and will not reopen in January 2027. This matches the listing. The council still carries an older timetable. No future attendance or eligibility was confirmed.",
+      "checkedFields": [
+        "name",
+        "description",
+        "access",
+        "check",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.bikeworks.org.uk/all-ability/little-wormwood-scrubs/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The named club’s service update gives its closure, funding reason and says this page will carry reopening news."
+        },
+        {
+          "url": "https://www.rbkc.gov.uk/streets-and-transport/getting-around/cycling-e-scooters-and-walking/all-ability-cycling-club",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "The council still advertises regular sessions. This does not override the operator’s current update."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "33e00e1f03c42a46c378fc92a60e392b53f0bc5e99228604d9530592f9d59cd3"
+    },
+    {
+      "id": "camden-talking-therapies",
+      "status": "no_change_found",
+      "summary": "The Camden overview confirms adult NHS talking therapy and links to self-referral. The service’s professional guidance explicitly includes Camden residents without a GP. The old appointment page was unreadable. The route for residents with an out-of-area GP remains unconfirmed.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://talkingtherapies.northlondonmentalhealth.nhs.uk/camden",
+          "ownerType": "nhs",
+          "retrieval": "page",
+          "note": "The current overview describes an adult service for people with a Camden GP and links to self-referral."
+        },
+        {
+          "url": "https://www.camdenandislingtontalkingtherapies.nhs.uk/request-an-appointment/",
+          "ownerType": "nhs",
+          "retrieval": "failed",
+          "note": "The older appointment page could not be read."
+        },
+        {
+          "url": "https://www.camdenandislingtontalkingtherapies.nhs.uk/camden-islington/professionals/who-do-we-see/",
+          "ownerType": "nhs",
+          "retrieval": "page",
+          "note": "The professional guidance explicitly includes adults without a GP who live in Camden or Islington."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "277eb33ee9409b173ee82c3865f7e01061d8637c6bc3d0d11b071a2aad6807f9"
+    },
+    {
+      "id": "milton-keynes-moon-stars-yoga",
+      "status": "no_change_found",
+      "summary": "The provider homepage and class page confirm Monday Vinyasa at 7 pm in Downs Barn, a Tuesday start advertised for 5 January 2027, and £10 for one Monday session or £32 for four consecutive Monday sessions. Places and individual adjustments were not confirmed.",
+      "checkedFields": [
+        "name",
+        "description",
+        "access",
+        "check",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.moonandstarsyoga.co.uk/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The current homepage gives both scheduled starts at Downs Barn and advertises occasional sound baths."
+        },
+        {
+          "url": "https://www.moonandstarsyoga.co.uk/experiences/yoga-classes/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The current class page describes candlelit Vinyasa with aromatherapy and gives the single and four-session prices already in the listing."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "cd0684376e623e963c6a77738d0cae2334676186a5001adfd02126c056dabc1b"
+    },
+    {
+      "id": "brent-barham-community-library",
+      "status": "unable_to_verify",
+      "summary": "The council’s listing was last updated in June 2024. It names the volunteer library and Sewcial. The linked provider archive describes the Memory Lounge in 2019. Neither confirms the current programme, booking, costs or holiday hours. No closure inferred.",
+      "checkedFields": [
+        "name",
+        "description"
+      ],
+      "sources": [
+        {
+          "url": "https://www.brent.gov.uk/neighbourhoods-and-communities/community-directory/barham-community-library",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "Dated June 2024. Describes Friends of Barham Library and its listed group or hours at that time."
+        },
+        {
+          "url": "https://barhamlibrary.tumblr.com/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The provider archive describes the 2019 Memory Lounge activity but does not confirm a current meeting."
+        }
+      ],
+      "findings": [],
+      "failureReason": "The readable official and provider material does not establish current activity dates, joining arrangements or holiday hours. Keep the previous successful date.",
+      "kind": "retry",
+      "fingerprint": "3a52c6976c190142cba183be9a6887c43c5c06826a211a724d4c5ed55c63af5b"
+    }
+  ]
+}
