@@ -865,24 +865,26 @@
         "social",
         "volunteering"
       ],
-      "lastChecked": "2026-12-28",
-      "nextReview": "2027-01-25",
+      "lastChecked": "2026-12-29",
+      "nextReview": "2027-01-26",
       "sourceUrl": "https://www.brent.gov.uk/parks-leisure-and-healthy-living/sports-clubs-and-activities/sport-activity-finder/brent-cycling-campaign-formerly-brent-cyclists",
       "sourceOwner": "Brent Council",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-12-28",
+        "date": "2026-12-29",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
+          "who",
           "access",
           "url"
         ],
-        "notes": "Brent Council confirms the cycling campaign’s regular rides, social events, public email and first-Tuesday online meeting. The linked group site was not readable. No specific ride dates, charges or accessibility arrangements were confirmed.",
+        "notes": "Brent Council and London Cycling Campaign confirm regular rides, social events and the online meeting on the first Tuesday at 7pm. The council page now displays the group email, and the network asks people to email for the meeting link. The separate group site was not readable. Ride costs, availability and arrangements were not verified.",
         "evidenceUrls": [
-          "https://www.brent.gov.uk/parks-leisure-and-healthy-living/sports-clubs-and-activities/sport-activity-finder/brent-cycling-campaign-formerly-brent-cyclists"
+          "https://www.brent.gov.uk/parks-leisure-and-healthy-living/sports-clubs-and-activities/sport-activity-finder/brent-cycling-campaign-formerly-brent-cyclists",
+          "https://lcc.org.uk/groups/lcc-local-groups/"
         ]
       }
     },
@@ -7449,8 +7451,8 @@
         "disability",
         "carers"
       ],
-      "lastChecked": "2026-12-28",
-      "nextReview": "2027-01-25",
+      "lastChecked": "2026-12-29",
+      "nextReview": "2027-01-26",
       "sourceUrl": "https://www.rbkc.gov.uk/streets-and-transport/getting-around/cycling-e-scooters-and-walking/all-ability-cycling-club",
       "sourceOwner": "Royal Borough of Kensington and Chelsea",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -7459,16 +7461,17 @@
         "carers"
       ],
       "sourceCheck": {
-        "date": "2026-12-28",
+        "date": "2026-12-29",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
           "access",
           "check",
+          "phone",
           "url"
         ],
-        "notes": "Bikeworks still says that the club is closed until further notice and will not reopen in January 2027. This matches the listing. The council still carries an older timetable. No future attendance or eligibility was confirmed.",
+        "notes": "Bikeworks confirms Little Wormwood Scrubs remains closed until further notice and will not reopen in January 2027 because funding is not in place. Use Bikeworks for updates. The council still displays older sessions. The advertised club uses adapted cycles and both sources list the same main phone; the provider also gives an extension. No future eligibility, costs or sessions were verified.",
         "evidenceUrls": [
           "https://www.bikeworks.org.uk/all-ability/little-wormwood-scrubs/",
           "https://www.rbkc.gov.uk/streets-and-transport/getting-around/cycling-e-scooters-and-walking/all-ability-cycling-club"
@@ -24863,14 +24866,14 @@
         "therapy",
         "self-referral"
       ],
-      "lastChecked": "2026-12-28",
-      "nextReview": "2027-01-25",
+      "lastChecked": "2026-12-29",
+      "nextReview": "2027-01-26",
       "sourceUrl": "https://www.westlondon.nhs.uk/Ealing-talking-therapies",
       "sourceOwner": "West London NHS Trust",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-12-28",
+        "date": "2026-12-29",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -24879,10 +24882,10 @@
           "phone",
           "url"
         ],
-        "notes": "West London NHS Trust confirms free therapy, assessment and the public phone. The adult self-referral text still asks for local GP registration, while the introduction describes residence or a local GP. The 16–17 GP or CAMHS route is explicit; no change to the adult access wording is supported.",
+        "notes": "West London NHS Trust confirms free talking therapies, initial assessment, the public service phone and that 16–17-year-olds need a GP or CAMHS referral. The adult online form includes Ealing residents or people with an Ealing GP, while the NHS access section asks for GP registration in Ealing; the form asks for GP details. The adult route without an Ealing GP is still unclear, so eligibility and access were not confirmed.",
         "evidenceUrls": [
-          "https://www.westlondon.nhs.uk/ealing-talking-therapies",
-          "https://www.westlondon.nhs.uk/talkingtherapies"
+          "https://www.westlondon.nhs.uk/Ealing-talking-therapies",
+          "https://gateway.mayden.co.uk/referral-v2/4bfa5498-d156-4b6c-9cd4-1490d248ff94"
         ]
       }
     },
