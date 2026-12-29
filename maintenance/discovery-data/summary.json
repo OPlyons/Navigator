@@ -1,9 +1,9 @@
 {
-  "asOf": "2026-12-28",
-  "lastRecordedSearch": "2026-12-28",
+  "asOf": "2026-12-29",
+  "lastRecordedSearch": "2026-12-29",
   "totalCombinations": 300,
-  "combinationsAttempted": 198,
-  "pendingCandidates": 27,
+  "combinationsAttempted": 204,
+  "pendingCandidates": 31,
   "nowInDirectory": [],
   "days": [
     {
@@ -168,6 +168,11 @@
     },
     {
       "day": "2026-12-28",
+      "cells": 6,
+      "newCandidates": 4
+    },
+    {
+      "day": "2026-12-29",
       "cells": 6,
       "newCandidates": 4
     }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-12-28",
+  "updatedOn": "2026-12-29",
   "cells": {
     "[\"brent\",\"Legal advice and rights\"]": {
       "directoryId": "brent",
@@ -1189,6 +1189,42 @@
       "category": "Physical health and care",
       "lastAttempt": "2026-12-28",
       "outcome": "completed"
+    },
+    "[\"milton-keynes\",\"Nature and outdoors\"]": {
+      "directoryId": "milton-keynes",
+      "category": "Nature and outdoors",
+      "lastAttempt": "2026-12-29",
+      "outcome": "completed"
+    },
+    "[\"milton-keynes\",\"Physical health and care\"]": {
+      "directoryId": "milton-keynes",
+      "category": "Physical health and care",
+      "lastAttempt": "2026-12-29",
+      "outcome": "completed"
+    },
+    "[\"milton-keynes\",\"Faith and belief communities\"]": {
+      "directoryId": "milton-keynes",
+      "category": "Faith and belief communities",
+      "lastAttempt": "2026-12-29",
+      "outcome": "completed"
+    },
+    "[\"surrey\",\"Faith and belief communities\"]": {
+      "directoryId": "surrey",
+      "category": "Faith and belief communities",
+      "lastAttempt": "2026-12-29",
+      "outcome": "completed"
+    },
+    "[\"surrey\",\"Money and benefits\"]": {
+      "directoryId": "surrey",
+      "category": "Money and benefits",
+      "lastAttempt": "2026-12-29",
+      "outcome": "completed"
+    },
+    "[\"surrey\",\"Nature and outdoors\"]": {
+      "directoryId": "surrey",
+      "category": "Nature and outdoors",
+      "lastAttempt": "2026-12-29",
+      "outcome": "completed"
     }
   },
   "days": {
@@ -1710,6 +1746,22 @@
         "discovery-8da56fb6583d9400c778",
         "discovery-6ef1697a347de5355d4c",
         "discovery-64ce2d8db863b0340f51"
+      ]
+    },
+    "2026-12-29": {
+      "cells": [
+        "[\"milton-keynes\",\"Nature and outdoors\"]",
+        "[\"milton-keynes\",\"Physical health and care\"]",
+        "[\"milton-keynes\",\"Faith and belief communities\"]",
+        "[\"surrey\",\"Faith and belief communities\"]",
+        "[\"surrey\",\"Money and benefits\"]",
+        "[\"surrey\",\"Nature and outdoors\"]"
+      ],
+      "candidateIds": [
+        "discovery-406a50de35504b195c54",
+        "discovery-dc5a2038b8877c2c71f6",
+        "discovery-caea2e3cf7c1c973f6dd",
+        "discovery-52705371a67da234b982"
       ]
     }
   },
@@ -8060,6 +8112,166 @@
       "publishedResourceId": "hillingdon-discovered-c2104fb359a1",
       "publishedCommit": "78d6aea10449f8d50e6952f1be08e9e985592ec2",
       "publishedOn": "2026-12-28"
+    },
+    {
+      "id": "discovery-406a50de35504b195c54",
+      "status": "proposed",
+      "firstSeen": "2026-12-29",
+      "sourceCheckedOn": "2026-12-29",
+      "resource": {
+        "name": "Wolverton Secret Garden volunteering",
+        "directoryId": "milton-keynes",
+        "category": "Nature and outdoors",
+        "description": "Help look after a community garden in Wolverton. Tasks can be adapted to your energy levels, and there is a tea break during each session.",
+        "who": "People aged 14 and over who would like to volunteer outdoors. No gardening experience is needed.",
+        "access": "The volunteering page invites individuals to join the Saturday morning work party. Check the page for joining details before travelling.",
+        "check": "Check the meeting point, current session times and what access is like at the garden before going.",
+        "url": "https://volunteeringhub.communityactionmk.org/volunteers/opportunity/10236217?searchqs=searchString%3D",
+        "sourceUrl": "https://volunteeringhub.communityactionmk.org/volunteers/opportunity/10236217?searchqs=searchString%3D",
+        "sourceOwner": "Community Action MK",
+        "coverage": "Wolverton, Milton Keynes. The garden is on Stratford Road."
+      },
+      "sources": [
+        {
+          "url": "https://volunteeringhub.communityactionmk.org/volunteers/opportunity/10236217?searchqs=searchString%3D",
+          "ownerType": "official_network",
+          "retrieval": "page",
+          "note": "The local volunteering hub describes the work parties, age guidance, adaptable tasks and Saturday joining route."
+        },
+        {
+          "url": "https://www.heritageopendays.org.uk/submission-event/tours-of-the-secret-garden-wolverton-1.html",
+          "ownerType": "official_network",
+          "retrieval": "page",
+          "note": "Heritage Open Days identifies the local garden and its address. The past tour is used only to confirm the location."
+        }
+      ],
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "url",
+        "coverage"
+      ],
+      "evidence": "The local volunteering hub lists ongoing garden volunteering in Wolverton. The national heritage event page independently identifies the garden’s Stratford Road location and local organising group.",
+      "limitations": "Costs, step-free access for work parties and holiday changes were not confirmed."
+    },
+    {
+      "id": "discovery-dc5a2038b8877c2c71f6",
+      "status": "proposed",
+      "firstSeen": "2026-12-29",
+      "sourceCheckedOn": "2026-12-29",
+      "resource": {
+        "name": "Milton Keynes Falls Service — Staying Steady",
+        "directoryId": "milton-keynes",
+        "category": "Physical health and care",
+        "description": "Specialist assessment, advice and support to reduce falls. Depending on the assessment, the team may offer an exercise class or assess safety at home.",
+        "who": "People registered with a Milton Keynes GP who have fallen or are at risk of falling. The service mainly supports people over 65.",
+        "access": "If you have fallen, you or a family member can contact the Adult Community Health Single Point of Access using the details on the NHS service page. Health and social care professionals can also refer.",
+        "check": "Ask the service which referral route fits if you are worried about falling and have not fallen. The team will confirm next steps and appointment details.",
+        "url": "https://www.cnwl.nhs.uk/services/community-services/milton-keynes-falls-service-staying-steady",
+        "sourceUrl": "https://www.cnwl.nhs.uk/services/community-services/milton-keynes-falls-service-staying-steady",
+        "sourceOwner": "Central and North West London NHS Foundation Trust",
+        "coverage": "People registered with a Milton Keynes GP covered by the service."
+      },
+      "sources": [
+        {
+          "url": "https://www.cnwl.nhs.uk/services/community-services/milton-keynes-falls-service-staying-steady",
+          "ownerType": "nhs",
+          "retrieval": "page",
+          "note": "CNWL describes the falls pathway, GP registration requirement, self-referral for people who have fallen and the Single Point of Access."
+        },
+        {
+          "url": "https://www.cnwl.nhs.uk/news/changes-falls-prevention-service-milton-keynes-1-april-2025",
+          "ownerType": "nhs",
+          "retrieval": "page",
+          "note": "CNWL’s service update confirms that Staying Steady delivers the Milton Keynes falls service and accepts self-referrals."
+        }
+      ],
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "url",
+        "coverage"
+      ],
+      "evidence": "CNWL identifies who the falls service supports and how residents or family members can seek an assessment after a fall. The current service page supplies the referral route.",
+      "limitations": "Individual treatment, waiting times and appointment access needs were not confirmed."
+    },
+    {
+      "id": "discovery-caea2e3cf7c1c973f6dd",
+      "status": "proposed",
+      "firstSeen": "2026-12-29",
+      "sourceCheckedOn": "2026-12-29",
+      "resource": {
+        "name": "Woking Quaker Meeting",
+        "directoryId": "surrey",
+        "category": "Faith and belief communities",
+        "description": "A Sunday meeting for silent worship with refreshments afterwards. The group also holds a study and discussion session roughly once a month.",
+        "who": "People interested in taking part in Quaker worship or discussion. The meeting’s website has information for newcomers.",
+        "access": "See the Newcomers page for what to expect at Sunday worship. Contact the group before attending a study session to check the date.",
+        "check": "The meeting house has wheelchair access, an accessible toilet and a hearing loop. Contact the group about children’s arrangements or other access needs.",
+        "url": "https://wokingquakers.org/",
+        "sourceUrl": "https://wokingquakers.org/",
+        "sourceOwner": "Woking Quaker Meeting",
+        "coverage": "Meetings take place at the Friends Meeting House on Park Road in Woking, Surrey."
+      },
+      "sources": [
+        {
+          "url": "https://wokingquakers.org/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The local meeting website sets out the weekly worship, discussion sessions, venue and accessibility features."
+        }
+      ],
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "url",
+        "coverage"
+      ],
+      "evidence": "The local group’s website has a route for newcomers and direct information about visiting its Woking venue. This is a specific local meeting rather than another link to the national finder.",
+      "limitations": "Costs and changes to individual sessions were not confirmed."
+    },
+    {
+      "id": "discovery-52705371a67da234b982",
+      "status": "proposed",
+      "firstSeen": "2026-12-29",
+      "sourceCheckedOn": "2026-12-29",
+      "resource": {
+        "name": "Citizens Advice — income advice for unpaid carers in Surrey",
+        "directoryId": "surrey",
+        "category": "Money and benefits",
+        "description": "Free, confidential advice on benefits, debt, energy bills and other ways to increase household income. The team can also advise on social care funding.",
+        "who": "Unpaid carers living in Surrey who look after a disabled child, partner, friend or relative.",
+        "access": "Contact the project directly using the phone or email on the service page, use its online enquiry form or check the carer drop-in sessions.",
+        "check": "Check the current drop-in details or ask the project about access needs before visiting.",
+        "url": "https://www.randscab.org.uk/get-advice/advice-for-carers/",
+        "sourceUrl": "https://www.randscab.org.uk/get-advice/advice-for-carers/",
+        "sourceOwner": "Citizens Advice Runnymede and Spelthorne",
+        "coverage": "Available to residents across Surrey."
+      },
+      "sources": [
+        {
+          "url": "https://www.randscab.org.uk/get-advice/advice-for-carers/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The provider page names the specialist project and eligible carers, confirms that advice is free and specifies Surrey residence and separate contact routes."
+        }
+      ],
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "url",
+        "coverage"
+      ],
+      "evidence": "The local Citizens Advice provider explicitly offers a Surrey-wide specialist service for unpaid carers. Its coverage and direct enquiry routes are distinct from the existing general district advice listing.",
+      "limitations": "Waiting times and accessibility at individual drop-in venues were not confirmed."
     }
   ]
 }
