@@ -1,7 +1,7 @@
 # New resource suggestions
 
 Last saved search: 2026-12-29. 204 of 300 area/category combinations attempted.
-31 resources await publication. Search coverage is limited, not exhaustive.
+27 resources await publication. Search coverage is limited, not exhaustive.
 
 Candidates are public-source research only. They have not been added to the public directory. Eligible additions publish automatically after the normal quality checks; uncertain cases remain flagged. Existing listing reviews have their own progress and limits.
 
@@ -372,58 +372,4 @@ Category: Culture, identity and belonging
 - Evidence: Westminster Council's current page establishes an open community venue with a clear address, hours and drop-in route, plus regular creative, cultural and social activities intended to connect local residents.
 - Limitations: The current page does not state that every activity is free or publish complete booking, age and accessibility details for each session. People should check the latest programme before attending.
 - Source: <https://www.westminster.gov.uk/leisure-libraries-and-community/community-hubs/lilestone-street-community-hub> — The current council page describes the Church Street location, regular public opening hours, drop-in access, community café, free creative sessions, social groups, cultural events, family activity and current contact route.
-
-## Wolverton Secret Garden volunteering — milton-keynes
-Candidate: discovery-406a50de35504b195c54. Source checked: 2026-12-29.
-Category: Nature and outdoors
-- What it offers: Help look after a community garden in Wolverton. Tasks can be adapted to your energy levels, and there is a tea break during each session.
-- Who: People aged 14 and over who would like to volunteer outdoors. No gardening experience is needed.
-- Access: The volunteering page invites individuals to join the Saturday morning work party. Check the page for joining details before travelling.
-- Costs/checks: Check the meeting point, current session times and what access is like at the garden before going.
-- Coverage: Wolverton, Milton Keynes. The garden is on Stratford Road.
-- Website: <https://volunteeringhub.communityactionmk.org/volunteers/opportunity/10236217?searchqs=searchString%3D>
-- Evidence: The local volunteering hub lists ongoing garden volunteering in Wolverton. The national heritage event page independently identifies the garden’s Stratford Road location and local organising group.
-- Limitations: Costs, step-free access for work parties and holiday changes were not confirmed.
-- Source: <https://volunteeringhub.communityactionmk.org/volunteers/opportunity/10236217?searchqs=searchString%3D> — The local volunteering hub describes the work parties, age guidance, adaptable tasks and Saturday joining route.
-- Source: <https://www.heritageopendays.org.uk/submission-event/tours-of-the-secret-garden-wolverton-1.html> — Heritage Open Days identifies the local garden and its address. The past tour is used only to confirm the location.
-
-## Milton Keynes Falls Service — Staying Steady — milton-keynes
-Candidate: discovery-dc5a2038b8877c2c71f6. Source checked: 2026-12-29.
-Category: Physical health and care
-- What it offers: Specialist assessment, advice and support to reduce falls. Depending on the assessment, the team may offer an exercise class or assess safety at home.
-- Who: People registered with a Milton Keynes GP who have fallen or are at risk of falling. The service mainly supports people over 65.
-- Access: If you have fallen, you or a family member can contact the Adult Community Health Single Point of Access using the details on the NHS service page. Health and social care professionals can also refer.
-- Costs/checks: Ask the service which referral route fits if you are worried about falling and have not fallen. The team will confirm next steps and appointment details.
-- Coverage: People registered with a Milton Keynes GP covered by the service.
-- Website: <https://www.cnwl.nhs.uk/services/community-services/milton-keynes-falls-service-staying-steady>
-- Evidence: CNWL identifies who the falls service supports and how residents or family members can seek an assessment after a fall. The current service page supplies the referral route.
-- Limitations: Individual treatment, waiting times and appointment access needs were not confirmed.
-- Source: <https://www.cnwl.nhs.uk/services/community-services/milton-keynes-falls-service-staying-steady> — CNWL describes the falls pathway, GP registration requirement, self-referral for people who have fallen and the Single Point of Access.
-- Source: <https://www.cnwl.nhs.uk/news/changes-falls-prevention-service-milton-keynes-1-april-2025> — CNWL’s service update confirms that Staying Steady delivers the Milton Keynes falls service and accepts self-referrals.
-
-## Woking Quaker Meeting — surrey
-Candidate: discovery-caea2e3cf7c1c973f6dd. Source checked: 2026-12-29.
-Category: Faith and belief communities
-- What it offers: A Sunday meeting for silent worship with refreshments afterwards. The group also holds a study and discussion session roughly once a month.
-- Who: People interested in taking part in Quaker worship or discussion. The meeting’s website has information for newcomers.
-- Access: See the Newcomers page for what to expect at Sunday worship. Contact the group before attending a study session to check the date.
-- Costs/checks: The meeting house has wheelchair access, an accessible toilet and a hearing loop. Contact the group about children’s arrangements or other access needs.
-- Coverage: Meetings take place at the Friends Meeting House on Park Road in Woking, Surrey.
-- Website: <https://wokingquakers.org/>
-- Evidence: The local group’s website has a route for newcomers and direct information about visiting its Woking venue. This is a specific local meeting rather than another link to the national finder.
-- Limitations: Costs and changes to individual sessions were not confirmed.
-- Source: <https://wokingquakers.org/> — The local meeting website sets out the weekly worship, discussion sessions, venue and accessibility features.
-
-## Citizens Advice — income advice for unpaid carers in Surrey — surrey
-Candidate: discovery-52705371a67da234b982. Source checked: 2026-12-29.
-Category: Money and benefits
-- What it offers: Free, confidential advice on benefits, debt, energy bills and other ways to increase household income. The team can also advise on social care funding.
-- Who: Unpaid carers living in Surrey who look after a disabled child, partner, friend or relative.
-- Access: Contact the project directly using the phone or email on the service page, use its online enquiry form or check the carer drop-in sessions.
-- Costs/checks: Check the current drop-in details or ask the project about access needs before visiting.
-- Coverage: Available to residents across Surrey.
-- Website: <https://www.randscab.org.uk/get-advice/advice-for-carers/>
-- Evidence: The local Citizens Advice provider explicitly offers a Surrey-wide specialist service for unpaid carers. Its coverage and direct enquiry routes are distinct from the existing general district advice listing.
-- Limitations: Waiting times and accessibility at individual drop-in venues were not confirmed.
-- Source: <https://www.randscab.org.uk/get-advice/advice-for-carers/> — The provider page names the specialist project and eligible carers, confirms that advice is free and specifies Surrey residence and separate contact routes.
 

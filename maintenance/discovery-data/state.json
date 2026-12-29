@@ -8115,7 +8115,7 @@
     },
     {
       "id": "discovery-406a50de35504b195c54",
-      "status": "proposed",
+      "status": "added",
       "firstSeen": "2026-12-29",
       "sourceCheckedOn": "2026-12-29",
       "resource": {
@@ -8154,11 +8154,14 @@
         "coverage"
       ],
       "evidence": "The local volunteering hub lists ongoing garden volunteering in Wolverton. The national heritage event page independently identifies the garden’s Stratford Road location and local organising group.",
-      "limitations": "Costs, step-free access for work parties and holiday changes were not confirmed."
+      "limitations": "Costs, step-free access for work parties and holiday changes were not confirmed.",
+      "publishedResourceId": "milton-keynes-discovered-efca67d791e4",
+      "publishedCommit": "f8109704ef1f3e19588401ae8a60bcbd0aaf001b",
+      "publishedOn": "2026-12-29"
     },
     {
       "id": "discovery-dc5a2038b8877c2c71f6",
-      "status": "proposed",
+      "status": "added",
       "firstSeen": "2026-12-29",
       "sourceCheckedOn": "2026-12-29",
       "resource": {
@@ -8197,11 +8200,14 @@
         "coverage"
       ],
       "evidence": "CNWL identifies who the falls service supports and how residents or family members can seek an assessment after a fall. The current service page supplies the referral route.",
-      "limitations": "Individual treatment, waiting times and appointment access needs were not confirmed."
+      "limitations": "Individual treatment, waiting times and appointment access needs were not confirmed.",
+      "publishedResourceId": "milton-keynes-discovered-866ddd1fe5e3",
+      "publishedCommit": "f8109704ef1f3e19588401ae8a60bcbd0aaf001b",
+      "publishedOn": "2026-12-29"
     },
     {
       "id": "discovery-caea2e3cf7c1c973f6dd",
-      "status": "proposed",
+      "status": "added",
       "firstSeen": "2026-12-29",
       "sourceCheckedOn": "2026-12-29",
       "resource": {
@@ -8234,11 +8240,14 @@
         "coverage"
       ],
       "evidence": "The local group’s website has a route for newcomers and direct information about visiting its Woking venue. This is a specific local meeting rather than another link to the national finder.",
-      "limitations": "Costs and changes to individual sessions were not confirmed."
+      "limitations": "Costs and changes to individual sessions were not confirmed.",
+      "publishedResourceId": "surrey-discovered-88a1b7c4f24c",
+      "publishedCommit": "f8109704ef1f3e19588401ae8a60bcbd0aaf001b",
+      "publishedOn": "2026-12-29"
     },
     {
       "id": "discovery-52705371a67da234b982",
-      "status": "proposed",
+      "status": "added",
       "firstSeen": "2026-12-29",
       "sourceCheckedOn": "2026-12-29",
       "resource": {
@@ -8271,7 +8280,10 @@
         "coverage"
       ],
       "evidence": "The local Citizens Advice provider explicitly offers a Surrey-wide specialist service for unpaid carers. Its coverage and direct enquiry routes are distinct from the existing general district advice listing.",
-      "limitations": "Waiting times and accessibility at individual drop-in venues were not confirmed."
+      "limitations": "Waiting times and accessibility at individual drop-in venues were not confirmed.",
+      "publishedResourceId": "surrey-discovered-895523368261",
+      "publishedCommit": "f8109704ef1f3e19588401ae8a60bcbd0aaf001b",
+      "publishedOn": "2026-12-29"
     }
   ]
 }
