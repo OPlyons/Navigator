@@ -1,8 +1,8 @@
 # Directory review queue
 
-Updated: 2026-12-28. 1089 of 1089 listings attempted in the last 28 days.
-1086 listings had provider or official source content read in that period.
-Last recorded run: 2026-12-28.
+Updated: 2026-12-29. 1093 of 1093 listings attempted in the last 28 days.
+1090 listings had provider or official source content read in that period.
+Last recorded run: 2026-12-29.
 3 listings are overdue for a source check. Routine capacity: 1344 per 28 days.
 
 Automated source checks do not confirm availability. Evidence-backed factual updates and actual source-check dates are published through the normal quality checks; ambiguous findings stay here.
@@ -61,4 +61,4 @@ Field: **who**
 - **Canons Park parkrun** (harrow): Current official parkrun content was not readable, so the listing could not be reverified. [Source](<https://www.parkrun.org.uk/canonspark/>). Last attempt: 2026-12-23.
 - **Linford Wood parkrun** (milton-keynes): The official event page was unreadable; current operator guidance on the event and possible cancellations could not be verified. [Source](<https://www.parkrun.org.uk/linfordwood/>). Last attempt: 2026-12-24.
 - **Barham Community Library — community activities** (brent): The readable official and provider material does not establish current activity dates, joining arrangements or holiday hours. Keep the previous successful date. [Source](<https://www.brent.gov.uk/neighbourhoods-and-communities/community-directory/barham-community-library>). Last attempt: 2026-12-28.
-- **Cranstoun — Westminster male domestic abuse service** (westminster): The current Westminster provider contact section and operating hours remain unconfirmed. Council sources corroborate the older offer and route but do not establish that they still apply. [Source](<https://cranstoun.org/help-and-advice/domestic-abuse/male-victims-service/>). Last attempt: 2026-12-26.
+- **Cranstoun — Westminster male domestic abuse service** (westminster): The readable Cranstoun page has no Westminster contact section. The council still names the service but does not confirm the current dedicated contact, opening hours or route. Verify the route before changing or refreshing the public listing. [Source](<https://cranstoun.org/help-and-advice/domestic-abuse/male-victims-service/>). Last attempt: 2026-12-29.

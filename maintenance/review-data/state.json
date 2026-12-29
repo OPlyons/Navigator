@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-12-28",
+  "updatedOn": "2026-12-29",
   "entries": {
     "acas": {
       "name": "Acas employment advice",
@@ -555,14 +555,15 @@
       "name": "Brent Cycling Campaign",
       "area": "brent",
       "fingerprint": "863d765eb84abbebda03e1bf6646a89530996829330321fabfa04546eab95174",
-      "lastAttempt": "2026-12-28",
-      "lastRegularAttempt": "2026-12-28",
-      "lastSourceRead": "2026-12-28",
+      "lastAttempt": "2026-12-29",
+      "lastRegularAttempt": "2026-12-29",
+      "lastSourceRead": "2026-12-29",
       "lastOutcome": "no_change_found",
-      "lastSummary": "Brent Council confirms the cycling campaign’s regular rides, social events, public email and first-Tuesday online meeting. The linked group site was not readable. No specific ride dates, charges or accessibility arrangements were confirmed.",
+      "lastSummary": "Brent Council and London Cycling Campaign confirm regular rides, social events and the online meeting on the first Tuesday at 7pm. The council page now displays the group email, and the network asks people to email for the meeting link. The separate group site was not readable. Ride costs, availability and arrangements were not verified.",
       "checkedFields": [
         "name",
         "description",
+        "who",
         "access",
         "url"
       ],
@@ -5788,11 +5789,11 @@
       "name": "Ealing NHS Talking Therapies",
       "area": "ealing",
       "fingerprint": "c85587d27ec5512eec7070ba3ec601a3aec87f16424e9d7435eec6254ae53b46",
-      "lastAttempt": "2026-12-28",
-      "lastRegularAttempt": "2026-12-28",
-      "lastSourceRead": "2026-12-28",
+      "lastAttempt": "2026-12-29",
+      "lastRegularAttempt": "2026-12-29",
+      "lastSourceRead": "2026-12-29",
       "lastOutcome": "no_change_found",
-      "lastSummary": "West London NHS Trust confirms free therapy, assessment and the public phone. The adult self-referral text still asks for local GP registration, while the introduction describes residence or a local GP. The 16–17 GP or CAMHS route is explicit; no change to the adult access wording is supported.",
+      "lastSummary": "West London NHS Trust confirms free talking therapies, initial assessment, the public service phone and that 16–17-year-olds need a GP or CAMHS referral. The adult online form includes Ealing residents or people with an Ealing GP, while the NHS access section asks for GP registration in Ealing; the form asks for GP details. The adult route without an Ealing GP is still unclear, so eligibility and access were excluded from this source date update.",
       "checkedFields": [
         "name",
         "description",
@@ -6308,16 +6309,17 @@
       "name": "Little Wormwood Scrubs — all ability cycling",
       "area": "kensington-chelsea",
       "fingerprint": "33e00e1f03c42a46c378fc92a60e392b53f0bc5e99228604d9530592f9d59cd3",
-      "lastAttempt": "2026-12-28",
-      "lastRegularAttempt": "2026-12-28",
-      "lastSourceRead": "2026-12-28",
+      "lastAttempt": "2026-12-29",
+      "lastRegularAttempt": "2026-12-29",
+      "lastSourceRead": "2026-12-29",
       "lastOutcome": "no_change_found",
-      "lastSummary": "Bikeworks still says that the club is closed until further notice and will not reopen in January 2027. This matches the listing. The council still carries an older timetable. No future attendance or eligibility was confirmed.",
+      "lastSummary": "Bikeworks confirms Little Wormwood Scrubs remains closed until further notice and will not reopen in January 2027 because funding is not in place. Use Bikeworks for updates. The council still displays older sessions. The advertised club uses adapted cycles and both sources list the same main phone; the provider also gives an extension. No future eligibility, costs or sessions were verified.",
       "checkedFields": [
         "name",
         "description",
         "access",
         "check",
+        "phone",
         "url"
       ],
       "consecutiveFailures": 0,
@@ -7611,11 +7613,11 @@
       "name": "DAWN Charitable Trust — multilingual counselling",
       "area": "harrow",
       "fingerprint": "7b1fbfa87043c7d41b2f37f2cbd941c3a4ad054925e56392dc205dadb5270f6a",
-      "lastAttempt": "2026-12-28",
-      "lastRegularAttempt": "2026-12-28",
-      "lastSourceRead": "2026-12-28",
+      "lastAttempt": "2026-12-29",
+      "lastRegularAttempt": "2026-12-29",
+      "lastSourceRead": "2026-12-29",
       "lastOutcome": "no_change_found",
-      "lastSummary": "Harrow Council confirms that DAWN offers multilingual counselling and charges on a sliding scale. Indexed DAWN content describes women-only and gender-neutral appointments, but the provider page was not directly readable. The age wording and availability remain unconfirmed for publication.",
+      "lastSummary": "Harrow Council’s indexed bereavement guide and the DAWN profile on Joy corroborate multilingual counselling on a sliding scale for Harrow residents. Indexed DAWN text describes women-only and gender-neutral arrangements; the provider page was not directly readable. The earlier age and phone discrepancies remain open and no public date or content change is proposed from this limited check.",
       "checkedFields": [
         "name",
         "description",
@@ -7916,20 +7918,21 @@
       "name": "Cranstoun — Westminster male domestic abuse service",
       "area": "westminster",
       "fingerprint": "6a536a898936b93b852be7b625d7705e1f9045d4c09e86b34d97807ebed79ea4",
-      "lastAttempt": "2026-12-26",
+      "lastAttempt": "2026-12-29",
       "lastRegularAttempt": "2026-12-25",
       "lastSourceRead": "2026-12-21",
       "lastOutcome": "unable_to_verify",
-      "lastSummary": "Westminster Council still names Cranstoun for male Westminster residents aged 16 and over. A readable council-hosted Cranstoun leaflet from 2024 supports the historical Westminster contact and weekday self-referral arrangement, but the provider route is unreadable and current local arrangements could not be confirmed. No closure inferred.",
+      "lastSummary": "Cranstoun’s provider page is now readable, but its locations section lists only Herefordshire. The Westminster contact section referenced by Navigator is absent. Westminster Council’s indexed guidance still names Cranstoun for male Westminster residents aged 16 and over. No current Westminster number, hours or direct provider route was confirmed. This is a signposting gap; it is not evidence of closure.",
       "checkedFields": [
         "name",
-        "description",
         "who",
-        "coverage"
+        "coverage",
+        "access",
+        "url"
       ],
-      "consecutiveFailures": 2,
-      "retryCount": 1,
-      "nextRetry": "2026-12-29"
+      "consecutiveFailures": 3,
+      "retryCount": 2,
+      "nextRetry": "2027-01-05"
     },
     "brent-discovered-e0cab033ff28": {
       "name": "Crisis Skylight Brent",
@@ -9185,6 +9188,17 @@
       ],
       "retry": [
         "brent-barham-community-library"
+      ]
+    },
+    "2026-12-29": {
+      "regular": [
+        "brent-cycling-campaign",
+        "ealing-talking-therapies",
+        "harrow-dawn-counselling",
+        "kensington-chelsea-all-ability-cycling"
+      ],
+      "retry": [
+        "westminster-discovered-3e16e59e10e0"
       ]
     }
   },
@@ -15873,14 +15887,14 @@
       "resourceId": "westminster-discovered-3e16e59e10e0",
       "name": "Cranstoun — Westminster male domestic abuse service",
       "area": "westminster",
-      "reason": "The current Westminster provider contact section and operating hours remain unconfirmed. Council sources corroborate the older offer and route but do not establish that they still apply.",
+      "reason": "The readable Cranstoun page has no Westminster contact section. The council still names the service but does not confirm the current dedicated contact, opening hours or route. Verify the route before changing or refreshing the public listing.",
       "sourceUrl": "https://cranstoun.org/help-and-advice/domestic-abuse/male-victims-service/",
       "priority": "normal",
       "key": "30bfbfb0e5d0d7b7c6466558022e8e9d6107112b0b42e0c8dfcc53532d58184d",
       "status": "open",
       "firstSeen": "2026-12-25",
-      "lastSeen": "2026-12-26",
-      "occurrences": 2
+      "lastSeen": "2026-12-29",
+      "occurrences": 3
     },
     {
       "kind": "change",

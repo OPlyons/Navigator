@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-12-28",
+  "updatedOn": "2026-12-29",
   "sourceSnapshot": {
     "url": "https://trello.com/b/qVjC7adv",
     "publisher": "Centre for ADHD & Autism Support (CAAS)",
@@ -10,7 +10,7 @@
     "publishedOutboundLinksReviewed": 375
   },
   "board": {
-    "lastComparedOn": "2026-12-28",
+    "lastComparedOn": "2026-12-29",
     "status": "active_cards_compared",
     "activePublishedCardIds": [
       "0IRkC4Om",
@@ -342,7 +342,7 @@
       }
     ],
     "archivedCards": [],
-    "evidence": "Compared active card IDs in open lists with all published card IDs. The 310 previously active published source cards and 27 navigation cards remain active. The previously recorded deleted card remains absent. No new or newly absent resource cards.",
+    "evidence": "Compared active card IDs in open lists with the published card IDs. All 310 previously active published cards and 27 known navigation cards are still active. The previously recorded deleted card remains absent. No new or newly absent resource cards.",
     "boardLastActivity": "2026-12-14T10:19:30.395Z",
     "activeCardCount": 337,
     "ignoredNavigationCardIds": [
@@ -603,6 +603,17 @@
       },
       {
         "day": "2026-12-28",
+        "activeCards": 337,
+        "publishedCards": 311,
+        "unseenCards": 27,
+        "ignoredNavigationCards": 27,
+        "newResourceCards": [],
+        "missingPublishedCards": [
+          "8XkMEmWG"
+        ]
+      },
+      {
+        "day": "2026-12-29",
         "activeCards": 337,
         "publishedCards": 311,
         "unseenCards": 27,
@@ -3229,14 +3240,15 @@
       ],
       "sourceUrls": [
         "https://trello.com/c/AOykKwhG",
-        "https://apps.apple.com/gb/app/neurodiversity-app-nd-app/id1445757527"
+        "https://apps.apple.com/gb/app/neurodiversity-app-nd-app/id1445757527",
+        "https://itunes.apple.com/lookup?id=1445757527&country=gb"
       ],
       "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-29",
+      "nextEligibleCheck": "2027-01-19",
       "dueOn": "2026-12-22",
-      "lastAttempt": "2026-12-22",
+      "lastAttempt": "2026-12-29",
       "lastOutcome": "unable_to_verify",
-      "evidence": "The board's exact UK App Store destination remained inaccessible and a current indexed App Store result used a different app identifier and description. This does not show whether the named personal-profile app moved or ended. Keep the unavailable-in-the-UK caution; no closure inferred.",
+      "evidence": "The exact UK Apple App Store page remained unreadable. Apple’s UK catalogue lookup returned no matching item for that app ID, so current UK availability could not be confirmed. The listing already shows this caution and has no direct destination. This does not establish that the app closed or moved.",
       "attempts": [
         {
           "day": "2026-12-18",
@@ -3265,11 +3277,21 @@
           ],
           "evidence": "The board's exact UK App Store destination remained inaccessible and a current indexed App Store result used a different app identifier and description. This does not show whether the named personal-profile app moved or ended. Keep the unavailable-in-the-UK caution; no closure inferred.",
           "nextRetry": "2026-12-29"
+        },
+        {
+          "day": "2026-12-29",
+          "outcome": "unable_to_verify",
+          "sourceUrls": [
+            "https://apps.apple.com/gb/app/neurodiversity-app-nd-app/id1445757527",
+            "https://itunes.apple.com/lookup?id=1445757527&country=gb"
+          ],
+          "evidence": "The exact UK Apple App Store page remained unreadable. Apple’s UK catalogue lookup returned no matching item for that app ID, so current UK availability could not be confirmed. The listing already shows this caution and has no direct destination. This does not establish that the app closed or moved.",
+          "nextRetry": null
         }
       ],
-      "consecutiveFailures": 3,
-      "retryCount": 2,
-      "nextRetry": "2026-12-29"
+      "consecutiveFailures": 4,
+      "retryCount": 3,
+      "nextRetry": null
     },
     "Agz14rXk": {
       "title": "Harrow Jobcentre",
@@ -3471,14 +3493,15 @@
       "sourceUrls": [
         "https://www.harrow.gov.uk/childrens-social-care/wealdstone-youth-centre",
         "https://www.harrow.gov.uk/earlysupport",
-        "https://www.harrow.gov.uk/childrens-social-care/family-hubs"
+        "https://www.harrow.gov.uk/childrens-social-care/family-hubs",
+        "https://youngharrowfoundation.org/organisations/youth-offer-at-wealdstone-hub"
       ],
       "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-29",
+      "nextEligibleCheck": "2027-01-19",
       "dueOn": "2026-12-22",
-      "lastAttempt": "2026-12-22",
+      "lastAttempt": "2026-12-29",
       "lastOutcome": "unable_to_verify",
-      "evidence": "Harrow Council still lists a generic LGBT group through its family-hub network, while the current Wealdstone timetable does not name UNITY+. The readable council evidence does not confirm the named group, its schedule or places. Keep the enquiry route; no closure or extra age criteria inferred.",
+      "evidence": "The direct Wealdstone council page served a JavaScript verification screen. Harrow Council’s family hub guidance mentions a generic LGBT group and names Wealdstone as a hub. The Young Harrow Foundation network describes the youth hub, but neither confirms the named UNITY+ offer, dates or available places. No closure inferred; keep the existing enquiry label.",
       "attempts": [
         {
           "day": "2026-12-18",
@@ -3508,11 +3531,22 @@
           ],
           "evidence": "Harrow Council still lists a generic LGBT group through its family-hub network, while the current Wealdstone timetable does not name UNITY+. The readable council evidence does not confirm the named group, its schedule or places. Keep the enquiry route; no closure or extra age criteria inferred.",
           "nextRetry": "2026-12-29"
+        },
+        {
+          "day": "2026-12-29",
+          "outcome": "unable_to_verify",
+          "sourceUrls": [
+            "https://www.harrow.gov.uk/childrens-social-care/wealdstone-youth-centre",
+            "https://www.harrow.gov.uk/earlysupport",
+            "https://youngharrowfoundation.org/organisations/youth-offer-at-wealdstone-hub"
+          ],
+          "evidence": "The direct Wealdstone council page served a JavaScript verification screen. Harrow Council’s family hub guidance mentions a generic LGBT group and names Wealdstone as a hub. The Young Harrow Foundation network describes the youth hub, but neither confirms the named UNITY+ offer, dates or available places. No closure inferred; keep the existing enquiry label.",
+          "nextRetry": null
         }
       ],
-      "consecutiveFailures": 3,
-      "retryCount": 2,
-      "nextRetry": "2026-12-29"
+      "consecutiveFailures": 4,
+      "retryCount": 3,
+      "nextRetry": null
     },
     "B3gzvjts": {
       "title": "Association of Neurodivergent Therapists",
@@ -11315,7 +11349,7 @@
     }
   },
   "summary": {
-    "asOf": "2026-12-28",
+    "asOf": "2026-12-29",
     "total": 293,
     "sourceChecksOverdue": 11,
     "eligibleRemaining": 0,
@@ -11324,6 +11358,6 @@
     "remainingCapacityByFirstDeadline": 0,
     "minimumShortfallByFirstDeadline": 11,
     "capacitySufficient": false,
-    "note": "The public board comparison found no new or newly absent resource cards. The original Autism Links directory could not be confirmed after the seven-day retry; the labelled National Autistic Society alternative remains readable. The prior date and overdue status remain."
+    "note": "No new or newly absent board cards. The UK Neurodiversity App and the named UNITY+ offer were still unconfirmed at the end of the 1-, 3- and 7-day retries; their last successful check dates remain unchanged."
   }
 }

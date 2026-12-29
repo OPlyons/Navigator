@@ -1,0 +1,164 @@
+{
+  "schemaVersion": 1,
+  "day": "2026-12-29",
+  "catalogueCount": 1093,
+  "results": [
+    {
+      "id": "brent-cycling-campaign",
+      "status": "no_change_found",
+      "summary": "Brent Council and London Cycling Campaign confirm regular rides, social events and the online meeting on the first Tuesday at 7pm. The council page now displays the group email, and the network asks people to email for the meeting link. The separate group site was not readable. Ride costs, availability and arrangements were not verified.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.brent.gov.uk/parks-leisure-and-healthy-living/sports-clubs-and-activities/sport-activity-finder/brent-cycling-campaign-formerly-brent-cyclists",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "Names the Brent group, its cycling campaign, rides and socials, and gives the general group email and online meeting time."
+        },
+        {
+          "url": "https://www.brentcyclists.org.uk/",
+          "ownerType": "provider",
+          "retrieval": "failed",
+          "note": "The council-linked group site was not readable through the research tool."
+        },
+        {
+          "url": "https://lcc.org.uk/groups/lcc-local-groups/",
+          "ownerType": "official_network",
+          "retrieval": "page",
+          "note": "The Brent group entry confirms the monthly online meeting and the email route for a joining link."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "863d765eb84abbebda03e1bf6646a89530996829330321fabfa04546eab95174"
+    },
+    {
+      "id": "ealing-talking-therapies",
+      "status": "no_change_found",
+      "summary": "West London NHS Trust confirms free talking therapies, initial assessment, the public service phone and that 16–17-year-olds need a GP or CAMHS referral. The adult online form includes Ealing residents or people with an Ealing GP, while the NHS access section asks for GP registration in Ealing; the form asks for GP details. The adult route without an Ealing GP is still unclear, so eligibility and access were excluded from this source date update.",
+      "checkedFields": [
+        "name",
+        "description",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.westlondon.nhs.uk/Ealing-talking-therapies",
+          "ownerType": "nhs",
+          "retrieval": "page",
+          "note": "Confirms the free offer, assessment, service phone and youth referral route. Its introduction and adult self-referral section express the local GP condition differently."
+        },
+        {
+          "url": "https://gateway.mayden.co.uk/referral-v2/4bfa5498-d156-4b6c-9cd4-1490d248ff94",
+          "ownerType": "nhs",
+          "retrieval": "page",
+          "note": "The public form linked by West London NHS Trust allows residence or local GP registration in its instructions but requires GP details. Read the public instructions only; nothing entered or submitted."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "c85587d27ec5512eec7070ba3ec601a3aec87f16424e9d7435eec6254ae53b46"
+    },
+    {
+      "id": "harrow-dawn-counselling",
+      "status": "no_change_found",
+      "summary": "Harrow Council’s indexed bereavement guide and the DAWN profile on Joy corroborate multilingual counselling on a sliding scale for Harrow residents. Indexed DAWN text describes women-only and gender-neutral arrangements; the provider page was not directly readable. The earlier age and phone discrepancies remain open and no public date or content change is proposed from this limited check.",
+      "checkedFields": [
+        "name",
+        "description",
+        "check"
+      ],
+      "sources": [
+        {
+          "url": "https://www.dawncharitabletrust.org.uk/counselling-services/",
+          "ownerType": "provider",
+          "retrieval": "official_indexed",
+          "note": "Indexed provider text supports the multilingual offer and published session types. The provider URL could not be read directly; age and contact remain subject to verification."
+        },
+        {
+          "url": "https://www.harrow.gov.uk/bereavement",
+          "ownerType": "council",
+          "retrieval": "official_indexed",
+          "note": "Readable indexed council guide says there is a sliding scale, multiple languages and counselling for Harrow residents. The entry is in the bereavement guide."
+        },
+        {
+          "url": "https://services.thejoyapp.com/en/listings/17945",
+          "ownerType": "official_network",
+          "retrieval": "official_indexed",
+          "note": "Indexed service profile attributed to DAWN corroborates the sliding scale, languages and session types."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "7b1fbfa87043c7d41b2f37f2cbd941c3a4ad054925e56392dc205dadb5270f6a"
+    },
+    {
+      "id": "kensington-chelsea-all-ability-cycling",
+      "status": "no_change_found",
+      "summary": "Bikeworks confirms Little Wormwood Scrubs remains closed until further notice and will not reopen in January 2027 because funding is not in place. Use Bikeworks for updates. The council still displays older sessions. The advertised club uses adapted cycles and both sources list the same main phone; the provider also gives an extension. No future eligibility, costs or sessions were verified.",
+      "checkedFields": [
+        "name",
+        "description",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.bikeworks.org.uk/all-ability/little-wormwood-scrubs/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The named club update confirms the closure and says reopening updates will be posted here. The page lists the main club contact."
+        },
+        {
+          "url": "https://www.rbkc.gov.uk/streets-and-transport/getting-around/cycling-e-scooters-and-walking/all-ability-cycling-club",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "Identifies the club, adapted cycling and main Bikeworks phone. Its historical timetable conflicts with the newer provider closure update and was not verified as current."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "33e00e1f03c42a46c378fc92a60e392b53f0bc5e99228604d9530592f9d59cd3"
+    },
+    {
+      "id": "westminster-discovered-3e16e59e10e0",
+      "status": "unable_to_verify",
+      "summary": "Cranstoun’s provider page is now readable, but its locations section lists only Herefordshire. The Westminster contact section referenced by Navigator is absent. Westminster Council’s indexed guidance still names Cranstoun for male Westminster residents aged 16 and over. No current Westminster number, hours or direct provider route was confirmed. This is a signposting gap; it is not evidence of closure.",
+      "checkedFields": [
+        "name",
+        "who",
+        "coverage",
+        "access",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://cranstoun.org/help-and-advice/domestic-abuse/male-victims-service/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The locations section now lists Herefordshire only. The Westminster section named in the listing is absent; do not use the contact for another area."
+        },
+        {
+          "url": "https://www.westminster.gov.uk/housing/tenants/support-services/domestic-abuse",
+          "ownerType": "council",
+          "retrieval": "official_indexed",
+          "note": "Readable indexed council guidance still names Cranstoun for male Westminster residents aged 16 and over affected by domestic abuse, with or without children. It does not resolve the current dedicated access route."
+        }
+      ],
+      "findings": [],
+      "failureReason": "The readable Cranstoun page has no Westminster contact section. The council still names the service but does not confirm the current dedicated contact, opening hours or route. Verify the route before changing or refreshing the public listing.",
+      "kind": "retry",
+      "fingerprint": "6a536a898936b93b852be7b625d7705e1f9045d4c09e86b34d97807ebed79ea4"
+    }
+  ]
+}
