@@ -1,17 +1,11 @@
 {
-  "asOf": "2026-12-29",
-  "total": 1093,
-  "attempted": 1093,
-  "attemptedInLast28Days": 1093,
-  "sourceReadInLast28Days": 1090,
-  "lastRecordedRun": "2026-12-29",
+  "asOf": "2026-12-30",
+  "total": 1097,
+  "attempted": 1097,
+  "attemptedInLast28Days": 1097,
+  "sourceReadInLast28Days": 1095,
+  "lastRecordedRun": "2026-12-30",
   "monthlySourceChecksOverdue": [
-    {
-      "id": "harrow-canons-park-parkrun",
-      "name": "Canons Park parkrun",
-      "area": "harrow",
-      "lastSourceRead": "2026-11-23"
-    },
     {
       "id": "milton-keynes-linford-wood-parkrun",
       "name": "Linford Wood parkrun",
@@ -72,14 +66,14 @@
       "currentValue": "Harrow residents seeking individual, relationship or family counselling; ask about age and language options.",
       "proposedValue": "Harrow residents seeking individual, relationship or family counselling. Harrow Council lists counselling for children aged 13 and over; ask DAWN about the right appointment and language options.",
       "sourceUrl": "https://www.harrow.gov.uk/bereavement",
-      "reason": "Confirm the age statement against the provider’s general intake before publishing. The readable council entry is in its bereavement guide.",
+      "reason": "The readable council listing’s age statement is now corroborated by DAWN’s readable public service profile, which describes the general counselling offer. Attribute the age statement and keep advice to ask about the right appointment and language options.",
       "evidence": "Harrow Council lists DAWN counselling for all Harrow residents including children from age 13. Indexed provider copy refers specifically to counselling for ages 13 to 18.",
       "priority": "normal",
       "key": "3c580f8648273f46cdf341642e6a4ffcd1b24bb37bb4dcb4f6b3cb81db42e646",
       "status": "open",
       "firstSeen": "2026-12-26",
-      "lastSeen": "2026-12-26",
-      "occurrences": 1
+      "lastSeen": "2026-12-30",
+      "occurrences": 2
     },
     {
       "kind": "change",
@@ -132,20 +126,6 @@
       "firstSeen": "2026-11-24",
       "lastSeen": "2026-12-23",
       "occurrences": 8
-    },
-    {
-      "kind": "verification",
-      "resourceId": "harrow-canons-park-parkrun",
-      "name": "Canons Park parkrun",
-      "area": "harrow",
-      "reason": "Current official parkrun content was not readable, so the listing could not be reverified.",
-      "sourceUrl": "https://www.parkrun.org.uk/canonspark/",
-      "priority": "normal",
-      "key": "07bd091bc9dd0deae92665a1c797ce8b63e710084f98ba618b28de57bc85d976",
-      "status": "open",
-      "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-23",
-      "occurrences": 3
     },
     {
       "kind": "verification",
@@ -208,6 +188,21 @@
     },
     {
       "kind": "verification",
+      "resourceId": "harrow-canons-park-parkrun",
+      "name": "Canons Park parkrun",
+      "area": "harrow",
+      "reason": "Current official parkrun content was not readable, so the listing could not be reverified.",
+      "sourceUrl": "https://www.parkrun.org.uk/canonspark/",
+      "priority": "normal",
+      "key": "07bd091bc9dd0deae92665a1c797ce8b63e710084f98ba618b28de57bc85d976",
+      "status": "source_access_restored",
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-23",
+      "occurrences": 3,
+      "closedOn": "2026-12-30"
+    },
+    {
+      "kind": "verification",
       "resourceId": "harrow-parkrun",
       "name": "Harrow parkrun",
       "area": "harrow",
@@ -239,82 +234,6 @@
       "lastSeen": "2026-12-25",
       "occurrences": 5,
       "closedOn": "2026-12-25"
-    },
-    {
-      "kind": "change",
-      "resourceId": "harrow-discovered-4a4be2415f45",
-      "name": "FirmFoundation — Harrow food and shower drop-in",
-      "area": "harrow",
-      "field": "phone",
-      "currentValue": "",
-      "proposedValue": "020 8426 5515",
-      "reason": "FirmFoundation's current contact page publishes this office number for the Hub and the food, shower and chat drop-in.",
-      "sourceUrl": "https://firmfoundation.org.uk/contact-us/",
-      "evidence": "The provider contact page labels 020 8426 5515 as the office number and repeats it alongside the Hub address and drop-in hours.",
-      "priority": "normal",
-      "key": "743534cb0d874bbdcd17cd45c990677ff0287afb9e4f830f726e52c1c4364a96",
-      "status": "applied",
-      "firstSeen": "2026-12-22",
-      "lastSeen": "2026-12-22",
-      "occurrences": 1,
-      "closedOn": "2026-12-22"
-    },
-    {
-      "kind": "change",
-      "resourceId": "hammersmith-fulham-discovered-82ad1b34fa3f",
-      "name": "Hammersmith and Fulham Foodbank — getting a food parcel",
-      "area": "hammersmith-fulham",
-      "field": "phone",
-      "currentValue": "",
-      "proposedValue": "020 7731 3693",
-      "reason": "The provider’s current locations page publishes this number for foodbank enquiries and exceptional delivery enquiries.",
-      "sourceUrl": "https://hammersmithfulham.foodbank.org.uk/locations/",
-      "evidence": "The readable provider locations page says to ring 020 7731 3693 for the foodbank and for exceptional delivery enquiries.",
-      "priority": "normal",
-      "key": "d29765b2a08f900d0a60656be3e11a72066f2509e5e7486f2341e43b342085d4",
-      "status": "applied",
-      "firstSeen": "2026-12-22",
-      "lastSeen": "2026-12-22",
-      "occurrences": 1,
-      "closedOn": "2026-12-22"
-    },
-    {
-      "kind": "change",
-      "resourceId": "hounslow-discovered-6895c1c99c9d",
-      "name": "Hounslow FoodBox — emergency food parcels",
-      "area": "hounslow",
-      "field": "access",
-      "currentValue": "Ask a registered FoodBox partner, such as the council Community Hub, about a voucher. If you are unsure where to start, email info@hounslowfoodbox.org.uk and ask for help finding a partner.",
-      "proposedValue": "Ask a registered FoodBox partner, such as the council Community Hub, about a voucher. If you are unsure where to start, call 07719 891787 or email info@hounslowfoodbox.org.uk and ask for help finding a partner.",
-      "reason": "The provider’s current support page says people cannot self-refer but may call the office or email for help finding a referral partner.",
-      "sourceUrl": "https://hounslowfoodbox.org.uk/need-support/",
-      "evidence": "The readable provider page lists the office number and email immediately after explaining that self-referral is not available.",
-      "priority": "normal",
-      "key": "f34eec88b8a275d84c508b91322410adfa9dfad4bf9873a0f0c015eaaa121c22",
-      "status": "applied",
-      "firstSeen": "2026-12-22",
-      "lastSeen": "2026-12-22",
-      "occurrences": 1,
-      "closedOn": "2026-12-22"
-    },
-    {
-      "kind": "change",
-      "resourceId": "hounslow-discovered-6895c1c99c9d",
-      "name": "Hounslow FoodBox — emergency food parcels",
-      "area": "hounslow",
-      "field": "phone",
-      "currentValue": "",
-      "proposedValue": "07719 891787",
-      "reason": "The provider’s current support page publishes this office number for help finding a referral partner and for food-parcel collections and donations.",
-      "sourceUrl": "https://hounslowfoodbox.org.uk/need-support/",
-      "evidence": "The readable provider page lists 07719 891787 in its support instructions and contact section.",
-      "priority": "normal",
-      "key": "7ecdfb94687515c59a5fe0b8b08cdbc65fe61da684be0aceb113c52549ca6962",
-      "status": "applied",
-      "firstSeen": "2026-12-22",
-      "lastSeen": "2026-12-22",
-      "occurrences": 1,
-      "closedOn": "2026-12-22"
     },
     {
       "kind": "change",
@@ -1130,11 +1049,6 @@
   ],
   "runsInLast7Days": [
     {
-      "day": "2026-12-22",
-      "regular": 48,
-      "retries": 0
-    },
-    {
       "day": "2026-12-23",
       "regular": 48,
       "retries": 4
@@ -1166,6 +1080,11 @@
     },
     {
       "day": "2026-12-29",
+      "regular": 4,
+      "retries": 1
+    },
+    {
+      "day": "2026-12-30",
       "regular": 4,
       "retries": 1
     }

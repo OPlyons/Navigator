@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-12-29",
+  "updatedOn": "2026-12-30",
   "sourceSnapshot": {
     "url": "https://trello.com/b/qVjC7adv",
     "publisher": "Centre for ADHD & Autism Support (CAAS)",
@@ -10,7 +10,7 @@
     "publishedOutboundLinksReviewed": 375
   },
   "board": {
-    "lastComparedOn": "2026-12-29",
+    "lastComparedOn": "2026-12-30",
     "status": "active_cards_compared",
     "activePublishedCardIds": [
       "0IRkC4Om",
@@ -342,7 +342,7 @@
       }
     ],
     "archivedCards": [],
-    "evidence": "Compared active card IDs in open lists with the published card IDs. All 310 previously active published cards and 27 known navigation cards are still active. The previously recorded deleted card remains absent. No new or newly absent resource cards.",
+    "evidence": "Compared public card IDs in open lists with all published card IDs. The 310 previously active published cards and 27 known navigation cards remain active. The one previously recorded deleted card remains absent. No new or newly absent resource cards.",
     "boardLastActivity": "2026-12-14T10:19:30.395Z",
     "activeCardCount": 337,
     "ignoredNavigationCardIds": [
@@ -614,6 +614,17 @@
       },
       {
         "day": "2026-12-29",
+        "activeCards": 337,
+        "publishedCards": 311,
+        "unseenCards": 27,
+        "ignoredNavigationCards": 27,
+        "newResourceCards": [],
+        "missingPublishedCards": [
+          "8XkMEmWG"
+        ]
+      },
+      {
+        "day": "2026-12-30",
         "activeCards": 337,
         "publishedCards": 311,
         "unseenCards": 27,
@@ -3989,14 +4000,16 @@
         }
       ],
       "sourceUrls": [
-        "https://eachcounselling.org.uk/"
+        "https://eachcounselling.org.uk/",
+        "https://eachcounselling.org.uk/tag/hounslow/",
+        "https://eachcounselling.org.uk/wp-content/uploads/2021/04/EACH-Financial-Statement-and-Trustees-Report-2020.pdf"
       ],
       "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2026-12-30",
+      "nextEligibleCheck": "2027-01-20",
       "dueOn": "2026-12-22",
-      "lastAttempt": "2026-12-23",
+      "lastAttempt": "2026-12-30",
       "lastOutcome": "unable_to_verify",
-      "evidence": "EACH’s readable current homepage lists its live counselling, domestic-abuse, housing, substance-misuse and peer-support services but does not identify the board’s named CV-writing, courses or job-club offer. A 2021–22 annual review mentions employment support and current indexed test-site text mentions education, training and employment, but neither confirms the named current offer. Retain the historical listing and retry; no closure is inferred.",
+      "evidence": "The current EACH homepage lists counselling, domestic abuse support, housing and peer support, but does not describe the board’s named CV writing, courses or job clubs. Indexed material documents past employment provision and evaluation of a separate employment programme, without confirming a current route to the named offer. Retain the existing general provider link and caution. No closure inferred.",
       "attempts": [
         {
           "day": "2026-12-19",
@@ -4025,11 +4038,22 @@
           "evidence": "EACH’s readable current homepage lists its live counselling, domestic-abuse, housing, substance-misuse and peer-support services but does not identify the board’s named CV-writing, courses or job-club offer. A 2021–22 annual review mentions employment support and current indexed test-site text mentions education, training and employment, but neither confirms the named current offer. Retain the historical listing and retry; no closure is inferred.",
           "nextRetry": "2026-12-30",
           "kind": "routine_review"
+        },
+        {
+          "day": "2026-12-30",
+          "outcome": "unable_to_verify",
+          "sourceUrls": [
+            "https://eachcounselling.org.uk/",
+            "https://eachcounselling.org.uk/tag/hounslow/",
+            "https://eachcounselling.org.uk/wp-content/uploads/2021/04/EACH-Financial-Statement-and-Trustees-Report-2020.pdf"
+          ],
+          "evidence": "The current EACH homepage lists counselling, domestic abuse support, housing and peer support, but does not describe the board’s named CV writing, courses or job clubs. Indexed material documents past employment provision and evaluation of a separate employment programme, without confirming a current route to the named offer. Retain the existing general provider link and caution. No closure inferred.",
+          "nextRetry": null
         }
       ],
-      "nextRetry": "2026-12-30",
-      "retryCount": 2,
-      "consecutiveFailures": 3
+      "nextRetry": null,
+      "retryCount": 3,
+      "consecutiveFailures": 4
     },
     "DrjBVCLX": {
       "title": "22 Things a Woman with Asperger’s Syndrome Wants Her Partner to Know",
@@ -11349,7 +11373,7 @@
     }
   },
   "summary": {
-    "asOf": "2026-12-29",
+    "asOf": "2026-12-30",
     "total": 293,
     "sourceChecksOverdue": 11,
     "eligibleRemaining": 0,
@@ -11358,6 +11382,6 @@
     "remainingCapacityByFirstDeadline": 0,
     "minimumShortfallByFirstDeadline": 11,
     "capacitySufficient": false,
-    "note": "No new or newly absent board cards. The UK Neurodiversity App and the named UNITY+ offer were still unconfirmed at the end of the 1-, 3- and 7-day retries; their last successful check dates remain unchanged."
+    "note": "No new or newly absent board cards. EACH’s named employment offer remained unconfirmed at the end of the 1-, 3- and 7-day retries. The prior successful date remains unchanged."
   }
 }
