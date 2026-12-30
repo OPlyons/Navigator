@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-12-29",
+  "updatedOn": "2026-12-30",
   "cells": {
     "[\"brent\",\"Legal advice and rights\"]": {
       "directoryId": "brent",
@@ -1225,6 +1225,42 @@
       "category": "Nature and outdoors",
       "lastAttempt": "2026-12-29",
       "outcome": "completed"
+    },
+    "[\"ealing\",\"Disability and neurodiversity\"]": {
+      "directoryId": "ealing",
+      "category": "Disability and neurodiversity",
+      "lastAttempt": "2026-12-30",
+      "outcome": "completed"
+    },
+    "[\"ealing\",\"Arts and creativity\"]": {
+      "directoryId": "ealing",
+      "category": "Arts and creativity",
+      "lastAttempt": "2026-12-30",
+      "outcome": "completed"
+    },
+    "[\"ealing\",\"Faith and belief communities\"]": {
+      "directoryId": "ealing",
+      "category": "Faith and belief communities",
+      "lastAttempt": "2026-12-30",
+      "outcome": "completed"
+    },
+    "[\"barnet\",\"Culture, identity and belonging\"]": {
+      "directoryId": "barnet",
+      "category": "Culture, identity and belonging",
+      "lastAttempt": "2026-12-30",
+      "outcome": "completed"
+    },
+    "[\"barnet\",\"Disability and neurodiversity\"]": {
+      "directoryId": "barnet",
+      "category": "Disability and neurodiversity",
+      "lastAttempt": "2026-12-30",
+      "outcome": "completed"
+    },
+    "[\"barnet\",\"Food and essentials\"]": {
+      "directoryId": "barnet",
+      "category": "Food and essentials",
+      "lastAttempt": "2026-12-30",
+      "outcome": "completed"
     }
   },
   "days": {
@@ -1762,6 +1798,22 @@
         "discovery-dc5a2038b8877c2c71f6",
         "discovery-caea2e3cf7c1c973f6dd",
         "discovery-52705371a67da234b982"
+      ]
+    },
+    "2026-12-30": {
+      "cells": [
+        "[\"ealing\",\"Disability and neurodiversity\"]",
+        "[\"ealing\",\"Arts and creativity\"]",
+        "[\"ealing\",\"Faith and belief communities\"]",
+        "[\"barnet\",\"Culture, identity and belonging\"]",
+        "[\"barnet\",\"Disability and neurodiversity\"]",
+        "[\"barnet\",\"Food and essentials\"]"
+      ],
+      "candidateIds": [
+        "discovery-105f8dd541d4bb055e5b",
+        "discovery-5e7a4c55cdf9e98bdaf8",
+        "discovery-cdf4de4db43758fce484",
+        "discovery-f7a5df1a9b804bcd30e9"
       ]
     }
   },
@@ -8284,6 +8336,160 @@
       "publishedResourceId": "surrey-discovered-895523368261",
       "publishedCommit": "f8109704ef1f3e19588401ae8a60bcbd0aaf001b",
       "publishedOn": "2026-12-29"
+    },
+    {
+      "id": "discovery-105f8dd541d4bb055e5b",
+      "status": "proposed",
+      "firstSeen": "2026-12-30",
+      "sourceCheckedOn": "2026-12-30",
+      "resource": {
+        "name": "Ealing Council — specialist visual impairment support",
+        "directoryId": "ealing",
+        "category": "Disability and neurodiversity",
+        "description": "Specialist support to help people with sight loss live more independently. It can include assessment, help getting around safely, training in everyday tasks and advice on equipment.",
+        "who": "People of any age who are registered blind or partially sighted and need help to live independently.",
+        "access": "Contact the council’s Adult Social Care customer contact centre using the number on the service page and ask about the specialist visual impairment team.",
+        "check": "Ask the council how to request an assessment and whether any costs apply to the support you need.",
+        "url": "https://www.ealing.gov.uk/info/201082/what_to_expect_from_adult_social_care/240/support_available_if_you_have_a_visual_impairment",
+        "sourceUrl": "https://www.ealing.gov.uk/info/201082/what_to_expect_from_adult_social_care/240/support_available_if_you_have_a_visual_impairment",
+        "sourceOwner": "Ealing Council",
+        "coverage": "Specialist support delivered through Ealing Council’s Adult Social Care service."
+      },
+      "sources": [
+        {
+          "url": "https://www.ealing.gov.uk/info/201082/what_to_expect_from_adult_social_care/240/support_available_if_you_have_a_visual_impairment",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "The council describes the specialist team, who it supports, what help it can provide and the Adult Social Care contact route."
+        }
+      ],
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "url",
+        "coverage"
+      ],
+      "evidence": "The council distinguishes its own specialist team from RNIB’s national support and lists practical help available through a local assessment.",
+      "limitations": "Waiting times, charging arrangements and any additional assessment criteria were not confirmed."
+    },
+    {
+      "id": "discovery-5e7a4c55cdf9e98bdaf8",
+      "status": "proposed",
+      "firstSeen": "2026-12-30",
+      "sourceCheckedOn": "2026-12-30",
+      "resource": {
+        "name": "Southall Community Alliance — free adult art classes",
+        "directoryId": "ealing",
+        "category": "Arts and creativity",
+        "description": "Weekly art classes at Southall Town Hall where adults can make art and meet other people. The provider welcomes all skill levels.",
+        "who": "Adults living in Southall.",
+        "access": "The provider advertises Tuesday sessions at Southall Town Hall and says you can turn up without registering.",
+        "check": "Check the current dates and venue access with Southall Community Alliance before travelling, especially around holidays.",
+        "url": "https://southallcommunityalliance.com/southall-community-alliance-launches-free-art-classes-for-adults/",
+        "sourceUrl": "https://southallcommunityalliance.com/southall-community-alliance-launches-free-art-classes-for-adults/",
+        "sourceOwner": "Southall Community Alliance",
+        "coverage": "Adults living in Southall. Meetings are at Southall Town Hall in Ealing."
+      },
+      "sources": [
+        {
+          "url": "https://southallcommunityalliance.com/southall-community-alliance-launches-free-art-classes-for-adults/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The provider describes free weekly Tuesday sessions at Southall Town Hall for Southall adults of all abilities, with no registration."
+        }
+      ],
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "url",
+        "coverage"
+      ],
+      "evidence": "The provider’s programme announcement confirms a weekly series starting in September 2026 and explains venue, costs and access.",
+      "limitations": "The provider does not state an end date, holiday timetable or detailed venue accessibility."
+    },
+    {
+      "id": "discovery-cdf4de4db43758fce484",
+      "status": "proposed",
+      "firstSeen": "2026-12-30",
+      "sourceCheckedOn": "2026-12-30",
+      "resource": {
+        "name": "New Citizens’ Gateway — social groups for refugees and people seeking asylum",
+        "directoryId": "barnet",
+        "category": "Culture, identity and belonging",
+        "description": "Social groups with outings and opportunities to meet other people. The Jasmine Women’s Group offers creative activities, and the men’s group includes social activities such as cooking together.",
+        "who": "Adults who are refugees or seeking asylum. The provider describes a women’s group and a men’s group.",
+        "access": "Use the registration contacts listed for each group on the provider’s page to ask about joining.",
+        "check": "Ask about upcoming dates, accessibility and any costs. The provider lists travel reimbursement for people seeking asylum and people with no recourse to public funds.",
+        "url": "https://ncgateway.org.uk/social-group-activities/",
+        "sourceUrl": "https://ncgateway.org.uk/social-group-activities/",
+        "sourceOwner": "New Citizens’ Gateway",
+        "coverage": "The women’s group meets at Mill Hill Library and the men’s group meets at Finchley Progressive Synagogue, both in Barnet."
+      },
+      "sources": [
+        {
+          "url": "https://ncgateway.org.uk/social-group-activities/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The provider describes the two groups, their audiences, frequency, venues and separate registration contacts."
+        }
+      ],
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "url",
+        "coverage"
+      ],
+      "evidence": "The charity’s page gives a specific local route to social connection through weekly women’s sessions and monthly men’s sessions in Barnet.",
+      "limitations": "Places, activity charges, venue access and any postcode restrictions beyond the published local venues were not confirmed."
+    },
+    {
+      "id": "discovery-f7a5df1a9b804bcd30e9",
+      "status": "proposed",
+      "firstSeen": "2026-12-30",
+      "sourceCheckedOn": "2026-12-30",
+      "resource": {
+        "name": "Chipping Barnet Foodbank",
+        "directoryId": "barnet",
+        "category": "Food and essentials",
+        "description": "Emergency food parcels for people struggling to afford food. Volunteers discuss dietary needs and can help people find other local support.",
+        "who": "Individuals and families in the London Borough of Barnet who are struggling to afford food and have a foodbank voucher.",
+        "access": "Ask a local referral agency such as Citizens Advice Barnet about a voucher. If you are having trouble getting one, use the contact on the foodbank’s help page. Take your voucher to the New Barnet centre.",
+        "check": "Check current opening times and ask the foodbank about dietary needs or access before visiting.",
+        "url": "https://chippingbarnet.foodbank.org.uk/get-help/how-to-get-help/",
+        "sourceUrl": "https://chippingbarnet.foodbank.org.uk/get-help/how-to-get-help/",
+        "sourceOwner": "Chipping Barnet Foodbank",
+        "coverage": "Serves people facing food hardship in the London Borough of Barnet, with a centre in New Barnet."
+      },
+      "sources": [
+        {
+          "url": "https://chippingbarnet.foodbank.org.uk/get-help/how-to-get-help/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The foodbank explains its voucher requirement, local referral agencies, how to get help securing a voucher and what happens at collection."
+        },
+        {
+          "url": "https://chippingbarnet.foodbank.org.uk/locations/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Confirms the New Barnet centre, the foodbank’s borough coverage and the voucher requirement."
+        }
+      ],
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "url",
+        "coverage"
+      ],
+      "evidence": "The provider gives an emergency food and voucher route for Barnet, corroborated by its locations page. Its New Barnet centre is distinct from Finchley Foodbank.",
+      "limitations": "Current parcel availability, dietary substitutions and individual access arrangements were not confirmed."
     }
   ]
 }

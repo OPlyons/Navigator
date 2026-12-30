@@ -1,0 +1,221 @@
+{
+  "schemaVersion": 1,
+  "day": "2026-12-30",
+  "results": [
+    {
+      "key": "[\"ealing\",\"Disability and neurodiversity\"]",
+      "outcome": "completed",
+      "queries": [
+        "Ealing council autism adult peer group neurodiversity disability community Ealing Acton Southall join",
+        "Ealing disability adults sensory support peer group accessible Ealing community local support",
+        "Ealing adult disability sensory support community group local Ealing association blind deaf adults accessible Ealing activities join"
+      ],
+      "summary": "The council’s specialist visual impairment page gives a local support route. The London Autism Group Charity café and Ealing Mencap adult activities are already listed. The specialist assessment and practical rehabilitation service is distinct from the general Adult Social Care contact listing.",
+      "candidates": [
+        {
+          "resource": {
+            "name": "Ealing Council — specialist visual impairment support",
+            "directoryId": "ealing",
+            "category": "Disability and neurodiversity",
+            "description": "Specialist support to help people with sight loss live more independently. It can include assessment, help getting around safely, training in everyday tasks and advice on equipment.",
+            "who": "People of any age who are registered blind or partially sighted and need help to live independently.",
+            "access": "Contact the council’s Adult Social Care customer contact centre using the number on the service page and ask about the specialist visual impairment team.",
+            "check": "Ask the council how to request an assessment and whether any costs apply to the support you need.",
+            "url": "https://www.ealing.gov.uk/info/201082/what_to_expect_from_adult_social_care/240/support_available_if_you_have_a_visual_impairment",
+            "sourceUrl": "https://www.ealing.gov.uk/info/201082/what_to_expect_from_adult_social_care/240/support_available_if_you_have_a_visual_impairment",
+            "sourceOwner": "Ealing Council",
+            "coverage": "Specialist support delivered through Ealing Council’s Adult Social Care service."
+          },
+          "checkedFields": [
+            "name",
+            "description",
+            "who",
+            "access",
+            "url",
+            "coverage"
+          ],
+          "sources": [
+            {
+              "url": "https://www.ealing.gov.uk/info/201082/what_to_expect_from_adult_social_care/240/support_available_if_you_have_a_visual_impairment",
+              "ownerType": "council",
+              "retrieval": "page",
+              "note": "The council describes the specialist team, who it supports, what help it can provide and the Adult Social Care contact route."
+            }
+          ],
+          "evidence": "The council distinguishes its own specialist team from RNIB’s national support and lists practical help available through a local assessment.",
+          "limitations": "Waiting times, charging arrangements and any additional assessment criteria were not confirmed."
+        }
+      ]
+    },
+    {
+      "key": "[\"ealing\",\"Arts and creativity\"]",
+      "outcome": "completed",
+      "queries": [
+        "Ealing community creative arts free adults weekly join Acton Southall Ealing council community arts",
+        "Ealing art craft community adult workshops free arts wellbeing creative groups Southall Acton Ealing",
+        "Ealing community free arts crafts weekly group accessible West Ealing Acton Southall January 2027 adults library arts creative organisation"
+      ],
+      "summary": "Ealing’s culture listings and Southall Community Alliance surfaced regular arts sessions. The art classes at Southall Town Hall have a different organiser and venue from the Dominion Centre’s Let’s Go Southall Art Club. The alliance’s urban garden listing covers a separate activity.",
+      "candidates": [
+        {
+          "resource": {
+            "name": "Southall Community Alliance — free adult art classes",
+            "directoryId": "ealing",
+            "category": "Arts and creativity",
+            "description": "Weekly art classes at Southall Town Hall where adults can make art and meet other people. The provider welcomes all skill levels.",
+            "who": "Adults living in Southall.",
+            "access": "The provider advertises Tuesday sessions at Southall Town Hall and says you can turn up without registering.",
+            "check": "Check the current dates and venue access with Southall Community Alliance before travelling, especially around holidays.",
+            "url": "https://southallcommunityalliance.com/southall-community-alliance-launches-free-art-classes-for-adults/",
+            "sourceUrl": "https://southallcommunityalliance.com/southall-community-alliance-launches-free-art-classes-for-adults/",
+            "sourceOwner": "Southall Community Alliance",
+            "coverage": "Adults living in Southall. Meetings are at Southall Town Hall in Ealing."
+          },
+          "checkedFields": [
+            "name",
+            "description",
+            "who",
+            "access",
+            "url",
+            "coverage"
+          ],
+          "sources": [
+            {
+              "url": "https://southallcommunityalliance.com/southall-community-alliance-launches-free-art-classes-for-adults/",
+              "ownerType": "provider",
+              "retrieval": "page",
+              "note": "The provider describes free weekly Tuesday sessions at Southall Town Hall for Southall adults of all abilities, with no registration."
+            }
+          ],
+          "evidence": "The provider’s programme announcement confirms a weekly series starting in September 2026 and explains venue, costs and access.",
+          "limitations": "The provider does not state an end date, holiday timetable or detailed venue accessibility."
+        }
+      ]
+    },
+    {
+      "key": "[\"ealing\",\"Faith and belief communities\"]",
+      "outcome": "completed",
+      "queries": [
+        "Ealing interfaith local community public events Ealing Humanists Quakers Buddhist Sikh gurdwara Acton Southall Hanwell",
+        "Ealing faith and belief community public regular meetings Ealing interfaith Southall gurdwara temple visitors",
+        "West Ealing Gurdwara Ealing Sikh temple 48 50 Drayton Road visitors weekly worship council Ealing"
+      ],
+      "summary": "Searches found Ealing Gurdwara and the already listed Sri Guru Singh Sabha Southall. The Ealing Gurdwara visit page confirmed the location, but the retrieved programme or home pages were unavailable, so the ongoing public activity and participation route could not be verified together.",
+      "candidates": []
+    },
+    {
+      "key": "[\"barnet\",\"Culture, identity and belonging\"]",
+      "outcome": "completed",
+      "queries": [
+        "Barnet community migrant refugee cultural women community belonging Finchley Colindale Barnet local group join",
+        "Barnet local community cultural social groups Asian African refugee Barnet council community network adults",
+        "Barnet Refugee Service New Citizens Gateway Barnet refugee social activities groups self referral provider Barnet"
+      ],
+      "summary": "Local searches identified Barnet refugee and migrant activities. New Citizens’ Gateway’s own service page confirms recurring social groups, local venues and how to register interest. These are distinct from the Barnet Wellbeing Hub’s general support and the charity’s separate talking therapies service.",
+      "candidates": [
+        {
+          "resource": {
+            "name": "New Citizens’ Gateway — social groups for refugees and people seeking asylum",
+            "directoryId": "barnet",
+            "category": "Culture, identity and belonging",
+            "description": "Social groups with outings and opportunities to meet other people. The Jasmine Women’s Group offers creative activities, and the men’s group includes social activities such as cooking together.",
+            "who": "Adults who are refugees or seeking asylum. The provider describes a women’s group and a men’s group.",
+            "access": "Use the registration contacts listed for each group on the provider’s page to ask about joining.",
+            "check": "Ask about upcoming dates, accessibility and any costs. The provider lists travel reimbursement for people seeking asylum and people with no recourse to public funds.",
+            "url": "https://ncgateway.org.uk/social-group-activities/",
+            "sourceUrl": "https://ncgateway.org.uk/social-group-activities/",
+            "sourceOwner": "New Citizens’ Gateway",
+            "coverage": "The women’s group meets at Mill Hill Library and the men’s group meets at Finchley Progressive Synagogue, both in Barnet."
+          },
+          "checkedFields": [
+            "name",
+            "description",
+            "who",
+            "access",
+            "url",
+            "coverage"
+          ],
+          "sources": [
+            {
+              "url": "https://ncgateway.org.uk/social-group-activities/",
+              "ownerType": "provider",
+              "retrieval": "page",
+              "note": "The provider describes the two groups, their audiences, frequency, venues and separate registration contacts."
+            }
+          ],
+          "evidence": "The charity’s page gives a specific local route to social connection through weekly women’s sessions and monthly men’s sessions in Barnet.",
+          "limitations": "Places, activity charges, venue access and any postcode restrictions beyond the published local venues were not confirmed."
+        }
+      ]
+    },
+    {
+      "key": "[\"barnet\",\"Disability and neurodiversity\"]",
+      "outcome": "completed",
+      "queries": [
+        "Barnet disability neurodiversity adult social group autistic community local self refer Barnet Mencap Inclusion Barnet",
+        "Barnet sensory impairment disability peer community group adults activities Barnet council",
+        "Barnet disability social activities adults sensory sight loss Barnet local group charity Vision Foundation BlindAid Barnet Mencap leisure learning joining"
+      ],
+      "summary": "Barnet Mencap’s Autism Hub says its in-person service is paused and describes temporary help for recently engaged members. Its separate Leisure and Learning programme publishes an application route and annual membership charges. The sight loss club’s page was behind a browser challenge. No Barnet disability proposal was selected in this batch.",
+      "candidates": []
+    },
+    {
+      "key": "[\"barnet\",\"Food and essentials\"]",
+      "outcome": "completed",
+      "queries": [
+        "Barnet council food support community pantry groceries food bank local drop in Barnet Finchley Colindale",
+        "Barnet community food pantry community fridge free food adult Barnet borough local charity eligibility",
+        "Chipping Barnet Foodbank get help voucher Acorn Pantry Barnet community pantry provider membership"
+      ],
+      "summary": "The search returned the existing Finchley Foodbank, plus separate foodbanks in Colindale and Chipping Barnet. The Chipping Barnet provider gives a local voucher route and identifies its New Barnet centre and borough coverage.",
+      "candidates": [
+        {
+          "resource": {
+            "name": "Chipping Barnet Foodbank",
+            "directoryId": "barnet",
+            "category": "Food and essentials",
+            "description": "Emergency food parcels for people struggling to afford food. Volunteers discuss dietary needs and can help people find other local support.",
+            "who": "Individuals and families in the London Borough of Barnet who are struggling to afford food and have a foodbank voucher.",
+            "access": "Ask a local referral agency such as Citizens Advice Barnet about a voucher. If you are having trouble getting one, use the contact on the foodbank’s help page. Take your voucher to the New Barnet centre.",
+            "check": "Check current opening times and ask the foodbank about dietary needs or access before visiting.",
+            "url": "https://chippingbarnet.foodbank.org.uk/get-help/how-to-get-help/",
+            "sourceUrl": "https://chippingbarnet.foodbank.org.uk/get-help/how-to-get-help/",
+            "sourceOwner": "Chipping Barnet Foodbank",
+            "coverage": "Serves people facing food hardship in the London Borough of Barnet, with a centre in New Barnet."
+          },
+          "checkedFields": [
+            "name",
+            "description",
+            "who",
+            "access",
+            "url",
+            "coverage"
+          ],
+          "sources": [
+            {
+              "url": "https://chippingbarnet.foodbank.org.uk/get-help/how-to-get-help/",
+              "ownerType": "provider",
+              "retrieval": "page",
+              "note": "The foodbank explains its voucher requirement, local referral agencies, how to get help securing a voucher and what happens at collection."
+            },
+            {
+              "url": "https://chippingbarnet.foodbank.org.uk/locations/",
+              "ownerType": "provider",
+              "retrieval": "page",
+              "note": "Confirms the New Barnet centre, the foodbank’s borough coverage and the voucher requirement."
+            }
+          ],
+          "evidence": "The provider gives an emergency food and voucher route for Barnet, corroborated by its locations page. Its New Barnet centre is distinct from Finchley Foodbank.",
+          "limitations": "Current parcel availability, dietary substitutions and individual access arrangements were not confirmed."
+        }
+      ]
+    }
+  ],
+  "newCandidateIds": [
+    "discovery-105f8dd541d4bb055e5b",
+    "discovery-5e7a4c55cdf9e98bdaf8",
+    "discovery-cdf4de4db43758fce484",
+    "discovery-f7a5df1a9b804bcd30e9"
+  ],
+  "skippedCandidates": []
+}
