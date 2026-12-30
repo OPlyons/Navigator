@@ -1,7 +1,7 @@
 # New resource suggestions
 
 Last saved search: 2026-12-30. 210 of 300 area/category combinations attempted.
-31 resources await publication. Search coverage is limited, not exhaustive.
+27 resources await publication. Search coverage is limited, not exhaustive.
 
 Candidates are public-source research only. They have not been added to the public directory. Eligible additions publish automatically after the normal quality checks; uncertain cases remain flagged. Existing listing reviews have their own progress and limits.
 
@@ -372,57 +372,4 @@ Category: Culture, identity and belonging
 - Evidence: Westminster Council's current page establishes an open community venue with a clear address, hours and drop-in route, plus regular creative, cultural and social activities intended to connect local residents.
 - Limitations: The current page does not state that every activity is free or publish complete booking, age and accessibility details for each session. People should check the latest programme before attending.
 - Source: <https://www.westminster.gov.uk/leisure-libraries-and-community/community-hubs/lilestone-street-community-hub> — The current council page describes the Church Street location, regular public opening hours, drop-in access, community café, free creative sessions, social groups, cultural events, family activity and current contact route.
-
-## Ealing Council — specialist visual impairment support — ealing
-Candidate: discovery-105f8dd541d4bb055e5b. Source checked: 2026-12-30.
-Category: Disability and neurodiversity
-- What it offers: Specialist support to help people with sight loss live more independently. It can include assessment, help getting around safely, training in everyday tasks and advice on equipment.
-- Who: People of any age who are registered blind or partially sighted and need help to live independently.
-- Access: Contact the council’s Adult Social Care customer contact centre using the number on the service page and ask about the specialist visual impairment team.
-- Costs/checks: Ask the council how to request an assessment and whether any costs apply to the support you need.
-- Coverage: Specialist support delivered through Ealing Council’s Adult Social Care service.
-- Website: <https://www.ealing.gov.uk/info/201082/what_to_expect_from_adult_social_care/240/support_available_if_you_have_a_visual_impairment>
-- Evidence: The council distinguishes its own specialist team from RNIB’s national support and lists practical help available through a local assessment.
-- Limitations: Waiting times, charging arrangements and any additional assessment criteria were not confirmed.
-- Source: <https://www.ealing.gov.uk/info/201082/what_to_expect_from_adult_social_care/240/support_available_if_you_have_a_visual_impairment> — The council describes the specialist team, who it supports, what help it can provide and the Adult Social Care contact route.
-
-## Southall Community Alliance — free adult art classes — ealing
-Candidate: discovery-5e7a4c55cdf9e98bdaf8. Source checked: 2026-12-30.
-Category: Arts and creativity
-- What it offers: Weekly art classes at Southall Town Hall where adults can make art and meet other people. The provider welcomes all skill levels.
-- Who: Adults living in Southall.
-- Access: The provider advertises Tuesday sessions at Southall Town Hall and says you can turn up without registering.
-- Costs/checks: Check the current dates and venue access with Southall Community Alliance before travelling, especially around holidays.
-- Coverage: Adults living in Southall. Meetings are at Southall Town Hall in Ealing.
-- Website: <https://southallcommunityalliance.com/southall-community-alliance-launches-free-art-classes-for-adults/>
-- Evidence: The provider’s programme announcement confirms a weekly series starting in September 2026 and explains venue, costs and access.
-- Limitations: The provider does not state an end date, holiday timetable or detailed venue accessibility.
-- Source: <https://southallcommunityalliance.com/southall-community-alliance-launches-free-art-classes-for-adults/> — The provider describes free weekly Tuesday sessions at Southall Town Hall for Southall adults of all abilities, with no registration.
-
-## New Citizens’ Gateway — social groups for refugees and people seeking asylum — barnet
-Candidate: discovery-cdf4de4db43758fce484. Source checked: 2026-12-30.
-Category: Culture, identity and belonging
-- What it offers: Social groups with outings and opportunities to meet other people. The Jasmine Women’s Group offers creative activities, and the men’s group includes social activities such as cooking together.
-- Who: Adults who are refugees or seeking asylum. The provider describes a women’s group and a men’s group.
-- Access: Use the registration contacts listed for each group on the provider’s page to ask about joining.
-- Costs/checks: Ask about upcoming dates, accessibility and any costs. The provider lists travel reimbursement for people seeking asylum and people with no recourse to public funds.
-- Coverage: The women’s group meets at Mill Hill Library and the men’s group meets at Finchley Progressive Synagogue, both in Barnet.
-- Website: <https://ncgateway.org.uk/social-group-activities/>
-- Evidence: The charity’s page gives a specific local route to social connection through weekly women’s sessions and monthly men’s sessions in Barnet.
-- Limitations: Places, activity charges, venue access and any postcode restrictions beyond the published local venues were not confirmed.
-- Source: <https://ncgateway.org.uk/social-group-activities/> — The provider describes the two groups, their audiences, frequency, venues and separate registration contacts.
-
-## Chipping Barnet Foodbank — barnet
-Candidate: discovery-f7a5df1a9b804bcd30e9. Source checked: 2026-12-30.
-Category: Food and essentials
-- What it offers: Emergency food parcels for people struggling to afford food. Volunteers discuss dietary needs and can help people find other local support.
-- Who: Individuals and families in the London Borough of Barnet who are struggling to afford food and have a foodbank voucher.
-- Access: Ask a local referral agency such as Citizens Advice Barnet about a voucher. If you are having trouble getting one, use the contact on the foodbank’s help page. Take your voucher to the New Barnet centre.
-- Costs/checks: Check current opening times and ask the foodbank about dietary needs or access before visiting.
-- Coverage: Serves people facing food hardship in the London Borough of Barnet, with a centre in New Barnet.
-- Website: <https://chippingbarnet.foodbank.org.uk/get-help/how-to-get-help/>
-- Evidence: The provider gives an emergency food and voucher route for Barnet, corroborated by its locations page. Its New Barnet centre is distinct from Finchley Foodbank.
-- Limitations: Current parcel availability, dietary substitutions and individual access arrangements were not confirmed.
-- Source: <https://chippingbarnet.foodbank.org.uk/get-help/how-to-get-help/> — The foodbank explains its voucher requirement, local referral agencies, how to get help securing a voucher and what happens at collection.
-- Source: <https://chippingbarnet.foodbank.org.uk/locations/> — Confirms the New Barnet centre, the foodbank’s borough coverage and the voucher requirement.
 

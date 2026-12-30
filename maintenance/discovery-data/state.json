@@ -8339,7 +8339,7 @@
     },
     {
       "id": "discovery-105f8dd541d4bb055e5b",
-      "status": "proposed",
+      "status": "added",
       "firstSeen": "2026-12-30",
       "sourceCheckedOn": "2026-12-30",
       "resource": {
@@ -8372,11 +8372,14 @@
         "coverage"
       ],
       "evidence": "The council distinguishes its own specialist team from RNIB’s national support and lists practical help available through a local assessment.",
-      "limitations": "Waiting times, charging arrangements and any additional assessment criteria were not confirmed."
+      "limitations": "Waiting times, charging arrangements and any additional assessment criteria were not confirmed.",
+      "publishedResourceId": "ealing-discovered-5a14bee28b98",
+      "publishedCommit": "7781e425761b905a8f17566e5c467e406d3d88c1",
+      "publishedOn": "2026-12-30"
     },
     {
       "id": "discovery-5e7a4c55cdf9e98bdaf8",
-      "status": "proposed",
+      "status": "added",
       "firstSeen": "2026-12-30",
       "sourceCheckedOn": "2026-12-30",
       "resource": {
@@ -8409,11 +8412,14 @@
         "coverage"
       ],
       "evidence": "The provider’s programme announcement confirms a weekly series starting in September 2026 and explains venue, costs and access.",
-      "limitations": "The provider does not state an end date, holiday timetable or detailed venue accessibility."
+      "limitations": "The provider does not state an end date, holiday timetable or detailed venue accessibility.",
+      "publishedResourceId": "ealing-discovered-38fdf75c4fe1",
+      "publishedCommit": "7781e425761b905a8f17566e5c467e406d3d88c1",
+      "publishedOn": "2026-12-30"
     },
     {
       "id": "discovery-cdf4de4db43758fce484",
-      "status": "proposed",
+      "status": "added",
       "firstSeen": "2026-12-30",
       "sourceCheckedOn": "2026-12-30",
       "resource": {
@@ -8446,11 +8452,14 @@
         "coverage"
       ],
       "evidence": "The charity’s page gives a specific local route to social connection through weekly women’s sessions and monthly men’s sessions in Barnet.",
-      "limitations": "Places, activity charges, venue access and any postcode restrictions beyond the published local venues were not confirmed."
+      "limitations": "Places, activity charges, venue access and any postcode restrictions beyond the published local venues were not confirmed.",
+      "publishedResourceId": "barnet-discovered-b6aff732ff46",
+      "publishedCommit": "7781e425761b905a8f17566e5c467e406d3d88c1",
+      "publishedOn": "2026-12-30"
     },
     {
       "id": "discovery-f7a5df1a9b804bcd30e9",
-      "status": "proposed",
+      "status": "added",
       "firstSeen": "2026-12-30",
       "sourceCheckedOn": "2026-12-30",
       "resource": {
@@ -8489,7 +8498,10 @@
         "coverage"
       ],
       "evidence": "The provider gives an emergency food and voucher route for Barnet, corroborated by its locations page. Its New Barnet centre is distinct from Finchley Foodbank.",
-      "limitations": "Current parcel availability, dietary substitutions and individual access arrangements were not confirmed."
+      "limitations": "Current parcel availability, dietary substitutions and individual access arrangements were not confirmed.",
+      "publishedResourceId": "barnet-discovered-353aa81fd6dc",
+      "publishedCommit": "7781e425761b905a8f17566e5c467e406d3d88c1",
+      "publishedOn": "2026-12-30"
     }
   ]
 }
