@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-12-30",
+  "updatedOn": "2026-12-31",
   "entries": {
     "acas": {
       "name": "Acas employment advice",
@@ -555,11 +555,11 @@
       "name": "Brent Cycling Campaign",
       "area": "brent",
       "fingerprint": "863d765eb84abbebda03e1bf6646a89530996829330321fabfa04546eab95174",
-      "lastAttempt": "2026-12-30",
-      "lastRegularAttempt": "2026-12-30",
-      "lastSourceRead": "2026-12-30",
+      "lastAttempt": "2026-12-31",
+      "lastRegularAttempt": "2026-12-31",
+      "lastSourceRead": "2026-12-31",
       "lastOutcome": "no_change_found",
-      "lastSummary": "Brent Council and London Cycling Campaign confirm local rides and social events, the public email route and the 7pm online meeting on the first Tuesday of each month. The local group website was also readable. The council still displays the email, so no replacement route is needed. No specific ride availability, costs or access needs were verified.",
+      "lastSummary": "Brent Council and London Cycling Campaign confirm local rides, social events and the 7pm online meeting on the first Tuesday of each month. The council displays the group email and the network confirms that emailing gets the joining link. The separate group site was unreadable today. No dates, charges or access arrangements for individual rides were verified.",
       "checkedFields": [
         "name",
         "description",
@@ -5789,11 +5789,11 @@
       "name": "Ealing NHS Talking Therapies",
       "area": "ealing",
       "fingerprint": "c85587d27ec5512eec7070ba3ec601a3aec87f16424e9d7435eec6254ae53b46",
-      "lastAttempt": "2026-12-30",
-      "lastRegularAttempt": "2026-12-30",
-      "lastSourceRead": "2026-12-30",
+      "lastAttempt": "2026-12-31",
+      "lastRegularAttempt": "2026-12-31",
+      "lastSourceRead": "2026-12-31",
       "lastOutcome": "no_change_found",
-      "lastSummary": "West London NHS Trust confirms free NHS talking therapies, initial assessment and the service phone. The linked online form includes Ealing residents or people with an Ealing GP, but the adult access section asks for Ealing GP registration. The form requires GP details. The 16–17 GP or CAMHS route is explicit; the adult route without a local GP remains unclear.",
+      "lastSummary": "West London NHS Trust confirms the free talking therapies offer, an initial assessment, and the service phone. The NHS page and its public form still differ on adult self-referral without an Ealing GP: the form accepts Ealing residence or local GP registration and requires GP details, while the NHS access section asks for an Ealing GP. The route for ages 16–17 is through a GP or CAMHS. Adult eligibility and access are not marked confirmed.",
       "checkedFields": [
         "name",
         "description",
@@ -6313,11 +6313,11 @@
       "name": "Little Wormwood Scrubs — all ability cycling",
       "area": "kensington-chelsea",
       "fingerprint": "33e00e1f03c42a46c378fc92a60e392b53f0bc5e99228604d9530592f9d59cd3",
-      "lastAttempt": "2026-12-30",
-      "lastRegularAttempt": "2026-12-30",
-      "lastSourceRead": "2026-12-30",
+      "lastAttempt": "2026-12-31",
+      "lastRegularAttempt": "2026-12-31",
+      "lastSourceRead": "2026-12-31",
       "lastOutcome": "no_change_found",
-      "lastSummary": "Bikeworks still confirms Little Wormwood Scrubs will not reopen in January 2027 and remains closed until further notice because funding is not in place. The operator will post any reopening updates on the linked page. The council still displays older timetables; do not use them while the club is closed. Both sources list the same main contact number. Future eligibility was not confirmed.",
+      "lastSummary": "Bikeworks confirms that Little Wormwood Scrubs remains closed until further notice due to funding and will not reopen in January 2027. The provider page is the route for future updates. The council page still displays older session times. Both sources list the same main phone and the council confirms adapted cycles. Future eligibility, fees and sessions could not be verified.",
       "checkedFields": [
         "name",
         "description",
@@ -6735,15 +6735,19 @@
       "name": "Linford Wood parkrun",
       "area": "milton-keynes",
       "fingerprint": "c19c26c330b92181d857511853eef319ec1c48323939cf2813f36c7f3b481f15",
-      "lastAttempt": "2026-12-24",
+      "lastAttempt": "2026-12-31",
       "lastRegularAttempt": "2026-12-20",
-      "lastSourceRead": null,
-      "lastOutcome": "unable_to_verify",
-      "lastSummary": "The named event’s official parkrun page could not be read. Search results from general parkrun directories were not enough to confirm current official event details, especially route notices or cancellations. The prior successful date was preserved.",
-      "checkedFields": [],
-      "consecutiveFailures": 3,
-      "retryCount": 2,
-      "nextRetry": "2026-12-31"
+      "lastSourceRead": "2026-12-31",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "The Parks Trust lists Linford Wood parkrun by name and says its Milton Keynes parkruns are free weekly 5 km events. It describes the Linford Wood route and links to the event organiser. The event page itself was unreadable, so registration details, event-specific eligibility, route conditions and cancellations were not confirmed. No access or eligibility wording was changed.",
+      "checkedFields": [
+        "name",
+        "description",
+        "check"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
     },
     "milton-keynes-mind-carers": {
       "name": "Mind BLMK: MK carers support",
@@ -7616,12 +7620,12 @@
     "harrow-dawn-counselling": {
       "name": "DAWN Charitable Trust — multilingual counselling",
       "area": "harrow",
-      "fingerprint": "7b1fbfa87043c7d41b2f37f2cbd941c3a4ad054925e56392dc205dadb5270f6a",
-      "lastAttempt": "2026-12-30",
-      "lastRegularAttempt": "2026-12-30",
-      "lastSourceRead": "2026-12-30",
-      "lastOutcome": "changes_found",
-      "lastSummary": "Harrow Council and DAWN’s public service profile both describe counselling for Harrow residents, including children aged 13 and over. The provider profile describes multilingual counselling, women-only and gender-neutral appointment options, and a sliding fee scale. DAWN’s own website remained unreadable; no phone change or current appointment availability was verified.",
+      "fingerprint": "81cd2cdb74c9dc7983f29afa77d00df8f26f79b57d10f9fb58fc0035cc28ccf5",
+      "lastAttempt": "2026-12-31",
+      "lastRegularAttempt": "2026-12-31",
+      "lastSourceRead": "2026-12-31",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "Harrow Council and DAWN’s public service profile support the published Harrow coverage and counselling for children from age 13, several languages, and sliding fees. The profile describes both women-only and gender-neutral appointment options. DAWN’s own counselling page could not be read; no phone discrepancy, appointment availability or restriction beyond published evidence was resolved.",
       "checkedFields": [
         "name",
         "description",
@@ -9216,6 +9220,17 @@
       ],
       "retry": [
         "harrow-canons-park-parkrun"
+      ]
+    },
+    "2026-12-31": {
+      "regular": [
+        "brent-cycling-campaign",
+        "ealing-talking-therapies",
+        "harrow-dawn-counselling",
+        "kensington-chelsea-all-ability-cycling"
+      ],
+      "retry": [
+        "milton-keynes-linford-wood-parkrun"
       ]
     }
   },
@@ -14727,10 +14742,11 @@
       "sourceUrl": "https://www.parkrun.org.uk/linfordwood/",
       "priority": "normal",
       "key": "cc8353e57b337aa42df53a728edf0be27df76c84bc6666f460080372dab247ae",
-      "status": "open",
+      "status": "source_access_restored",
       "firstSeen": "2026-12-20",
       "lastSeen": "2026-12-24",
-      "occurrences": 3
+      "occurrences": 3,
+      "closedOn": "2026-12-31"
     },
     {
       "kind": "change",
@@ -16079,10 +16095,11 @@
       "evidence": "Harrow Council lists DAWN counselling for all Harrow residents including children from age 13. Indexed provider copy refers specifically to counselling for ages 13 to 18.",
       "priority": "normal",
       "key": "3c580f8648273f46cdf341642e6a4ffcd1b24bb37bb4dcb4f6b3cb81db42e646",
-      "status": "open",
+      "status": "applied",
       "firstSeen": "2026-12-26",
       "lastSeen": "2026-12-30",
-      "occurrences": 2
+      "occurrences": 2,
+      "closedOn": "2026-12-31"
     },
     {
       "kind": "change",

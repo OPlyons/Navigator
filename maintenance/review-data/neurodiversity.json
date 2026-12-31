@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-12-30",
+  "updatedOn": "2026-12-31",
   "sourceSnapshot": {
     "url": "https://trello.com/b/qVjC7adv",
     "publisher": "Centre for ADHD & Autism Support (CAAS)",
@@ -10,7 +10,7 @@
     "publishedOutboundLinksReviewed": 375
   },
   "board": {
-    "lastComparedOn": "2026-12-30",
+    "lastComparedOn": "2026-12-31",
     "status": "active_cards_compared",
     "activePublishedCardIds": [
       "0IRkC4Om",
@@ -342,7 +342,7 @@
       }
     ],
     "archivedCards": [],
-    "evidence": "Compared public card IDs in open lists with all published card IDs. The 310 previously active published cards and 27 known navigation cards remain active. The one previously recorded deleted card remains absent. No new or newly absent resource cards.",
+    "evidence": "Compared card IDs in public open lists with published source card IDs. All 310 previously active published cards and 27 known navigation cards remain active. The previously recorded deleted card remains absent. No newly added or newly absent resource cards.",
     "boardLastActivity": "2026-12-14T10:19:30.395Z",
     "activeCardCount": 337,
     "ignoredNavigationCardIds": [
@@ -625,6 +625,17 @@
       },
       {
         "day": "2026-12-30",
+        "activeCards": 337,
+        "publishedCards": 311,
+        "unseenCards": 27,
+        "ignoredNavigationCards": 27,
+        "newResourceCards": [],
+        "missingPublishedCards": [
+          "8XkMEmWG"
+        ]
+      },
+      {
+        "day": "2026-12-31",
         "activeCards": 337,
         "publishedCards": 311,
         "unseenCards": 27,
@@ -11373,7 +11384,7 @@
     }
   },
   "summary": {
-    "asOf": "2026-12-30",
+    "asOf": "2026-12-31",
     "total": 293,
     "sourceChecksOverdue": 11,
     "eligibleRemaining": 0,
@@ -11382,6 +11393,6 @@
     "remainingCapacityByFirstDeadline": 0,
     "minimumShortfallByFirstDeadline": 11,
     "capacitySufficient": false,
-    "note": "No new or newly absent board cards. EACH’s named employment offer remained unconfirmed at the end of the 1-, 3- and 7-day retries. The prior successful date remains unchanged."
+    "note": "No newly added or newly absent public board cards. No individual resource was eligible in this batch. Overdue source dates remain visible and unchanged."
   }
 }

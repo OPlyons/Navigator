@@ -1,17 +1,11 @@
 {
-  "asOf": "2026-12-30",
-  "total": 1097,
-  "attempted": 1097,
-  "attemptedInLast28Days": 1097,
-  "sourceReadInLast28Days": 1095,
-  "lastRecordedRun": "2026-12-30",
+  "asOf": "2026-12-31",
+  "total": 1101,
+  "attempted": 1101,
+  "attemptedInLast28Days": 1101,
+  "sourceReadInLast28Days": 1100,
+  "lastRecordedRun": "2026-12-31",
   "monthlySourceChecksOverdue": [
-    {
-      "id": "milton-keynes-linford-wood-parkrun",
-      "name": "Linford Wood parkrun",
-      "area": "milton-keynes",
-      "lastSourceRead": "2026-11-23"
-    },
     {
       "id": "harrow-discovered-5b9ab492f902",
       "name": "Sangam Advice Centre — legal advice",
@@ -56,24 +50,6 @@
       "firstSeen": "2026-12-24",
       "lastSeen": "2026-12-24",
       "occurrences": 1
-    },
-    {
-      "kind": "change",
-      "resourceId": "harrow-dawn-counselling",
-      "name": "DAWN Charitable Trust — multilingual counselling",
-      "area": "harrow",
-      "field": "who",
-      "currentValue": "Harrow residents seeking individual, relationship or family counselling; ask about age and language options.",
-      "proposedValue": "Harrow residents seeking individual, relationship or family counselling. Harrow Council lists counselling for children aged 13 and over; ask DAWN about the right appointment and language options.",
-      "sourceUrl": "https://www.harrow.gov.uk/bereavement",
-      "reason": "The readable council listing’s age statement is now corroborated by DAWN’s readable public service profile, which describes the general counselling offer. Attribute the age statement and keep advice to ask about the right appointment and language options.",
-      "evidence": "Harrow Council lists DAWN counselling for all Harrow residents including children from age 13. Indexed provider copy refers specifically to counselling for ages 13 to 18.",
-      "priority": "normal",
-      "key": "3c580f8648273f46cdf341642e6a4ffcd1b24bb37bb4dcb4f6b3cb81db42e646",
-      "status": "open",
-      "firstSeen": "2026-12-26",
-      "lastSeen": "2026-12-30",
-      "occurrences": 2
     },
     {
       "kind": "change",
@@ -129,20 +105,6 @@
     },
     {
       "kind": "verification",
-      "resourceId": "milton-keynes-linford-wood-parkrun",
-      "name": "Linford Wood parkrun",
-      "area": "milton-keynes",
-      "reason": "The official event page was unreadable; current operator guidance on the event and possible cancellations could not be verified.",
-      "sourceUrl": "https://www.parkrun.org.uk/linfordwood/",
-      "priority": "normal",
-      "key": "cc8353e57b337aa42df53a728edf0be27df76c84bc6666f460080372dab247ae",
-      "status": "open",
-      "firstSeen": "2026-12-20",
-      "lastSeen": "2026-12-24",
-      "occurrences": 3
-    },
-    {
-      "kind": "verification",
       "resourceId": "brent-barham-community-library",
       "name": "Barham Community Library — community activities",
       "area": "brent",
@@ -173,21 +135,6 @@
   "recentResolved": [
     {
       "kind": "verification",
-      "resourceId": "surrey-liaise-womens-centre",
-      "name": "Liaise Women’s Centre — Woking",
-      "area": "surrey",
-      "reason": "Surrey’s profile is readable, but the linked programme route was inaccessible and the council grant material is historical. Current sessions, joining arrangements, accessibility and costs remain unverified.",
-      "sourceUrl": "https://communitymarketplace.surreycc.gov.uk/organisation-profile/829",
-      "priority": "normal",
-      "key": "e5e49d3eac70d681dae9dc74f5335784dba654de715d6818f47a5d7b3028d47d",
-      "status": "source_access_restored",
-      "firstSeen": "2026-12-12",
-      "lastSeen": "2026-12-16",
-      "occurrences": 3,
-      "closedOn": "2026-12-23"
-    },
-    {
-      "kind": "verification",
       "resourceId": "harrow-canons-park-parkrun",
       "name": "Canons Park parkrun",
       "area": "harrow",
@@ -203,18 +150,18 @@
     },
     {
       "kind": "verification",
-      "resourceId": "harrow-parkrun",
-      "name": "Harrow parkrun",
-      "area": "harrow",
-      "reason": "No readable current provider or authoritative page confirmed enough event-specific fields for a successful source check.",
-      "sourceUrl": "https://www.parkrun.org.uk/harrow/",
+      "resourceId": "milton-keynes-linford-wood-parkrun",
+      "name": "Linford Wood parkrun",
+      "area": "milton-keynes",
+      "reason": "The official event page was unreadable; current operator guidance on the event and possible cancellations could not be verified.",
+      "sourceUrl": "https://www.parkrun.org.uk/linfordwood/",
       "priority": "normal",
-      "key": "ee1e1fc62a71f6a18c1214d3e91947eaec320462564905bf7344e91cbc0a797c",
+      "key": "cc8353e57b337aa42df53a728edf0be27df76c84bc6666f460080372dab247ae",
       "status": "source_access_restored",
-      "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-20",
-      "occurrences": 2,
-      "closedOn": "2026-12-23"
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-24",
+      "occurrences": 3,
+      "closedOn": "2026-12-31"
     },
     {
       "kind": "change",
@@ -234,25 +181,6 @@
       "lastSeen": "2026-12-25",
       "occurrences": 5,
       "closedOn": "2026-12-25"
-    },
-    {
-      "kind": "change",
-      "resourceId": "richmond-upon-thames-discovered-d274dd1c200f",
-      "name": "Richmond Foodbank — food parcels and vouchers",
-      "area": "richmond-upon-thames",
-      "field": "phone",
-      "currentValue": "",
-      "proposedValue": "020 8940 0274",
-      "reason": "Richmond Foodbank's current contact page explicitly directs callers to this landline and says its former mobile number is no longer in use.",
-      "sourceUrl": "https://richmond.foodbank.org.uk/contact-us/",
-      "evidence": "The provider states that its mobile phone is no longer in use, gives 020 8940 0274 as the current number and says the line is monitored on Monday or Thursday afternoons.",
-      "priority": "urgent",
-      "key": "a003eafbff708110f1c2ce49847745e7f9f586da6bb8ac73fb3d3fac3a951eda",
-      "status": "applied",
-      "firstSeen": "2026-12-22",
-      "lastSeen": "2026-12-22",
-      "occurrences": 1,
-      "closedOn": "2026-12-23"
     },
     {
       "kind": "change",
@@ -919,6 +847,25 @@
     },
     {
       "kind": "change",
+      "resourceId": "harrow-dawn-counselling",
+      "name": "DAWN Charitable Trust — multilingual counselling",
+      "area": "harrow",
+      "field": "who",
+      "currentValue": "Harrow residents seeking individual, relationship or family counselling; ask about age and language options.",
+      "proposedValue": "Harrow residents seeking individual, relationship or family counselling. Harrow Council lists counselling for children aged 13 and over; ask DAWN about the right appointment and language options.",
+      "sourceUrl": "https://www.harrow.gov.uk/bereavement",
+      "reason": "The readable council listing’s age statement is now corroborated by DAWN’s readable public service profile, which describes the general counselling offer. Attribute the age statement and keep advice to ask about the right appointment and language options.",
+      "evidence": "Harrow Council lists DAWN counselling for all Harrow residents including children from age 13. Indexed provider copy refers specifically to counselling for ages 13 to 18.",
+      "priority": "normal",
+      "key": "3c580f8648273f46cdf341642e6a4ffcd1b24bb37bb4dcb4f6b3cb81db42e646",
+      "status": "applied",
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-30",
+      "occurrences": 2,
+      "closedOn": "2026-12-31"
+    },
+    {
+      "kind": "change",
       "resourceId": "hounslow-discovered-6895c1c99c9d",
       "name": "Hounslow FoodBox — emergency food parcels",
       "area": "hounslow",
@@ -1049,11 +996,6 @@
   ],
   "runsInLast7Days": [
     {
-      "day": "2026-12-23",
-      "regular": 48,
-      "retries": 4
-    },
-    {
       "day": "2026-12-24",
       "regular": 48,
       "retries": 1
@@ -1085,6 +1027,11 @@
     },
     {
       "day": "2026-12-30",
+      "regular": 4,
+      "retries": 1
+    },
+    {
+      "day": "2026-12-31",
       "regular": 4,
       "retries": 1
     }
