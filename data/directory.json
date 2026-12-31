@@ -47604,6 +47604,168 @@
           "https://chippingbarnet.foodbank.org.uk/locations/"
         ]
       }
+    },
+    {
+      "id": "islington-discovered-7845ab7834f5",
+      "directoryId": "islington",
+      "name": "Islington Council — help if you might become homeless",
+      "category": "Housing and homelessness",
+      "description": "Housing advice and help to prevent homelessness. The council may be able to help with rent arrears or finding somewhere to live, depending on your circumstances.",
+      "who": "People at risk of homelessness who need help from Islington’s Housing Needs service.",
+      "access": "Register through the Housing Jigsaw link on the council page. If you need urgent help or cannot use the form, use the council’s Housing Needs contact details on the same page.",
+      "check": "Contact the team as early as you can. The council assesses what help it can provide.",
+      "coverage": "Islington Council’s local Housing Needs service.",
+      "url": "https://www.islington.gov.uk/housing/finding-a-home/homelessness/worried-about-becoming-homeless",
+      "sourceUrl": "https://www.islington.gov.uk/housing/finding-a-home/homelessness/worried-about-becoming-homeless",
+      "sourceOwner": "Islington Council",
+      "phone": "",
+      "picture": "home",
+      "tags": [
+        "Islington Council — help if you might become homeless",
+        "Housing and homelessness"
+      ],
+      "audiences": [],
+      "lastChecked": "2026-12-31",
+      "nextReview": "2027-01-28",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-12-31",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "url",
+          "coverage"
+        ],
+        "notes": "Individual eligibility, timing and availability of accommodation depend on council assessment.",
+        "evidenceUrls": [
+          "https://www.islington.gov.uk/housing/finding-a-home/homelessness/worried-about-becoming-homeless"
+        ]
+      }
+    },
+    {
+      "id": "brent-discovered-cca52662f03c",
+      "directoryId": "brent",
+      "name": "CLCH NHS — Brent Falls Prevention Service",
+      "category": "Physical health and care",
+      "description": "Assessment, advice and exercise for people at risk of falling. Support can include a home assessment, a plan to reduce falls and group exercise or education.",
+      "who": "Brent residents over 65 who have fallen or nearly fallen, are worried about falling, lack confidence in their balance or walking, or have osteoporosis or a fragility fracture.",
+      "access": "Open the Brent section of the NHS service page and read the self-referral criteria. It explains how people experiencing falls or their carers can self-refer. The Single Point of Access can help if you cannot complete the form online.",
+      "check": "Check the criteria before completing the form. The NHS page advises contacting your GP first if you need clinical guidance.",
+      "coverage": "The Brent pathway is for Brent residents. Use the Brent section of the service page.",
+      "url": "https://clch.nhs.uk/services/falls-and-bone-prevention-service",
+      "sourceUrl": "https://clch.nhs.uk/services/falls-and-bone-prevention-service",
+      "sourceOwner": "Central London Community Healthcare NHS Trust",
+      "phone": "",
+      "picture": "hospital",
+      "tags": [
+        "CLCH NHS — Brent Falls Prevention Service",
+        "Physical health and care"
+      ],
+      "audiences": [],
+      "lastChecked": "2026-12-31",
+      "nextReview": "2027-01-28",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-12-31",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "url",
+          "coverage"
+        ],
+        "notes": "Individual suitability, waiting times and whether a home visit or group session will be offered were not confirmed.",
+        "evidenceUrls": [
+          "https://clch.nhs.uk/services/falls-and-bone-prevention-service"
+        ]
+      }
+    },
+    {
+      "id": "brent-discovered-ee5d4084ef0f",
+      "directoryId": "brent",
+      "name": "The Sherriff Centre — debt advice at Brent Kilburn Hub",
+      "category": "Money and benefits",
+      "description": "Free, confidential debt advice, including help with bills, rent and council tax arrears, and other debts.",
+      "who": "People dealing with debt who want to use the Brent Kilburn Hub outreach service.",
+      "access": "See the Brent Council directory for the Wednesday morning drop-in and venue details. For other times, use the listed contact details to ask for an appointment.",
+      "check": "Check the next session before travelling. The council page explains what paperwork may help an adviser understand your situation.",
+      "coverage": "This entry covers the outreach service at Brent Kilburn Hub on Rudolph Road in Kilburn.",
+      "url": "https://www.brent.gov.uk/neighbourhoods-and-communities/community-directory/the-sheriff-centre",
+      "sourceUrl": "https://www.brent.gov.uk/neighbourhoods-and-communities/community-directory/the-sheriff-centre",
+      "sourceOwner": "Brent Council",
+      "phone": "",
+      "picture": "people",
+      "tags": [
+        "The Sherriff Centre — debt advice at Brent Kilburn Hub",
+        "Money and benefits"
+      ],
+      "audiences": [],
+      "lastChecked": "2026-12-31",
+      "nextReview": "2027-01-28",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-12-31",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "url",
+          "coverage"
+        ],
+        "notes": "Current appointment availability, any individual eligibility restrictions and access needs were not confirmed.",
+        "evidenceUrls": [
+          "https://www.brent.gov.uk/neighbourhoods-and-communities/community-directory/the-sheriff-centre",
+          "https://thesherriffcentre.co.uk/charity"
+        ]
+      }
+    },
+    {
+      "id": "brent-discovered-2b57e275b5e8",
+      "directoryId": "brent",
+      "name": "Somali Advice and Forum of Information (SAAFI)",
+      "category": "Culture, identity and belonging",
+      "description": "A Brent community organisation offering cultural activities, training and practical help with issues such as health, education, housing and welfare.",
+      "who": "People looking for SAAFI’s community activities or practical support. Ask the team which activities are suitable for you or your family.",
+      "access": "Use the email or phone on the Brent Council listing to ask about current activities or support.",
+      "check": "Ask about dates, any costs and accessibility before attending.",
+      "coverage": "Brent-based organisation with a contact address in Willesden.",
+      "url": "https://www.brent.gov.uk/neighbourhoods-and-communities/community-directory/somali-advice-and-forum-of-information-saafi",
+      "sourceUrl": "https://www.brent.gov.uk/neighbourhoods-and-communities/community-directory/somali-advice-and-forum-of-information-saafi",
+      "sourceOwner": "Brent Council",
+      "phone": "",
+      "picture": "community",
+      "tags": [
+        "Somali Advice and Forum of Information (SAAFI)",
+        "Culture, identity and belonging"
+      ],
+      "audiences": [],
+      "lastChecked": "2026-12-31",
+      "nextReview": "2027-01-28",
+      "verificationStatus": "Automated source check; current availability not confirmed",
+      "sourceCheck": {
+        "date": "2026-12-31",
+        "method": "automated",
+        "checkedFields": [
+          "name",
+          "description",
+          "who",
+          "access",
+          "url",
+          "coverage"
+        ],
+        "notes": "Activity timetables, costs, age limits and any eligibility restrictions were not published in the pages checked.",
+        "evidenceUrls": [
+          "https://www.brent.gov.uk/neighbourhoods-and-communities/community-directory/somali-advice-and-forum-of-information-saafi",
+          "https://www.saafi.org.uk/"
+        ]
+      }
     }
   ],
   "areaDownloads": {
