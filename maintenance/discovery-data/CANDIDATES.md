@@ -1,7 +1,7 @@
 # New resource suggestions
 
 Last saved search: 2026-12-31. 216 of 300 area/category combinations attempted.
-31 resources await publication. Search coverage is limited, not exhaustive.
+27 resources await publication. Search coverage is limited, not exhaustive.
 
 Candidates are public-source research only. They have not been added to the public directory. Eligible additions publish automatically after the normal quality checks; uncertain cases remain flagged. Existing listing reviews have their own progress and limits.
 
@@ -372,58 +372,4 @@ Category: Culture, identity and belonging
 - Evidence: Westminster Council's current page establishes an open community venue with a clear address, hours and drop-in route, plus regular creative, cultural and social activities intended to connect local residents.
 - Limitations: The current page does not state that every activity is free or publish complete booking, age and accessibility details for each session. People should check the latest programme before attending.
 - Source: <https://www.westminster.gov.uk/leisure-libraries-and-community/community-hubs/lilestone-street-community-hub> — The current council page describes the Church Street location, regular public opening hours, drop-in access, community café, free creative sessions, social groups, cultural events, family activity and current contact route.
-
-## Islington Council — help if you might become homeless — islington
-Candidate: discovery-31034b2d476f79e57d18. Source checked: 2026-12-31.
-Category: Housing and homelessness
-- What it offers: Housing advice and help to prevent homelessness. The council may be able to help with rent arrears or finding somewhere to live, depending on your circumstances.
-- Who: People at risk of homelessness who need help from Islington’s Housing Needs service.
-- Access: Register through the Housing Jigsaw link on the council page. If you need urgent help or cannot use the form, use the council’s Housing Needs contact details on the same page.
-- Costs/checks: Contact the team as early as you can. The council assesses what help it can provide.
-- Coverage: Islington Council’s local Housing Needs service.
-- Website: <https://www.islington.gov.uk/housing/finding-a-home/homelessness/worried-about-becoming-homeless>
-- Evidence: This is the local Islington homelessness prevention route, with online registration and a telephone route for help using the form or urgent enquiries.
-- Limitations: Individual eligibility, timing and availability of accommodation depend on council assessment.
-- Source: <https://www.islington.gov.uk/housing/finding-a-home/homelessness/worried-about-becoming-homeless> — The council sets out the registration link, help with using the form and the support it may arrange after assessing eligibility.
-
-## CLCH NHS — Brent Falls Prevention Service — brent
-Candidate: discovery-556226fcc1a06136239d. Source checked: 2026-12-31.
-Category: Physical health and care
-- What it offers: Assessment, advice and exercise for people at risk of falling. Support can include a home assessment, a plan to reduce falls and group exercise or education.
-- Who: Brent residents over 65 who have fallen or nearly fallen, are worried about falling, lack confidence in their balance or walking, or have osteoporosis or a fragility fracture.
-- Access: Open the Brent section of the NHS service page and read the self-referral criteria. It explains how people experiencing falls or their carers can self-refer. The Single Point of Access can help if you cannot complete the form online.
-- Costs/checks: Check the criteria before completing the form. The NHS page advises contacting your GP first if you need clinical guidance.
-- Coverage: The Brent pathway is for Brent residents. Use the Brent section of the service page.
-- Website: <https://clch.nhs.uk/services/falls-and-bone-prevention-service>
-- Evidence: CLCH describes a distinct Brent falls programme. Its Brent section gives the support available and the self-referral route for patients experiencing falls or their carers.
-- Limitations: Individual suitability, waiting times and whether a home visit or group session will be offered were not confirmed.
-- Source: <https://clch.nhs.uk/services/falls-and-bone-prevention-service> — The Brent section confirms the age and residence criteria, falls support and local referral and administrative assistance routes.
-
-## The Sherriff Centre — debt advice at Brent Kilburn Hub — brent
-Candidate: discovery-a96a942ae5516164abe5. Source checked: 2026-12-31.
-Category: Money and benefits
-- What it offers: Free, confidential debt advice, including help with bills, rent and council tax arrears, and other debts.
-- Who: People dealing with debt who want to use the Brent Kilburn Hub outreach service.
-- Access: See the Brent Council directory for the Wednesday morning drop-in and venue details. For other times, use the listed contact details to ask for an appointment.
-- Costs/checks: Check the next session before travelling. The council page explains what paperwork may help an adviser understand your situation.
-- Coverage: This entry covers the outreach service at Brent Kilburn Hub on Rudolph Road in Kilburn.
-- Website: <https://www.brent.gov.uk/neighbourhoods-and-communities/community-directory/the-sheriff-centre>
-- Evidence: The council gives a distinct Brent drop-in route, and the provider confirms the free debt advice offer and types of debt it can assist with.
-- Limitations: Current appointment availability, any individual eligibility restrictions and access needs were not confirmed.
-- Source: <https://www.brent.gov.uk/neighbourhoods-and-communities/community-directory/the-sheriff-centre> — Brent Council confirms free debt advice, the Kilburn Hub outreach location, drop-in access and appointments by arrangement.
-- Source: <https://thesherriffcentre.co.uk/charity> — The charity confirms that debt advice is free and describes the debt issues it covers and how to request an appointment.
-
-## Somali Advice and Forum of Information (SAAFI) — brent
-Candidate: discovery-fb200267a41fa193585f. Source checked: 2026-12-31.
-Category: Culture, identity and belonging
-- What it offers: A Brent community organisation offering cultural activities, training and practical help with issues such as health, education, housing and welfare.
-- Who: People looking for SAAFI’s community activities or practical support. Ask the team which activities are suitable for you or your family.
-- Access: Use the email or phone on the Brent Council listing to ask about current activities or support.
-- Costs/checks: Ask about dates, any costs and accessibility before attending.
-- Coverage: Brent-based organisation with a contact address in Willesden.
-- Website: <https://www.brent.gov.uk/neighbourhoods-and-communities/community-directory/somali-advice-and-forum-of-information-saafi>
-- Evidence: The council and organisation describe cultural activities alongside practical support in Brent. The council provides a public contact route for enquiries.
-- Limitations: Activity timetables, costs, age limits and any eligibility restrictions were not published in the pages checked.
-- Source: <https://www.brent.gov.uk/neighbourhoods-and-communities/community-directory/somali-advice-and-forum-of-information-saafi> — Brent Council describes SAAFI’s cultural and practical support work and gives an organisation contact and its Willesden address.
-- Source: <https://www.saafi.org.uk/> — SAAFI describes its Brent roots and its current offer of cultural activities, training and practical guidance.
 

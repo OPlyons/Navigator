@@ -8557,7 +8557,7 @@
     },
     {
       "id": "discovery-31034b2d476f79e57d18",
-      "status": "proposed",
+      "status": "added",
       "firstSeen": "2026-12-31",
       "sourceCheckedOn": "2026-12-31",
       "resource": {
@@ -8590,11 +8590,14 @@
         "coverage"
       ],
       "evidence": "This is the local Islington homelessness prevention route, with online registration and a telephone route for help using the form or urgent enquiries.",
-      "limitations": "Individual eligibility, timing and availability of accommodation depend on council assessment."
+      "limitations": "Individual eligibility, timing and availability of accommodation depend on council assessment.",
+      "publishedResourceId": "islington-discovered-7845ab7834f5",
+      "publishedCommit": "702c8ec11cf6e2e2a66719c92d5a5a34ddd0f668",
+      "publishedOn": "2026-12-31"
     },
     {
       "id": "discovery-556226fcc1a06136239d",
-      "status": "proposed",
+      "status": "added",
       "firstSeen": "2026-12-31",
       "sourceCheckedOn": "2026-12-31",
       "resource": {
@@ -8627,11 +8630,14 @@
         "coverage"
       ],
       "evidence": "CLCH describes a distinct Brent falls programme. Its Brent section gives the support available and the self-referral route for patients experiencing falls or their carers.",
-      "limitations": "Individual suitability, waiting times and whether a home visit or group session will be offered were not confirmed."
+      "limitations": "Individual suitability, waiting times and whether a home visit or group session will be offered were not confirmed.",
+      "publishedResourceId": "brent-discovered-cca52662f03c",
+      "publishedCommit": "702c8ec11cf6e2e2a66719c92d5a5a34ddd0f668",
+      "publishedOn": "2026-12-31"
     },
     {
       "id": "discovery-a96a942ae5516164abe5",
-      "status": "proposed",
+      "status": "added",
       "firstSeen": "2026-12-31",
       "sourceCheckedOn": "2026-12-31",
       "resource": {
@@ -8670,11 +8676,14 @@
         "coverage"
       ],
       "evidence": "The council gives a distinct Brent drop-in route, and the provider confirms the free debt advice offer and types of debt it can assist with.",
-      "limitations": "Current appointment availability, any individual eligibility restrictions and access needs were not confirmed."
+      "limitations": "Current appointment availability, any individual eligibility restrictions and access needs were not confirmed.",
+      "publishedResourceId": "brent-discovered-ee5d4084ef0f",
+      "publishedCommit": "702c8ec11cf6e2e2a66719c92d5a5a34ddd0f668",
+      "publishedOn": "2026-12-31"
     },
     {
       "id": "discovery-fb200267a41fa193585f",
-      "status": "proposed",
+      "status": "added",
       "firstSeen": "2026-12-31",
       "sourceCheckedOn": "2026-12-31",
       "resource": {
@@ -8713,7 +8722,10 @@
         "coverage"
       ],
       "evidence": "The council and organisation describe cultural activities alongside practical support in Brent. The council provides a public contact route for enquiries.",
-      "limitations": "Activity timetables, costs, age limits and any eligibility restrictions were not published in the pages checked."
+      "limitations": "Activity timetables, costs, age limits and any eligibility restrictions were not published in the pages checked.",
+      "publishedResourceId": "brent-discovered-2b57e275b5e8",
+      "publishedCommit": "702c8ec11cf6e2e2a66719c92d5a5a34ddd0f668",
+      "publishedOn": "2026-12-31"
     }
   ]
 }
