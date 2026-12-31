@@ -865,14 +865,14 @@
         "social",
         "volunteering"
       ],
-      "lastChecked": "2026-12-30",
-      "nextReview": "2027-01-27",
+      "lastChecked": "2026-12-31",
+      "nextReview": "2027-01-28",
       "sourceUrl": "https://www.brent.gov.uk/parks-leisure-and-healthy-living/sports-clubs-and-activities/sport-activity-finder/brent-cycling-campaign-formerly-brent-cyclists",
       "sourceOwner": "Brent Council",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -881,11 +881,10 @@
           "access",
           "url"
         ],
-        "notes": "Brent Council and London Cycling Campaign confirm local rides and social events, the public email route and the 7pm online meeting on the first Tuesday of each month. The local group website was also readable. The council still displays the email, so no replacement route is needed. No specific ride availability, costs or access needs were verified.",
+        "notes": "Brent Council and London Cycling Campaign confirm local rides, social events and the 7pm online meeting on the first Tuesday of each month. The council displays the group email and the network confirms that emailing gets the joining link. The separate group site was unreadable today. No dates, charges or access arrangements for individual rides were verified.",
         "evidenceUrls": [
           "https://www.brent.gov.uk/parks-leisure-and-healthy-living/sports-clubs-and-activities/sport-activity-finder/brent-cycling-campaign-formerly-brent-cyclists",
-          "https://lcc.org.uk/groups/lcc-local-groups/",
-          "https://www.brentcyclists.org.uk/"
+          "https://lcc.org.uk/groups/lcc-local-groups/"
         ]
       }
     },
@@ -7453,8 +7452,8 @@
         "disability",
         "carers"
       ],
-      "lastChecked": "2026-12-30",
-      "nextReview": "2027-01-27",
+      "lastChecked": "2026-12-31",
+      "nextReview": "2027-01-28",
       "sourceUrl": "https://www.rbkc.gov.uk/streets-and-transport/getting-around/cycling-e-scooters-and-walking/all-ability-cycling-club",
       "sourceOwner": "Royal Borough of Kensington and Chelsea",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -7463,7 +7462,7 @@
         "carers"
       ],
       "sourceCheck": {
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -7473,7 +7472,7 @@
           "phone",
           "url"
         ],
-        "notes": "Bikeworks still confirms Little Wormwood Scrubs will not reopen in January 2027 and remains closed until further notice because funding is not in place. The operator will post any reopening updates on the linked page. The council still displays older timetables; do not use them while the club is closed. Both sources list the same main contact number. Future eligibility was not confirmed.",
+        "notes": "Bikeworks confirms that Little Wormwood Scrubs remains closed until further notice due to funding and will not reopen in January 2027. The provider page is the route for future updates. The council page still displays older session times. Both sources list the same main phone and the council confirms adapted cycles. Future eligibility, fees and sessions could not be verified.",
         "evidenceUrls": [
           "https://www.bikeworks.org.uk/all-ability/little-wormwood-scrubs/",
           "https://www.rbkc.gov.uk/streets-and-transport/getting-around/cycling-e-scooters-and-walking/all-ability-cycling-club"
@@ -17236,23 +17235,23 @@
         "Linford Wood",
         "volunteering"
       ],
-      "lastChecked": "2026-11-23",
-      "nextReview": "2026-12-21",
+      "lastChecked": "2026-12-31",
+      "nextReview": "2027-01-28",
       "sourceUrl": "https://www.parkrun.org.uk/linfordwood/",
       "sourceOwner": "parkrun",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-11-23",
+        "date": "2026-12-31",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
-          "url"
+          "check"
         ],
-        "notes": "The source confirms the named service and the fields listed in this check. Contact the provider about current availability.",
+        "notes": "The Parks Trust lists Linford Wood parkrun by name and says its Milton Keynes parkruns are free weekly 5 km events. It describes the Linford Wood route and links to the event organiser. The event page itself was unreadable, so registration details, event-specific eligibility, route conditions and cancellations were not confirmed. No access or eligibility wording was changed.",
         "evidenceUrls": [
-          "https://www.parkrun.org.uk/linfordwood/"
+          "https://www.theparkstrust.com/activities/running-clubs-events/"
         ]
       }
     },
@@ -24868,14 +24867,14 @@
         "therapy",
         "self-referral"
       ],
-      "lastChecked": "2026-12-30",
-      "nextReview": "2027-01-27",
+      "lastChecked": "2026-12-31",
+      "nextReview": "2027-01-28",
       "sourceUrl": "https://www.westlondon.nhs.uk/Ealing-talking-therapies",
       "sourceOwner": "West London NHS Trust",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -24884,7 +24883,7 @@
           "phone",
           "url"
         ],
-        "notes": "West London NHS Trust confirms free NHS talking therapies, initial assessment and the service phone. The linked online form includes Ealing residents or people with an Ealing GP, but the adult access section asks for Ealing GP registration. The form requires GP details. The 16–17 GP or CAMHS route is explicit; the adult route without a local GP remains unclear.",
+        "notes": "West London NHS Trust confirms the free talking therapies offer, an initial assessment, and the service phone. The NHS page and its public form still differ on adult self-referral without an Ealing GP: the form accepts Ealing residence or local GP registration and requires GP details, while the NHS access section asks for an Ealing GP. The route for ages 16–17 is through a GP or CAMHS. Adult eligibility and access are not marked confirmed.",
         "evidenceUrls": [
           "https://www.westlondon.nhs.uk/Ealing-talking-therapies",
           "https://gateway.mayden.co.uk/referral-v2/4bfa5498-d156-4b6c-9cd4-1490d248ff94"
@@ -33438,8 +33437,8 @@
         "family",
         "Harrow"
       ],
-      "lastChecked": "2026-12-30",
-      "nextReview": "2027-01-27",
+      "lastChecked": "2026-12-31",
+      "nextReview": "2027-01-28",
       "sourceUrl": "https://www.dawncharitabletrust.org.uk/counselling-services/",
       "sourceOwner": "DAWN Charitable Trust",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -33453,7 +33452,7 @@
         "talking-therapies"
       ],
       "sourceCheck": {
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -33462,7 +33461,7 @@
           "check",
           "coverage"
         ],
-        "notes": "Harrow Council and DAWN’s public service profile both describe counselling for Harrow residents, including children aged 13 and over. The provider profile describes multilingual counselling, women-only and gender-neutral appointment options, and a sliding fee scale. DAWN’s own website remained unreadable; no phone change or current appointment availability was verified.",
+        "notes": "Harrow Council and DAWN’s public service profile support the published Harrow coverage and counselling for children from age 13, several languages, and sliding fees. The profile describes both women-only and gender-neutral appointment options. DAWN’s own counselling page could not be read; no phone discrepancy, appointment availability or restriction beyond published evidence was resolved.",
         "evidenceUrls": [
           "https://www.harrow.gov.uk/bereavement",
           "https://services.thejoyapp.com/en/listings/17945"
