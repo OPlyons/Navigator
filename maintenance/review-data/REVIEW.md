@@ -1,8 +1,8 @@
 # Directory review queue
 
-Updated: 2026-12-31. 1101 of 1101 listings attempted in the last 28 days.
-1100 listings had provider or official source content read in that period.
-Last recorded run: 2026-12-31.
+Updated: 2027-01-01. 1105 of 1105 listings attempted in the last 28 days.
+1104 listings had provider or official source content read in that period.
+Last recorded run: 2027-01-01.
 1 listings are overdue for a source check. Routine capacity: 1344 per 28 days.
 
 Automated source checks do not confirm availability. Evidence-backed factual updates and actual source-check dates are published through the normal quality checks; ambiguous findings stay here.

@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "day": "2027-01-01",
+  "catalogueCount": 1105,
+  "results": [
+    {
+      "id": "brent-cycling-campaign",
+      "status": "no_change_found",
+      "summary": "Brent Council and London Cycling Campaign confirm the named local group, rides and social events, the public group email and the usual first Tuesday online meeting at 7pm. The local group’s separate website did not load. Specific ride dates, costs, places and access arrangements were not verified.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.brent.gov.uk/parks-leisure-and-healthy-living/sports-clubs-and-activities/sport-activity-finder/brent-cycling-campaign-formerly-brent-cyclists",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "Names the Brent group, describes regular rides and social events, and publishes the group email and monthly online meeting time."
+        },
+        {
+          "url": "https://lcc.org.uk/groups/lcc-local-groups/",
+          "ownerType": "official_network",
+          "retrieval": "page",
+          "note": "The Brent group entry corroborates the meeting time and says to email for the joining link."
+        },
+        {
+          "url": "https://www.brentcyclists.org.uk/",
+          "ownerType": "provider",
+          "retrieval": "failed",
+          "note": "The separate group site did not provide readable content."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "863d765eb84abbebda03e1bf6646a89530996829330321fabfa04546eab95174"
+    },
+    {
+      "id": "ealing-talking-therapies",
+      "status": "no_change_found",
+      "summary": "West London NHS Trust confirms free NHS talking therapies, an initial assessment and the listed service phone. The form states Ealing residence or GP registration and asks for GP details, while the trust’s adult self-referral guidance asks for registration with an Ealing GP. The GP or CAMHS route for ages 16–17 is explicit. Adult eligibility and access without a local GP remain unconfirmed.",
+      "checkedFields": [
+        "name",
+        "description",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.westlondon.nhs.uk/Ealing-talking-therapies",
+          "ownerType": "nhs",
+          "retrieval": "page",
+          "note": "Names the service and confirms its free offer, assessment, service phone and the route for ages 16–17. The introduction and access section differ on the local GP condition."
+        },
+        {
+          "url": "https://gateway.mayden.co.uk/referral-v2/4bfa5498-d156-4b6c-9cd4-1490d248ff94",
+          "ownerType": "nhs",
+          "retrieval": "page",
+          "note": "The trust-linked public form states Ealing residence or GP registration and requires GP surgery details. Only the public instructions were read."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "c85587d27ec5512eec7070ba3ec601a3aec87f16424e9d7435eec6254ae53b46"
+    },
+    {
+      "id": "harrow-dawn-counselling",
+      "status": "no_change_found",
+      "summary": "Harrow Council and DAWN’s public service profile both list counselling for Harrow residents including children from age 13, in several languages, with fees on a sliding scale. The profile confirms both women-only and gender-neutral appointment options. DAWN’s own counselling page was not readable. The phone discrepancy and current appointment availability were not resolved.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "check",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://www.dawncharitabletrust.org.uk/counselling-services/",
+          "ownerType": "provider",
+          "retrieval": "failed",
+          "note": "The direct counselling page did not provide readable content."
+        },
+        {
+          "url": "https://www.harrow.gov.uk/bereavement",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "Names DAWN and confirms Harrow coverage, age 13+, several languages and a sliding fee scale."
+        },
+        {
+          "url": "https://services.thejoyapp.com/en/listings/17945",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "DAWN’s named public service profile corroborates Harrow coverage, age 13+, languages and sliding fees, and describes appointment arrangements."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "81cd2cdb74c9dc7983f29afa77d00df8f26f79b57d10f9fb58fc0035cc28ccf5"
+    },
+    {
+      "id": "kensington-chelsea-all-ability-cycling",
+      "status": "no_change_found",
+      "summary": "Bikeworks confirms that Little Wormwood Scrubs will not reopen in January 2027 and remains closed until further notice because funding is not in place. The provider page is the place to check for reopening news. The council still displays older session information; it confirms the adapted cycles and both pages display the same main phone. Future eligibility and charges were not verified.",
+      "checkedFields": [
+        "name",
+        "description",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://www.bikeworks.org.uk/all-ability/little-wormwood-scrubs/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The named club update confirms closure until further notice, with any reopening news to be published on the provider page."
+        },
+        {
+          "url": "https://www.rbkc.gov.uk/streets-and-transport/getting-around/cycling-e-scooters-and-walking/all-ability-cycling-club",
+          "ownerType": "council",
+          "retrieval": "page",
+          "note": "Confirms the adapted cycles and main phone. Its older timetable does not override the provider’s closure notice."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "33e00e1f03c42a46c378fc92a60e392b53f0bc5e99228604d9530592f9d59cd3"
+    }
+  ]
+}

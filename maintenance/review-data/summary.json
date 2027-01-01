@@ -1,10 +1,10 @@
 {
-  "asOf": "2026-12-31",
-  "total": 1101,
-  "attempted": 1101,
-  "attemptedInLast28Days": 1101,
-  "sourceReadInLast28Days": 1100,
-  "lastRecordedRun": "2026-12-31",
+  "asOf": "2027-01-01",
+  "total": 1105,
+  "attempted": 1105,
+  "attemptedInLast28Days": 1105,
+  "sourceReadInLast28Days": 1104,
+  "lastRecordedRun": "2027-01-01",
   "monthlySourceChecksOverdue": [
     {
       "id": "harrow-discovered-5b9ab492f902",
@@ -202,100 +202,6 @@
       "closedOn": "2026-12-25"
     },
     {
-      "kind": "change",
-      "resourceId": "wider-universal-credit-claim",
-      "name": "Universal Credit — how to apply",
-      "area": "wider-support",
-      "field": "phone",
-      "currentValue": "",
-      "proposedValue": "0800 328 5644",
-      "reason": "Make the official phone application route usable when someone cannot apply online.",
-      "sourceUrl": "https://www.gov.uk/universal-credit/how-to-claim",
-      "evidence": "The DWP claim page gives this number under Universal Credit helpline and says people who cannot apply online can claim using the helpline.",
-      "key": "9399771dfcb79bad3fe06c2b587e55c97ab5d29b22f8f5b5ae891f6871b13324",
-      "status": "applied",
-      "firstSeen": "2026-12-23",
-      "lastSeen": "2026-12-23",
-      "occurrences": 1,
-      "closedOn": "2026-12-24"
-    },
-    {
-      "kind": "change",
-      "resourceId": "barnet-recovery-college",
-      "name": "Barnet Recovery College",
-      "area": "barnet",
-      "field": "access",
-      "currentValue": "You can email wellbeingactivities@mindeb.org.uk yourself or use the Hub’s self-referral form on the Recovery College page. Mind will ask about your goals before you enrol.",
-      "proposedValue": "Email wellbeinglearning@mindeb.org.uk or use the enquiry form on Mind in Enfield and Barnet’s Recovery College page. You can also use the Hub’s self-referral form on this page. Mind will ask about your goals before you enrol.",
-      "reason": "Give the route Mind publishes for course enquiries while keeping the Hub’s self-referral option.",
-      "sourceUrl": "https://www.mindeb.org.uk/services-for-individuals/wellbeing/recovery-college-courses/",
-      "evidence": "Mind’s current Recovery College course page directs attendance enquiries to the Wellbeing Learning mailbox or its enquiry form. The Hub separately confirms self-referral and a goals assessment.",
-      "priority": "normal",
-      "key": "82715d97fa58a1abc284ac75b48eaa2dc3ecc3d6b524d2060909a57f3e8dbb49",
-      "status": "applied",
-      "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-24",
-      "occurrences": 1,
-      "closedOn": "2026-12-24"
-    },
-    {
-      "kind": "change",
-      "resourceId": "brent-adult-care",
-      "name": "Brent Adult Social Care",
-      "area": "brent",
-      "field": "access",
-      "currentValue": "Contact Brent Adult Social Care to ask for a care needs assessment. You can also complete the online self-assessment and send it to the team to discuss what might help.",
-      "proposedValue": "Contact Brent Adult Social Care to ask for a care needs assessment. You can also send the online self-assessment to the team. If the form is unavailable, call Adult Social Care.",
-      "reason": "Give people the council’s existing telephone option if they cannot use the online form.",
-      "sourceUrl": "https://www.brent.gov.uk/adult-social-care/how-to-get-adult-care-and-support",
-      "evidence": "The council lists its care needs assessment, online self-assessment and telephone contact as public routes.",
-      "priority": "normal",
-      "key": "70e91aff943b5ecd8a0d8313074d8f290cb50518a1d13b0bcb11d50d81a44b86",
-      "status": "applied",
-      "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-24",
-      "occurrences": 1,
-      "closedOn": "2026-12-24"
-    },
-    {
-      "kind": "change",
-      "resourceId": "brent-allkind-befriending",
-      "name": "Allkind — Community Befriending",
-      "area": "brent",
-      "field": "who",
-      "currentValue": "Brent adults aged 18+ with moderate to high mental health needs and social isolation.",
-      "proposedValue": "Adults aged 18 or over who live in Brent, Wandsworth or Westminster, have moderate to high mental health needs, and feel socially isolated or disconnected.",
-      "reason": "Reflect all three areas named in the provider’s eligibility section.",
-      "sourceUrl": "https://allkind.org.uk/adult-services/community-befriending/",
-      "evidence": "Under Who it’s for, Allkind names adults aged 18 or over living in Brent, Wandsworth or Westminster with moderate to high mental health needs who feel socially isolated or disconnected.",
-      "priority": "normal",
-      "key": "ba0192a9f0577eec2c2b33bbf24e733e735bdf81f078eb407fd8b01c89ab29ae",
-      "status": "applied",
-      "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-24",
-      "occurrences": 1,
-      "closedOn": "2026-12-24"
-    },
-    {
-      "kind": "change",
-      "resourceId": "brent-ashford-place",
-      "name": "Ashford Place — community support",
-      "area": "brent",
-      "field": "access",
-      "currentValue": "Call Ashford Place or use Ask us for help on its website. For housing or benefits advice, choose option 3. For befriending, ask for extension 219.",
-      "proposedValue": "Call Ashford Place or use Ask us for help on its website. For housing or benefits advice, choose option 3. For befriending, ask for extension 227.",
-      "reason": "Correct the befriending extension using the provider’s public advice page.",
-      "sourceUrl": "https://www.ashfordplace.org.uk/get-help-or-join/general-help-advice",
-      "evidence": "The provider’s Telephone Advice and Contacts section lists befriending at extension 227 and housing at option 3.",
-      "priority": "urgent",
-      "key": "d7a69a9d27d1f0ae7110ae571cd6895bb09536d31a53e3eb7d11a25e6df638b8",
-      "status": "applied",
-      "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-24",
-      "occurrences": 1,
-      "closedOn": "2026-12-24"
-    },
-    {
       "kind": "verification",
       "resourceId": "brent-global-cooperation-meditation",
       "name": "Global Co-operation House — meditation in Willesden Green",
@@ -309,24 +215,6 @@
       "lastSeen": "2026-12-24",
       "occurrences": 1,
       "closedOn": "2026-12-25"
-    },
-    {
-      "kind": "change",
-      "resourceId": "brent-hayaan",
-      "name": "Hayaan — Somali mental wellbeing support",
-      "area": "brent",
-      "field": "access",
-      "currentValue": "Mind in Harrow lists outreach at Chalkhill Community Centre in Wembley Park on Mondays from noon to 2pm. Contact the team before travelling.",
-      "proposedValue": "Mind in Harrow lists outreach at Chalkhill Community Centre in Wembley Park on Mondays from 11.30am to 2.30pm. Contact the team before travelling.",
-      "reason": "The provider's current Harrow and Brent service page gives a different time window for the same Monday outreach session.",
-      "sourceUrl": "https://www.mindinharrow.org.uk/supporting-mental-health-across-harrow-and-brent/",
-      "evidence": "Mind in Harrow's Harrow and Brent page gives Monday outreach at Chalkhill Community Centre, Wembley, from 11.30am to 2.30pm. It does not confirm a specific next session.",
-      "key": "4aefe83d0546585d82099e49c935f01002704e895992777def3db912aebda938",
-      "status": "applied",
-      "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-24",
-      "occurrences": 1,
-      "closedOn": "2026-12-24"
     },
     {
       "kind": "change",
@@ -996,11 +884,6 @@
   ],
   "runsInLast7Days": [
     {
-      "day": "2026-12-24",
-      "regular": 48,
-      "retries": 1
-    },
-    {
       "day": "2026-12-25",
       "regular": 39,
       "retries": 2
@@ -1034,6 +917,11 @@
       "day": "2026-12-31",
       "regular": 4,
       "retries": 1
+    },
+    {
+      "day": "2027-01-01",
+      "regular": 4,
+      "retries": 0
     }
   ]
 }
