@@ -1,0 +1,225 @@
+{
+  "schemaVersion": 1,
+  "day": "2027-01-01",
+  "results": [
+    {
+      "key": "[\"hammersmith-fulham\",\"Alcohol and drug support\"]",
+      "outcome": "completed",
+      "queries": [
+        "Hammersmith Fulham alcohol drug recovery peer family local Turning Point Build on Belief community support find service referral",
+        "Hammersmith Fulham alcohol drug peer support drop in recovery Hammersmith Fulham residents council provider",
+        "Hammersmith Fulham Resilience young people substance misuse referral provider 2026 2027 Turning Point"
+      ],
+      "summary": "Most results pointed to the existing Turning Point adult service. Turning Point and the NHS identify Resilience as a distinct young people’s service, with a separate White City drop-in.",
+      "candidates": [
+        {
+          "resource": {
+            "name": "Turning Point Resilience — young people’s drug and alcohol support",
+            "directoryId": "hammersmith-fulham",
+            "category": "Alcohol and drug support",
+            "description": "Free support for young people who want help with drugs or alcohol. The team offers one-to-one sessions, groups and a drop-in, and can also help with relationships, sexual health and emotional wellbeing.",
+            "who": "Young people under 25 in Hammersmith and Fulham.",
+            "access": "Use the Turning Point service page to contact the team or check the White City Community Centre drop-in. The provider says you can attend the drop-in without an appointment.",
+            "check": "Check the current drop-in times and ask the team about any access needs before travelling.",
+            "url": "https://www.turning-point.co.uk/services/resilience-young-peoples-service",
+            "sourceUrl": "https://www.turning-point.co.uk/services/resilience-young-peoples-service",
+            "sourceOwner": "Turning Point",
+            "coverage": "Hammersmith and Fulham, with a drop-in at White City Community Centre."
+          },
+          "sources": [
+            {
+              "url": "https://www.turning-point.co.uk/services/resilience-young-peoples-service",
+              "ownerType": "provider",
+              "retrieval": "page",
+              "note": "The provider confirms under-25 eligibility, free support, one-to-one sessions and a drop-in without an appointment."
+            },
+            {
+              "url": "https://www.nhs.uk/services/service-directory/resilience-hammersmith-and-fulham-young-peoples-service/N10954249",
+              "ownerType": "nhs",
+              "retrieval": "page",
+              "note": "The NHS directory confirms the local Resilience service and includes drug and alcohol support in its remit."
+            }
+          ],
+          "checkedFields": [
+            "name",
+            "description",
+            "who",
+            "access",
+            "url",
+            "coverage"
+          ],
+          "evidence": "The provider and NHS directory identify a distinct borough youth service for alcohol and drug support. The provider explains how to use the drop-in.",
+          "limitations": "Individual appointment availability and venue accessibility were not confirmed."
+        }
+      ]
+    },
+    {
+      "key": "[\"hammersmith-fulham\",\"Carers and family\"]",
+      "outcome": "completed",
+      "queries": [
+        "Hammersmith Fulham young carers family carers dementia peer support unpaid residents join Hammersmith Fulham council",
+        "Hammersmith Fulham family parent carers support disability community young adult carers charity local contact"
+      ],
+      "summary": "Carers Network is already listed. Parentsactive has a distinct free parent-carer network serving families with children and young people with disabilities or additional needs in the borough.",
+      "candidates": [
+        {
+          "resource": {
+            "name": "Parentsactive — Hammersmith and Fulham parent-carer network",
+            "directoryId": "hammersmith-fulham",
+            "category": "Carers and family",
+            "description": "A parent-led network where families can share experiences, meet other carers and take part in coffee mornings, discussion groups and training.",
+            "who": "Parents and carers of children or young people with additional needs or a disability, who live in Hammersmith and Fulham or whose child attends a school or provision in the borough.",
+            "access": "Use the free membership sign-up or Contact Us link on the Parentsactive homepage to ask about joining and upcoming sessions.",
+            "check": "Ask the team which sessions are available to your family. Some sessions are specific to Hammersmith and Fulham families.",
+            "url": "https://parentsactive.org.uk/",
+            "sourceUrl": "https://parentsactive.org.uk/",
+            "sourceOwner": "Parentsactive CIC",
+            "coverage": "Hammersmith and Fulham residence or a child attending a school or provision in the borough."
+          },
+          "sources": [
+            {
+              "url": "https://parentsactive.org.uk/",
+              "ownerType": "provider",
+              "retrieval": "page",
+              "note": "The homepage confirms the local parent-led network and gives membership and enquiry links."
+            },
+            {
+              "url": "https://parentsactive.org.uk/join/members/",
+              "ownerType": "provider",
+              "retrieval": "page",
+              "note": "Confirms membership is free and explains the residence or education criteria and examples of activities."
+            }
+          ],
+          "checkedFields": [
+            "name",
+            "description",
+            "who",
+            "access",
+            "url",
+            "coverage"
+          ],
+          "evidence": "The provider describes peer support and learning activities, a free membership route and the connection to Hammersmith and Fulham required to join.",
+          "limitations": "The membership information page contains placeholder form text. The homepage provides sign-up and contact links. Dates and accessibility arrangements vary by session."
+        }
+      ]
+    },
+    {
+      "key": "[\"hammersmith-fulham\",\"Legal advice and rights\"]",
+      "outcome": "completed",
+      "queries": [
+        "Hammersmith Fulham free law centre legal advice residents Hammersmith Fulham legal housing employment immigration clinic",
+        "Hammersmith Fulham free legal advice local law centre Citizens Advice community eligibility Hammersmith Fulham",
+        "Hammersmith Fulham local free legal advice employment disability rights advice centre Hammersmith Fulham residents legal appointment"
+      ],
+      "summary": "The search returned the existing Law Centre housing advice and Citizens Advice entries. The Law Centre describes a separate immigration offer, but the page checked did not confirm a borough-specific catchment for this offer. No legal proposal was selected.",
+      "candidates": []
+    },
+    {
+      "key": "[\"harrow\",\"Disability and neurodiversity\"]",
+      "outcome": "completed",
+      "queries": [
+        "Harrow disability neurodivergence adult sensory peer social activities Harrow council autism inclusive disability charity joining",
+        "Harrow disability adult autistic social support local Harrow learning disability sight impairment local provider"
+      ],
+      "summary": "The council’s specialist Adult Sensory Rehabilitation team has a public self-referral route. It is distinct from the existing Harrow Association of Disabled People and its Deaf services.",
+      "candidates": [
+        {
+          "resource": {
+            "name": "Harrow Council — Adult Sensory Rehabilitation",
+            "directoryId": "harrow",
+            "category": "Disability and neurodiversity",
+            "description": "Specialist support for adults with sight loss, hearing loss or both. Depending on the assessment, help may include advice, equipment, adaptations or training to get around independently.",
+            "who": "Adults living in Harrow with sight loss, hearing loss or both. The council sets different criteria for different types of support.",
+            "access": "Contact Access Harrow using the phone or email on the council’s sensory services page to refer yourself.",
+            "check": "Ask the team which support applies to you. The council lists additional criteria for full support with combined sight and hearing loss.",
+            "url": "https://www.harrow.gov.uk/adult-social-care/support-deaf-visually-impaired",
+            "sourceUrl": "https://www.harrow.gov.uk/adult-social-care/support-deaf-visually-impaired",
+            "sourceOwner": "London Borough of Harrow",
+            "coverage": "Harrow residents accessing the council’s adult sensory service."
+          },
+          "sources": [
+            {
+              "url": "https://www.harrow.gov.uk/adult-social-care/support-deaf-visually-impaired",
+              "ownerType": "council",
+              "retrieval": "page",
+              "note": "The council confirms the support available, the local resident criteria and the self-referral route via Access Harrow."
+            }
+          ],
+          "checkedFields": [
+            "name",
+            "description",
+            "who",
+            "access",
+            "url",
+            "coverage"
+          ],
+          "evidence": "The council describes a specialist rehabilitation team with direct access for Harrow residents and sets out different sight, hearing and combined sensory pathways.",
+          "limitations": "Waiting times, individual assessment outcomes and equipment charges were not established."
+        }
+      ]
+    },
+    {
+      "key": "[\"harrow\",\"Nature and outdoors\"]",
+      "outcome": "completed",
+      "queries": [
+        "Harrow community garden conservation volunteering practical outdoor park residents free join Harrow charity council",
+        "Harrow nature outdoors volunteer community growing gardening wellbeing Harrow Pinner Stanmore Hatch End Harrow",
+        "Harrow community growing free gardening Headstone West Harrow Pinner Harrow Recreation Ground community garden charity council volunteer weekly"
+      ],
+      "summary": "The council says Start2Grow referrals are paused. Chandos Park Community Group publishes a direct joining route for practical volunteering at one local park. That site-specific group adds joining details beyond the general Harrow Parks Forum listing.",
+      "candidates": [
+        {
+          "resource": {
+            "name": "Chandos Park Community Group — outdoor volunteering",
+            "directoryId": "harrow",
+            "category": "Nature and outdoors",
+            "description": "Help look after Chandos Recreation Ground in Edgware. The group runs work parties including gardening and park maintenance. Volunteers can also help with litter picking or community events.",
+            "who": "People who want to volunteer at Chandos Recreation Ground.",
+            "access": "Use the contact details on the group’s Get Involved page to ask how to join a work party or help in another way.",
+            "check": "Ask about the next session, the tasks on offer and whether they can be adapted to your needs.",
+            "url": "https://www.chandosrecreationground.co.uk/get-involved",
+            "sourceUrl": "https://www.chandosrecreationground.co.uk/get-involved",
+            "sourceOwner": "Chandos Park Community Group",
+            "coverage": "Activities take place at Chandos Recreation Ground in Edgware, in the London Borough of Harrow."
+          },
+          "sources": [
+            {
+              "url": "https://www.chandosrecreationground.co.uk/get-involved",
+              "ownerType": "provider",
+              "retrieval": "page",
+              "note": "The group describes its park maintenance work, regular working parties and how prospective volunteers can contact it."
+            }
+          ],
+          "checkedFields": [
+            "name",
+            "description",
+            "who",
+            "access",
+            "url",
+            "coverage"
+          ],
+          "evidence": "The park group lists practical ways to volunteer at Chandos Recreation Ground and invites people to get in touch through its own site.",
+          "limitations": "Exact work-party dates, minimum age and specific access arrangements were not published on the page checked."
+        }
+      ]
+    },
+    {
+      "key": "[\"harrow\",\"Mental health and wellbeing\"]",
+      "outcome": "completed",
+      "queries": [
+        "Harrow mental wellbeing peer support free community group residents Harrow adults Mind Harrow self referral local",
+        "Harrow community wellbeing mental health support peer group Harrow council voluntary sector adults self referral",
+        "Harrow community mental wellbeing group local self referral free anxiety peer support Harrow Together Mind in Harrow wellbeing courses"
+      ],
+      "summary": "The search found existing Harrow RISE and Mind in Harrow programmes already represented in the catalogue. SWiSH is a distinct wellbeing information and signposting service. No mental health proposal was selected within this batch’s four-candidate limit.",
+      "candidates": []
+    }
+  ],
+  "newCandidateIds": [
+    "discovery-061bbdc41b26dca1ca9c",
+    "discovery-c7b1d8b79aa0e2a29d8b",
+    "discovery-dd78ad5f879ccd17d43c",
+    "discovery-22aa4945d703ad3c2ebb"
+  ],
+  "skippedCandidates": []
+}
