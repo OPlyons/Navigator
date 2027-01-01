@@ -8781,7 +8781,7 @@
     },
     {
       "id": "discovery-061bbdc41b26dca1ca9c",
-      "status": "proposed",
+      "status": "added",
       "firstSeen": "2027-01-01",
       "sourceCheckedOn": "2027-01-01",
       "resource": {
@@ -8820,11 +8820,14 @@
         "coverage"
       ],
       "evidence": "The provider and NHS directory identify a distinct borough youth service for alcohol and drug support. The provider explains how to use the drop-in.",
-      "limitations": "Individual appointment availability and venue accessibility were not confirmed."
+      "limitations": "Individual appointment availability and venue accessibility were not confirmed.",
+      "publishedResourceId": "hammersmith-fulham-discovered-a7cc1ed9e32d",
+      "publishedCommit": "e6e391f12109445cfff90b7938caaa17a9c6df99",
+      "publishedOn": "2027-01-01"
     },
     {
       "id": "discovery-c7b1d8b79aa0e2a29d8b",
-      "status": "proposed",
+      "status": "added",
       "firstSeen": "2027-01-01",
       "sourceCheckedOn": "2027-01-01",
       "resource": {
@@ -8863,11 +8866,14 @@
         "coverage"
       ],
       "evidence": "The provider describes peer support and learning activities, a free membership route and the connection to Hammersmith and Fulham required to join.",
-      "limitations": "The membership information page contains placeholder form text. The homepage provides sign-up and contact links. Dates and accessibility arrangements vary by session."
+      "limitations": "The membership information page contains placeholder form text. The homepage provides sign-up and contact links. Dates and accessibility arrangements vary by session.",
+      "publishedResourceId": "hammersmith-fulham-discovered-2b86a736f843",
+      "publishedCommit": "e6e391f12109445cfff90b7938caaa17a9c6df99",
+      "publishedOn": "2027-01-01"
     },
     {
       "id": "discovery-dd78ad5f879ccd17d43c",
-      "status": "proposed",
+      "status": "added",
       "firstSeen": "2027-01-01",
       "sourceCheckedOn": "2027-01-01",
       "resource": {
@@ -8900,11 +8906,14 @@
         "coverage"
       ],
       "evidence": "The council describes a specialist rehabilitation team with direct access for Harrow residents and sets out different sight, hearing and combined sensory pathways.",
-      "limitations": "Waiting times, individual assessment outcomes and equipment charges were not established."
+      "limitations": "Waiting times, individual assessment outcomes and equipment charges were not established.",
+      "publishedResourceId": "harrow-discovered-c40a98917f43",
+      "publishedCommit": "e6e391f12109445cfff90b7938caaa17a9c6df99",
+      "publishedOn": "2027-01-01"
     },
     {
       "id": "discovery-22aa4945d703ad3c2ebb",
-      "status": "proposed",
+      "status": "added",
       "firstSeen": "2027-01-01",
       "sourceCheckedOn": "2027-01-01",
       "resource": {
@@ -8937,7 +8946,10 @@
         "coverage"
       ],
       "evidence": "The park group lists practical ways to volunteer at Chandos Recreation Ground and invites people to get in touch through its own site.",
-      "limitations": "Exact work-party dates, minimum age and specific access arrangements were not published on the page checked."
+      "limitations": "Exact work-party dates, minimum age and specific access arrangements were not published on the page checked.",
+      "publishedResourceId": "harrow-discovered-095b393d1d9e",
+      "publishedCommit": "e6e391f12109445cfff90b7938caaa17a9c6df99",
+      "publishedOn": "2027-01-01"
     }
   ]
 }

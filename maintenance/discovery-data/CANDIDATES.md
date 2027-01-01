@@ -1,7 +1,7 @@
 # New resource suggestions
 
 Last saved search: 2027-01-01. 222 of 300 area/category combinations attempted.
-31 resources await publication. Search coverage is limited, not exhaustive.
+27 resources await publication. Search coverage is limited, not exhaustive.
 
 Candidates are public-source research only. They have not been added to the public directory. Eligible additions publish automatically after the normal quality checks; uncertain cases remain flagged. Existing listing reviews have their own progress and limits.
 
@@ -372,58 +372,4 @@ Category: Culture, identity and belonging
 - Evidence: Westminster Council's current page establishes an open community venue with a clear address, hours and drop-in route, plus regular creative, cultural and social activities intended to connect local residents.
 - Limitations: The current page does not state that every activity is free or publish complete booking, age and accessibility details for each session. People should check the latest programme before attending.
 - Source: <https://www.westminster.gov.uk/leisure-libraries-and-community/community-hubs/lilestone-street-community-hub> — The current council page describes the Church Street location, regular public opening hours, drop-in access, community café, free creative sessions, social groups, cultural events, family activity and current contact route.
-
-## Turning Point Resilience — young people’s drug and alcohol support — hammersmith-fulham
-Candidate: discovery-061bbdc41b26dca1ca9c. Source checked: 2027-01-01.
-Category: Alcohol and drug support
-- What it offers: Free support for young people who want help with drugs or alcohol. The team offers one-to-one sessions, groups and a drop-in, and can also help with relationships, sexual health and emotional wellbeing.
-- Who: Young people under 25 in Hammersmith and Fulham.
-- Access: Use the Turning Point service page to contact the team or check the White City Community Centre drop-in. The provider says you can attend the drop-in without an appointment.
-- Costs/checks: Check the current drop-in times and ask the team about any access needs before travelling.
-- Coverage: Hammersmith and Fulham, with a drop-in at White City Community Centre.
-- Website: <https://www.turning-point.co.uk/services/resilience-young-peoples-service>
-- Evidence: The provider and NHS directory identify a distinct borough youth service for alcohol and drug support. The provider explains how to use the drop-in.
-- Limitations: Individual appointment availability and venue accessibility were not confirmed.
-- Source: <https://www.turning-point.co.uk/services/resilience-young-peoples-service> — The provider confirms under-25 eligibility, free support, one-to-one sessions and a drop-in without an appointment.
-- Source: <https://www.nhs.uk/services/service-directory/resilience-hammersmith-and-fulham-young-peoples-service/N10954249> — The NHS directory confirms the local Resilience service and includes drug and alcohol support in its remit.
-
-## Parentsactive — Hammersmith and Fulham parent-carer network — hammersmith-fulham
-Candidate: discovery-c7b1d8b79aa0e2a29d8b. Source checked: 2027-01-01.
-Category: Carers and family
-- What it offers: A parent-led network where families can share experiences, meet other carers and take part in coffee mornings, discussion groups and training.
-- Who: Parents and carers of children or young people with additional needs or a disability, who live in Hammersmith and Fulham or whose child attends a school or provision in the borough.
-- Access: Use the free membership sign-up or Contact Us link on the Parentsactive homepage to ask about joining and upcoming sessions.
-- Costs/checks: Ask the team which sessions are available to your family. Some sessions are specific to Hammersmith and Fulham families.
-- Coverage: Hammersmith and Fulham residence or a child attending a school or provision in the borough.
-- Website: <https://parentsactive.org.uk/>
-- Evidence: The provider describes peer support and learning activities, a free membership route and the connection to Hammersmith and Fulham required to join.
-- Limitations: The membership information page contains placeholder form text. The homepage provides sign-up and contact links. Dates and accessibility arrangements vary by session.
-- Source: <https://parentsactive.org.uk/> — The homepage confirms the local parent-led network and gives membership and enquiry links.
-- Source: <https://parentsactive.org.uk/join/members/> — Confirms membership is free and explains the residence or education criteria and examples of activities.
-
-## Harrow Council — Adult Sensory Rehabilitation — harrow
-Candidate: discovery-dd78ad5f879ccd17d43c. Source checked: 2027-01-01.
-Category: Disability and neurodiversity
-- What it offers: Specialist support for adults with sight loss, hearing loss or both. Depending on the assessment, help may include advice, equipment, adaptations or training to get around independently.
-- Who: Adults living in Harrow with sight loss, hearing loss or both. The council sets different criteria for different types of support.
-- Access: Contact Access Harrow using the phone or email on the council’s sensory services page to refer yourself.
-- Costs/checks: Ask the team which support applies to you. The council lists additional criteria for full support with combined sight and hearing loss.
-- Coverage: Harrow residents accessing the council’s adult sensory service.
-- Website: <https://www.harrow.gov.uk/adult-social-care/support-deaf-visually-impaired>
-- Evidence: The council describes a specialist rehabilitation team with direct access for Harrow residents and sets out different sight, hearing and combined sensory pathways.
-- Limitations: Waiting times, individual assessment outcomes and equipment charges were not established.
-- Source: <https://www.harrow.gov.uk/adult-social-care/support-deaf-visually-impaired> — The council confirms the support available, the local resident criteria and the self-referral route via Access Harrow.
-
-## Chandos Park Community Group — outdoor volunteering — harrow
-Candidate: discovery-22aa4945d703ad3c2ebb. Source checked: 2027-01-01.
-Category: Nature and outdoors
-- What it offers: Help look after Chandos Recreation Ground in Edgware. The group runs work parties including gardening and park maintenance. Volunteers can also help with litter picking or community events.
-- Who: People who want to volunteer at Chandos Recreation Ground.
-- Access: Use the contact details on the group’s Get Involved page to ask how to join a work party or help in another way.
-- Costs/checks: Ask about the next session, the tasks on offer and whether they can be adapted to your needs.
-- Coverage: Activities take place at Chandos Recreation Ground in Edgware, in the London Borough of Harrow.
-- Website: <https://www.chandosrecreationground.co.uk/get-involved>
-- Evidence: The park group lists practical ways to volunteer at Chandos Recreation Ground and invites people to get in touch through its own site.
-- Limitations: Exact work-party dates, minimum age and specific access arrangements were not published on the page checked.
-- Source: <https://www.chandosrecreationground.co.uk/get-involved> — The group describes its park maintenance work, regular working parties and how prospective volunteers can contact it.
 
