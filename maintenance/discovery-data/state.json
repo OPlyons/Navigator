@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2027-01-01",
+  "updatedOn": "2027-01-02",
   "cells": {
     "[\"brent\",\"Legal advice and rights\"]": {
       "directoryId": "brent",
@@ -1333,6 +1333,42 @@
       "category": "Mental health and wellbeing",
       "lastAttempt": "2027-01-01",
       "outcome": "completed"
+    },
+    "[\"hounslow\",\"Carers and family\"]": {
+      "directoryId": "hounslow",
+      "category": "Carers and family",
+      "lastAttempt": "2027-01-02",
+      "outcome": "completed"
+    },
+    "[\"hounslow\",\"Housing and homelessness\"]": {
+      "directoryId": "hounslow",
+      "category": "Housing and homelessness",
+      "lastAttempt": "2027-01-02",
+      "outcome": "completed"
+    },
+    "[\"hounslow\",\"Mental health and wellbeing\"]": {
+      "directoryId": "hounslow",
+      "category": "Mental health and wellbeing",
+      "lastAttempt": "2027-01-02",
+      "outcome": "completed"
+    },
+    "[\"kensington-chelsea\",\"Learning, work and volunteering\"]": {
+      "directoryId": "kensington-chelsea",
+      "category": "Learning, work and volunteering",
+      "lastAttempt": "2027-01-02",
+      "outcome": "completed"
+    },
+    "[\"kensington-chelsea\",\"Mental health and wellbeing\"]": {
+      "directoryId": "kensington-chelsea",
+      "category": "Mental health and wellbeing",
+      "lastAttempt": "2027-01-02",
+      "outcome": "completed"
+    },
+    "[\"kensington-chelsea\",\"Nature and outdoors\"]": {
+      "directoryId": "kensington-chelsea",
+      "category": "Nature and outdoors",
+      "lastAttempt": "2027-01-02",
+      "outcome": "completed"
     }
   },
   "days": {
@@ -1918,6 +1954,22 @@
         "discovery-c7b1d8b79aa0e2a29d8b",
         "discovery-dd78ad5f879ccd17d43c",
         "discovery-22aa4945d703ad3c2ebb"
+      ]
+    },
+    "2027-01-02": {
+      "cells": [
+        "[\"hounslow\",\"Carers and family\"]",
+        "[\"hounslow\",\"Housing and homelessness\"]",
+        "[\"hounslow\",\"Mental health and wellbeing\"]",
+        "[\"kensington-chelsea\",\"Learning, work and volunteering\"]",
+        "[\"kensington-chelsea\",\"Mental health and wellbeing\"]",
+        "[\"kensington-chelsea\",\"Nature and outdoors\"]"
+      ],
+      "candidateIds": [
+        "discovery-3b1c3f5f9fd5872f1bf2",
+        "discovery-e01aca375141516cb505",
+        "discovery-027ea99c627f4bea2703",
+        "discovery-d1b5360285dcac0e014c"
       ]
     }
   },
@@ -8950,6 +9002,160 @@
       "publishedResourceId": "harrow-discovered-095b393d1d9e",
       "publishedCommit": "e6e391f12109445cfff90b7938caaa17a9c6df99",
       "publishedOn": "2027-01-01"
+    },
+    {
+      "id": "discovery-3b1c3f5f9fd5872f1bf2",
+      "status": "proposed",
+      "firstSeen": "2027-01-02",
+      "sourceCheckedOn": "2027-01-02",
+      "resource": {
+        "name": "Hounslow Parent Carers Forum",
+        "directoryId": "hounslow",
+        "category": "Carers and family",
+        "description": "An independent parent-carer group offering workshops, information sessions and opportunities for families to help shape local education, health and social care services.",
+        "who": "Parents and carers of children and young people with special educational needs or disabilities in Hounslow.",
+        "access": "Use the application link on the forum’s About page to apply for free membership. The same page has contact details for questions about joining.",
+        "check": "Ask the forum which meetings or workshops are coming up and what access arrangements are available.",
+        "url": "https://hounslowpcf.co.uk/about/",
+        "sourceUrl": "https://hounslowpcf.co.uk/about/",
+        "sourceOwner": "Hounslow Parent Carers Forum",
+        "coverage": "Families connected with special educational needs and disability services in Hounslow."
+      },
+      "sources": [
+        {
+          "url": "https://hounslowpcf.co.uk/about/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The forum describes its local audience, activities, free membership and application route."
+        }
+      ],
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "url",
+        "coverage"
+      ],
+      "evidence": "The forum’s own page gives a distinct, practical route for Hounslow families with SEND to access information and take part in workshops and feedback sessions.",
+      "limitations": "Session dates, age cut-offs and accessibility arrangements were not confirmed."
+    },
+    {
+      "id": "discovery-e01aca375141516cb505",
+      "status": "proposed",
+      "firstSeen": "2027-01-02",
+      "sourceCheckedOn": "2027-01-02",
+      "resource": {
+        "name": "Olive Branch — Hounslow homelessness drop-in",
+        "directoryId": "hounslow",
+        "category": "Housing and homelessness",
+        "description": "A community drop-in offering practical support for people facing a housing crisis. The project offers food, showers and clothing and works with local organisations to help people move towards stable housing.",
+        "who": "People facing homelessness or a housing crisis who need practical support in Hounslow.",
+        "access": "Use the email on the provider page to check when the drop-in is open and ask how to attend.",
+        "check": "Confirm the session time with the project before travelling, as published hours differ.",
+        "url": "https://hthounslow.org.uk/olivebranch",
+        "sourceUrl": "https://hthounslow.org.uk/olivebranch",
+        "sourceOwner": "HT Hounslow and partner churches",
+        "coverage": "A local drop-in on Hounslow High Street."
+      },
+      "sources": [
+        {
+          "url": "https://hthounslow.org.uk/olivebranch",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The project’s page describes the regular drop-in, the practical support it offers and a direct enquiry email."
+        },
+        {
+          "url": "https://www.chelwest.nhs.uk/your-visit/patient-leaflets/medicine-services/hounslow-homeless-services",
+          "ownerType": "nhs",
+          "retrieval": "page",
+          "note": "The trust’s public leaflet confirms the centre’s High Street location and lists food and washing facilities. Its hours differ from those on the provider page."
+        }
+      ],
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "url",
+        "coverage"
+      ],
+      "evidence": "The provider describes an ongoing homelessness drop-in distinct from the council Housing Options route. An NHS leaflet identifies the Hounslow High Street location, but the two sources give different drop-in hours.",
+      "limitations": "Current opening times, any referral requirements for particular support and accessibility were not confirmed."
+    },
+    {
+      "id": "discovery-027ea99c627f4bea2703",
+      "status": "proposed",
+      "firstSeen": "2027-01-02",
+      "sourceCheckedOn": "2027-01-02",
+      "resource": {
+        "name": "Citizens Advice Kensington & Chelsea — volunteering",
+        "directoryId": "kensington-chelsea",
+        "category": "Learning, work and volunteering",
+        "description": "Voluntary client support roles with training and guidance. Examples include helping people understand which services can help and supporting clients with forms.",
+        "who": "People over 18 interested in volunteering. Citizens Advice asks people who have received its support to wait six months before applying.",
+        "access": "Read the current roles and use the application link on the volunteering page. The provider says applicants attend an interview.",
+        "check": "Check current vacancies and the time commitment for the role. The provider says it pays volunteer travel expenses.",
+        "url": "https://www.citizensadvicekc.org.uk/volunteer-with-us",
+        "sourceUrl": "https://www.citizensadvicekc.org.uk/volunteer-with-us",
+        "sourceOwner": "Citizens Advice Kensington & Chelsea",
+        "coverage": "Local volunteering with Citizens Advice Kensington & Chelsea, supporting people using its services."
+      },
+      "sources": [
+        {
+          "url": "https://www.citizensadvicekc.org.uk/volunteer-with-us",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The provider describes current role types, training, age and waiting criteria, travel expenses and the application and interview process."
+        }
+      ],
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "url",
+        "coverage"
+      ],
+      "evidence": "The local advice charity gives a specific volunteering route and lists work supporting Kensington and Chelsea residents, separate from its advice access routes.",
+      "limitations": "Individual placements, access arrangements and whether applicants must live in the borough were not confirmed."
+    },
+    {
+      "id": "discovery-d1b5360285dcac0e014c",
+      "status": "proposed",
+      "firstSeen": "2027-01-02",
+      "sourceCheckedOn": "2027-01-02",
+      "resource": {
+        "name": "Volunteer Centre Kensington & Chelsea — Wellbeing Gardening Group",
+        "directoryId": "kensington-chelsea",
+        "category": "Nature and outdoors",
+        "description": "A gardening group that meets in North Kensington to look after a community space. Beginners are welcome, and indoor planting is available on rainy days.",
+        "who": "People interested in gardening and meeting others. No gardening experience is needed.",
+        "access": "Contact the Wellbeing team using the number on the provider page to ask about joining.",
+        "check": "Ask for the meeting point, current session times, costs and any access arrangements before travelling.",
+        "url": "https://voluntarywork.org.uk/activities/wellbeing-gardening/",
+        "sourceUrl": "https://voluntarywork.org.uk/activities/wellbeing-gardening/",
+        "sourceOwner": "Volunteer Centre Kensington & Chelsea",
+        "coverage": "The group meets in North Kensington."
+      },
+      "sources": [
+        {
+          "url": "https://voluntarywork.org.uk/activities/wellbeing-gardening/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The provider gives a regular group, its North Kensington location, an alternative rainy-day activity and a direct joining contact."
+        }
+      ],
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "url",
+        "coverage"
+      ],
+      "evidence": "The provider has a dedicated page for practical gardening and social contact in North Kensington with beginner access and its own joining route.",
+      "limitations": "The precise meeting point, detailed eligibility, access arrangements and costs were not confirmed in the page text."
     }
   ]
 }
