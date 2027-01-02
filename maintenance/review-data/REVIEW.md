@@ -1,8 +1,8 @@
 # Directory review queue
 
-Updated: 2027-01-01. 1105 of 1105 listings attempted in the last 28 days.
-1104 listings had provider or official source content read in that period.
-Last recorded run: 2027-01-01.
+Updated: 2027-01-02. 1109 of 1109 listings attempted in the last 28 days.
+1108 listings had provider or official source content read in that period.
+Last recorded run: 2027-01-02.
 1 listings are overdue for a source check. Routine capacity: 1344 per 28 days.
 
 Automated source checks do not confirm availability. Evidence-backed factual updates and actual source-check dates are published through the normal quality checks; ambiguous findings stay here.
@@ -45,9 +45,18 @@ Field: **who**
 - Source: <https://www.bikeworks.org.uk/all-ability/little-wormwood-scrubs/>
 - First found: 2026-12-26; last seen: 2026-12-26.
 
+### Serpentine — beginner and improver running — westminster
+Field: **check**
+- Current: Check dates and remaining places before joining the club. Couch to 5k is free. Beginners and 10k Improvers require membership.
+- Suggested: Check dates and remaining places before joining. Couch to 5k is free and does not require membership. Beginners and 10k Improvers are free for club members. Membership costs £45 a year (£20 for concessions).
+- Why: Give readers the membership cost before they decide whether to join a course.
+- Evidence summary: The club course page lists the two annual membership rates and states that these two courses are free for members.
+- Source: <https://www.serpentine.org.uk/beginner-runners/>
+- First found: 2027-01-02; last seen: 2027-01-02.
+
 
 ## Could not verify
 
-- **Sangam Advice Centre — legal advice** (harrow): Readable and indexed current provider content does not confirm that the named legal-advice offer has launched or is presently available. [Source](<https://www.nhs.uk/services/service-directory/sangam-centre/N10498810>). Last attempt: 2026-12-23.
+- **Sangam Advice Centre — legal advice** (harrow): The named legal advice offer cannot be confirmed from current provider material; the general contact page is not proof of the service or its closure. [Source](<https://www.nhs.uk/services/service-directory/sangam-centre/N10498810>). Last attempt: 2027-01-02.
 - **Barham Community Library — community activities** (brent): The readable official and provider material does not establish current activity dates, joining arrangements or holiday hours. Keep the previous successful date. [Source](<https://www.brent.gov.uk/neighbourhoods-and-communities/community-directory/barham-community-library>). Last attempt: 2026-12-28.
 - **Cranstoun — Westminster male domestic abuse service** (westminster): The readable Cranstoun page has no Westminster contact section. The council still names the service but does not confirm the current dedicated contact, opening hours or route. Verify the route before changing or refreshing the public listing. [Source](<https://cranstoun.org/help-and-advice/domestic-abuse/male-victims-service/>). Last attempt: 2026-12-29.

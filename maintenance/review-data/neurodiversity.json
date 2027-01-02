@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2027-01-01",
+  "updatedOn": "2027-01-02",
   "sourceSnapshot": {
     "url": "https://trello.com/b/qVjC7adv",
     "publisher": "Centre for ADHD & Autism Support (CAAS)",
@@ -10,7 +10,7 @@
     "publishedOutboundLinksReviewed": 375
   },
   "board": {
-    "lastComparedOn": "2027-01-01",
+    "lastComparedOn": "2027-01-02",
     "status": "active_cards_compared",
     "activePublishedCardIds": [
       "0IRkC4Om",
@@ -342,7 +342,7 @@
       }
     ],
     "archivedCards": [],
-    "evidence": "Compared public card IDs in open lists with published source card IDs. All 310 previously active published cards and 27 known navigation cards remain active. The previously recorded deleted card remains absent. No newly added or newly absent resource cards.",
+    "evidence": "Compared active cards in the public board’s open lists with published source IDs. The same 310 published cards and 27 known navigation cards remain active. The one previously logged absent card remains absent. No newly added or newly absent resource cards.",
     "boardLastActivity": "2026-12-14T10:19:30.395Z",
     "activeCardCount": 337,
     "ignoredNavigationCardIds": [
@@ -647,6 +647,17 @@
       },
       {
         "day": "2027-01-01",
+        "activeCards": 337,
+        "publishedCards": 311,
+        "unseenCards": 27,
+        "ignoredNavigationCards": 27,
+        "newResourceCards": [],
+        "missingPublishedCards": [
+          "8XkMEmWG"
+        ]
+      },
+      {
+        "day": "2027-01-02",
         "activeCards": 337,
         "publishedCards": 311,
         "unseenCards": 27,
@@ -6783,11 +6794,11 @@
         "https://www.harrow.gov.uk/contactinformation"
       ],
       "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2027-01-02",
+      "nextEligibleCheck": "2027-01-23",
       "dueOn": "2026-12-22",
-      "lastAttempt": "2026-12-26",
+      "lastAttempt": "2027-01-02",
       "lastOutcome": "unable_to_verify",
-      "evidence": "The displayed Harrow Council contact page is readable for general adult social care enquiries. A targeted search did not confirm the named Harrow Enablement Service, its eligibility or referral route. Keep the general enquiry link and prior successful date. No closure inferred.",
+      "evidence": "The source card is historical. The displayed council contact route is readable for general enquiries. Current public social care material and an indexed council protocol mention care pathways without establishing this named offer’s public access and eligibility. No closure inferred. The planned retries are exhausted.",
       "attempts": [
         {
           "day": "2026-12-22",
@@ -6819,11 +6830,24 @@
           "evidence": "The displayed Harrow Council contact page is readable for general adult social care enquiries. A targeted search did not confirm the named Harrow Enablement Service, its eligibility or referral route. Keep the general enquiry link and prior successful date. No closure inferred.",
           "kind": "retry",
           "nextRetry": "2027-01-02"
+        },
+        {
+          "day": "2027-01-02",
+          "outcome": "unable_to_verify",
+          "sourceUrls": [
+            "https://trello.com/c/To5uJyBL",
+            "https://www.harrow.gov.uk/contactinformation",
+            "https://www.harrow.gov.uk/adult-social-care/autism-aspergers-syndrome",
+            "https://www.harrow.gov.uk/downloads/file/23878/harrow-s-safeguarding-adults-board-hsab-protocol-for-self-neglect#page=5"
+          ],
+          "evidence": "The source card is historical. The displayed council contact route is readable for general enquiries. Current public social care material and an indexed council protocol mention care pathways without establishing this named offer’s public access and eligibility. No closure inferred. The planned retries are exhausted.",
+          "kind": "retry",
+          "nextRetry": null
         }
       ],
-      "nextRetry": "2027-01-02",
-      "retryCount": 2,
-      "consecutiveFailures": 3
+      "nextRetry": null,
+      "retryCount": 3,
+      "consecutiveFailures": 4
     },
     "UBoQ6hsH": {
       "title": "B3 peer support in Brent",
@@ -6870,11 +6894,11 @@
       ],
       "sourceUrls": [],
       "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2027-01-02",
+      "nextEligibleCheck": "2027-01-23",
       "dueOn": "2026-12-22",
-      "lastAttempt": "2026-12-26",
+      "lastAttempt": "2027-01-02",
       "lastOutcome": "unable_to_verify",
-      "evidence": "The board card is still active but unreadable. The funder’s dated account describes the earlier project; the former provider site was unreadable and current membership and access still could not be confirmed. Keep the published uncertainty and prior successful date.",
+      "evidence": "The public source card points to the former provider site, which could not be read. The funder article confirms a historical friendship and dating project in 2021 only. Current membership and availability remain unconfirmed; no active route is displayed. The planned retries are exhausted.",
       "attempts": [
         {
           "day": "2026-12-22",
@@ -6908,11 +6932,23 @@
           "evidence": "The board card is still active but unreadable. The funder’s dated account describes the earlier project; the former provider site was unreadable and current membership and access still could not be confirmed. Keep the published uncertainty and prior successful date.",
           "kind": "retry",
           "nextRetry": "2027-01-02"
+        },
+        {
+          "day": "2027-01-02",
+          "outcome": "unable_to_verify",
+          "sourceUrls": [
+            "https://trello.com/c/UO6p1uRz",
+            "https://happilydating.co.uk/",
+            "https://hamunitedcharities.org.uk/2021/02/02/happily-ever-after/"
+          ],
+          "evidence": "The public source card points to the former provider site, which could not be read. The funder article confirms a historical friendship and dating project in 2021 only. Current membership and availability remain unconfirmed; no active route is displayed. The planned retries are exhausted.",
+          "kind": "retry",
+          "nextRetry": null
         }
       ],
-      "consecutiveFailures": 3,
-      "retryCount": 2,
-      "nextRetry": "2027-01-02"
+      "consecutiveFailures": 4,
+      "retryCount": 3,
+      "nextRetry": null
     },
     "Ua2rdYvC": {
       "title": "One You Westminster",
@@ -10566,12 +10602,12 @@
         }
       ],
       "sourceUrls": [],
-      "lastSuccessfulCheck": "2026-11-24",
-      "nextEligibleCheck": "2027-01-02",
-      "dueOn": "2026-12-22",
-      "lastAttempt": "2026-12-26",
-      "lastOutcome": "unable_to_verify",
-      "evidence": "The card ID remains in the board’s active list, but the public card was unreadable and the collection gives no direct destination. Searches did not identify the specific historical Reddit list. Keep the historical note and prior successful date.",
+      "lastSuccessfulCheck": "2027-01-02",
+      "nextEligibleCheck": "2027-01-23",
+      "dueOn": "2027-01-30",
+      "lastAttempt": "2027-01-02",
+      "lastOutcome": "source_confirmed",
+      "evidence": "The public Trello card identifies the original Reddit post. The readable Reddit page snapshot explicitly marks the original post as deleted by its author. This confirms the published historical status only; no direct destination is displayed and none was added.",
       "attempts": [
         {
           "day": "2026-12-22",
@@ -10601,11 +10637,22 @@
           "evidence": "The card ID remains in the board’s active list, but the public card was unreadable and the collection gives no direct destination. Searches did not identify the specific historical Reddit list. Keep the historical note and prior successful date.",
           "kind": "retry",
           "nextRetry": "2027-01-02"
+        },
+        {
+          "day": "2027-01-02",
+          "outcome": "source_confirmed",
+          "sourceUrls": [
+            "https://trello.com/c/sLnheP41",
+            "https://www.reddit.com/r/AutisticPride/comments/j0q16f/list_of_autistic_youtubers/"
+          ],
+          "evidence": "The public Trello card identifies the original Reddit post. The readable Reddit page snapshot explicitly marks the original post as deleted by its author. This confirms the published historical status only; no direct destination is displayed and none was added.",
+          "kind": "retry",
+          "nextRetry": null
         }
       ],
-      "nextRetry": "2027-01-02",
-      "retryCount": 2,
-      "consecutiveFailures": 3
+      "nextRetry": null,
+      "retryCount": 0,
+      "consecutiveFailures": 0
     },
     "sowESaaP": {
       "title": "Which? power of attorney service",
@@ -11395,15 +11442,15 @@
     }
   },
   "summary": {
-    "asOf": "2027-01-01",
+    "asOf": "2027-01-02",
     "total": 293,
-    "sourceChecksOverdue": 11,
-    "eligibleRemaining": 0,
+    "sourceChecksOverdue": 10,
+    "eligibleRemaining": 1,
     "firstDueOn": "2026-12-22",
-    "remainingDueByFirstDeadline": 11,
+    "remainingDueByFirstDeadline": 10,
     "remainingCapacityByFirstDeadline": 0,
-    "minimumShortfallByFirstDeadline": 11,
+    "minimumShortfallByFirstDeadline": 10,
     "capacitySufficient": false,
-    "note": "No newly added or newly absent public board cards. No individual resource was eligible in this batch. Overdue source dates remain unchanged."
+    "note": "Three retries recorded: the historical removal of the Reddit list was confirmed; Happily and Harrow Enablement remain unconfirmed, with prior successful dates retained. No newly added or newly absent public board cards."
   }
 }

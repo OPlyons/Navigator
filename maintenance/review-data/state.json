@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2027-01-01",
+  "updatedOn": "2027-01-02",
   "entries": {
     "acas": {
       "name": "Acas employment advice",
@@ -555,15 +555,14 @@
       "name": "Brent Cycling Campaign",
       "area": "brent",
       "fingerprint": "863d765eb84abbebda03e1bf6646a89530996829330321fabfa04546eab95174",
-      "lastAttempt": "2027-01-01",
-      "lastRegularAttempt": "2027-01-01",
-      "lastSourceRead": "2027-01-01",
+      "lastAttempt": "2027-01-02",
+      "lastRegularAttempt": "2027-01-02",
+      "lastSourceRead": "2027-01-02",
       "lastOutcome": "no_change_found",
-      "lastSummary": "Brent Council and London Cycling Campaign confirm the named local group, rides and social events, the public group email and the usual first Tuesday online meeting at 7pm. The local group’s separate website did not load. Specific ride dates, costs, places and access arrangements were not verified.",
+      "lastSummary": "Brent Council confirms local rides and social events, the public email for the group and the monthly first-Tuesday online meeting at 7pm. Check individual ride arrangements with the group.",
       "checkedFields": [
         "name",
         "description",
-        "who",
         "access",
         "url"
       ],
@@ -1995,22 +1994,18 @@
       "name": "Sangam Advice Centre — legal advice",
       "area": "harrow",
       "fingerprint": "445d72549c96f85614d6a2b14670c881560d21ec01fff5bdcadadb3d52d14bae",
-      "lastAttempt": "2026-12-23",
-      "lastRegularAttempt": "2026-12-12",
+      "lastAttempt": "2027-01-02",
+      "lastRegularAttempt": "2027-01-02",
       "lastSourceRead": null,
       "lastOutcome": "unable_to_verify",
-      "lastSummary": "Sangam Foundation confirms the centre name, current contact route and hours. Its current Project Maitri page still says pro bono legal advice will be offered when the project is fully launched, rather than confirming a legal-advice service is available now. The listing remains explicitly unconfirmed and no closure is inferred.",
+      "lastSummary": "Sangam Foundation’s contact page confirms its general enquiries number and route. Public provider information reviewed does not verify the named legal advice offer, how to join, any fees or coverage.",
       "checkedFields": [
-        "name",
-        "description",
-        "access",
-        "check",
         "phone",
         "url"
       ],
-      "consecutiveFailures": 8,
-      "retryCount": 3,
-      "nextRetry": null
+      "consecutiveFailures": 9,
+      "retryCount": 0,
+      "nextRetry": "2027-01-03"
     },
     "ealing-safe-space": {
       "name": "Ealing Safe Space",
@@ -5789,11 +5784,11 @@
       "name": "Ealing NHS Talking Therapies",
       "area": "ealing",
       "fingerprint": "c85587d27ec5512eec7070ba3ec601a3aec87f16424e9d7435eec6254ae53b46",
-      "lastAttempt": "2027-01-01",
-      "lastRegularAttempt": "2027-01-01",
-      "lastSourceRead": "2027-01-01",
+      "lastAttempt": "2027-01-02",
+      "lastRegularAttempt": "2027-01-02",
+      "lastSourceRead": "2027-01-02",
       "lastOutcome": "no_change_found",
-      "lastSummary": "West London NHS Trust confirms free NHS talking therapies, an initial assessment and the listed service phone. The form states Ealing residence or GP registration and asks for GP details, while the trust’s adult self-referral guidance asks for registration with an Ealing GP. The GP or CAMHS route for ages 16–17 is explicit. Adult eligibility and access without a local GP remain unconfirmed.",
+      "lastSummary": "West London NHS confirms free talking therapies, an assessment and the team’s contact number. The NHS page differs between its overview and its self-referral section on the route for residents without an Ealing GP. That access issue remains open.",
       "checkedFields": [
         "name",
         "description",
@@ -6313,11 +6308,11 @@
       "name": "Little Wormwood Scrubs — all ability cycling",
       "area": "kensington-chelsea",
       "fingerprint": "33e00e1f03c42a46c378fc92a60e392b53f0bc5e99228604d9530592f9d59cd3",
-      "lastAttempt": "2027-01-01",
-      "lastRegularAttempt": "2027-01-01",
-      "lastSourceRead": "2027-01-01",
+      "lastAttempt": "2027-01-02",
+      "lastRegularAttempt": "2027-01-02",
+      "lastSourceRead": "2027-01-02",
       "lastOutcome": "no_change_found",
-      "lastSummary": "Bikeworks confirms that Little Wormwood Scrubs will not reopen in January 2027 and remains closed until further notice because funding is not in place. The provider page is the place to check for reopening news. The council still displays older session information; it confirms the adapted cycles and both pages display the same main phone. Future eligibility and charges were not verified.",
+      "lastSummary": "Bikeworks still says the Little Wormwood Scrubs club will not reopen in January and is closed until further notice. The council page still describes the adapted cycle offer; its timetable is not reliable during the closure. Eligibility for a future reopening remains unresolved.",
       "checkedFields": [
         "name",
         "description",
@@ -7621,17 +7616,16 @@
       "name": "DAWN Charitable Trust — multilingual counselling",
       "area": "harrow",
       "fingerprint": "81cd2cdb74c9dc7983f29afa77d00df8f26f79b57d10f9fb58fc0035cc28ccf5",
-      "lastAttempt": "2027-01-01",
-      "lastRegularAttempt": "2027-01-01",
-      "lastSourceRead": "2027-01-01",
+      "lastAttempt": "2027-01-02",
+      "lastRegularAttempt": "2027-01-02",
+      "lastSourceRead": "2027-01-02",
       "lastOutcome": "no_change_found",
-      "lastSummary": "Harrow Council and DAWN’s public service profile both list counselling for Harrow residents including children from age 13, in several languages, with fees on a sliding scale. The profile confirms both women-only and gender-neutral appointment options. DAWN’s own counselling page was not readable. The phone discrepancy and current appointment availability were not resolved.",
+      "lastSummary": "Harrow Council confirms counselling in several languages for Harrow residents, including children aged 13 and over, and sliding-scale fees. The provider service page was unreadable; the appointment options and the already flagged telephone discrepancy were not resolved.",
       "checkedFields": [
         "name",
         "description",
         "who",
-        "check",
-        "coverage"
+        "check"
       ],
       "consecutiveFailures": 0,
       "retryCount": 0,
@@ -8294,6 +8288,67 @@
         "check",
         "url",
         "coverage"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "surrey-warmth-matters": {
+      "name": "Warmth Matters: energy advice",
+      "area": "surrey",
+      "fingerprint": "7959cec0fa0de0b8bed1bac694eb23d484cdeb9e0fe48cb6113cc80687c65c85",
+      "lastAttempt": "2027-01-02",
+      "lastRegularAttempt": "2027-01-02",
+      "lastSourceRead": "2027-01-02",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "Surrey Community Action confirms household energy and fuel poverty advice across Surrey, local advice sessions and Monday telephone advice from 10am to 2pm. Its launch notice confirms the advice line is free; holiday hours and individual scheme eligibility were not established.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "phone",
+        "url"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "westminster-serpentine-beginners": {
+      "name": "Serpentine — beginner and improver running",
+      "area": "westminster",
+      "fingerprint": "cd80b6e1e7d9baf9828c24c53d5f0aa91a943a76f8b41e811c29d89504ef8366",
+      "lastAttempt": "2027-01-02",
+      "lastRegularAttempt": "2027-01-02",
+      "lastSourceRead": "2027-01-02",
+      "lastOutcome": "changes_found",
+      "lastSummary": "Serpentine confirms the three running courses, website sign-up and membership requirements. Its course page gives the annual membership price for Beginners and 10k Improvers. Dates and live places are left to the club page.",
+      "checkedFields": [
+        "name",
+        "description",
+        "access",
+        "check",
+        "url"
+      ],
+      "consecutiveFailures": 0,
+      "retryCount": 0,
+      "nextRetry": null
+    },
+    "ealing-greenford-medina-mosque": {
+      "name": "Greenford Medina Mosque — worship and visits",
+      "area": "ealing",
+      "fingerprint": "b0b9a7e42c8aae88ed0653c0ea1802aff33db2e6645783702cea60eeb9501c50",
+      "lastAttempt": "2027-01-02",
+      "lastRegularAttempt": "2027-01-02",
+      "lastSourceRead": "2027-01-02",
+      "lastOutcome": "no_change_found",
+      "lastSummary": "The mosque’s Visits and Tours page confirms it welcomes visitors, requires bookings in advance and in writing through the office, and lists the same phone and email. Individual charges or visit availability were not confirmed.",
+      "checkedFields": [
+        "name",
+        "description",
+        "access",
+        "phone",
+        "url"
       ],
       "consecutiveFailures": 0,
       "retryCount": 0,
@@ -9241,6 +9296,19 @@
         "kensington-chelsea-all-ability-cycling"
       ],
       "retry": []
+    },
+    "2027-01-02": {
+      "regular": [
+        "brent-cycling-campaign",
+        "ealing-talking-therapies",
+        "harrow-dawn-counselling",
+        "kensington-chelsea-all-ability-cycling",
+        "harrow-discovered-5b9ab492f902",
+        "surrey-warmth-matters",
+        "westminster-serpentine-beginners",
+        "ealing-greenford-medina-mosque"
+      ],
+      "retry": []
     }
   },
   "queue": [
@@ -10102,14 +10170,14 @@
       "resourceId": "harrow-discovered-5b9ab492f902",
       "name": "Sangam Advice Centre — legal advice",
       "area": "harrow",
-      "reason": "Readable and indexed current provider content does not confirm that the named legal-advice offer has launched or is presently available.",
+      "reason": "The named legal advice offer cannot be confirmed from current provider material; the general contact page is not proof of the service or its closure.",
       "sourceUrl": "https://www.nhs.uk/services/service-directory/sangam-centre/N10498810",
       "priority": "normal",
       "key": "813d4747d08397d2879a5b6549e8c56a70bef95452672133185e0f4c3236874b",
       "status": "open",
       "firstSeen": "2026-11-24",
-      "lastSeen": "2026-12-23",
-      "occurrences": 8
+      "lastSeen": "2027-01-02",
+      "occurrences": 9
     },
     {
       "kind": "change",
@@ -16274,6 +16342,24 @@
       "lastSeen": "2026-12-27",
       "occurrences": 1,
       "closedOn": "2026-12-28"
+    },
+    {
+      "kind": "change",
+      "resourceId": "westminster-serpentine-beginners",
+      "name": "Serpentine — beginner and improver running",
+      "area": "westminster",
+      "field": "check",
+      "currentValue": "Check dates and remaining places before joining the club. Couch to 5k is free. Beginners and 10k Improvers require membership.",
+      "proposedValue": "Check dates and remaining places before joining. Couch to 5k is free and does not require membership. Beginners and 10k Improvers are free for club members. Membership costs £45 a year (£20 for concessions).",
+      "reason": "Give readers the membership cost before they decide whether to join a course.",
+      "sourceUrl": "https://www.serpentine.org.uk/beginner-runners/",
+      "evidence": "The club course page lists the two annual membership rates and states that these two courses are free for members.",
+      "priority": "normal",
+      "key": "3e75ed81ddfd0de7bc03915a13bd6971b4bc1365d1d4904500cc939337f42159",
+      "status": "open",
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "occurrences": 1
     }
   ]
 }
