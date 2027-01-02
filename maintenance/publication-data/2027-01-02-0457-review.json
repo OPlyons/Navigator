@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "kind": "source_reviews",
+  "sourceDay": "2027-01-02",
+  "applied": [
+    {
+      "id": "ealing-ips-employment",
+      "checkedOn": "2027-01-02",
+      "fields": [],
+      "beforeFingerprint": "80bae291f363aacf5ae509b4d4e57b034ca6df5df561cb0770d06d9b96d2cffd",
+      "afterFingerprint": "80bae291f363aacf5ae509b4d4e57b034ca6df5df561cb0770d06d9b96d2cffd"
+    },
+    {
+      "id": "harrow-sangat-activities",
+      "checkedOn": "2027-01-02",
+      "fields": [
+        "check"
+      ],
+      "beforeFingerprint": "86f12f72674e461870571199a1ef4e5d48ed21a996565857e61783d76c25b960",
+      "afterFingerprint": "dbecf28fa7f9b558ae451c65a842c2b5704f771c3114b0122bbd569f94a495c4"
+    },
+    {
+      "id": "westminster-grand-junction-art",
+      "checkedOn": "2027-01-02",
+      "fields": [
+        "url",
+        "access",
+        "check"
+      ],
+      "beforeFingerprint": "9a39f56a057b075a5ebf2e7b238afbde729e9d38fb42b68350fbafd5904a6fb0",
+      "afterFingerprint": "9f1ca43520ab11871a5377e321d8a15762a6baecd93d10f9c3bd88b8ae7e978d"
+    },
+    {
+      "id": "westminster-grand-junction-chair-yoga",
+      "checkedOn": "2027-01-02",
+      "fields": [
+        "url",
+        "access",
+        "check"
+      ],
+      "beforeFingerprint": "6fbfe0121e0837e03e96c334f63c00c57019b9da7f3541e55e3410ff0bb07212",
+      "afterFingerprint": "ddb04c0993d1d0cf061484db7ff5fb30c70ecc4a237b13eac00f52c776a14c71"
+    },
+    {
+      "id": "westminster-grand-junction-choir",
+      "checkedOn": "2027-01-02",
+      "fields": [
+        "url",
+        "access",
+        "check"
+      ],
+      "beforeFingerprint": "e51215450a484bbb8f673f2c1c2da070108d62d8688e7e5e28100e8ec7122983",
+      "afterFingerprint": "ad6c3083e9fa07ee3dd963cc9a7bde3c0b03b9be55b4cb84177f9b31e117ee70"
+    },
+    {
+      "id": "westminster-grand-junction-knit",
+      "checkedOn": "2027-01-02",
+      "fields": [
+        "url",
+        "access",
+        "check"
+      ],
+      "beforeFingerprint": "22dcaa2f2a95ded9617ffa8181f28ab73a4603e4c9f9503a675dcc631bf270ca",
+      "afterFingerprint": "2f64fc4af53b0f0c2d427d479771c106a6d2108e9553dc566cded2b8253900e7"
+    }
+  ],
+  "skipped": []
+}

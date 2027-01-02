@@ -5491,7 +5491,7 @@
       "description": "Community activities at the Sangam Centre in Burnt Oak, including gentle yoga, bridge, knitting and clubs for older adults.",
       "who": "People looking for local community activities. Some clubs are for older adults or have separate joining arrangements.",
       "access": "See the activities page, or contact Sangam by phone or email to ask about a club and sign up.",
-      "check": "Some activities need booking and others are drop-in. Check the timetable, costs and any membership or access arrangements before attending.",
+      "check": "Some activities need booking and others are drop-in. The Thursday gentle yoga page lists £7 for a drop-in session or £40 for 10 classes. Check the current timetable, costs for other activities and any membership or access arrangements before attending.",
       "url": "https://sangamfoundation.org.uk/activites/",
       "phone": "020 8952 7062",
       "picture": "community",
@@ -5501,25 +5501,28 @@
         "social",
         "culture"
       ],
-      "lastChecked": "2026-12-12",
-      "nextReview": "2027-01-09",
+      "lastChecked": "2027-01-02",
+      "nextReview": "2027-01-30",
       "sourceUrl": "https://sangamfoundation.org.uk/activites/",
       "sourceOwner": "Sangam Foundation",
-      "verificationStatus": "Automated source check. Confirm availability with the provider",
+      "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [
         "culture-faith"
       ],
       "lastUnconfirmedOn": "2026-11-26",
       "sourceCheck": {
-        "date": "2026-12-12",
+        "date": "2027-01-02",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
+          "who",
           "access",
+          "check",
+          "phone",
           "url"
         ],
-        "notes": "The activities and registration information belong to Sangam Foundation in Burnt Oak. This check does not cover legal advice.",
+        "notes": "The Foundation’s Burnt Oak activities page confirms yoga, bridge, knitting and older adults’ clubs. It distinguishes bookable and drop-in activities and lists the public enquiry route. The current published price for the Thursday gentle yoga is explicit; other costs and dates should be checked with the centre.",
         "evidenceUrls": [
           "https://sangamfoundation.org.uk/activites/"
         ]
@@ -9193,9 +9196,9 @@
       "category": "Sport and movement",
       "description": "Gentle yoga using a chair for support.",
       "who": "Adults easing into exercise, including older people and people with mobility difficulties.",
-      "access": "Contact Grand Junction to ask when you can join and how to book.",
-      "check": "The linked page shows an earlier term. Ask Grand Junction about the next dates, cost and access before travelling.",
-      "url": "https://grandjunction.org.uk/whats-on/chair-yoga/",
+      "access": "Use the Register link beside Chair Yoga in Grand Junction’s What’s On. Check availability before travelling.",
+      "check": "Grand Junction lists this class as free. Check the venue’s current programme for dates and places.",
+      "url": "https://grandjunction.org.uk/whats-on/",
       "phone": "07907 855467",
       "picture": "community",
       "tags": [
@@ -9205,16 +9208,16 @@
         "mobility",
         "Paddington"
       ],
-      "lastChecked": "2026-12-12",
-      "nextReview": "2027-01-09",
+      "lastChecked": "2027-01-02",
+      "nextReview": "2027-01-30",
       "sourceUrl": "https://grandjunction.org.uk/whats-on/chair-yoga/",
       "sourceOwner": "Grand Junction",
-      "verificationStatus": "Automated source check. Confirm availability with the provider",
+      "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [
         "older"
       ],
       "sourceCheck": {
-        "date": "2026-12-12",
+        "date": "2027-01-02",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -9223,9 +9226,9 @@
           "check",
           "url"
         ],
-        "notes": "The provider page describes the activity but only shows older dates. A new term has not been confirmed.",
+        "notes": "Chair Yoga is listed in the current Grand Junction programme. The previous Navigator link did not open in the research tool. The venue’s current programme confirms no charge and displays a registration link. Places were not verified.",
         "evidenceUrls": [
-          "https://grandjunction.org.uk/whats-on/chair-yoga/"
+          "https://grandjunction.org.uk/whats-on/"
         ]
       }
     },
@@ -9236,9 +9239,9 @@
       "category": "Arts and creativity",
       "description": "Explore drawing, painting and collage in an adult art group.",
       "who": "Adults interested in trying creative activities.",
-      "access": "Contact Grand Junction to ask when you can join and how to book.",
-      "check": "The linked page shows an earlier term. Ask Grand Junction about the next dates, cost and access before travelling. Ask what you need to enrol through Westminster Adult Education Service.",
-      "url": "https://grandjunction.org.uk/whats-on/community-art-class/",
+      "access": "Enrol through Westminster Adult Education Service at its Lisson Grove Centre. Read the Grand Junction class page for what you need to bring and contact the venue if you are unsure how to enrol.",
+      "check": "Grand Junction lists this class as free. Check the class page for current dates and ask Westminster Adult Education Service about enrolment requirements and places.",
+      "url": "https://grandjunction.org.uk/whats-on/community-art-for-wellbeing/",
       "phone": "07541 477677",
       "picture": "community",
       "tags": [
@@ -9248,25 +9251,26 @@
         "wellbeing",
         "Paddington"
       ],
-      "lastChecked": "2026-12-12",
-      "nextReview": "2027-01-09",
+      "lastChecked": "2027-01-02",
+      "nextReview": "2027-01-30",
       "sourceUrl": "https://grandjunction.org.uk/whats-on/community-art-class/",
       "sourceOwner": "Grand Junction",
-      "verificationStatus": "Automated source check. Confirm availability with the provider",
+      "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-12-12",
+        "date": "2027-01-02",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
           "access",
           "check",
-          "url"
+          "url",
+          "who"
         ],
-        "notes": "The provider page describes the activity but only shows older dates. A new term has not been confirmed.",
+        "notes": "Community Art for Wellbeing is listed in the current Grand Junction programme. The previous Navigator link did not open in the research tool. The current class page confirms free attendance and enrolment via Westminster Adult Education Service. Places were not verified.",
         "evidenceUrls": [
-          "https://grandjunction.org.uk/whats-on/community-art-class/"
+          "https://grandjunction.org.uk/whats-on/community-art-for-wellbeing/"
         ]
       }
     },
@@ -9277,9 +9281,9 @@
       "category": "Arts and creativity",
       "description": "A welcoming local choir where no singing experience is needed.",
       "who": "Adults who want to sing and meet people.",
-      "access": "Contact Grand Junction to ask when you can join and how to book.",
-      "check": "The linked page shows an earlier term. Ask Grand Junction about the next dates, cost and access before travelling.",
-      "url": "https://grandjunction.org.uk/whats-on/community-choir/",
+      "access": "Use the Register link beside Community Choir in Grand Junction’s What’s On. Check availability before travelling.",
+      "check": "Grand Junction lists this class as free. Check the venue’s current programme for dates and places.",
+      "url": "https://grandjunction.org.uk/whats-on/",
       "phone": "07541 477677",
       "picture": "community",
       "tags": [
@@ -9289,14 +9293,14 @@
         "Paddington",
         "beginners"
       ],
-      "lastChecked": "2026-12-12",
-      "nextReview": "2027-01-09",
+      "lastChecked": "2027-01-02",
+      "nextReview": "2027-01-30",
       "sourceUrl": "https://grandjunction.org.uk/whats-on/community-choir/",
       "sourceOwner": "Grand Junction",
-      "verificationStatus": "Automated source check. Confirm availability with the provider",
+      "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-12-12",
+        "date": "2027-01-02",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -9305,9 +9309,9 @@
           "check",
           "url"
         ],
-        "notes": "The provider page describes the activity but only shows older dates. A new term has not been confirmed.",
+        "notes": "Community Choir is listed in the current Grand Junction programme. The previous Navigator link did not open in the research tool. The venue’s current programme confirms no charge and displays a registration link. Places were not verified.",
         "evidenceUrls": [
-          "https://grandjunction.org.uk/whats-on/community-choir/"
+          "https://grandjunction.org.uk/whats-on/"
         ]
       }
     },
@@ -9318,9 +9322,9 @@
       "category": "Arts and creativity",
       "description": "A friendly textiles group for sharing knitting, sewing and craft skills.",
       "who": "Adults of all experience levels, including beginners.",
-      "access": "Contact Grand Junction to ask when you can join and how to book.",
-      "check": "The linked page shows an earlier term. Ask Grand Junction about the next dates, cost and access before travelling. Ask what you need to enrol through Westminster Adult Education Service.",
-      "url": "https://grandjunction.org.uk/whats-on/community-knit-stitch-freestyle/",
+      "access": "Enrol through Westminster Adult Education Service at its Lisson Grove Centre. Read the Grand Junction class page for what you need to bring and contact the venue if you are unsure how to enrol.",
+      "check": "Grand Junction lists this class as free. Check the class page for current dates and ask Westminster Adult Education Service about enrolment requirements and places.",
+      "url": "https://grandjunction.org.uk/whats-on/community-knit-stitch-2/",
       "phone": "07541 477677",
       "picture": "community",
       "tags": [
@@ -9330,25 +9334,26 @@
         "beginners",
         "Paddington"
       ],
-      "lastChecked": "2026-12-12",
-      "nextReview": "2027-01-09",
+      "lastChecked": "2027-01-02",
+      "nextReview": "2027-01-30",
       "sourceUrl": "https://grandjunction.org.uk/whats-on/community-knit-stitch-freestyle/",
       "sourceOwner": "Grand Junction",
-      "verificationStatus": "Automated source check. Confirm availability with the provider",
+      "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-12-12",
+        "date": "2027-01-02",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
           "access",
           "check",
-          "url"
+          "url",
+          "who"
         ],
-        "notes": "The provider page describes the activity but only shows older dates. A new term has not been confirmed.",
+        "notes": "Community Knit & Stitch is listed in the current Grand Junction programme. The previous Navigator link did not open in the research tool. The current class page confirms free attendance and enrolment via Westminster Adult Education Service. Places were not verified.",
         "evidenceUrls": [
-          "https://grandjunction.org.uk/whats-on/community-knit-stitch-freestyle/"
+          "https://grandjunction.org.uk/whats-on/community-knit-stitch-2/"
         ]
       }
     },
@@ -26091,25 +26096,25 @@
         "employment",
         "mental health"
       ],
-      "lastChecked": "2026-12-12",
-      "nextReview": "2027-01-09",
+      "lastChecked": "2027-01-02",
+      "nextReview": "2027-01-30",
       "sourceUrl": "https://www.westlondon.nhs.uk/our-services/adult/mental-health-services/Employment-Support",
       "sourceOwner": "West London NHS Trust",
-      "verificationStatus": "Automated source check. Confirm availability with the provider",
+      "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-12-12",
+        "date": "2027-01-02",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
           "who",
           "access",
-          "coverage",
           "check",
-          "url"
+          "url",
+          "coverage"
         ],
-        "notes": "The Trust describes the specialist and primary care routes, self-referral and referral with consent.",
+        "notes": "West London NHS confirms free one-to-one employment support in Ealing, Hammersmith & Fulham and Hounslow, including job search and job retention. The Trust lists self-referral, referrals with agreement, and criteria for access through primary care. No change found to the published route.",
         "evidenceUrls": [
           "https://www.westlondon.nhs.uk/our-services/adult/mental-health-services/Employment-Support"
         ]
