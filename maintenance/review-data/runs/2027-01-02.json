@@ -212,6 +212,296 @@
       "findings": [],
       "kind": "regular",
       "fingerprint": "b0b9a7e42c8aae88ed0653c0ea1802aff33db2e6645783702cea60eeb9501c50"
+    },
+    {
+      "id": "ealing-ips-employment",
+      "status": "no_change_found",
+      "summary": "West London NHS confirms free one-to-one employment support in Ealing, Hammersmith & Fulham and Hounslow, including job search and job retention. The Trust lists self-referral, referrals with agreement, and criteria for access through primary care. No change found to the published route.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "url",
+        "coverage"
+      ],
+      "sources": [
+        {
+          "url": "https://www.westlondon.nhs.uk/our-services/adult/mental-health-services/Employment-Support",
+          "ownerType": "nhs",
+          "retrieval": "page",
+          "note": "The service page confirms the specialist and primary care routes, publishes the current online referral link and team email, and sets out primary care age, GP registration and right-to-work criteria. The form was not submitted."
+        }
+      ],
+      "findings": [],
+      "kind": "regular",
+      "fingerprint": "80bae291f363aacf5ae509b4d4e57b034ca6df5df561cb0770d06d9b96d2cffd"
+    },
+    {
+      "id": "harrow-sangat-activities",
+      "status": "changes_found",
+      "summary": "The Foundation’s Burnt Oak activities page confirms yoga, bridge, knitting and older adults’ clubs. It distinguishes bookable and drop-in activities and lists the public enquiry route. The current published price for the Thursday gentle yoga is explicit; other costs and dates should be checked with the centre.",
+      "checkedFields": [
+        "name",
+        "description",
+        "who",
+        "access",
+        "check",
+        "phone",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://sangamfoundation.org.uk/activites/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The activities page gives the centre’s phone and email and distinguishes Thursday gentle yoga from the separate older women’s club yoga."
+        }
+      ],
+      "findings": [
+        {
+          "field": "check",
+          "currentValue": "Some activities need booking and others are drop-in. Check the timetable, costs and any membership or access arrangements before attending.",
+          "proposedValue": "Some activities need booking and others are drop-in. The Thursday gentle yoga page lists £7 for a drop-in session or £40 for 10 classes. Check the current timetable, costs for other activities and any membership or access arrangements before attending.",
+          "sourceUrl": "https://sangamfoundation.org.uk/activites/",
+          "reason": "Add the published fee for the named Thursday activity while retaining the advice to confirm costs for other classes.",
+          "evidence": "The provider lists Thursday gentle yoga at £40 for 10 classes or £7 a drop-in, separately from older women’s club yoga.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "86f12f72674e461870571199a1ef4e5d48ed21a996565857e61783d76c25b960"
+    },
+    {
+      "id": "westminster-grand-junction-art",
+      "status": "changes_found",
+      "summary": "Community Art for Wellbeing is listed in the current Grand Junction programme. The previous Navigator link did not open in the research tool. The current class page confirms free attendance and enrolment via Westminster Adult Education Service. Places were not verified.",
+      "checkedFields": [
+        "name",
+        "description",
+        "access",
+        "check",
+        "url",
+        "who"
+      ],
+      "sources": [
+        {
+          "url": "https://grandjunction.org.uk/whats-on/community-art-class/",
+          "ownerType": "provider",
+          "retrieval": "failed",
+          "note": "The previous listing URL did not open in the research tool."
+        },
+        {
+          "url": "https://grandjunction.org.uk/whats-on/community-art-for-wellbeing/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Grand Junction’s current class page lists a free class, shows dates from Tuesday 12 January at 10am in 2027 and states that enrolment is through Westminster Adult Education Service at Lisson Grove Centre. It does not establish that places are available."
+        }
+      ],
+      "findings": [
+        {
+          "field": "url",
+          "currentValue": "https://grandjunction.org.uk/whats-on/community-art-class/",
+          "proposedValue": "https://grandjunction.org.uk/whats-on/community-art-for-wellbeing/",
+          "sourceUrl": "https://grandjunction.org.uk/whats-on/community-art-for-wellbeing/",
+          "reason": "Direct readers to the provider’s current page for this offer.",
+          "evidence": "Grand Junction’s current class page lists a free class, shows dates from Tuesday 12 January at 10am in 2027 and states that enrolment is through Westminster Adult Education Service at Lisson Grove Centre. It does not establish that places are available.",
+          "priority": "normal"
+        },
+        {
+          "field": "access",
+          "currentValue": "Contact Grand Junction to ask when you can join and how to book.",
+          "proposedValue": "Enrol through Westminster Adult Education Service at its Lisson Grove Centre. Read the Grand Junction class page for what you need to bring and contact the venue if you are unsure how to enrol.",
+          "sourceUrl": "https://grandjunction.org.uk/whats-on/community-art-for-wellbeing/",
+          "reason": "Replace the older general enquiry instruction with the route specified on the current provider page.",
+          "evidence": "Grand Junction’s current class page lists a free class, shows dates from Tuesday 12 January at 10am in 2027 and states that enrolment is through Westminster Adult Education Service at Lisson Grove Centre. It does not establish that places are available.",
+          "priority": "normal"
+        },
+        {
+          "field": "check",
+          "currentValue": "The linked page shows an earlier term. Ask Grand Junction about the next dates, cost and access before travelling. Ask what you need to enrol through Westminster Adult Education Service.",
+          "proposedValue": "Grand Junction lists this class as free. Check the class page for current dates and ask Westminster Adult Education Service about enrolment requirements and places.",
+          "sourceUrl": "https://grandjunction.org.uk/whats-on/community-art-for-wellbeing/",
+          "reason": "Replace the old-term warning with current, sourced information about fees and checking places.",
+          "evidence": "Grand Junction’s current class page lists a free class, shows dates from Tuesday 12 January at 10am in 2027 and states that enrolment is through Westminster Adult Education Service at Lisson Grove Centre. It does not establish that places are available.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "9a39f56a057b075a5ebf2e7b238afbde729e9d38fb42b68350fbafd5904a6fb0"
+    },
+    {
+      "id": "westminster-grand-junction-chair-yoga",
+      "status": "changes_found",
+      "summary": "Chair Yoga is listed in the current Grand Junction programme. The previous Navigator link did not open in the research tool. The venue’s current programme confirms no charge and displays a registration link. Places were not verified.",
+      "checkedFields": [
+        "name",
+        "description",
+        "access",
+        "check",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://grandjunction.org.uk/whats-on/chair-yoga/",
+          "ownerType": "provider",
+          "retrieval": "failed",
+          "note": "The previous listing URL did not open in the research tool."
+        },
+        {
+          "url": "https://grandjunction.org.uk/whats-on/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The current Grand Junction programme lists Chair Yoga as free on Monday 11 January at 11:30am and displays a Register link beside that listing. It does not establish that places are available."
+        }
+      ],
+      "findings": [
+        {
+          "field": "url",
+          "currentValue": "https://grandjunction.org.uk/whats-on/chair-yoga/",
+          "proposedValue": "https://grandjunction.org.uk/whats-on/",
+          "sourceUrl": "https://grandjunction.org.uk/whats-on/",
+          "reason": "Direct readers to the provider’s current page for this offer.",
+          "evidence": "The current Grand Junction programme lists Chair Yoga as free on Monday 11 January at 11:30am and displays a Register link beside that listing. It does not establish that places are available.",
+          "priority": "normal"
+        },
+        {
+          "field": "access",
+          "currentValue": "Contact Grand Junction to ask when you can join and how to book.",
+          "proposedValue": "Use the Register link beside Chair Yoga in Grand Junction’s What’s On. Check availability before travelling.",
+          "sourceUrl": "https://grandjunction.org.uk/whats-on/",
+          "reason": "Replace the older general enquiry instruction with the route specified on the current provider page.",
+          "evidence": "The current Grand Junction programme lists Chair Yoga as free on Monday 11 January at 11:30am and displays a Register link beside that listing. It does not establish that places are available.",
+          "priority": "normal"
+        },
+        {
+          "field": "check",
+          "currentValue": "The linked page shows an earlier term. Ask Grand Junction about the next dates, cost and access before travelling.",
+          "proposedValue": "Grand Junction lists this class as free. Check the venue’s current programme for dates and places.",
+          "sourceUrl": "https://grandjunction.org.uk/whats-on/",
+          "reason": "Replace the old-term warning with current, sourced information about fees and checking places.",
+          "evidence": "The current Grand Junction programme lists Chair Yoga as free on Monday 11 January at 11:30am and displays a Register link beside that listing. It does not establish that places are available.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "6fbfe0121e0837e03e96c334f63c00c57019b9da7f3541e55e3410ff0bb07212"
+    },
+    {
+      "id": "westminster-grand-junction-choir",
+      "status": "changes_found",
+      "summary": "Community Choir is listed in the current Grand Junction programme. The previous Navigator link did not open in the research tool. The venue’s current programme confirms no charge and displays a registration link. Places were not verified.",
+      "checkedFields": [
+        "name",
+        "description",
+        "access",
+        "check",
+        "url"
+      ],
+      "sources": [
+        {
+          "url": "https://grandjunction.org.uk/whats-on/community-choir/",
+          "ownerType": "provider",
+          "retrieval": "failed",
+          "note": "The previous listing URL did not open in the research tool."
+        },
+        {
+          "url": "https://grandjunction.org.uk/whats-on/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "The current Grand Junction programme lists Community Choir as free on Monday 11 January at 6pm and displays a Register link beside that listing. It does not establish that places are available."
+        }
+      ],
+      "findings": [
+        {
+          "field": "url",
+          "currentValue": "https://grandjunction.org.uk/whats-on/community-choir/",
+          "proposedValue": "https://grandjunction.org.uk/whats-on/",
+          "sourceUrl": "https://grandjunction.org.uk/whats-on/",
+          "reason": "Direct readers to the provider’s current page for this offer.",
+          "evidence": "The current Grand Junction programme lists Community Choir as free on Monday 11 January at 6pm and displays a Register link beside that listing. It does not establish that places are available.",
+          "priority": "normal"
+        },
+        {
+          "field": "access",
+          "currentValue": "Contact Grand Junction to ask when you can join and how to book.",
+          "proposedValue": "Use the Register link beside Community Choir in Grand Junction’s What’s On. Check availability before travelling.",
+          "sourceUrl": "https://grandjunction.org.uk/whats-on/",
+          "reason": "Replace the older general enquiry instruction with the route specified on the current provider page.",
+          "evidence": "The current Grand Junction programme lists Community Choir as free on Monday 11 January at 6pm and displays a Register link beside that listing. It does not establish that places are available.",
+          "priority": "normal"
+        },
+        {
+          "field": "check",
+          "currentValue": "The linked page shows an earlier term. Ask Grand Junction about the next dates, cost and access before travelling.",
+          "proposedValue": "Grand Junction lists this class as free. Check the venue’s current programme for dates and places.",
+          "sourceUrl": "https://grandjunction.org.uk/whats-on/",
+          "reason": "Replace the old-term warning with current, sourced information about fees and checking places.",
+          "evidence": "The current Grand Junction programme lists Community Choir as free on Monday 11 January at 6pm and displays a Register link beside that listing. It does not establish that places are available.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "e51215450a484bbb8f673f2c1c2da070108d62d8688e7e5e28100e8ec7122983"
+    },
+    {
+      "id": "westminster-grand-junction-knit",
+      "status": "changes_found",
+      "summary": "Community Knit & Stitch is listed in the current Grand Junction programme. The previous Navigator link did not open in the research tool. The current class page confirms free attendance and enrolment via Westminster Adult Education Service. Places were not verified.",
+      "checkedFields": [
+        "name",
+        "description",
+        "access",
+        "check",
+        "url",
+        "who"
+      ],
+      "sources": [
+        {
+          "url": "https://grandjunction.org.uk/whats-on/community-knit-stitch-freestyle/",
+          "ownerType": "provider",
+          "retrieval": "failed",
+          "note": "The previous listing URL did not open in the research tool."
+        },
+        {
+          "url": "https://grandjunction.org.uk/whats-on/community-knit-stitch-2/",
+          "ownerType": "provider",
+          "retrieval": "page",
+          "note": "Grand Junction’s current class page lists a free class, shows dates from Tuesday 12 January at 12:30pm in 2027 and states that enrolment is through Westminster Adult Education Service at Lisson Grove Centre. It does not establish that places are available."
+        }
+      ],
+      "findings": [
+        {
+          "field": "url",
+          "currentValue": "https://grandjunction.org.uk/whats-on/community-knit-stitch-freestyle/",
+          "proposedValue": "https://grandjunction.org.uk/whats-on/community-knit-stitch-2/",
+          "sourceUrl": "https://grandjunction.org.uk/whats-on/community-knit-stitch-2/",
+          "reason": "Direct readers to the provider’s current page for this offer.",
+          "evidence": "Grand Junction’s current class page lists a free class, shows dates from Tuesday 12 January at 12:30pm in 2027 and states that enrolment is through Westminster Adult Education Service at Lisson Grove Centre. It does not establish that places are available.",
+          "priority": "normal"
+        },
+        {
+          "field": "access",
+          "currentValue": "Contact Grand Junction to ask when you can join and how to book.",
+          "proposedValue": "Enrol through Westminster Adult Education Service at its Lisson Grove Centre. Read the Grand Junction class page for what you need to bring and contact the venue if you are unsure how to enrol.",
+          "sourceUrl": "https://grandjunction.org.uk/whats-on/community-knit-stitch-2/",
+          "reason": "Replace the older general enquiry instruction with the route specified on the current provider page.",
+          "evidence": "Grand Junction’s current class page lists a free class, shows dates from Tuesday 12 January at 12:30pm in 2027 and states that enrolment is through Westminster Adult Education Service at Lisson Grove Centre. It does not establish that places are available.",
+          "priority": "normal"
+        },
+        {
+          "field": "check",
+          "currentValue": "The linked page shows an earlier term. Ask Grand Junction about the next dates, cost and access before travelling. Ask what you need to enrol through Westminster Adult Education Service.",
+          "proposedValue": "Grand Junction lists this class as free. Check the class page for current dates and ask Westminster Adult Education Service about enrolment requirements and places.",
+          "sourceUrl": "https://grandjunction.org.uk/whats-on/community-knit-stitch-2/",
+          "reason": "Replace the old-term warning with current, sourced information about fees and checking places.",
+          "evidence": "Grand Junction’s current class page lists a free class, shows dates from Tuesday 12 January at 12:30pm in 2027 and states that enrolment is through Westminster Adult Education Service at Lisson Grove Centre. It does not establish that places are available.",
+          "priority": "normal"
+        }
+      ],
+      "kind": "regular",
+      "fingerprint": "22dcaa2f2a95ded9617ffa8181f28ab73a4603e4c9f9503a675dcc631bf270ca"
     }
   ]
 }

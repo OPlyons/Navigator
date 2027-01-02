@@ -36,6 +36,114 @@ Field: **access**
 - Source: <https://www.westlondon.nhs.uk/Ealing-talking-therapies>
 - First found: 2026-12-26; last seen: 2026-12-26.
 
+### Grand Junction — chair yoga — westminster
+Field: **url**
+- Current: https://grandjunction.org.uk/whats-on/chair-yoga/
+- Suggested: https://grandjunction.org.uk/whats-on/
+- Why: Direct readers to the provider’s current page for this offer.
+- Evidence summary: The current Grand Junction programme lists Chair Yoga as free on Monday 11 January at 11:30am and displays a Register link beside that listing. It does not establish that places are available.
+- Source: <https://grandjunction.org.uk/whats-on/>
+- First found: 2027-01-02; last seen: 2027-01-02.
+
+### Grand Junction — chair yoga — westminster
+Field: **access**
+- Current: Contact Grand Junction to ask when you can join and how to book.
+- Suggested: Use the Register link beside Chair Yoga in Grand Junction’s What’s On. Check availability before travelling.
+- Why: Replace the older general enquiry instruction with the route specified on the current provider page.
+- Evidence summary: The current Grand Junction programme lists Chair Yoga as free on Monday 11 January at 11:30am and displays a Register link beside that listing. It does not establish that places are available.
+- Source: <https://grandjunction.org.uk/whats-on/>
+- First found: 2027-01-02; last seen: 2027-01-02.
+
+### Grand Junction — chair yoga — westminster
+Field: **check**
+- Current: The linked page shows an earlier term. Ask Grand Junction about the next dates, cost and access before travelling.
+- Suggested: Grand Junction lists this class as free. Check the venue’s current programme for dates and places.
+- Why: Replace the old-term warning with current, sourced information about fees and checking places.
+- Evidence summary: The current Grand Junction programme lists Chair Yoga as free on Monday 11 January at 11:30am and displays a Register link beside that listing. It does not establish that places are available.
+- Source: <https://grandjunction.org.uk/whats-on/>
+- First found: 2027-01-02; last seen: 2027-01-02.
+
+### Grand Junction — Community Art for Wellbeing — westminster
+Field: **url**
+- Current: https://grandjunction.org.uk/whats-on/community-art-class/
+- Suggested: https://grandjunction.org.uk/whats-on/community-art-for-wellbeing/
+- Why: Direct readers to the provider’s current page for this offer.
+- Evidence summary: Grand Junction’s current class page lists a free class, shows dates from Tuesday 12 January at 10am in 2027 and states that enrolment is through Westminster Adult Education Service at Lisson Grove Centre. It does not establish that places are available.
+- Source: <https://grandjunction.org.uk/whats-on/community-art-for-wellbeing/>
+- First found: 2027-01-02; last seen: 2027-01-02.
+
+### Grand Junction — Community Art for Wellbeing — westminster
+Field: **access**
+- Current: Contact Grand Junction to ask when you can join and how to book.
+- Suggested: Enrol through Westminster Adult Education Service at its Lisson Grove Centre. Read the Grand Junction class page for what you need to bring and contact the venue if you are unsure how to enrol.
+- Why: Replace the older general enquiry instruction with the route specified on the current provider page.
+- Evidence summary: Grand Junction’s current class page lists a free class, shows dates from Tuesday 12 January at 10am in 2027 and states that enrolment is through Westminster Adult Education Service at Lisson Grove Centre. It does not establish that places are available.
+- Source: <https://grandjunction.org.uk/whats-on/community-art-for-wellbeing/>
+- First found: 2027-01-02; last seen: 2027-01-02.
+
+### Grand Junction — Community Art for Wellbeing — westminster
+Field: **check**
+- Current: The linked page shows an earlier term. Ask Grand Junction about the next dates, cost and access before travelling. Ask what you need to enrol through Westminster Adult Education Service.
+- Suggested: Grand Junction lists this class as free. Check the class page for current dates and ask Westminster Adult Education Service about enrolment requirements and places.
+- Why: Replace the old-term warning with current, sourced information about fees and checking places.
+- Evidence summary: Grand Junction’s current class page lists a free class, shows dates from Tuesday 12 January at 10am in 2027 and states that enrolment is through Westminster Adult Education Service at Lisson Grove Centre. It does not establish that places are available.
+- Source: <https://grandjunction.org.uk/whats-on/community-art-for-wellbeing/>
+- First found: 2027-01-02; last seen: 2027-01-02.
+
+### Grand Junction — community choir — westminster
+Field: **url**
+- Current: https://grandjunction.org.uk/whats-on/community-choir/
+- Suggested: https://grandjunction.org.uk/whats-on/
+- Why: Direct readers to the provider’s current page for this offer.
+- Evidence summary: The current Grand Junction programme lists Community Choir as free on Monday 11 January at 6pm and displays a Register link beside that listing. It does not establish that places are available.
+- Source: <https://grandjunction.org.uk/whats-on/>
+- First found: 2027-01-02; last seen: 2027-01-02.
+
+### Grand Junction — community choir — westminster
+Field: **access**
+- Current: Contact Grand Junction to ask when you can join and how to book.
+- Suggested: Use the Register link beside Community Choir in Grand Junction’s What’s On. Check availability before travelling.
+- Why: Replace the older general enquiry instruction with the route specified on the current provider page.
+- Evidence summary: The current Grand Junction programme lists Community Choir as free on Monday 11 January at 6pm and displays a Register link beside that listing. It does not establish that places are available.
+- Source: <https://grandjunction.org.uk/whats-on/>
+- First found: 2027-01-02; last seen: 2027-01-02.
+
+### Grand Junction — community choir — westminster
+Field: **check**
+- Current: The linked page shows an earlier term. Ask Grand Junction about the next dates, cost and access before travelling.
+- Suggested: Grand Junction lists this class as free. Check the venue’s current programme for dates and places.
+- Why: Replace the old-term warning with current, sourced information about fees and checking places.
+- Evidence summary: The current Grand Junction programme lists Community Choir as free on Monday 11 January at 6pm and displays a Register link beside that listing. It does not establish that places are available.
+- Source: <https://grandjunction.org.uk/whats-on/>
+- First found: 2027-01-02; last seen: 2027-01-02.
+
+### Grand Junction — Community Knit and Stitch — westminster
+Field: **url**
+- Current: https://grandjunction.org.uk/whats-on/community-knit-stitch-freestyle/
+- Suggested: https://grandjunction.org.uk/whats-on/community-knit-stitch-2/
+- Why: Direct readers to the provider’s current page for this offer.
+- Evidence summary: Grand Junction’s current class page lists a free class, shows dates from Tuesday 12 January at 12:30pm in 2027 and states that enrolment is through Westminster Adult Education Service at Lisson Grove Centre. It does not establish that places are available.
+- Source: <https://grandjunction.org.uk/whats-on/community-knit-stitch-2/>
+- First found: 2027-01-02; last seen: 2027-01-02.
+
+### Grand Junction — Community Knit and Stitch — westminster
+Field: **access**
+- Current: Contact Grand Junction to ask when you can join and how to book.
+- Suggested: Enrol through Westminster Adult Education Service at its Lisson Grove Centre. Read the Grand Junction class page for what you need to bring and contact the venue if you are unsure how to enrol.
+- Why: Replace the older general enquiry instruction with the route specified on the current provider page.
+- Evidence summary: Grand Junction’s current class page lists a free class, shows dates from Tuesday 12 January at 12:30pm in 2027 and states that enrolment is through Westminster Adult Education Service at Lisson Grove Centre. It does not establish that places are available.
+- Source: <https://grandjunction.org.uk/whats-on/community-knit-stitch-2/>
+- First found: 2027-01-02; last seen: 2027-01-02.
+
+### Grand Junction — Community Knit and Stitch — westminster
+Field: **check**
+- Current: The linked page shows an earlier term. Ask Grand Junction about the next dates, cost and access before travelling. Ask what you need to enrol through Westminster Adult Education Service.
+- Suggested: Grand Junction lists this class as free. Check the class page for current dates and ask Westminster Adult Education Service about enrolment requirements and places.
+- Why: Replace the old-term warning with current, sourced information about fees and checking places.
+- Evidence summary: Grand Junction’s current class page lists a free class, shows dates from Tuesday 12 January at 12:30pm in 2027 and states that enrolment is through Westminster Adult Education Service at Lisson Grove Centre. It does not establish that places are available.
+- Source: <https://grandjunction.org.uk/whats-on/community-knit-stitch-2/>
+- First found: 2027-01-02; last seen: 2027-01-02.
+
 ### Little Wormwood Scrubs — all ability cycling — kensington-chelsea
 Field: **who**
 - Current: People of any age or physical ability; the club is designed for people with learning, physical or sensory disabilities, and family members and carers are welcome.
@@ -45,13 +153,13 @@ Field: **who**
 - Source: <https://www.bikeworks.org.uk/all-ability/little-wormwood-scrubs/>
 - First found: 2026-12-26; last seen: 2026-12-26.
 
-### Serpentine — beginner and improver running — westminster
+### Sangam Foundation — community activities — harrow
 Field: **check**
-- Current: Check dates and remaining places before joining the club. Couch to 5k is free. Beginners and 10k Improvers require membership.
-- Suggested: Check dates and remaining places before joining. Couch to 5k is free and does not require membership. Beginners and 10k Improvers are free for club members. Membership costs £45 a year (£20 for concessions).
-- Why: Give readers the membership cost before they decide whether to join a course.
-- Evidence summary: The club course page lists the two annual membership rates and states that these two courses are free for members.
-- Source: <https://www.serpentine.org.uk/beginner-runners/>
+- Current: Some activities need booking and others are drop-in. Check the timetable, costs and any membership or access arrangements before attending.
+- Suggested: Some activities need booking and others are drop-in. The Thursday gentle yoga page lists £7 for a drop-in session or £40 for 10 classes. Check the current timetable, costs for other activities and any membership or access arrangements before attending.
+- Why: Add the published fee for the named Thursday activity while retaining the advice to confirm costs for other classes.
+- Evidence summary: The provider lists Thursday gentle yoga at £40 for 10 classes or £7 a drop-in, separately from older women’s club yoga.
+- Source: <https://sangamfoundation.org.uk/activites/>
 - First found: 2027-01-02; last seen: 2027-01-02.
 
 
