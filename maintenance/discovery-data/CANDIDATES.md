@@ -1,7 +1,7 @@
 # New resource suggestions
 
 Last saved search: 2027-01-02. 228 of 300 area/category combinations attempted.
-31 resources await publication. Search coverage is limited, not exhaustive.
+27 resources await publication. Search coverage is limited, not exhaustive.
 
 Candidates are public-source research only. They have not been added to the public directory. Eligible additions publish automatically after the normal quality checks; uncertain cases remain flagged. Existing listing reviews have their own progress and limits.
 
@@ -372,57 +372,4 @@ Category: Culture, identity and belonging
 - Evidence: Westminster Council's current page establishes an open community venue with a clear address, hours and drop-in route, plus regular creative, cultural and social activities intended to connect local residents.
 - Limitations: The current page does not state that every activity is free or publish complete booking, age and accessibility details for each session. People should check the latest programme before attending.
 - Source: <https://www.westminster.gov.uk/leisure-libraries-and-community/community-hubs/lilestone-street-community-hub> — The current council page describes the Church Street location, regular public opening hours, drop-in access, community café, free creative sessions, social groups, cultural events, family activity and current contact route.
-
-## Hounslow Parent Carers Forum — hounslow
-Candidate: discovery-3b1c3f5f9fd5872f1bf2. Source checked: 2027-01-02.
-Category: Carers and family
-- What it offers: An independent parent-carer group offering workshops, information sessions and opportunities for families to help shape local education, health and social care services.
-- Who: Parents and carers of children and young people with special educational needs or disabilities in Hounslow.
-- Access: Use the application link on the forum’s About page to apply for free membership. The same page has contact details for questions about joining.
-- Costs/checks: Ask the forum which meetings or workshops are coming up and what access arrangements are available.
-- Coverage: Families connected with special educational needs and disability services in Hounslow.
-- Website: <https://hounslowpcf.co.uk/about/>
-- Evidence: The forum’s own page gives a distinct, practical route for Hounslow families with SEND to access information and take part in workshops and feedback sessions.
-- Limitations: Session dates, age cut-offs and accessibility arrangements were not confirmed.
-- Source: <https://hounslowpcf.co.uk/about/> — The forum describes its local audience, activities, free membership and application route.
-
-## Olive Branch — Hounslow homelessness drop-in — hounslow
-Candidate: discovery-e01aca375141516cb505. Source checked: 2027-01-02.
-Category: Housing and homelessness
-- What it offers: A community drop-in offering practical support for people facing a housing crisis. The project offers food, showers and clothing and works with local organisations to help people move towards stable housing.
-- Who: People facing homelessness or a housing crisis who need practical support in Hounslow.
-- Access: Use the email on the provider page to check when the drop-in is open and ask how to attend.
-- Costs/checks: Confirm the session time with the project before travelling, as published hours differ.
-- Coverage: A local drop-in on Hounslow High Street.
-- Website: <https://hthounslow.org.uk/olivebranch>
-- Evidence: The provider describes an ongoing homelessness drop-in distinct from the council Housing Options route. An NHS leaflet identifies the Hounslow High Street location, but the two sources give different drop-in hours.
-- Limitations: Current opening times, any referral requirements for particular support and accessibility were not confirmed.
-- Source: <https://hthounslow.org.uk/olivebranch> — The project’s page describes the regular drop-in, the practical support it offers and a direct enquiry email.
-- Source: <https://www.chelwest.nhs.uk/your-visit/patient-leaflets/medicine-services/hounslow-homeless-services> — The trust’s public leaflet confirms the centre’s High Street location and lists food and washing facilities. Its hours differ from those on the provider page.
-
-## Citizens Advice Kensington & Chelsea — volunteering — kensington-chelsea
-Candidate: discovery-027ea99c627f4bea2703. Source checked: 2027-01-02.
-Category: Learning, work and volunteering
-- What it offers: Voluntary client support roles with training and guidance. Examples include helping people understand which services can help and supporting clients with forms.
-- Who: People over 18 interested in volunteering. Citizens Advice asks people who have received its support to wait six months before applying.
-- Access: Read the current roles and use the application link on the volunteering page. The provider says applicants attend an interview.
-- Costs/checks: Check current vacancies and the time commitment for the role. The provider says it pays volunteer travel expenses.
-- Coverage: Local volunteering with Citizens Advice Kensington & Chelsea, supporting people using its services.
-- Website: <https://www.citizensadvicekc.org.uk/volunteer-with-us>
-- Evidence: The local advice charity gives a specific volunteering route and lists work supporting Kensington and Chelsea residents, separate from its advice access routes.
-- Limitations: Individual placements, access arrangements and whether applicants must live in the borough were not confirmed.
-- Source: <https://www.citizensadvicekc.org.uk/volunteer-with-us> — The provider describes current role types, training, age and waiting criteria, travel expenses and the application and interview process.
-
-## Volunteer Centre Kensington & Chelsea — Wellbeing Gardening Group — kensington-chelsea
-Candidate: discovery-d1b5360285dcac0e014c. Source checked: 2027-01-02.
-Category: Nature and outdoors
-- What it offers: A gardening group that meets in North Kensington to look after a community space. Beginners are welcome, and indoor planting is available on rainy days.
-- Who: People interested in gardening and meeting others. No gardening experience is needed.
-- Access: Contact the Wellbeing team using the number on the provider page to ask about joining.
-- Costs/checks: Ask for the meeting point, current session times, costs and any access arrangements before travelling.
-- Coverage: The group meets in North Kensington.
-- Website: <https://voluntarywork.org.uk/activities/wellbeing-gardening/>
-- Evidence: The provider has a dedicated page for practical gardening and social contact in North Kensington with beginner access and its own joining route.
-- Limitations: The precise meeting point, detailed eligibility, access arrangements and costs were not confirmed in the page text.
-- Source: <https://voluntarywork.org.uk/activities/wellbeing-gardening/> — The provider gives a regular group, its North Kensington location, an alternative rainy-day activity and a direct joining contact.
 

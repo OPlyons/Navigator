@@ -9005,7 +9005,7 @@
     },
     {
       "id": "discovery-3b1c3f5f9fd5872f1bf2",
-      "status": "proposed",
+      "status": "added",
       "firstSeen": "2027-01-02",
       "sourceCheckedOn": "2027-01-02",
       "resource": {
@@ -9038,11 +9038,14 @@
         "coverage"
       ],
       "evidence": "The forum’s own page gives a distinct, practical route for Hounslow families with SEND to access information and take part in workshops and feedback sessions.",
-      "limitations": "Session dates, age cut-offs and accessibility arrangements were not confirmed."
+      "limitations": "Session dates, age cut-offs and accessibility arrangements were not confirmed.",
+      "publishedResourceId": "hounslow-discovered-552396a6f971",
+      "publishedCommit": "a22cdb97d855fd20f62d1935618bb8f0db248bf5",
+      "publishedOn": "2027-01-02"
     },
     {
       "id": "discovery-e01aca375141516cb505",
-      "status": "proposed",
+      "status": "added",
       "firstSeen": "2027-01-02",
       "sourceCheckedOn": "2027-01-02",
       "resource": {
@@ -9081,11 +9084,14 @@
         "coverage"
       ],
       "evidence": "The provider describes an ongoing homelessness drop-in distinct from the council Housing Options route. An NHS leaflet identifies the Hounslow High Street location, but the two sources give different drop-in hours.",
-      "limitations": "Current opening times, any referral requirements for particular support and accessibility were not confirmed."
+      "limitations": "Current opening times, any referral requirements for particular support and accessibility were not confirmed.",
+      "publishedResourceId": "hounslow-discovered-b0a33e946e8d",
+      "publishedCommit": "a22cdb97d855fd20f62d1935618bb8f0db248bf5",
+      "publishedOn": "2027-01-02"
     },
     {
       "id": "discovery-027ea99c627f4bea2703",
-      "status": "proposed",
+      "status": "added",
       "firstSeen": "2027-01-02",
       "sourceCheckedOn": "2027-01-02",
       "resource": {
@@ -9118,11 +9124,14 @@
         "coverage"
       ],
       "evidence": "The local advice charity gives a specific volunteering route and lists work supporting Kensington and Chelsea residents, separate from its advice access routes.",
-      "limitations": "Individual placements, access arrangements and whether applicants must live in the borough were not confirmed."
+      "limitations": "Individual placements, access arrangements and whether applicants must live in the borough were not confirmed.",
+      "publishedResourceId": "kensington-chelsea-discovered-4f1ea35b3608",
+      "publishedCommit": "a22cdb97d855fd20f62d1935618bb8f0db248bf5",
+      "publishedOn": "2027-01-02"
     },
     {
       "id": "discovery-d1b5360285dcac0e014c",
-      "status": "proposed",
+      "status": "added",
       "firstSeen": "2027-01-02",
       "sourceCheckedOn": "2027-01-02",
       "resource": {
@@ -9155,7 +9164,10 @@
         "coverage"
       ],
       "evidence": "The provider has a dedicated page for practical gardening and social contact in North Kensington with beginner access and its own joining route.",
-      "limitations": "The precise meeting point, detailed eligibility, access arrangements and costs were not confirmed in the page text."
+      "limitations": "The precise meeting point, detailed eligibility, access arrangements and costs were not confirmed in the page text.",
+      "publishedResourceId": "kensington-chelsea-discovered-e975113323ee",
+      "publishedCommit": "a22cdb97d855fd20f62d1935618bb8f0db248bf5",
+      "publishedOn": "2027-01-02"
     }
   ]
 }
