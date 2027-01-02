@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "kind": "source_reviews",
+  "sourceDay": "2027-01-02",
+  "applied": [
+    {
+      "id": "brent-cycling-campaign",
+      "checkedOn": "2027-01-02",
+      "fields": [],
+      "beforeFingerprint": "863d765eb84abbebda03e1bf6646a89530996829330321fabfa04546eab95174",
+      "afterFingerprint": "863d765eb84abbebda03e1bf6646a89530996829330321fabfa04546eab95174"
+    },
+    {
+      "id": "ealing-talking-therapies",
+      "checkedOn": "2027-01-02",
+      "fields": [],
+      "beforeFingerprint": "c85587d27ec5512eec7070ba3ec601a3aec87f16424e9d7435eec6254ae53b46",
+      "afterFingerprint": "c85587d27ec5512eec7070ba3ec601a3aec87f16424e9d7435eec6254ae53b46"
+    },
+    {
+      "id": "harrow-dawn-counselling",
+      "checkedOn": "2027-01-02",
+      "fields": [],
+      "beforeFingerprint": "81cd2cdb74c9dc7983f29afa77d00df8f26f79b57d10f9fb58fc0035cc28ccf5",
+      "afterFingerprint": "81cd2cdb74c9dc7983f29afa77d00df8f26f79b57d10f9fb58fc0035cc28ccf5"
+    },
+    {
+      "id": "kensington-chelsea-all-ability-cycling",
+      "checkedOn": "2027-01-02",
+      "fields": [],
+      "beforeFingerprint": "33e00e1f03c42a46c378fc92a60e392b53f0bc5e99228604d9530592f9d59cd3",
+      "afterFingerprint": "33e00e1f03c42a46c378fc92a60e392b53f0bc5e99228604d9530592f9d59cd3"
+    },
+    {
+      "id": "surrey-warmth-matters",
+      "checkedOn": "2027-01-02",
+      "fields": [],
+      "beforeFingerprint": "7959cec0fa0de0b8bed1bac694eb23d484cdeb9e0fe48cb6113cc80687c65c85",
+      "afterFingerprint": "7959cec0fa0de0b8bed1bac694eb23d484cdeb9e0fe48cb6113cc80687c65c85"
+    },
+    {
+      "id": "westminster-serpentine-beginners",
+      "checkedOn": "2027-01-02",
+      "fields": [
+        "check"
+      ],
+      "beforeFingerprint": "cd80b6e1e7d9baf9828c24c53d5f0aa91a943a76f8b41e811c29d89504ef8366",
+      "afterFingerprint": "178f9b0b6d465d35b0aa02f244633afddce63af36e2d08e53fab0d0d3680e91b"
+    },
+    {
+      "id": "ealing-greenford-medina-mosque",
+      "checkedOn": "2027-01-02",
+      "fields": [],
+      "beforeFingerprint": "b0b9a7e42c8aae88ed0653c0ea1802aff33db2e6645783702cea60eeb9501c50",
+      "afterFingerprint": "b0b9a7e42c8aae88ed0653c0ea1802aff33db2e6645783702cea60eeb9501c50"
+    }
+  ],
+  "skipped": []
+}

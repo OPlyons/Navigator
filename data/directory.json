@@ -865,26 +865,24 @@
         "social",
         "volunteering"
       ],
-      "lastChecked": "2027-01-01",
-      "nextReview": "2027-01-29",
+      "lastChecked": "2027-01-02",
+      "nextReview": "2027-01-30",
       "sourceUrl": "https://www.brent.gov.uk/parks-leisure-and-healthy-living/sports-clubs-and-activities/sport-activity-finder/brent-cycling-campaign-formerly-brent-cyclists",
       "sourceOwner": "Brent Council",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
-          "who",
           "access",
           "url"
         ],
-        "notes": "Brent Council and London Cycling Campaign confirm the named local group, rides and social events, the public group email and the usual first Tuesday online meeting at 7pm. The local group’s separate website did not load. Specific ride dates, costs, places and access arrangements were not verified.",
+        "notes": "Brent Council confirms local rides and social events, the public email for the group and the monthly first-Tuesday online meeting at 7pm. Check individual ride arrangements with the group.",
         "evidenceUrls": [
-          "https://www.brent.gov.uk/parks-leisure-and-healthy-living/sports-clubs-and-activities/sport-activity-finder/brent-cycling-campaign-formerly-brent-cyclists",
-          "https://lcc.org.uk/groups/lcc-local-groups/"
+          "https://www.brent.gov.uk/parks-leisure-and-healthy-living/sports-clubs-and-activities/sport-activity-finder/brent-cycling-campaign-formerly-brent-cyclists"
         ]
       }
     },
@@ -7452,8 +7450,8 @@
         "disability",
         "carers"
       ],
-      "lastChecked": "2027-01-01",
-      "nextReview": "2027-01-29",
+      "lastChecked": "2027-01-02",
+      "nextReview": "2027-01-30",
       "sourceUrl": "https://www.rbkc.gov.uk/streets-and-transport/getting-around/cycling-e-scooters-and-walking/all-ability-cycling-club",
       "sourceOwner": "Royal Borough of Kensington and Chelsea",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -7462,7 +7460,7 @@
         "carers"
       ],
       "sourceCheck": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -7472,10 +7470,10 @@
           "phone",
           "url"
         ],
-        "notes": "Bikeworks confirms that Little Wormwood Scrubs will not reopen in January 2027 and remains closed until further notice because funding is not in place. The provider page is the place to check for reopening news. The council still displays older session information; it confirms the adapted cycles and both pages display the same main phone. Future eligibility and charges were not verified.",
+        "notes": "Bikeworks still says the Little Wormwood Scrubs club will not reopen in January and is closed until further notice. The council page still describes the adapted cycle offer; its timetable is not reliable during the closure. Eligibility for a future reopening remains unresolved.",
         "evidenceUrls": [
-          "https://www.bikeworks.org.uk/all-ability/little-wormwood-scrubs/",
-          "https://www.rbkc.gov.uk/streets-and-transport/getting-around/cycling-e-scooters-and-walking/all-ability-cycling-club"
+          "https://www.rbkc.gov.uk/streets-and-transport/getting-around/cycling-e-scooters-and-walking/all-ability-cycling-club",
+          "https://www.bikeworks.org.uk/all-ability/little-wormwood-scrubs/"
         ]
       }
     },
@@ -10437,7 +10435,7 @@
       "description": "Coached courses for starting running, returning after a break or building distance.",
       "who": "Adults; the course page explains the starting level for each group.",
       "access": "Choose a course on the club website. When registration opens, follow the sign-up link or email the team with questions.",
-      "check": "Check dates and remaining places before joining the club. Couch to 5k is free. Beginners and 10k Improvers require membership.",
+      "check": "Check dates and remaining places before joining. Couch to 5k is free and does not require membership. Beginners and 10k Improvers are free for club members. Membership costs £45 a year (£20 for concessions).",
       "url": "https://www.serpentine.org.uk/beginner-runners/",
       "phone": "",
       "picture": "community",
@@ -10448,14 +10446,14 @@
         "Hyde Park",
         "concessions"
       ],
-      "lastChecked": "2026-12-12",
-      "nextReview": "2027-01-09",
+      "lastChecked": "2027-01-02",
+      "nextReview": "2027-01-30",
       "sourceUrl": "https://www.serpentine.org.uk/beginner-runners/",
       "sourceOwner": "Serpentine Running and Triathlon Club",
-      "verificationStatus": "Automated source check. Confirm availability with the provider",
+      "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-12-12",
+        "date": "2027-01-02",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -10464,7 +10462,7 @@
           "check",
           "url"
         ],
-        "notes": "Registration for Beginners was open on 12 December. The provider lists a planned start of 30 January 2027.",
+        "notes": "Serpentine confirms the three running courses, website sign-up and membership requirements. Its course page gives the annual membership price for Beginners and 10k Improvers. Dates and live places are left to the club page.",
         "evidenceUrls": [
           "https://www.serpentine.org.uk/beginner-runners/"
         ]
@@ -23082,26 +23080,27 @@
         "fuel poverty",
         "grants"
       ],
-      "lastChecked": "2026-12-12",
-      "nextReview": "2027-01-09",
+      "lastChecked": "2027-01-02",
+      "nextReview": "2027-01-30",
       "sourceUrl": "https://surreyca.org.uk/strengthening-communities/warmth-matters/",
       "sourceOwner": "Surrey Community Action",
-      "verificationStatus": "Automated source check. Confirm availability with the provider",
+      "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2026-12-12",
+        "date": "2027-01-02",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
+          "who",
           "access",
           "phone",
-          "check",
           "url"
         ],
-        "notes": "The current project page gives the Monday helpline number and hours. Holiday exceptions have not been confirmed.",
+        "notes": "Surrey Community Action confirms household energy and fuel poverty advice across Surrey, local advice sessions and Monday telephone advice from 10am to 2pm. Its launch notice confirms the advice line is free; holiday hours and individual scheme eligibility were not established.",
         "evidenceUrls": [
-          "https://surreyca.org.uk/strengthening-communities/warmth-matters/"
+          "https://surreyca.org.uk/strengthening-communities/warmth-matters/",
+          "https://surreyca.org.uk/warmth-matters-helpline-launches/"
         ]
       }
     },
@@ -24867,14 +24866,14 @@
         "therapy",
         "self-referral"
       ],
-      "lastChecked": "2027-01-01",
-      "nextReview": "2027-01-29",
+      "lastChecked": "2027-01-02",
+      "nextReview": "2027-01-30",
       "sourceUrl": "https://www.westlondon.nhs.uk/Ealing-talking-therapies",
       "sourceOwner": "West London NHS Trust",
       "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [],
       "sourceCheck": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "method": "automated",
         "checkedFields": [
           "name",
@@ -24883,10 +24882,9 @@
           "phone",
           "url"
         ],
-        "notes": "West London NHS Trust confirms free NHS talking therapies, an initial assessment and the listed service phone. The form states Ealing residence or GP registration and asks for GP details, while the trust’s adult self-referral guidance asks for registration with an Ealing GP. The GP or CAMHS route for ages 16–17 is explicit. Adult eligibility and access without a local GP remain unconfirmed.",
+        "notes": "West London NHS confirms free talking therapies, an assessment and the team’s contact number. The NHS page differs between its overview and its self-referral section on the route for residents without an Ealing GP. That access issue remains open.",
         "evidenceUrls": [
-          "https://www.westlondon.nhs.uk/Ealing-talking-therapies",
-          "https://gateway.mayden.co.uk/referral-v2/4bfa5498-d156-4b6c-9cd4-1490d248ff94"
+          "https://www.westlondon.nhs.uk/Ealing-talking-therapies"
         ]
       }
     },
@@ -25336,25 +25334,25 @@
         "worship",
         "visits"
       ],
-      "lastChecked": "2026-12-12",
-      "nextReview": "2027-01-09",
+      "lastChecked": "2027-01-02",
+      "nextReview": "2027-01-30",
       "sourceUrl": "https://www.wlicgreenfordmosque.com/visits-and-tours",
       "sourceOwner": "West London Islamic Centre Greenford Medina Mosque",
-      "verificationStatus": "Automated source check. Confirm availability with the provider",
+      "verificationStatus": "Automated source check; current availability not confirmed",
       "audiences": [
         "culture-faith"
       ],
       "sourceCheck": {
-        "date": "2026-12-12",
+        "date": "2027-01-02",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
-          "phone",
           "access",
+          "phone",
           "url"
         ],
-        "notes": "The current visits page lists the office number and requires advance booking in writing.",
+        "notes": "The mosque’s Visits and Tours page confirms it welcomes visitors, requires bookings in advance and in writing through the office, and lists the same phone and email. Individual charges or visit availability were not confirmed.",
         "evidenceUrls": [
           "https://www.wlicgreenfordmosque.com/visits-and-tours"
         ]
@@ -33437,8 +33435,8 @@
         "family",
         "Harrow"
       ],
-      "lastChecked": "2027-01-01",
-      "nextReview": "2027-01-29",
+      "lastChecked": "2027-01-02",
+      "nextReview": "2027-01-30",
       "sourceUrl": "https://www.dawncharitabletrust.org.uk/counselling-services/",
       "sourceOwner": "DAWN Charitable Trust",
       "verificationStatus": "Automated source check; current availability not confirmed",
@@ -33452,19 +33450,17 @@
         "talking-therapies"
       ],
       "sourceCheck": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "method": "automated",
         "checkedFields": [
           "name",
           "description",
           "who",
-          "check",
-          "coverage"
+          "check"
         ],
-        "notes": "Harrow Council and DAWN’s public service profile both list counselling for Harrow residents including children from age 13, in several languages, with fees on a sliding scale. The profile confirms both women-only and gender-neutral appointment options. DAWN’s own counselling page was not readable. The phone discrepancy and current appointment availability were not resolved.",
+        "notes": "Harrow Council confirms counselling in several languages for Harrow residents, including children aged 13 and over, and sliding-scale fees. The provider service page was unreadable; the appointment options and the already flagged telephone discrepancy were not resolved.",
         "evidenceUrls": [
-          "https://www.harrow.gov.uk/bereavement",
-          "https://services.thejoyapp.com/en/listings/17945"
+          "https://www.harrow.gov.uk/bereavement"
         ]
       }
     },
